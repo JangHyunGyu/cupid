@@ -96,3 +96,24 @@ test('clone decode failure and query-embedded .webp fallback still commit the ne
   assert.equal(h.image.src, mediaPng);
   assert.deepEqual(h.commits, [mediaPng]);
 });
+
+test('__expressionCancel restores visibility, removes the crossfade layer, and cancels active animations', async () => {
+  const h = harness();
+  const removed = [];
+  h.image.ownerDocument = {
+    createElement() {
+      return { style: {}, setAttribute() {}, appendChild() {}, remove() { removed.push(true); } };
+    }
+  };
+  const done = h.change('sad.webp');
+  h.loads.get('sad.webp').resolve();
+  await tick();
+  assert.equal(h.image.style.visibility, 'hidden');
+  assert.equal(typeof h.image.__expressionCancel, 'function');
+  h.image.__expressionCancel();
+  assert.equal(h.image.style.visibility, '');
+  assert.equal(removed.length, 1);
+  assert.ok(h.animations.every(a => a.cancelled));
+  h.animations.forEach(a => a.finish());
+  await done;
+});

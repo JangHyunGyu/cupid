@@ -2,7 +2,12 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 function fixture(){
  const listeners={},requests=[],nodes=[];let balance=1000,pendingOnce=false,attendanceClaimed=false;
- const createElement=tag=>{const el={tag,children:[],className:'',textContent:'',setAttribute(){},append(...items){this.children.push(...items);},remove(){this.removed=true;},showModal(){this.open=true;},close(){this.open=false;},focus(){}};nodes.push(el);return el;};
+ const createElement=tag=>{
+  const data={},attrs={};
+  const el={tag,children:[],className:'',textContent:'',setAttribute(k,v){attrs[String(k)]=String(v);},getAttribute(k){return attrs[String(k)]??null;},append(...items){this.children.push(...items);},remove(){this.removed=true;},showModal(){this.open=true;},close(){this.open=false;},focus(){}};
+  Object.defineProperty(el,'dataset',{get:()=>data,enumerable:true,configurable:true});
+  nodes.push(el);return el;
+ };
  const root={GAME_LANG:'ko',archerlabAccount:{ready:Promise.resolve(),user:null},addEventListener:(name,fn)=>listeners[name]=fn};
  const document={documentElement:{lang:'ko'},createElement,head:createElement('head'),body:createElement('body'),querySelectorAll:()=>[],querySelector:()=>null};
  const makeWallet=()=>({owner:root.archerlabAccount.user?'al:member':'gu:browser',kind:root.archerlabAccount.user?'account':'guest',balance,price:10,movePrice:10,dailyEarned:40,dailyLimit:root.archerlabAccount.user?1000:300,dailyRemaining:root.archerlabAccount.user?960:260,roomFreeLimit:30,roomFreeRemaining:18,resetAt:'2026-11-27T00:00:00+09:00',attendanceClaimed,attendanceAmount:root.archerlabAccount.user?200:100});
@@ -87,6 +92,9 @@ test('gallery modal renders full 8-locale Harem parity with attendance check-in,
   if(lang!=='ko')assert.ok(!/[\uAC00-\uD7AF]/.test(txt),`${lang}: no Hangul in non-ko modal`);
  }
  const ko=fixture();await ko.api.refresh();ko.api.open();
+ const koDlg=ko.nodes.find(n=>n.tag==='dialog'&&String(n.className).includes('cupid-gallery-credit-dialog'));
+ assert.equal(koDlg.dataset.insufficient,'false');
+ assert.throws(()=>{'use strict';koDlg.dataset={};},TypeError);
  const attBtn=ko.nodes.find(n=>n.dataset&&n.dataset.attendance==='true');
  await attBtn.onclick();
  const confirmBtn=ko.nodes.find(n=>n.tag==='button'&&n.textContent==='확인');

@@ -386,3 +386,119 @@ test('mobile keyboard offset update survives a missing document.body (D1 6838)',
     assert.ok(classes.has('cupid-keyboard-active'));
     assert.ok(classes.has('keyboard-active'));
 });
+
+test('SceneRenderer exit ignores nested crossfade clones and safely removes reparented images without NotFoundError (D1 7109)', async () => {
+    const timers = [];
+    const classes = () => {
+        const set = new Set();
+        return {
+            add: (...names) => names.forEach(n => set.add(n)),
+            remove: (...names) => names.forEach(n => set.delete(n)),
+            contains: n => set.has(n),
+            toggle: (n, on) => (on ? set.add(n) : set.delete(n))
+        };
+    };
+    function makeNode(tagName, className = '') {
+        const node = {
+            tagName: tagName.toUpperCase(),
+            className,
+            parentNode: null,
+            children: [],
+            style: {},
+            dataset: {},
+            classList: classes(),
+            appendChild(child) {
+                child.parentNode = node;
+                node.children.push(child);
+                return child;
+            },
+            removeChild(child) {
+                const idx = node.children.indexOf(child);
+                if (idx === -1) throw new DOMException("Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.", 'NotFoundError');
+                node.children.splice(idx, 1);
+                child.parentNode = null;
+                return child;
+            },
+            remove() {
+                if (node.parentNode) node.parentNode.removeChild(node);
+            },
+            contains(target) {
+                if (target === node) return true;
+                return node.children.some(child => child === target || (typeof child.contains === 'function' && child.contains(target)));
+            },
+            querySelector(selector) {
+                if (selector === 'img') {
+                    for (const child of node.children) {
+                        if (child.tagName === 'IMG') return child;
+                        if (typeof child.querySelector === 'function') {
+                            const found = child.querySelector('img');
+                            if (found) return found;
+                        }
+                    }
+                }
+                return null;
+            },
+            querySelectorAll(selector) {
+                const out = [];
+                if (selector === '.expression-crossfade') {
+                    for (const child of node.children) {
+                        if (child.className && child.className.split(/\s+/).includes('expression-crossfade')) out.push(child);
+                        if (typeof child.querySelectorAll === 'function') out.push(...child.querySelectorAll(selector));
+                    }
+                }
+                return out;
+            }
+        };
+        return node;
+    }
+
+    const layer = makeNode('div', 'character-layer');
+    const bgLayer = makeNode('div', 'bg-layer');
+    const slots = { left: makeNode('div'), center: makeNode('div'), right: makeNode('div') };
+    const ctx = vm.createContext({
+        window: {},
+        console,
+        CHAR_NAME_MAP: {},
+        document: {
+            createElement: tag => makeNode(tag),
+            getElementById: id => (id === 'character-layer' ? layer : null)
+        },
+        setTimeout: (fn, delay) => { timers.push({ fn, delay }); return timers.length; },
+        clearTimeout() {}
+    });
+    vm.runInContext(read('assets/js/modules/SceneRenderer.js'), ctx);
+    const renderer = new ctx.window.SceneRenderer({}, {}, { charSlots: slots, bgLayer });
+
+    // Case 1: slot has only an orphaned crossfade span containing a nested img clone
+    const crossfadeSpan = makeNode('span', 'expression-crossfade');
+    crossfadeSpan.appendChild(makeNode('img', 'expression-incoming'));
+    slots.center.appendChild(crossfadeSpan);
+    renderer.currentSceneId = 'minsu_warn_1';
+    await renderer.updateCharacters({ characters: {} }, 'minsu_warn_1');
+    timers.splice(0).forEach(t => t.fn());
+    assert.equal(slots.center.children.length, 0);
+
+    // Case 2: direct oldImg has an active __expressionCancel hook and gets reparented before 260ms exit timer fires
+    const oldImg = makeNode('img');
+    oldImg.dataset.rawSrc = 'assets/images/characters/minsu_normal.png';
+    let cancelled = 0;
+    oldImg.__expressionToken = 1;
+    oldImg.__expressionCancel = () => { cancelled += 1; };
+    const activeCrossfade = makeNode('span', 'expression-crossfade');
+    activeCrossfade.appendChild(makeNode('img', 'expression-outgoing'));
+    slots.left.appendChild(oldImg);
+    slots.left.appendChild(activeCrossfade);
+    const pendingExit = renderer.updateCharacters({ characters: {} }, 'minsu_warn_1');
+    assert.equal(cancelled, 1);
+    assert.equal(oldImg.__expressionToken, 2);
+    assert.equal(slots.left.querySelectorAll('.expression-crossfade').length, 0);
+
+    // Simulate reparenting inside slot before timer fires (slot.contains(oldImg) === true, oldImg.parentNode !== slot)
+    const wrapper = makeNode('span');
+    slots.left.removeChild(oldImg);
+    wrapper.appendChild(oldImg);
+    slots.left.appendChild(wrapper);
+    assert.doesNotThrow(() => timers.splice(0).forEach(t => t.fn()));
+    await pendingExit;
+    assert.equal(slots.left.contains(oldImg), false);
+});

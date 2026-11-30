@@ -601,6 +601,18 @@ class SceneRenderer {
         }
     }
 
+    _getSlotImage(slot) {
+        if (!slot) return null;
+        if (slot.children && typeof slot.children.length === 'number') {
+            for (let i = 0; i < slot.children.length; i++) {
+                const child = slot.children[i];
+                if (child && String(child.tagName || '').toUpperCase() === 'IMG') return child;
+            }
+            return null;
+        }
+        return typeof slot.querySelector === 'function' ? slot.querySelector('img') : null;
+    }
+
     /**
      * 캐릭터 이미지 업데이트
      *
@@ -680,7 +692,13 @@ class SceneRenderer {
         const changedSlots = [];
         Object.entries(this.uiManager.charSlots).forEach(([pos, slot]) => {
             if (!slot) return;
-            const existingImg = slot.querySelector('img');
+            if (!newCharMap[pos] && typeof slot.querySelectorAll === 'function') {
+                slot.querySelectorAll('.expression-crossfade').forEach(node => {
+                    if (node && typeof node.remove === 'function') node.remove();
+                    else if (node && node.parentNode) node.parentNode.removeChild(node);
+                });
+            }
+            const existingImg = this._getSlotImage(slot);
             const newUrl = newCharMap[pos];
 
             if (existingImg) {
@@ -693,7 +711,7 @@ class SceneRenderer {
         const syncPresentation = () => {
             Object.entries(this.uiManager.charSlots).forEach(([pos, slot]) => { var __oc31, __oc32;
                 if (!slot) return;
-                const img = slot.querySelector('img');
+                const img = this._getSlotImage(slot);
                 if (!img || !newCharMap[pos] || img.dataset.rawSrc !== newCharMap[pos]) return;
                 // Reused portraits must not retain the previous AI reply's log asset.
                 img.dataset.cupidAvatarAsset = newCharMap[pos];
@@ -719,11 +737,28 @@ class SceneRenderer {
             if (!newCharMap[pos] && changedSlots.includes(pos)) {
                 const slot = this.uiManager.charSlots[pos];
                 if (!slot) return;
-                const oldImg = slot.querySelector('img');
+                if (typeof slot.querySelectorAll === 'function') {
+                    slot.querySelectorAll('.expression-crossfade').forEach(node => {
+                        if (node && typeof node.remove === 'function') node.remove();
+                        else if (node && node.parentNode) node.parentNode.removeChild(node);
+                    });
+                }
+                const oldImg = this._getSlotImage(slot);
                 if (oldImg) {
+                    oldImg.__expressionToken = (oldImg.__expressionToken || 0) + 1;
+                    if (typeof oldImg.__expressionCancel === 'function') oldImg.__expressionCancel();
                     oldImg.classList.add('char-fade-out');
                     exitPromises.push(new Promise(r => setTimeout(() => {
-                        if (this.currentSceneId === sceneId && this._charUpdateId === updateId && slot.contains(oldImg)) slot.removeChild(oldImg);
+                        if (this.currentSceneId === sceneId && this._charUpdateId === updateId) {
+                            if (oldImg.parentNode === slot) {
+                                slot.removeChild(oldImg);
+                            } else if (oldImg.parentNode && typeof slot.contains === 'function' && slot.contains(oldImg)) {
+                                if (typeof oldImg.remove === 'function') oldImg.remove();
+                                else oldImg.parentNode.removeChild(oldImg);
+                            } else if (oldImg.parentNode === undefined && typeof slot.contains === 'function' && slot.contains(oldImg)) {
+                                slot.removeChild(oldImg);
+                            }
+                        }
                         r();
                     }, 260)));
                 }
@@ -763,7 +798,7 @@ class SceneRenderer {
         loadedChars.forEach(result => { var __oc35;
             const slot = result && this.uiManager.charSlots[result.pos];
             if (!slot) return;
-            const oldImg = slot.querySelector('img');
+            const oldImg = this._getSlotImage(slot);
             if (oldImg && (((__oc35 = window.CupidMedia) === null || __oc35 === void 0 ? void 0 : __oc35.fadeExpressionImage))) {
                 const commitOldImg = () => {
                     oldImg.dataset.rawSrc = result.img.dataset.rawSrc;
@@ -806,7 +841,7 @@ class SceneRenderer {
         let intimate = false;
         for (const [pos, slot] of Object.entries(this.uiManager.charSlots)) {
             if (!slot) continue;
-            const img = slot.querySelector('img');
+            const img = this._getSlotImage(slot);
             if (!img) {
                 slot.classList.remove('char-dimmed', 'char-focused');
                 continue;
@@ -823,8 +858,9 @@ class SceneRenderer {
         ((layer === null || layer === void 0 ? void 0 : layer.classList.toggle('bg-depth-of-field', intimate && count > 0)));
         (((__oc39 = this.uiManager.bgLayer) === null || __oc39 === void 0 ? void 0 : __oc39.classList.toggle('bg-depth-of-field', intimate && count > 0)));
         if (count < 2) for (const slot of Object.values(this.uiManager.charSlots)) {
+            const slotImg = this._getSlotImage(slot);
             ((slot === null || slot === void 0 ? void 0 : slot.classList.remove('char-dimmed', 'char-focused')));
-            (((__oc40 = slot === null || slot === void 0 ? void 0 : slot.querySelector('img')) === null || __oc40 === void 0 ? void 0 : __oc40.classList.remove('char-focused')));
+            ((slotImg === null || slotImg === void 0 ? void 0 : slotImg.classList.remove('char-focused')));
         }
     }
     // ============================================================================================
@@ -905,7 +941,7 @@ class SceneRenderer {
         // 현재 표시된 캐릭터들 수집
         const currentCharacters = {};
         for (const [slot, el] of Object.entries(this.uiManager.charSlots)) {
-            const img = ((el === null || el === void 0 ? void 0 : el.querySelector('img')));
+            const img = this._getSlotImage(el);
             if (img && img.src) currentCharacters[slot] = img.src;
         }
 

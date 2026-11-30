@@ -325,6 +325,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   return n;
  };
  const on=(el,ev,fn,opts)=>{ if(el&&typeof el.addEventListener==='function')el.addEventListener(ev,fn,opts); };
+ const setData=(el,key,value)=>{if(!el)return;if(el.dataset)el.dataset[key]=String(value);else if(typeof el.setAttribute==='function')el.setAttribute('data-'+key.replace(/[A-Z]/g,m=>'-'+m.toLowerCase()),String(value));};
  async function post(url,body){ var __oc2, __oc3;
   const fp=await (((__oc3 = (__oc2 = root.AiBrowserProof) === null || __oc2 === void 0 ? void 0 : __oc2.fingerprint) === null || __oc3 === void 0 ? void 0 : __oc3.call(__oc2)));
   const headers={'Content-Type':'application/json'};if(fp&&url.startsWith(base))headers['X-Device-Fp']=fp;
@@ -456,8 +457,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   dialog._lastReason=reason;
   const insufficient=reason==='insufficient';
   const price=(wallet&&wallet.price)||10;
-  dialog.dataset=dialog.dataset||{};
-  dialog.dataset.insufficient=String(insufficient||Boolean(wallet&&wallet.balance<price&&reason==='insufficient'));
+  setData(dialog,'insufficient',insufficient||Boolean(wallet&&wallet.balance<price&&reason==='insufficient'));
   const heading=node('div','harem-credit-heading');
   const title=node('h2','',insufficient?t('insufficient'):t('title'));title.id='cupid-gallery-credit-title';
   dialog.setAttribute('aria-labelledby',title.id);
@@ -501,7 +501,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
    :'24:00';
   progress.append(node('p','harem-credit-muted',t('reset',{time})));dialog.append(progress);
   const attendance=node('button','harem-credit-action',wallet.attendanceClaimed?t('attended'):t('attendance'));
-  attendance.type='button';attendance.dataset=attendance.dataset||{};attendance.dataset.attendance='true';attendance.onclick=requestAttendance;
+  attendance.type='button';setData(attendance,'attendance','true');attendance.onclick=requestAttendance;
   const attendanceCard=node('div','harem-credit-attendance');
   attendanceCard.append(attendance,node('p','harem-credit-muted',t('attendanceInfo',{amount:attendanceAmount})));dialog.append(attendanceCard);
   if(isGuest){

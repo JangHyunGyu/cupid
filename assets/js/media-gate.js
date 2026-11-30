@@ -473,6 +473,15 @@ async function fadeExpressionImage(image, source, options = {}) {
                     && (((__oc8 = image.ownerDocument) === null || __oc8 === void 0 ? void 0 : __oc8.createElement)) && (((__oc10 = (__oc9 = window.CSS) === null || __oc9 === void 0 ? void 0 : __oc9.supports) === null || __oc10 === void 0 ? void 0 : __oc10.call(__oc9, 'mix-blend-mode', 'plus-lighter')))
                     && !(((__oc12 = (__oc11 = window.matchMedia) === null || __oc11 === void 0 ? void 0 : __oc11.call(window, '(prefers-reduced-motion: reduce)')) === null || __oc12 === void 0 ? void 0 : __oc12.matches));
                 let outgoing, incoming, layer, ghost, arrival, restoreVisibility;
+                image.__expressionCancel = function () {
+                    if (restoreVisibility !== undefined) {
+                        image.style.visibility = restoreVisibility;
+                        restoreVisibility = undefined;
+                    }
+                    if (layer && typeof layer.remove === 'function') layer.remove();
+                    if (outgoing && typeof outgoing.cancel === 'function') outgoing.cancel();
+                    if (incoming && typeof incoming.cancel === 'function') incoming.cancel();
+                };
                 try {
                     if (animate) {
                         try {
@@ -546,7 +555,11 @@ async function fadeExpressionImage(image, source, options = {}) {
                     }
                     return true;
                 } finally {
-                    if (restoreVisibility !== undefined) image.style.visibility = restoreVisibility;
+                    image.__expressionCancel = null;
+                    if (restoreVisibility !== undefined) {
+                        image.style.visibility = restoreVisibility;
+                        restoreVisibility = undefined;
+                    }
                     ((layer === null || layer === void 0 ? void 0 : layer.remove())); ((outgoing === null || outgoing === void 0 ? void 0 : outgoing.cancel())); ((incoming === null || incoming === void 0 ? void 0 : incoming.cancel()));
                 }
             })();
