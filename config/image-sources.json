@@ -2667,14 +2667,14 @@
       "backupKey": "objects/sources/9016acba7d2e327e69fa9d80698d2ff5581d6c22c5d2692c49441a421f0448bd.webp"
     },
     "assets/characters/minsu/expressions/pain/01/sprite.png": {
-      "sha256": "2efefb12fc96efe45244eedfd986a36fb859b67a5a33cf6db961f158bbe0607a",
-      "bytes": 794676,
-      "backupKey": "objects/sources/2efefb12fc96efe45244eedfd986a36fb859b67a5a33cf6db961f158bbe0607a.png"
+      "sha256": "a75f7acbbecad1e5dd75d1bb7167a31952f0a6b66a9fb2d52df196af0bebb3c4",
+      "bytes": 833289,
+      "backupKey": "objects/sources/a75f7acbbecad1e5dd75d1bb7167a31952f0a6b66a9fb2d52df196af0bebb3c4.png"
     },
     "assets/characters/minsu/expressions/pain/01/sprite.webp": {
-      "sha256": "578b4f3aef43d5593f3e3c858cc2bc88ba4e00e41a3f92d5fc17ef38f140338c",
-      "bytes": 83039,
-      "backupKey": "objects/sources/578b4f3aef43d5593f3e3c858cc2bc88ba4e00e41a3f92d5fc17ef38f140338c.webp"
+      "sha256": "34419afbe5b7abddb8690d37148ac8fbc6e02e01409ff0496a943b2c7c0157de",
+      "bytes": 86451,
+      "backupKey": "objects/sources/34419afbe5b7abddb8690d37148ac8fbc6e02e01409ff0496a943b2c7c0157de.webp"
     },
     "assets/characters/minsu/expressions/pleading/01/sprite.png": {
       "sha256": "0dbb42ab82095c18678ea645e56b943f2d985f7aad44a5af6326f9245bad0f0a",
@@ -11772,14 +11772,14 @@
       "backupKey": "objects/sources/53dcfc73a24bbdc98a76cf8acd99237aa2680da243b734325069f209b53660e6.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_pain.png": {
-      "sha256": "dbacdd0d155ebcb6f0e1b985da61d47b488c6be47329db829f0f099a4bd4eb92",
-      "bytes": 794639,
-      "backupKey": "objects/sources/dbacdd0d155ebcb6f0e1b985da61d47b488c6be47329db829f0f099a4bd4eb92.png"
+      "sha256": "e2fb7c6a2ddd105976649248497e884966a904fd1e2a156ddc7781fc048ba005",
+      "bytes": 833252,
+      "backupKey": "objects/sources/e2fb7c6a2ddd105976649248497e884966a904fd1e2a156ddc7781fc048ba005.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_pain.webp": {
-      "sha256": "f8e2fda2477f0dbf435bfe848f249239ec110cc0686646e0cced60b4b45d430e",
-      "bytes": 83002,
-      "backupKey": "objects/sources/f8e2fda2477f0dbf435bfe848f249239ec110cc0686646e0cced60b4b45d430e.webp"
+      "sha256": "159dd3181eb6730903a2810ab2480f338bcbe1442e1bcbfb363e59dda8258750",
+      "bytes": 86414,
+      "backupKey": "objects/sources/159dd3181eb6730903a2810ab2480f338bcbe1442e1bcbfb363e59dda8258750.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_pleading.png": {
       "sha256": "5bb17f086722b794862acbbec936f89c68e274ee3d4a1ad5f7af01d6eeb330bf",

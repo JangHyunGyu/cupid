@@ -6957,8 +6957,8 @@
             "assets/images/characters/minsu_pain.png",
             "assets/characters/minsu/expressions/pain/01/sprite.png"
           ],
-          "sha256": "2efefb12fc96efe45244eedfd986a36fb859b67a5a33cf6db961f158bbe0607a",
-          "bytes": 794676
+          "sha256": "a75f7acbbecad1e5dd75d1bb7167a31952f0a6b66a9fb2d52df196af0bebb3c4",
+          "bytes": 833289
         },
         "sprite.webp": {
           "source": "assets/characters/minsu/expressions/pain/01/sprite.webp",
@@ -6966,8 +6966,8 @@
             "assets/images/characters/minsu_pain.webp",
             "assets/characters/minsu/expressions/pain/01/sprite.webp"
           ],
-          "sha256": "578b4f3aef43d5593f3e3c858cc2bc88ba4e00e41a3f92d5fc17ef38f140338c",
-          "bytes": 83039
+          "sha256": "34419afbe5b7abddb8690d37148ac8fbc6e02e01409ff0496a943b2c7c0157de",
+          "bytes": 86451
         }
       }
     },
