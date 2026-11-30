@@ -5490,21 +5490,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/minsu_pain": {
-    "version": "004a5163f9f05665841c8400",
+    "version": "13eadcb339ac4a842f910efb",
     "files": [
       {
         "path": "assets/images/characters/minsu_pain.png",
-        "key": "images/e2fb7c6a2ddd105976649248497e884966a904fd1e2a156ddc7781fc048ba005.png",
-        "sha256": "e2fb7c6a2ddd105976649248497e884966a904fd1e2a156ddc7781fc048ba005",
-        "etag": "a159cabc08bba960af79442e69a184eb",
-        "size": 833252
+        "key": "images/a18a43aaccfdad591b98e3641233cabda42ff8e2f8f7ca3a5097a6581998e769.png",
+        "sha256": "a18a43aaccfdad591b98e3641233cabda42ff8e2f8f7ca3a5097a6581998e769",
+        "etag": "b0f1348a6117427b45825716ad5ab21d",
+        "size": 832911
       },
       {
         "path": "assets/images/characters/minsu_pain.webp",
-        "key": "images/159dd3181eb6730903a2810ab2480f338bcbe1442e1bcbfb363e59dda8258750.webp",
-        "sha256": "159dd3181eb6730903a2810ab2480f338bcbe1442e1bcbfb363e59dda8258750",
-        "etag": "8562f7a90109ee472669d4c3dbbb7e80",
-        "size": 86414
+        "key": "images/b8eae7da8c56db7c057c279db459d8e1817918d91a3803be4a539b7baddf8c95.webp",
+        "sha256": "b8eae7da8c56db7c057c279db459d8e1817918d91a3803be4a539b7baddf8c95",
+        "etag": "042e779b3b64955abadfe2791a8ff197",
+        "size": 86120
       }
     ]
   },
