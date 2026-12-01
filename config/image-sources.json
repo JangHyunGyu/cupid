@@ -397,14 +397,14 @@
       "backupKey": "objects/sources/f277eb7ad09ef7d7c1b80459fcb7772e46d01d45ecd25ab8455c14416f8f1be2.webp"
     },
     "assets/characters/dain/expressions/climax/07/sprite.png": {
-      "sha256": "f1b7d33732b1b78aa136a32747825ed945514de4da14716e402225b5f8a763f9",
-      "bytes": 853827,
-      "backupKey": "objects/sources/f1b7d33732b1b78aa136a32747825ed945514de4da14716e402225b5f8a763f9.png"
+      "sha256": "be8a195fa9fd5cdf1cc10f5a716b80dc26be402826d5eaa6cd898bdb171938bb",
+      "bytes": 869399,
+      "backupKey": "objects/sources/be8a195fa9fd5cdf1cc10f5a716b80dc26be402826d5eaa6cd898bdb171938bb.png"
     },
     "assets/characters/dain/expressions/climax/07/sprite.webp": {
-      "sha256": "f7f97db8043099a815cf4f591877ccb58858ccd69c9c1fd8ddc3bae267972c9c",
-      "bytes": 120229,
-      "backupKey": "objects/sources/f7f97db8043099a815cf4f591877ccb58858ccd69c9c1fd8ddc3bae267972c9c.webp"
+      "sha256": "13809d283ead5e8cfb2477f77835acb082a87ff30dda901112de3bb089cf21b0",
+      "bytes": 148841,
+      "backupKey": "objects/sources/13809d283ead5e8cfb2477f77835acb082a87ff30dda901112de3bb089cf21b0.webp"
     },
     "assets/characters/dain/expressions/climax/08/sprite.png": {
       "sha256": "faa15f4a72c10d0a1db98f73362b1506bd505639cf94a1005cdd200dfb88a71e",
@@ -637,14 +637,14 @@
       "backupKey": "objects/sources/3f2878e350696260c44390ddf5d53efe30bf54311315d512cca5417e3df9cec3.webp"
     },
     "assets/characters/dain/expressions/furious/01/sprite.png": {
-      "sha256": "05a12df11d2d77aeb4d223ae2c559ecb1a30ba734229fadd28aaf1eadc137c0a",
-      "bytes": 811793,
-      "backupKey": "objects/sources/05a12df11d2d77aeb4d223ae2c559ecb1a30ba734229fadd28aaf1eadc137c0a.png"
+      "sha256": "43e0273a85ce5e3200ec8cb601c248c8d033ce8812d80b09a6250c5322f07836",
+      "bytes": 1328275,
+      "backupKey": "objects/sources/43e0273a85ce5e3200ec8cb601c248c8d033ce8812d80b09a6250c5322f07836.png"
     },
     "assets/characters/dain/expressions/furious/01/sprite.webp": {
-      "sha256": "e6f565ed8dd7758cb690800c532d7cd161ed1735713e30c7f907d2ab93624433",
-      "bytes": 116483,
-      "backupKey": "objects/sources/e6f565ed8dd7758cb690800c532d7cd161ed1735713e30c7f907d2ab93624433.webp"
+      "sha256": "7b6305a92ab7cf698162e8f87088fefe2cefc3a32465de471ac76f7933cc857b",
+      "bytes": 167323,
+      "backupKey": "objects/sources/7b6305a92ab7cf698162e8f87088fefe2cefc3a32465de471ac76f7933cc857b.webp"
     },
     "assets/characters/dain/expressions/groggy/01/sprite.png": {
       "sha256": "c8207eacdb4be076ce041683238d118c8ada9310222252fa875a5fbd3de43530",
@@ -1757,14 +1757,14 @@
       "backupKey": "objects/sources/1145dbe688b4d8a44a644cffc26d880b300e49d3493df3fad05de88ff269426a.webp"
     },
     "assets/characters/haeun/expressions/furious/01/sprite.png": {
-      "sha256": "d2c191cf1fe763ca83396ecc0c6d7ee8abce5eab4367ba6805203cc076b108d3",
-      "bytes": 706181,
-      "backupKey": "objects/sources/d2c191cf1fe763ca83396ecc0c6d7ee8abce5eab4367ba6805203cc076b108d3.png"
+      "sha256": "5be638a3acb9d924486d5fe5903cf34c6c1afd8533b4f8f5e65a4b3afb5a1da7",
+      "bytes": 1009040,
+      "backupKey": "objects/sources/5be638a3acb9d924486d5fe5903cf34c6c1afd8533b4f8f5e65a4b3afb5a1da7.png"
     },
     "assets/characters/haeun/expressions/furious/01/sprite.webp": {
-      "sha256": "7ab22de8088b21b864e361f3353bc8abea26faeb47982621e35276f9fc2e9262",
-      "bytes": 89667,
-      "backupKey": "objects/sources/7ab22de8088b21b864e361f3353bc8abea26faeb47982621e35276f9fc2e9262.webp"
+      "sha256": "f76a17f591767a936d237c221d401249f1b5af442fcf2a7ae7ae1925b64d76a1",
+      "bytes": 114361,
+      "backupKey": "objects/sources/f76a17f591767a936d237c221d401249f1b5af442fcf2a7ae7ae1925b64d76a1.webp"
     },
     "assets/characters/haeun/expressions/groggy/01/sprite.png": {
       "sha256": "cf706e0e80d1cf600b90ad39e6d139e42fbdbd35090f575e2e2892de96fa06b7",
@@ -3101,14 +3101,14 @@
       "backupKey": "objects/sources/7704c80dad17f8baa11e4390be51781be935b1d811b34b8790dcbcb48353efa2.webp"
     },
     "assets/characters/nurse/expressions/climax/02/sprite.png": {
-      "sha256": "b92129cae32ec837a1e754ccb18c9753b00de77534ffa2bdb62667cc0fea1ab8",
-      "bytes": 3376505,
-      "backupKey": "objects/sources/b92129cae32ec837a1e754ccb18c9753b00de77534ffa2bdb62667cc0fea1ab8.png"
+      "sha256": "f14336d567f3e2759b6d0a2cac69cbd1cdccff0bf708791511db50ad165d56e0",
+      "bytes": 3341164,
+      "backupKey": "objects/sources/f14336d567f3e2759b6d0a2cac69cbd1cdccff0bf708791511db50ad165d56e0.png"
     },
     "assets/characters/nurse/expressions/climax/02/sprite.webp": {
-      "sha256": "cc1402d23967887dbeca569dc429e68ba2b04ce4a7a957233f3579ecfeb9d62e",
-      "bytes": 351903,
-      "backupKey": "objects/sources/cc1402d23967887dbeca569dc429e68ba2b04ce4a7a957233f3579ecfeb9d62e.webp"
+      "sha256": "f45b7ecf5fe95ee4e0ee0c6f7ff1ce0ef6dbd02c4e877f8d3293251ae7671af1",
+      "bytes": 342601,
+      "backupKey": "objects/sources/f45b7ecf5fe95ee4e0ee0c6f7ff1ce0ef6dbd02c4e877f8d3293251ae7671af1.webp"
     },
     "assets/characters/nurse/expressions/climax/03/sprite.png": {
       "sha256": "9f3b58bcc5fbc837dcea8024856917e308780ad85c537f8fb731896339c57292",
@@ -3121,14 +3121,14 @@
       "backupKey": "objects/sources/7593fd51523e59c089701aab130dffc561d141edef7897e1b76f40066a3f6510.webp"
     },
     "assets/characters/nurse/expressions/climax/04/sprite.png": {
-      "sha256": "fb9bf8de472282009246ee43b43cbbdea55eedf5fcd566248c45c27a4eaf9964",
-      "bytes": 3122742,
-      "backupKey": "objects/sources/fb9bf8de472282009246ee43b43cbbdea55eedf5fcd566248c45c27a4eaf9964.png"
+      "sha256": "6e684358c1dd2e5eb7090ba88e0b637300412812ab77587f3ac77ad74768a64b",
+      "bytes": 3029657,
+      "backupKey": "objects/sources/6e684358c1dd2e5eb7090ba88e0b637300412812ab77587f3ac77ad74768a64b.png"
     },
     "assets/characters/nurse/expressions/climax/04/sprite.webp": {
-      "sha256": "468930198fd63203edd002e4000ee6871707d23d80c065d08ba5285e03d14c4c",
-      "bytes": 337341,
-      "backupKey": "objects/sources/468930198fd63203edd002e4000ee6871707d23d80c065d08ba5285e03d14c4c.webp"
+      "sha256": "b4d558398857988d474d89b0e152cf555e3d068a77c1bb157d973c280ddd26ba",
+      "bytes": 312987,
+      "backupKey": "objects/sources/b4d558398857988d474d89b0e152cf555e3d068a77c1bb157d973c280ddd26ba.webp"
     },
     "assets/characters/nurse/expressions/climax/05/sprite.png": {
       "sha256": "e0db28f05dc8b81b50d6877ac405cbdd8f5cb00788307741b8a5ad936fa6a15b",
@@ -3141,14 +3141,14 @@
       "backupKey": "objects/sources/5984f315a7ff06ff2f3559be989367de41f11f00dd6c5434b312880ea6b3d55b.webp"
     },
     "assets/characters/nurse/expressions/climax/06/sprite.png": {
-      "sha256": "4778e628d75605b6ae57df946fab22029ebbf09763fe4efd159a377ef51d9c3c",
-      "bytes": 3404230,
-      "backupKey": "objects/sources/4778e628d75605b6ae57df946fab22029ebbf09763fe4efd159a377ef51d9c3c.png"
+      "sha256": "83a47988a2301fca576f718a21b5fe1b1f655606dda67c95646a21f3c6b70063",
+      "bytes": 3356480,
+      "backupKey": "objects/sources/83a47988a2301fca576f718a21b5fe1b1f655606dda67c95646a21f3c6b70063.png"
     },
     "assets/characters/nurse/expressions/climax/06/sprite.webp": {
-      "sha256": "5873dffabbbccdcf981f18ebc0aa9c69b1fd8b0eaaf4c46f0f66b6fc45969e64",
-      "bytes": 358893,
-      "backupKey": "objects/sources/5873dffabbbccdcf981f18ebc0aa9c69b1fd8b0eaaf4c46f0f66b6fc45969e64.webp"
+      "sha256": "7176237b717b3c62659b6da04b16cd1ab927ff5bcf2a4dfdcaa157a66d51a992",
+      "bytes": 343677,
+      "backupKey": "objects/sources/7176237b717b3c62659b6da04b16cd1ab927ff5bcf2a4dfdcaa157a66d51a992.webp"
     },
     "assets/characters/nurse/expressions/climax/07/sprite.png": {
       "sha256": "414af962025e484353b94532bfd090cba246946eccc663c4a0bcfaa6771e6101",
@@ -3161,14 +3161,14 @@
       "backupKey": "objects/sources/3cdb6fbc96262636856c48b052a03f3edaae79ef3e8a4d76e7f8dc67269377ce.webp"
     },
     "assets/characters/nurse/expressions/climax/08/sprite.png": {
-      "sha256": "926ee84992c575d54a9e511c3f2486d4b0a15d9d33949b17a1862046ebe74326",
-      "bytes": 3227156,
-      "backupKey": "objects/sources/926ee84992c575d54a9e511c3f2486d4b0a15d9d33949b17a1862046ebe74326.png"
+      "sha256": "ef3d76b916a788d89092848ab2b9ab281d2cf97c892a0e621dc5d31a70157771",
+      "bytes": 3171753,
+      "backupKey": "objects/sources/ef3d76b916a788d89092848ab2b9ab281d2cf97c892a0e621dc5d31a70157771.png"
     },
     "assets/characters/nurse/expressions/climax/08/sprite.webp": {
-      "sha256": "08abe8ff07c70398436747629495019db42248cb2af18b4fd34d5f6c78761dd2",
-      "bytes": 347189,
-      "backupKey": "objects/sources/08abe8ff07c70398436747629495019db42248cb2af18b4fd34d5f6c78761dd2.webp"
+      "sha256": "dc0551bf9cfbe1fde7486b8d1a1fa2b01541c44e9fad0870d780f0b13c67b3dc",
+      "bytes": 335143,
+      "backupKey": "objects/sources/dc0551bf9cfbe1fde7486b8d1a1fa2b01541c44e9fad0870d780f0b13c67b3dc.webp"
     },
     "assets/characters/nurse/expressions/climax/09/sprite.png": {
       "sha256": "32bf957a39e95d8617d56782964a8a03fc782d1eff3f86f0eda6f4e8492195fb",
@@ -3371,14 +3371,14 @@
       "backupKey": "objects/sources/4b336ccd78adee42514fa251b8734a898bd8fc402567287e5267a53d412b286e.webp"
     },
     "assets/characters/nurse/expressions/furious/01/sprite.png": {
-      "sha256": "7bb6b873438c19cee00999596d7130ac3bf527b01acf137dd6ae4d103034a69e",
-      "bytes": 1008416,
-      "backupKey": "objects/sources/7bb6b873438c19cee00999596d7130ac3bf527b01acf137dd6ae4d103034a69e.png"
+      "sha256": "e0da3ba7fb437183d43debb4f0013819cb2b36f5b911d180e81e8bed87df92a8",
+      "bytes": 1182643,
+      "backupKey": "objects/sources/e0da3ba7fb437183d43debb4f0013819cb2b36f5b911d180e81e8bed87df92a8.png"
     },
     "assets/characters/nurse/expressions/furious/01/sprite.webp": {
-      "sha256": "f392974e30fbde1bd2b0eb35fbfb7924cd744b19c6c8d93aa501fdb7e8b6225c",
-      "bytes": 137823,
-      "backupKey": "objects/sources/f392974e30fbde1bd2b0eb35fbfb7924cd744b19c6c8d93aa501fdb7e8b6225c.webp"
+      "sha256": "a039312397ba0008e65e5b53c8f58c9b3778f9915f262c7b6a62e7a7eea57105",
+      "bytes": 137971,
+      "backupKey": "objects/sources/a039312397ba0008e65e5b53c8f58c9b3778f9915f262c7b6a62e7a7eea57105.webp"
     },
     "assets/characters/nurse/expressions/groggy/01/sprite.png": {
       "sha256": "f99c4acdb4e17b03a74ce254646ebf9f5e80e898ce4fc9a652b6a68d15c4c83e",
@@ -4121,14 +4121,14 @@
       "backupKey": "objects/sources/8c0bf27e67d2781806292d05c8f48ca53bdd42fc28cfe6606ba63f0b899ae786.webp"
     },
     "assets/characters/seoyeon/expressions/ahegao/01/sprite.png": {
-      "sha256": "6e4e74de36c678342765bfbd6b5207185fb303dbf1387361e69b762833955d85",
-      "bytes": 2553546,
-      "backupKey": "objects/sources/6e4e74de36c678342765bfbd6b5207185fb303dbf1387361e69b762833955d85.png"
+      "sha256": "7b9d564c2e930fcb0ec3fc629d2805ebf86310c070a4a234b52c24f1d1a93705",
+      "bytes": 1393931,
+      "backupKey": "objects/sources/7b9d564c2e930fcb0ec3fc629d2805ebf86310c070a4a234b52c24f1d1a93705.png"
     },
     "assets/characters/seoyeon/expressions/ahegao/01/sprite.webp": {
-      "sha256": "9776d3cc57e8aa0a66490c7b7c28b963a46af7f3cf394e9198fb796f6eabe01e",
-      "bytes": 272411,
-      "backupKey": "objects/sources/9776d3cc57e8aa0a66490c7b7c28b963a46af7f3cf394e9198fb796f6eabe01e.webp"
+      "sha256": "79cdcd2a2973be42add44674d8cf14e6963c7bc03ea6f64d3b086cb8ce80f8d9",
+      "bytes": 177423,
+      "backupKey": "objects/sources/79cdcd2a2973be42add44674d8cf14e6963c7bc03ea6f64d3b086cb8ce80f8d9.webp"
     },
     "assets/characters/seoyeon/expressions/angry/01/sprite.png": {
       "sha256": "425a4a7c7858c76b0bafc8793db2bd91aa6cd6eb1822e1e0841e1d8ba05de410",
@@ -4225,14 +4225,14 @@
       "backupKey": "objects/sources/a759735e229bd799e5afa6b46b20663ba30cff3b46a0d6c02643361a75abd59b.webp"
     },
     "assets/characters/seoyeon/expressions/climax/01/sprite.png": {
-      "sha256": "d8993546123ef784021f127108c596a3e4e01b4d82aef4b37593629e91101d8b",
-      "bytes": 2438612,
-      "backupKey": "objects/sources/d8993546123ef784021f127108c596a3e4e01b4d82aef4b37593629e91101d8b.png"
+      "sha256": "58128973e72b42363b0ae443026c38181e189708f37f77fe3ca996c9c19e1ccb",
+      "bytes": 2400312,
+      "backupKey": "objects/sources/58128973e72b42363b0ae443026c38181e189708f37f77fe3ca996c9c19e1ccb.png"
     },
     "assets/characters/seoyeon/expressions/climax/01/sprite.webp": {
-      "sha256": "206648d73f4a4828456ecb8755c131b30c7159193c06e6720a9c5662a5558290",
-      "bytes": 271963,
-      "backupKey": "objects/sources/206648d73f4a4828456ecb8755c131b30c7159193c06e6720a9c5662a5558290.webp"
+      "sha256": "be66531f83697ccab8e9128449703cbab9bceb918e567b40eec08205d0211089",
+      "bytes": 284695,
+      "backupKey": "objects/sources/be66531f83697ccab8e9128449703cbab9bceb918e567b40eec08205d0211089.webp"
     },
     "assets/characters/seoyeon/expressions/climax/02/sprite.png": {
       "sha256": "2e1cef3206513c460a63dc4a337c1e9d1cbcb9a0067964ff35c01d8a2b041c96",
@@ -4415,14 +4415,14 @@
       "backupKey": "objects/sources/c1a7f1cd107e51cb7946cc916f6755a97cf422f80cf50d581fcc0202613a1791.webp"
     },
     "assets/characters/seoyeon/expressions/exhausted/01/sprite.png": {
-      "sha256": "b927fc94780d2e866cd3be50ac8dc51afab3f862189ef24ad92b5fc005c7cbff",
-      "bytes": 1484904,
-      "backupKey": "objects/sources/b927fc94780d2e866cd3be50ac8dc51afab3f862189ef24ad92b5fc005c7cbff.png"
+      "sha256": "e9b3c7a55cb359c68364d5d30b21f056eacbdf3ee32a7cde636c084c8103a9d7",
+      "bytes": 1471595,
+      "backupKey": "objects/sources/e9b3c7a55cb359c68364d5d30b21f056eacbdf3ee32a7cde636c084c8103a9d7.png"
     },
     "assets/characters/seoyeon/expressions/exhausted/01/sprite.webp": {
-      "sha256": "ec5d19529ddb8df3a4576509a2444320ca404a133c3e51655fca5e79febcad5f",
-      "bytes": 170721,
-      "backupKey": "objects/sources/ec5d19529ddb8df3a4576509a2444320ca404a133c3e51655fca5e79febcad5f.webp"
+      "sha256": "cf3d4b215980f4b6148b50758112e0001012144cbbb51da15ad2d7e9321d4899",
+      "bytes": 168899,
+      "backupKey": "objects/sources/cf3d4b215980f4b6148b50758112e0001012144cbbb51da15ad2d7e9321d4899.webp"
     },
     "assets/characters/seoyeon/expressions/fainted/01/sprite.png": {
       "sha256": "7c2aa113329e2510f29e231515a72c6f6dbdf7685024ae4cab32624d76f9a12f",
@@ -4505,14 +4505,14 @@
       "backupKey": "objects/sources/69c434bc02b19b4c3be80abf9b31c44fb19fe6d119d899ecfc76128c55705715.webp"
     },
     "assets/characters/seoyeon/expressions/furious/01/sprite.png": {
-      "sha256": "be54d6cdb22beda8f8269654c755e66b7b1033a3a25347674050f942e7a80684",
-      "bytes": 882959,
-      "backupKey": "objects/sources/be54d6cdb22beda8f8269654c755e66b7b1033a3a25347674050f942e7a80684.png"
+      "sha256": "89b023c0f5344f57909cf44539618ccf2ff96472407517e2e029504a0822fc56",
+      "bytes": 1260775,
+      "backupKey": "objects/sources/89b023c0f5344f57909cf44539618ccf2ff96472407517e2e029504a0822fc56.png"
     },
     "assets/characters/seoyeon/expressions/furious/01/sprite.webp": {
-      "sha256": "30ee7ecfc2e9ae02cebfa38e32746d987278a4fedff277ce3f643a62f08fa127",
-      "bytes": 115753,
-      "backupKey": "objects/sources/30ee7ecfc2e9ae02cebfa38e32746d987278a4fedff277ce3f643a62f08fa127.webp"
+      "sha256": "6b137bbca2d45efed900ff2a7e715a1a063abad3329cb1e5e00d57ca20122f1c",
+      "bytes": 142371,
+      "backupKey": "objects/sources/6b137bbca2d45efed900ff2a7e715a1a063abad3329cb1e5e00d57ca20122f1c.webp"
     },
     "assets/characters/seoyeon/expressions/groggy/01/sprite.png": {
       "sha256": "a740eb49a5cea36b47dc671f1d144851cca20cd4c323f0b0d8cb935f09607863",
@@ -5669,14 +5669,14 @@
       "backupKey": "objects/sources/ca140316dc89006818f1cacb79042b217453f9c70ca74e37ed69329167db9c66.webp"
     },
     "assets/characters/teacher/expressions/furious/01/sprite.png": {
-      "sha256": "260f92db02393e266b8089beeedd76e3f20230bd2eb5369501ec91446038fa34",
-      "bytes": 896722,
-      "backupKey": "objects/sources/260f92db02393e266b8089beeedd76e3f20230bd2eb5369501ec91446038fa34.png"
+      "sha256": "88a06b1a202e9a9bf9774547610441261d1e78e42ccec84539529d5f62f4319e",
+      "bytes": 1303709,
+      "backupKey": "objects/sources/88a06b1a202e9a9bf9774547610441261d1e78e42ccec84539529d5f62f4319e.png"
     },
     "assets/characters/teacher/expressions/furious/01/sprite.webp": {
-      "sha256": "62c93f9407253fbf1b0b87129f879d4479ab62398e2a96a4cd0c386056e2f14f",
-      "bytes": 113207,
-      "backupKey": "objects/sources/62c93f9407253fbf1b0b87129f879d4479ab62398e2a96a4cd0c386056e2f14f.webp"
+      "sha256": "0e66688fc5620cd5d2ab420551f824ef691383e83442fdeba87f9b396c638c38",
+      "bytes": 141783,
+      "backupKey": "objects/sources/0e66688fc5620cd5d2ab420551f824ef691383e83442fdeba87f9b396c638c38.webp"
     },
     "assets/characters/teacher/expressions/groggy/01/sprite.png": {
       "sha256": "a7a61337aaa5ee5223f161f2d33884ee18466720522ed21142059368cbbddf00",
@@ -6503,14 +6503,14 @@
       "backupKey": "objects/sources/90988f1f05f089fe76527bf698d796949eb1970dbaa66a5dc1f3f75b205cf888.webp"
     },
     "assets/characters/yuna/expressions/furious/01/sprite.png": {
-      "sha256": "85c7f24193d4c4b57a346de102c8161a01599e60f1febe4b9e244c477cef4b0a",
-      "bytes": 983967,
-      "backupKey": "objects/sources/85c7f24193d4c4b57a346de102c8161a01599e60f1febe4b9e244c477cef4b0a.png"
+      "sha256": "fc7345734838685082a4e0a364ddaaa2968f6fb74c873c8323c54a6eb5709d6d",
+      "bytes": 1355464,
+      "backupKey": "objects/sources/fc7345734838685082a4e0a364ddaaa2968f6fb74c873c8323c54a6eb5709d6d.png"
     },
     "assets/characters/yuna/expressions/furious/01/sprite.webp": {
-      "sha256": "c12edea19ee18f6af30c8ee81692b88d9cd4931d0f9e3a30d1c358f9378ca3aa",
-      "bytes": 140591,
-      "backupKey": "objects/sources/c12edea19ee18f6af30c8ee81692b88d9cd4931d0f9e3a30d1c358f9378ca3aa.webp"
+      "sha256": "cac7c4a625e74a81b955836279b696f4e0d9fd22a25d2ee683f86d93095d5a97",
+      "bytes": 169195,
+      "backupKey": "objects/sources/cac7c4a625e74a81b955836279b696f4e0d9fd22a25d2ee683f86d93095d5a97.webp"
     },
     "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.png": {
       "sha256": "f2ddf9f909cb0bd7c35f7e6f912e02b2db2fc74aac649427b4586e92f609457e",
@@ -9502,14 +9502,14 @@
       "backupKey": "objects/sources/ab8615653e84ecf5aafda71074ac81bc866733eb00f1cd84fc7598f2ce196e3f.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_climax_07.png": {
-      "sha256": "23534217f1b2ef11a6547897653f79ac7f0f919c469bcc4ae3ed1f8121094a96",
-      "bytes": 853790,
-      "backupKey": "objects/sources/23534217f1b2ef11a6547897653f79ac7f0f919c469bcc4ae3ed1f8121094a96.png"
+      "sha256": "48aa101c29a6c3923cbd58e518247a8f8efaa6fdd37be005f22e1b3d4a623d4d",
+      "bytes": 869362,
+      "backupKey": "objects/sources/48aa101c29a6c3923cbd58e518247a8f8efaa6fdd37be005f22e1b3d4a623d4d.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_climax_07.webp": {
-      "sha256": "cf784e66705f45a9c8ffd7a882382388e3c1b9c85750021f3b26c58d937f84ef",
-      "bytes": 120192,
-      "backupKey": "objects/sources/cf784e66705f45a9c8ffd7a882382388e3c1b9c85750021f3b26c58d937f84ef.webp"
+      "sha256": "93896356f92152d503d853fb1cd768a5488f9188bb6e49eb281cd65b761c6940",
+      "bytes": 148804,
+      "backupKey": "objects/sources/93896356f92152d503d853fb1cd768a5488f9188bb6e49eb281cd65b761c6940.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_climax_08.png": {
       "sha256": "cc1251764403bb53bc9979ab2333fd172a0fedb509f0a629ed9c6626e9da94a6",
@@ -10032,14 +10032,14 @@
       "backupKey": "objects/sources/e5ab03ae81499ab7fa4dc70593609679c67f832e939a0c24bf506e27c09caaf4.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_furious.png": {
-      "sha256": "0ab5badda3ca731c9b4b77534ad624875bb9a2f5185eb4bd74f6aa0c2adeacfa",
-      "bytes": 811756,
-      "backupKey": "objects/sources/0ab5badda3ca731c9b4b77534ad624875bb9a2f5185eb4bd74f6aa0c2adeacfa.png"
+      "sha256": "f1960b8e00c5994ef62b81bd632a7070791680f6a489f2a65f0d1d2914d3809d",
+      "bytes": 1328238,
+      "backupKey": "objects/sources/f1960b8e00c5994ef62b81bd632a7070791680f6a489f2a65f0d1d2914d3809d.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_furious.webp": {
-      "sha256": "e5270dd79b5d168f57dfd54952782568fd7c2b291f3e4f4160dea48ba2145f40",
-      "bytes": 116446,
-      "backupKey": "objects/sources/e5270dd79b5d168f57dfd54952782568fd7c2b291f3e4f4160dea48ba2145f40.webp"
+      "sha256": "5c57ec2453aaf7387f5e31e16a031a103264e66fa4eddc63dd7718f4c7596bbf",
+      "bytes": 167286,
+      "backupKey": "objects/sources/5c57ec2453aaf7387f5e31e16a031a103264e66fa4eddc63dd7718f4c7596bbf.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_groggy.png": {
       "sha256": "bb9b0e6dc0d60ee346ac8cda541ef80e58ec820e00b19c24fea027f5875861e8",
@@ -10862,14 +10862,14 @@
       "backupKey": "objects/sources/d635391b5c7d93656515c05abc01d541bdecd9c92819736e9471af49af7c6e9e.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_furious.png": {
-      "sha256": "077a387ab20a127134dc918cb2c1c622ebb1e6db1d4b52983a9147d5ee30fba3",
-      "bytes": 706144,
-      "backupKey": "objects/sources/077a387ab20a127134dc918cb2c1c622ebb1e6db1d4b52983a9147d5ee30fba3.png"
+      "sha256": "454201d99fa64f71202e2b06abb7aaee6be28bbf87ee8825c2bcdaa08cb0caf8",
+      "bytes": 1009003,
+      "backupKey": "objects/sources/454201d99fa64f71202e2b06abb7aaee6be28bbf87ee8825c2bcdaa08cb0caf8.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_furious.webp": {
-      "sha256": "4a15226295887096483b3f55d6dc8edfe5c17e29d61892a72e5cf7c414ac08ae",
-      "bytes": 89630,
-      "backupKey": "objects/sources/4a15226295887096483b3f55d6dc8edfe5c17e29d61892a72e5cf7c414ac08ae.webp"
+      "sha256": "0522ccbdbe26e17f01b8b9b2538f38123b2ed5e1e8614f2973f6af816c356236",
+      "bytes": 114324,
+      "backupKey": "objects/sources/0522ccbdbe26e17f01b8b9b2538f38123b2ed5e1e8614f2973f6af816c356236.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_groggy.png": {
       "sha256": "edf5f85de462a21f03e9c04e6d0cf1efd69a7c10f0fac3c93bc0773c30c13832",
@@ -12192,14 +12192,14 @@
       "backupKey": "objects/sources/a2b6f43ab954c3e46a4754078386484ebf2b27e56da052e3e425cfd29320bf38.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_02.png": {
-      "sha256": "aa7149af78bb757e19e74f34fe40c77c8731021b9484fedc57621efece77148a",
-      "bytes": 3376468,
-      "backupKey": "objects/sources/aa7149af78bb757e19e74f34fe40c77c8731021b9484fedc57621efece77148a.png"
+      "sha256": "4abafb896d2453828b1929a2d90a1821cf949c61f81c45b102dc2eea83a74fcb",
+      "bytes": 3341127,
+      "backupKey": "objects/sources/4abafb896d2453828b1929a2d90a1821cf949c61f81c45b102dc2eea83a74fcb.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_02.webp": {
-      "sha256": "b61c0a1e7d1b8cb476a2800c3c1357a40243131ac2216f45bb00fea5dba60653",
-      "bytes": 351866,
-      "backupKey": "objects/sources/b61c0a1e7d1b8cb476a2800c3c1357a40243131ac2216f45bb00fea5dba60653.webp"
+      "sha256": "b15a8f90621d060f2993c8e577dd3c90e6d724d5448e727e361d295e339581f7",
+      "bytes": 342564,
+      "backupKey": "objects/sources/b15a8f90621d060f2993c8e577dd3c90e6d724d5448e727e361d295e339581f7.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_03.png": {
       "sha256": "69ea6f94113ba5eb6ada3a38ced97b7bf13d280049569ad56a82071d69d0df01",
@@ -12212,14 +12212,14 @@
       "backupKey": "objects/sources/74c577b703792b3e18cddd689e640727ad50a002efe9b33e4b0b23bc4de83a8f.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_04.png": {
-      "sha256": "2d7d268135213c8b422e414a63149ba1de730db2b85abaffd8631c65f85560f1",
-      "bytes": 3122705,
-      "backupKey": "objects/sources/2d7d268135213c8b422e414a63149ba1de730db2b85abaffd8631c65f85560f1.png"
+      "sha256": "feea24205ddcd675e7610ff871dc8b0e7801c929aa02617703f336ffc54380dd",
+      "bytes": 3029620,
+      "backupKey": "objects/sources/feea24205ddcd675e7610ff871dc8b0e7801c929aa02617703f336ffc54380dd.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_04.webp": {
-      "sha256": "a4c81b06249aaa6b9000f6f95a4dcddb3e267fd11e667ada43ff874adf46a15b",
-      "bytes": 337304,
-      "backupKey": "objects/sources/a4c81b06249aaa6b9000f6f95a4dcddb3e267fd11e667ada43ff874adf46a15b.webp"
+      "sha256": "b7b77e33e7107fbf2edb44e4def84303e45dd0c7e457b57fd7d8d911840a8b90",
+      "bytes": 312950,
+      "backupKey": "objects/sources/b7b77e33e7107fbf2edb44e4def84303e45dd0c7e457b57fd7d8d911840a8b90.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_05.png": {
       "sha256": "30a245cc901ff6eba34759488c0d82f64b2899bc153f16ddb766b58ae79f4c4d",
@@ -12232,14 +12232,14 @@
       "backupKey": "objects/sources/6d00dc398dc63c593f6876957ebfd9441ab1b6b671265c7d0917b7bc2fe942d1.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_06.png": {
-      "sha256": "1c5ed0acf690775dfd0554b79b1f181b0f0bd631e7673738e7098b8b693893bc",
-      "bytes": 3404193,
-      "backupKey": "objects/sources/1c5ed0acf690775dfd0554b79b1f181b0f0bd631e7673738e7098b8b693893bc.png"
+      "sha256": "1d59dca9f3a4232802d36d74a5db958fb7f03ed68b4ea683cf145ba699523f62",
+      "bytes": 3356443,
+      "backupKey": "objects/sources/1d59dca9f3a4232802d36d74a5db958fb7f03ed68b4ea683cf145ba699523f62.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_06.webp": {
-      "sha256": "35fd4cbe4dd6a5ac6d6cde6e0519f9035a030c927a33dbcbe19bb7f0a8099b98",
-      "bytes": 358856,
-      "backupKey": "objects/sources/35fd4cbe4dd6a5ac6d6cde6e0519f9035a030c927a33dbcbe19bb7f0a8099b98.webp"
+      "sha256": "b289759dc7d78b734cff8b7eabd62fc874216fa030b1c22a9fecec6b35d572c8",
+      "bytes": 343640,
+      "backupKey": "objects/sources/b289759dc7d78b734cff8b7eabd62fc874216fa030b1c22a9fecec6b35d572c8.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_07.png": {
       "sha256": "ada4155f22c3dffb6dc1dad943c50973ca44a66b08feb54aac8a5d93eeb87a12",
@@ -12252,14 +12252,14 @@
       "backupKey": "objects/sources/1c7af8f3293e81201bcd2cc5f55b39f48288e7b0b6fed67436e39de22edac5e4.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_08.png": {
-      "sha256": "16e327c305237b319e01efca0560659a49d7d4d6655df182c634435ad771154f",
-      "bytes": 3227119,
-      "backupKey": "objects/sources/16e327c305237b319e01efca0560659a49d7d4d6655df182c634435ad771154f.png"
+      "sha256": "50e64ef2f10e8db66acaa2a028cc2d4f0db1e4db0a502c91e6d2774f7512f820",
+      "bytes": 3171716,
+      "backupKey": "objects/sources/50e64ef2f10e8db66acaa2a028cc2d4f0db1e4db0a502c91e6d2774f7512f820.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_08.webp": {
-      "sha256": "ac3347a2961cd35effb15ebb8f2c120228146361a4a1e1442551c345aaceae01",
-      "bytes": 347152,
-      "backupKey": "objects/sources/ac3347a2961cd35effb15ebb8f2c120228146361a4a1e1442551c345aaceae01.webp"
+      "sha256": "8c2e31a675fd54268287ce1e3f1ba4e61f1a01bb9173a71d69838b4b01e2316b",
+      "bytes": 335106,
+      "backupKey": "objects/sources/8c2e31a675fd54268287ce1e3f1ba4e61f1a01bb9173a71d69838b4b01e2316b.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_climax_09.png": {
       "sha256": "2baa0ce4a2b9e37cc6844564afc72a66c8995a13fb97f844d9be739209377065",
@@ -12462,14 +12462,14 @@
       "backupKey": "objects/sources/4e229557b032f058266cafc9b6914fda8cdc8bd5c134bb26a736630fa590e4d3.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_furious.png": {
-      "sha256": "5b4bb96d4590adecc717661d384a336ceb2e0a0e7e97f4388d3555f0f66ec6d6",
-      "bytes": 1008379,
-      "backupKey": "objects/sources/5b4bb96d4590adecc717661d384a336ceb2e0a0e7e97f4388d3555f0f66ec6d6.png"
+      "sha256": "6c2f7d1c1d200fd0fd80ce9ca5371863bcf31340e8d8f9cde4968eed617163fc",
+      "bytes": 1182606,
+      "backupKey": "objects/sources/6c2f7d1c1d200fd0fd80ce9ca5371863bcf31340e8d8f9cde4968eed617163fc.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_furious.webp": {
-      "sha256": "fb0fcc80f016e56e392718cdb1ec905c638e181d82db6968927ca397cd76a838",
-      "bytes": 137786,
-      "backupKey": "objects/sources/fb0fcc80f016e56e392718cdb1ec905c638e181d82db6968927ca397cd76a838.webp"
+      "sha256": "6eb128838e27e7da35bc2b0ad53f50c9afb88472c4dfff86193a8ee4e4f5a5ef",
+      "bytes": 137934,
+      "backupKey": "objects/sources/6eb128838e27e7da35bc2b0ad53f50c9afb88472c4dfff86193a8ee4e4f5a5ef.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/nurse_groggy.png": {
       "sha256": "9e190b8ed3310f73c124c511b80dcec45427aa2c750dc0c8730b89bdf1f2cb5b",
@@ -13212,14 +13212,14 @@
       "backupKey": "objects/sources/37ea10de61d145e0b96701edc9ac6c44b1413fb246bab4dd6a6c5a741cf2d8ac.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_ahegao.png": {
-      "sha256": "547dc2674b4c63f2511a3b98232eb63bdb761601b347f9d20b6df65b6e90df76",
-      "bytes": 2553509,
-      "backupKey": "objects/sources/547dc2674b4c63f2511a3b98232eb63bdb761601b347f9d20b6df65b6e90df76.png"
+      "sha256": "3e39f085b90ef089dfe895e38d8b2c6e738bbf04788fe15cdd01a5f383e02a0e",
+      "bytes": 1393894,
+      "backupKey": "objects/sources/3e39f085b90ef089dfe895e38d8b2c6e738bbf04788fe15cdd01a5f383e02a0e.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_ahegao.webp": {
-      "sha256": "4a463005005b5472b86e315be27bec1dcc20df3dd7c15d8b7b77913fc75ee6cc",
-      "bytes": 272374,
-      "backupKey": "objects/sources/4a463005005b5472b86e315be27bec1dcc20df3dd7c15d8b7b77913fc75ee6cc.webp"
+      "sha256": "a54224083da1d7e1231c8fe41ac92716b98df1176321bc20b4bb87ea504032a9",
+      "bytes": 177386,
+      "backupKey": "objects/sources/a54224083da1d7e1231c8fe41ac92716b98df1176321bc20b4bb87ea504032a9.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_angry.png": {
       "sha256": "6cb3bb5b8c3e30592a22cf4164a93206bac1cc4f667428f82a846f31bb93784a",
@@ -13302,14 +13302,14 @@
       "backupKey": "objects/sources/ed622a8bea4cec735c651ed450edfce6f96f30d27d58ed06865e0a70822be141.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_climax.png": {
-      "sha256": "0d657de97b52e88f8ab1dea34045de179dd764ff34dd623948cf79daf3918979",
-      "bytes": 2438575,
-      "backupKey": "objects/sources/0d657de97b52e88f8ab1dea34045de179dd764ff34dd623948cf79daf3918979.png"
+      "sha256": "6b07bd6e09d2c64231b3882dcfc38a9c6163c484ce91483daecb3f152a1cd80a",
+      "bytes": 2400275,
+      "backupKey": "objects/sources/6b07bd6e09d2c64231b3882dcfc38a9c6163c484ce91483daecb3f152a1cd80a.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_climax.webp": {
-      "sha256": "e996412f8bfe2c39ba4fd9844d9a3fc52795a3bc9ba482cd7ecbe2b6e786f95b",
-      "bytes": 271926,
-      "backupKey": "objects/sources/e996412f8bfe2c39ba4fd9844d9a3fc52795a3bc9ba482cd7ecbe2b6e786f95b.webp"
+      "sha256": "42b0bd72b005a3ac0c2c85495f4e3e247bc2b17743465301d0a33ca1becf6804",
+      "bytes": 284658,
+      "backupKey": "objects/sources/42b0bd72b005a3ac0c2c85495f4e3e247bc2b17743465301d0a33ca1becf6804.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_climax_02.png": {
       "sha256": "9b3124adc19af3a4b01fd05804c55e5a8d2d8a53905150f15bf5e924e277b0a0",
@@ -13812,14 +13812,14 @@
       "backupKey": "objects/sources/5725cdbc0410f8c5b316c3822cd9521b16db4c2e367ebb6b4313968192c29e3c.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_exhausted.png": {
-      "sha256": "63ac2f8e4d501a14e3323956cf37504ee9456caea575c1ba848fc65c336447c7",
-      "bytes": 1484867,
-      "backupKey": "objects/sources/63ac2f8e4d501a14e3323956cf37504ee9456caea575c1ba848fc65c336447c7.png"
+      "sha256": "fdd77b45466349f2b81d9578ef63d53d8a699483cb12c2b6d09d1d703d9e8173",
+      "bytes": 1471558,
+      "backupKey": "objects/sources/fdd77b45466349f2b81d9578ef63d53d8a699483cb12c2b6d09d1d703d9e8173.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_exhausted.webp": {
-      "sha256": "87354e4c9dc9c7fb89127f7595336965675193f2a9249f9a782d8c7d5e0e172c",
-      "bytes": 170684,
-      "backupKey": "objects/sources/87354e4c9dc9c7fb89127f7595336965675193f2a9249f9a782d8c7d5e0e172c.webp"
+      "sha256": "ab310d9f9dfc23340cefd7ce808e6f5b1c6e2fc4199056b0fcaff0f5c7b606ad",
+      "bytes": 168862,
+      "backupKey": "objects/sources/ab310d9f9dfc23340cefd7ce808e6f5b1c6e2fc4199056b0fcaff0f5c7b606ad.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_fainted.png": {
       "sha256": "64496e9c29dace309e7f48cc86acec4c2b91baa67cb870bf88f76574dd73586f",
@@ -13902,14 +13902,14 @@
       "backupKey": "objects/sources/48fb0021ddd3ca493903397bbf84c0f8183706991153e6ad5e954eec96d03219.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_furious.png": {
-      "sha256": "b4119cc2255065741d965bf42e0eb834a570a80760964081f31310b97f17354f",
-      "bytes": 882922,
-      "backupKey": "objects/sources/b4119cc2255065741d965bf42e0eb834a570a80760964081f31310b97f17354f.png"
+      "sha256": "0bd17f65ab9e89a51ed67beefc43bc151e1ea95a260c003aaa20a9eb4ebd7b16",
+      "bytes": 1260738,
+      "backupKey": "objects/sources/0bd17f65ab9e89a51ed67beefc43bc151e1ea95a260c003aaa20a9eb4ebd7b16.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_furious.webp": {
-      "sha256": "14ed660e26ca88a9cb41fe0152a3a37968e0eee1ab980fad80d42ba3c92f1769",
-      "bytes": 115716,
-      "backupKey": "objects/sources/14ed660e26ca88a9cb41fe0152a3a37968e0eee1ab980fad80d42ba3c92f1769.webp"
+      "sha256": "bc0d29f00ce610606defe1a16c57d03d642a031cebfe04c3a46b40a98e3cac54",
+      "bytes": 142334,
+      "backupKey": "objects/sources/bc0d29f00ce610606defe1a16c57d03d642a031cebfe04c3a46b40a98e3cac54.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/seyoun_groggy.png": {
       "sha256": "deaec18dc74c03b0c5385998e958826edcc00f423c9986e446d7b875b62ec0d4",
@@ -14732,14 +14732,14 @@
       "backupKey": "objects/sources/a3385f6a48abb228df12b001a551ad641f52c6e501681fd6e3854b7c0c7c4bb6.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_furious.png": {
-      "sha256": "40378a287463cb23eebcfaf3e112232acad1177174bc4b20e19e42504c2d9134",
-      "bytes": 896685,
-      "backupKey": "objects/sources/40378a287463cb23eebcfaf3e112232acad1177174bc4b20e19e42504c2d9134.png"
+      "sha256": "de32aea5024dee454dd24d2bf0dcf57ed5801dd66bad3bbaa0e76cd7e214088e",
+      "bytes": 1303672,
+      "backupKey": "objects/sources/de32aea5024dee454dd24d2bf0dcf57ed5801dd66bad3bbaa0e76cd7e214088e.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_furious.webp": {
-      "sha256": "79750e9453222d3f5813f1a53e6223d495e027a7ce1c8a2a7654054ee73454ac",
-      "bytes": 113170,
-      "backupKey": "objects/sources/79750e9453222d3f5813f1a53e6223d495e027a7ce1c8a2a7654054ee73454ac.webp"
+      "sha256": "67f83809ff16e08cfda6b4c3d359e8ff09afe6fb78d6e36a2e8e9010154616f8",
+      "bytes": 141746,
+      "backupKey": "objects/sources/67f83809ff16e08cfda6b4c3d359e8ff09afe6fb78d6e36a2e8e9010154616f8.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_groggy.png": {
       "sha256": "24255392b165c1dc58767425f411a9c5ab1f50cf2f0aa27d8dcee4f860db1c66",
@@ -15842,14 +15842,14 @@
       "backupKey": "objects/sources/04262a91e0b189732bb1351d7f0fe26cb9b653b3c196b4a948b4029e841bf55b.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_furious.png": {
-      "sha256": "807a8f6530d81b659528ec06ebffade78c9ba13408e5d6afde72876a04a02695",
-      "bytes": 983930,
-      "backupKey": "objects/sources/807a8f6530d81b659528ec06ebffade78c9ba13408e5d6afde72876a04a02695.png"
+      "sha256": "c8b1da2b37ef2110d3eac7e734d3ba819fe7b4a393c1d6fe1b0a117a41850a0f",
+      "bytes": 1355427,
+      "backupKey": "objects/sources/c8b1da2b37ef2110d3eac7e734d3ba819fe7b4a393c1d6fe1b0a117a41850a0f.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_furious.webp": {
-      "sha256": "3efdc8d07d507d41ed483b3441854a8ae7583cbfec61cf61870fd0ff6443ba11",
-      "bytes": 140554,
-      "backupKey": "objects/sources/3efdc8d07d507d41ed483b3441854a8ae7583cbfec61cf61870fd0ff6443ba11.webp"
+      "sha256": "a15f0d83c22b941578e7b2dcdd12495c61d70e0181c2ac6ebfaef625565621cc",
+      "bytes": 169158,
+      "backupKey": "objects/sources/a15f0d83c22b941578e7b2dcdd12495c61d70e0181c2ac6ebfaef625565621cc.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_groggy.png": {
       "sha256": "826b59d06392f0ff02642ac0462b6264c51be16cc115e5d9298b4c3de3b224f3",
