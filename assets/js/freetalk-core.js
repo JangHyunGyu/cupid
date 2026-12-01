@@ -1177,6 +1177,66 @@
             : '\n\n[Repeated wording]\nRecent long replies repeated almost the same body. Respond to the current input and situation without replaying a whole answer needlessly. Intentional verbal habits, gestures, and maintaining the same boundary remain valid; do not force a different decision or action to avoid repetition.';
     }
 
+    // 습관처럼 굳기 쉬운 표정. 성행위·통증·기절처럼 장면이 이어지는 동안 유지되는 것이 자연스러운 표정은 제외
+    const HABITUAL_FACE_LABELS = Object.freeze({
+        smirk: { ko: '비웃거나 우쭐한 웃음', ja: '嘲るような得意げな笑み', en: 'smug or mocking smirk' },
+        seductive: { ko: '유혹하는 눈빛', ja: '誘うような眼差し', en: 'seductive gaze' },
+        smile: { ko: '웃는 얼굴', ja: '笑顔', en: 'smile' },
+        soft_smile: { ko: '잔잔한 미소', ja: '穏やかな微笑み', en: 'soft smile' },
+        laugh: { ko: '소리 내어 웃는 얼굴', ja: '声を立てて笑う顔', en: 'laughing face' },
+        cold: { ko: '차가운 무표정', ja: '冷たい無表情', en: 'cold flat stare' },
+        dry_smile: { ko: '씁쓸한 웃음', ja: '苦笑い', en: 'wry smile' },
+        scheming: { ko: '꾸미는 듯한 웃음', ja: '企むような笑み', en: 'scheming grin' },
+        aegyo: { ko: '애교 섞인 표정', ja: '甘えた表情', en: 'coy aegyo look' },
+        pout: { ko: '입술을 삐죽 내민 얼굴', ja: '口を尖らせた顔', en: 'pout' },
+        proud: { ko: '뿌듯한 얼굴', ja: '得意げな顔', en: 'proud look' },
+        firm: { ko: '단호하게 굳힌 얼굴', ja: 'きっぱりと引き締めた顔', en: 'stern firm look' }
+    });
+
+    // 같은 화자의 최근 3답변 연속 동일 습관성 표정 확인 -> 동적 꼬리용 반복 방지 안내문 반환(해당 없으면 빈 문자열)
+    function buildHabitualFaceRepeatHint(messages = [], lang = 'ko') {
+        const bySpeaker = new Map();
+        const record = (speakerId, speakerName, rawExpression) => {
+            const speaker = String(speakerId || speakerName || '__solo__').trim();
+            const code = String(rawExpression || '').trim().toLowerCase().replace(/^(?:date|home|casual|school|swimsuit)_/, '');
+            if (!speaker || !code) return;
+            const entry = bySpeaker.get(speaker) || { name: '', codes: [] };
+            entry.codes.push(code);
+            if (speakerName) entry.name = String(speakerName).trim();
+            bySpeaker.set(speaker, entry);
+        };
+        for (const message of (Array.isArray(messages) ? messages : [])) {
+            if (!message || message.role !== 'assistant' || message._timeSeparator || message.internalSync || message.isSceneNarration) continue;
+            if (Array.isArray(message.speakerStates) && message.speakerStates.length) {
+                for (const state of message.speakerStates) {
+                    if (!state) continue;
+                    record(state.speakerId || state.id || state.speakerName, state.speakerName || state.name || '', state.expression);
+                }
+                continue;
+            }
+            record(message.speakerId || message.charKey || '__solo__', message.speakerName || '', message.expression);
+        }
+        const repeated = [];
+        for (const entry of bySpeaker.values()) {
+            const last = entry.codes.slice(-3);
+            if (last.length === 3 && HABITUAL_FACE_LABELS[last[0]] && last.every(code => code === last[0])) {
+                repeated.push({ name: entry.name, code: last[0] });
+            }
+        }
+        if (!repeated.length) return '';
+        const normalized = String(lang || 'ko').toLowerCase().split('-')[0];
+        const key = normalized === 'ko' || normalized === 'ja' ? normalized : 'en';
+        const lines = repeated.slice(0, 4).map(({ name, code }) => {
+            const label = HABITUAL_FACE_LABELS[code][key];
+            if (key === 'ko') return `${name ? `${name}의` : '이 인물의'} 최근 답변 세 번이 모두 같은 얼굴(${label})로 끝났다.`;
+            if (key === 'ja') return `${name ? `${name}の` : 'この人物の'}直近3回の応答がすべて同じ表情（${label}）で終わっている。`;
+            return `${name ? `${name}'s` : "This character's"} last three replies all ended on the same face (${label}).`;
+        });
+        if (key === 'ko') return `\n\n[최근 표정 반복]\n${lines.join(' ')} 이번 답변에서는 그 얼굴을 버릇처럼 다시 붙이지 말고, 지금 장면의 감정과 상대의 반응에 맞는 얼굴을 보여 준다. 감정이 정말 그대로라면 같은 웃음·눈빛 묘사를 되풀이하지 말고 말투·행동·침묵으로 드러낸다.`;
+        if (key === 'ja') return `\n\n[最近の表情の反復]\n${lines.join(' ')} 今回はその顔を癖のように付け直さず、今の場面の感情と相手の反応に合った表情を見せる。感情が本当に同じなら、同じ笑み・眼差しの描写を繰り返さず、口調・行動・沈黙で表す。`;
+        return `\n\n[Recent Face Repetition]\n${lines.join(' ')} Do not reattach that face out of habit in this reply; show the face that fits the current emotion and the other person's reaction. If the feeling truly has not changed, carry it through voice, action, or silence instead of repeating the same smile or gaze description.`;
+    }
+
     function buildRecentExpressionRepetitionGuard(messages = [], lang = 'ko') { var __oc7;
         const latestUser = String((((__oc7 = [...(Array.isArray(messages) ? messages : [])].reverse().find(message => {
         return (((message === null || message === void 0 ? void 0 : message.role)) === 'user');
@@ -1204,6 +1264,7 @@
             boundaryRule,
             buildResponsePaceBlock(messages, lang),
             repetitionGuard || buildRecentExpressionRepetitionGuard(messages, lang),
+            buildHabitualFaceRepeatHint(messages, lang),
             lowInformationRule,
             buildCharacterAgencyTurnRule(lang),
             sceneCanonRule
@@ -2590,6 +2651,7 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
         encodeCacheKeyPart,
         keepRuntimeBoundary,
         buildRecentExpressionRepetitionGuard,
+        buildHabitualFaceRepeatHint,
         buildResponsePaceBlock,
         buildPostHistoryGuidance,
         normalizePromptMemoryText,

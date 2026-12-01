@@ -51,7 +51,7 @@ const AI_API_ENDPOINT = "/api/ai";
  * - 버전을 바꾸면 브라우저가 캐시를 무시하고 새 파일을 다운로드합니다
  * - 이미지나 오디오를 수정했는데 반영이 안 될 때 이 숫자를 올리세요
  */
-const ASSET_VERSION = "2.9.401";
+const ASSET_VERSION = "2.9.402";
 
 const CUPID_PROMPT_EPOCH_VERSION = 1;
 
@@ -1199,7 +1199,8 @@ function makeCupidChatLogEntry({
     if (outputLanguage) entry.outputLanguage = String(outputLanguage).substring(0, 35);
     if (logSource) entry.logSource = String(logSource).substring(0, 32);
     if (role === 'assistant') {
-        const code = String(expression || '').trim().toLowerCase();
+        const rawCode = String(expression || '').trim().toLowerCase();
+        const code = rawCode === 'shy2' ? 'very_shy' : (rawCode === 'neutral' ? 'normal' : rawCode);
         entry.expression = /^[a-z][a-z0-9_-]{0,63}$/.test(code) ? code : '';
         if (/^assets\/images\/characters\/[a-z0-9_-]+\.(?:webp|png)$/.test(avatarAsset)
             && isCupidAvatarAssetOwnedBy(avatarAsset, speakerId || charId)) entry.avatarAsset = avatarAsset;

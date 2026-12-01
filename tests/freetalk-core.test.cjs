@@ -2132,6 +2132,32 @@ test('Cupid chat entries and every free-talk path preserve actual AI routing met
         expression: 'Flushed'
     });
     assert.equal(faced.expression, 'flushed');
+    const shy2Entry = sandbox.__makeCupidChatLogEntry({
+        userId: 'cupid-test-user',
+        charId: 'Yuna',
+        sessionId: 'session-test',
+        role: 'assistant',
+        content: 'response',
+        context: '1:1',
+        playerName: 'player',
+        language: 'fr',
+        appId: 'cupid-fr',
+        expression: 'shy2'
+    });
+    assert.equal(shy2Entry.expression, 'very_shy');
+    const neutralEntry = sandbox.__makeCupidChatLogEntry({
+        userId: 'cupid-test-user',
+        charId: 'Yuna',
+        sessionId: 'session-test',
+        role: 'assistant',
+        content: 'response',
+        context: '1:1',
+        playerName: 'player',
+        language: 'zh',
+        appId: 'cupid-zh',
+        expression: 'neutral'
+    });
+    assert.equal(neutralEntry.expression, 'normal');
     const userFaced = sandbox.__makeCupidChatLogEntry({
         userId: 'cupid-test-user',
         charId: 'Yuna',
@@ -2705,4 +2731,71 @@ test('non-cutout bikini gallery CG is excluded from expression sprites and every
     assert.equal(gft._sanitizeVisibleArtifacts(leaked), '*이안이 원고를 훑어 내려가는 속도와 리듬을 가만히 지켜본다.*');
     assert.equal(ft._sanitizeVisibleArtifacts('안녕<pad><eos><|eot_id|>!'), '안녕!');
     assert.equal(gft._sanitizeVisibleArtifacts('안녕<pad><eos><|eot_id|>!'), '안녕!');
+});
+
+test('habitual face repeat hint fires for 3 consecutive habitual faces (solo and group speakerStates) and stays strictly after ===CACHE_BOUNDARY===', () => {
+    const soloHistory = [
+        { role: 'user', content: 'hi' },
+        { role: 'assistant', speakerId: 'Seoyeon', speakerName: '서연', content: '1', expression: 'firm' },
+        { role: 'user', content: 'next' },
+        { role: 'assistant', speakerId: 'Seoyeon', speakerName: '서연', content: '2', expression: 'school_firm' },
+        { role: 'user', content: 'again' },
+        { role: 'assistant', speakerId: 'Seoyeon', speakerName: '서연', content: '3', expression: 'firm' },
+        { role: 'user', content: 'now?' }
+    ];
+    for (const [lang, expected] of [
+        ['ko', /\[최근 표정 반복\]\n서연의 최근 답변 세 번이 모두 같은 얼굴\(단호하게 굳힌 얼굴\)로 끝났다/],
+        ['ja', /\[最近の表情の反復\]\n서연の直近3回の応答がすべて同じ表情（きっぱりと引き締めた顔）で終わっている/],
+        ['en', /\[Recent Face Repetition\]\n서연's last three replies all ended on the same face \(stern firm look\)/],
+        ['fr', /\[Recent Face Repetition\]/],
+        ['de', /\[Recent Face Repetition\]/],
+        ['zh', /\[Recent Face Repetition\]/]
+    ]) {
+        const hint = core.buildHabitualFaceRepeatHint(soloHistory, lang);
+        assert.match(hint, expected);
+        const prompt = 'CANON_PREFIX\n===CACHE_BOUNDARY===\nDynamic';
+        const guidance = core.buildPostHistoryGuidance(soloHistory, lang);
+        const combined = core.appendDynamicContext(prompt, guidance);
+        assert.equal(core.getStablePromptFingerprint(combined), core.getStablePromptFingerprint(prompt));
+        assert.ok(combined.split('===CACHE_BOUNDARY===')[1].includes(hint.trim()));
+    }
+
+    const groupHistory = [
+        {
+            role: 'assistant',
+            content: 'Seoyeon: a\n\nYuna: b',
+            speakerStates: [
+                { speakerId: 'Seoyeon', speakerName: 'Seoyeon', expression: 'dry_smile' },
+                { speakerId: 'Yuna', speakerName: 'Yuna', expression: 'worried' }
+            ]
+        },
+        {
+            role: 'assistant',
+            content: 'Seoyeon: c\n\nYuna: d',
+            speakerStates: [
+                { speakerId: 'Seoyeon', speakerName: 'Seoyeon', expression: 'dry_smile' },
+                { speakerId: 'Yuna', speakerName: 'Yuna', expression: 'worried' }
+            ]
+        },
+        {
+            role: 'assistant',
+            content: 'Seoyeon: e\n\nYuna: f',
+            speakerStates: [
+                { speakerId: 'Seoyeon', speakerName: 'Seoyeon', expression: 'dry_smile' },
+                { speakerId: 'Yuna', speakerName: 'Yuna', expression: 'worried' }
+            ]
+        }
+    ];
+    const groupHint = core.buildHabitualFaceRepeatHint(groupHistory, 'en');
+    assert.match(groupHint, /Seoyeon's last three replies all ended on the same face \(wry smile\)/);
+    assert.doesNotMatch(groupHint, /Yuna/);
+
+    for (const nonHabitual of ['flushed', 'climax', 'worried', 'sad', 'normal']) {
+        assert.equal(core.buildHabitualFaceRepeatHint([
+            { role: 'assistant', content: '1', expression: nonHabitual },
+            { role: 'assistant', content: '2', expression: nonHabitual },
+            { role: 'assistant', content: '3', expression: nonHabitual }
+        ], 'en'), '');
+    }
+    assert.equal(core.buildHabitualFaceRepeatHint(soloHistory.slice(0, 4), 'ko'), '');
 });
