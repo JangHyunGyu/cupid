@@ -2799,3 +2799,37 @@ test('habitual face repeat hint fires for 3 consecutive habitual faces (solo and
     }
     assert.equal(core.buildHabitualFaceRepeatHint(soloHistory.slice(0, 4), 'ko'), '');
 });
+
+test('gallery freetalk enables scene transitions while keeping affinity, hypnosis, absent-NPC 1:1, and main story agency strict', () => {
+    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+        const galleryRule = core.buildGallerySceneTransitionTurnRule(lang);
+        assert.ok(galleryRule.length > 60, `${lang}: expected non-empty gallery scene transition rule`);
+        assert.ok(galleryRule.includes('1:1'), `${lang}: expected strict 1:1 absent-NPC guard`);
+    }
+    assert.match(core.buildGallerySceneTransitionTurnRule('ko'), /장면 전환·시간 경과·데이트 장소 이동/);
+    assert.match(core.buildGallerySceneTransitionTurnRule('ko'), /호감도\(affinity\)|호감도는 0/);
+    assert.match(core.buildGallerySceneTransitionTurnRule('en'), /Honor user-directed scene transitions, time skips, date-spot moves/);
+
+    const userHistory = [{ role: 'user', content: '*다음날 저녁, 카페로 이동한다*' }];
+    const galleryBlockKo = core.buildLatestUserCanonBlock(userHistory, 'ko', '', { galleryFreeScene: true });
+    assert.match(galleryBlockKo, /갤러리 프리토크/);
+    assert.match(galleryBlockKo, /장면 전환·시간 점프·데이트 장소 이동/);
+    assert.match(galleryBlockKo, /호감도는 0입니다/);
+    assert.match(galleryBlockKo, /서혜란\/담임/);
+
+    const storyBlockKo = core.buildLatestUserCanonBlock(userHistory, 'ko', '');
+    assert.match(storyBlockKo, /완료형도 상대의 선택을 정하지 않으며/);
+    assert.doesNotMatch(storyBlockKo, /갤러리 프리토크/);
+
+    const galleryPost = core.buildPostHistoryGuidance(userHistory, 'ko', { galleryFreeScene: true });
+    assert.ok(galleryPost.includes(core.buildGallerySceneTransitionTurnRule('ko')));
+    assert.ok(!galleryPost.includes(core.buildCharacterAgencyTurnRule('ko')));
+
+    const storyPost = core.buildPostHistoryGuidance(userHistory, 'ko');
+    assert.ok(storyPost.includes(core.buildCharacterAgencyTurnRule('ko')));
+
+    const gallerySource = read('assets/js/gallery-freetalk.js');
+    assert.match(gallerySource, /buildGalleryLatestUserCanonBlock\([^)]*\{\s*galleryFreeScene:\s*true\s*\}/);
+    assert.match(gallerySource, /buildPostHistoryGuidance\([\s\S]*?galleryFreeScene:\s*true/);
+    assert.doesNotMatch(read('assets/js/modules/FreeTalkSystem.js'), /galleryFreeScene:\s*true/);
+});

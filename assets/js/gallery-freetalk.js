@@ -1133,7 +1133,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             let _optimized = (typeof window.optimizeImageHistory === 'function')
                 ? window.optimizeImageHistory(_historyForRequest, 5)
                 : _historyForRequest;
-            const _latestUserCanonBlock = buildGalleryLatestUserCanonBlock(_optimized, this.lang || 'en', finalContent);
+            const _latestUserCanonBlock = buildGalleryLatestUserCanonBlock(_optimized, this.lang || 'en', finalContent, { galleryFreeScene: true });
             const _inWorldUserRoleBlock = this._buildInWorldUserRoleBlock(_optimized);
             const _recentRepetitionGuard = buildGalleryRecentExpressionRepetitionGuard(_optimized, this.lang || 'en');
             const _currentAffinity = (((__oc30 = this.progress) === null || __oc30 === void 0 ? void 0 : __oc30.getCurrentAffinity))
@@ -1175,7 +1175,8 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             const _postHistoryGuidance = GalleryFreeTalkCore.buildPostHistoryGuidance(_optimized, this.lang || 'en', {
                 repetitionGuard: _recentRepetitionGuard,
                 lowInformationRule: _lowInformationContinuationRule,
-                boundaryRule: _latestTurnIntimacyBoundaryRule
+                boundaryRule: _latestTurnIntimacyBoundaryRule,
+                galleryFreeScene: true
             });
             const _durableFactInstruction = (((__oc37 = GalleryFreeTalkCore.buildDurableFactInstruction) === null || __oc37 === void 0 ? void 0 : __oc37.call(GalleryFreeTalkCore, this.lang || 'en'))) || '';
             const _durableFactBlock = (((__oc38 = GalleryFreeTalkCore.buildDurableFactBlock) === null || __oc38 === void 0 ? void 0 : __oc38.call(GalleryFreeTalkCore, _durableFacts, this.lang || 'en'))) || '';

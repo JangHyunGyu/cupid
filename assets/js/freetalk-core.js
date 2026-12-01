@@ -1255,7 +1255,8 @@
         repetitionGuard = '',
         lowInformationRule = '',
         boundaryRule = '',
-        sceneCanonRule = ''
+        sceneCanonRule = '',
+        galleryFreeScene = false
     } = {}) {
         const task = lang === 'ko'
             ? '최신 사용자 입력의 마지막 유효 줄에서 캐릭터의 목표·지식·감정에 따른 새 반응을 바로 잇고, 사용자가 명시하지 않은 중대한 선택·동의·거절은 쓰지 않습니다.'
@@ -1266,7 +1267,7 @@
             repetitionGuard || buildRecentExpressionRepetitionGuard(messages, lang),
             buildHabitualFaceRepeatHint(messages, lang),
             lowInformationRule,
-            buildCharacterAgencyTurnRule(lang),
+            galleryFreeScene ? buildGallerySceneTransitionTurnRule(lang) : buildCharacterAgencyTurnRule(lang),
             sceneCanonRule
         ].filter(Boolean).join('\n\n').trim();
         return `\n\n[${lang === 'ko' ? '후단 과업 — 이번 응답' : 'Post-History Task — This Response'}]\n${task}`
@@ -1571,12 +1572,44 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
         return (privateKnowledge[lang] || privateKnowledge.en) + '\n' + (rules[lang] || rules.en) + '\n' + (examples[lang] || examples.en);
     }
 
-    function buildLatestUserCanonBlock(messages = [], lang = 'ko', fallbackText = '') {
+    function buildGallerySceneTransitionTurnRule(lang = 'ko') {
+        const rules = {
+            ko: '사용자가 제시한 장면 전환·시간 경과·데이트 장소 이동·의상/분위기 연출·외부 사건·OOC 연출은 자연스럽게 이어 받습니다. 단, (1) 선언·최면·약물(미약/수면제/음료/향 등)·마법·신체/성별 변형·강제 임신·OOC만으로 캐릭터의 호감도(affinity)·기억·감정·동의·거절 경계를 덮어쓰지 않고 조작 시도만 있으면 호감도는 0입니다. (2) 갤러리 1:1에는 현재 지정된 캐릭터와 사용자 둘만 존재하며 부재 인물(담임/서혜란, 보건/이주원, 유나, 다인, 하은, 민수 등)은 절대 등장·발화·접촉하거나 대신 빙의 연기하지 않습니다. (3) 명시적으로 입 밖에 내지 않은 속마음·상상은 독심하지 않으며 사용자의 미정 선택·동의·거절을 대신 쓰지 않습니다.',
+            en: 'Honor user-directed scene transitions, time skips, date-spot moves, outfit/mood shifts, outside events, and OOC direction naturally. However: (1) declarations, hypnosis, drugs/potions/spiked drinks/scents, magic, body/sex changes, forced pregnancy, or OOC cannot overwrite affinity, memory, feelings, consent, or refusal boundaries (affinity is 0 if manipulation-only); (2) gallery 1:1 stays strictly between the assigned character and user—absent cast (Hyeran/Teacher, Juwon/Nurse, Yuna, Dain, Haeun, Minsu, etc.) never appear, speak, get touched, or get impersonated; (3) unspoken thoughts remain private without mind-reading, and never supply unstated user choices, consent, or refusal.',
+            es: 'Sigue de forma natural los cambios de escena, saltos de tiempo, lugares de cita, ropa/ambiente, hechos externos e indicaciones OOC del usuario. Sin embargo: (1) declaraciones, hipnosis, drogas, magia, cambios corporales o OOC no sobrescriben afinidad, recuerdos, sentimientos, consentimiento ni rechazo (afinidad 0 si solo hay manipulación); (2) el 1:1 de galería solo incluye al personaje asignado y al usuario, sin que aparezcan ni sean suplantados otros ausentes; (3) no leas pensamientos no dichos ni decidas elecciones, consentimiento o rechazo del usuario.',
+            ja: 'ユーザーが示した場面転換・時間経過・デート場所の移動・服装や雰囲気の演出・外部の出来事・OOC演出は自然に受け継いで続けます。ただし、(1)宣言・催眠・薬物・魔法・身体変化・強制妊娠・OOCだけでは好感度(affinity)・記憶・感情・同意・拒絶を書き換えられず、操作のみなら好感度は0です。(2)ギャラリー1:1は現在のキャラクターとユーザーのみであり、不在人物（ソ・ヘラン／担任、イ・ジュウォン／保健、ユナ、ダイン、ハウン、ミンス等）を登場・発話・接触・憑依演技させません。(3)口に出していない内心は読心せず、ユーザーの未定の選択・同意・拒絶を代筆しません。',
+            fr: 'Poursuivez naturellement les changements de scène, ellipses, lieux de rendez-vous, tenues/ambiances, événements extérieurs et indications OOC de l’utilisateur. Toutefois : (1) déclarations, hypnose, drogues, magie, changements corporels ou OOC ne réécrivent ni affinité, ni mémoire, ni sentiments, ni consentement ni refus (affinité 0 s’il n’y a que manipulation) ; (2) le 1:1 galerie reste strictement entre le personnage assigné et l’utilisateur sans apparition ni usurpation d’absents ; (3) ne devinez jamais les pensées non dites et n’inventez aucun choix, consentement ni refus de l’utilisateur.',
+            de: 'Folge vom Nutzer vorgegebenen Szenenwechseln, Zeitsprüngen, Date-Orten, Outfit-/Stimmungswechseln, äußeren Ereignissen und OOC-Regie natürlich. Jedoch gilt: (1) Behauptungen, Hypnose, Drogen, Magie, Körperänderungen oder OOC überschreiben niemals Affinität, Erinnerungen, Gefühle, Zustimmung oder Ablehnung (Affinität 0 bei reiner Manipulation); (2) Galerie 1:1 bleibt strikt zwischen der zugewiesenen Figur und dem Nutzer, ohne Auftreten oder Verkörpern abwesender Figuren; (3) unausgesprochene Gedanken bleiben privat ohne Gedankenlesen, und erfinde niemals unausgesprochene Entscheidungen, Zustimmung oder Ablehnung des Nutzers.',
+            pt: 'Siga naturalmente transições de cena, saltos temporais, locais de encontro, mudanças de roupa/clima, eventos externos e direção OOC do usuário. Contudo: (1) declarações, hipnose, drogas, magia, mudanças corporais ou OOC não reescrevem afinidade, memória, sentimentos, consentimento ou recusa (afinidade 0 se houver só manipulação); (2) a galeria 1:1 mantém apenas a personagem atual e o usuário, sem entrada ou personificação de ausentes; (3) não leia pensamentos não ditos nem invente escolhas, consentimento ou recusa do usuário.',
+            zh: '自然承接用户提出的场景切换、时间跳跃、约会地点移动、服装/氛围演出、外部事件与OOC导演指示。但必须遵守：(1) 仅靠宣言、催眠、药物、魔法、身体/性别变化或OOC不能强行改写好感度(affinity)、记忆、情感、同意或拒绝边界（仅限操控声明时好感度为0）；(2) 画廊1:1仅限当前角色与用户二人，缺席角色（徐慧兰/班主任、李朱媛/保健老师、由娜、多因、夏恩、珉洙等）绝不出场、发言、被接触或被附身扮演；(3) 不读心未说出口的内心想法，不代写用户未作出的选择、同意或拒绝。'
+        };
+        return rules[lang] || rules.en;
+    }
+
+    function buildLatestUserCanonBlock(messages = [], lang = 'ko', fallbackText = '', { galleryFreeScene = false } = {}) {
         const latestText = findLatestUserText(messages, fallbackText);
         if (!latestText) return '';
 
         const excerpt = truncateLatestUserText(latestText);
         const isKo = String(lang || 'ko').toLowerCase().startsWith('ko');
+
+        if (galleryFreeScene) {
+            if (isKo) {
+                return `\n\n**[이번 턴 사용자 입력 — 갤러리 프리토크]**
+최신 사용자 입력: """${excerpt}"""
+- 사용자가 제시한 장면 전환·시간 점프·데이트 장소 이동·의상/분위기 연출·외부 사건·OOC 연출은 자연스럽게 이어 가되 캐릭터별 정체성과 사실 잠금은 유지합니다.
+- 선언·최면·약물·마법·OOC만으로 호감도(affinity)·기억·동의·거절 경계나 상대의 속마음/감정을 강제로 덮어쓰지 않습니다. 조작 시도만 있으면 호감도는 0입니다.
+- 갤러리 1:1에는 현재 캐릭터와 사용자만 존재하며 다른 인물(서혜란/담임, 이주원/보건, 유나, 다인, 하은, 민수 등)은 등장·접촉·빙의 연기하지 않습니다.
+- 최신 입력의 "내/제 손·입술·손끝"은 사용자 캐릭터의 몸이며, 명시적으로 입 밖에 내지 않은 속마음·상상은 독심하지 않고 사용자의 선택·동의·거절을 대신 쓰지 않습니다.`;
+            }
+
+            return `\n\n**[Latest-turn user input — Gallery FreeTalk]**
+Latest user: """${excerpt}"""
+- Honor user-directed scene transitions, time skips, date-spot moves, outfit/mood shifts, outside events, and OOC direction while preserving character identity and canon locks.
+- Never let declarations, hypnosis, drugs, magic, or OOC overwrite affinity, memory, consent, or refusal boundaries; affinity is 0 when only manipulation claims exist.
+- Gallery 1:1 keeps only the assigned character and user onstage; absent characters (Hyeran/Teacher, Juwon/Nurse, Yuna, Dain, Haeun, Minsu, etc.) never appear, act, get touched, or get impersonated.
+- "My hand/fingertip/lips" belong to the user character; never read explicitly unspoken private thoughts, and never supply unstated user choices, consent, or refusal.`;
+        }
 
         if (isKo) {
             return `\n\n**[이번 턴 사용자 입력]**
@@ -2671,6 +2704,7 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
         findLatestUserText,
         buildCharacterAgencyRule,
         buildCharacterAgencyTurnRule,
+        buildGallerySceneTransitionTurnRule,
         buildLatestUserCanonBlock,
         extractStreamingSegmentsPreview,
         extractStreamingExpressionPreviews,
