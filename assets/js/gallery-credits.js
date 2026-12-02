@@ -546,7 +546,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   if(isGuest){
    const accountCard=node('div','harem-credit-account');
    accountCard.append(node('p','harem-credit-login-copy',t('loginBenefit')));
-   const login=node('a','harem-credit-action',t('login'));login.href='https://account.archerlab.dev/';login.target='_blank';login.rel='noopener noreferrer';accountCard.append(login);
+   const login=node('a','harem-credit-action',t('login'));login.href=(root.archerlabAccount&&typeof root.archerlabAccount.loginUrl==='function')?root.archerlabAccount.loginUrl(root.location?root.location.href:''):'https://account.archerlab.dev/';login.target='_blank';login.rel='noopener noreferrer';accountCard.append(login);
    dialog.append(accountCard);
   }
   const roomUrl=lang()==='ko'?'https://harem.archerlab.dev/?character=mixed_5':`https://harem.archerlab.dev/index-${lang()}.html?character=mixed_5`;
