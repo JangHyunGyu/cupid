@@ -1020,6 +1020,146 @@ GalleryData.characters = {
                 ]
             }
         }
+    ,
+        'zh-tw': {
+            "seyoun": {
+                id: 'seyoun',
+                "name": "書妍",
+                "title": "不留任何空白的學生會長",
+                "shortDescription": "仔細核對日程和鑰匙使用登記的學生會長。",
+                "description": "把活動流程和使用記錄都記得一絲不苟的學生會長。就連拜託別人幫忙，也會先把理由和時間講清楚。她正在學著和別人分擔原本獨自扛下的事，把正式借出的天台鑰匙和兩人接下來的約定一併記了下來。",
+                "age": "18歲",
+                "birthday": "3月14日",
+                "height": "165 cm",
+                "weight": "52 kg",
+                "bust": "36-23-35 70E",
+                "hobby": "音樂、讀書",
+                "personality": "負責、謹慎",
+                "expressions": [
+                    "normal",
+                    "shy",
+                    "very_shy",
+                    "angry",
+                    "sad",
+                    "laugh",
+                    "cry",
+                    "pout",
+                    "worried",
+                    "back",
+                    "flushed",
+                    "climax",
+                    "bikini"
+                ]
+            },
+            "yuna": {
+                id: 'yuna',
+                "name": "由娜",
+                "title": "用便條挑選話語的讀書人",
+                "shortDescription": "會先把想說的話寫在書籤和便條上，再開口的讀書人。",
+                "description": "珍惜圖書館別館那個安靜座位的讀書人。她從不催著要答案，會用淡紫色墨水把難以說出口的句子寫下來。當她把獨自寫了很久的小說交給對方時，會留出時間讓對方慢慢讀、慢慢回應。",
+                "age": "18歲",
+                "birthday": "7月22日",
+                "height": "162 cm",
+                "weight": "49 kg",
+                "bust": "34-21-34 65E",
+                "hobby": "音樂、寫小說",
+                "personality": "善於觀察、謹慎",
+                "expressions": [
+                    "normal",
+                    "smile",
+                    "shy",
+                    "angry",
+                    "sad",
+                    "bored",
+                    "flushed",
+                    "worried",
+                    "laugh",
+                    "pout",
+                    "climax",
+                    "bikini"
+                ]
+            },
+            "dain": {
+                id: 'dain',
+                "name": "多因",
+                "title": "尋找球場之外前路的排球隊員",
+                "shortDescription": "遇到挑戰立刻接招，卻遲遲不肯承認膝蓋受傷的排球隊員。",
+                "description": "猜拳和打排球一樣全力以赴的排球隊員。她曾想用一句“我沒事”把疼痛糊弄過去，最後還是告訴了教練和父母，並預約了康復治療。如今她想為自己試一試另一條路：不只是上場比賽，也可以做體育解說。",
+                "age": "18歲",
+                "birthday": "12月25日",
+                "height": "158 cm",
+                "weight": "54 kg",
+                "bust": "37-22-35 65H",
+                "hobby": "排球、體育轉播",
+                "personality": "直率、好勝",
+                "expressions": [
+                    "normal",
+                    "shy",
+                    "angry",
+                    "sad",
+                    "pain",
+                    "laugh",
+                    "pout",
+                    "active",
+                    "sweat",
+                    "flushed",
+                    "climax",
+                    "bikini"
+                ]
+            },
+            "teacher": {
+                id: 'teacher',
+                "name": "班主任",
+                "title": "重寫自己手稿的班主任",
+                "shortDescription": "希望學生拿出自己讀到的東西，而不是給她“標準答案”的語文老師。",
+                "description": "把授課、諮詢和自己的寫作劃分得清清楚楚的語文老師。她把擱置了七年的手稿交給文藝部的公開合評，並根據匿名意見重寫了最後一章。師生關係會在畢業典禮上以一句鄭重的告別畫上句號。",
+                "age": "28歲",
+                "birthday": "5月5日",
+                "height": "170 cm",
+                "weight": "58 kg",
+                "bust": "38-24-38 70G",
+                "hobby": "讀書、看電影",
+                "personality": "有原則、愛反思",
+                "expressions": [
+                    "normal",
+                    "smile",
+                    "shy",
+                    "angry",
+                    "sad",
+                    "flushed",
+                    "worried",
+                    "climax",
+                    "bikini"
+                ]
+            },
+            "nurse": {
+                id: 'nurse',
+                "name": "保健老師",
+                "title": "為學生牽線求助的保健老師",
+                "shortDescription": "先確認症狀和記錄，再把學生引向合適的大人的保健老師。",
+                "description": "會先確認學生的狀態和就診時間，然後才開玩笑的保健老師。她會具體地告訴學生，該怎樣向保健室、心理諮詢室、監護人和老師求助。諮詢結束後，她會正式結案，讓每一位畢業生走向各自的人生。",
+                "age": "26歲",
+                "birthday": "9月12日",
+                "height": "168 cm",
+                "weight": "60 kg",
+                "bust": "38-24-38 70H",
+                "hobby": "園藝、冥想",
+                "personality": "務實、沉穩",
+                "expressions": [
+                    "normal",
+                    "shy",
+                    "angry",
+                    "flushed",
+                    "worried",
+                    "tired",
+                    "dry_smile",
+                    "smile",
+                    "sad",
+                    "climax",
+                    "bikini"
+                ]
+            }
+        }
     };
 GalleryData.expressions = {
         // 한국어 표정 이름
@@ -1218,6 +1358,30 @@ GalleryData.expressions = {
             "climax": "高潮",
             "bikini": "???",
             "awkward": "尴尬"
+        }
+    ,
+        'zh-tw': {
+            "normal": "普通",
+            "shy": "害羞",
+            "very_shy": "更害羞",
+            "angry": "生氣",
+            "sad": "難過",
+            "pain": "疼痛",
+            "laugh": "大笑",
+            "cry": "哭泣",
+            "pout": "鬧彆扭",
+            "worried": "擔心",
+            "tired": "疲憊",
+            "dry_smile": "苦笑",
+            "back": "背影",
+            "smile": "微笑",
+            "bored": "無聊",
+            "active": "活潑",
+            "sweat": "出汗",
+            "flushed": "臉紅",
+            "climax": "高潮",
+            "bikini": "???",
+            "awkward": "尷尬"
         }
     };
 GalleryData.cg = {
@@ -2103,6 +2267,42 @@ GalleryData.cg = {
             {"id":"ending_perfect_teacher","name":"樱花树下的花束","character":"班主任","description":"毕业四年后，两个成年人重逢，已出版作品的作家在能看到樱花的咖啡馆露台上，递上祝贺的花束","file":"assets/images/background/ending_perfect_teacher.png","thumbnail":"assets/images/background/ending_perfect_teacher.png","unlockHint":"达成班主任的完美结局"},
             {"id":"ending_perfect_nurse","name":"一起度过的早晨","character":"保健老师","description":"毕业五年后重逢、又相处了几个月的两个成年人共度的早晨","file":"assets/images/background/ending_perfect_nurse.png","thumbnail":"assets/images/background/ending_perfect_nurse.png","unlockHint":"达成保健老师的完美结局"}
         ]
+    ,
+        'zh-tw': [
+            {"id":"event_haeun_trust","name":"我求助了","character":"夏恩","description":"在廣播室門外，夏恩把檔案箱拉到自己身邊，替主角說話","file":"assets/images/background/event_haeun_trust.png","thumbnail":"assets/images/background/event_haeun_trust.webp","unlockHint":"第五天午休時，夏恩的信任度達到8以上，就能看到她替主角辯護"},
+            {"id":"event_haeun_reputation","name":"校門口的解釋","character":"夏恩","description":"夏恩在校門口解釋，昨天的那番對話為什麼讓她不舒服","file":"assets/images/background/event_haeun_reputation.png","thumbnail":"assets/images/background/event_haeun_reputation.webp","unlockHint":"夏恩的信任度低於0時，在第四天早晨看到名譽澄清的場景"},
+            {"id":"nurse_home_event1","name":"朱媛家的早晨","character":"保健老師","description":"畢業五年後重逢、週末相處了幾個月的兩個成年人共度的早晨","file":"assets/images/background/nurse_home_event1.png","thumbnail":"assets/images/background/nurse_home_event1.png"},
+            {"id":"dain_hurt_event1","name":"多因的傷","character":"多因","description":"多因在體育館裡傷了膝蓋","file":"assets/images/background/dain_hurt_event1.png","thumbnail":"assets/images/background/dain_hurt_event1.png"},
+            {"id":"dain_depression_event1","name":"多因的眼淚","character":"多因","description":"多因獨自在昏暗的體育館裡哭泣","file":"assets/images/background/dain_depression_event1.png","thumbnail":"assets/images/background/dain_depression_event1.png"},
+            {"id":"ending_perfect_seoyeon","name":"與書妍的約定","character":"書妍","description":"打理完天台的花盆後，書妍站在敞開的門邊，留下了關於明天的約定","file":"assets/images/background/ending_perfect_seoyeon.png","thumbnail":"assets/images/background/ending_perfect_seoyeon.png","unlockHint":"達成書妍的完美結局"},
+            {"id":"ending_perfect_yuna","name":"由娜的回答","character":"由娜","description":"在圖書館別館交出小說之後，由娜隔著一掌的距離，等待你的許可","file":"assets/images/background/ending_perfect_yuna.png","thumbnail":"assets/images/background/ending_perfect_yuna.png","unlockHint":"達成由娜的完美結局"},
+            {"id":"ending_perfect_dain","name":"多因的勝利","character":"多因","description":"在體育館裡，多因先徵得同意，然後避開受傷的膝蓋，抱住了你","file":"assets/images/background/ending_perfect_dain.png","thumbnail":"assets/images/background/ending_perfect_dain.png","unlockHint":"達成多因的完美結局"},
+            {"id":"ending_bittersweet","name":"雨中的告別","character":null,"description":"雨天的校門口，獨自撐著傘，望著某個人漸漸走遠","file":"assets/images/background/ending_bittersweet.png","thumbnail":"assets/images/background/ending_bittersweet.png","unlockHint":"達成苦澀結局"},
+            {"id":"ending_true_teacher","name":"下週的約定","character":"班主任","description":"畢業四年後，兩個成年人偶然重逢，在咖啡館裡問起下一次見面","file":"assets/images/background/ending_true_teacher.png","thumbnail":"assets/images/background/ending_true_teacher.png","unlockHint":"達成班主任的真愛結局"},
+            {"id":"ending_true_nurse","name":"安心的地方","character":"保健老師","description":"畢業四年後重逢、已經交往三個月的兩個成年人，一起看電影的夜晚","file":"assets/images/background/ending_true_nurse.png","thumbnail":"assets/images/background/ending_true_nurse.png","unlockHint":"達成保健老師的真愛結局"},
+            {"id":"ending_harem","name":"不同的答案","character":null,"description":"當著三個人的面說出真心的答案，每個人的界線都變得清楚的那一刻","file":"assets/images/background/ending_harem.png","thumbnail":"assets/images/background/ending_harem.png","unlockHint":"達成不同的答案結局"},
+            {"id":"ending_alone","name":"空蕩蕩的房間","character":null,"description":"黑暗的房間。關機的手機。窗外的一盞路燈。","file":"assets/images/background/ending_alone.png","thumbnail":"assets/images/background/ending_alone.png","unlockHint":"達成孤單結局"},
+            {"id":"ending_friend","name":"我們的畢業照","character":null,"description":"畢業那天在教室裡拍下的五個人的合影自拍","file":"assets/images/background/ending_friend.png","thumbnail":"assets/images/background/ending_friend.png","unlockHint":"達成朋友結局"},
+            {"id":"ending_true_seoyeon","name":"書妍的房間","character":"書妍","description":"在書妍房間裡的一個夜晚，兩人之間放著兩隻杯子，花盆托盤下壓著一張折起來的字條","file":"assets/images/background/ending_true_seoyeon.png","thumbnail":"assets/images/background/ending_true_seoyeon.png","unlockHint":"達成書妍的真愛結局"},
+            {"id":"ending_true_yuna","name":"天台上的星星","character":"由娜","description":"並肩坐在天台欄杆前，眺望城市和一彎新月的夜晚","file":"assets/images/background/ending_true_yuna.png","thumbnail":"assets/images/background/ending_true_yuna.png","unlockHint":"達成由娜的真愛結局"},
+            {"id":"ending_true_dain","name":"多因的下一個約定","character":"多因","description":"預約好醫院之後，多因在體育館裡留出一個肩膀寬的距離，等待你的回答","file":"assets/images/background/ending_true_dain.png","thumbnail":"assets/images/background/ending_true_dain.png","unlockHint":"達成多因的真愛結局"},
+            {"id":"ending_good_seoyeon","name":"公園裡的兩個人","character":"書妍","description":"黃昏的公園裡，兩人放慢腳步走在一起，定下了下次見面的時間和地點","file":"assets/images/background/ending_good_seoyeon.png","thumbnail":"assets/images/background/ending_good_seoyeon.png","unlockHint":"達成書妍的好結局"},
+            {"id":"ending_good_yuna","name":"天台的下一章","character":"由娜","description":"校園廣播安靜下來之後，兩人依然留在同一處欄杆旁，挑選下一張書籤","file":"assets/images/background/ending_good_yuna.png","thumbnail":"assets/images/background/ending_good_yuna.png","unlockHint":"達成由娜的好結局"},
+            {"id":"ending_good_dain","name":"校門口的問候","character":"多因","description":"夕陽下的校門口，多因伸出拳頭，等待你的回應","file":"assets/images/background/ending_good_dain.png","thumbnail":"assets/images/background/ending_good_dain.png","unlockHint":"達成多因的好結局"},
+            {"id":"ending_confess_fail_seoyeon","name":"書妍的回答","character":"書妍","description":"日落時分的公園裡，書妍聽到了最後，清楚地說現在還不是時候","file":"assets/images/background/ending_confess_fail_seoyeon.png","thumbnail":"assets/images/background/ending_confess_fail_seoyeon.png","unlockHint":"被書妍拒絕"},
+            {"id":"ending_confess_fail_yuna","name":"由娜的回答","character":"由娜","description":"並肩走到公園出口後，由娜說她無法回應這份心意","file":"assets/images/background/ending_confess_fail_yuna.png","thumbnail":"assets/images/background/ending_confess_fail_yuna.png","unlockHint":"被由娜拒絕"},
+            {"id":"ending_confess_fail_dain","name":"多因的回答","character":"多因","description":"擦乾眼淚之後，多因清楚地說，她希望兩人繼續做朋友","file":"assets/images/background/ending_confess_fail_dain.png","thumbnail":"assets/images/background/ending_confess_fail_dain.png","unlockHint":"被多因拒絕"},
+            {"id":"ending_mayhem","name":"已讀之後的距離","character":null,"description":"三個沒人回覆的聊天視窗，和三個朝不同方向走遠的人","file":"assets/images/background/ending_mayhem.png","thumbnail":"assets/images/background/ending_mayhem.png","unlockHint":"劈腿被發現"},
+            {"id":"event_temptation_seoyeon","name":"沒有回頭路","character":"書妍","description":"夜裡風很大的天台上，書妍毫不猶豫地伸出手，等待你的回答","file":"assets/images/background/event_temptation_seoyeon.png","thumbnail":"assets/images/background/event_temptation_seoyeon.png","unlockHint":"第四天接受情敵書妍的提議"},
+            {"id":"event_temptation_yuna","name":"無處可躲","character":"由娜","description":"在舊圖書館的隱蔽角落，由娜一隻手撐在書架上，毫不退縮地等待你的回答","file":"assets/images/background/event_temptation_yuna.png","thumbnail":"assets/images/background/event_temptation_yuna.png","unlockHint":"第四天接受情敵由娜的提議"},
+            {"id":"event_temptation_dain","name":"昏暗的體育館","character":"多因","description":"訓練結束後，在昏暗的體育館裡，多因放低球，朝你走近一步","file":"assets/images/background/event_temptation_dain.png","thumbnail":"assets/images/background/event_temptation_dain.png","unlockHint":"第四天接受情敵多因的提議"},
+            {"id":"ending_bittersweet_teacher","name":"退回的信","character":"班主任","description":"畢業之後，在空蕩蕩的教室裡，班主任把推薦信和信件放在講桌上，選擇了告別","file":"assets/images/background/ending_bittersweet_teacher.png","thumbnail":"assets/images/background/ending_bittersweet_teacher.png","unlockHint":"達成班主任的苦澀結局"},
+            {"id":"ending_bittersweet_nurse","name":"結案","character":"保健老師","description":"諮詢檔案和聯絡便條被放回桌上，在保健室的門關上之前，留下最後一句告別","file":"assets/images/background/ending_bittersweet_nurse.png","thumbnail":"assets/images/background/ending_bittersweet_nurse.png","unlockHint":"達成保健老師的苦澀結局"},
+            {"id":"ending_good_teacher","name":"畢業典禮上的送別","character":"班主任","description":"畢業那天交出推薦信和合評影印件之後，班主任在走廊的窗邊目送畢業生","file":"assets/images/background/ending_good_teacher.png","thumbnail":"assets/images/background/ending_good_teacher.png","unlockHint":"達成班主任的好結局"},
+            {"id":"ending_good_nurse","name":"最後一次檢查","character":"保健老師","description":"畢業那天，保健老師合上諮詢記錄，向畢業生簡短地道別","file":"assets/images/background/ending_good_nurse.png","thumbnail":"assets/images/background/ending_good_nurse.png","unlockHint":"達成保健老師的好結局"},
+            {"id":"ending_perfect_teacher","name":"櫻花樹下的花束","character":"班主任","description":"畢業四年後，兩個成年人重逢，已出版作品的作家在能看到櫻花的咖啡館露臺上，遞上祝賀的花束","file":"assets/images/background/ending_perfect_teacher.png","thumbnail":"assets/images/background/ending_perfect_teacher.png","unlockHint":"達成班主任的完美結局"},
+            {"id":"ending_perfect_nurse","name":"一起度過的早晨","character":"保健老師","description":"畢業五年後重逢、又相處了幾個月的兩個成年人共度的早晨","file":"assets/images/background/ending_perfect_nurse.png","thumbnail":"assets/images/background/ending_perfect_nurse.png","unlockHint":"達成保健老師的完美結局"}
+        ]
     };
 GalleryData.endingRoutes = [
         { id: 'perfect_haeun', character: 'haeun', kind: 'perfect' },
@@ -2193,6 +2393,12 @@ GalleryData.endingCopy = {
             discovered: "已发现的结局", complete: "已全部发现", locked: "未发现", hintLabel: "提示",
             labels: {"perfect":"完美结局","true":"真爱结局","good":"好结局","counteroffer":"动摇的选择","bittersweet":"苦涩结局","lateGood":"迟来的告白","confessFail":"告白失败","friend":"朋友","mayhem":"混乱结局","unresolved":"未解结局","alone":"孤单"},
             hints: {"perfect":"以好感度100走完{character}的路线。","true":"以至少60的好感度迎来{character}路线的最后一天。","good":"接受{character}的告白，并保持至少40的好感度。","counteroffer":"在向{character}许下约定之后，接受别人的提议，并面对结果。","bittersweet":"以低于40的好感度迎来{character}路线的最后一天。","lateGood":"推迟{character}的告白，在最后的机会坦诚相告。","confessFail":"推迟{character}的告白，并在关系还不够深时再次告白。","friend":"最后选择继续做朋友，而不是告白。","mayhem":"许下多个约定，在事情败露后迎来最后一天。","unresolved":"面对多段关系，始终没有给出唯一的答案，直到最后一天。","alone":"不进入任何人的路线，直接迎来最后一天。"}
+        }
+    ,
+        'zh-tw': {
+            discovered: "已發現的結局", complete: "已全部發現", locked: "未發現", hintLabel: "提示",
+            labels: {"perfect":"完美結局","true":"真愛結局","good":"好結局","counteroffer":"動搖的選擇","bittersweet":"苦澀結局","lateGood":"遲來的告白","confessFail":"告白失敗","friend":"朋友","mayhem":"混亂結局","unresolved":"未解結局","alone":"孤單"},
+            hints: {"perfect":"以好感度100走完{character}的路線。","true":"以至少60的好感度迎來{character}路線的最後一天。","good":"接受{character}的告白，並保持至少40的好感度。","counteroffer":"在向{character}許下約定之後，接受別人的提議，並面對結果。","bittersweet":"以低於40的好感度迎來{character}路線的最後一天。","lateGood":"推遲{character}的告白，在最後的機會坦誠相告。","confessFail":"推遲{character}的告白，並在關係還不夠深時再次告白。","friend":"最後選擇繼續做朋友，而不是告白。","mayhem":"許下多個約定，在事情敗露後迎來最後一天。","unresolved":"面對多段關係，始終沒有給出唯一的答案，直到最後一天。","alone":"不進入任何人的路線，直接迎來最後一天。"}
         }
     };
 GalleryData.bgm = {
@@ -2305,6 +2511,21 @@ GalleryData.bgm = {
             { id: 'night1', name: '安静的夜晚', artist: 'Cupid OST', duration: '3:20', file: 'assets/audio/bgm/night1.mp3' },
             { id: 'night2', name: '秘密的夜晚', artist: 'Cupid OST', duration: '3:10', file: 'assets/audio/bgm/night2.mp3' },
             { id: 'mystery', name: '空气中的异样', artist: 'Cupid OST', duration: '5:16', file: 'assets/audio/bgm/mystery.mp3' },
+            { id: 'confession', name: '告白', artist: 'Cupid OST', duration: '6:43', file: 'assets/audio/bgm/confession.mp3' },
+            { id: 'ending', name: '片尾曲', artist: 'Cupid OST', duration: '4:56', file: 'assets/audio/bgm/ending.mp3' }
+        ]
+    ,
+        'zh-tw': [
+            { id: 'intro', name: '主題曲', artist: 'Cupid OST', duration: '2:30', file: 'assets/audio/bgm/intro.mp3' },
+            { id: 'morning', name: '清爽的早晨', artist: 'Cupid OST', duration: '3:25', file: 'assets/audio/bgm/morning.mp3' },
+            { id: 'daily', name: '日常校園生活', artist: 'Cupid OST', duration: '3:15', file: 'assets/audio/bgm/daily.mp3' },
+            { id: 'daily2', name: '悠閒的午後', artist: 'Cupid OST', duration: '3:00', file: 'assets/audio/bgm/daily2.mp3' },
+            { id: 'sunset1', name: '夕陽下的回家路', artist: 'Cupid OST', duration: '2:45', file: 'assets/audio/bgm/sunset1.mp3' },
+            { id: 'sunset2', name: '日落之前', artist: 'Cupid OST', duration: '2:50', file: 'assets/audio/bgm/sunset2.mp3' },
+            { id: 'date', name: '有約會的下午', artist: 'Cupid OST', duration: '4:16', file: 'assets/audio/bgm/date.mp3' },
+            { id: 'night1', name: '安靜的夜晚', artist: 'Cupid OST', duration: '3:20', file: 'assets/audio/bgm/night1.mp3' },
+            { id: 'night2', name: '秘密的夜晚', artist: 'Cupid OST', duration: '3:10', file: 'assets/audio/bgm/night2.mp3' },
+            { id: 'mystery', name: '空氣中的異樣', artist: 'Cupid OST', duration: '5:16', file: 'assets/audio/bgm/mystery.mp3' },
             { id: 'confession', name: '告白', artist: 'Cupid OST', duration: '6:43', file: 'assets/audio/bgm/confession.mp3' },
             { id: 'ending', name: '片尾曲', artist: 'Cupid OST', duration: '4:56', file: 'assets/audio/bgm/ending.mp3' }
         ]
@@ -2481,13 +2702,34 @@ const haeunGalleryProfiles = {
             "relieved"
         ]
     }
+,
+    "zh-tw": {
+        "id": "haeun",
+        "name": "夏恩",
+        "title": "靠聊天走近的學妹",
+        "shortDescription": "一直擔心著書妍的學妹。比起傳言，她更相信當面談話，不舒服時會有禮貌但清楚地說出來。校園節之後的單獨談話，也許會發展成一段戀情。她支援著書妍和主角，卻發現自己的心也在動搖，帶著愧疚慢慢做出決定。",
+        "description": "一直擔心著書妍的學妹。比起傳言，她更相信當面談話，不舒服時會有禮貌但清楚地說出來。校園節之後的單獨談話，也許會發展成一段戀情。她支援著書妍和主角，卻發現自己的心也在動搖，帶著愧疚慢慢做出決定。",
+        "age": "未公開",
+        "birthday": "未公開",
+        "height": "未公開",
+        "weight": "未公開",
+        "bust": "未公開",
+        "hobby": "未公開",
+        "personality": "一直擔心著書妍的學妹。比起傳言，她更相信當面談話，不舒服時會有禮貌但清楚地說出來。校園節之後的單獨談話，也許會發展成一段戀情。她支援著書妍和主角，卻發現自己的心也在動搖，帶著愧疚慢慢做出決定。",
+        "expressions": [
+            "normal",
+            "worried",
+            "firm",
+            "relieved"
+        ]
+    }
 };
 for (const [lang, profile] of Object.entries(haeunGalleryProfiles)) {
     profile.expressions.push('shy', 'smile', 'sad');
     GalleryData.characters[lang].haeun = profile;
     Object.assign(GalleryData.expressions[lang], {
-        firm: {"ko":"단호함","en":"Firm","ja":"毅然","es":"Firme","fr":"Ferme","de":"Entschlossen","pt":"Firme","zh":"坚决"}[lang],
-        relieved: {"ko":"안도","en":"Relieved","ja":"安堵","es":"Aliviada","fr":"Soulagée","de":"Erleichtert","pt":"Aliviada","zh":"安心"}[lang]
+        firm: {"ko":"단호함","en":"Firm","ja":"毅然","es":"Firme","fr":"Ferme","de":"Entschlossen","pt":"Firme","zh":"坚决", "zh-tw":"堅決"}[lang],
+        relieved: {"ko":"안도","en":"Relieved","ja":"安堵","es":"Aliviada","fr":"Soulagée","de":"Erleichtert","pt":"Aliviada","zh":"安心", "zh-tw":"安心"}[lang]
     });
 }
 const haeunEndingCG = {
@@ -2563,6 +2805,16 @@ const haeunEndingCG = {
         "thumbnail": "assets/images/background/ending_perfect_haeun.webp",
         "unlockHint": "选择夏恩，以好感度100达成她的结局"
     }
+,
+    "zh-tw": {
+        "id": "ending_perfect_haeun",
+        "name": "明天，只有我們",
+        "character": "夏恩",
+        "description": "校園節之後，夏恩在公園長椅上坐到主角身旁，提出交往",
+        "file": "assets/images/background/ending_perfect_haeun.png",
+        "thumbnail": "assets/images/background/ending_perfect_haeun.webp",
+        "unlockHint": "選擇夏恩，以好感度100達成她的結局"
+    }
 };
 for (const [lang, cg] of Object.entries(haeunEndingCG)) GalleryData.cg[lang].push(cg);
 // Preserve the archived asset and old save records; the rewritten ending uses ending_perfect_nurse.
@@ -2571,57 +2823,57 @@ for (const lang of Object.keys(GalleryData.cg)) {
     GalleryData.cg[lang] = GalleryData.cg[lang].filter(cg => !GalleryData.RETIRED_CG_IDS.includes(cg.id));
 }
 window.GalleryData = GalleryData;
-const exhaustedExpressionLabels = { ko: '탈진', en: 'Exhausted', ja: '疲労困憊', es: 'Agotamiento', fr: 'Épuisement', de: 'Erschöpft', pt: 'Exaustão', zh: '疲惫不堪' };
-const surprisedExpressionLabels = { ko: '놀람', en: 'Surprised', ja: '驚き', es: 'Sorprendida', fr: 'Surprise', de: 'Überrascht', pt: 'Surpresa', zh: '惊讶' };
-const softSmileExpressionLabels = { ko: '살짝 미소', en: 'Soft Smile', ja: '微笑み', es: 'Sonrisa suave', fr: 'Sourire doux', de: 'Sanftes Lächeln', pt: 'Sorriso suave', zh: '浅笑' };
-const scaredExpressionLabels = { ko: '공포', en: 'Scared', ja: '恐怖', es: 'Asustada', fr: 'Effrayée', de: 'Verängstigt', pt: 'Assustada', zh: '恐惧' };
-const aegyoExpressionLabels = { ko: '애교', en: 'Coy Charm', ja: '愛嬌', es: 'Coqueta', fr: 'Charmeuse', de: 'Kokett', pt: 'Charmosa', zh: '撒娇' };
-const ahegaoExpressionLabels = { ko: '아헤가오', en: 'Ahegao', ja: 'アヘ顔', es: 'Ahegao', fr: 'Ahegao', de: 'Ahegao', pt: 'Ahegao', zh: '阿黑颜' };
-const faintedExpressionLabels = { ko: '졸도', en: 'Fainted', ja: '気絶', es: 'Desmayada', fr: 'Évanouie', de: 'Ohnmächtig', pt: 'Desmaiada', zh: '晕倒' };
-const dazedExpressionLabels = { ko: '멍함 (기절)', en: 'Dazed', ja: '呆然', es: 'Aturdida', fr: 'Hébétée', de: 'Benommen', pt: 'Atordoada', zh: '失神' };
-const disgustedExpressionLabels = { ko: '혐오 (질색)', en: 'Disgusted', ja: '嫌悪', es: 'Disgustada', fr: 'Dégoûtée', de: 'Angewidert', pt: 'Enjoada', zh: '厌恶' };
-const smirkExpressionLabels = { ko: '비웃음 (썩소)', en: 'Smirk', ja: 'ニヤリ', es: 'Sonrisa burlona', fr: 'Sourire en coin', de: 'Spöttisches Grinsen', pt: 'Sorriso irônico', zh: '坏笑' };
-const furiousExpressionLabels = { ko: '격노', en: 'Furious', ja: '激怒', es: 'Furiosa', fr: 'Furieuse', de: 'Wütend', pt: 'Furiosa', zh: '暴怒' };
-const confusedExpressionLabels = { ko: '어리둥절 (당황)', en: 'Confused', ja: '困惑', es: 'Confundida', fr: 'Confuse', de: 'Verwirrt', pt: 'Confusa', zh: '困惑' };
-const relievedExpressionLabels = { ko: '안도', en: 'Relieved', ja: '安堵', es: 'Aliviada', fr: 'Soulagée', de: 'Erleichtert', pt: 'Aliviada', zh: '松了口气' };
-const sobExpressionLabels = { ko: '오열 (통곡)', en: 'Sobbing', ja: '号泣', es: 'Sollozando', fr: 'En sanglots', de: 'Schluchzend', pt: 'Soluçando', zh: '痛哭' };
-const screamExpressionLabels = { ko: '비명 (경악)', en: 'Screaming', ja: '悲鳴', es: 'Gritando', fr: 'Hurlant', de: 'Schreiend', pt: 'Gritando', zh: '尖叫' };
-const chokingExpressionLabels = { ko: '질식 (구강 삽입)', en: 'Choking', ja: '窒息', es: 'Ahogándose', fr: 'Étouffant', de: 'Würgend', pt: 'Engasgando', zh: '窒息' };
-const deadExpressionLabels = { ko: '사망 (시체)', en: 'Dead', ja: '死亡', es: 'Muerta', fr: 'Morte', de: 'Tot', pt: 'Morta', zh: '死亡' };
-const humiliatedExpressionLabels = { ko: '굴욕 (수치)', en: 'Humiliated', ja: '屈辱', es: 'Humillada', fr: 'Humiliée', de: 'Gedemütigt', pt: 'Humilhada', zh: '屈辱' };
-const dumbfoundedExpressionLabels = { ko: '어이없음 (황당)', en: 'Dumbfounded', ja: '呆れ (ジト目)', es: 'Atónita', fr: 'Sidérée', de: 'Fassungslos', pt: 'Perplexa', zh: '无语' };
-const pleadingExpressionLabels = { ko: '애원 (간청)', en: 'Pleading', ja: '懇願', es: 'Suplicante', fr: 'Suppliante', de: 'Flehend', pt: 'Suplicante', zh: '哀求' };
-const entrancedExpressionLabels = { ko: '황홀 (매혹)', en: 'Entranced', ja: '恍惚', es: 'Extasiada', fr: 'Envoûtée', de: 'Verzückt', pt: 'Extasiada', zh: '恍惚' };
-const seductiveExpressionLabels = { ko: '유혹', en: 'Seductive', ja: '誘惑', es: 'Seductora', fr: 'Séduisante', de: 'Verführerisch', pt: 'Sedutora', zh: '诱惑' };
-const jealousExpressionLabels = { ko: '질투', en: 'Jealous', ja: '嫉妬', es: 'Celosa', fr: 'Jalouse', de: 'Eifersüchtig', pt: 'Ciumenta', zh: '嫉妒' };
-const coldExpressionLabels = { ko: '차갑게 (경멸)', en: 'Cold Glare', ja: '冷담 (軽蔑)', es: 'Mirada fría', fr: 'Regard froid', de: 'Kalter Blick', pt: 'Olhar frio', zh: '冷漠' };
-const suspiciousExpressionLabels = { ko: '의심 (추궁)', en: 'Suspicious', ja: '疑念 (追及)', es: 'Sospechosa', fr: 'Soupçonneuse', de: 'Misstrauisch', pt: 'Desconfiada', zh: '怀疑' };
-const lovestruckExpressionLabels = { ko: '사랑에 빠짐', en: 'Lovestruck', ja: 'メロメロ (溺愛)', es: 'Enamorada', fr: 'Éprise', de: 'Verliebt', pt: 'Apaixonada', zh: '沉溺爱意' };
-const kissExpressionLabels = { ko: '입맞춤 (키스)', en: 'Kiss', ja: 'キス', es: 'Beso', fr: 'Baiser', de: 'Kuss', pt: 'Beijo', zh: '亲吻' };
-const afterglowExpressionLabels = { ko: '여운 (사후)', en: 'Afterglow', ja: '事後の余韻', es: 'Resplandor íntimo', fr: 'Extase apaisée', de: 'Nachglühen', pt: 'Êxtase pós-amor', zh: '事后余韵' };
-const enduringExpressionLabels = { ko: '신음 참기', en: 'Enduring', ja: '声を堪える', es: 'Conteniéndose', fr: 'Se retenant', de: 'Zurückhaltend', pt: 'Contendo-se', zh: '忍耐呻吟' };
-const oralServiceExpressionLabels = { ko: '구강 봉사 (낼름)', en: 'Oral Service', ja: '舌出し奉仕', es: 'Servicio oral', fr: 'Caresse orale', de: 'Hingebungsvoll', pt: 'Carícia oral', zh: '伸舌侍奉' };
-const undressedShyExpressionLabels = { ko: '흐트러진 옷차림 (수치)', en: 'Disheveled & Shy', ja: '着崩れ (羞恥)', es: 'Desarreglada y tímida', fr: 'Débraillée et pudique', de: 'Zerzaust und scheu', pt: 'Desalinhada e tímida', zh: '衣衫不整 (羞耻)' };
-const dominantArousedExpressionLabels = { ko: '주도적 흥분 (도발)', en: 'Dominant Arousal', ja: '主導的な興奮', es: 'Excitación dominante', fr: 'Désir dominant', de: 'Dominante Erregung', pt: 'Excitação dominante', zh: '主导兴奋' };
-const messyAfterglowExpressionLabels = { ko: '격렬한 정사 직후', en: 'Intense Afterglow', ja: '激しい事後の余韻', es: 'Resplandor intenso', fr: 'Après-coup intense', de: 'Intensives Nachglühen', pt: 'Pós-amor intenso', zh: '激烈事后余韵' };
-const beggingLustExpressionLabels = { ko: '애원하는 욕망', en: 'Craving & Pleading', ja: 'おねだり (渇望)', es: 'Deseo suplicante', fr: 'Désir suppliant', de: 'Flehendes Verlangen', pt: 'Desejo suplicante', zh: '渴求哀求' };
-const betrayedExpressionLabels = { ko: '배신감 (충격)', en: 'Betrayed', ja: '裏切りのショック', es: 'Traicionada', fr: 'Trahie', de: 'Verraten', pt: 'Traída', zh: '遭背叛 (震惊)' };
-const combatReadyExpressionLabels = { ko: '무력 제압 (경고)', en: 'Combat Ready', ja: '威圧 (制圧態勢)', es: 'Lista para actuar', fr: 'Prête à intervenir', de: 'Kampfbereit', pt: 'Pronta para agir', zh: '武力压制 (警告)' };
-const groggyExpressionLabels = { ko: '의식 회복 (어지러움)', en: 'Groggy', ja: '意識回復 (めまい)', es: 'Aturdida', fr: 'Étourdie', de: 'Benommen', pt: 'Tonta', zh: '意识恢复 (眩晕)' };
-const schemingExpressionLabels = { ko: '능청스러운 장난', en: 'Playful Scheming', ja: '悪戯っぽい企み', es: 'Travesura pícara', fr: 'Malicieuse', de: 'Schelmisch', pt: 'Travessura', zh: '狡黠玩笑' };
-const touchedExpressionLabels = { ko: '깊은 감동 (울컥)', en: 'Deeply Touched', ja: '深い感動', es: 'Conmovida', fr: 'Émue aux larmes', de: 'Tief gerührt', pt: 'Comovida', zh: '深受感动' };
-const sleepingExpressionLabels = { ko: '평온한 수면', en: 'Sleeping', ja: '安らかな眠り', es: 'Durmiendo', fr: 'Endormie', de: 'Schlafend', pt: 'Dormindo', zh: '安睡' };
-const thinkingExpressionLabels = { ko: '고민 (생각)', en: 'Thinking', ja: '思案', es: 'Pensativa', fr: 'Songeuse', de: 'Nachdenklich', pt: 'Pensativa', zh: '沉思' };
-const proudExpressionLabels = { ko: '당당함 (뿌듯)', en: 'Proud', ja: '得意げ', es: 'Orgullosa', fr: 'Fière', de: 'Stolz', pt: 'Orgulhosa', zh: '骄傲 (自豪)' };
-const obsessedExpressionLabels = { ko: '집착 (섬뜩한 미소)', en: 'Obsessed', ja: '執着 (ヤンデレ)', es: 'Obsesionada', fr: 'Obsédée', de: 'Besessen', pt: 'Obcecada', zh: '执念 (阴森微笑)' };
-const tipsyExpressionLabels = { ko: '취함 (알딸딸)', en: 'Tipsy', ja: 'ほろ酔い', es: 'Achispada', fr: 'Éméchée', de: 'Beschwipst', pt: 'Altinha', zh: '微醺' };
-const secretEnduringExpressionLabels = { ko: '몰래 참기 (입막음)', en: 'Secretly Enduring', ja: '口を押さえて我慢', es: 'Conteniéndose en secreto', fr: 'Se retenant en secret', de: 'Heimlich zurückhaltend', pt: 'Contendo-se às escondidas', zh: '捂嘴强忍' };
-const sensitiveShiverExpressionLabels = { ko: '움찔 전율', en: 'Sensitive Shiver', ja: 'ビクッと震え', es: 'Escalofrío sensible', fr: 'Frisson sensible', de: 'Empfindliches Schaudern', pt: 'Arrepio sensível', zh: '敏感战栗' };
-const hungryLustExpressionLabels = { ko: '억누른 욕정', en: 'Hungry Lust', ja: '抑えきれぬ欲情', es: 'Deseo hambriento', fr: 'Désir affamé', de: 'Hungriges Verlangen', pt: 'Desejo voraz', zh: '难耐欲望' };
-const submissiveLustExpressionLabels = { ko: '순종적 올려다봄', en: 'Submissive Gaze', ja: '従順な上目遣い', es: 'Mirada sumisa', fr: 'Regard soumis', de: 'Unterwürfiger Blick', pt: 'Olhar submisso', zh: '顺从仰视' };
-const conflictedPleasureExpressionLabels = { ko: '갈등 속 쾌감', en: 'Conflicted Pleasure', ja: '葛藤する快感', es: 'Placer en conflicto', fr: 'Plaisir partagé', de: 'Zwiespältige Lust', pt: 'Prazer em conflito', zh: '挣扎快感' };
-const overwhelmedPleasureExpressionLabels = { ko: '쾌감 눈물 (한계)', en: 'Overwhelmed Pleasure', ja: '快感の涙 (限界)', es: 'Placer desbordante', fr: 'Plaisir submergeant', de: 'Überwältigende Lust', pt: 'Prazer transbordante', zh: '极限欢愉 (泪眼)' };
-const breathlessKissExpressionLabels = { ko: '키스 직후 여운', en: 'Breathless After Kiss', ja: 'キスの余韻', es: 'Sin aliento tras el beso', fr: 'À bout de souffle', de: 'Atemlos nach dem Kuss', pt: 'Sem fôlego após o beijo', zh: '深吻余韵' };
+const exhaustedExpressionLabels = { ko: '탈진', en: 'Exhausted', ja: '疲労困憊', es: 'Agotamiento', fr: 'Épuisement', de: 'Erschöpft', pt: 'Exaustão', zh: '疲惫不堪' , 'zh-tw': '疲憊不堪' };
+const surprisedExpressionLabels = { ko: '놀람', en: 'Surprised', ja: '驚き', es: 'Sorprendida', fr: 'Surprise', de: 'Überrascht', pt: 'Surpresa', zh: '惊讶' , 'zh-tw': '驚訝' };
+const softSmileExpressionLabels = { ko: '살짝 미소', en: 'Soft Smile', ja: '微笑み', es: 'Sonrisa suave', fr: 'Sourire doux', de: 'Sanftes Lächeln', pt: 'Sorriso suave', zh: '浅笑' , 'zh-tw': '淺笑' };
+const scaredExpressionLabels = { ko: '공포', en: 'Scared', ja: '恐怖', es: 'Asustada', fr: 'Effrayée', de: 'Verängstigt', pt: 'Assustada', zh: '恐惧' , 'zh-tw': '恐懼' };
+const aegyoExpressionLabels = { ko: '애교', en: 'Coy Charm', ja: '愛嬌', es: 'Coqueta', fr: 'Charmeuse', de: 'Kokett', pt: 'Charmosa', zh: '撒娇' , 'zh-tw': '撒嬌' };
+const ahegaoExpressionLabels = { ko: '아헤가오', en: 'Ahegao', ja: 'アヘ顔', es: 'Ahegao', fr: 'Ahegao', de: 'Ahegao', pt: 'Ahegao', zh: '阿黑颜' , 'zh-tw': '阿黑顏' };
+const faintedExpressionLabels = { ko: '졸도', en: 'Fainted', ja: '気絶', es: 'Desmayada', fr: 'Évanouie', de: 'Ohnmächtig', pt: 'Desmaiada', zh: '晕倒' , 'zh-tw': '暈倒' };
+const dazedExpressionLabels = { ko: '멍함 (기절)', en: 'Dazed', ja: '呆然', es: 'Aturdida', fr: 'Hébétée', de: 'Benommen', pt: 'Atordoada', zh: '失神' , 'zh-tw': '失神' };
+const disgustedExpressionLabels = { ko: '혐오 (질색)', en: 'Disgusted', ja: '嫌悪', es: 'Disgustada', fr: 'Dégoûtée', de: 'Angewidert', pt: 'Enjoada', zh: '厌恶' , 'zh-tw': '厭惡' };
+const smirkExpressionLabels = { ko: '비웃음 (썩소)', en: 'Smirk', ja: 'ニヤリ', es: 'Sonrisa burlona', fr: 'Sourire en coin', de: 'Spöttisches Grinsen', pt: 'Sorriso irônico', zh: '坏笑' , 'zh-tw': '壞笑' };
+const furiousExpressionLabels = { ko: '격노', en: 'Furious', ja: '激怒', es: 'Furiosa', fr: 'Furieuse', de: 'Wütend', pt: 'Furiosa', zh: '暴怒' , 'zh-tw': '暴怒' };
+const confusedExpressionLabels = { ko: '어리둥절 (당황)', en: 'Confused', ja: '困惑', es: 'Confundida', fr: 'Confuse', de: 'Verwirrt', pt: 'Confusa', zh: '困惑' , 'zh-tw': '困惑' };
+const relievedExpressionLabels = { ko: '안도', en: 'Relieved', ja: '安堵', es: 'Aliviada', fr: 'Soulagée', de: 'Erleichtert', pt: 'Aliviada', zh: '松了口气' , 'zh-tw': '鬆了口氣' };
+const sobExpressionLabels = { ko: '오열 (통곡)', en: 'Sobbing', ja: '号泣', es: 'Sollozando', fr: 'En sanglots', de: 'Schluchzend', pt: 'Soluçando', zh: '痛哭' , 'zh-tw': '痛哭' };
+const screamExpressionLabels = { ko: '비명 (경악)', en: 'Screaming', ja: '悲鳴', es: 'Gritando', fr: 'Hurlant', de: 'Schreiend', pt: 'Gritando', zh: '尖叫' , 'zh-tw': '尖叫' };
+const chokingExpressionLabels = { ko: '질식 (구강 삽입)', en: 'Choking', ja: '窒息', es: 'Ahogándose', fr: 'Étouffant', de: 'Würgend', pt: 'Engasgando', zh: '窒息' , 'zh-tw': '窒息' };
+const deadExpressionLabels = { ko: '사망 (시체)', en: 'Dead', ja: '死亡', es: 'Muerta', fr: 'Morte', de: 'Tot', pt: 'Morta', zh: '死亡' , 'zh-tw': '死亡' };
+const humiliatedExpressionLabels = { ko: '굴욕 (수치)', en: 'Humiliated', ja: '屈辱', es: 'Humillada', fr: 'Humiliée', de: 'Gedemütigt', pt: 'Humilhada', zh: '屈辱' , 'zh-tw': '屈辱' };
+const dumbfoundedExpressionLabels = { ko: '어이없음 (황당)', en: 'Dumbfounded', ja: '呆れ (ジト目)', es: 'Atónita', fr: 'Sidérée', de: 'Fassungslos', pt: 'Perplexa', zh: '无语' , 'zh-tw': '無語' };
+const pleadingExpressionLabels = { ko: '애원 (간청)', en: 'Pleading', ja: '懇願', es: 'Suplicante', fr: 'Suppliante', de: 'Flehend', pt: 'Suplicante', zh: '哀求' , 'zh-tw': '哀求' };
+const entrancedExpressionLabels = { ko: '황홀 (매혹)', en: 'Entranced', ja: '恍惚', es: 'Extasiada', fr: 'Envoûtée', de: 'Verzückt', pt: 'Extasiada', zh: '恍惚' , 'zh-tw': '恍惚' };
+const seductiveExpressionLabels = { ko: '유혹', en: 'Seductive', ja: '誘惑', es: 'Seductora', fr: 'Séduisante', de: 'Verführerisch', pt: 'Sedutora', zh: '诱惑' , 'zh-tw': '誘惑' };
+const jealousExpressionLabels = { ko: '질투', en: 'Jealous', ja: '嫉妬', es: 'Celosa', fr: 'Jalouse', de: 'Eifersüchtig', pt: 'Ciumenta', zh: '嫉妒' , 'zh-tw': '嫉妒' };
+const coldExpressionLabels = { ko: '차갑게 (경멸)', en: 'Cold Glare', ja: '冷담 (軽蔑)', es: 'Mirada fría', fr: 'Regard froid', de: 'Kalter Blick', pt: 'Olhar frio', zh: '冷漠' , 'zh-tw': '冷漠' };
+const suspiciousExpressionLabels = { ko: '의심 (추궁)', en: 'Suspicious', ja: '疑念 (追及)', es: 'Sospechosa', fr: 'Soupçonneuse', de: 'Misstrauisch', pt: 'Desconfiada', zh: '怀疑' , 'zh-tw': '懷疑' };
+const lovestruckExpressionLabels = { ko: '사랑에 빠짐', en: 'Lovestruck', ja: 'メロメロ (溺愛)', es: 'Enamorada', fr: 'Éprise', de: 'Verliebt', pt: 'Apaixonada', zh: '沉溺爱意' , 'zh-tw': '沉溺愛意' };
+const kissExpressionLabels = { ko: '입맞춤 (키스)', en: 'Kiss', ja: 'キス', es: 'Beso', fr: 'Baiser', de: 'Kuss', pt: 'Beijo', zh: '亲吻' , 'zh-tw': '親吻' };
+const afterglowExpressionLabels = { ko: '여운 (사후)', en: 'Afterglow', ja: '事後の余韻', es: 'Resplandor íntimo', fr: 'Extase apaisée', de: 'Nachglühen', pt: 'Êxtase pós-amor', zh: '事后余韵' , 'zh-tw': '事後餘韻' };
+const enduringExpressionLabels = { ko: '신음 참기', en: 'Enduring', ja: '声を堪える', es: 'Conteniéndose', fr: 'Se retenant', de: 'Zurückhaltend', pt: 'Contendo-se', zh: '忍耐呻吟' , 'zh-tw': '忍耐呻吟' };
+const oralServiceExpressionLabels = { ko: '구강 봉사 (낼름)', en: 'Oral Service', ja: '舌出し奉仕', es: 'Servicio oral', fr: 'Caresse orale', de: 'Hingebungsvoll', pt: 'Carícia oral', zh: '伸舌侍奉' , 'zh-tw': '伸舌侍奉' };
+const undressedShyExpressionLabels = { ko: '흐트러진 옷차림 (수치)', en: 'Disheveled & Shy', ja: '着崩れ (羞恥)', es: 'Desarreglada y tímida', fr: 'Débraillée et pudique', de: 'Zerzaust und scheu', pt: 'Desalinhada e tímida', zh: '衣衫不整 (羞耻)' , 'zh-tw': '衣衫不整 (羞恥)' };
+const dominantArousedExpressionLabels = { ko: '주도적 흥분 (도발)', en: 'Dominant Arousal', ja: '主導的な興奮', es: 'Excitación dominante', fr: 'Désir dominant', de: 'Dominante Erregung', pt: 'Excitação dominante', zh: '主导兴奋' , 'zh-tw': '主導興奮' };
+const messyAfterglowExpressionLabels = { ko: '격렬한 정사 직후', en: 'Intense Afterglow', ja: '激しい事後の余韻', es: 'Resplandor intenso', fr: 'Après-coup intense', de: 'Intensives Nachglühen', pt: 'Pós-amor intenso', zh: '激烈事后余韵' , 'zh-tw': '激烈事後餘韻' };
+const beggingLustExpressionLabels = { ko: '애원하는 욕망', en: 'Craving & Pleading', ja: 'おねだり (渇望)', es: 'Deseo suplicante', fr: 'Désir suppliant', de: 'Flehendes Verlangen', pt: 'Desejo suplicante', zh: '渴求哀求' , 'zh-tw': '渴求哀求' };
+const betrayedExpressionLabels = { ko: '배신감 (충격)', en: 'Betrayed', ja: '裏切りのショック', es: 'Traicionada', fr: 'Trahie', de: 'Verraten', pt: 'Traída', zh: '遭背叛 (震惊)' , 'zh-tw': '遭背叛 (震驚)' };
+const combatReadyExpressionLabels = { ko: '무력 제압 (경고)', en: 'Combat Ready', ja: '威圧 (制圧態勢)', es: 'Lista para actuar', fr: 'Prête à intervenir', de: 'Kampfbereit', pt: 'Pronta para agir', zh: '武力压制 (警告)' , 'zh-tw': '武力壓制 (警告)' };
+const groggyExpressionLabels = { ko: '의식 회복 (어지러움)', en: 'Groggy', ja: '意識回復 (めまい)', es: 'Aturdida', fr: 'Étourdie', de: 'Benommen', pt: 'Tonta', zh: '意识恢复 (眩晕)' , 'zh-tw': '意識恢復 (眩暈)' };
+const schemingExpressionLabels = { ko: '능청스러운 장난', en: 'Playful Scheming', ja: '悪戯っぽい企み', es: 'Travesura pícara', fr: 'Malicieuse', de: 'Schelmisch', pt: 'Travessura', zh: '狡黠玩笑' , 'zh-tw': '狡黠玩笑' };
+const touchedExpressionLabels = { ko: '깊은 감동 (울컥)', en: 'Deeply Touched', ja: '深い感動', es: 'Conmovida', fr: 'Émue aux larmes', de: 'Tief gerührt', pt: 'Comovida', zh: '深受感动' , 'zh-tw': '深受感動' };
+const sleepingExpressionLabels = { ko: '평온한 수면', en: 'Sleeping', ja: '安らかな眠り', es: 'Durmiendo', fr: 'Endormie', de: 'Schlafend', pt: 'Dormindo', zh: '安睡' , 'zh-tw': '安睡' };
+const thinkingExpressionLabels = { ko: '고민 (생각)', en: 'Thinking', ja: '思案', es: 'Pensativa', fr: 'Songeuse', de: 'Nachdenklich', pt: 'Pensativa', zh: '沉思' , 'zh-tw': '沉思' };
+const proudExpressionLabels = { ko: '당당함 (뿌듯)', en: 'Proud', ja: '得意げ', es: 'Orgullosa', fr: 'Fière', de: 'Stolz', pt: 'Orgulhosa', zh: '骄傲 (自豪)' , 'zh-tw': '驕傲 (自豪)' };
+const obsessedExpressionLabels = { ko: '집착 (섬뜩한 미소)', en: 'Obsessed', ja: '執着 (ヤンデレ)', es: 'Obsesionada', fr: 'Obsédée', de: 'Besessen', pt: 'Obcecada', zh: '执念 (阴森微笑)' , 'zh-tw': '執念 (陰森微笑)' };
+const tipsyExpressionLabels = { ko: '취함 (알딸딸)', en: 'Tipsy', ja: 'ほろ酔い', es: 'Achispada', fr: 'Éméchée', de: 'Beschwipst', pt: 'Altinha', zh: '微醺' , 'zh-tw': '微醺' };
+const secretEnduringExpressionLabels = { ko: '몰래 참기 (입막음)', en: 'Secretly Enduring', ja: '口を押さえて我慢', es: 'Conteniéndose en secreto', fr: 'Se retenant en secret', de: 'Heimlich zurückhaltend', pt: 'Contendo-se às escondidas', zh: '捂嘴强忍' , 'zh-tw': '捂嘴強忍' };
+const sensitiveShiverExpressionLabels = { ko: '움찔 전율', en: 'Sensitive Shiver', ja: 'ビクッと震え', es: 'Escalofrío sensible', fr: 'Frisson sensible', de: 'Empfindliches Schaudern', pt: 'Arrepio sensível', zh: '敏感战栗' , 'zh-tw': '敏感戰慄' };
+const hungryLustExpressionLabels = { ko: '억누른 욕정', en: 'Hungry Lust', ja: '抑えきれぬ欲情', es: 'Deseo hambriento', fr: 'Désir affamé', de: 'Hungriges Verlangen', pt: 'Desejo voraz', zh: '难耐欲望' , 'zh-tw': '難耐慾望' };
+const submissiveLustExpressionLabels = { ko: '순종적 올려다봄', en: 'Submissive Gaze', ja: '従順な上目遣い', es: 'Mirada sumisa', fr: 'Regard soumis', de: 'Unterwürfiger Blick', pt: 'Olhar submisso', zh: '顺从仰视' , 'zh-tw': '順從仰視' };
+const conflictedPleasureExpressionLabels = { ko: '갈등 속 쾌감', en: 'Conflicted Pleasure', ja: '葛藤する快感', es: 'Placer en conflicto', fr: 'Plaisir partagé', de: 'Zwiespältige Lust', pt: 'Prazer em conflito', zh: '挣扎快感' , 'zh-tw': '掙扎快感' };
+const overwhelmedPleasureExpressionLabels = { ko: '쾌감 눈물 (한계)', en: 'Overwhelmed Pleasure', ja: '快感の涙 (限界)', es: 'Placer desbordante', fr: 'Plaisir submergeant', de: 'Überwältigende Lust', pt: 'Prazer transbordante', zh: '极限欢愉 (泪眼)' , 'zh-tw': '極限歡愉 (淚眼)' };
+const breathlessKissExpressionLabels = { ko: '키스 직후 여운', en: 'Breathless After Kiss', ja: 'キスの余韻', es: 'Sin aliento tras el beso', fr: 'À bout de souffle', de: 'Atemlos nach dem Kuss', pt: 'Sem fôlego após o beijo', zh: '深吻余韵' , 'zh-tw': '深吻餘韻' };
 const additionalCharacterExpressions = {
     seyoun: ['soft_smile', 'smile', 'dry_smile', 'bored', 'tired', 'firm', 'surprised', 'scared', 'aegyo', 'ahegao', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss'],
     yuna: ['soft_smile', 'dry_smile', 'tired', 'firm', 'very_shy', 'surprised', 'scared', 'aegyo', 'ahegao', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss'],
@@ -2847,6 +3099,8 @@ const outfitLabels = {
     de: { date: 'Date-Outfit', home: 'Freizeit' },
     pt: { date: 'Roupa de encontro', home: 'Roupa casual' },
     zh: { date: '约会装', home: '便服' }
+,
+    'zh-tw': { date: '約會裝', home: '便服' }
 };
 for (const [lang, label] of Object.entries(outfitLabels)) {
     for (const [charId, outfits] of Object.entries(GalleryData.OUTFIT_EXPRESSIONS)) {
@@ -2895,6 +3149,8 @@ const relationshipEventCGs = {
             de: ['Eine kleine Topfpflanze', 'Seoyeon verschenkt eine Sukkulente im Blumenladen', 'Erlebe die Geschenkszene im Blumenladen beim Date mit Seoyeon an Tag 4'],
             pt: ['Um pequeno vaso', 'Seoyeon oferece uma suculenta na floricultura', 'Veja a cena do presente na floricultura durante o encontro com Seoyeon no dia 4'],
             zh: ['一盆小小的绿意', '书妍在花店送出一盆多肉植物', '第四天与书妍约会时，看到花店赠礼的场景']
+        ,
+            'zh-tw': ['一盆小小的綠意', '書妍在花店送出一盆多肉植物', '第四天與書妍約會時，看到花店贈禮的場景']
         }
     },
     event_yuna_reading: {
@@ -2910,6 +3166,8 @@ const relationshipEventCGs = {
             de: ['Die erste Seite zusammen', 'Yuna schlägt mittags neben dir in der Bibliothek ihr Buch auf', 'Lies an Tag 1 in der Mittagspause neben Yuna in der Bibliothek'],
             pt: ['A primeira página juntos', 'Yuna abre o livro ao seu lado na biblioteca durante o almoço', 'Leia ao lado de Yuna na biblioteca durante o almoço do dia 1'],
             zh: ['并肩翻开的第一页', '午休时，优娜在图书馆与你并肩翻开书本', '第一天午休时，在图书馆与优娜并肩读书']
+        ,
+            'zh-tw': ['並肩翻開的第一頁', '午休時，優娜在圖書館與你並肩翻開書本', '第一天午休時，在圖書館與優娜並肩讀書']
         }
     }
 };

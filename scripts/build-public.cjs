@@ -11,9 +11,9 @@ function buildPublic() {
   verifyPublished(root);
   const protectedFiles = new Set(listProtectedAssets(root));
   const publicFiles = [];
-  const topLevel = /^(?:(?:index|game|gallery)(?:-(?:ko|en|ja|es|fr|de|pt|zh))?\.html|404\.html|manifest(?:-(?:ko|en|ja|es|fr|de|pt|zh))?\.json|favicon(?:-(?:192|512))?\.(?:ico|png|webp)|cupid_link(?:_new)?\.(?:png|webp)|service-worker\.js|robots\.txt|llms(?:-full)?\.txt|sitemap\.xml|_headers)$/;
+  const topLevel = /^(?:(?:index|game|gallery)(?:-(?:ko|en|ja|es|fr|de|pt|zh|zh-tw))?\.html|404\.html|manifest(?:-(?:ko|en|ja|es|fr|de|pt|zh|zh-tw))?\.json|favicon(?:-(?:192|512))?\.(?:ico|png|webp)|cupid_link(?:_new)?\.(?:png|webp)|service-worker\.js|robots\.txt|llms(?:-full)?\.txt|sitemap\.xml|_headers)$/;
   function isRuntimeAsset(rel) {
-    if (rel.startsWith('assets/js/i18n/')) return /^assets\/js\/i18n\/(ko|en|ja|es|fr|de|pt|zh)\/day[1-5]_[1-4]_(morning|lunch|afterschool|night)\.json$/.test(rel);
+    if (rel.startsWith('assets/js/i18n/')) return /^assets\/js\/i18n\/(ko|en|ja|es|fr|de|pt|zh|zh-tw)\/day[1-5]_[1-4]_(morning|lunch|afterschool|night)\.json$/.test(rel);
     if (rel.startsWith('assets/js/scenario/')) return /^assets\/js\/scenario\/day[1-5]_[1-4]_(morning|lunch|afterschool|night)\.js$/.test(rel);
     if (rel.startsWith('assets/js/')) return rel.endsWith('.js');
     if (rel.startsWith('assets/css/')) return rel.endsWith('.css');

@@ -29,7 +29,7 @@ test('new relationship artwork is connected without changing existing Haeun unlo
     for (const [expression, requirement] of Object.entries({ normal: 0, worried: 33, firm: 67, relieved: 100, shy: 45, smile: 60, sad: 20 })) {
         assert.equal(GalleryData.getExpressionRequirement('haeun', expression), requirement);
     }
-    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         assert.deepEqual(Array.from(GalleryData.getCharacter(lang, 'haeun').expressions).filter(e => !/_[0-9]{2}$/.test(e)), ['normal', 'worried', 'firm', 'relieved', 'shy', 'smile', 'sad', 'climax', 'soft_smile', 'dry_smile', 'bored', 'tired', 'very_shy', 'angry', 'flushed', 'laugh', 'pout', 'surprised', 'scared', 'aegyo', 'ahegao', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'cry', 'pain', 'exhausted']);
         for (const id of ['event_seoyeon_succulent', 'event_yuna_reading']) {
             const cg = GalleryData.cg[lang].filter(cg => cg.id === id);
@@ -47,7 +47,7 @@ test('every authored scene and localized gallery image has a real matching asset
     const result = inspect();
     assert.deepEqual(result.errors, []);
     assert.equal(new Set(result.ledger.map(row => row.id)).size, result.rows.length);
-    assert.ok(result.ledger.every(row => Object.keys(row.dialogueHashes).length === 8));
+    assert.ok(result.ledger.every(row => Object.keys(row.dialogueHashes).length === 9));
 });
 
 test('departed speakers, remote messages and room transitions retain the corrected visual bindings', () => {
@@ -73,7 +73,7 @@ test('departed speakers, remote messages and room transitions retain the correct
 
 test('outfit variants never lower or raise existing expression unlock thresholds', () => {
     const { GalleryData } = loadCorpus();
-    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         for (const [id, outfits] of Object.entries(GalleryData.OUTFIT_EXPRESSIONS)) {
             const char = GalleryData.getCharacter(lang, id);
             const base = char.expressions.filter(expr => expr !== 'exhausted' && !/^(date|home)_/.test(expr) && !/_[0-9]{2}$/.test(expr));

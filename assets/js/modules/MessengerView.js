@@ -45,6 +45,7 @@ const MESSENGER_LABELS = Object.freeze({
     en: { panel: 'Messenger chat', typing: 'typing…', unread: 'Delivered', read: 'Read' },
     ja: { panel: 'メッセンジャー', typing: '入力中', unread: '', read: '既読' },
     zh: { panel: '聊天记录', typing: '正在输入', unread: '未读', read: '已读' },
+    'zh-tw': { panel: '聊天記錄', typing: '正在輸入', unread: '未讀', read: '已讀' },
     es: { panel: 'Chat de mensajería', typing: 'escribiendo…', unread: 'Entregado', read: 'Leído' },
     fr: { panel: 'Messagerie', typing: 'écrit…', unread: 'Distribué', read: 'Lu' },
     de: { panel: 'Messenger-Chat', typing: 'schreibt…', unread: 'Zugestellt', read: 'Gelesen' },
@@ -56,6 +57,7 @@ const MESSENGER_CONTACT_NAMES = Object.freeze({
     ko: { Seoyeon: '서연', Yuna: '유나', Dain: '다인', Haeun: '하은' },
     ja: { Seoyeon: 'ソヨン', Yuna: 'ユナ', Dain: 'ダイン', Haeun: 'ハウン' },
     zh: { Seoyeon: '书妍', Yuna: '由娜', Dain: '多因', Haeun: '夏恩' },
+    'zh-tw': { Seoyeon: '書妍', Yuna: '由娜', Dain: '多因', Haeun: '夏恩' },
     default: { Seoyeon: 'Seoyeon', Yuna: 'Yuna', Dain: 'Dain', Haeun: 'Haeun' }
 });
 
@@ -81,7 +83,8 @@ class MessengerView {
     }
 
     _lang() {
-        const lang = String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().split('-')[0];
+        const rawLang = String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-');
+        const lang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0];
         return MESSENGER_LABELS[lang] ? lang : 'en';
     }
 

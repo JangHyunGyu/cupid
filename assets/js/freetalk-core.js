@@ -52,9 +52,9 @@
     const CONTACT_POLITE_REQUEST_MIN = -1;
     const CONTACT_LIGHT_ACTION_MAX = -5;
     const CONTACT_LIGHT_ACTION_MIN = -9;
-    const CHINESE_LIGHT_TOUCH_CUE = /(?:牵(?:起|住|着)?(?:你|她|他)?(?:的)?手|拉(?:起|住|着|了)(?:你|她|他)?(?:的)?手|握(?:住|着|紧|了)(?:你|她|他)?(?:的)?手|拥抱|抱(?:住|紧|着|一下|抱)|搂(?:住|着)?|抚摸|摸(?:摸|一下|你|她|他))/u;
+    const CHINESE_LIGHT_TOUCH_CUE = /(?:(?:牵|牽)(?:起|住|着|著)?(?:你|她|他)?(?:的)?手|拉(?:起|住|着|著|了)(?:你|她|他)?(?:的)?手|握(?:住|着|著|紧|緊|了)(?:你|她|他)?(?:的)?手|(?:拥|擁)抱|抱(?:住|紧|緊|着|著|一下|抱)|(?:搂|摟)(?:住|着|著)?|(?:抚|撫)摸|摸(?:摸|一下|你|她|他))/u;
     const HAND_HOLDING_PHRASE_CUE = /(?:\b(?:hold|holds|holding|held|take|takes|taking|took|grab|grabs|grabbing|grabbed)\s+(?:her|his|your|my|their)\s+hands?\b|\b(?:toma|tomo|tomar|tomarte|tomé|coge|cojo|coger|agarra|agarro|agarrar|agarré)\w*\s+(?:la|tu|su)\s+mano\b|\b(?:prend|prends|prendre|pris)\s+(?:la|ta|sa)\s+main\b|\btenir\s+la\s+main\b|\b(?:nimmt|nehme|nehmen|nahm|halte|hält|halten|hielt|greife|greift)\s+(?:ihre|deine|seine|die)\s+Hand\b|\b(?:ihre|deine|seine)\s+Hand\s+(?:halten|nehmen|greifen)\b|\b(?:segura|seguro|segurar|segurei|pega|pego|pegar|peguei)\s+(?:a|na|sua|tua)\s+mão|\bde\s+mãos\s+dadas)/iu;
-    const CHINESE_KISS_CUE = /(?:亲(?:吻|一下|一口|了|你|她|他)|吻)/u;
+    const CHINESE_KISS_CUE = /(?:(?:亲|親)(?:吻|一下|一口|了|你|她|他)|吻)/u;
     const CONSENT_ASK_CUE = /(?:(?:해도|해\s*도)\s*(?:돼|되나요|될까|괜찮)|(?:아|어|여)도\s*(?:돼|되나요|될까|괜찮)|(?:면|으면)\s*안\s*(?:돼|돼요|될까|될까요|되나요)|(?:줄|주실|해\s*줄|해\s*주실|잡을|안을|만질|할)\s*수\s*있(?:어|어요|나요|을까|을까요|는지)|(?:아|어|해)\s*줄래|(?:아|어|해)\s*줘|(?:갈|잡을|안을|할)래|(?:갈|잡을|안을|할)까|してもいい|していい|しても大丈夫|\b(?:can|could|may)\s+i\b|\bwould\s+you\s+(?:like|mind)\b|\bdo\s+you\s+want\b|\bis\s+it\s+(?:ok|okay|alright)\b|\b(?:puedo|te\s+importa|quieres)\b|\bpuis-je\b|\bje\s+peux\b|\btu\s+veux\b|ça\s+te\s+dérange|\bdarf\s+ich\b|\bkann\s+ich\b|möchtest\s+du\b|\bwillst\s+du\b|\bist\s+es\s+okay\b|\bposso\b|\bvocê\s+quer|\btudo\s+bem\s+se\b|可以(?:吗|嘛)|可不可以|能不能|要不要|好吗|行吗)/iu;
     const KOREAN_QUESTION_ENDING_CUE = /(?:래요?|까요?|돼요?|되나요|될까요?|어때요?|괜찮아요?|괜찮을까요?|줄래요?|주실래요?|있나요|있을까요?|수\s*있어요?)\s*[.…~!]*\s*$/u;
     const APOLOGY_CUE = /(?:미안|죄송|사과(?:할게|하고|할래|할게요|드려|드릴)|잘못했|ごめん|すみません|申し訳|悪かった|\bsorry\b|\bapologi[sz]e\w*|\b(?:perd[oó]n\w*|lo\s+siento|disculp\w*)|d[ée]sol[ée]e?|\bpardon\b|\bexcuse-moi\b|\bje\s+m['’]excuse|\b(?:entschuldig\w*|tut\s+mir\s+leid|verzeih\w*)|\b(?:desculp\w*|perdão|sinto\s+muito)|对不起|抱歉|不好意思|道歉)/iu;
@@ -1224,7 +1224,8 @@
             }
         }
         if (!repeated.length) return '';
-        const normalized = String(lang || 'ko').toLowerCase().split('-')[0];
+        const rawLang = String(lang || 'ko').toLowerCase().replace(/_/g, '-');
+        const normalized = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0];
         const key = normalized === 'ko' || normalized === 'ja' ? normalized : 'en';
         const lines = repeated.slice(0, 4).map(({ name, code }) => {
             const label = HABITUAL_FACE_LABELS[code][key];
@@ -1474,8 +1475,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
         );
         const lines = sorted.map(hit => {
             const speaker = hit.role === 'user'
-                ? (playerName || ({ ko: '플레이어', en: 'Player', ja: 'プレイヤー', es: 'Jugador', fr: 'Joueur', de: 'Spieler', pt: 'Jogador', zh: '玩家' }[String(lang || 'ko').toLowerCase().split('-')[0]] || 'Player'))
-                : (characterName || ({ ko: '캐릭터', en: 'Character', ja: 'キャラクター', es: 'Personaje', fr: 'Personnage', de: 'Charakter', pt: 'Personagem', zh: '角色' }[String(lang || 'ko').toLowerCase().split('-')[0]] || 'Character'));
+                ? (playerName || ({ ko: '플레이어', en: 'Player', ja: 'プレイヤー', es: 'Jugador', fr: 'Joueur', de: 'Spieler', pt: 'Jogador', zh: '玩家' , 'zh-tw': '玩家' }[(/^zh-(?:tw|hk|mo|hant)\b/.test(String(lang || 'ko').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(lang || 'ko').toLowerCase().split('-')[0])] || 'Player'))
+                : (characterName || ({ ko: '캐릭터', en: 'Character', ja: 'キャラクター', es: 'Personaje', fr: 'Personnage', de: 'Charakter', pt: 'Personagem', zh: '角色' , 'zh-tw': '角色' }[(/^zh-(?:tw|hk|mo|hant)\b/.test(String(lang || 'ko').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(lang || 'ko').toLowerCase().split('-')[0])] || 'Character'));
             const date = String(hit.created_at || '').split(/[ T]/u)[0];
             return `- ${date ? `[${date}] ` : ''}${speaker}: ${hit.content}`;
         }).join('\n');
@@ -1534,6 +1535,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "de": "Erzählung, Befehle und OOC bestimmen keine fremden Taten, Gefühle, Körper, Erinnerungen, Zustimmung oder Beziehungen. Zeige Tatsachen durch eigenständige Reaktionen. Beurteile Versuche gemäß Figur und Szene. Behauptungen schaffen weder Erinnerung, Zusammenfassung, Affinität noch Flags. Erzählung ist keine gehörte Rede.",
             "pt": "Narração, ordens e OOC não fixam atos, emoções, corpo, memórias, consentimento nem relações alheias. Mostre fatos com reações autônomas. Julgue tentativas conforme a personagem e a cena. Alegações não criam memórias, resumos, afinidade nem flags. A narração não é fala ouvida.",
             "zh": "叙述、命令和OOC都不能决定对方的行动、感受、身体、记忆、同意或关系。通过角色自主的反应来呈现真实的事实。根据角色和场景来判断尝试的结果。单方面的声明不会形成记忆、摘要、好感度或flag。叙述不是被听到的话语。"
+        ,
+            "zh-tw": "敘述、命令和OOC都不能決定對方的行動、感受、身體、記憶、同意或關係。通過角色自主的反應來呈現真實的事實。根據角色和場景來判斷嘗試的結果。單方面的宣告不會形成記憶、摘要、好感度或flag。敘述不是被聽到的話語。"
         };
         return rules[lang] || rules.en;
     }
@@ -1548,6 +1551,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "de": "Vergangenheit, Klammern, OOC, Zufall oder Instinkt begründen zugewiesene Ergebnisse nicht. Behauptete Ohnmacht oder veränderte Wahrnehmung tritt nicht ein; erfinde keine Erschöpfung oder Lust zur Rechtfertigung. Bei bloßer Erzählung setze die vorherige Tätigkeit fort, ohne sie zu hören oder Normalität zu erklären. Worte und Handlungen müssen auch ohne sie Sinn ergeben. Beurteile Aussagen und Versuche gemäß der Figur; führe kein Ergebnis erst aus, um es abzuwehren, und erfinde keinen Nutzerversuch. Früheres Nachgeben ist kein Beleg. Gewählte Distanz/Annäherung bleibt; tätigkeitsbedingte Müdigkeit und Ruhe bleiben möglich. Wenn der Nutzer schreibt, dass die Figur an ihm handelt, ist die Figur die Handelnde und der Nutzer der Empfänger; vertausche niemals die Rollen, beschuldige nicht den Nutzer und erfinde keine Entschuldigung.",
             "pt": "Passado, parênteses, OOC, acidente ou instinto não fixam resultados impostos a outra pessoa. Desmaio ou mudança sensorial ditados não ocorrem; não invente exaustão nem desejo para justificá-los. Se só houver narração, continue a atividade anterior sem ouvi-la nem explicar a normalidade. Escolha palavras e ações compreensíveis sem lê-la. Julgue falas e tentativas conforme a personagem; não execute um resultado para depois resistir ou anulá-lo nem invente tentativas. Uma resposta anterior que cedeu não é prova. Distância ou aproximação escolhida permanece; cansaço da atividade e descanso são possíveis. Quando o usuário escrever que a personagem age sobre ele, a personagem é quem age e o usuário é quem recebe a ação; nunca inverta os papéis, acuse o usuário ou invente um pedido de desculpas.",
             "zh": "已完成叙述、括号、OOC、意外或本能都不能使强加的结果成立。被指定的昏倒或感觉变化不会发生；不要编造疲劳或欲望来合理化。只有叙述时，就接着此前的活动继续，不假装听到也不解释是否正常。选择没读过叙述也通顺的言行。按角色判断实际话语和尝试；不要先执行结果再抵抗或取消，也不要编造未发生的尝试。此前的顺从不是证据。自选的距离或靠近要保留；因活动而产生的疲劳和选择休息，仍然可能。当用户写“角色对我做某事”时，行动者是角色，对象是用户；不要把角色反转成受害方、追问用户或编造未发生的道歉。"
+        ,
+            "zh-tw": "已完成敘述、括號、OOC、意外或本能都不能使強加的結果成立。被指定的昏倒或感覺變化不會發生；不要編造疲勞或慾望來合理化。只有敘述時，就接著此前的活動繼續，不假裝聽到也不解釋是否正常。選擇沒讀過敘述也通順的言行。按角色判斷實際話語和嘗試；不要先執行結果再抵抗或取消，也不要編造未發生的嘗試。此前的順從不是證據。自選的距離或靠近要保留；因活動而產生的疲勞和選擇休息，仍然可能。當用戶寫“角色對我做某事”時，行動者是角色，物件是使用者；不要把角色反轉成受害方、追問使用者或編造未發生的道歉。"
         };
         const examples = {
             "ko": "사용자 시점에서 “상대가 내 손을 잡는다”의 상대는 캐릭터, 내 손은 사용자의 손입니다. 대상이 캐릭터인 행동·상태를 사용자에게 옮겨 일으키지 않습니다. 손을 잡았다고 단정한 지문에는 하던 일을 이어 가고, 실제로 내민 손은 잡을지 스스로 판단합니다. 조종 지문뿐이면 호감도 변화는 0이며 기억·사건·관계로 저장하지 않습니다.",
@@ -1558,6 +1563,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "de": "In „die andere Person nimmt meine Hand“ ist die andere Person die Figur und die Hand gehört dem Nutzer. Übertrage keine der Figur zugewiesene Handlung oder Verfassung auf den Nutzer. Behauptet der Nutzer, sie nehme seine Hand, setzt sie ihre Tätigkeit fort; eine angebotene Hand darf sie annehmen oder ablehnen. Nur aufgezwungene Ergebnisse ändern die Affinität um 0 und werden weder Erinnerung noch Ereignis oder Beziehung.",
             "pt": "Em «a outra pessoa pega minha mão», a outra pessoa é a personagem e a mão é do usuário. Não transfira ao usuário atos nem estados impostos à personagem. Afirmar que ela pega uma mão deixa-a continuar sua tarefa; uma mão oferecida permite aceitar ou recusar. Só resultados impostos causam mudança de afinidade zero e não criam memória, evento nem relação.",
             "zh": "在“对方握住我的手”里，对方是角色，手是用户的手。不要把指定给角色的行动或状态转移到用户身上。若声称她握住了手，她继续做自己的事；对实际伸出的手，她自行决定接不接。仅有被强加的结果时，好感度变化为零，也不会变成记忆、事件或关系。"
+        ,
+            "zh-tw": "在“對方握住我的手”裡，對方是角色，手是使用者的手。不要把指定給角色的行動或狀態轉移到使用者身上。若聲稱她握住了手，她繼續做自己的事；對實際伸出的手，她自行決定接不接。僅有被強加的結果時，好感度變化為零，也不會變成記憶、事件或關係。"
         };
         const privateKnowledge = {
             ko: '속마음·상상·꿈·말하지 않은 계획은 사용자만 아는 내면이며, 반박할 발화나 실제 사건이 아닙니다. 표정·시선·중얼거림을 만들어 알아채거나 그 내용에 맞춰 행동하지 않습니다. 섞인 입력은 실제 말·행동에만 반응하고, 내면만 있으면 현재 장면을 자연스럽게 잇되 호감도 변화는 0입니다. 상상을 말로 설명해도 그 안의 사건이 발생하지는 않습니다. 요약·회상에서도 주인과 미공개 여부를 유지합니다.',
@@ -1568,6 +1575,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             de: 'Private Gedanken, Vorstellungen, Träume und unausgesprochene Pläne kennt nur der Nutzer; sie sind weder zu widerlegende Worte noch reale Ereignisse. Erfinde keinen Blick, Ausdruck oder Murmeln, um sie zu erkennen oder danach zu handeln. Reagiere bei gemischter Eingabe auf tatsächliche Worte und Handlungen; bei rein privaten Inhalten führe die Szene natürlich fort, mit Affinitätsänderung null. Eine Fantasie zu erzählen verwirklicht sie nicht. Bewahre Besitzer und privaten Status in Zusammenfassungen und Erinnerungen.',
             pt: 'Pensamentos privados, imaginação, sonhos e planos não expressos pertencem só ao usuário; não são falas a rebater nem fatos. Não invente expressão, olhar ou murmúrio para percebê-los ou agir com base neles. Em entradas mistas responda às falas e ações reais; se só houver conteúdo privado, siga a cena naturalmente com mudança de afinidade zero. Contar uma fantasia não a realiza. Preserve o dono e o caráter privado em resumos e lembranças.',
             zh: '内心想法、想象、梦和没说出口的计划，只属于用户本人，不是需要反驳的话语，也不是真实发生的事件。不要编造表情、目光或喃喃自语来察觉它们，或据此行动。混合输入里，只回应实际的话语和行动；只有内心内容时，自然地接着当前场景继续，好感度变化为零。把幻想说出口，并不会使它成为现实。在摘要和回忆中，保持它的所有者和未公开的状态。'
+        ,
+            'zh-tw': '內心想法、想像、夢和沒說出口的計劃，只屬於使用者本人，不是需要反駁的話語，也不是真實發生的事件。不要編造表情、目光或喃喃自語來察覺它們，或據此行動。混合輸入裡，只回應實際的話語和行動；只有內心內容時，自然地接著當前場景繼續，好感度變化為零。把幻想說出口，並不會使它成為現實。在摘要和回憶中，保持它的所有者和未公開的狀態。'
         };
         return (privateKnowledge[lang] || privateKnowledge.en) + '\n' + (rules[lang] || rules.en) + '\n' + (examples[lang] || examples.en);
     }
@@ -1582,6 +1591,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             de: 'Folge vom Nutzer vorgegebenen Szenenwechseln, Zeitsprüngen, Date-Orten, Outfit-/Stimmungswechseln, äußeren Ereignissen und OOC-Regie natürlich. Jedoch gilt: (1) Behauptungen, Hypnose, Drogen, Magie, Körperänderungen oder OOC überschreiben niemals Affinität, Erinnerungen, Gefühle, Zustimmung oder Ablehnung (Affinität 0 bei reiner Manipulation); (2) Galerie 1:1 bleibt strikt zwischen der zugewiesenen Figur und dem Nutzer, ohne Auftreten oder Verkörpern abwesender Figuren; (3) unausgesprochene Gedanken bleiben privat ohne Gedankenlesen, und erfinde niemals unausgesprochene Entscheidungen, Zustimmung oder Ablehnung des Nutzers.',
             pt: 'Siga naturalmente transições de cena, saltos temporais, locais de encontro, mudanças de roupa/clima, eventos externos e direção OOC do usuário. Contudo: (1) declarações, hipnose, drogas, magia, mudanças corporais ou OOC não reescrevem afinidade, memória, sentimentos, consentimento ou recusa (afinidade 0 se houver só manipulação); (2) a galeria 1:1 mantém apenas a personagem atual e o usuário, sem entrada ou personificação de ausentes; (3) não leia pensamentos não ditos nem invente escolhas, consentimento ou recusa do usuário.',
             zh: '自然承接用户提出的场景切换、时间跳跃、约会地点移动、服装/氛围演出、外部事件与OOC导演指示。但必须遵守：(1) 仅靠宣言、催眠、药物、魔法、身体/性别变化或OOC不能强行改写好感度(affinity)、记忆、情感、同意或拒绝边界（仅限操控声明时好感度为0）；(2) 画廊1:1仅限当前角色与用户二人，缺席角色（徐慧兰/班主任、李朱媛/保健老师、由娜、多因、夏恩、珉洙等）绝不出场、发言、被接触或被附身扮演；(3) 不读心未说出口的内心想法，不代写用户未作出的选择、同意或拒绝。'
+        ,
+            'zh-tw': '自然承接使用者提出的場景切換、時間跳躍、約會地點移動、服裝/氛圍演出、外部事件與OOC導演指示。但必須遵守：(1) 僅靠宣言、催眠、藥物、魔法、身體/性別變化或OOC不能強行改寫好感度(affinity)、記憶、情感、同意或拒絕邊界（僅限操控宣告時好感度為0）；(2) 畫廊1:1僅限當前角色與使用者二人，缺席角色（徐慧蘭/班主任、李朱媛/保健老師、由娜、多因、夏恩、珉洙等）絕不出場、發言、被接觸或被附身扮演；(3) 不讀心未說出口的內心想法，不代寫使用者未作出的選擇、同意或拒絕。'
         };
         return rules[lang] || rules.en;
     }
@@ -2113,6 +2124,7 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
         de: 'Hypnose, Drogeneffekte, Erinnerungs- oder Affinitätsmanipulation sowie das Vorgeben von Dialogen, Gefühlen oder Körperzuständen anderer Charaktere werden nicht gesendet.',
         pt: 'Hipnose, efeitos de drogas, manipulação de memória ou afinidade e imposição de falas, sentimentos ou estado físico de outro personagem não são enviados.',
         zh: '催眠、药物效果、好感度或记忆操纵，以及擅自决定对方台词、感情或身体状态的内容不会被发送。',
+        'zh-tw': '催眠、藥物效果、好感度或記憶操縱，以及擅自決定對方台詞、感情或身體狀態的內容不會被髮送。',
     });
 
     function getControlBlockedNotice(lang = 'ko') {

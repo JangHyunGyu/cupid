@@ -9,7 +9,7 @@ const { readPlainMedia } = require('../scripts/lib/read-plain-media.cjs');
 const root = path.resolve(__dirname, '..');
 const characterIds = ['seyoun', 'yuna', 'dain', 'teacher', 'nurse', 'haeun'];
 const dedicatedAssetIds = ['seyoun', 'yuna', 'dain', 'teacher', 'nurse', 'haeun', 'minsu'];
-const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 
 function read(relativePath) {
     return fs.readFileSync(path.join(root, relativePath));

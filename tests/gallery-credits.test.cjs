@@ -81,7 +81,7 @@ test('chat-logs outbox attaches viewerIdentityProof from HaremLogIdentity and pr
 });
 test('gallery modal renders full 8-locale Harem parity with attendance check-in, progress bar, guest bonus, and renewed notice copy',async()=>{
  const flatten=el=>[el.textContent||'',...(el.children||[]).map(flatten)].join('\n');
- for(const lang of ['ko','en','ja','es','fr','de','pt','zh']){
+ for(const lang of ['ko','en','ja','es','fr','de','pt', 'zh', 'zh-tw']){
   const f=fixture();f.root.GAME_LANG=lang;await f.api.refresh();f.api.open();
   const dlg=f.nodes.find(n=>n.tag==='dialog'&&String(n.className).includes('cupid-gallery-credit-dialog'));
   assert.ok(dlg&&dlg.open,`${lang}: gallery dialog opens`);

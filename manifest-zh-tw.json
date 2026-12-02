@@ -1,0 +1,38 @@
+{
+    "name": "Cupid：免費網頁視覺小說",
+    "short_name": "Cupid",
+    "description": "直接在瀏覽器裡免費暢玩校園戀愛視覺小說，無需下載，也無需註冊。",
+    "start_url": "/index-zh-tw",
+    "display": "fullscreen",
+    "background_color": "#1a1a2e",
+    "theme_color": "#e94560",
+    "orientation": "any",
+    "lang": "zh-TW",
+    "icons": [
+        {
+            "src": "favicon.ico",
+            "sizes": "48x48",
+            "type": "image/x-icon"
+        },
+        {
+            "src": "favicon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "favicon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "categories": [
+        "games",
+        "entertainment"
+    ],
+    "id": "/index-zh-tw",
+    "scope": "/",
+    "display_override": [
+        "fullscreen",
+        "standalone"
+    ]
+}

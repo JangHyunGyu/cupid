@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const root = path.resolve(__dirname, '../assets/js/i18n');
-const languages = ['en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const names = { en: 'Sojeong', ja: 'ソジョン', es: 'Sojeong', fr: 'Sojeong', de: 'Sojeong', pt: 'Sojeong', zh: '素晶' };
 const years = {
     en: [/Four years/, /Five years/], ja: [/四年/, /五年/],

@@ -62,7 +62,7 @@
     var p = window.location.pathname;
     var lang = p.includes('-es') ? 'es' : p.includes('-ja') ? 'ja'
              : p.includes('-fr') ? 'fr' : p.includes('-de') ? 'de'
-             : p.includes('-pt') ? 'pt' : p.includes('-zh') ? 'zh' : p.includes('-en') ? 'en' : 'ko';
+             : p.includes('-pt') ? 'pt' : p.includes('-zh-tw') ? 'zh-tw' : p.includes('-zh') ? 'zh' : p.includes('-en') ? 'en' : 'ko';
     var APP_ID = lang === 'ko' ? 'cupid' : 'cupid-' + lang;
     var _lastError = '';
     var _errorCount = 0;
@@ -142,7 +142,8 @@
 
 window.__cupidShowGalleryLoadError = function() {
     if (document.querySelector('[data-cupid-gallery-load-error]')) return;
-    var pageLang = String(document.documentElement.lang || 'ko').toLowerCase().split('-')[0];
+    var rawPageLang = String(document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-');
+    var pageLang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawPageLang) ? 'zh-tw' : rawPageLang.split('-')[0];
     var copies = {
         ko: {
             title: '갤러리를 불러오지 못했습니다',
@@ -183,6 +184,12 @@ window.__cupidShowGalleryLoadError = function() {
             title: '图鉴加载失败',
             message: '请检查网络连接，然后刷新页面。',
             retry: '重新加载'
+        }
+    ,
+        'zh-tw': {
+            title: '圖鑑載入失敗',
+            message: '請檢查網路連線，然後重新整理頁面。',
+            retry: '重新載入'
         }
     };
     var copy = copies[pageLang] || copies.en;

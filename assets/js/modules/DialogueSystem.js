@@ -227,7 +227,7 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
 
         // 이 캐릭터가 플레이어 이름을 알고 있는지 확인
         const nameKnown = charKey && this.stateManager.getFlag(`knows_name_${charKey.toLowerCase()}`);
-        const defaultTitle = { es: "alumno nuevo", ja: "転校生", en: "transfer student", fr: "nouvel élève", de: "neuer Schüler", pt: "aluno novo", zh: "转学生" }[lang] || "전학생";
+        const defaultTitle = { es: "alumno nuevo", ja: "転校生", en: "transfer student", fr: "nouvel élève", de: "neuer Schüler", pt: "aluno novo", zh: "转学生" , 'zh-tw': "轉學生" }[lang] || "전학생";
 
         let processedText = text;
 
@@ -270,11 +270,12 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
             de: { Seoyeon: "Seoyeon", Yuna: "Yuna", Dain: "Dain", Teacher: "Klassenlehrerin", Nurse: "Schulkrankenschwester" },
             pt: { Seoyeon: "Seoyeon", Yuna: "Yuna", Dain: "Dain", Teacher: "Professora da turma", Nurse: "Enfermeira escolar" },
             zh: { Seoyeon: "书妍", Yuna: "由娜", Dain: "多因", Teacher: "班主任", Nurse: "保健老师" },
+            'zh-tw': { Seoyeon: "書妍", Yuna: "由娜", Dain: "多因", Teacher: "班主任", Nurse: "保健老師" },
             ko: { Seoyeon: "서연", Yuna: "유나", Dain: "다인", Teacher: "담임선생님", Nurse: "보건선생님" }
         };
         const charNames = charNamesByLang[lang] || charNamesByLang.ko;
 
-        let listStr = { es: "\n\n[Estado de Afinidad]\n", ja: "\n\n[好感度状況]\n", en: "\n\n[Affinity Status]\n", fr: "\n\n[État de l’affinité]\n", de: "\n\n[Zuneigungsstatus]\n", pt: "\n\n[Status de Afinidade]\n", zh: "\n\n[好感度状况]\n" }[lang] || "\n\n[호감도 현황]\n";
+        let listStr = { es: "\n\n[Estado de Afinidad]\n", ja: "\n\n[好感度状況]\n", en: "\n\n[Affinity Status]\n", fr: "\n\n[État de l’affinité]\n", de: "\n\n[Zuneigungsstatus]\n", pt: "\n\n[Status de Afinidade]\n", zh: "\n\n[好感度状况]\n" , 'zh-tw': "\n\n[好感度狀況]\n" }[lang] || "\n\n[호감도 현황]\n";
 
         for (const [key, name] of Object.entries(charNames)) {
             // 만난 적 없는 캐릭터는 건너뛰기
@@ -600,9 +601,7 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
                         const img = document.createElement('img');
                         img.src = imagePart;
                         img.className = 'chat-image';
-                        const imageLang = String(window.GAME_LANG || document.documentElement.lang || 'ko')
-                            .toLowerCase()
-                            .split('-')[0];
+                        const imageLang = (/^zh-(?:tw|hk|mo|hant)\b/.test(String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().split('-')[0]);
                         img.alt = {
                             ko: '첨부 이미지',
                             en: 'Attached image',
@@ -612,6 +611,8 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
                             de: 'Angehängtes Bild',
                             pt: 'Imagem anexada',
                             zh: '附带图片'
+                        ,
+                            'zh-tw': '附帶圖片'
                         }[imageLang] || 'Attached image';
                         img.onclick = () => {
                             if (window.openImageModal) window.openImageModal(imagePart);

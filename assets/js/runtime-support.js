@@ -234,11 +234,14 @@
         de: ['Browser-Update erforderlich', 'Dieser Browser kann das Spiel nicht ausführen. Aktualisiere deinen Browser und das Betriebssystem deines Geräts. Wenn keine Updates verfügbar sind, öffne das Spiel auf einem anderen Gerät.'],
         pt: ['Atualize seu navegador', 'Este navegador não consegue executar o jogo. Atualize o navegador e o sistema operacional do dispositivo. Se não houver atualizações disponíveis, abra o jogo em outro dispositivo.'],
         zh: ['需要更新浏览器', '当前浏览器无法运行本游戏。请把浏览器和设备的操作系统更新到最新版本。如果无法更新，请换一台设备打开游戏。']
+    ,
+        'zh-tw': ['需要更新瀏覽器', '當前瀏覽器無法執行本遊戲。請把瀏覽器和裝置的作業系統更新到最新版本。如果無法更新，請換一臺裝置開啟遊戲。']
     };
 
     function showNotice() {
         if (!document.body || document.getElementById('cupid-browser-update')) return;
-        var lang = (document.documentElement.lang || 'ko').toLowerCase().split('-')[0];
+        var rawLang = (document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-');
+        var lang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0];
         var copy = copies[lang] || copies.en;
         // Hidden controls must not remain in the keyboard order behind the notice.
         for (var i = 0; i < document.body.children.length; i++) {

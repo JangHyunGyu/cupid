@@ -55,7 +55,7 @@ test('every dynamic confrontation opens with each participant’s own emotion in
     vm.runInContext(fs.readFileSync(path.join(root, 'assets/js/freetalk-core.js'), 'utf8'), context);
     vm.runInContext(fs.readFileSync(path.join(root, 'assets/js/modules/FreeTalkSystem.js'), 'utf8'), context);
     const prototype = context.window.FreeTalkSystem.prototype;
-    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         for (const lead of ['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse']) {
             for (const tempter of ['Seoyeon', 'Yuna', 'Dain'].filter(id => id !== lead)) {
                 const flags = new Set([`route_${lead.toLowerCase()}`, `day4_took_${tempter.toLowerCase()}_counteroffer`]);

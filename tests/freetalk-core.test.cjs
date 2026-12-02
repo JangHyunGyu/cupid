@@ -431,7 +431,7 @@ test('non-Korean affinity rubric matches the Korean rubric in bands and strictne
     // 같은 -50~+5 범위와 감점 구간, +1~+5 상승 구간을 쓴다.
     assert.deepEqual(ranges(ko), ['-50~+5', '-2~-4', '-5~-9', '-10~-20', '-21~-35', '-36~-50', '+1~+5']);
     assert.deepEqual(ranges(en), ranges(ko));
-    for (const lang of ['ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         assert.equal(core.buildAffinityChangeGuidance(lang), en, `${lang} shares the English rubric`);
     }
     // 한국어는 "실제 좋아지면 +1~+5"로 상승을 열어 두므로 영어도 'only/truly'로 조이지 않는다.
@@ -1042,7 +1042,7 @@ test('gallery runtime wires incident planning, persistence, and AI payload parsi
 });
 
 test('character agency survives declarative input and memory without changing stable cache lineage', () => {
-    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const rule = core.buildCharacterAgencyRule(lang);
         const turnRule = core.buildCharacterAgencyTurnRule(lang);
         assert.ok(rule && rule.includes('OOC'), `${lang}: missing localized agency rule`);
@@ -1455,7 +1455,7 @@ test('day-five confrontation uses two-speaker rendering, bounded recovery, and c
         pt: ['perguntas diretamente', 'levando as duas', 'culpa', 'desejo de ficar com o protagonista'],
         zh: ['直接质问他', '脚踏两条船', '愧疚', '想留住主角并被他选择']
     };
-    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const i18n = JSON.parse(read(`assets/js/i18n/${lang}/day5_1_morning.json`));
         const groupScene = i18n.morning5_counteroffer_group_talk;
         assert.ok(groupScene?.text && groupScene?.context && groupScene?.personality && groupScene?.buttonText,
@@ -1540,7 +1540,7 @@ test('day-two student rivalry and day-three adult social groups use the highest-
     assert.equal(day3.haeun_freetalk.maxTurns, 5);
     assert.equal(day3.haeun_freetalk.next, 'haeun_affinity_check');
 
-    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const day2I18n = JSON.parse(read(`assets/js/i18n/${lang}/day2_3_afterschool.json`));
         const day3I18n = JSON.parse(read(`assets/js/i18n/${lang}/day3_3_afterschool.json`));
         for (const id of Object.keys(studentGroups)) {
@@ -2801,7 +2801,7 @@ test('habitual face repeat hint fires for 3 consecutive habitual faces (solo and
 });
 
 test('gallery freetalk enables scene transitions while keeping affinity, hypnosis, absent-NPC 1:1, and main story agency strict', () => {
-    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const galleryRule = core.buildGallerySceneTransitionTurnRule(lang);
         assert.ok(galleryRule.length > 60, `${lang}: expected non-empty gallery scene transition rule`);
         assert.ok(galleryRule.includes('1:1'), `${lang}: expected strict 1:1 absent-NPC guard`);

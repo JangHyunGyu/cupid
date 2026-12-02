@@ -19,10 +19,12 @@
                 window.CupidStorage.setItem(K, P);
                 return;
             }
-            var M = { ko: '/', en: 'index-en', es: 'index-es', ja: 'index-ja', fr: 'index-fr', de: 'index-de', pt: 'index-pt', zh: 'index-zh' };
+            var M = { ko: '/', en: 'index-en', es: 'index-es', ja: 'index-ja', fr: 'index-fr', de: 'index-de', pt: 'index-pt', zh: 'index-zh', 'zh-tw': 'index-zh-tw' };
             var s = window.CupidStorage.getItem(K);
             if (!s) {
-                s = (navigator.language || '').split('-')[0].toLowerCase();
+                var rawLang = (navigator.language || '').toLowerCase();
+                if (/^zh-(tw|hk|mo|hant)/.test(rawLang)) s = 'zh-tw';
+                else s = rawLang.split('-')[0];
                 if (!M[s]) s = 'en';
                 window.CupidStorage.setItem(K, s);
             }
@@ -73,6 +75,7 @@
     <link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/index-de">
     <link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/index-pt">
     <link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/index-zh">
+    <link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/index-zh-tw">
     <link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/">
     <link rel="canonical" href="https://cupid.archerlab.dev/">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -159,7 +162,8 @@
                     "fr",
                     "de",
                     "pt",
-                    "zh-CN"
+                    "zh-CN",
+                    "zh-TW"
                 ],
                 "isAccessibleForFree": true,
                 "offers": {
@@ -191,7 +195,8 @@
                     "fr",
                     "de",
                     "pt",
-                    "zh-CN"
+                    "zh-CN",
+                    "zh-TW"
                 ],
                 "publisher": {
                     "@id": "https://archerlab.dev/#organization"
@@ -1012,6 +1017,9 @@
                 </a>
                 <a href="index-zh" class="lang-combo-option" onclick="window.CupidStorage.setItem('cupid:language','zh')">
                     <span class="lang-flag">🇨🇳</span> 简体中文
+                </a>
+                <a href="index-zh-tw" class="lang-combo-option" onclick="window.CupidStorage.setItem('cupid:language','zh-tw')">
+                    <span class="lang-flag">🇹🇼</span> 繁體中文
                 </a>
             </div>
         </div>

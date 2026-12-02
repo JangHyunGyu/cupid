@@ -436,26 +436,26 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         const hasFlag = (name) => !!(this.stateManager && typeof this.stateManager.getFlag === 'function' && this.stateManager.getFlag(name));
 
         const CHAR_LABELS = {
-            seo: { ko: '서연', en: 'Seoyeon', ja: 'ソヨン', es: 'Seoyeon', fr: 'Seoyeon', de: 'Seoyeon', pt: 'Seoyeon', zh: '书妍' },
-            yuna: { ko: '유나', en: 'Yuna', ja: 'ユナ', es: 'Yuna', fr: 'Yuna', de: 'Yuna', pt: 'Yuna', zh: '由娜' },
-            dain: { ko: '다인', en: 'Dain', ja: 'ダイン', es: 'Dain', fr: 'Dain', de: 'Dain', pt: 'Dain', zh: '多因' },
-            teacher: { ko: '담임선생님', en: 'Homeroom Teacher', ja: '担任の先生', es: 'Profesora', fr: 'Professeure principale', de: 'Klassenlehrerin', pt: 'Professora', zh: '班主任' },
-            nurse: { ko: '보건선생님', en: 'School Nurse', ja: '保健室の先生', es: 'Enfermera', fr: 'Infirmière', de: 'Schulkrankenschwester', pt: 'Enfermeira', zh: '保健老师' },
-            haeun: { ko: '하은', en: 'Haeun', ja: 'ハウン', es: 'Haeun', fr: 'Haeun', de: 'Haeun', pt: 'Haeun', zh: '夏恩' }
+            seo: { ko: '서연', en: 'Seoyeon', ja: 'ソヨン', es: 'Seoyeon', fr: 'Seoyeon', de: 'Seoyeon', pt: 'Seoyeon', zh: '书妍' , 'zh-tw': '書妍' },
+            yuna: { ko: '유나', en: 'Yuna', ja: 'ユナ', es: 'Yuna', fr: 'Yuna', de: 'Yuna', pt: 'Yuna', zh: '由娜' , 'zh-tw': '由娜' },
+            dain: { ko: '다인', en: 'Dain', ja: 'ダイン', es: 'Dain', fr: 'Dain', de: 'Dain', pt: 'Dain', zh: '多因' , 'zh-tw': '多因' },
+            teacher: { ko: '담임선생님', en: 'Homeroom Teacher', ja: '担任の先生', es: 'Profesora', fr: 'Professeure principale', de: 'Klassenlehrerin', pt: 'Professora', zh: '班主任' , 'zh-tw': '班主任' },
+            nurse: { ko: '보건선생님', en: 'School Nurse', ja: '保健室の先生', es: 'Enfermera', fr: 'Infirmière', de: 'Schulkrankenschwester', pt: 'Enfermeira', zh: '保健老师' , 'zh-tw': '保健老師' },
+            haeun: { ko: '하은', en: 'Haeun', ja: 'ハウン', es: 'Haeun', fr: 'Haeun', de: 'Haeun', pt: 'Haeun', zh: '夏恩' , 'zh-tw': '夏恩' }
         };
 
         const KIND_LABELS = {
-            perfect: { ko: 'PERFECT END', en: 'PERFECT END', ja: 'PERFECT END', es: 'PERFECT END', fr: 'PERFECT END', de: 'PERFECT END', pt: 'PERFECT END', zh: '完美结局' },
-            true: { ko: 'TRUE LOVE END', en: 'TRUE LOVE END', ja: 'TRUE LOVE END', es: 'TRUE LOVE END', fr: 'TRUE LOVE END', de: 'TRUE LOVE END', pt: 'TRUE LOVE END', zh: '真爱结局' },
-            good: { ko: 'GOOD END', en: 'GOOD END', ja: 'GOOD END', es: 'GOOD END', fr: 'GOOD END', de: 'GOOD END', pt: 'GOOD END', zh: '好结局' },
-            lateGood: { ko: 'LATE CONFESSION END', en: 'LATE CONFESSION END', ja: 'LATE CONFESSION END', es: 'LATE CONFESSION END', fr: 'LATE CONFESSION END', de: 'LATE CONFESSION END', pt: 'LATE CONFESSION END', zh: '迟来的告白' },
-            bittersweet: { ko: 'BITTERSWEET END', en: 'BITTERSWEET END', ja: 'BITTERSWEET END', es: 'BITTERSWEET END', fr: 'BITTERSWEET END', de: 'BITTERSWEET END', pt: 'BITTERSWEET END', zh: '苦涩结局' },
-            counteroffer: { ko: 'SHAKEN CHOICE END', en: 'A SHAKEN CHOICE', ja: '揺れた選択 END', es: 'ELECCIÓN INCIERTA', fr: 'CHOIX ÉBRANLÉ', de: 'WANKENDE WAHL', pt: 'ESCOLHA ABALADA', zh: '动摇的选择' },
-            confessFail: { ko: 'CONFESSION REJECTED END', en: 'CONFESSION FAILED', ja: 'CONFESSION FAILED', es: 'CONFESIÓN RECHAZADA', fr: 'DÉCLARATION REFUSÉE', de: 'GESTÄNDNIS GESCHEITERT', pt: 'CONFISSÃO RECUSADA', zh: '告白失败' },
-            friend: { ko: 'FRIEND END', en: 'FRIEND END', ja: 'FRIEND END', es: 'FINAL DE AMISTAD', fr: 'FIN AMITIÉ', de: 'FREUNDSCHAFTS-ENDE', pt: 'FINAL DE AMIZADE', zh: '朋友结局' },
-            mayhem: { ko: 'MAYHEM END', en: 'MAYHEM END', ja: 'MAYHEM END', es: 'FINAL CAÓTICO', fr: 'FIN CHAOS', de: 'CHAOS-ENDE', pt: 'FINAL CAÓTICO', zh: '混乱结局' },
-            unresolved: { ko: 'UNRESOLVED END', en: 'UNRESOLVED END', ja: 'UNRESOLVED END', es: 'FINAL INCONCLUSO', fr: 'FIN IRRÉSOLUE', de: 'UNGELÖSTES ENDE', pt: 'FINAL INCONCLUSIVO', zh: '未解结局' },
-            alone: { ko: 'ALONE END', en: 'ALONE END', ja: 'ALONE END', es: 'FINAL EN SOLEDAD', fr: 'FIN SOLITAIRE', de: 'EINSAMES ENDE', pt: 'FINAL SOZINHO', zh: '孤单结局' }
+            perfect: { ko: 'PERFECT END', en: 'PERFECT END', ja: 'PERFECT END', es: 'PERFECT END', fr: 'PERFECT END', de: 'PERFECT END', pt: 'PERFECT END', zh: '完美结局' , 'zh-tw': '完美結局' },
+            true: { ko: 'TRUE LOVE END', en: 'TRUE LOVE END', ja: 'TRUE LOVE END', es: 'TRUE LOVE END', fr: 'TRUE LOVE END', de: 'TRUE LOVE END', pt: 'TRUE LOVE END', zh: '真爱结局' , 'zh-tw': '真愛結局' },
+            good: { ko: 'GOOD END', en: 'GOOD END', ja: 'GOOD END', es: 'GOOD END', fr: 'GOOD END', de: 'GOOD END', pt: 'GOOD END', zh: '好结局' , 'zh-tw': '好結局' },
+            lateGood: { ko: 'LATE CONFESSION END', en: 'LATE CONFESSION END', ja: 'LATE CONFESSION END', es: 'LATE CONFESSION END', fr: 'LATE CONFESSION END', de: 'LATE CONFESSION END', pt: 'LATE CONFESSION END', zh: '迟来的告白' , 'zh-tw': '遲來的告白' },
+            bittersweet: { ko: 'BITTERSWEET END', en: 'BITTERSWEET END', ja: 'BITTERSWEET END', es: 'BITTERSWEET END', fr: 'BITTERSWEET END', de: 'BITTERSWEET END', pt: 'BITTERSWEET END', zh: '苦涩结局' , 'zh-tw': '苦澀結局' },
+            counteroffer: { ko: 'SHAKEN CHOICE END', en: 'A SHAKEN CHOICE', ja: '揺れた選択 END', es: 'ELECCIÓN INCIERTA', fr: 'CHOIX ÉBRANLÉ', de: 'WANKENDE WAHL', pt: 'ESCOLHA ABALADA', zh: '动摇的选择' , 'zh-tw': '動搖的選擇' },
+            confessFail: { ko: 'CONFESSION REJECTED END', en: 'CONFESSION FAILED', ja: 'CONFESSION FAILED', es: 'CONFESIÓN RECHAZADA', fr: 'DÉCLARATION REFUSÉE', de: 'GESTÄNDNIS GESCHEITERT', pt: 'CONFISSÃO RECUSADA', zh: '告白失败' , 'zh-tw': '告白失敗' },
+            friend: { ko: 'FRIEND END', en: 'FRIEND END', ja: 'FRIEND END', es: 'FINAL DE AMISTAD', fr: 'FIN AMITIÉ', de: 'FREUNDSCHAFTS-ENDE', pt: 'FINAL DE AMIZADE', zh: '朋友结局' , 'zh-tw': '朋友結局' },
+            mayhem: { ko: 'MAYHEM END', en: 'MAYHEM END', ja: 'MAYHEM END', es: 'FINAL CAÓTICO', fr: 'FIN CHAOS', de: 'CHAOS-ENDE', pt: 'FINAL CAÓTICO', zh: '混乱结局' , 'zh-tw': '混亂結局' },
+            unresolved: { ko: 'UNRESOLVED END', en: 'UNRESOLVED END', ja: 'UNRESOLVED END', es: 'FINAL INCONCLUSO', fr: 'FIN IRRÉSOLUE', de: 'UNGELÖSTES ENDE', pt: 'FINAL INCONCLUSIVO', zh: '未解结局' , 'zh-tw': '未解結局' },
+            alone: { ko: 'ALONE END', en: 'ALONE END', ja: 'ALONE END', es: 'FINAL EN SOLEDAD', fr: 'FIN SOLITAIRE', de: 'EINSAMES ENDE', pt: 'FINAL SOZINHO', zh: '孤单结局' , 'zh-tw': '孤單結局' }
         };
 
         const EPIGRAPHS = {
@@ -468,6 +468,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Ein einziges Herz, jenseits allen Zögerns gewählt, überdauerte die Jahreszeiten als klarster Frühling.',
                 pt: 'Um único coração escolhido além de qualquer hesitação atravessou as estações como a primavera mais nítida.',
                 zh: '越过所有犹豫选定的唯一心意，穿过四季，化作了最明澈的春天。'
+            ,
+                'zh-tw': '越過所有猶豫選定的唯一心意，穿過四季，化作了最明澈的春天。'
             },
             true: {
                 ko: '서툴렀던 한 주간의 망설임을 지나, 비로소 같은 보폭으로 걷기 시작했다.',
@@ -478,6 +480,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Nach einer Woche voller Zögern fanden eure Schritte endlich denselben Takt.',
                 pt: 'Após uma semana de hesitações desajeitadas, vocês finalmente passaram a caminhar no mesmo ritmo.',
                 zh: '走过笨拙而犹豫的一周，终于真正开始了并肩同行的步伐。'
+            ,
+                'zh-tw': '走過笨拙而猶豫的一週，終於真正開始了並肩同行的步伐。'
             },
             good: {
                 ko: '아직 완벽하지 않아도, 내일을 함께 약속할 수 있는 온기가 손끝에 남았다.',
@@ -488,6 +492,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Vielleicht noch nicht makellos, doch warm genug, um sich das Morgen zu versprechen.',
                 pt: 'Talvez ainda não seja perfeito, mas restou nas mãos o calor bastante para prometer o amanhã.',
                 zh: '或许还不算完美，但指尖已留住足以约定明天的温度。'
+            ,
+                'zh-tw': '或許還不算完美，但指尖已留住足以約定明天的溫度。'
             },
             lateGood: {
                 ko: '한 발 늦은 고백이었지만, 진심이 닿은 자리에서 비로소 두 사람의 계절이 열렸다.',
@@ -498,6 +504,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Einen Herzschlag zu spät, doch ehrlich genug, um eure eigene Jahreszeit zu beginnen.',
                 pt: 'Com um compasso de atraso, mas sincero o bastante para abrir enfim a estação de vocês.',
                 zh: '虽迟了一步的告白，却在真心相触的那一刻开启了只属于两人的季节。'
+            ,
+                'zh-tw': '雖遲了一步的告白，卻在真心相觸的那一刻開啟了只屬於兩人的季節。'
             },
             counteroffer: {
                 ko: '흔들린 시선 끝에서 놓쳐 버린 온기는, 뒤늦은 후회 속에서만 선명하게 남았다.',
@@ -508,6 +516,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Die Wärme, die im Zögern entglitt, bleibt nur in der späten Reue scharf gezeichnet.',
                 pt: 'O calor que escapou onde o olhar vacilou permaneceu nítido apenas no arrependimento tardio.',
                 zh: '在视线动摇处失落的温度，只能在迟来的懊悔里清晰留存。'
+            ,
+                'zh-tw': '在視線動搖處失落的溫度，只能在遲來的懊悔裡清晰留存。'
             },
             bittersweet: {
                 ko: '닫히지 않은 문틈으로 새어 나온 여운처럼, 끝내 닿지 못한 마음이 계절에 남았다.',
@@ -518,6 +528,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Wie Licht durch eine halb offene Tür blieb das Ungesagte still in der Jahreszeit zurück.',
                 pt: 'Como luz por uma porta entreaberta, o que não se alcançou permaneceu na estação.',
                 zh: '像半掩门缝透出的微光，未能抵达的心意悄然留在季节里。'
+            ,
+                'zh-tw': '像半掩門縫透出的微光，未能抵達的心意悄然留在季節裡。'
             },
             confessFail: {
                 ko: '꺼낸 말보다 삼킨 침묵이 더 길었던 밤, 엇갈린 타이밍이 조용히 식어 갔다.',
@@ -528,6 +540,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'In einer Nacht voller aufgeschobener Worte kühlte das verpasste Timing leise aus.',
                 pt: 'Numa noite de palavras adiadas, o desencontro esfriou em silêncio.',
                 zh: '在吞下沉默远胜开口的夜里，错过的时机悄然冷却。'
+            ,
+                'zh-tw': '在吞下沉默遠勝開口的夜裡，錯過的時機悄然冷卻。'
             },
             friend: {
                 ko: '선 너머로 가지 않았기에 지킬 수 있었던 웃음이, 평범한 내일로 이어졌다.',
@@ -538,6 +552,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Weil keine Grenze überschritten wurde, blieb das vertraute Lachen bis in den nächsten Tag erhalten.',
                 pt: 'Por não cruzar a linha, o sorriso ao seu lado seguiu intacto até o amanhã comum.',
                 zh: '正因为未曾越过那条线，身旁的笑声才安稳地延续到平凡的明天。'
+            ,
+                'zh-tw': '正因為未曾越過那條線，身旁的笑聲才安穩地延續到平凡的明天。'
             },
             mayhem: {
                 ko: '모든 문 앞에 동시에 섰던 대가로, 빈자리와 침묵만이 가장 솔직한 답으로 남았다.',
@@ -548,6 +564,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Vor allen Türen zugleich zu stehen hinterließ am Ende nur leere Plätze und Stille.',
                 pt: 'Ficar diante de todas as portas ao mesmo tempo deixou apenas cadeiras vazias e silêncio.',
                 zh: '同时站在每一扇门前的代价，只剩下空位与沉默作为最坦诚的回答。'
+            ,
+                'zh-tw': '同時站在每一扇門前的代價，只剩下空位與沉默作為最坦誠的回答。'
             },
             unresolved: {
                 ko: '정하지 못한 대답들은 봉투에 담긴 채, 세 개의 이름 위로 긴 여백을 남겼다.',
@@ -558,6 +576,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Ohne entschiedene Antwort ließen drei Namen eine lange Leerstelle zurück.',
                 pt: 'Sem uma resposta definida, três nomes deixaram um longo silêncio na página.',
                 zh: '未曾落笔的回答被原封收起，只在三个名字之上留下长长的空白。'
+            ,
+                'zh-tw': '未曾落筆的回答被原封收起，只在三個名字之上留下長長的空白。'
             },
             alone: {
                 ko: '누구의 손도 잡지 않았던 닷새가 조용히 저물고, 낯선 방에 혼자만의 밤이 내렸다.',
@@ -568,6 +588,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Fünf Tage vergingen, ohne eine Hand zu halten, bis die Nacht allein ins Zimmer fiel.',
                 pt: 'Cinco dias se foram sem segurar nenhuma mão, e a noite desceu quieta num quarto só seu.',
                 zh: '未曾牵起任何人双手的五天静静落幕，独自一人的夜色沉入房间。'
+            ,
+                'zh-tw': '未曾牽起任何人雙手的五天靜靜落幕，獨自一人的夜色沉入房間。'
             }
         };
 
@@ -774,7 +796,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         if (!scene) {
             // 씬 데이터 없으면 오류 메시지 표시
             const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
-            const errorMsg = { es: "Escena no encontrada. Verifica los datos del escenario.", ja: "シーンが見つかりません。シナリオデータを確認してください。", en: "Scene not found. Please check the scenario data.", fr: "Scène introuvable. Veuillez vérifier les données du scénario.", de: "Szene nicht gefunden. Bitte überprüfe die Szenariodaten.", pt: "Cena não encontrada. Verifique os dados do cenário.", zh: "找不到场景。请检查剧本数据。" }[lang] || "이 장면을 열 수 없습니다. 페이지를 다시 열어 주세요.";
+            const errorMsg = { es: "Escena no encontrada. Verifica los datos del escenario.", ja: "シーンが見つかりません。シナリオデータを確認してください。", en: "Scene not found. Please check the scenario data.", fr: "Scène introuvable. Veuillez vérifier les données du scénario.", de: "Szene nicht gefunden. Bitte überprüfe die Szenariodaten.", pt: "Cena não encontrada. Verifique os dados do cenário.", zh: "找不到场景。请检查剧本数据。" , 'zh-tw': "找不到場景。請檢查劇本資料。" }[lang] || "이 장면을 열 수 없습니다. 페이지를 다시 열어 주세요.";
             await this.uiManager.showModal(errorMsg, true);
             return;
         }
@@ -800,7 +822,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             } else {
                 // 다음 씬이 없으면 오류 메시지
                 const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
-                const errorMsg = { es: "Siguiente escena no definida. Verifica los datos del escenario.", ja: "次のシーンが定義されていません。シナリオデータを確認してください。", en: "Next scene not defined. Please check the scenario data.", fr: "Scène suivante non définie. Veuillez vérifier les données du scénario.", de: "Nächste Szene nicht definiert. Bitte überprüfe die Szenariodaten.", pt: "Próxima cena não definida. Verifique os dados do cenário.", zh: "下一个场景尚未定义。请检查剧本数据。" }[lang] || "다음 장면이 없습니다. 페이지를 다시 열어 주세요.";
+                const errorMsg = { es: "Siguiente escena no definida. Verifica los datos del escenario.", ja: "次のシーンが定義されていません。シナリオデータを確認してください。", en: "Next scene not defined. Please check the scenario data.", fr: "Scène suivante non définie. Veuillez vérifier les données du scénario.", de: "Nächste Szene nicht definiert. Bitte überprüfe die Szenariodaten.", pt: "Próxima cena não definida. Verifique os dados do cenário.", zh: "下一个场景尚未定义。请检查剧本数据。" , 'zh-tw': "下一個場景尚未定義。請檢查劇本資料。" }[lang] || "다음 장면이 없습니다. 페이지를 다시 열어 주세요.";
                 await this.uiManager.showModal(errorMsg, true);
             }
             return;
@@ -828,7 +850,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 } else {
                     // 다음 씬이 없으면 오류 메시지
                     const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
-                    const errorMsg = { es: "No hay opciones disponibles y no se ha definido la siguiente escena. Revisa los datos del escenario.", ja: "選択肢がなく、次のシーンが定義されていません。シナリオデータを確認してください。", en: "No choices are available, and the next scene is not defined. Please check the scenario data.", fr: "Aucun choix n'est disponible et la scène suivante n'est pas définie. Vérifiez les données du scénario.", de: "Es sind keine Auswahlmöglichkeiten verfügbar, und die nächste Szene ist nicht definiert. Überprüfe die Szenariodaten.", pt: "Não há opções disponíveis, e a próxima cena não foi definida. Verifique os dados do cenário.", zh: "没有可选的选项，而且下一个场景尚未定义。请检查剧本数据。" }[lang] || "선택지도 없고 다음 장면도 없습니다. 페이지를 다시 열어 주세요.";
+                    const errorMsg = { es: "No hay opciones disponibles y no se ha definido la siguiente escena. Revisa los datos del escenario.", ja: "選択肢がなく、次のシーンが定義されていません。シナリオデータを確認してください。", en: "No choices are available, and the next scene is not defined. Please check the scenario data.", fr: "Aucun choix n'est disponible et la scène suivante n'est pas définie. Vérifiez les données du scénario.", de: "Es sind keine Auswahlmöglichkeiten verfügbar, und die nächste Szene ist nicht definiert. Überprüfe die Szenariodaten.", pt: "Não há opções disponíveis, e a próxima cena não foi definida. Verifique os dados do cenário.", zh: "没有可选的选项，而且下一个场景尚未定义。请检查剧本数据。" , 'zh-tw': "沒有可選的選項，而且下一個場景尚未定義。請檢查劇本資料。" }[lang] || "선택지도 없고 다음 장면도 없습니다. 페이지를 다시 열어 주세요.";
                     await this.uiManager.showModal(errorMsg, true);
                 }
                 return;
@@ -852,7 +874,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             } else {
                 // 다음 씬이 없으면 오류 메시지
                 const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
-                const errorMsg = { es: "Siguiente escena no definida. Verifica los datos del escenario.", ja: "次のシーンが定義されていません。シナリオデータを確認してください。", en: "Next scene not defined. Please check the scenario data.", fr: "Scène suivante non définie. Veuillez vérifier les données du scénario.", de: "Nächste Szene nicht definiert. Bitte überprüfe die Szenariodaten.", pt: "Próxima cena não definida. Verifique os dados do cenário.", zh: "下一个场景尚未定义。请检查剧本数据。" }[lang] || "다음 장면이 없습니다. 페이지를 다시 열어 주세요.";
+                const errorMsg = { es: "Siguiente escena no definida. Verifica los datos del escenario.", ja: "次のシーンが定義されていません。シナリオデータを確認してください。", en: "Next scene not defined. Please check the scenario data.", fr: "Scène suivante non définie. Veuillez vérifier les données du scénario.", de: "Nächste Szene nicht definiert. Bitte überprüfe die Szenariodaten.", pt: "Próxima cena não definida. Verifique os dados do cenário.", zh: "下一个场景尚未定义。请检查剧本数据。" , 'zh-tw': "下一個場景尚未定義。請檢查劇本資料。" }[lang] || "다음 장면이 없습니다. 페이지를 다시 열어 주세요.";
                 await this.uiManager.showModal(errorMsg, true);
             }
         }
@@ -1251,13 +1273,15 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 de: 'Symbole und einzelne koreanische Konsonanten oder Vokale sind im Namen nicht erlaubt.',
                 pt: 'Não são permitidos símbolos nem consoantes ou vogais coreanas isoladas no nome.',
                 zh: '名字不能包含特殊符号或单独的韩语辅音、元音。'
+            ,
+                'zh-tw': '名字不能包含特殊符號或單獨的韓語子音、母音。'
             }[lang] || 'Special characters are not allowed in names.';
         } else if (hasMixed && lang === 'ko') {
             // 한영 혼합 입력
-            msg = { es: "Por favor, usa solo coreano o solo inglés. No se permite mezclar.", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please use only Korean or only English. Mixing is not allowed.", fr: "Veuillez utiliser uniquement le coréen ou uniquement l'anglais. Le mélange n'est pas autorisé.", de: "Bitte verwende nur Koreanisch oder nur Englisch. Mischen ist nicht erlaubt.", pt: "Use apenas coreano ou apenas inglês. Não é permitido misturar.", zh: "请只使用韩文或只使用英文，不能混用。" }[lang] || "한글과 영문을 섞어서 사용할 수 없습니다.";
+            msg = { es: "Por favor, usa solo coreano o solo inglés. No se permite mezclar.", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please use only Korean or only English. Mixing is not allowed.", fr: "Veuillez utiliser uniquement le coréen ou uniquement l'anglais. Le mélange n'est pas autorisé.", de: "Bitte verwende nur Koreanisch oder nur Englisch. Mischen ist nicht erlaubt.", pt: "Use apenas coreano ou apenas inglês. Não é permitido misturar.", zh: "请只使用韩文或只使用英文，不能混用。" , 'zh-tw': "請只使用韓文或只使用英文，不能混用。" }[lang] || "한글과 영문을 섞어서 사용할 수 없습니다.";
         } else if (hasJamo) {
             // 한글 자모만 입력 (ㄱ, ㅏ 등)
-            msg = { es: "Por favor, ingresa caracteres coreanos completos (ej: 가, no ㄱ).", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please enter complete Korean characters (e.g., 가, not ㄱ).", fr: "Veuillez entrer des caractères coréens complets (ex : 가, pas ㄱ).", de: "Bitte gib vollständige koreanische Zeichen ein (z.B. 가, nicht ㄱ).", pt: "Insira caracteres coreanos completos (ex.: 가, não ㄱ).", zh: "请输入完整的韩文字符（例如：가，而不是ㄱ）。" }[lang] || "완성된 한글로 입력해 주세요. (예: ㄱ이 아니라 가)";
+            msg = { es: "Por favor, ingresa caracteres coreanos completos (ej: 가, no ㄱ).", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please enter complete Korean characters (e.g., 가, not ㄱ).", fr: "Veuillez entrer des caractères coréens complets (ex : 가, pas ㄱ).", de: "Bitte gib vollständige koreanische Zeichen ein (z.B. 가, nicht ㄱ).", pt: "Insira caracteres coreanos completos (ex.: 가, não ㄱ).", zh: "请输入完整的韩文字符（例如：가，而不是ㄱ）。" , 'zh-tw': "請輸入完整的韓文字元（例如：가，而不是ㄱ）。" }[lang] || "완성된 한글로 입력해 주세요. (예: ㄱ이 아니라 가)";
         } else if (lang === 'ko') {
             // KO 페이지: 한글 1-6자 또는 영문 1-12자
             const nameRegex = hasKorean ? /^[가-힣]{1,6}$/ : /^[a-zA-Z]{1,12}$/;
@@ -1271,18 +1295,20 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             if (!jaRegex.test(name) && !enRegex.test(name)) {
                 msg = "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。";
             }
-        } else if (lang === 'zh') {
-            // ZH 페이지: 한자 1-8자 또는 영문 1-12자
+        } else if (lang === 'zh' || lang === 'zh-tw') {
+            // ZH / ZH-TW 페이지: 한자 1-8자 또는 영문 1-12자
             const zhRegex = /^[\u4E00-\u9FFF\u3400-\u4DBF·]{1,8}$/;
             const enRegex = /^[a-zA-Z]{1,12}$/;
             if (!zhRegex.test(name) && !enRegex.test(name)) {
-                msg = "名字请输入1到8个汉字，或1到12个英文字母。";
+                msg = lang === 'zh-tw'
+                    ? "名字請輸入1到8個漢字，或1到12個英文字母。"
+                    : "名字请输入1到8个汉字，或1到12个英文字母。";
             }
         } else {
             // en/es/fr/de/pt 페이지: Latin + 악센트 1-12자
             const latinRegex = /^[a-zA-ZÀ-ÖØ-öø-ÿĀ-ſ]{1,12}$/;
             if (!latinRegex.test(name)) {
-                msg = { en: "Please enter 1–12 letters (accents are allowed).", es: "Ingresa entre 1 y 12 letras (se permiten acentos).", fr: "Veuillez saisir entre 1 et 12 lettres (accents autorisés).", de: "Gib 1 bis 12 Buchstaben ein (Umlaute sind erlaubt).", pt: "Digite de 1 a 12 letras (acentos são permitidos).", zh: "请输入1到12个字母（可以带重音符号）。" }[lang] || "Please enter 1–12 letters.";
+                msg = { en: "Please enter 1–12 letters (accents are allowed).", es: "Ingresa entre 1 y 12 letras (se permiten acentos).", fr: "Veuillez saisir entre 1 et 12 lettres (accents autorisés).", de: "Gib 1 bis 12 Buchstaben ein (Umlaute sind erlaubt).", pt: "Digite de 1 a 12 letras (acentos são permitidos).", zh: "请输入1到12个字母（可以带重音符号）。" , 'zh-tw': "請輸入1到12個字母（可以帶重音符號）。" }[lang] || "Please enter 1–12 letters.";
             }
         }
 
@@ -1904,9 +1930,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             if (!skipBtn) {
                 skipBtn = document.createElement('button');
                 skipBtn.id = 'credits-skip-btn';
-                const creditsLang = String(window.GAME_LANG || document.documentElement.lang || 'ko')
-                    .toLowerCase()
-                    .split('-')[0];
+                const creditsLang = (/^zh-(?:tw|hk|mo|hant)\b/.test(String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().split('-')[0]);
                 skipBtn.textContent = {
                     ko: '건너뛰기 ▶',
                     en: 'Skip ▶',
@@ -1916,6 +1940,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                     de: 'Überspringen ▶',
                     pt: 'Pular ▶',
                     zh: '跳过 ▶'
+                ,
+                    'zh-tw': '跳過 ▶'
                 }[creditsLang] || 'Skip ▶';
                 creditsLayer.appendChild(skipBtn);
             }
@@ -2148,6 +2174,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             de: '/de/',
             pt: '/pt/',
             zh: '/zh/'
+        ,
+            'zh-tw': '/zh-tw/'
         }[lang] || '/';
         const targetUrl = `https://nevergrad.archerlab.dev${page}?from=riin`;
         const sourceSceneId = (options && options.sourceSceneId) || this.sceneRenderer.currentSceneId;
@@ -2237,6 +2265,8 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             de: '[Versuchsumgebung stabilisiert]',
             pt: '[Ambiente experimental estabilizado]',
             zh: '[实验环境已稳定]'
+        ,
+            'zh-tw': '[實驗環境已穩定]'
         }[lang] || '[Experiment environment stabilized]';
         if (!document.getElementById('cupid-stabilize-style')) {
             const style = document.createElement('style');

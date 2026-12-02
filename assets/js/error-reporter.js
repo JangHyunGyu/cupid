@@ -315,10 +315,10 @@
 
     function detectLanguage() {
         var htmlLang = '';
-        try { htmlLang = String(document.documentElement.lang || '').toLowerCase().split('-')[0]; }
+        try { var _rawHl = String(document.documentElement.lang || '').toLowerCase().replace(/_/g, '-'); htmlLang = /^zh-(?:tw|hk|mo|hant)\b/.test(_rawHl) ? 'zh-tw' : _rawHl.split('-')[0]; }
         catch (_) { /* ignore */ }
-        if (/^(en|ja|es|fr|de|pt|zh)$/.test(htmlLang)) return htmlLang;
-        var pathMatch = pagePath.match(/-(en|ja|es|fr|de|pt|zh)(?:\.html)?(?:\/|$)/i);
+        if (/^(en|ja|es|fr|de|pt|zh|zh-tw)$/.test(htmlLang)) return htmlLang;
+        var pathMatch = pagePath.match(/-(zh-tw|en|ja|es|fr|de|pt|zh)(?:\.html)?(?:\/|$)/i);
         return pathMatch ? pathMatch[1].toLowerCase() : 'ko';
     }
 

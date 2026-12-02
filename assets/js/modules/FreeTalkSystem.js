@@ -1,3 +1,4 @@
+function _normFTLang(v, fb = 'ko') { const r = String(v || '').trim().toLowerCase().replace(/_/g, '-'); return !r ? fb : (/^zh-(?:tw|hk|mo|hant)\b/.test(r) ? 'zh-tw' : r.split('-')[0]); }
 // ============================================================================================
 // FreeTalkSystem.js - AI 자유 대화 시스템 모듈
 // ============================================================================================
@@ -211,8 +212,10 @@ class FreeTalkSystem {
             de: 'Die Figur überlegt, was sie sagen soll',
             pt: 'A personagem está pensando no que dizer',
             zh: '角色正在想该说什么'
+        ,
+            'zh-tw': '角色正在想該說什麼'
         };
-        return messages[lang] || messages[lang.slice(0, 2)] || messages.ko;
+        const n = _normFTLang(lang, 'ko'); return messages[lang] || messages[n] || messages[lang.slice(0, 2)] || messages.ko;
     }
 
     _showThinkingMessage(characterName) { var __oc0, __oc1, __oc2;
@@ -253,7 +256,7 @@ class FreeTalkSystem {
         const memories = (((__oc6 = (__oc5 = this.stateManager).getGroupConversationMemories) === null || __oc6 === void 0 ? void 0 : __oc6.call(__oc5, charName))) || [];
         if (memories.length === 0) return '';
 
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+        const language = _normFTLang(lang, 'ko');
         const copy = {
             ko: {
                 header: '[함께 있었던 대면 대화]',
@@ -294,6 +297,12 @@ class FreeTalkSystem {
                 header: '[之前的当面小组对话]',
                 guard: '下面的记录，是这个角色、主角和另一个角色曾经一起实际进行过的对话。请分清每一句话是谁说的。不要把另一个角色的话当成这个角色自己的台词或想法，当前场景里只让此刻在场的人出现。',
                 player: '主角', image: '[附带图片]'
+            }
+        ,
+            'zh-tw': {
+                header: '[之前的當面小組對話]',
+                guard: '下面的記錄，是這個角色、主角和另一個角色曾經一起實際進行過的對話。請分清每一句話是誰說的。不要把另一個角色的話當成這個角色自己的台詞或想法，當前場景裡只讓此刻在場的人出現。',
+                player: '主角', image: '[附帶圖片]'
             }
         }[language] || null;
         const localized = copy || {
@@ -392,7 +401,7 @@ class FreeTalkSystem {
 
         const sections = [];
         if (memories.length > 0) {
-            const header = { es: "\n\n[Eventos y Recuerdos Recientes]:\n", ja: "\n\n[直近の出来事と記憶]\n", en: "\n\n[Recent Events & Memories]:\n", fr: "\n\n[Événements et souvenirs récents] :\n", de: "\n\n[Aktuelle Ereignisse & Erinnerungen]:\n", pt: "\n\n[Eventos e Memórias Recentes]:\n", zh: "\n\n[最近发生的事和记忆]:\n" }[lang] || "\n\n[최근 사건과 기억]\n";
+            const header = { es: "\n\n[Eventos y Recuerdos Recientes]:\n", ja: "\n\n[直近の出来事と記憶]\n", en: "\n\n[Recent Events & Memories]:\n", fr: "\n\n[Événements et souvenirs récents] :\n", de: "\n\n[Aktuelle Ereignisse & Erinnerungen]:\n", pt: "\n\n[Eventos e Memórias Recentes]:\n", zh: "\n\n[最近发生的事和记忆]:\n" , 'zh-tw': "\n\n[最近發生的事和記憶]:\n" }[lang] || "\n\n[최근 사건과 기억]\n";
             sections.push(header + memories.map(m => { var __oc7;
                 const memory = (((__oc7 = m.variants) === null || __oc7 === void 0 ? void 0 : __oc7.find(variant => this.stateManager.getFlag(variant.condition)))) || m;
                 let text = memory[lang] || memory.ko || memory.en;
@@ -516,7 +525,7 @@ class FreeTalkSystem {
         }
         const seed = this._getTemptationPrecedingHistory(character, lang);
         if (!seed) return '';
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+        const language = _normFTLang(lang, 'ko');
         const copy = {
             ko: {
                 header: '[이 인물만 아는 어젯밤]',
@@ -550,6 +559,11 @@ class FreeTalkSystem {
                 header: '[只有这个角色知道的昨晚]',
                 guard: '这次接触只有引诱主角的那个人和主角知道。原本的对象在主角说出来之前，不知道具体的细节。不要把这段记忆变成原本的对象亲眼看到或说出的内容。'
             }
+        ,
+            'zh-tw': {
+                header: '[只有這個角色知道的昨晚]',
+                guard: '這次接觸只有引誘主角的那個人和主角知道。原本的物件在主角說出來之前，不知道具體的細節。不要把這段記憶變成原本的物件親眼看到或說出的內容。'
+            }
         };
         const localized = copy[language] || copy.en;
         return `${localized.header}\n${seed}\n${localized.guard}`;
@@ -577,7 +591,7 @@ class FreeTalkSystem {
      * - 하은 호감도 기준(anchor: 구체적이고 진심 어린 배려에만 +2~+3)은 하은이 말하는 모든 자유 대화와 그룹 대화에 붙는다.
      */
     _getHaeunStageGuidance(scene, sceneId, lang = 'ko') {
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+        const language = _normFTLang(lang, 'ko');
         const pick = table => table[language] || table.en || table.ko;
         const STAGES = {
             cheer: {
@@ -589,6 +603,8 @@ class FreeTalkSystem {
                 de: "[Haeuns aktuelle Phase: Unterstützung] Haeun unterstützt Seoyeon und den Protagonisten. Aus Sorge um Seoyeon bittet sie den Protagonisten, bei ihr zu bleiben, und zeigt ihre eigenen Gefühle noch nicht. Lenke sie nicht in Richtung Zuneigung oder Romantik.",
                 pt: "[Etapa atual de Haeun: apoio] Haeun torce por Seoyeon e pelo protagonista. Preocupada com Seoyeon, pede ao protagonista que fique ao lado dela e ainda não mostra os próprios sentimentos. Não incline para atração nem romance.",
                 zh: "[夏恩当前阶段：支持] 夏恩站在支持书妍和主角的立场上。她担心书妍，请主角留在书妍身边，还没有表露自己的感情。不要往好感或恋爱的方向引。"
+            ,
+                'zh-tw': "[夏恩當前階段：支援] 夏恩站在支援書妍和主角的立場上。她擔心書妍，請主角留在書妍身邊，還沒有表露自己的感情。不要往好感或戀愛的方向引。"
             },
             notice: {
                 ko: "[하은의 현재 단계: 자각] 서연 얘기를 하다 보면 주인공 얘기가 길어지는 걸 하은 스스로 낯설어 한다. 서연을 응원한다는 말은 거두지 않지만 표정과 말끝에 망설임이 묻어난다. 마음을 확정하거나 고백하지 않는다.",
@@ -599,6 +615,8 @@ class FreeTalkSystem {
                 de: "[Haeuns aktuelle Phase: Bewusstwerden] Haeun findet es fremd, dass Gespräche über Seoyeon zum Protagonisten abdriften. Ihre Unterstützung für Seoyeon nimmt sie nicht zurück, aber Zögern zeigt sich in ihrem Gesicht und am Satzende. Sie legt sich nicht auf ihre Gefühle fest und gesteht nichts.",
                 pt: "[Etapa atual de Haeun: percepção] Haeun estranha que falar da Seoyeon acabe virando falar do protagonista. Ela não retira o apoio à Seoyeon, mas a hesitação aparece no rosto e no fim das frases. Não define os sentimentos nem se declara.",
                 zh: "[夏恩当前阶段：察觉] 夏恩自己也觉得奇怪：聊着书妍，话题却越来越多地绕到主角身上。她没有收回对书妍的支持，但犹豫会从表情和话尾透出来。她不会确定自己的心意，也不会表白。"
+            ,
+                'zh-tw': "[夏恩當前階段：察覺] 夏恩自己也覺得奇怪：聊著書妍，話題卻越來越多地繞到主角身上。她沒有收回對書妍的支援，但猶豫會從表情和話尾透出來。她不會確定自己的心意，也不會表白。"
             },
             waver: {
                 ko: "[하은의 현재 단계: 외면과 동요] 하은은 마음이 흔들리는 걸 알지만 모른 척하려 한다. “아무것도 아니에요” 같은 말로 넘기려다 말끝이 흐려진다. 응원한다고 했던 말과 지금 마음 사이에서 말을 고른다. 고백하지도 연인처럼 굴지도 않는다.",
@@ -609,6 +627,8 @@ class FreeTalkSystem {
                 de: "[Haeuns aktuelle Phase: Ausweichen und Schwanken] Haeun weiß, dass ihr Herz schwankt, versucht aber, so zu tun, als wäre nichts. Sie will es mit Sätzen wie „Es ist nichts“ abtun, doch ihre Sätze verebben. Sie wählt ihre Worte zwischen dem, was sie über ihre Unterstützung gesagt hat, und dem, was sie jetzt fühlt. Sie gesteht nichts und tut nicht wie eine Freundin.",
                 pt: "[Etapa atual de Haeun: evasão e hesitação] Haeun sabe que o coração está balançando, mas tenta agir como se não estivesse. Ela tenta dar de ombros com frases como “não é nada”, mas as palavras se perdem no fim. Escolhe as palavras entre o que disse sobre torcer pelos dois e o que sente agora. Não se declara nem age como namorada.",
                 zh: "[夏恩当前阶段：回避与动摇] 夏恩知道自己的心在动摇，却想装作没有。她想用“没什么”之类的话带过，话尾却渐渐低下去。她在说过要支持他们的话和此刻的心情之间斟酌措辞。她不会表白，也不会表现得像恋人。"
+            ,
+                'zh-tw': "[夏恩當前階段：迴避與動搖] 夏恩知道自己的心在動搖，卻想裝作沒有。她想用“沒什麼”之類的話帶過，話尾卻漸漸低下去。她在說過要支援他們的話和此刻的心情之間斟酌措辭。她不會表白，也不會表現得像戀人。"
             },
             guilt: {
                 ko: "[하은의 현재 단계: 죄책감과 설렘] 주인공이 {R}보다 하은을 택했다. 하은은 설렘과 {R}에 대한 미안함이 섞여 말을 고른다. 응원한다던 말이 거짓은 아니었다고 인정하면서 지금 마음을 조심스럽게 꺼낸다. 아직 사귀기로 하지 않았다.",
@@ -619,6 +639,8 @@ class FreeTalkSystem {
                 de: "[Haeuns aktuelle Phase: Schuld und Herzklopfen] Der Protagonist hat Haeun statt {R} gewählt. Haeun wählt ihre Worte zwischen Herzklopfen und Schuldgefühl gegenüber {R}. Sie räumt ein, dass die Unterstützung keine Lüge war, und spricht vorsichtig aus, was sie jetzt fühlt. Sie haben noch nicht vereinbart, zusammenzukommen.",
                 pt: "[Etapa atual de Haeun: culpa e emoção] O protagonista escolheu Haeun em vez de {R}. Haeun escolhe as palavras entre a emoção e a culpa em relação a {R}. Admite que o apoio não era mentira e expressa com cuidado o que sente agora. Ainda não combinaram namorar.",
                 zh: "[夏恩当前阶段：愧疚与悸动] 主角选择了夏恩，而不是{R}。夏恩的悸动里掺着对{R}的愧疚，措辞很谨慎。她承认当初说支持并不是谎话，同时小心地说出此刻的心情。两人还没有约定交往。"
+            ,
+                'zh-tw': "[夏恩當前階段：愧疚與悸動] 主角選擇了夏恩，而不是{R}。夏恩的悸動裡摻著對{R}的愧疚，措辭很謹慎。她承認當初說支援並不是謊話，同時小心地說出此刻的心情。兩人還沒有約定交往。"
             },
             decide: {
                 ko: "[하은의 현재 단계: 결정] 하은은 미안함을 그대로 둔 채 사귈지 정하려 한다. 주인공이 {R}에 대한 하은의 미안함을 가볍게 넘기지 않고 하은의 마음을 존중하는지 살핀다. 합의하기 전에는 연인으로 대하지 않는다.",
@@ -629,6 +651,8 @@ class FreeTalkSystem {
                 de: "[Haeuns aktuelle Phase: Entscheidung] Haeun versucht zu entscheiden, ob sie zusammenkommen will, ohne ihre Schuldgefühle zu löschen. Sie achtet darauf, ob der Protagonist ihre Schuldgefühle gegenüber {R} ernst nimmt und ihre Gefühle respektiert. Bevor sie sich einig sind, behandelt sie ihn nicht wie einen Partner.",
                 pt: "[Etapa atual de Haeun: decisão] Haeun tenta decidir se quer namorar sem apagar a culpa. Observa se o protagonista leva a sério a culpa dela em relação a {R} e respeita seus sentimentos. Até que combinem, não trata como casal.",
                 zh: "[夏恩当前阶段：决定] 夏恩想在不抹去愧疚的前提下决定要不要交往。她观察主角是否认真对待她对{R}的愧疚、是否尊重她的心意。在达成一致之前，她不会把两人当作恋人。"
+            ,
+                'zh-tw': "[夏恩當前階段：決定] 夏恩想在不抹去愧疚的前提下決定要不要交往。她觀察主角是否認真對待她對{R}的愧疚、是否尊重她的心意。在達成一致之前，她不會把兩人當作戀人。"
             },
             misunderstanding: {
                 ko: "[하은의 현재 단계: 오해 수습과 동요] 하은은 주인공을 두둔하다가 {R} 앞에서 말을 멈춘 상태다. 주인공이 {R}에게 건네는 해명이라도 하은은 자기에게 한 말처럼 듣는다. 하은의 affinity는 개인 대화와 똑같이 채점한다. 하은에게 책임을 떠넘기지 않고 성실하게 해명하면 +2, 자신을 두둔하다 난처해진 하은의 입장이나 걱정까지 구체적으로 헤아리면 +3까지 줄 수 있다. 대사가 {R}에게 향했다는 이유만으로 하은의 +2~+3을 아끼지 않는다.",
@@ -639,6 +663,8 @@ class FreeTalkSystem {
                 de: "[Haeuns aktuelle Phase: Missverständnis klären und Schwanken] Haeun hat den Protagonisten verteidigt und ist vor {R} verstummt. Selbst wenn der Protagonist sich gegenüber {R} erklärt, hört Haeun diese Worte, als wären sie auch an sie gerichtet. Bewerte Haeuns Zuneigung genauso wie in einem persönlichen Gespräch: Eine aufrichtige Erklärung, die die Schuld nicht auf Haeun schiebt, bringt +2, und konkretes Eingehen auf Haeuns unangenehme Lage oder ihre Sorge, nachdem sie ihn verteidigt hat, bis zu +3. Halte +2 bis +3 für Haeun nicht nur deshalb zurück, weil die Zeile an {R} gerichtet war.",
                 pt: "[Etapa atual de Haeun: desfazer o mal-entendido e hesitação] Haeun saiu em defesa do protagonista e parou de falar diante de {R}. Mesmo quando o protagonista está se explicando para {R}, Haeun ouve essas palavras como se também fossem para ela. Pontue a afinidade de Haeun exatamente como em uma conversa pessoal: uma explicação sincera que não jogue a culpa em Haeun rende +2, e cuidar de forma concreta da posição delicada ou da preocupação de Haeun por tê-lo defendido rende até +3. Não deixe de dar +2 a +3 para Haeun só porque a fala foi dirigida a {R}.",
                 zh: "[夏恩当前阶段：澄清误会与动摇] 夏恩刚替主角辩解，却在{R}面前停住了话头。就算主角是在向{R}解释，夏恩也会把这些话当作说给自己听。夏恩的affinity按与个人对话相同的标准评分：不把责任推给夏恩、诚恳解释可给+2；具体体谅夏恩因替自己说话而陷入的难堪处境或担心，最多可给+3。不要只因为台词是对{R}说的，就吝惜给夏恩+2到+3。"
+            ,
+                'zh-tw': "[夏恩當前階段：澄清誤會與動搖] 夏恩剛替主角辯解，卻在{R}面前停住了話頭。就算主角是在向{R}解釋，夏恩也會把這些話當作說給自己聽。夏恩的affinity按與個人對話相同的標準評分：不把責任推給夏恩、誠懇解釋可給+2；具體體諒夏恩因替自己說話而陷入的難堪處境或擔心，最多可給+3。不要只因為台詞是對{R}說的，就吝惜給夏恩+2到+3。"
             }
         };
         const ANCHOR = {
@@ -650,6 +676,8 @@ class FreeTalkSystem {
                 de: "[Maßstäbe für Haeuns Zuneigung] Hohe Werte sind konkreter, aufrichtiger Fürsorge vorbehalten. Aufrichtige Worte können +2 bringen; konkrete Fürsorge oder Empathie, die Haeuns Lage oder Zögern aufgreift, bis zu +3. Leere Phrasen, pflichtschuldige Komplimente und gewöhnliche Höflichkeit direkt nach Haeuns Öffnung bleiben bei 0 bis +1. Kurze oder lieblose Zeilen bleiben ebenfalls bei 0 bis +1: Antworten aus ein, zwei Wörtern wie „was denn?“ oder „lol“, ein lässig hingeworfener Anmachspruch in einer Zeile oder bloßes Lob wie „du bist so lieb“ oder „krass“ ohne Substanz. Wenn eine Zeile nicht konkret auf das eingeht, was Haeun gesagt hat, oder auf ihre Lage, gib nicht +2 oder mehr, so warm sie auch klingt. Behalte die Abzugsstufen und die Obergrenze pro Zug bei und folge den bestehenden Grenzregeln für romantische Annäherung.",
                 pt: "[Referências de afinidade de Haeun] Pontuações altas ficam reservadas ao cuidado concreto e sincero. Palavras sinceras podem render +2; cuidado concreto ou empatia que toca a situação ou a hesitação de Haeun, até +3. Frases vazias, elogios de praxe e a cortesia comum logo depois de Haeun se abrir ficam em 0 a +1. Falas curtas ou sem esforço também ficam em 0 a +1: respostas de uma ou duas palavras como “o quê?” ou “kkk”, uma cantada solta de uma linha só ou um elogio vazio como “você é tão legal” ou “que incrível” sem nada por trás. Se a fala não responde de forma concreta ao que Haeun disse ou à situação dela, não dê +2 ou mais, por mais calorosa que pareça. Mantenha as faixas de penalidade e o limite por turno, e siga as regras de limite existentes para aproximações românticas.",
                 zh: "[夏恩好感度标准] 高分只留给具体而真诚的关心。发自真心的话可给+2；针对夏恩的处境或犹豫所做的具体关心和共情，最多可给+3。空话、流于形式的夸奖，以及夏恩敞开心扉之后的普通礼貌，都只给0到+1。简短或敷衍的话同样只给0到+1，例如“干嘛”“哈哈”这类一两个词的回应、随口抛出的一句搭讪，或没有任何依据、只说“你真好”“好厉害”的夸奖。没有具体回应夏恩说的话或她处境的话，听起来再温柔也不给+2及以上。扣分标准和每回合上限保持不变，恋爱方面的接近仍遵守现有的界限规则。"
+            ,
+                'zh-tw': "[夏恩好感度標準] 高分只留給具體而真誠的關心。發自真心的話可給+2；針對夏恩的處境或猶豫所做的具體關心和共情，最多可給+3。空話、流於形式的誇獎，以及夏恩敞開心扉之後的普通禮貌，都只給0到+1。簡短或敷衍的話同樣只給0到+1，例如“幹嘛”“哈哈”這類一兩個詞的回應、隨口丟擲的一句搭訕，或沒有任何依據、只說“你真好”“好厲害”的誇獎。沒有具體回應夏恩說的話或她處境的話，聽起來再溫柔也不給+2及以上。扣分標準和每回合上限保持不變，戀愛方面的接近仍遵守現有的界限規則。"
             };
         const GENERIC_OTHER = {
                 ko: "다른 사람",
@@ -660,6 +688,8 @@ class FreeTalkSystem {
                 de: "die andere Person",
                 pt: "a outra pessoa",
                 zh: "对方"
+            ,
+                'zh-tw': "對方"
             };
         const getFlag = flag => { var __oc22, __oc23; return (
 ((__oc23 = (__oc22 = this.stateManager).getFlag) === null || __oc23 === void 0 ? void 0 : __oc23.call(__oc22, flag))
@@ -748,29 +778,29 @@ class FreeTalkSystem {
 
         // 🔍 현재 배경 이미지로 장소 유추
         const locNames = {
-            default:        { es: "Escuela", ja: "学校", en: "School", fr: "Lycée", de: "Schule", pt: "Escola", zh: "学校", ko: "학교" },
-            room_school:    { es: "Aula", ja: "教室", en: "Classroom", fr: "Salle de classe", de: "Klassenzimmer", pt: "Sala de aula", zh: "教室", ko: "교실" },
-            school_hallway: { es: "Pasillo", ja: "廊下", en: "Hallway", fr: "Couloir", de: "Flur", pt: "Corredor", zh: "走廊", ko: "복도" },
-            'school.png':   { es: "Puerta de la escuela", ja: "校門前", en: "School Gate", fr: "Portail du lycée", de: "Schultor", pt: "Portão da escola", zh: "校门口", ko: "교문 앞" },
-            top_school:     { es: "Azotea", ja: "屋上", en: "Rooftop", fr: "Toit du lycée", de: "Schuldach", pt: "Terraço", zh: "天台", ko: "학교 옥상" },
-            playground:     { es: "Patio", ja: "運動場", en: "Playground", fr: "Cour de récréation", de: "Schulhof", pt: "Pátio", zh: "操场", ko: "운동장" },
-            gym:            { es: "Gimnasio", ja: "体育館", en: "Gym", fr: "Gymnase", de: "Turnhalle", pt: "Ginásio", zh: "体育馆", ko: "체육관" },
-            nurse_room:     { es: "Enfermería", ja: "保健室", en: "Nurse's Office", fr: "Infirmerie", de: "Krankenzimmer", pt: "Enfermaria", zh: "保健室", ko: "보건실" },
-            library:        { es: "Biblioteca", ja: "図書館", en: "Library", fr: "Bibliothèque", de: "Bibliothek", pt: "Biblioteca", zh: "图书馆", ko: "도서관" },
-            arcade:         { es: "Sala de juegos", ja: "ゲームセンター", en: "Arcade", fr: "Salle d'arcade", de: "Spielhalle", pt: "Fliperama", zh: "游戏厅", ko: "오락실" },
-            bookstore:      { es: "Librería", ja: "書店", en: "Bookstore", fr: "Librairie", de: "Buchhandlung", pt: "Livraria", zh: "书店", ko: "서점" },
-            home_room:      { es: "Mi habitación", ja: "自分の部屋", en: "My Room", fr: "Ma chambre", de: "Mein Zimmer", pt: "Meu quarto", zh: "我的房间", ko: "주인공의 방" },
-            student_room:   { es: "Sala del consejo estudiantil", ja: "生徒会室", en: "Student council room", fr: "Salle du conseil des élèves", de: "Schülervertretungsraum", pt: "Sala do conselho estudantil", zh: "学生会室", ko: "학생회실" },
-            teacher_office: { es: "Sala de profesores", ja: "職員室", en: "Teachers’ office", fr: "Salle des professeurs", de: "Lehrerzimmer", pt: "Sala dos professores", zh: "办公室", ko: "교무실" },
-            yuna_hideout:   { es: "Sala de lectura del anexo", ja: "別館の読書室", en: "Annex reading room", fr: "Salle de lecture de l’annexe", de: "Leseraum im Anbau", pt: "Sala de leitura do anexo", zh: "别馆阅览室", ko: "별관 독서실" },
-            cafe:          { es: "Cafetería", ja: "カフェ", en: "Café", fr: "Café", de: "Café", pt: "Café", zh: "咖啡馆", ko: "카페" },
-            park:          { es: "Parque", ja: "公園", en: "Park", fr: "Parc", de: "Park", pt: "Parque", zh: "公园", ko: "공원" },
-            school_back:   { es: "Entrada trasera de la escuela", ja: "学校の裏門", en: "School back gate", fr: "Entrée arrière du lycée", de: "Hinteres Schultor", pt: "Portão dos fundos da escola", zh: "学校后门", ko: "학교 후문" },
-            nurse_house:   { es: "Casa de Juwon", ja: "ジュウォンの家", en: "Juwon’s home", fr: "Chez Juwon", de: "Juwons Zuhause", pt: "Casa de Juwon", zh: "朱媛的家", ko: "주원의 집" },
-            dain_broadcast_booth: { es: "Cabina de retransmisión", ja: "中継ブース", en: "Broadcast booth", fr: "Cabine de commentaire", de: "Kommentatorenkabine", pt: "Cabine de transmissão", zh: "转播间", ko: "중계 부스" },
-            store:         { es: "Tienda del instituto", ja: "購買", en: "School store", fr: "Kiosque du lycée", de: "Schulkiosk", pt: "Cantina da escola", zh: "学校小卖部", ko: "학교 매점" },
-            seyoun_room:   { es: "Habitación de Seoyeon", ja: "ソヨンの部屋", en: "Seoyeon's Room", fr: "Chambre de Seoyeon", de: "Seoyeons Zimmer", pt: "Quarto da Seoyeon", zh: "书妍的房间", ko: "서연의 방" },
-            yuna_secret_rooftop: { es: "Azotea secreta", ja: "秘密の屋上", en: "Secret rooftop", fr: "Toit secret", de: "Geheimes Dach", pt: "Terraço secreto", zh: "秘密天台", ko: "비밀 옥상" }
+            default:        { es: "Escuela", ja: "学校", en: "School", fr: "Lycée", de: "Schule", pt: "Escola", zh: "学校", 'zh-tw': "學校", ko: "학교" },
+            room_school:    { es: "Aula", ja: "教室", en: "Classroom", fr: "Salle de classe", de: "Klassenzimmer", pt: "Sala de aula", zh: "教室", 'zh-tw': "教室", ko: "교실" },
+            school_hallway: { es: "Pasillo", ja: "廊下", en: "Hallway", fr: "Couloir", de: "Flur", pt: "Corredor", zh: "走廊", 'zh-tw': "走廊", ko: "복도" },
+            'school.png':   { es: "Puerta de la escuela", ja: "校門前", en: "School Gate", fr: "Portail du lycée", de: "Schultor", pt: "Portão da escola", zh: "校门口", 'zh-tw': "校門口", ko: "교문 앞" },
+            top_school:     { es: "Azotea", ja: "屋上", en: "Rooftop", fr: "Toit du lycée", de: "Schuldach", pt: "Terraço", zh: "天台", 'zh-tw': "天台", ko: "학교 옥상" },
+            playground:     { es: "Patio", ja: "運動場", en: "Playground", fr: "Cour de récréation", de: "Schulhof", pt: "Pátio", zh: "操场", 'zh-tw': "操場", ko: "운동장" },
+            gym:            { es: "Gimnasio", ja: "体育館", en: "Gym", fr: "Gymnase", de: "Turnhalle", pt: "Ginásio", zh: "体育馆", 'zh-tw': "體育館", ko: "체육관" },
+            nurse_room:     { es: "Enfermería", ja: "保健室", en: "Nurse's Office", fr: "Infirmerie", de: "Krankenzimmer", pt: "Enfermaria", zh: "保健室", 'zh-tw': "保健室", ko: "보건실" },
+            library:        { es: "Biblioteca", ja: "図書館", en: "Library", fr: "Bibliothèque", de: "Bibliothek", pt: "Biblioteca", zh: "图书馆", 'zh-tw': "圖書館", ko: "도서관" },
+            arcade:         { es: "Sala de juegos", ja: "ゲームセンター", en: "Arcade", fr: "Salle d'arcade", de: "Spielhalle", pt: "Fliperama", zh: "游戏厅", 'zh-tw': "遊戲廳", ko: "오락실" },
+            bookstore:      { es: "Librería", ja: "書店", en: "Bookstore", fr: "Librairie", de: "Buchhandlung", pt: "Livraria", zh: "书店", 'zh-tw': "書店", ko: "서점" },
+            home_room:      { es: "Mi habitación", ja: "自分の部屋", en: "My Room", fr: "Ma chambre", de: "Mein Zimmer", pt: "Meu quarto", zh: "我的房间", 'zh-tw': "我的房間", ko: "주인공의 방" },
+            student_room:   { es: "Sala del consejo estudiantil", ja: "生徒会室", en: "Student council room", fr: "Salle du conseil des élèves", de: "Schülervertretungsraum", pt: "Sala do conselho estudantil", zh: "学生会室", 'zh-tw': "學生會室", ko: "학생회실" },
+            teacher_office: { es: "Sala de profesores", ja: "職員室", en: "Teachers’ office", fr: "Salle des professeurs", de: "Lehrerzimmer", pt: "Sala dos professores", zh: "办公室", 'zh-tw': "辦公室", ko: "교무실" },
+            yuna_hideout:   { es: "Sala de lectura del anexo", ja: "別館の読書室", en: "Annex reading room", fr: "Salle de lecture de l’annexe", de: "Leseraum im Anbau", pt: "Sala de leitura do anexo", zh: "别馆阅览室", 'zh-tw': "別館閱覽室", ko: "별관 독서실" },
+            cafe:          { es: "Cafetería", ja: "カフェ", en: "Café", fr: "Café", de: "Café", pt: "Café", zh: "咖啡馆", 'zh-tw': "咖啡館", ko: "카페" },
+            park:          { es: "Parque", ja: "公園", en: "Park", fr: "Parc", de: "Park", pt: "Parque", zh: "公园", 'zh-tw': "公園", ko: "공원" },
+            school_back:   { es: "Entrada trasera de la escuela", ja: "学校の裏門", en: "School back gate", fr: "Entrée arrière du lycée", de: "Hinteres Schultor", pt: "Portão dos fundos da escola", zh: "学校后门", 'zh-tw': "學校後門", ko: "학교 후문" },
+            nurse_house:   { es: "Casa de Juwon", ja: "ジュウォンの家", en: "Juwon’s home", fr: "Chez Juwon", de: "Juwons Zuhause", pt: "Casa de Juwon", zh: "朱媛的家", 'zh-tw': "朱媛的家", ko: "주원의 집" },
+            dain_broadcast_booth: { es: "Cabina de retransmisión", ja: "中継ブース", en: "Broadcast booth", fr: "Cabine de commentaire", de: "Kommentatorenkabine", pt: "Cabine de transmissão", zh: "转播间", 'zh-tw': "轉播間", ko: "중계 부스" },
+            store:         { es: "Tienda del instituto", ja: "購買", en: "School store", fr: "Kiosque du lycée", de: "Schulkiosk", pt: "Cantina da escola", zh: "学校小卖部", 'zh-tw': "學校福利社", ko: "학교 매점" },
+            seyoun_room:   { es: "Habitación de Seoyeon", ja: "ソヨンの部屋", en: "Seoyeon's Room", fr: "Chambre de Seoyeon", de: "Seoyeons Zimmer", pt: "Quarto da Seoyeon", zh: "书妍的房间", 'zh-tw': "書妍的房間", ko: "서연의 방" },
+            yuna_secret_rooftop: { es: "Azotea secreta", ja: "秘密の屋上", en: "Secret rooftop", fr: "Toit secret", de: "Geheimes Dach", pt: "Terraço secreto", zh: "秘密天台", 'zh-tw': "秘密天台", ko: "비밀 옥상" }
         };
         let locationName = locNames.default[lang] || locNames.default.ko;
         const bgUrl = scene.background || this.uiManager.bgLayer.style.backgroundImage;
@@ -813,6 +843,8 @@ class FreeTalkSystem {
                 de: `\n- Du bist mit dem Nutzer zusammen. Wärme und Anrede folgen der aktuellen Zuneigung, den Gefühlen und der eigenen Stimme. Eine belastete Beziehung verlangt weder Kosenamen noch erzwungene Nähe.`,
                 pt: `\n- Você está namorando o usuário. O carinho e a forma de tratamento seguem a afinidade, os sentimentos atuais e a voz da personagem. Uma relação abalada não exige apelidos carinhosos nem intimidade forçada.`,
                 zh: `\n- 你现在正和用户交往。温柔和称呼要跟随当前的好感度、感受和角色自己的说话方式。关系变差时，不要因为是恋人就硬摆出昵称或亲密。`
+            ,
+                'zh-tw': `\n- 你現在正和使用者交往。溫柔和稱呼要跟隨當前的好感度、感受和角色自己的說話方式。關係變差時，不要因為是戀人就硬擺出暱稱或親密。`
             }[lang] || `\n- You are currently dating the user. Warmth and forms of address follow current affinity, feelings, and character voice. A strained relationship does not require pet names or forced intimacy.`);
 
         }
@@ -834,8 +866,8 @@ class FreeTalkSystem {
         this._isRemote = isRemote;
 
         const mediumInstruction = isRemote
-            ? ({ es: "\n- MEDIO: Conversación por TELÉFONO o MENSAJES.", ja: "\n- 会話形式: 電話またはメッセージでやり取りしている。", en: "\n- MEDIUM: Communicating via PHONE/MESSENGER.", fr: "\n- MOYEN : Échange par TÉLÉPHONE ou MESSAGERIE.", de: "\n- MEDIUM: Gespräch per TELEFON oder CHAT.", pt: "\n- MEIO: Conversa por TELEFONE ou MENSAGENS.", zh: "\n- 方式：正在通过电话或消息交流。" }[lang] || "\n- 현재 전화나 메시지로 연락하고 있습니다.")
-            : ({ es: "\n- MEDIO: Conversación CARA A CARA.", ja: "\n- 会話形式: 対面で話している。", en: "\n- MEDIUM: Talking FACE-TO-FACE.", fr: "\n- MOYEN : Conversation EN FACE À FACE.", de: "\n- MEDIUM: Persönliches Gespräch VOR ORT.", pt: "\n- MEIO: Conversa PRESENCIAL.", zh: "\n- 方式：正在面对面交谈。" }[lang] || "\n- 현재 서로 마주 보고 이야기하고 있습니다.");
+            ? ({ es: "\n- MEDIO: Conversación por TELÉFONO o MENSAJES.", ja: "\n- 会話形式: 電話またはメッセージでやり取りしている。", en: "\n- MEDIUM: Communicating via PHONE/MESSENGER.", fr: "\n- MOYEN : Échange par TÉLÉPHONE ou MESSAGERIE.", de: "\n- MEDIUM: Gespräch per TELEFON oder CHAT.", pt: "\n- MEIO: Conversa por TELEFONE ou MENSAGENS.", zh: "\n- 方式：正在通过电话或消息交流。" , 'zh-tw': "\n- 方式：正在通過電話或訊息交流。" }[lang] || "\n- 현재 전화나 메시지로 연락하고 있습니다.")
+            : ({ es: "\n- MEDIO: Conversación CARA A CARA.", ja: "\n- 会話形式: 対面で話している。", en: "\n- MEDIUM: Talking FACE-TO-FACE.", fr: "\n- MOYEN : Conversation EN FACE À FACE.", de: "\n- MEDIUM: Persönliches Gespräch VOR ORT.", pt: "\n- MEIO: Conversa PRESENCIAL.", zh: "\n- 方式：正在面对面交谈。" , 'zh-tw': "\n- 方式：正在面對面交談。" }[lang] || "\n- 현재 서로 마주 보고 이야기하고 있습니다.");
 
         // 시스템 프롬프트 생성
         const rawSystemPrompt = window.buildSystemPrompt ? window.buildSystemPrompt({
@@ -844,7 +876,7 @@ class FreeTalkSystem {
             sceneName: charKey,
             displayName: scene.name,
             locationName,
-            context: (charKey === 'Haeun' ? (scene.haeunRomance === true ? '[Current route state: the player explicitly chose Haeun. Mutual dating has NOT been agreed yet.] ' : '[Current route state: Haeun has NOT been chosen for romance.] ') + ((this._getHaeunStageGuidance(scene, sceneId, lang) || '') ? this._getHaeunStageGuidance(scene, sceneId, lang) + ' ' : '') : '') + (scene.context || ({ es: "La escena continúa a partir de la última intervención del protagonista.", ja: "主人公が直前に発した言葉や取った行動を受けて、場面を続けます。", en: "Continuing the scene from the protagonist's latest line or action.", fr: "La scène reprend après la dernière parole ou action du protagoniste.", de: "Die Szene wird nach der letzten Äußerung oder Handlung des Protagonisten fortgesetzt.", pt: "A cena continua a partir da última fala ou ação do protagonista.", zh: "接着主角最新的一句话或一个动作，继续这个场景。" }[lang] || "주인공이 방금 한 말이나 행동에서 장면을 이어갑니다.")),
+            context: (charKey === 'Haeun' ? (scene.haeunRomance === true ? '[Current route state: the player explicitly chose Haeun. Mutual dating has NOT been agreed yet.] ' : '[Current route state: Haeun has NOT been chosen for romance.] ') + ((this._getHaeunStageGuidance(scene, sceneId, lang) || '') ? this._getHaeunStageGuidance(scene, sceneId, lang) + ' ' : '') : '') + (scene.context || ({ es: "La escena continúa a partir de la última intervención del protagonista.", ja: "主人公が直前に発した言葉や取った行動を受けて、場面を続けます。", en: "Continuing the scene from the protagonist's latest line or action.", fr: "La scène reprend après la dernière parole ou action du protagoniste.", de: "Die Szene wird nach der letzten Äußerung oder Handlung des Protagonisten fortgesetzt.", pt: "A cena continua a partir da última fala ou ação do protagonista.", zh: "接着主角最新的一句话或一个动作，继续这个场景。" , 'zh-tw': "接著主角最新的一句話或一個動作，繼續這個場景。" }[lang] || "주인공이 방금 한 말이나 행동에서 장면을 이어갑니다.")),
             affinity: sceneDialogue.affinity,
             romanticInterlude: sceneDialogue.romanticInterlude,
             extraGuideline: [scene.personality, scene.extra_guideline].filter(Boolean).join("\n"),
@@ -889,6 +921,10 @@ class FreeTalkSystem {
                 zh: isRemote
                     ? "<b>提示：</b>可以用星号描述语气，比如：<i>*笑着* 喂……</i>"
                     : "<b>提示：</b>可以描述场景或动作，比如：<i>*递给她一瓶饮料* 刚才看你挺累的。喝点这个，歇一会儿吧。</i>"
+            ,
+                'zh-tw': isRemote
+                    ? "<b>提示：</b>可以用星號描述語氣，比如：<i>*笑著* 喂……</i>"
+                    : "<b>提示：</b>可以描述場景或動作，比如：<i>*遞給她一瓶飲料* 剛才看你挺累的。喝點這個，歇一會兒吧。</i>"
             };
             chatGuideEl.innerHTML = tips[lang] || (isRemote
                 ? "<i>*웃으며* 자?</i>처럼 말투나 상황을 적어도 돼요."
@@ -976,14 +1012,14 @@ class FreeTalkSystem {
 
     _getLocalizedGroupCharacterName(charId, lang = 'ko') { var __oc28, __oc29;
         const names = {
-            Seoyeon: { ko: '서연', en: 'Seoyeon', es: 'Seoyeon', ja: 'ソヨン', fr: 'Seoyeon', de: 'Seoyeon', pt: 'Seoyeon', zh: '书妍' },
-            Yuna: { ko: '유나', en: 'Yuna', es: 'Yuna', ja: 'ユナ', fr: 'Yuna', de: 'Yuna', pt: 'Yuna', zh: '由娜' },
-            Dain: { ko: '다인', en: 'Dain', es: 'Dain', ja: 'ダイン', fr: 'Dain', de: 'Dain', pt: 'Dain', zh: '多因' },
-            Teacher: { ko: '담임선생님', en: 'Homeroom Teacher', es: 'Profesora', ja: '担任の先生', fr: 'Professeure principale', de: 'Klassenlehrerin', pt: 'Professora', zh: '班主任' },
-            Nurse: { ko: '보건선생님', en: 'School Nurse', es: 'Enfermera', ja: '保健室の先生', fr: 'Infirmière scolaire', de: 'Schulkrankenschwester', pt: 'Enfermeira', zh: '保健老师' },
-            Haeun: { ko: '하은', en: 'Haeun', es: 'Haeun', ja: 'ハウン', fr: 'Haeun', de: 'Haeun', pt: 'Haeun', zh: '夏恩' }
+            Seoyeon: { ko: '서연', en: 'Seoyeon', es: 'Seoyeon', ja: 'ソヨン', fr: 'Seoyeon', de: 'Seoyeon', pt: 'Seoyeon', zh: '书妍' , 'zh-tw': '書妍' },
+            Yuna: { ko: '유나', en: 'Yuna', es: 'Yuna', ja: 'ユナ', fr: 'Yuna', de: 'Yuna', pt: 'Yuna', zh: '由娜' , 'zh-tw': '由娜' },
+            Dain: { ko: '다인', en: 'Dain', es: 'Dain', ja: 'ダイン', fr: 'Dain', de: 'Dain', pt: 'Dain', zh: '多因' , 'zh-tw': '多因' },
+            Teacher: { ko: '담임선생님', en: 'Homeroom Teacher', es: 'Profesora', ja: '担任の先生', fr: 'Professeure principale', de: 'Klassenlehrerin', pt: 'Professora', zh: '班主任' , 'zh-tw': '班主任' },
+            Nurse: { ko: '보건선생님', en: 'School Nurse', es: 'Enfermera', ja: '保健室の先生', fr: 'Infirmière scolaire', de: 'Schulkrankenschwester', pt: 'Enfermeira', zh: '保健老师' , 'zh-tw': '保健老師' },
+            Haeun: { ko: '하은', en: 'Haeun', es: 'Haeun', ja: 'ハウン', fr: 'Haeun', de: 'Haeun', pt: 'Haeun', zh: '夏恩' , 'zh-tw': '夏恩' }
         };
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+        const language = _normFTLang(lang, 'ko');
         return (((__oc28 = names[charId]) === null || __oc28 === void 0 ? void 0 : __oc28[language])) || (((__oc29 = names[charId]) === null || __oc29 === void 0 ? void 0 : __oc29.ko)) || charId;
     }
 
@@ -1083,9 +1119,9 @@ class FreeTalkSystem {
         if (((scene === null || scene === void 0 ? void 0 : scene.groupChoiceState))) return scene.groupChoiceState;
         const lied = (((__oc44 = (__oc43 = this.stateManager).getFlag) === null || __oc44 === void 0 ? void 0 : __oc44.call(__oc43, 'day5_lied_about_counteroffer')));
         const states = lied
-            ? { ko: '알림을 보고도 별일 아니라고 다시 거짓말했다', en: 'he lied again and dismissed the notification', es: 'volvió a mentir y restó importancia a la notificación', ja: '通知を見られても、たいしたことではないと再び嘘をついた', fr: 'il a de nouveau menti en minimisant la notification', de: 'er hat erneut gelogen und die Nachricht heruntergespielt', pt: 'ele mentiu de novo e tentou minimizar a notificação', zh: '看到了通知，却又撒谎说没什么大不了' }
-            : { ko: '숨기지 않고 어젯밤 일을 털어놓았다', en: 'he admitted what happened last night without hiding it', es: 'contó sin ocultarlo lo que ocurrió la noche anterior', ja: '昨夜のことを隠さず打ち明けた', fr: 'il a raconté sans rien cacher ce qui s’était passé la veille', de: 'er hat ohne Ausflüchte erzählt, was in der Nacht geschehen ist', pt: 'ele contou sem esconder o que aconteceu na noite anterior', zh: '毫不隐瞒地说出了昨晚的事' };
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+            ? { ko: '알림을 보고도 별일 아니라고 다시 거짓말했다', en: 'he lied again and dismissed the notification', es: 'volvió a mentir y restó importancia a la notificación', ja: '通知を見られても、たいしたことではないと再び嘘をついた', fr: 'il a de nouveau menti en minimisant la notification', de: 'er hat erneut gelogen und die Nachricht heruntergespielt', pt: 'ele mentiu de novo e tentou minimizar a notificação', zh: '看到了通知，却又撒谎说没什么大不了' , 'zh-tw': '看到了通知，卻又撒謊說沒什麼大不了' }
+            : { ko: '숨기지 않고 어젯밤 일을 털어놓았다', en: 'he admitted what happened last night without hiding it', es: 'contó sin ocultarlo lo que ocurrió la noche anterior', ja: '昨夜のことを隠さず打ち明けた', fr: 'il a raconté sans rien cacher ce qui s’était passé la veille', de: 'er hat ohne Ausflüchte erzählt, was in der Nacht geschehen ist', pt: 'ele contou sem esconder o que aconteceu na noite anterior', zh: '毫不隐瞒地说出了昨晚的事' , 'zh-tw': '毫不隱瞞地說出了昨晚的事' };
+        const language = _normFTLang(lang, 'ko');
         const preceding = states[language] || states.en;
         if (((scene === null || scene === void 0 ? void 0 : scene.groupParticipants)) !== 'counteroffer_confrontation') return preceding;
         const history = {
@@ -1128,6 +1164,12 @@ class FreeTalkSystem {
                 "第三天，同学们发现了重叠的约会约定。这几位同学现在可能更怀疑这个解释。不要假定教职工知道这段经过，也不要重复已经扣过的分数。",
                 "第三天，大家一起吃了午饭之后，重叠的约定仍然没有理清。让这件事影响同学们的信任；光是分食物，并不能确立交往的约定，也不代表分手。",
                 "与原来的对象之间，被接受的告白并未成立。在同学之间，把冲突集中在被违背的约定和联系中断上；不要编造已经成立的情侣关系。"
+            ]
+        ,
+            "zh-tw": [
+                "第三天，同學們發現了重疊的約會約定。這幾位同學現在可能更懷疑這個解釋。不要假定教職工知道這段經過，也不要重複已經扣過的分數。",
+                "第三天，大家一起吃了午飯之後，重疊的約定仍然沒有理清。讓這件事影響同學們的信任；光是分食物，並不能確立交往的約定，也不代表分手。",
+                "與原來的物件之間，被接受的告白並未成立。在同學之間，把衝突集中在被違背的約定和聯絡中斷上；不要編造已經成立的情侶關係。"
             ]
         };
         const notes = history[language] || history.en;
@@ -1244,8 +1286,8 @@ class FreeTalkSystem {
 
     _getLocalizedGroupLocation(scene, lang = 'ko') {
         if (((scene === null || scene === void 0 ? void 0 : scene.groupLocation))) return scene.groupLocation;
-        const locations = { ko: '교실', en: 'Classroom', es: 'Salón de clases', ja: '教室', fr: 'Salle de classe', de: 'Klassenzimmer', pt: 'Sala de aula', zh: '教室' };
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+        const locations = { ko: '교실', en: 'Classroom', es: 'Salón de clases', ja: '教室', fr: 'Salle de classe', de: 'Klassenzimmer', pt: 'Sala de aula', zh: '教室' , 'zh-tw': '教室' };
+        const language = _normFTLang(lang, 'ko');
         return locations[language] || locations.en;
     }
 
@@ -1355,6 +1397,8 @@ class FreeTalkSystem {
                 de: '<b>Gruppengespräch:</b> Die Figuren werden nacheinander angezeigt. Tippe auf das Dialogfeld, um die nächste Person zu sehen.',
                 pt: '<b>Conversa em grupo:</b> Cada personagem aparece separadamente. Toque na caixa de diálogo para ver a próxima fala.',
                 zh: '<b>小组对话：</b>每个角色会依次单独出场。点按对话框，查看下一位的发言。'
+            ,
+                'zh-tw': '<b>小組對話：</b>每個角色會依次單獨出場。點按對話方塊，檢視下一位的發言。'
             };
             chatGuideEl.innerHTML = guides[lang] || guides.en;
         }
@@ -1434,7 +1478,7 @@ class FreeTalkSystem {
         const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
         const confirmMsg = skippedGroupParticipants.length === 2
             ? this._getGroupSkipConfirmMessage(skippedGroupParticipants, lang)
-            : ({ es: "¿Terminar esta conversación y continuar?", ja: "この会話を終えて、次のシーンへ進みますか？", en: "End this conversation and continue?", fr: "Terminer cette conversation et continuer ?", de: "Dieses Gespräch beenden und fortfahren?", pt: "Encerrar esta conversa e continuar?", zh: "结束这段对话并继续吗？" }[lang] || "이 장면 삽입을 끝내고 다음 장면으로 넘어가시겠습니까?");
+            : ({ es: "¿Terminar esta conversación y continuar?", ja: "この会話を終えて、次のシーンへ進みますか？", en: "End this conversation and continue?", fr: "Terminer cette conversation et continuer ?", de: "Dieses Gespräch beenden und fortfahren?", pt: "Encerrar esta conversa e continuar?", zh: "结束这段对话并继续吗？" , 'zh-tw': "結束這段對話並繼續嗎？" }[lang] || "이 장면 삽입을 끝내고 다음 장면으로 넘어가시겠습니까?");
 
         const confirmed = await this.uiManager.showModal(confirmMsg);
         if (confirmed) {
@@ -1471,13 +1515,13 @@ class FreeTalkSystem {
                 console.warn('[Cupid FreeTalk] Could not persist the skipped conversation', saveError);
             }
 
-            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" }[lang] || "<br><br>(장면 삽입이 종료되었습니다. 화면을 클릭하여 계속하세요.)";
+            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" , 'zh-tw': "<br><br>（對話已結束。點選螢幕繼續。）" }[lang] || "<br><br>(장면 삽입이 종료되었습니다. 화면을 클릭하여 계속하세요.)";
             this.uiManager.messageEl.innerHTML += endMsg;
         }
     }
 
     _getGroupSkipConfirmMessage(participants, lang = 'ko') {
-        const language = String(lang || 'ko').toLowerCase().split('-')[0];
+        const language = _normFTLang(lang, 'ko');
         const names = participants.map(participant => participant.name || participant.id).join(' · ');
         const penalty = Math.abs(GROUP_FREE_TALK_SKIP_AFFINITY_PENALTY);
         const messages = {
@@ -1489,6 +1533,8 @@ class FreeTalkSystem {
             de: `Wenn du dieses Gruppengespräch überspringst, sinkt die Zuneigung von ${names} jeweils um ${penalty}. Trotzdem mit der nächsten Szene fortfahren?`,
             pt: `Se você pular esta conversa em grupo, a afinidade de ${names} cairá ${penalty} pontos para cada personagem. Mesmo assim, avançar para a próxima cena?`,
             zh: `跳过这段小组对话，${names}的好感度会各下降${penalty}。仍然要进入下一个场景吗？`
+        ,
+            'zh-tw': `跳過這段小組對話，${names}的好感度會各下降${penalty}。仍然要進入下一個場景嗎？`
         };
         return messages[language] || messages.en;
     }
@@ -1685,7 +1731,7 @@ class FreeTalkSystem {
         if (this.uiManager.turnCountEl) this.uiManager.turnCountEl.textContent = this.currentMaxTurns - this.freeTalkTurns;
 
         // 사용자 메시지 표시
-        const playerLabelByLang = { en: "Me", es: "Yo", ja: "俺", fr: "Moi", de: "Ich", pt: "Eu", zh: "我" };
+        const playerLabelByLang = { en: "Me", es: "Yo", ja: "俺", fr: "Moi", de: "Ich", pt: "Eu", zh: "我" , 'zh-tw': "我" };
         const playerLabel = playerLabelByLang[window.GAME_LANG || document.documentElement.lang] || "나";
         this.uiManager.updateNameTag(playerLabel);
 
@@ -1707,9 +1753,7 @@ class FreeTalkSystem {
             const img = document.createElement('img');
             img.src = stagedImage;
             img.className = 'chat-image';
-            const imageLang = String(window.GAME_LANG || document.documentElement.lang || 'ko')
-                .toLowerCase()
-                .split('-')[0];
+            const imageLang = _normFTLang(window.GAME_LANG || document.documentElement.lang, 'ko');
             img.alt = {
                 ko: '첨부 이미지',
                 en: 'Attached image',
@@ -1719,6 +1763,8 @@ class FreeTalkSystem {
                 de: 'Angehängtes Bild',
                 pt: 'Imagem anexada',
                 zh: '附带图片'
+            ,
+                'zh-tw': '附帶圖片'
             }[imageLang] || 'Attached image';
             this.uiManager.messageEl.appendChild(img);
         }
@@ -2251,7 +2297,7 @@ window.saveCupidChatLog({
                 const notice = ((error === null || error === void 0 ? void 0 : error.userMessage)) || (((__oc155 = CupidFreeTalkCore.getControlBlockedNotice) === null || __oc155 === void 0 ? void 0 : __oc155.call(CupidFreeTalkCore, langErr))) || 'Inputs that dictate the other character cannot be sent.';
                 this._clearThinkingMessage();
                 this.uiManager.updateNameTag(failedTurnName);
-                this.uiManager.updateNameTag({ ko: '안내', en: 'Notice', es: 'Aviso', ja: '案内', fr: 'Info', de: 'Hinweis', pt: 'Aviso', zh: '提示' }[String((typeof langErr !== 'undefined' ? langErr : lang) || 'ko').toLowerCase().split('-')[0]] || 'Notice'); if (this.uiManager.messageEl) this.uiManager.messageEl.textContent = notice;
+                this.uiManager.updateNameTag({ ko: '안내', en: 'Notice', es: 'Aviso', ja: '案内', fr: 'Info', de: 'Hinweis', pt: 'Aviso', zh: '提示' , 'zh-tw': '提示' }[_normFTLang(typeof langErr !== 'undefined' ? langErr : lang, 'ko')] || 'Notice'); if (this.uiManager.messageEl) this.uiManager.messageEl.textContent = notice;
                 return;
             }
             const langErr = window.GAME_LANG || document.documentElement.lang || 'ko';
@@ -2578,7 +2624,7 @@ window.saveCupidChatLog({
                     source: 'user',
                     fallbackCause: ((scene === null || scene === void 0 ? void 0 : scene.groupAftermathCause)) || (lang === 'ko'
                         ? '함께 나눈 대화에서 사용자가 남긴 말이나 행동'
-                        : ({ ja: '一緒に交わした会話でユーザーが残した言葉や行動', es: 'las palabras o acciones del usuario durante la conversación grupal', fr: 'les paroles ou les actes de l’utilisateur pendant la conversation de groupe', de: 'die Worte oder Handlungen des Nutzers während des Gruppengesprächs', pt: 'as palavras ou ações do usuário durante a conversa em grupo', zh: '在共同对话中用户留下的话语或行动' }[lang] || 'the user’s words or actions during the group conversation'))
+                        : ({ ja: '一緒に交わした会話でユーザーが残した言葉や行動', es: 'las palabras o acciones del usuario durante la conversación grupal', fr: 'les paroles ou les actes de l’utilisateur pendant la conversation de groupe', de: 'die Worte oder Handlungen des Nutzers während des Gruppengesprächs', pt: 'as palavras ou ações do usuário durante a conversa em grupo', zh: '在共同对话中用户留下的话语或行动' , 'zh-tw': '在共同對話中使用者留下的話語或行動' }[lang] || 'the user’s words or actions during the group conversation'))
                 }
             );
             if (!displayFallback) (((__oc189 = (__oc188 = this.stateManager).setRelationshipAftermath) === null || __oc189 === void 0 ? void 0 : __oc189.call(__oc188, conversation.speakerId, nextAftermath)));
@@ -2658,7 +2704,7 @@ window.saveCupidChatLog({
         if (this.uiManager.turnCountEl) this.uiManager.turnCountEl.textContent = this.currentMaxTurns - this.freeTalkTurns;
 
         const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
-        const playerLabels = { ko: '나', en: 'Me', es: 'Yo', ja: '俺', fr: 'Moi', de: 'Ich', pt: 'Eu', zh: '我' };
+        const playerLabels = { ko: '나', en: 'Me', es: 'Yo', ja: '俺', fr: 'Moi', de: 'Ich', pt: 'Eu', zh: '我' , 'zh-tw': '我' };
         this.uiManager.updateNameTag(playerLabels[lang] || playerLabels.en);
         const finalContent = stagedImage ? (text ? `${text}\n\n${stagedImage}` : stagedImage) : text;
         requestContext.turnMeta = this._createTurnMeta(finalContent);
@@ -2671,7 +2717,7 @@ window.saveCupidChatLog({
             const img = document.createElement('img');
             img.src = stagedImage;
             img.className = 'chat-image';
-            img.alt = { ko: '첨부 이미지', en: 'Attached image', es: 'Imagen adjunta', ja: '添付画像', fr: 'Image jointe', de: 'Angehängtes Bild', pt: 'Imagem anexada', zh: '附带图片' }[lang] || 'Attached image';
+            img.alt = { ko: '첨부 이미지', en: 'Attached image', es: 'Imagen adjunta', ja: '添付画像', fr: 'Image jointe', de: 'Angehängtes Bild', pt: 'Imagem anexada', zh: '附带图片' , 'zh-tw': '附帶圖片' }[lang] || 'Attached image';
             this.uiManager.messageEl.appendChild(img);
         }
         const failedTurnName = playerLabels[lang] || playerLabels.en;
@@ -2993,7 +3039,7 @@ window.saveCupidGroupChatLog({
                 const notice = ((error === null || error === void 0 ? void 0 : error.userMessage)) || (((__oc224 = CupidFreeTalkCore.getControlBlockedNotice) === null || __oc224 === void 0 ? void 0 : __oc224.call(CupidFreeTalkCore, lang))) || 'Inputs that dictate the other character cannot be sent.';
                 this._clearThinkingMessage();
                 this.uiManager.updateNameTag(failedTurnName);
-                this.uiManager.updateNameTag({ ko: '안내', en: 'Notice', es: 'Aviso', ja: '案内', fr: 'Info', de: 'Hinweis', pt: 'Aviso', zh: '提示' }[String((typeof langErr !== 'undefined' ? langErr : lang) || 'ko').toLowerCase().split('-')[0]] || 'Notice'); if (this.uiManager.messageEl) this.uiManager.messageEl.textContent = notice;
+                this.uiManager.updateNameTag({ ko: '안내', en: 'Notice', es: 'Aviso', ja: '案内', fr: 'Info', de: 'Hinweis', pt: 'Aviso', zh: '提示' , 'zh-tw': '提示' }[_normFTLang(typeof langErr !== 'undefined' ? langErr : lang, 'ko')] || 'Notice'); if (this.uiManager.messageEl) this.uiManager.messageEl.textContent = notice;
                 return;
             }
             const isHandledTurnstileChallenge = ((error === null || error === void 0 ? void 0 : error.turnstileBotSuspected)) === true
@@ -3206,7 +3252,7 @@ window.saveCupidGroupChatLog({
      * @returns {string} 추출된 텍스트 또는 원본 그대로
      */
     _getPlayerDisplayName() { var __oc230, __oc231;
-        const lang = String((typeof window !== 'undefined' && window.GAME_LANG) || (typeof document !== 'undefined' && (((__oc230 = document.documentElement) === null || __oc230 === void 0 ? void 0 : __oc230.lang))) || 'ko').toLowerCase().split('-')[0]; return (((__oc231 = this.stateManager) === null || __oc231 === void 0 ? void 0 : __oc231.playerName)) || ({ ko: '주인공', en: 'Player', ja: '主人公', es: 'Protagonista', fr: 'Protagoniste', de: 'Protagonist', pt: 'Protagonista', zh: '主角' }[lang] || 'Player');
+        const lang = _normFTLang((typeof window !== 'undefined' && window.GAME_LANG) || (typeof document !== 'undefined' && (((__oc230 = document.documentElement) === null || __oc230 === void 0 ? void 0 : __oc230.lang))), 'ko'); return (((__oc231 = this.stateManager) === null || __oc231 === void 0 ? void 0 : __oc231.playerName)) || ({ ko: '주인공', en: 'Player', ja: '主人公', es: 'Protagonista', fr: 'Protagoniste', de: 'Protagonist', pt: 'Protagonista', zh: '主角' , 'zh-tw': '主角' }[lang] || 'Player');
     }
 
     _sanitizePlayerPlaceholders(text) {
@@ -3250,9 +3296,7 @@ window.saveCupidGroupChatLog({
     _sanitizeVisibleArtifacts(text) {
         if (typeof text !== 'string' || !text) return text || '';
 
-        const locale = String(window.GAME_LANG || document.documentElement.lang || 'ko')
-            .toLowerCase()
-            .split('-')[0];
+        const locale = _normFTLang(window.GAME_LANG || document.documentElement.lang, 'ko');
         const interestText = {
             ko: '흥미롭네',
             ja: '面白いね。',
@@ -3262,6 +3306,8 @@ window.saveCupidGroupChatLog({
             de: 'Interessant.',
             pt: 'Interessante.',
             zh: '真有意思。'
+        ,
+            'zh-tw': '真有意思。'
         }[locale] || 'Interesting.';
         let out = text;
 
@@ -3276,7 +3322,7 @@ window.saveCupidGroupChatLog({
                 '흥미롭네'
             ))
             .replace(/(?:호감도|호감|친밀도)\s*[+-]\s*\d+\s*(?:이니까|이라서|라고|이라며|이라니까)?/g, '')
-            .replace(/(?:興味|関心)\s*[+-]\s*\d+/g, locale === 'ja' ? '面白いね。' : interestText).replace(/(?:兴趣|兴致)\s*[+-]\s*\d+/g, locale === 'zh' ? '有意思。' : interestText)
+            .replace(/(?:興味|関心)\s*[+-]\s*\d+/g, locale === 'ja' ? '面白いね。' : interestText).replace(/(?:兴趣|兴致|興趣|興致)\s*[+-]\s*\d+/g, (locale === 'zh' || locale === 'zh-tw') ? '有意思。' : interestText)
             .replace(/(?:好感度|好感|親密度|亲密度)\s*[+-]\s*\d+/g, '')
             .replace(/(?:Δ|delta)\s*[+-]\s*\d+/gi, '')
             .replace(/\s{2,}/g, ' ')
@@ -3291,6 +3337,8 @@ window.saveCupidGroupChatLog({
             de: '*Für einen Moment herrscht Stille.*',
             pt: '*Um breve silêncio se instala.*',
             zh: '*一阵短暂的沉默。*'
+        ,
+            'zh-tw': '*一陣短暫的沉默。*'
         }[locale] || '*잠깐 정적이 흐른다.*';
         const shortPause = {
             ja: 'しばらく',
@@ -3300,6 +3348,8 @@ window.saveCupidGroupChatLog({
             de: 'einen Moment',
             pt: 'uma breve pausa',
             zh: '片刻'
+        ,
+            'zh-tw': '片刻'
         }[locale] || '잠깐';
         out = out
             .replace(/\*\s*\d+(?:[.,]\d+)?\s*(?:초간|초|秒钟?|sec(?:onds?)?|second(?:es?|s)?|seg(?:undos?)?|Sek(?:unden)?)\.?\s*\*/gi, pauseBeat)
@@ -3797,7 +3847,7 @@ window.saveCupidGroupChatLog({
 
             // 종료 안내 메시지
             const langEnd = window.GAME_LANG || document.documentElement.lang || 'ko';
-            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" }[langEnd] || "<br><br>(장면 삽입이 종료되었습니다. 화면을 클릭하여 계속하세요.)";
+            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" , 'zh-tw': "<br><br>（對話已結束。點選螢幕繼續。）" }[langEnd] || "<br><br>(장면 삽입이 종료되었습니다. 화면을 클릭하여 계속하세요.)";
             this.uiManager.messageEl.innerHTML += endMsg;
         }, 500);
     }

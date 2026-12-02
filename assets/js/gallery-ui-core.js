@@ -202,7 +202,7 @@ class GalleryUI {
             if (e.target === popup) this.closeUnlockPopup();
         });
 
-        const okText = { ko: '확인', en: 'OK', es: 'Aceptar', ja: 'OK', fr: 'OK', de: 'OK', pt: 'OK', zh: '确定' }[this.lang] || 'OK';
+        const okText = { ko: '확인', en: 'OK', es: 'Aceptar', ja: 'OK', fr: 'OK', de: 'OK', pt: 'OK', zh: '确定' , 'zh-tw': '確定' }[this.lang] || 'OK';
 
         popup.innerHTML = `
             <div class="unlock-popup-content">

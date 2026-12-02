@@ -27,7 +27,7 @@ for (const relativePath of [
 }
 context.FLAG_MEMORIES = context.window.FLAG_MEMORIES;
 
-const languages = ['en', 'es', 'ja', 'fr', 'de', 'pt', 'zh'];
+const languages = ['en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const stablePromptBudgets = {
     en: { main: 9530, gallery: 8960 },
     es: { main: 9710, gallery: 9310 },
@@ -36,6 +36,8 @@ const stablePromptBudgets = {
     de: { main: 9760, gallery: 9470 },
     pt: { main: 9570, gallery: 9110 },
     zh: { main: 7510, gallery: 7510 }
+,
+    'zh-tw': { main: 7510, gallery: 7510 }
 };
 const unnamedPlayerGuardByLanguage = {
     en: 'saved name when present',
@@ -45,6 +47,8 @@ const unnamedPlayerGuardByLanguage = {
     de: 'Namen nur, wenn er im Status gespeichert ist',
     pt: 'nome apenas se estiver salvo',
     zh: '只有状态里保存了名字时才叫名字'
+,
+    'zh-tw': '只有狀態裡儲存了名字時才叫名字'
 };
 const characters = ['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse'];
 const promptKeys = {
@@ -75,8 +79,9 @@ const sharedCastLabelsZh = {
     Teacher: '班主任',
     Nurse: '保健老师'
 };
+const sharedCastLabelsZhTw = { Seoyeon: '書妍', Yuna: '由娜', Dain: '多因', Teacher: '班主任', Nurse: '保健老師' };
 function castLabel(lang, key) {
-    return lang === 'zh' ? sharedCastLabelsZh[key] : sharedCastLabels[key];
+    return lang === 'zh-tw' ? sharedCastLabelsZhTw[key] : lang === 'zh' ? sharedCastLabelsZh[key] : sharedCastLabels[key];
 }
 const galleryIds = {
     Seoyeon: 'seyoun',
@@ -107,6 +112,8 @@ const languageSignals = {
     de: /[äöüß]|\b(?:ich|du|dein|heute)\b/i,
     pt: /[ãõáéíóúçêô]/i,
     zh: /[\u4e00-\u9fff]/u
+,
+    'zh-tw': /[\u4e00-\u9fff]/u
 };
 const adultVocalizationSignals = {
     en: '[Voice in an Adult Scene]',
@@ -116,6 +123,8 @@ const adultVocalizationSignals = {
     de: '[Stimme in einer Erwachsenenszene]',
     pt: '[Voz em uma cena adulta]',
     zh: '[成人场景中的声音]'
+,
+    'zh-tw': '[成人場景中的聲音]'
 };
 const detailedAdultNarrationSignals = {
     en: 'Only after a sex act between adults has actually begun',
@@ -125,6 +134,8 @@ const detailedAdultNarrationSignals = {
     de: 'Erst nachdem ein Sexakt zwischen Erwachsenen tatsächlich begonnen hat',
     pt: 'Só depois que um ato sexual entre adultos tiver começado de fato',
     zh: '只有在成年人之间的性行为真正开始之后'
+,
+    'zh-tw': '只有在成年人之間的性行為真正開始之後'
 };
 const emotionalRangeSignals = {
     en: '[Emotional Range and Aftermath]',
@@ -134,6 +145,8 @@ const emotionalRangeSignals = {
     de: '[Emotionale Spannweite und Nachwirkung]',
     pt: '[Amplitude e consequência emocional]',
     zh: '[情绪的起伏与余波]'
+,
+    'zh-tw': '[情緒的起伏與餘波]'
 };
 const emotionalContinuitySignals = {
     en: 'Carry the state into the next turn.',
@@ -143,6 +156,8 @@ const emotionalContinuitySignals = {
     de: 'Der Zustand gilt im nächsten Zug weiter.',
     pt: 'Mantenha esse estado no turno seguinte.',
     zh: '把这个状态带到下一回合。'
+,
+    'zh-tw': '把這個狀態帶到下一回合。'
 };
 const livingInitiativeSignals = {
     en: '[Living Initiative]',
@@ -152,6 +167,8 @@ const livingInitiativeSignals = {
     de: '[Eigeninitiative einer lebendigen Figur]',
     pt: '[Iniciativa de uma pessoa viva]',
     zh: '[鲜活的人物主动性]'
+,
+    'zh-tw': '[鮮活的人物主動性]'
 };
 const consensualAdultRoleplaySignals = {
     en: '[Consensual Adult Roleplay]',
@@ -161,6 +178,8 @@ const consensualAdultRoleplaySignals = {
     de: '[Einvernehmliches Rollenspiel unter Erwachsenen]',
     pt: '[Roleplay consensual entre adultos]',
     zh: '[成年人之间经同意的角色扮演]'
+,
+    'zh-tw': '[成年人之間經同意的角色扮演]'
 };
 const consensualAdultSafetySignals = {
     en: ['safeword', 'never create blanket consent'],
@@ -170,6 +189,8 @@ const consensualAdultSafetySignals = {
     de: ['vereinbartes Safeword', 'begründen niemals eine pauschale Zustimmung'],
     pt: ['palavra de segurança combinada', 'nunca constituem consentimento geral'],
     zh: ['约定好的安全词', '绝不构成概括性的同意']
+,
+    'zh-tw': ['約定好的安全詞', '絕不構成概括性的同意']
 };
 const briefContinuationSignals = {
     en: '[The Latest Input Is a Brief Continue Signal]',
@@ -179,6 +200,8 @@ const briefContinuationSignals = {
     de: '[Die letzte Eingabe ist ein kurzes Weitersignal]',
     pt: '[A última entrada é um breve sinal para continuar]',
     zh: '[这次输入只是一个简短的继续信号]'
+,
+    'zh-tw': '[這次輸入只是一個簡短的繼續訊號]'
 };
 const removedEditorPressure = [
     'answer in polished target-language prose',
@@ -267,6 +290,8 @@ const freeTalkPressureByLanguage = {
     de: /kurzen Wechseln|viele Ausrufezeichen|Sätze länger|kürzeren Sätzen|lenkt mit Handlungen ab|Antworten werden kürzer|Klemmbrett|falten und aufzufalten|Handgelenkbandage|Weniger Ausrufezeichen bedeuten|\bTon:/i,
     pt: /trocas curtas|usa muitas exclamações|frases ficam mais longas|frases mais curtas|evita com ações|respostas ficam mais curtas|prancheta|dobrar e desdobrar|munhequeira|Menos exclamações significam|\bTom:/i,
     zh: /只聊玩笑和简短|只限于玩笑|感叹号|句子变长|句子变短|用动作(?:回避|岔开)|回答变短|写字板|剪贴板|折起再展开|手腕护具|唯一的防御|语气：/
+,
+    'zh-tw': /只聊玩笑和简短|只限于玩笑|感叹号|句子变长|句子变短|用动作(?:回避|岔开)|回答变短|写字板|剪贴板|折起再展开|手腕护具|唯一的防御|语气：/
 };
 const groupConfrontationSignals = {
     ko: ['직접 해명', '양다리', '가지고 논 건지', '죄책감', '선택받길 바라는 욕망', '물러나거나 양보하지 않는다'],
@@ -277,6 +302,8 @@ const groupConfrontationSignals = {
     de: ['direkte Erklärung', 'zweigleisig', 'mit ihr gespielt', 'Schuld', 'Wunsch, den Protagonisten', 'zieht sie sich nicht zurück'],
     pt: ['explicação direta', 'levando as duas', 'brincou com ela', 'culpa', 'desejo de ficar com o protagonista', 'recuar ou ceder'],
     zh: ['直接质问', '脚踏两条船', '玩弄她', '愧疚', '想留住主角并被他选择', '退缩或让步']
+,
+    'zh-tw': ['直接質問', '腳踏兩條船', '玩弄她', '愧疚', '想留住主角並被他選擇', '退縮或讓步']
 };
 
 function assert(condition, message) {
@@ -506,7 +533,8 @@ for (const lang of languages) {
             || systemPrompt.includes('écrivez chatte, bite, pénétration')
             || systemPrompt.includes('Muschi, Schwanz, Penetration')
             || systemPrompt.includes('escreva buceta, pau, penetração')
-            || systemPrompt.includes('小穴、肉棒、插入、湿润、精液、摩擦、深度和高潮'),
+            || systemPrompt.includes('小穴、肉棒、插入、湿润、精液、摩擦、深度和高潮')
+            || systemPrompt.includes('小穴、肉棒、插入、溼潤、精液、摩擦、深度和高潮'),
             `[${lang}/${char}] main adult camera can still fade established sex into metaphor`);
         assert(systemPrompt.includes(emotionalRangeSignals[lang]),
             `[${lang}/${char}] main prompt is missing the emotional-range rule`);
@@ -514,7 +542,7 @@ for (const lang of languages) {
             `[${lang}/${char}] main stable prompt lost persistence of the character's chosen state`);
         assert(systemPrompt.includes(livingInitiativeSignals[lang]),
             `[${lang}/${char}] main prompt is missing living initiative`);
-        assert((systemPrompt.match(/\[Living Initiative\]|\[Iniciativa de una persona viva\]|\[生きた人物としての主体性\]|\[Initiative d’un personnage vivant\]|\[Eigeninitiative einer lebendigen Figur\]|\[Iniciativa de uma pessoa viva\]|\[鲜活的人物主动性\]/g) || []).length === 1,
+        assert((systemPrompt.match(/\[Living Initiative\]|\[Iniciativa de una persona viva\]|\[生きた人物としての主体性\]|\[Initiative d’un personnage vivant\]|\[Eigeninitiative einer lebendigen Figur\]|\[Iniciativa de uma pessoa viva\]|\[鲜活的人物主动性\]|\[鮮活的人物主動性\]/g) || []).length === 1,
             `[${lang}/${char}] main prompt duplicates living initiative`);
         assert(systemPrompt.includes('Scene input:') && systemPrompt.includes('Perspective:'),
             `[${lang}/${char}] main prompt does not separate scene input from perspective`);
@@ -713,7 +741,8 @@ for (const lang of languages) {
             || systemPrompt.includes('écrivez chatte, bite, pénétration')
             || systemPrompt.includes('Muschi, Schwanz, Penetration')
             || systemPrompt.includes('escreva buceta, pau, penetração')
-            || systemPrompt.includes('小穴、肉棒、插入、湿润、精液、摩擦、深度和高潮'),
+            || systemPrompt.includes('小穴、肉棒、插入、湿润、精液、摩擦、深度和高潮')
+            || systemPrompt.includes('小穴、肉棒、插入、溼潤、精液、摩擦、深度和高潮'),
             `[${lang}/${char}] gallery adult camera can still fade established sex into metaphor`);
         assert(systemPrompt.includes(emotionalRangeSignals[lang]),
             `[${lang}/${char}] gallery prompt is missing the emotional-range rule`);
@@ -921,7 +950,7 @@ assert(typeof recoverQualityFallback === 'function', 'Cupid roleplay quality fal
 for (const [lang, text] of [
     ['ko', '그녀는 빛나는 별을 가리켰다.'], ['ko', '나라의 오래된 지도를 살폈다.'],
     ['ko', '나가는 길에 소리를 내는 새를 보았다.'], ['ko', '학교 내 복도는 조용했다.'],
-    ['es', 'Ella dejó su taza sobre la mesa.'], ['pt', 'Ela colocou sua xícara na mesa.'], ['zh', '她把杯子放在了桌子上。']
+    ['es', 'Ella dejó su taza sobre la mesa.'], ['pt', 'Ela colocou sua xícara na mesa.'], ['zh', '她把杯子放在了桌子上。'], ['zh-tw', '她把杯子放在了桌子上。']
 ]) {
     for (const legacy of [false, true]) {
         const parsed = legacy ? { text: `*${text}*` } : { text, segments: [{ type: 'narration', text }] };
@@ -984,6 +1013,8 @@ const groupNamesByLanguage = {
     de: ['Seoyeon', 'Dain'],
     pt: ['Seoyeon', 'Dain'],
     zh: ['书妍', '多因']
+,
+    'zh-tw': ['書妍', '多因']
 };
 for (const lang of languages) {
     const [leadName, tempterName] = groupNamesByLanguage[lang];
@@ -1128,5 +1159,5 @@ for (const lang of languages) {
 
 verifyLocalizedFreeTalkInventory();
 
-for (const [alias, expectedKey] of [['书妍','Seoyeon'],['李书妍','Seoyeon'],['由娜','Yuna'],['申由娜','Yuna'],['多因','Dain'],['姜多因','Dain'],['夏恩','Haeun'],['尹夏恩','Haeun'],['班主任','Teacher'],['保健老师','Nurse'],['Docente de la clase','Teacher'],['Profesora tutora','Teacher'],['Enfermera escolar','Nurse'],['Professora responsável pela turma','Teacher'],['Enfermeira escolar','Nurse'],['Schulgesundheitslehrerin','Nurse'],['이서연','Seoyeon'],['신유나','Yuna'],['강다인','Dain'],['윤하은','Haeun'],['담임 선생님','Teacher'],['보건 선생님','Nurse'],['박민수','Minsu'],['珉洙','Minsu']]) assert(context.window.normalizePromptCharacterKey(alias) === expectedKey, `Mismatch for ${alias} -> ${expectedKey}`);
-console.log(`Verified ${languages.length} non-Korean languages across ${characters.length} characters, plus ${activeFreeTalkIds.length} active scene prompts in all 7 languages.`);
+for (const [alias, expectedKey] of [['书妍','Seoyeon'],['書妍','Seoyeon'],['李书妍','Seoyeon'],['李書妍','Seoyeon'],['由娜','Yuna'],['申由娜','Yuna'],['多因','Dain'],['姜多因','Dain'],['夏恩','Haeun'],['尹夏恩','Haeun'],['班主任','Teacher'],['班導師','Teacher'],['保健老师','Nurse'],['保健老師','Nurse'],['Docente de la clase','Teacher'],['Profesora tutora','Teacher'],['Enfermera escolar','Nurse'],['Professora responsável pela turma','Teacher'],['Enfermeira escolar','Nurse'],['Schulgesundheitslehrerin','Nurse'],['이서연','Seoyeon'],['신유나','Yuna'],['강다인','Dain'],['윤하은','Haeun'],['담임 선생님','Teacher'],['보건 선생님','Nurse'],['박민수','Minsu'],['珉洙','Minsu']]) assert(context.window.normalizePromptCharacterKey(alias) === expectedKey, `Mismatch for ${alias} -> ${expectedKey}`);
+console.log(`Verified ${languages.length} non-Korean languages across ${characters.length} characters, plus ${activeFreeTalkIds.length} active scene prompts in all ${languages.length} languages.`);

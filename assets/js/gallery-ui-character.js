@@ -248,7 +248,7 @@ class CharacterRenderer {
         if (affinity >= 80) {
             descContainer.innerHTML = char.description;
         } else {
-            const moreBtn = { ko: '소개 더 보기', en: 'Read More', es: 'Leer más', ja: '続きを読む', fr: 'En savoir plus', de: 'Mehr lesen', pt: 'Ler mais', zh: '查看更多介绍' }[this.ui.lang] || 'Read More';
+            const moreBtn = { ko: '소개 더 보기', en: 'Read More', es: 'Leer más', ja: '続きを読む', fr: 'En savoir plus', de: 'Mehr lesen', pt: 'Ler mais', zh: '查看更多介绍' , 'zh-tw': '檢視更多介紹' }[this.ui.lang] || 'Read More';
             descContainer.innerHTML = `${char.shortDescription} <button class="desc-more-btn" data-char-id="${charId}">${moreBtn}</button>`;
         }
 
@@ -365,6 +365,8 @@ class CharacterRenderer {
             de: { age: 'Alter', birthday: 'Geburtstag', height: 'Größe', weight: 'Gewicht', bust: 'Körpermaße', hobby: 'Hobbys' },
             pt: { age: 'Idade', birthday: 'Aniversário', height: 'Altura', weight: 'Peso', bust: 'Medidas', hobby: 'Hobbies' },
             zh: { age: '年龄', birthday: '生日', height: '身高', weight: '体重', bust: '三围', hobby: '兴趣爱好' }
+        ,
+            'zh-tw': { age: '年齡', birthday: '生日', height: '身高', weight: '體重', bust: '三圍', hobby: '興趣愛好' }
         }[this.ui.lang] || { age: 'Age', birthday: 'Birthday', height: 'Height', weight: 'Weight', bust: 'Measurements', hobby: 'Hobbies' };
 
         const lockText = '🔒';

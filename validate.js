@@ -380,7 +380,7 @@ if (unreachable.length > 0) {
 }
 
 // ===== 11. Cross-language i18n key consistency =====
-const i18nLangs = ['en', 'ja', 'fr', 'es', 'de', 'pt', 'zh'];
+const i18nLangs = ['en', 'ja', 'fr', 'es', 'de', 'pt', 'zh', 'zh-tw'];
 for (const lang of i18nLangs) {
     const langDir = path.join(BASE, 'i18n', lang);
     if (!assetExists(langDir)) continue;
@@ -609,12 +609,12 @@ try {
 
     // Expression images — expressions 배열에서 캐릭터별 이미지 확인
     const charImgDir = path.join(__dirname, 'assets/images/characters');
-    const exprBlockRegex = /(\w+):\s*\{[^}]*expressions:\s*\[([^\]]+)\]/g;
+    const exprBlockRegex = /(?:'([\w-]+)'|(\w+)):\s*\{[^}]*expressions:\s*\[([^\]]+)\]/g;
     let exprMatch;
     while ((exprMatch = exprBlockRegex.exec(gdContent)) !== null) {
-        const charId = exprMatch[1];
-        if (['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh'].includes(charId)) continue;
-        const exprs = exprMatch[2].match(/'([^']+)'/g);
+        const charId = exprMatch[1] || exprMatch[2];
+        if (['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'].includes(charId)) continue;
+        const exprs = exprMatch[3].match(/'([^']+)'/g);
         if (!exprs) continue;
         for (const expr of exprs) {
             const exprName = expr.replace(/'/g, '');
@@ -629,7 +629,7 @@ try {
     // Every canonical main-character sprite must be exposed by every language's gallery data.
     // Generated/working derivatives are intentionally excluded from the public gallery.
     const GalleryDataClass = new Function('window', gdContent + '\nreturn GalleryData;')({});
-    const galleryLanguages = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh'];
+    const galleryLanguages = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
     const mainGalleryCharacters = ['seyoun', 'yuna', 'dain', 'teacher', 'nurse'];
     const ignoredCharacterImages = new Set([
         'yuna_gallery_bikini_sexy_20260813.png'
@@ -1324,7 +1324,7 @@ console.log('[PLAYTEST] 탐색 완료: ' + pathsExplored + '개 경로, ' + comp
 
 // ===== TEST 8: 전 언어 i18n 완전 커버리지 — 모든 텍스트 씬이 모든 언어에 번역되어 있는지 =====
 console.log('[PLAYTEST] 전 언어 i18n 커버리지 검사...');
-const allLangs = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh'];
+const allLangs = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const allLangData = {};
 for (const lang of allLangs) {
     allLangData[lang] = {};
@@ -1512,7 +1512,7 @@ try {
     for (const lang of allLangs) {
         const ids = [];
         // 간단 파싱: id: 'xxx' 패턴
-        const langSection = gdRaw.split(new RegExp('\\b' + lang + ':\\s*\\{'))[1];
+        const langSection = gdRaw.split(new RegExp("(?:['\"]" + lang + "['\"]|\\b" + lang + "):\\s*\\{"))[1];
         if (langSection) {
             const idMatches = langSection.match(/id:\s*'([^']+)'/g);
             if (idMatches) {
@@ -1540,7 +1540,7 @@ try {
     const bgmSection = gdRaw.split(/static\s+bgm\s*=\s*\{/)[1]?.split(/static\s+/)[0] || '';
     const bgmIdsByLang = {};
     for (const lang of allLangs) {
-        const langBlock = bgmSection.split(new RegExp(lang + ':\\s*\\['))[1]?.split(/\]\s*[,}]/)[0] || '';
+        const langBlock = bgmSection.split(new RegExp("(?:['\"]" + lang + "['\"]|\\b" + lang + "):\\s*\\["))[1]?.split(/\]\s*[,}]/)[0] || '';
         const bgmMatches = langBlock.match(/id:\s*'([^']+)'/g) || [];
         bgmIdsByLang[lang] = bgmMatches.map(bm => bm.match(/id:\s*'([^']+)'/)[1]);
     }
@@ -2116,7 +2116,7 @@ try {
     require('node:vm').runInNewContext(ftCoreContent, repetitionSandbox);
     const repetitionGuard = repetitionSandbox.window.CupidFreeTalkCore.buildRecentExpressionRepetitionGuard;
     const repeatedReply = { role: 'assistant', content: '그녀는 책갈피를 펼쳐 어제 표시한 문장을 다시 확인했다. 창밖에서 들려오는 빗소리에 잠시 귀를 기울인 뒤, 책을 탁자 위에 놓고 지금 이야기하던 약속을 차분히 설명했다.' };
-    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         if (repetitionGuard([repeatedReply], lang)
             || !repetitionGuard([repeatedReply, repeatedReply], lang)
             || repetitionGuard([{ role: 'assistant', content: '그녀는 작게 웃었다.' }, { role: 'assistant', content: '그녀는 작게 웃었다.' }], lang)
@@ -3045,7 +3045,7 @@ console.log('[I18N_HANGUL_CHECK] 비한국어 i18n 한글 유출 검증 시작..
     const I18N_BASE = path.join(BASE, 'i18n');
     const HANGUL_RE = /[\u3131-\u318E\uAC00-\uD7A3]/;
     const scanFields = ['name', 'text', 'context', 'personality', 'affinityText'];
-    const langs = ['en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+    const langs = ['en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
     let hangulLeaks = 0;
     for (const lang of langs) {
         const dir = path.join(I18N_BASE, lang);

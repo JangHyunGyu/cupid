@@ -1,0 +1,325 @@
+{
+    "night3_start": {
+        "name": "{name}",
+        "text": "*週五晚上。筋疲力盡地回到家，我把包掛在椅背上。*"
+    },
+    "night3_start_2": {
+        "name": "{name}",
+        "text": "*房間裡只亮著一盞檯燈，我把反扣在桌上的手機翻過來點亮螢幕。*"
+    },
+    "night3_faithful_check": {
+        "name": "{name}",
+        "text": "*昏暗的天花板下，手機的光散開。我檢視已經到了的夜間通知。*"
+    },
+    "night3_faithful_msg_seo_1": {
+        "name": "書妍",
+        "text": "今天放學後在學生會室看到的，真的是隻有我們倆的秘密。"
+    },
+    "night3_faithful_msg_seo_2": {
+        "name": "書妍",
+        "text": "下次你也可以再拿丟了圓珠筆當藉口來學生會室找我。晚安"
+    },
+    "night3_faithful_msg_seo_3": {
+        "name": "{name}",
+        "text": "*書妍溫熱的呼吸拂過小臂的觸感再次浮上心頭。讀完最後一行按滅螢幕，胸口仍留著熨帖的暖意。*"
+    },
+    "night3_faithful_msg_yuna_1": {
+        "name": "由娜",
+        "text": "*伴隨著一聲輕響震動，由娜發來了深夜訊息。* 還沒睡吧？就是想問問剛才在別館交給你的筆記本有沒有好好帶回去"
+    },
+    "night3_faithful_msg_yuna_2": {
+        "name": "由娜",
+        "text": "剛才借你的那篇小說，結局還沒定。你讀完了，我們一起定吧。"
+    },
+    "night3_faithful_msg_yuna_2_b": {
+        "name": "{name}",
+        "text": "*翻開書桌上的皮面筆記本，我低頭看著空白的最後一頁。封皮上殘留的由娜餘溫在指尖依然清晰。*"
+    },
+    "night3_faithful_msg_dain_1": {
+        "name": "多因",
+        "text": "喂，要是想問我膝蓋好不好，別用訊息打發，明天早上親自來問哈哈"
+    },
+    "night3_faithful_msg_dain_2": {
+        "name": "多因",
+        "text": "剛才在體育館一直陪到最後，真的謝謝。明天見。"
+    },
+    "night3_faithful_msg_dain_3": {
+        "name": "{name}",
+        "text": "*在俏皮的“哈哈”和下一句話之間有三分鐘的間隔。多因放在我肩膀上的觸感，依然清晰。*"
+    },
+    "night3_dream_1": {
+        "name": "{name}",
+        "text": "*躺在床上，我又一次拿起手機。放學後並肩平復呼吸時的那份距離感，在指尖依然鮮明。*"
+    },
+    "night3_dream_2_b": {
+        "name": "{name}",
+        "text": "*我把手機放到枕邊。一邊挑明天早上面對面要說的第一句，心跳一下一下，跳得很慢。*"
+    },
+    "night3_faithful_reflect_1": {
+        "name": "{name}",
+        "text": "*睡前，在畫廊深處，我找到了在以前學校時素晶的照片，並長按了它。*"
+    },
+    "night3_faithful_reflect_2_b": {
+        "name": "{name}",
+        "text": "*彈出一個確認：“刪除此照片嗎？”我的大拇指停在刪除按鈕上方。*"
+    },
+    "night3_faithful_reflect_2_c": {
+        "name": "{name}",
+        "text": "*素晶桌子上塗鴉的畫面閃過我的腦海，以及我曾轉身離去的那些早晨。*"
+    },
+    "night3_faithful_reflect_2_d": {
+        "name": "{name}",
+        "text": "*我在確認上點選了取消。刪除一張照片並不能抹去我當時逃離的事實。*"
+    },
+    "night3_faithful_reflect_3": {
+        "name": "{name}",
+        "text": "*我沒有點選刪除按鈕，而是點選了移動，將照片放入一個名為“記錄”的新資料夾中。*"
+    },
+    "night3_faithful_reflect_3_b": {
+        "name": "{name}",
+        "text": "*彌補我從未向素晶道歉的唯一方法，就是對我身邊的人坦誠相待。*"
+    },
+    "night3_faithful_reflect_4": {
+        "name": "{name}",
+        "text": "*在新資料夾裡，一張照片安靜地落了下來。*"
+    },
+    "night3_faithful_reflect_4_b": {},
+    "night3_faithful_reflect_4_c": {},
+    "night3_dream_3": {
+        "name": "{name}",
+        "text": "*我關閉了相簿，設定了明天的鬧鐘。白天拂過我的溫暖讓睡眠難以輕易降臨。*"
+    },
+    "night3_dream_seo_bonus": {
+        "name": "{name}",
+        "text": "*閉上眼，腦海裡最先浮現出學生會室的夕陽、貼在我小臂上書妍發燙的額頭，還有那微微敞開的襯衫衣領。*"
+    },
+    "night3_dream_yuna_bonus": {
+        "name": "{name}",
+        "text": "*一閉上眼，別館安靜的空氣裡，由娜拉過我的手掌貼上自己臉頰時又涼又燙的觸感浮上來。*"
+    },
+    "night3_dream_dain_bonus": {
+        "name": "{name}",
+        "text": "*一閉上眼，空體育館的長椅上，多因緊緊抓著我的校服襯衫下襬、往懷裡鑽時的急促呼吸浮上來。*"
+    },
+    "night3_cheat_msg_2": {
+        "name": "書妍",
+        "text": "別對多因和由娜那樣笑，只對我一個人笑，不行嗎？"
+    },
+    "night3_cheat_msg_3": {
+        "name": "書妍",
+        "text": "求你，拜託了。"
+    },
+    "night3_cheat_msg_3_b": {
+        "name": "書妍",
+        "text": "*書妍的對話方塊裡，“正在輸入”閃爍了好一陣，最後只留下一行短短的字便停住了。* 對不起，忘掉我剛才發的話吧"
+    },
+    "night3_cheat_msg_4": {
+        "name": "由娜",
+        "text": "你在我們之間來回權衡的事，我從一開始就全都知道"
+    },
+    "night3_cheat_msg_4_b": {
+        "name": "由娜",
+        "text": "我也受不了，其他人也受不了，被並排擺成你的一個選項。"
+    },
+    "night3_cheat_msg_5": {
+        "name": "由娜",
+        "text": "明天想清楚只去找哪一個人，再過來。"
+    },
+    "night3_cheat_msg_6": {
+        "name": "由娜",
+        "text": "別躲開我的眼睛。只答應我這一件。"
+    },
+    "night3_cheat_msg_dain_1": {
+        "name": "多因",
+        "text": "哈哈，剛才午飯那件事，要是隻是拿來逗我的玩笑就好了。"
+    },
+    "night3_cheat_msg_7": {
+        "name": "由娜",
+        "text": "我知道你明明已讀卻不回訊息。明天一早我會第一個攔住你。 *照亮昏暗房間的最後一條訊息讓我移不開眼。*"
+    },
+    "night3_nightmare_1": {
+        "name": "{name}",
+        "text": "*躺在昏暗房間的床上，心跳卻劇烈得讓人合不上眼，只有冰冷的螢幕微光映在掌心。*"
+    },
+    "night3_nightmare_2_b": {
+        "name": "{name}",
+        "text": "*我用發顫的拇指重新點開書妍的聊天框。在那句放下全部自尊的“求你，拜託了。”上方，疊映出她溼潤的眼神，緊接著又跳出一條新訊息。*"
+    },
+    "night3_nightmare_3": {
+        "name": "書妍",
+        "text": "我不是催你今晚立刻給我答覆。但明天，別在我面前逃開。"
+    },
+    "night3_nightmare_3_b": {
+        "name": "{name}",
+        "text": "*關掉視窗點開由娜的對話方塊，我留下的“已讀”標記正冷冷地懸在螢幕上。*"
+    },
+    "night3_nightmare_4": {
+        "name": "{name}",
+        "text": "*“別躲開我的眼睛。只答應我這一件。”簡短的氣泡背後，由娜那雙彷彿能看穿人心的緋紅眼瞳在黑暗中清晰浮現。*"
+    },
+    "night3_nightmare_4_b": {
+        "name": "{name}",
+        "text": "*最底下多因的對話方塊裡，輕描淡寫的“哈哈”後面孤零零地留著那一行字。*"
+    },
+    "night3_nightmare_5": {
+        "name": "{name}",
+        "text": "*“要是隻是拿來逗我的玩笑就好了。”太陽落了之後，多因一條新訊息都沒再發來。*"
+    },
+    "night3_nightmare_6": {
+        "name": "{name}",
+        "text": "*我依次打開了三個聊天視窗，輸入了聽起來像藉口的回覆，然後又刪除了每一個。*"
+    },
+    "night3_nightmare_choice": {
+        "name": "{name}",
+        "text": "*等這個漫長而沉重的夜晚過去、天色亮起時，我該最先去找誰坦白真心呢？*",
+        "choices": [
+            "決定先和書妍談",
+            "決定先和由娜談",
+            "決定先和多因談"
+        ]
+    },
+    "night3_nightmare_seo": {
+        "name": "{name}",
+        "text": "*我在書妍的輸入框裡打上“對不起，明天早上我第一個來見你，當面說。”然後把發抖的拇指放上傳送鍵。*"
+    },
+    "night3_nightmare_yuna": {
+        "name": "{name}",
+        "text": "*在由娜的輸入框裡敲下“明天我絕不會躲開，會先走到你面前。”之後，游標在最後一個字後面急促閃爍。*"
+    },
+    "night3_nightmare_dain": {
+        "name": "{name}",
+        "text": "*我在多因的輸入框裡打下“抱歉讓你一個人胡思亂想。明天一早就跟你說。”拇指停在傳送鍵上方沒有按下去。*"
+    },
+    "night3_nightmare_end": {
+        "name": "{name}",
+        "text": "*輸入框裡寫下的最後那一句，到底還是沒發出去。*"
+    },
+    "night3_nightmare_end_3": {
+        "name": "{name}",
+        "text": "*凌晨三點後仍未入睡，我關閉了即時通訊應用，將大拇指放在相簿裡素晶的照片上。*"
+    },
+    "night3_cheat_reflect_2": {
+        "name": "{name}",
+        "text": "*合照裡的素晶無力地望著鏡頭，站在旁邊的我在那時也正悄悄把視線從棘手的處境移開。*"
+    },
+    "night3_cheat_reflect_3_c": {
+        "name": "{name}",
+        "text": "*我慢慢往下翻看訊息列表。在重疊約定留下的每一個名字旁，都嵌著一道各不相同的傷痕。*"
+    },
+    "night3_cheat_reflect_3_d": {
+        "name": "敏秀",
+        "text": "*這時，螢幕上方彈出敏秀髮來的一條短訊息。* 怕了就往後拖，也不會自己消失。"
+    },
+    "night3_cheat_reflect_3_e": {
+        "name": "{name}",
+        "text": "*我從第一行起平靜地把留下的聊天記錄重讀一遍。這一次，哪一個視窗我都沒有匆忙關掉。*"
+    },
+    "night3_cheat_reflect_5": {
+        "name": "{name}",
+        "text": "*我把拇指從傳送鍵上移開，將手機扣在手邊。我不打算用寥寥幾行字敷衍過去，等天一亮就親自面對面給出答覆。*"
+    },
+    "night3_nightmare_end_4": {
+        "name": "{name}",
+        "text": "*我把凌晨鬧鐘的名字改成“別逃走，回答”。*"
+    },
+    "night3_end": {
+        "name": "{name}",
+        "text": "*窗外夜色深沉，週五的夜晚正慢慢落幕。我把手機扣放在枕邊，等待著即將到來的週末清晨，輕輕合上雙眼。*"
+    },
+    "forced_violation_day3_after_seoyeon": {
+        "name": "書妍",
+        "text": "*書妍在一陣冰冷的沉默之後，用像冰一樣的聲音說。* 你剛才做的事，別想說成失誤，當成沒發生過。這段時間別靠近我，也別聯絡我。",
+        "choices": [
+            "不找藉口，先道歉，然後結束這段對話。",
+            "試著解釋這是個誤會。"
+        ]
+    },
+    "forced_violation_day3_seoyeon_apologize": {
+        "name": "書妍",
+        "text": "*書妍的表情一點都沒有緩和。* 道歉我聽到了。可你越線的事不會因此消失。照我說過的，這段時間別聯絡我。"
+    },
+    "forced_violation_day3_seoyeon_excuse": {
+        "name": "書妍",
+        "text": "*書妍乾脆地打斷了話。* 誤會？從我明確說不願意、拒絕的那一刻起，就不可能是什麼誤會。一個字都別再說。"
+    },
+    "forced_violation_day3_after_yuna": {
+        "name": "由娜",
+        "text": "*由娜往後退了一步，粗粗地換勻氣。* 我都說了不願意，你還是無視到底。現在我連你的臉都不想看，別再聯絡我。",
+        "choices": [
+            "不找藉口，先道歉，然後結束這段對話。",
+            "試著解釋這是個誤會。"
+        ]
+    },
+    "forced_violation_day3_yuna_apologize": {
+        "name": "由娜",
+        "text": "*沉默了好一會兒，由娜低聲回答。* 說一句道歉，剛才的事也不會變成沒發生。現在回去吧。"
+    },
+    "forced_violation_day3_yuna_excuse": {
+        "name": "由娜",
+        "text": "*由娜沒把我的解釋聽完，就把頭轉開了。* 我明確說過不願意。這不是能用辯解蓋過去的事。"
+    },
+    "forced_violation_day3_after_dain": {
+        "name": "多因",
+        "text": "*多因臉上的笑意完全消失了。發僵的聲音低低落下。* 這不能當玩笑糊弄過去。我都說了不願意，你還硬越線，我絕對不會就這麼算了。",
+        "choices": [
+            "不找藉口，先道歉，然後結束這段對話。",
+            "試著解釋這是個誤會。"
+        ]
+    },
+    "forced_violation_day3_dain_apologize": {
+        "name": "多因",
+        "text": "*過了好一會兒，多因才冷冷開口。* 道歉我聽到了。今天的話到這裡，下次見不見面，由我來定。"
+    },
+    "forced_violation_day3_dain_excuse": {
+        "name": "多因",
+        "text": "*多因的聲音一下子又粗又尖。* 別窩囊地找藉口。我都說了別做，還硬推下去的是你。"
+    },
+    "forced_violation_day3_after_teacher": {
+        "name": "班主任",
+        "text": "*班主任表情堅決，從原地退開。* 你剛才的言行明顯越線了。別再靠近。這件事我會按學校規定和程式處理。",
+        "choices": [
+            "不找藉口，先道歉，然後結束這段對話。",
+            "試著解釋這是個誤會。"
+        ]
+    },
+    "forced_violation_day3_teacher_apologize": {
+        "name": "班主任",
+        "text": "*班主任短短換了口氣，說。* 道歉我收下。但正式程式會照舊進行，別再說了，回去吧。"
+    },
+    "forced_violation_day3_teacher_excuse": {
+        "name": "班主任",
+        "text": "*班主任冷冷打斷了解釋。* 現在不是能用拙劣辯解搪塞過去的情況。馬上拉開距離，回教室。"
+    },
+    "forced_violation_day3_after_haeun": {
+        "name": "夏恩",
+        "text": "*夏恩臉色發白，一邊後退，一邊攥緊學生會手環。* 請別再靠近。我現在就去教師辦公室叫老師。",
+        "choices": [
+            "承認錯誤，保持距離。",
+            "聲稱這是個誤會。"
+        ]
+    },
+    "forced_violation_day3_haeun_apologize": {
+        "name": "夏恩",
+        "text": "*夏恩一個字都沒回，倒退著往教師辦公室那邊退，同時防著我有沒有跟上來。*"
+    },
+    "forced_violation_day3_haeun_excuse": {
+        "name": "夏恩",
+        "text": "這不是什麼誤會。請絕對不要跟著我。 *夏恩保持著距離，急忙開啟教師辦公室的門走了進去。*"
+    },
+    "forced_violation_day3_after_nurse": {
+        "name": "保健老師",
+        "text": "*保健老師臉上從容的笑容完全消失了。* 從現在起，務必保持距離。剛才的行為我會記進諮詢記錄，並正式通知負責部門。",
+        "choices": [
+            "不找藉口，先道歉，然後結束這段對話。",
+            "試著解釋這是個誤會。"
+        ]
+    },
+    "forced_violation_day3_nurse_apologize": {
+        "name": "保健老師",
+        "text": "*保健老師合上診療記錄，堅決地回答。* 道歉我聽著。即便這樣，正式記錄和報告也會按程式進行。今天的諮詢到這裡。"
+    },
+    "forced_violation_day3_nurse_excuse": {
+        "name": "保健老師",
+        "text": "*保健老師的聲音冷冷地低下去。* 用誤會這個詞包一下，剛才的事就會變嗎？我明明拒絕了，你還是無視了。"
+    }
+}

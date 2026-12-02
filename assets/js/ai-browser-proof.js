@@ -62,7 +62,7 @@
     const isBotCode = code => /^(300\d*|600\d*)$/.test(String(code || ''));
     const isRetryableCode = code => /^(110600|110620|200500|300\d*|600\d*)$/.test(String(code || ''));
     const lang = () => { var __oc1; return (
-String(root.GAME_LANG || (((__oc1 = document.documentElement) === null || __oc1 === void 0 ? void 0 : __oc1.lang)) || 'en').toLowerCase().slice(0, 2)
+(() => { const raw = String(root.GAME_LANG || (((__oc1 = document.documentElement) === null || __oc1 === void 0 ? void 0 : __oc1.lang)) || 'en').toLowerCase().replace(/_/g, '-'); return /^zh-(?:tw|hk|mo|hant)\b/.test(raw) ? 'zh-tw' : raw.slice(0, 2); })()
 ); };
     const isClockSkewCode = code => String(code || '') === '200100';
     const message = (botSuspected = false, clockSkew = false) => (clockSkew ? {
@@ -74,6 +74,7 @@ String(root.GAME_LANG || (((__oc1 = document.documentElement) === null || __oc1 
         de: 'Die Browserprüfung ist fehlgeschlagen, weil Datum und Uhrzeit deines Geräts nicht stimmen. Aktiviere die automatische Datums- und Uhrzeiteinstellung und versuche es danach noch einmal.',
         pt: 'A verificação do navegador falhou porque a data e a hora do dispositivo estão incorretas. Ative o ajuste automático de data e hora e tente outra vez.',
         zh: '设备的日期和时间不正确，无法完成验证。请开启自动设置日期和时间后再试。',
+        'zh-tw': '裝置的日期和時間不正確，無法完成驗證。請開啟自動設定日期和時間後再試。',
     } : botSuspected ? {
         ko: '접속 확인에 실패했어요. 브라우저 확장 프로그램이나 VPN을 잠시 끄고 다시 인증해 주세요.',
         ja: '接続を確認できませんでした。ブラウザの拡張機能やVPNを一時的にオフにして、再認証してください。',
@@ -83,6 +84,7 @@ String(root.GAME_LANG || (((__oc1 = document.documentElement) === null || __oc1 
         de: 'Die Browserprüfung ist fehlgeschlagen. Deaktiviere Browsererweiterungen oder VPN und prüfe erneut.',
         pt: 'A verificação do navegador falhou. Desative as extensões do navegador ou a VPN e verifique novamente.',
         zh: '浏览器验证失败。请关闭浏览器扩展程序或 VPN，然后重新验证。',
+        'zh-tw': '瀏覽器驗證失敗。請關閉瀏覽器擴充套件程式或 VPN，然後重新驗證。',
     } : {
         ko: '접속 확인에 실패했어요. 다시 인증 버튼을 눌러 다시 시도해 주세요.',
         ja: '接続を確認できませんでした。「再認証」ボタンを押してもう一度お試しください。',
@@ -92,13 +94,14 @@ String(root.GAME_LANG || (((__oc1 = document.documentElement) === null || __oc1 
         de: 'Die Browserprüfung ist fehlgeschlagen. Klicke auf „Erneut prüfen“ und versuche es noch einmal.',
         pt: 'A verificação do navegador falhou. Clique em “Verificar novamente” e tente outra vez.',
         zh: '浏览器验证失败。请点击“重新验证”后重试。',
+        'zh-tw': '瀏覽器驗證失敗。請點選“重新驗證”後重試。',
     })[lang()] || (clockSkew ? 'Browser verification failed because your device date and time are incorrect. Turn on automatic date and time, then try again.' : 'Browser verification failed.');
     const retryLabel = () => ({
         ko: '다시 인증',
         ja: '再認証',
         en: 'Verify again',
         es: 'Volver a verificar', fr: 'Vérifier à nouveau', de: 'Erneut prüfen',
-        pt: 'Verificar novamente', zh: '重新验证',
+        pt: 'Verificar novamente', zh: '重新验证', 'zh-tw': '重新驗證',
     })[lang()] || 'Verify again';
     function failure(retryable = false, meta = {}) { var __oc2, __oc3, __oc4;
         const code = String(meta.code || 'unknown');

@@ -23,7 +23,7 @@ function runtime(lang, intercept) {
     return { window, requests };
 }
 
-for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+for (const lang of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
     test(`${lang}: loads four files per day with complete unchanged localized content`, async () => {
         const { window, requests } = runtime(lang);
         await window._i18nReady;

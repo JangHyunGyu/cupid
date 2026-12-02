@@ -86,6 +86,8 @@ class CGRenderer {
                 de: { title: 'Noch keine Event-CGs', desc: 'Sammle besondere Momente beim Spielen!' },
                 pt: { title: 'Ainda não há CGs de eventos', desc: 'Colecione momentos especiais enquanto joga!' },
                 zh: { title: '还没有活动CG', desc: '边玩边收集特别的瞬间吧！' }
+            ,
+                'zh-tw': { title: '還沒有活動CG', desc: '邊玩邊收集特別的瞬間吧！' }
             }[this.ui.lang] || { title: 'No event CGs yet', desc: 'Collect special moments as you play!' };
 
             this.gridEl.innerHTML = `
@@ -230,6 +232,8 @@ class CGRenderer {
             de: 'Schließen',
             pt: 'Fechar',
             zh: '关闭'
+        ,
+            'zh-tw': '關閉'
         }[this.ui.lang] || 'Close';
         const loadText = {
             ko: ['이미지를 불러오지 못했어요.', '다시 시도'],
@@ -240,6 +244,8 @@ class CGRenderer {
             de: ['Das Bild konnte nicht geladen werden.', 'Erneut versuchen'],
             pt: ['Não foi possível carregar a imagem.', 'Tentar novamente'],
             zh: ['图片加载失败。', '重试']
+        ,
+            'zh-tw': ['圖片載入失敗。', '重試']
         }[this.ui.lang] || ['Could not load the image.', 'Try again'];
 
         // 모달 외부 클릭 시 닫기

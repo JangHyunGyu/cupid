@@ -18,7 +18,10 @@ const TRAFFIC_PAGE_LASTMOD = new Map([
   ['cupid-characters', '2026-10-01'],
   ['cupid-jieju-gonglue', '2026-10-01'],
   ['cupid-ziyou-duihua-zhinan', '2026-10-12'],
-  ['cupid-renwu-jieshao', '2026-10-01']
+  ['cupid-renwu-jieshao', '2026-10-01'],
+  ['cupid-jieju-gonglue-tw', '2026-10-01'],
+  ['cupid-ziyou-duihua-zhinan-tw', '2026-10-12'],
+  ['cupid-renwu-jieshao-tw', '2026-10-01']
 ]);
 // Traffic guides published as a KO/EN/zh-CN trio: 3 language entries + x-default.
 const TRAFFIC_TRIO_SLUGS = new Set([
@@ -27,11 +30,13 @@ const TRAFFIC_TRIO_SLUGS = new Set([
   'cupid-jieju-gonglue',
   'cupid-ai-free-talk-guide',
   'cupid-ai-chat-guide-en',
-  'cupid-ziyou-duihua-zhinan'
+  'cupid-ziyou-duihua-zhinan',
+  'cupid-jieju-gonglue-tw',
+  'cupid-ziyou-duihua-zhinan-tw'
 ]);
 // Characters guide: KO + zh-CN pair + x-default.
-const TRAFFIC_CHARACTER_SLUGS = new Set(['cupid-characters', 'cupid-renwu-jieshao']);
-const trafficAlternates = slug => TRAFFIC_TRIO_SLUGS.has(slug) ? 4 : TRAFFIC_CHARACTER_SLUGS.has(slug) ? 3 : 0;
+const TRAFFIC_CHARACTER_SLUGS = new Set(['cupid-characters', 'cupid-renwu-jieshao', 'cupid-renwu-jieshao-tw']);
+const trafficAlternates = slug => TRAFFIC_TRIO_SLUGS.has(slug) ? 5 : TRAFFIC_CHARACTER_SLUGS.has(slug) ? 4 : 0;
 // Service-guide pages: KO/EN pair + x-default, own app node, dated at publication.
 const ABOUT_SLUGS = new Set(['cupid-about', 'cupid-about-en']);
 const ABOUT_LASTMOD = '2026-10-02';
@@ -47,7 +52,8 @@ const HOME = [
   ['index-fr.html', `${SITE}/index-fr`, 'fr'],
   ['index-de.html', `${SITE}/index-de`, 'de'],
   ['index-pt.html', `${SITE}/index-pt`, 'pt'],
-  ['index-zh.html', `${SITE}/index-zh`, 'zh-CN']
+  ['index-zh.html', `${SITE}/index-zh`, 'zh-CN'],
+  ['index-zh-tw.html', `${SITE}/index-zh-tw`, 'zh-TW']
 ];
 
 const PRIMARY_SEO_SLUGS = new Set([
@@ -82,7 +88,11 @@ const PRIMARY_SEO_SLUGS = new Set([
   'visual-novel-romance-anime-gratuit',
   'anime-romance-visual-novel-kostenlos',
   'jogo-de-namoro-anime-navegador-gratis',
-  'galgame-wangyeban-mianfei-wan'
+  'galgame-wangyeban-mianfei-wan',
+  'mianfei-lianai-youxi-wuxu-xiazai-tw',
+  'zaixian-lianai-moni-youxi-tw',
+  'wangyeban-yinv-youxi-tw',
+  'galgame-wangyeban-mianfei-wan-tw'
 ]);
 
 const read = file => fs.readFileSync(path.join(ROOT, file), 'utf8');
@@ -115,7 +125,7 @@ const indexable = [
   ...seoFiles.map(([file, url]) => ({ file, url, lang: '', home: false }))
 ];
 
-if (indexable.length !== 70) fail(`Expected 70 indexable pages, found ${indexable.length}`);
+if (indexable.length !== 80) fail(`Expected 80 indexable pages, found ${indexable.length}`);
 
 const canonicals = new Set();
 let stableGame = '';
@@ -173,7 +183,7 @@ for (const page of indexable) {
   }
 
   const slug = page.file.startsWith('seo/') ? path.basename(page.file, '.html') : '';
-  const expectedAlternates = page.home ? 9 : PRIMARY_SEO_SLUGS.has(slug) ? 9 : KEYWORD_SLUGS.has(slug) ? 0 : ABOUT_SLUGS.has(slug) ? 3 : trafficAlternates(slug);
+  const expectedAlternates = page.home ? 10 : PRIMARY_SEO_SLUGS.has(slug) ? 10 : KEYWORD_SLUGS.has(slug) ? 0 : ABOUT_SLUGS.has(slug) ? 3 : trafficAlternates(slug);
   if (hreflangs.length !== expectedAlternates) {
     fail(`${page.file}: expected ${expectedAlternates} hreflang entries, found ${hreflangs.length}`);
   }
@@ -239,7 +249,10 @@ const homepageSeoLinks = [
   ['index-pt.html', 'Visual novel de romance grátis', '/seo/visual-novel-romance-gratis'],
   ['index-zh.html', '免费恋爱游戏 无需下载', '/seo/mianfei-lianai-youxi-wuxu-xiazai'],
   ['index-zh.html', '网页版乙女游戏', '/seo/wangyeban-yinv-youxi'],
-  ['index-zh.html', '在线恋爱模拟游戏', '/seo/zaixian-lianai-moni-youxi']
+  ['index-zh.html', '在线恋爱模拟游戏', '/seo/zaixian-lianai-moni-youxi'],
+  ['index-zh-tw.html', '免費戀愛遊戲 無需下載', '/seo/mianfei-lianai-youxi-wuxu-xiazai-tw'],
+  ['index-zh-tw.html', '網頁版乙女遊戲', '/seo/wangyeban-yinv-youxi-tw'],
+  ['index-zh-tw.html', '線上戀愛模擬遊戲', '/seo/zaixian-lianai-moni-youxi-tw']
 ];
 for (const [file, anchor, expectedHref] of homepageSeoLinks) {
   const html = read(file);
@@ -260,8 +273,8 @@ if (!read('assets/js/modules/GameEngine.js').includes('sendGAGameMilestone(scene
 }
 
 const noindexFiles = [
-  'game.html', 'game-en.html', 'game-ja.html', 'game-es.html', 'game-fr.html', 'game-de.html', 'game-pt.html', 'game-zh.html',
-  'gallery.html', 'gallery-en.html', 'gallery-ja.html', 'gallery-es.html', 'gallery-fr.html', 'gallery-de.html', 'gallery-pt.html', 'gallery-zh.html'
+  'game.html', 'game-en.html', 'game-ja.html', 'game-es.html', 'game-fr.html', 'game-de.html', 'game-pt.html', 'game-zh.html', 'game-zh-tw.html',
+  'gallery.html', 'gallery-en.html', 'gallery-ja.html', 'gallery-es.html', 'gallery-fr.html', 'gallery-de.html', 'gallery-pt.html', 'gallery-zh.html', 'gallery-zh-tw.html'
 ];
 for (const file of noindexFiles) {
   const html = read(file);
@@ -286,7 +299,7 @@ for (const block of sitemapBlocks) {
   const lastmod = capture(block, /<lastmod>([^<]+)<\/lastmod>/);
   const alternates = [...block.matchAll(/<xhtml:link\s+rel="alternate"/g)].length;
   const slug = loc.includes('/seo/') ? loc.split('/').pop() : '';
-  const expectedAlternates = HOME.some(([, url]) => url === loc) ? 9 : PRIMARY_SEO_SLUGS.has(slug) ? 9 : KEYWORD_SLUGS.has(slug) ? 0 : ABOUT_SLUGS.has(slug) ? 3 : trafficAlternates(slug);
+  const expectedAlternates = HOME.some(([, url]) => url === loc) ? 10 : PRIMARY_SEO_SLUGS.has(slug) ? 10 : KEYWORD_SLUGS.has(slug) ? 0 : ABOUT_SLUGS.has(slug) ? 3 : trafficAlternates(slug);
   if (!loc || sitemapUrls.has(loc)) fail(`sitemap.xml: missing or duplicate loc ${loc}`);
   sitemapUrls.add(loc);
   const expectedLastmod = ABOUT_SLUGS.has(slug) || KEYWORD_SLUGS.has(slug) ? ABOUT_LASTMOD : TRAFFIC_PAGE_LASTMOD.get(slug) || LASTMOD;

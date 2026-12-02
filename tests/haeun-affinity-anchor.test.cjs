@@ -7,7 +7,7 @@ const vm = require('node:vm');
 const fixture = require('./affinity-fixture.cjs');
 const root = path.resolve(__dirname, '..');
 const read = f => fs.readFileSync(path.join(root, f), 'utf8');
-const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const BOUNDARY = '===CACHE_BOUNDARY===';
 // 언어별 기준 문구 머리표(헤더) — 하은이 말하는 장면 전체에 같은 기준이 붙는지 가리는 표지
 const HEADER = {

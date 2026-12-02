@@ -1,7 +1,7 @@
 /* Cupid title / Harem school handoff. Keep both copies identical. */
 (function (root) {
     'use strict'; var __oc8;
-    const LANGUAGES = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+    const LANGUAGES = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
     const RETURN_KEY = 'harem:cupidReturnLanguage';
     const CROSSING_KEY = 'school:pendingCrossings:v1';
     let crossingBusy = false;
@@ -50,7 +50,8 @@
                 userId = family === 'cupid' ? `cupid_${root.crypto.randomUUID()}` : `harem_${now}_${root.crypto.randomUUID().slice(0,8)}`;
                 store.setItem(identityKey,userId);
             }
-            const lang = language((((__oc3 = (__oc2 = (__oc1 = root.document) === null || __oc1 === void 0 ? void 0 : __oc1.documentElement) === null || __oc2 === void 0 ? void 0 : __oc2.lang) === null || __oc3 === void 0 ? void 0 : __oc3.toLowerCase().split('-')[0])));
+            const rawLang = String((((__oc3 = (__oc2 = (__oc1 = root.document) === null || __oc1 === void 0 ? void 0 : __oc1.documentElement) === null || __oc2 === void 0 ? void 0 : __oc2.lang) === null || __oc3 === void 0 ? void 0 : __oc3) || '')).toLowerCase().replace(/_/g, '-');
+            const lang = language(/^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0]);
             const appId = family === 'harem' ? 'harem' : (lang === 'ko' ? 'cupid' : `cupid-${lang}`);
             const eventId = root.crypto.randomUUID();
             const isTest = root.CUPID_ROUTE_TELEMETRY_TEST === true || /^(localhost|127\.0\.0\.1)$/.test(root.location.hostname) || root.location.hostname.endsWith('.pages.dev');
@@ -69,6 +70,8 @@
         de: ['Die Schule besuchen', 'Öffentlicher Raum', 'Schultor · Meine Geschichte', 'Deine gespeicherte Geschichte in Cupid fortsetzen', 'Dein Fortschritt konnte nicht gespeichert werden. Prüfe den freien Speicherplatz und versuche es erneut.', 'Deine Geschichte konnte nicht geöffnet werden. Versuche es erneut mit Fortsetzen.'],
         pt: ['Visitar a escola', 'Sala pública', 'Portão · Minha história', 'Continuar sua história salva em Cupid', 'Não foi possível salvar seu progresso. Confira o espaço disponível e tente novamente.', 'Não foi possível abrir sua história. Toque em Continuar novamente.'],
         zh: ['去学校逛逛', '公开房间', '校门 · 我的故事', '继续在Cupid中保存的故事', '未能保存进度。请检查存储空间后重试。', '未能打开故事。请再次点击继续。']
+    ,
+        'zh-tw': ['去學校逛逛', '公開房間', '校門 · 我的故事', '繼續在Cupid中儲存的故事', '未能儲存進度。請檢查儲存空間後重試。', '未能開啟故事。請再次點選繼續。']
     };
     const language = value => LANGUAGES.includes(value) ? value : 'en';
     const copy = lang => COPY[language(lang)];
@@ -122,7 +125,8 @@
         const landing = document.getElementById('landing-container');
         const links = ((landing === null || landing === void 0 ? void 0 : landing.querySelector('.title-actions')));
         if (!links || document.getElementById('school-visit-link')) return;
-        const lang = language(document.documentElement.lang.toLowerCase().split('-')[0]);
+        const rawLang = String(document.documentElement.lang || '').toLowerCase().replace(/_/g, '-');
+        const lang = language(/^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0]);
         const text = copy(lang);
         const link = document.createElement('a');
         link.id = 'school-visit-link';

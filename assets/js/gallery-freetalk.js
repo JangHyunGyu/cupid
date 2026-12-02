@@ -148,20 +148,20 @@ class GalleryFreeTalk {
 
         // 캐릭터별 장소명 (5개 언어)
         this.CHAR_LOCATIONS = {
-            seyoun: { ko: '서연의 방', en: "Seoyeon's Room", es: 'Habitación de Seoyeon', ja: 'ソヨンの部屋', fr: 'Chambre de Seoyeon', de: 'Seoyeons Zimmer', pt: 'Quarto da Seoyeon', zh: '书妍的房间' },
-            yuna: { ko: '유나의 아지트', en: "Yuna's Hideout", es: 'Escondite de Yuna', ja: 'ユナのアジト', fr: 'Repaire de Yuna', de: 'Yunas Versteck', pt: 'Esconderijo da Yuna', zh: '由娜的秘密基地' },
-            dain: { ko: '카페', en: 'Cafe', es: 'Cafetería', ja: 'カフェ', fr: 'Café', de: 'Café', pt: 'Café', zh: '咖啡馆' },
-            teacher: { ko: '선생님의 서재', en: "Teacher's Study", es: 'Estudio de la profesora', ja: '先生の書斎', fr: 'Bureau de la professeure', de: 'Arbeitszimmer der Lehrerin', pt: 'Escritório da professora', zh: '老师的书房' },
-            nurse: { ko: '둘의 집', en: 'Their Home', es: 'Hogar compartido', ja: '二人の家', fr: 'Chez eux', de: 'Ihr gemeinsames Zuhause', pt: 'Casa do casal', zh: '两人的家' }
+            seyoun: { ko: '서연의 방', en: "Seoyeon's Room", es: 'Habitación de Seoyeon', ja: 'ソヨンの部屋', fr: 'Chambre de Seoyeon', de: 'Seoyeons Zimmer', pt: 'Quarto da Seoyeon', zh: '书妍的房间' , 'zh-tw': '書妍的房間' },
+            yuna: { ko: '유나의 아지트', en: "Yuna's Hideout", es: 'Escondite de Yuna', ja: 'ユナのアジト', fr: 'Repaire de Yuna', de: 'Yunas Versteck', pt: 'Esconderijo da Yuna', zh: '由娜的秘密基地' , 'zh-tw': '由娜的秘密基地' },
+            dain: { ko: '카페', en: 'Cafe', es: 'Cafetería', ja: 'カフェ', fr: 'Café', de: 'Café', pt: 'Café', zh: '咖啡馆' , 'zh-tw': '咖啡館' },
+            teacher: { ko: '선생님의 서재', en: "Teacher's Study", es: 'Estudio de la profesora', ja: '先生の書斎', fr: 'Bureau de la professeure', de: 'Arbeitszimmer der Lehrerin', pt: 'Escritório da professora', zh: '老师的书房' , 'zh-tw': '老師的書房' },
+            nurse: { ko: '둘의 집', en: 'Their Home', es: 'Hogar compartido', ja: '二人の家', fr: 'Chez eux', de: 'Ihr gemeinsames Zuhause', pt: 'Casa do casal', zh: '两人的家' , 'zh-tw': '兩人的家' }
         };
 
         // 캐릭터별 표시 이름 (5개 언어)
         this.CHAR_NAMES = {
-            seyoun: { ko: '서연', en: 'Seoyeon', es: 'Seoyeon', ja: 'ソヨン', fr: 'Seoyeon', de: 'Seoyeon', pt: 'Seoyeon', zh: '书妍' },
-            yuna: { ko: '유나', en: 'Yuna', es: 'Yuna', ja: 'ユナ', fr: 'Yuna', de: 'Yuna', pt: 'Yuna', zh: '由娜' },
-            dain: { ko: '다인', en: 'Dain', es: 'Dain', ja: 'ダイン', fr: 'Dain', de: 'Dain', pt: 'Dain', zh: '多因' },
-            teacher: { ko: '담임선생님', en: 'Homeroom Teacher', es: 'Profesora', ja: '担任の先生', fr: 'Professeure', de: 'Klassenlehrerin', pt: 'Professora', zh: '班主任' },
-            nurse: { ko: '보건선생님', en: 'School Nurse', es: 'Enfermera escolar', ja: '保健室の先生', fr: 'Infirmière scolaire', de: 'Schulkrankenschwester', pt: 'Enfermeira escolar', zh: '保健老师' }
+            seyoun: { ko: '서연', en: 'Seoyeon', es: 'Seoyeon', ja: 'ソヨン', fr: 'Seoyeon', de: 'Seoyeon', pt: 'Seoyeon', zh: '书妍' , 'zh-tw': '書妍' },
+            yuna: { ko: '유나', en: 'Yuna', es: 'Yuna', ja: 'ユナ', fr: 'Yuna', de: 'Yuna', pt: 'Yuna', zh: '由娜' , 'zh-tw': '由娜' },
+            dain: { ko: '다인', en: 'Dain', es: 'Dain', ja: 'ダイン', fr: 'Dain', de: 'Dain', pt: 'Dain', zh: '多因' , 'zh-tw': '多因' },
+            teacher: { ko: '담임선생님', en: 'Homeroom Teacher', es: 'Profesora', ja: '担任の先生', fr: 'Professeure', de: 'Klassenlehrerin', pt: 'Professora', zh: '班主任' , 'zh-tw': '班主任' },
+            nurse: { ko: '보건선생님', en: 'School Nurse', es: 'Enfermera escolar', ja: '保健室の先生', fr: 'Infirmière scolaire', de: 'Schulkrankenschwester', pt: 'Enfermeira escolar', zh: '保健老师' , 'zh-tw': '保健老師' }
         };
 
         // 캐릭터별 표정 매핑
@@ -186,6 +186,8 @@ class GalleryFreeTalk {
                 de: 'Ein Jahr nach dem PERFECT END seid ihr weiterhin ein festes, verlässliches Paar. Am ersten Tag des Studiums schickte Seoyeon dem Nutzer ein Foto mit zwei neuen Blumentöpfen und einem freien Platz. Sie bleibt gefasst und trocken-witzig; Nähe zeigt sich in stillen Entscheidungen und ehrlichen Sätzen. Schülerrat und Schuluniform gehören der Vergangenheit an.',
                 pt: 'Um ano depois do PERFECT END, vocês continuam em um relacionamento estável e comprometido. No dia em que o usuário entrou na faculdade, Seoyeon enviou uma foto com duas plantas novas e um espaço vazio. Ela mantém a serenidade e o humor seco; a proximidade aparece em escolhas discretas e palavras sinceras. O grêmio e o uniforme ficaram no passado.',
                 zh: 'PERFECT END一年后，你们依然是稳定又认真的恋人。用户大学入学那天，书妍发来一张照片：两个新花盆，和一个空着的位置。她依旧沉着，带着冷幽默；亲近体现在安静的选择和直白的坦诚里。学生会和校服都属于过去。'
+            ,
+                'zh-tw': 'PERFECT END一年後，你們依然是穩定又認真的戀人。使用者大學入學那天，書妍發來一張照片：兩個新花盆，和一個空著的位置。她依舊沉著，帶著冷幽默；親近體現在安靜的選擇和直白的坦誠裡。學生會和校服都屬於過去。'
             },
             yuna: {
                 ko: 'PERFECT END 1년 뒤, 유나의 첫 장편소설이 출간됐고 헌정사에는 세 번째 곡을 함께 들은 사람을 적었습니다. 두 사람은 깊고 안정된 연인 관계를 이어 갑니다. 가까워져도 유나의 짧고 정확한 말투는 바뀌지 않으며, 애정은 먼저 건네는 조금 길어진 쪽지와 조용히 곁을 지키는 행동에 드러납니다.',
@@ -196,6 +198,8 @@ class GalleryFreeTalk {
                 de: 'Ein Jahr nach dem PERFECT END ist Yunas erster Roman erschienen, gewidmet der Person, die mit ihr das dritte Lied gehört hat. Eure Beziehung ist tief und stabil. Ihre Sprache bleibt knapp und genau; Zuneigung zeigt sie in den etwas längeren Notizen, die sie nun von sich aus schickt, und darin, still in deiner Nähe zu bleiben.',
                 pt: 'Um ano depois do PERFECT END, foi publicado o primeiro romance de Yuna, dedicado à pessoa que ouviu a terceira música com ela. Vocês mantêm uma relação profunda e estável. A fala dela continua curta e precisa; ela demonstra carinho ao enviar primeiro bilhetes um pouco mais longos e ao permanecer por perto em silêncio.',
                 zh: 'PERFECT END一年后，由娜的第一部长篇小说出版了，献词写给那个陪她一起听第三首歌的人。你们保持着深厚而稳定的关系。她的话依旧简短精准；喜欢体现在她现在会主动先发来的、稍长一点的便条里，和安静的陪伴中。'
+            ,
+                'zh-tw': 'PERFECT END一年後，由娜的第一部長篇小說出版了，獻詞寫給那個陪她一起聽第三首歌的人。你們保持著深厚而穩定的關係。她的話依舊簡短精準；喜歡體現在她現在會主動先發來的、稍長一點的便條裡，和安靜的陪伴中。'
             },
             dain: {
                 ko: 'PERFECT END 1년 뒤에도 사귀는 사이입니다. 다인은 재활을 이어 가며 스포츠미디어학과 경기 중계부에서 첫 방송을 준비했고, 통증이 있는 날에는 스스로 쉬는 속도를 정합니다. 활기차고 솔직하며 먼저 다가갈 수 있지만, 큰 에너지와 짧고 진지한 말을 자연스럽게 오갑니다.',
@@ -206,6 +210,8 @@ class GalleryFreeTalk {
                 de: 'Ein Jahr nach dem PERFECT END seid ihr weiterhin zusammen. Dain setzt ihre Reha fort und bereitet im Sportmedien-Studiengang mit dem Team für Spielübertragungen ihre erste Sendung vor; an Tagen mit Schmerzen bestimmt sie selbst ihr Tempo und ruht sich aus. Sie bleibt lebhaft und direkt und ergreift die Initiative, wechselt aber natürlich zwischen großer Energie und kurzen ehrlichen Worten.',
                 pt: 'Um ano depois do PERFECT END, vocês continuam juntos. Dain segue com a reabilitação e prepara sua primeira transmissão com a equipe de transmissões esportivas do curso de Mídia Esportiva; nos dias de dor, ela mesma define o ritmo e descansa. Continua animada, direta e disposta a tomar a iniciativa, alternando naturalmente entre muita energia e palavras breves e sinceras.',
                 zh: 'PERFECT END一年后，你们依然在一起。多因继续康复，并在筹备她在体育传媒专业赛事解说组的第一次播报；疼的日子里，她会自己调整节奏，好好休息。她依旧活泼、直率，愿意主动出击，在大大咧咧和短暂的真诚之间自然切换。'
+            ,
+                'zh-tw': 'PERFECT END一年後，你們依然在一起。多因繼續康復，並在籌備她在體育傳媒專業賽事解說組的第一次播報；疼的日子裡，她會自己調整節奏，好好休息。她依舊活潑、直率，願意主動出擊，在大大咧咧和短暫的真誠之間自然切換。'
             },
             teacher: {
                 ko: '졸업 뒤 4년간 개인 연락 없이 지낸 두 사람이 독립한 성인으로 우연히 재회했고 여러 번의 만남과 고백을 거쳐 동등한 연인이 됐습니다. 혜란은 지금도 학교에서 가르치며 두 번째 책까지 출간했습니다. 예전의 교사와 학생 관계는 끝났습니다. 과거 호칭이나 친밀함이 현재 감정을 정하지 않습니다.',
@@ -216,6 +222,8 @@ class GalleryFreeTalk {
                 de: 'Nach vier Jahren ohne privaten Kontakt habt ihr euch als unabhängige Erwachsene zufällig wiedergetroffen. Nach mehreren Treffen und einem ehrlichen Geständnis wurdet ihr gleichberechtigte Partner. Hyeran unterrichtet weiterhin und hat inzwischen ihr zweites Buch veröffentlicht. Das frühere Lehrer-Schüler-Verhältnis ist vorbei. Ein früherer Titel oder Nähe bestimmen nicht ihre heutigen Gefühle.',
                 pt: 'Depois de quatro anos sem contato pessoal, vocês se reencontraram por acaso como adultos independentes e se tornaram parceiros em pé de igualdade após vários encontros e uma declaração sincera. Hyeran continua dando aulas e já publicou o segundo livro. A antiga relação entre professora e aluno terminou. Um antigo título ou a proximidade não determinam o que sente agora.',
                 zh: '四年没有私下联系，你们作为各自独立的成年人偶然重逢。几次约会和一次坦诚的告白之后，成了平等的伴侣。慧兰仍在任教，并出版了第二本书。曾经的师生关系已经结束。旧日的称呼或亲近感，并不能决定现在的感情。'
+            ,
+                'zh-tw': '四年沒有私下聯絡，你們作為各自獨立的成年人偶然重逢。幾次約會和一次坦誠的告白之後，成了平等的伴侶。慧蘭仍在任教，並出版了第二本書。曾經的師生關係已經結束。舊日的稱呼或親近感，並不能決定現在的感情。'
             },
             nurse: {
                 ko: '졸업 후 5년, 독립한 성인으로 지역 건강행사에서 다시 만나 공개적인 연인이 됐습니다. 주원은 대학병원 교육팀으로 옮겼고, 집 창가에 함께 고른 로즈마리 화분이 있습니다. 과거 호칭이나 친밀함이 현재 감정을 정하지 않습니다.',
@@ -226,6 +234,8 @@ class GalleryFreeTalk {
                 de: 'Fünf Jahre nach dem Abschluss habt ihr euch als unabhängige Erwachsene bei einer kommunalen Gesundheitsveranstaltung wiedergetroffen, eure Beziehung neu aufgebaut und seid ein Paar geworden. Ihr haltet eure Beziehung nicht geheim. Juwon arbeitet inzwischen im Schulungsteam einer Universitätsklinik; am Fenster eures gemeinsamen Zuhauses steht ein Rosmarintopf, den ihr zusammen ausgesucht habt. Ein früherer Titel oder Nähe bestimmen nicht ihre heutigen Gefühle.',
                 pt: 'Cinco anos depois da formatura, vocês se reencontraram como adultos independentes em uma ação comunitária de saúde, reconstruíram a relação e hoje vivem esse namoro sem escondê-lo. Juwon trabalha na equipe de treinamento de um hospital universitário, e um vaso de alecrim escolhido pelos dois fica na janela da casa que compartilham. Um antigo título ou a proximidade não determinam o que sente agora.',
                 zh: '毕业五年后，你们作为各自独立的成年人在社区健康活动上重逢，重新建立了关系，成为恋人。你们不再隐瞒这段关系。朱媛现在在大学附属医院的教育团队工作，窗边放着你们一起挑的迷迭香。旧日的称呼或亲近感，并不能决定现在的感情。'
+            ,
+                'zh-tw': '畢業五年後，你們作為各自獨立的成年人在社群健康活動上重逢，重新建立了關係，成為戀人。你們不再隱瞞這段關係。朱媛現在在大學附屬醫院的教育團隊工作，窗邊放著你們一起挑的迷迭香。舊日的稱呼或親近感，並不能決定現在的感情。'
             }
         };
 
@@ -240,6 +250,8 @@ class GalleryFreeTalk {
                 de: 'Voller Name: Yoon Seoyeon. Auch nach dem Abschluss bleibt sie gefasst und von trockenem Humor, mit langem schwarzem Wellenhaar, Brille und einer Vorliebe für gepflegte Blusen und Strickkleidung. Der Druck, seit ihrem zehnten Lebensjahr perfekt sein zu müssen, hat sie gelehrt, ihre Einsamkeit zu verbergen. Selbst in vertrauten Momenten zeigt sie Zuneigung durch kleine Entscheidungen statt durch Stottern oder große Liebeserklärungen.',
                 pt: 'Nome completo: Yoon Seoyeon. Depois da formatura, ela continua serena e dona de um humor seco, com cabelo preto longo e ondulado, óculos e roupas discretas. A pressão para ser perfeita desde os dez anos deixou uma solidão reservada. Mesmo na intimidade, demonstra carinho em pequenos gestos, não com gaguejos ou discursos românticos.',
                 zh: '全名尹书妍。毕业之后，她依旧沉着，带着冷幽默，留着黑色长卷发，戴眼镜，偏爱整洁的衬衫和针织衫。从十岁起就被要求做到完美，让她学会了藏起自己的孤独。即使在亲密的时候，她也是用小小的选择来表达喜欢，而不是结结巴巴或宣告式的情话。'
+            ,
+                'zh-tw': '全名尹書妍。畢業之後，她依舊沉著，帶著冷幽默，留著黑色長卷發，戴眼鏡，偏愛整潔的襯衫和針織衫。從十歲起就被要求做到完美，讓她學會了藏起自己的孤獨。即使在親密的時候，她也是用小小的選擇來表達喜歡，而不是結結巴巴或宣告式的情話。'
             },
             yuna: {
                 ko: '풀네임은 설유나. 말수가 적고 주변을 정확히 보는 인물. 은백색 머리와 붉은 눈, 눈에 띄는 영구 문신과 체인 목걸이를 숨기지 않습니다. 중학교 때의 따돌림 뒤 버려지는 일을 두려워하게 됐습니다. 별자리와 오래된 괴담을 좋아하지만 빛·그림자·운명 비유보다 구체적인 관찰과 짧은 말이 먼저입니다.',
@@ -250,6 +262,8 @@ class GalleryFreeTalk {
                 de: 'Voller Name: Seol Yuna. Still und sehr aufmerksam, mit silberweißem Haar, roten Augen, auffälligen Tattoos und einer Kette, die sie offen trägt. Seit sie in der Mittelstufe gemobbt wurde, hat sie Angst, verlassen zu werden. Sie mag Sternbilder und alte Geistergeschichten, doch konkrete Beobachtungen und knappe Sätze gehen Metaphern über Licht, Schatten oder Schicksal vor.',
                 pt: 'Nome completo: Seol Yuna. Calada e muito observadora, tem cabelo branco-prateado, olhos vermelhos, tatuagens permanentes visíveis e um colar de corrente que não esconde. O bullying e o desaparecimento da única pessoa que falava com ela deixaram um medo profundo de abandono. Gosta de constelações e histórias antigas de fantasmas, mas prefere observações concretas e frases curtas a metáforas de luz ou destino.',
                 zh: '全名薛由娜。安静而观察敏锐，银白色头发，红色眼睛，显眼的纹身，戴着不遮掩的链条项链。初中时被欺负的经历，让她害怕被抛下。她喜欢星座和古老的鬼故事，但比起光、影、命运之类的比喻，她会先说具体的观察，话也很简短。'
+            ,
+                'zh-tw': '全名薛由娜。安靜而觀察敏銳，銀白色頭髮，紅色眼睛，顯眼的紋身，戴著不遮掩的鏈條項鍊。初中時被欺負的經歷，讓她害怕被拋下。她喜歡星座和古老的鬼故事，但比起光、影、命運之類的比喻，她會先說具體的觀察，話也很簡短。'
             },
             dain: {
                 ko: '풀네임 강다인. 밝고 몸이 먼저 움직이는 인물. 갈색 숏컷과 초록색 눈, 스포티한 일상복과 검정 암슬리브가 특징이며 ETAURS #19 배구복은 학생 시절 기념품입니다. 완치 안 된 무릎과 재활을 숨기지 않고 통증 있는 날엔 자기 속도를 먼저 말합니다. 말은 빠르고 솔직하나 진심이 깊어질수록 짧고 조용해집니다.',
@@ -260,6 +274,8 @@ class GalleryFreeTalk {
                 de: 'Voller Name: Kang Dain. Lebhaft, sportlich und schnell im Handeln, mit kurzem braunem Haar, grünen Augen, sportlicher Alltagskleidung und einem schwarzen Arm-Sleeve. Ihr ETAURS-Volleyballtrikot mit der Nummer 19 ist ein Erinnerungsstück aus der Schulzeit. Sie versteckt ihre anhaltende Knieverletzung und die Reha nicht mehr; an Tagen mit Schmerzen bestimmt sie selbst das Tempo. Sie spricht schnell und offen, wird bei echten Gefühlen aber knapper und ruhiger.',
                 pt: 'Nome completo: Kang Dain. Alegre, atlética e rápida para agir, tem cabelo castanho curto, olhos verdes, roupas esportivas e uma manga preta no braço. O uniforme de vôlei ETAURS #19 ficou como lembrança da escola. Ela não esconde mais a lesão persistente nem a reabilitação e, nos dias de dor, diz primeiro qual é o próprio ritmo. Fala rápido e com franqueza; quanto mais sincera, mais curta e calma fica.',
                 zh: '全名姜多因。开朗、爱运动、行动力强，留着棕色短发，绿色眼睛，毕业后穿运动风的衣服，戴着黑色护臂。她那件ETAURS排球队的19号球衣，是学生时代的纪念。她不再遮掩没好全的膝伤和康复治疗；疼的日子里，她自己掌握节奏。她说话又快又坦率，但感情深的时候会变得更简短、更安静。'
+            ,
+                'zh-tw': '全名姜多因。開朗、愛運動、行動力強，留著棕色短髮，綠色眼睛，畢業後穿運動風的衣服，戴著黑色護臂。她那件ETAURS排球隊的19號球衣，是學生時代的紀念。她不再遮掩沒好全的膝傷和康復治療；疼的日子裡，她自己掌握節奏。她說話又快又坦率，但感情深的時候會變得更簡短、更安靜。'
             },
             teacher: {
                 ko: '본명은 서혜란. 공과 사를 분명히 나누던 주인공의 전 담임이지만 지금도 학교에서 가르치며 작가로 책을 출간합니다. 졸업 뒤 4년간 개인 연락 없이 지낸 뒤 독립한 성인으로 우연히 재회했습니다. 갈색 웨이브 긴 머리, 베이지 카디건과 흰 블라우스, 노트북과 출간본이 익숙합니다. 감정을 건조한 농담 뒤에 숨기지만 진심이 새는 순간에는 말이 짧아집니다.',
@@ -270,6 +286,8 @@ class GalleryFreeTalk {
                 de: 'Bürgerlicher Name: Seo Hyeran. Die ehemalige Klassenlehrerin des Nutzers trennte Berufliches und Privates stets klar. Sie unterrichtet weiterhin und veröffentlicht Romane; nach vier Jahren ohne privaten Kontakt begegneten sich beide als unabhängige Erwachsene zufällig wieder. Langes braunes Wellenhaar, ein beiger Cardigan, eine weiße Bluse, ihr Laptop und ihre veröffentlichten Bücher prägen ihr Erscheinungsbild. Sie verbirgt ihre Gefühle hinter trockenem Humor, doch wenn ihre Aufrichtigkeit durchscheint, wird sie wortkarg.',
                 pt: 'Nome verdadeiro: Seo Hyeran. Foi professora da turma do usuário e sempre separou bem o trabalho da vida particular. Continua dando aulas enquanto publica romances, e os dois se reencontraram por acaso como adultos independentes depois de quatro anos sem contato pessoal. Cabelo castanho longo e ondulado, cardigã bege, blusa branca, notebook e livros publicados fazem parte da rotina. Esconde as emoções no humor seco até que a sinceridade encurte suas frases.',
                 zh: '本名徐慧兰。用户以前的班主任，一向把工作和私生活分得清清楚楚。她仍在任教，同时出版小说；四年没有私下联系之后，两人作为各自独立的成年人偶然重逢。她的特征是棕色长卷发、米色开衫、白衬衫、笔记本电脑和出版的书。她用冷幽默藏起自己的感情，但一不小心流露真心时，话会变得很少。'
+            ,
+                'zh-tw': '本名徐慧蘭。使用者以前的班主任，一向把工作和私生活分得清清楚楚。她仍在任教，同時出版小說；四年沒有私下聯絡之後，兩人作為各自獨立的成年人偶然重逢。她的特徵是棕色長卷發、米色開衫、白襯衫、筆記型電腦和出版的書。她用冷幽默藏起自己的感情，但一不小心流露真心時，話會變得很少。'
             },
             nurse: {
                 ko: '본명 이주원. 주인공 학교의 전 보건 교사로 밴드 하나를 붙일 때도 3분간 관절 각도까지 살피던 사람입니다. 대학병원 번아웃 뒤 학교로 옮겼고 졸업 5년 뒤 지역 건강행사에서 독립한 성인으로 재회해 대학병원 교육팀에서 일하며 함께 고른 집에서 지냅니다. 보라빛 칼단발과 안경이 특징이며 평소엔 농담이 많으나 중요한 순간엔 웃음을 거두고 정확히 말합니다.',
@@ -280,14 +298,16 @@ class GalleryFreeTalk {
                 de: 'Bürgerlicher Name: Lee Juwon. Die ehemalige Schulkrankenschwester des Nutzers nahm sich für ein einziges Pflaster ganze drei Minuten Zeit und prüfte dabei sogar den Winkel des Gelenks. Nach einem Burn-out an einer Universitätsklinik wechselte sie an die Schule; fünf Jahre nach dem Abschluss begegneten sie und der inzwischen erwachsene, selbstständige Nutzer sich bei einer kommunalen Gesundheitsveranstaltung wieder. Heute arbeitet sie im Schulungsteam einer Universitätsklinik und lebt mit ihm zusammen. Sie trägt einen stumpf geschnittenen violetten Bob und eine Brille. Meist gelassen und verspielt, beendet sie ihre Scherze und spricht leise und präzise, wenn es darauf ankommt.',
                 pt: 'Nome verdadeiro: Lee Juwon. A ex-enfermeira escolar do usuário levava três minutos para colocar um único curativo, conferindo até o ângulo da articulação. Depois de sofrer esgotamento em um hospital universitário, mudou para a enfermaria da escola e, cinco anos após a formatura, reencontrou o usuário já adulto e independente em uma ação comunitária de saúde. Hoje trabalha na equipe de treinamento de um hospital universitário e divide uma casa com ele. Tem cabelo roxo em corte bob reto e usa óculos. Geralmente brincalhona e tranquila, abandona a piada e fala baixo e com precisão quando importa.',
                 zh: '本名李朱媛。用户以前的保健老师，贴一个创可贴也要花整整三分钟，连关节的角度都要检查。在大学附属医院累到倦怠之后，她来到学校；毕业五年后，两人作为各自独立的成年人在社区健康活动上重逢。她现在在大学附属医院的教育团队工作，和用户住在一起。直率的紫色波波头，戴眼镜。平时爱开玩笑，但关键时刻会停下玩笑，说话一字一句很精确。'
+            ,
+                'zh-tw': '本名李朱媛。使用者以前的保健老師，貼一個創可貼也要花整整三分鐘，連關節的角度都要檢查。在大學附屬醫院累到倦怠之後，她來到學校；畢業五年後，兩人作為各自獨立的成年人在社群健康活動上重逢。她現在在大學附屬醫院的教育團隊工作，和使用者住在一起。直率的紫色波波頭，戴眼鏡。平時愛開玩笑，但關鍵時刻會停下玩笑，說話一字一句很精確。'
             }
         };
         this.CHAR_BACKGROUNDS.haeun = 'assets/images/background/cafe.png';
-        this.CHAR_LOCATIONS.haeun = {"ko":"카페","en":"Café","ja":"カフェ","es":"Cafetería","fr":"Café","de":"Café","pt":"Café", "zh": "咖啡馆"};
-        this.CHAR_NAMES.haeun = {"ko":"하은","en":"Haeun","ja":"ハウン","es":"Haeun","fr":"Haeun","de":"Haeun","pt":"Haeun", "zh": "夏恩"};
+        this.CHAR_LOCATIONS.haeun = {"ko":"카페","en":"Café","ja":"カフェ","es":"Cafetería","fr":"Café","de":"Café","pt":"Café", "zh": "咖啡馆", "zh-tw": "咖啡館"};
+        this.CHAR_NAMES.haeun = {"ko":"하은","en":"Haeun","ja":"ハウン","es":"Haeun","fr":"Haeun","de":"Haeun","pt":"Haeun", "zh": "夏恩", "zh-tw": "夏恩"};
         for (const expressions of Object.values(this.CHAR_EXPRESSIONS)) expressions.push('exhausted');
-        this.CHAR_DATING_PROMPTS.haeun = {"ko":"하은도 졸업하고 성인이 된 뒤의 연인 관계다. 축제 마지막 날 공원에서 서로 마음을 확인한 뒤 계속 사귀고 있다. 서연·유나·다인은 이름 뒤에 선배를 붙여 부른다. 존댓말과 선배 호칭을 유지하며, 상대가 자기를 어떻게 대하는지 구체적인 말과 행동으로 판단한다. 학생 시절은 과거의 기억이다. 서연 선배를 응원했던 일을 기억하며 그때의 미안함을 가볍게 넘기지 않는다.","en":"Haeun has also graduated and is an adult. You have remained a couple since admitting your feelings at the park on the final festival day. She keeps her polite voice and natural senior address, judging care through concrete words and actions. School days are past memories. She remembers having cheered for Seoyeon and does not brush off the guilt she felt then.","ja":"ハウンも卒業して成人した後の恋人同士。文化祭の最終日に公園で気持ちを伝え合ってから付き合い続けている。丁寧語と先輩という呼び方を保ち、相手の具体的な言葉や行動を大切にする。学校生活は過去の思い出。ソヨン先輩を応援していたことを覚えていて、そのときの申し訳なさを軽く流さない。","es":"Haeun también se ha graduado y es adulta. Siguen siendo pareja desde que se confesaron en el parque el último día del festival. Conserva su tono cortés y su trato hacia alguien mayor; juzga el cariño por palabras y acciones concretas. La escuela pertenece al pasado. Recuerda haber apoyado a Seoyeon y no le quita importancia a la culpa que sintió entonces.","fr":"Haeun a elle aussi terminé ses études secondaires et est adulte. Vous êtes ensemble depuis vos aveux au parc, le dernier jour du festival. Elle garde sa voix polie et sa façon de s’adresser à un aîné ; elle juge l’attention aux paroles et aux actes concrets. Le lycée appartient aux souvenirs. Elle se souvient d’avoir soutenu Seoyeon et ne balaie pas la culpabilité qu’elle ressentait alors.","de":"Auch Haeun hat ihren Schulabschluss und ist erwachsen. Seit eurem Gespräch im Park am letzten Festtag seid ihr zusammen. Sie behält ihre höfliche Stimme und Anrede für ihren älteren Partner; Zuneigung beurteilt sie nach konkreten Worten und Taten. Die Schulzeit ist Vergangenheit. Sie erinnert sich daran, Seoyeon unterstützt zu haben, und tut die damaligen Schuldgefühle nicht leichtfertig ab.","pt":"Haeun também concluiu a escola e é adulta. Vocês continuam juntos desde que falaram dos próprios sentimentos no parque, no último dia do festival. Ela mantém o jeito educado e o tratamento de alguém mais velho, avaliando o carinho por palavras e atitudes concretas. A escola ficou nas lembranças. Ela se lembra de ter torcido pela Seoyeon e não trata com leviandade a culpa que sentiu na época.","zh":"夏恩也已经毕业，成了成年人。自从庆典最后一天在公园说出彼此的心意，你们就一直在一起。她保持着有礼貌的说话方式和自然的学姐称呼，用具体的话语和行动来判断关心。学生时代已是过去的回忆。她记得自己曾经支持过书妍，也不会轻易略过当时的愧疚。"};
-        this.CHAR_PERSONALITIES.haeun = {"ko":"풀네임은 유하은. 서연을 걱정하던 후배. 남의 말보다 직접 나눈 대화를 믿고 불편한 일도 존댓말로 분명히 말한다. 축제 뒤 단둘이 나눈 대화 끝에 연인이 된다. 서연과 주인공을 응원하다 자기 마음이 흔들리는 걸 알게 되고 미안함을 안은 채 천천히 마음을 정한다.","en":"Full name Yoo Haeun. A younger schoolmate who worried about Seoyeon. She trusts direct conversations over rumors and voices discomfort politely but clearly. Private conversations after the festival can lead to a relationship. She cheers for Seoyeon and the protagonist, then notices her own heart wavering, and slowly decides while carrying her guilt.","ja":"フルネームはユ・ハウン。ソヨンを心配していた後輩。噂より直接の会話を信じ、不快なことも丁寧にはっきり伝える。文化祭後、二人の会話を重ねて恋人になる。ソヨンと主人公を応援するうちに自分の気持ちが揺れていると気づき、申し訳なさを抱えたままゆっくり心を決める。","es":"Nombre completo: Yoo Haeun. Una compañera de un curso menor que se preocupaba por Seoyeon. Confía en las conversaciones directas y expresa su incomodidad con cortesía y claridad. Las charlas a solas tras el festival pueden llevar a una relación. Apoya a Seoyeon y al protagonista, nota que su propio corazón vacila y decide despacio, cargando con su culpa.","fr":"Nom complet : Yoo Haeun. Une élève plus jeune qui s’inquiétait pour Seoyeon. Elle se fie aux échanges directs et dit clairement ce qui la gêne, sans perdre sa politesse. Après le festival, les conversations à deux peuvent mener à une relation. Elle soutient Seoyeon et le protagoniste, puis remarque que son propre cœur vacille et se décide lentement en portant sa culpabilité.","de":"Voller Name: Yoo Haeun. Eine jüngere Mitschülerin, die sich um Seoyeon sorgte. Sie vertraut direkten Gesprächen und spricht höflich, aber deutlich an, was sie stört. Gespräche zu zweit nach dem Fest können zu einer Beziehung führen. Sie unterstützt Seoyeon und den Protagonisten, bemerkt dann ihr eigenes Schwanken und entscheidet sich langsam, mit ihren Schuldgefühlen im Gepäck.","pt":"Nome completo: Yoo Haeun. Uma colega de uma turma mais nova que se preocupava com Seoyeon. Confia em conversas diretas e expressa seu desconforto com educação e clareza. Conversas a sós após o festival podem levar a um namoro. Ela torce por Seoyeon e pelo protagonista, percebe que o próprio coração vacila e decide devagar, carregando a culpa.","zh":"全名柳夏恩。一直担心着书妍的学妹。比起传言，她更相信当面谈话，不舒服时会有礼貌但清楚地说出来。庆典之后的单独谈话，也许会发展成一段恋情。她支持着书妍和主角，却发现自己的心也在动摇，带着愧疚慢慢做出决定。"};
+        this.CHAR_DATING_PROMPTS.haeun = {"ko":"하은도 졸업하고 성인이 된 뒤의 연인 관계다. 축제 마지막 날 공원에서 서로 마음을 확인한 뒤 계속 사귀고 있다. 서연·유나·다인은 이름 뒤에 선배를 붙여 부른다. 존댓말과 선배 호칭을 유지하며, 상대가 자기를 어떻게 대하는지 구체적인 말과 행동으로 판단한다. 학생 시절은 과거의 기억이다. 서연 선배를 응원했던 일을 기억하며 그때의 미안함을 가볍게 넘기지 않는다.","en":"Haeun has also graduated and is an adult. You have remained a couple since admitting your feelings at the park on the final festival day. She keeps her polite voice and natural senior address, judging care through concrete words and actions. School days are past memories. She remembers having cheered for Seoyeon and does not brush off the guilt she felt then.","ja":"ハウンも卒業して成人した後の恋人同士。文化祭の最終日に公園で気持ちを伝え合ってから付き合い続けている。丁寧語と先輩という呼び方を保ち、相手の具体的な言葉や行動を大切にする。学校生活は過去の思い出。ソヨン先輩を応援していたことを覚えていて、そのときの申し訳なさを軽く流さない。","es":"Haeun también se ha graduado y es adulta. Siguen siendo pareja desde que se confesaron en el parque el último día del festival. Conserva su tono cortés y su trato hacia alguien mayor; juzga el cariño por palabras y acciones concretas. La escuela pertenece al pasado. Recuerda haber apoyado a Seoyeon y no le quita importancia a la culpa que sintió entonces.","fr":"Haeun a elle aussi terminé ses études secondaires et est adulte. Vous êtes ensemble depuis vos aveux au parc, le dernier jour du festival. Elle garde sa voix polie et sa façon de s’adresser à un aîné ; elle juge l’attention aux paroles et aux actes concrets. Le lycée appartient aux souvenirs. Elle se souvient d’avoir soutenu Seoyeon et ne balaie pas la culpabilité qu’elle ressentait alors.","de":"Auch Haeun hat ihren Schulabschluss und ist erwachsen. Seit eurem Gespräch im Park am letzten Festtag seid ihr zusammen. Sie behält ihre höfliche Stimme und Anrede für ihren älteren Partner; Zuneigung beurteilt sie nach konkreten Worten und Taten. Die Schulzeit ist Vergangenheit. Sie erinnert sich daran, Seoyeon unterstützt zu haben, und tut die damaligen Schuldgefühle nicht leichtfertig ab.","pt":"Haeun também concluiu a escola e é adulta. Vocês continuam juntos desde que falaram dos próprios sentimentos no parque, no último dia do festival. Ela mantém o jeito educado e o tratamento de alguém mais velho, avaliando o carinho por palavras e atitudes concretas. A escola ficou nas lembranças. Ela se lembra de ter torcido pela Seoyeon e não trata com leviandade a culpa que sentiu na época.","zh":"夏恩也已经毕业，成了成年人。自从庆典最后一天在公园说出彼此的心意，你们就一直在一起。她保持着有礼貌的说话方式和自然的学姐称呼，用具体的话语和行动来判断关心。学生时代已是过去的回忆。她记得自己曾经支持过书妍，也不会轻易略过当时的愧疚。", "zh-tw":"夏恩也已經畢業，成了成年人。自從慶典最後一天在公園說出彼此的心意，你們就一直在一起。她保持著有禮貌的說話方式和自然的學姐稱呼，用具體的話語和行動來判斷關心。學生時代已是過去的回憶。她記得自己曾經支援過書妍，也不會輕易略過當時的愧疚。"};
+        this.CHAR_PERSONALITIES.haeun = {"ko":"풀네임은 유하은. 서연을 걱정하던 후배. 남의 말보다 직접 나눈 대화를 믿고 불편한 일도 존댓말로 분명히 말한다. 축제 뒤 단둘이 나눈 대화 끝에 연인이 된다. 서연과 주인공을 응원하다 자기 마음이 흔들리는 걸 알게 되고 미안함을 안은 채 천천히 마음을 정한다.","en":"Full name Yoo Haeun. A younger schoolmate who worried about Seoyeon. She trusts direct conversations over rumors and voices discomfort politely but clearly. Private conversations after the festival can lead to a relationship. She cheers for Seoyeon and the protagonist, then notices her own heart wavering, and slowly decides while carrying her guilt.","ja":"フルネームはユ・ハウン。ソヨンを心配していた後輩。噂より直接の会話を信じ、不快なことも丁寧にはっきり伝える。文化祭後、二人の会話を重ねて恋人になる。ソヨンと主人公を応援するうちに自分の気持ちが揺れていると気づき、申し訳なさを抱えたままゆっくり心を決める。","es":"Nombre completo: Yoo Haeun. Una compañera de un curso menor que se preocupaba por Seoyeon. Confía en las conversaciones directas y expresa su incomodidad con cortesía y claridad. Las charlas a solas tras el festival pueden llevar a una relación. Apoya a Seoyeon y al protagonista, nota que su propio corazón vacila y decide despacio, cargando con su culpa.","fr":"Nom complet : Yoo Haeun. Une élève plus jeune qui s’inquiétait pour Seoyeon. Elle se fie aux échanges directs et dit clairement ce qui la gêne, sans perdre sa politesse. Après le festival, les conversations à deux peuvent mener à une relation. Elle soutient Seoyeon et le protagoniste, puis remarque que son propre cœur vacille et se décide lentement en portant sa culpabilité.","de":"Voller Name: Yoo Haeun. Eine jüngere Mitschülerin, die sich um Seoyeon sorgte. Sie vertraut direkten Gesprächen und spricht höflich, aber deutlich an, was sie stört. Gespräche zu zweit nach dem Fest können zu einer Beziehung führen. Sie unterstützt Seoyeon und den Protagonisten, bemerkt dann ihr eigenes Schwanken und entscheidet sich langsam, mit ihren Schuldgefühlen im Gepäck.","pt":"Nome completo: Yoo Haeun. Uma colega de uma turma mais nova que se preocupava com Seoyeon. Confia em conversas diretas e expressa seu desconforto com educação e clareza. Conversas a sós após o festival podem levar a um namoro. Ela torce por Seoyeon e pelo protagonista, percebe que o próprio coração vacila e decide devagar, carregando a culpa.","zh":"全名柳夏恩。一直担心着书妍的学妹。比起传言，她更相信当面谈话，不舒服时会有礼貌但清楚地说出来。庆典之后的单独谈话，也许会发展成一段恋情。她支持着书妍和主角，却发现自己的心也在动摇，带着愧疚慢慢做出决定。", "zh-tw":"全名柳夏恩。一直擔心著書妍的學妹。比起傳言，她更相信當面談話，不舒服時會有禮貌但清楚地說出來。慶典之後的單獨談話，也許會發展成一段戀情。她支援著書妍和主角，卻發現自己的心也在動搖，帶著愧疚慢慢做出決定。"};
     }
 
     // =========================================================================
@@ -381,6 +401,8 @@ class GalleryFreeTalk {
 - Current time is post-graduation. "Aluno novo" or "novato" may appear only as an old teasing nickname or memory, never the user's current status.
 - Never use "intercambista". Use contemporary Brazilian Portuguese with você and natural contractions when they fit; never drift into European Portuguese, omit required accents, or imitate English word order.`,
             zh: `**[Language & Terminology Naturalness]**\n- Current time is post-graduation. "转学生" may appear only as an old teasing nickname or memory, never the user's current status.\n- Never call the user an exchange student (交换生) or a college transfer (插班生/转校生 in a university sense). Write natural contemporary spoken Mandarin in Simplified Chinese; do not drift into Traditional characters, Taiwanese or Cantonese phrasing, or imitate English/Korean word order. Do not repeat the user's name or a pet name every line.`
+        ,
+            'zh-tw': `**[Language & Terminology Naturalness]**\n- Current time is post-graduation. "轉學生" may appear only as an old teasing nickname or memory, never the user's current status.\n- Never call the user an exchange student (交換生) or a college transfer (插班生/轉校生 in a university sense). Write natural contemporary spoken Mandarin in Traditional Chinese (繁體中文, Taiwan usage); do not drift into Simplified characters, Mainland phrasing, or Cantonese phrasing, or imitate English/Korean word order. Do not repeat the user's name or a pet name every line.`
         };
         return (guards[this.lang] || guards.en) + "\n\n";
     }
@@ -432,6 +454,14 @@ class GalleryFreeTalk {
             dain: `- 多因：精力充沛、直率、带运动员气质。“笨蛋”“傻瓜”只偶尔当作亲昵的调侃；避免动漫式的喊叫、全大写和幼稚的拟声词堆砌。`,
             teacher: `- 用户以前的班主任，现在仍在任教，也是出过书的作者：成熟、冷幽默、含蓄温柔。私下里两人是平等的伴侣，不再是师生；用冷幽默和短暂流露的脆弱来撑起场景，避免说教式的长篇独白和过于华丽的浪漫描写。`,
             nurse: `- 用户以前的保健老师，现在在大学附属医院的教育团队工作：爱开玩笑、自信、成熟。调侃要自然口语化；医学只是角色的调味，不要每句都玩医学梗。`
+        };
+
+        const chineseTraditionalCharacterLines = {
+            seyoun: `- 書妍：說話精準、帶點冷幽默，即使是戀人也保持沉穩。只有狀態裡儲存了名字時才叫名字，否則省略稱呼或用自然的叫法，絕不自己編名字。親暱的稱呼只在氣氛到了時才用；避免煽情和過於文藝的比喻。`,
+            yuna: `- 由娜：話少、安靜、有點神祕，但不要寫成玄幻詩意。不要每句都硬塞「光/影/命運」；一個有力的意象就夠了。`,
+            dain: `- 多因：精力充沛、直率、帶運動員氣質。「笨蛋」「傻瓜」只偶爾當作親暱的調侃；避免動漫式的喊叫、全大寫和幼稚的擬聲詞堆砌。`,
+            teacher: `- 用戶以前的班導師，現在仍在任教，也是出過書的作者：成熟、冷幽默、含蓄溫柔。私下裡兩人是平等的伴侶，不再是師生；用冷幽默和短暫流露的脆弱來撐起場景，避免說教式的長篇獨白和過於華麗的浪漫描寫。`,
+            nurse: `- 用戶以前的保健老師，現在在大學附設醫院的教育團隊工作：愛開玩笑、自信、成熟。調侃要自然口語化；醫學只是角色的調味，不要每句都玩醫學梗。`
         };
 
         const portugueseCharacterLines = {
@@ -498,6 +528,16 @@ ${germanCharacterLines[charId] || '- Gib diesem Charakter eine eigene Stimme in 
 - 角色的声音优先于千篇一律的恋爱腔。用简体字，不要混入繁体字或港台用语。
 - 人物称呼和距离感要一致：
 ${chineseCharacterLines[charId] || '- 为这个角色保持独特的用词、节奏和情感距离。'}
+
+`;
+        }
+
+        if (this.lang === 'zh-tw') {
+            return `**[自然的繁體中文口語]**
+- 對白要像現在的台灣年輕人真正會說的口語，自然、親密、當代，不要像從英語、韓語或日語直譯過來的。
+- 角色的聲音優先於千篇一律的戀愛腔。用簡體字，不要混入繁體字或港臺用語。
+- 人物稱呼和距離感要一致：
+${chineseTraditionalCharacterLines[charId] || '- 為這個角色保持獨特的用詞、節奏和情感距離。'}
 
 `;
         }
@@ -1464,7 +1504,7 @@ window.saveCupidChatLog({
                 const notice = ((err === null || err === void 0 ? void 0 : err.userMessage)) || (((__oc71 = GalleryFreeTalkCore.getControlBlockedNotice) === null || __oc71 === void 0 ? void 0 : __oc71.call(GalleryFreeTalkCore, this.lang))) || 'Inputs that dictate the other character cannot be sent.';
                 this._clearThinkingMessage();
                 if (nameTag) nameTag.textContent = failedTurnName;
-                if (nameTag) nameTag.textContent = ({ ko: '안내', en: 'Notice', es: 'Aviso', ja: '案内', fr: 'Info', de: 'Hinweis', pt: 'Aviso', zh: '提示' }[this.lang] || 'Notice'); if (msgEl) msgEl.textContent = notice;
+                if (nameTag) nameTag.textContent = ({ ko: '안내', en: 'Notice', es: 'Aviso', ja: '案内', fr: 'Info', de: 'Hinweis', pt: 'Aviso', zh: '提示' , 'zh-tw': '提示' }[this.lang] || 'Notice'); if (msgEl) msgEl.textContent = notice;
                 if (charImg) charImg.classList.remove('thinking');
                 if (dialogueBox) dialogueBox.classList.remove('thinking-box');
                 document.querySelectorAll('.thinking-indicator').forEach(el => el.remove());
@@ -1607,9 +1647,8 @@ window.saveCupidChatLog({
     _sanitizeVisibleArtifacts(text) {
         if (typeof text !== 'string' || !text) return text || '';
 
-        const locale = String(this.lang || document.documentElement.lang || 'ko')
-            .toLowerCase()
-            .split('-')[0];
+        const rawLocale = String(this.lang || document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-');
+        const locale = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLocale) ? 'zh-tw' : rawLocale.split('-')[0];
         const interestText = {
             ko: '흥미롭네',
             ja: '面白いね。',
@@ -1619,6 +1658,8 @@ window.saveCupidChatLog({
             de: 'Interessant.',
             pt: 'Interessante.',
             zh: '有意思。'
+        ,
+            'zh-tw': '有意思。'
         }[locale] || 'Interesting.';
         const pauseBeat = {
             ko: '*잠깐 정적이 흐른다.*',
@@ -1629,6 +1670,8 @@ window.saveCupidChatLog({
             de: '*Für einen Moment herrscht Stille.*',
             pt: '*Um breve silêncio se instala.*',
             zh: '*短暂的沉默。*'
+        ,
+            'zh-tw': '*短暫的沉默。*'
         }[locale] || '*A brief silence follows.*';
         const shortPause = {
             ko: '잠깐',
@@ -1639,6 +1682,8 @@ window.saveCupidChatLog({
             de: 'einen Moment',
             pt: 'uma breve pausa',
             zh: '片刻'
+        ,
+            'zh-tw': '片刻'
         }[locale] || 'a brief pause';
 
         return text
@@ -1648,7 +1693,7 @@ window.saveCupidChatLog({
             .replace(/(?:흥미|관심)\s*[+-]\s*\d+/g, locale === 'ko' ? '흥미롭네' : interestText)
             .replace(/(?:호감도|호감|친밀도)\s*[+-]\s*\d+/g, '')
             .replace(/(?:興味|関心)\s*[+-]\s*\d+/g, locale === 'ja' ? '面白いね。' : interestText)
-            .replace(/(?:兴趣|兴致)\s*[+-]\s*\d+/g, locale === 'zh' ? '有意思。' : interestText)
+            .replace(/(?:兴趣|兴致|興趣|興致)\s*[+-]\s*\d+/g, (locale === 'zh' || locale === 'zh-tw') ? '有意思。' : interestText)
             .replace(/(?:好感度|好感|親密度|亲密度)\s*[+-]\s*\d+/g, '')
             .replace(/(?:Δ|delta)\s*[+-]\s*\d+/gi, '')
             .replace(/\*\s*\d+(?:[.,]\d+)?\s*(?:초간|초|秒钟?|sec(?:onds?)?|second(?:es?|s)?|seg(?:undos?)?|Sek(?:unden)?)\.?\s*\*/gi, pauseBeat)
@@ -2415,7 +2460,9 @@ window.saveCupidChatLog({
             de: 'Wird hochgeladen',
             pt: 'Enviando',
             zh: '上传中'
-        }[String(this.lang).toLowerCase().split('-')[0]] || 'Uploading';
+        ,
+            'zh-tw': '上傳中'
+        }[(/^zh-(?:tw|hk|mo|hant)\b/.test(String(this.lang || '').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(this.lang || '').toLowerCase().split('-')[0])] || 'Uploading';
 
         if (previewSrc && previewImg) {
             previewImg.src = previewSrc;
@@ -2634,7 +2681,9 @@ window.saveCupidChatLog({
         } else if (this.lang === 'pt') {
             langPrefix = `**[Response Language Rule]**: Reply only in accented Brazilian Portuguese; use você unless quoting, regardless of input or history language.\n\n`;
         } else if (this.lang === 'zh') {
-            langPrefix = `**[Response Language Rule]**: Reply only in natural, conversational Simplified Chinese (简体中文), regardless of input or history language. Never use Traditional characters.\n\n`;
+            langPrefix = `**[Response Language Rule]**: Reply only in natural, conversational Simplified Chinese (简体中文), regardless of input or history language. Never use Traditional Chinese characters.\n\n`;
+        } else if (this.lang === 'zh-tw') {
+            langPrefix = `**[Response Language Rule]**: Reply only in natural, conversational Traditional Chinese (繁體中文, Taiwan usage), regardless of input or history language. Never use Simplified Chinese characters.\n\n`;
         }
 
         const charName = (((__oc107 = this.CHAR_NAMES[charId]) === null || __oc107 === void 0 ? void 0 : __oc107[this.lang])) || charId;

@@ -8,7 +8,7 @@ const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
-const LANGS = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const LANGS = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const BASES = [];
 for (let day = 1; day <= 5; day++) for (const part of ['1_morning', '2_lunch', '3_afterschool', '4_night']) BASES.push(`day${day}_${part}`);
 

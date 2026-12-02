@@ -28,7 +28,7 @@ test('public build includes runtime entrypoints but excludes protected media and
     assert.ok(publicFiles.includes(file), 'Runtime dependency missing: ' + file);
   }
   assert.ok(publicFiles.every(file => !/\.(cjs|md)$/.test(file)), 'Development formats in public output');
-  for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+  for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
     const translations = publicFiles.filter(file => file.startsWith(`assets/js/i18n/${lang}/`));
     assert.equal(translations.length, 20, `${lang}: complete translation bundle`);
   }

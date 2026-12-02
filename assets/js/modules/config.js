@@ -327,9 +327,9 @@ const CHAR_NAME_MAP = Object.freeze({
     "Professeur Principal": "Teacher", "Professeure principale": "Teacher", "Professeure": "Teacher", "Infirmière Scolaire": "Nurse", "Infirmière scolaire": "Nurse", "Infirmière": "Nurse",
     // German
     "Klassenlehrerin": "Teacher", "Klassenlehrer": "Teacher", "Lehrerin": "Teacher", "Schulkrankenschwester": "Nurse",
-    // Chinese (Simplified)
-    "书妍": "Seoyeon", "李书妍": "Seoyeon", "瑞妍": "Seoyeon", "李瑞妍": "Seoyeon", "由娜": "Yuna", "申由娜": "Yuna", "宥娜": "Yuna", "申宥娜": "Yuna", "多因": "Dain", "姜多因": "Dain", "多仁": "Dain", "姜多仁": "Dain", "夏恩": "Haeun", "荷恩": "Haeun", "尹荷恩": "Haeun",
-    "班主任": "Teacher", "保健老师": "Nurse"
+    // Chinese (Simplified & Traditional)
+    "书妍": "Seoyeon", "書妍": "Seoyeon", "李书妍": "Seoyeon", "李書妍": "Seoyeon", "瑞妍": "Seoyeon", "李瑞妍": "Seoyeon", "由娜": "Yuna", "申由娜": "Yuna", "宥娜": "Yuna", "申宥娜": "Yuna", "多因": "Dain", "姜多因": "Dain", "多仁": "Dain", "姜多仁": "Dain", "夏恩": "Haeun", "柳夏恩": "Haeun", "荷恩": "Haeun", "尹荷恩": "Haeun",
+    "班主任": "Teacher", "班導": "Teacher", "班導師": "Teacher", "導師": "Teacher", "保健老师": "Nurse", "保健老師": "Nurse", "校護": "Nurse", "護理師": "Nurse"
 });
 
 
@@ -378,13 +378,13 @@ function getCupidDeviceId() {
     }
 }
 
-const CUPID_SUPPORTED_LANGS = new Set(['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']);
+const CUPID_SUPPORTED_LANGS = new Set(['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']);
 
 function getCupidLanguage() {
     const raw = String(window.GAME_LANG || document.documentElement.lang || 'ko')
         .toLowerCase()
-        .replace('_', '-');
-    const lang = raw.split('-')[0];
+        .replace(/_/g, '-');
+    const lang = /^zh-(?:tw|hk|mo|hant)\b/.test(raw) ? 'zh-tw' : raw.split('-')[0];
     return CUPID_SUPPORTED_LANGS.has(lang) ? lang : 'ko';
 }
 
@@ -1075,7 +1075,7 @@ const CUPID_SPEAKER_AVATAR_PREFIXES = Object.freeze({
     minsu: 'minsu',
     '민수': 'minsu',
     junho: 'junho',
-    '준호': 'junho', 'ソヨン': 'seyoun', 'ユナ': 'yuna', 'ダイン': 'dain', 'ハウン': 'haeun', '担任の先生': 'teacher', '担任先生': 'teacher', '保健室の先生': 'nurse', '保健先生': 'nurse', '保健の先生': 'nurse', 'profesora': 'teacher', 'profesora titular': 'teacher', 'docente de la clase': 'teacher', 'enfermera': 'nurse', 'enfermera escolar': 'nurse', 'professora': 'teacher', 'professor titular': 'teacher', 'enfermeira': 'nurse', 'enfermeira escolar': 'nurse', 'professeure': 'teacher', 'professeure principale': 'teacher', 'professeur principal': 'teacher', 'infirmière': 'nurse', 'infirmière scolaire': 'nurse', 'klassenlehrerin': 'teacher', 'klassenlehrer': 'teacher', 'lehrerin': 'teacher', 'schulkrankenschwester': 'nurse', '书妍': 'seyoun', '李书妍': 'seyoun', '瑞妍': 'seyoun', '由娜': 'yuna', '申由娜': 'yuna', '宥娜': 'yuna', '多因': 'dain', '姜多因': 'dain', '多仁': 'dain', '夏恩': 'haeun', '荷恩': 'haeun', '班主任': 'teacher', '保健老师': 'nurse'
+    '준호': 'junho', 'ソヨン': 'seyoun', 'ユナ': 'yuna', 'ダイン': 'dain', 'ハウン': 'haeun', '担任の先生': 'teacher', '担任先生': 'teacher', '保健室の先生': 'nurse', '保健先生': 'nurse', '保健の先生': 'nurse', 'profesora': 'teacher', 'profesora titular': 'teacher', 'docente de la clase': 'teacher', 'enfermera': 'nurse', 'enfermera escolar': 'nurse', 'professora': 'teacher', 'professor titular': 'teacher', 'enfermeira': 'nurse', 'enfermeira escolar': 'nurse', 'professeure': 'teacher', 'professeure principale': 'teacher', 'professeur principal': 'teacher', 'infirmière': 'nurse', 'infirmière scolaire': 'nurse', 'klassenlehrerin': 'teacher', 'klassenlehrer': 'teacher', 'lehrerin': 'teacher', 'schulkrankenschwester': 'nurse', '书妍': 'seyoun', '李书妍': 'seyoun', '瑞妍': 'seyoun', '由娜': 'yuna', '申由娜': 'yuna', '宥娜': 'yuna', '多因': 'dain', '姜多因': 'dain', '多仁': 'dain', '夏恩': 'haeun', '荷恩': 'haeun', '書妍': 'seyoun', '李書妍': 'seyoun', '姜多因': 'dain', '多仁': 'dain', '荷恩': 'haeun', '班導': 'teacher', '班導師': 'teacher', '導師': 'teacher', '班主任': 'teacher', '保健老师': 'nurse', '保健老師': 'nurse', '校護': 'nurse', '護理師': 'nurse'
 });
 
 function canonicalCharacterPathToLogicalId(raw) {
@@ -2031,7 +2031,9 @@ function optimizeImageHistory(messages, recentCount = 5) {
         de: '[Bildanhang: Das aktuelle Textmodell kann den Bildinhalt nicht direkt auswerten. Antworte ausschließlich anhand des Benutzertexts und des Gesprächskontexts.]',
         pt: '[Imagem anexada: o modelo de texto atual não consegue analisar diretamente o conteúdo da imagem. Responda apenas com base no texto do usuário e no contexto da conversa.]',
         zh: '[图片附件：当前的文本模型无法直接读取图片的像素。请只根据用户的文字和对话上下文来回应。]'
-    }[String(lang).toLowerCase().split('-')[0]]
+    ,
+        'zh-tw': '[圖片附件：當前的文本模型無法直接讀取圖片的畫素。請只根據使用者的文字和對話上下文來回應。]'
+    }[(/^zh-(?:tw|hk|mo|hant)\b/.test(String(lang || '').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(lang || '').toLowerCase().split('-')[0])]
         || '[Image attachment: the current text model cannot inspect image pixels directly. Respond using only the user text and conversation context.]';
 
     return messages.map((msg, idx) => {

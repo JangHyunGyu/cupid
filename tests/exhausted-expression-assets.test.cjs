@@ -11,7 +11,7 @@ const { readPlainMedia } = require('../scripts/lib/read-plain-media.cjs');
 const root = path.resolve(__dirname, '..');
 const characters = { Seoyeon: 'seyoun', Yuna: 'yuna', Dain: 'dain', Teacher: 'teacher', Nurse: 'nurse', Haeun: 'haeun', Minsu: 'minsu' };
 const romanceIds = Object.values(characters).filter(id => id !== 'minsu');
-const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const image = { dataset: {} };
 const calls = [];

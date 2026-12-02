@@ -13,7 +13,7 @@ function runtime(url = 'https://harem.archerlab.dev/?lang=ko', stored = new Map(
     return root;
 }
 test('all Cupid languages round trip through a supported school language without private state', () => {
-    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const from = runtime().SchoolBridge;
         const url = new URL(from.schoolUrl(lang));
         assert.equal(url.origin, 'https://harem.archerlab.dev');

@@ -14,7 +14,7 @@ for (const file of ['assets/js/freetalk-core.js', 'assets/js/example-dialogues-k
 const core = runtime.window.CupidFreeTalkCore;
 const prototype = runtime.window.FreeTalkSystem.prototype;
 const characters = ['Seoyeon', 'Yuna', 'Dain'];
-const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 
 test('only the three five-turn interludes use dialogue affinity 100; stored scores and other scenes remain independent', async () => {
     for (const character of characters) {

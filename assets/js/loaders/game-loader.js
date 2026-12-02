@@ -124,6 +124,7 @@
                : pathname.includes('-fr') ? 'fr'
                : pathname.includes('-de') ? 'de'
                : pathname.includes('-pt') ? 'pt'
+               : pathname.includes('-zh-tw') ? 'zh-tw'
                : pathname.includes('-zh') ? 'zh'
                : pathname.includes('-en') ? 'en'
                : 'ko';
@@ -583,9 +584,8 @@
 
     function showGameLoadError() {
         if (document.querySelector('[data-cupid-load-error]')) return;
-        var pageLang = String(window.GAME_LANG || document.documentElement.lang || 'ko')
-            .toLowerCase()
-            .split('-')[0];
+        var rawPageLang = String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-');
+        var pageLang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawPageLang) ? 'zh-tw' : rawPageLang.split('-')[0];
         var copies = {
             ko: {
                 title: '게임을 불러오지 못했습니다',
@@ -626,6 +626,12 @@
                 title: '游戏加载失败',
                 message: '请检查网络连接后重试。',
                 retry: '重新加载'
+            }
+        ,
+            'zh-tw': {
+                title: '遊戲載入失敗',
+                message: '請檢查網路連線後重試。',
+                retry: '重新載入'
             }
         };
         var copy = copies[pageLang] || copies.en;
@@ -747,7 +753,7 @@
     var p = window.location.pathname;
     var lang = p.includes('-es') ? 'es' : p.includes('-ja') ? 'ja'
              : p.includes('-fr') ? 'fr' : p.includes('-de') ? 'de'
-             : p.includes('-pt') ? 'pt' : p.includes('-zh') ? 'zh' : p.includes('-en') ? 'en' : 'ko';
+             : p.includes('-pt') ? 'pt' : p.includes('-zh-tw') ? 'zh-tw' : p.includes('-zh') ? 'zh' : p.includes('-en') ? 'en' : 'ko';
     var APP_ID = lang === 'ko' ? 'cupid' : 'cupid-' + lang;
     var _lastError = '';
     var _errorCount = 0;

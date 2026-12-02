@@ -7,7 +7,7 @@ const test = require('node:test');
 const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
-const locales = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const locales = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 
 function loadScenario(files) {
     const context = vm.createContext({ console });

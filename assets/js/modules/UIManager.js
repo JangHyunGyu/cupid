@@ -175,7 +175,7 @@ class UIManager {
                             const btn = document.createElement('button');
                             btn.type = 'button';
                             btn.id = 'upload-image-btn';
-                            btn.title = { es: 'Subir imagen', ja: '画像をアップロード', en: 'Upload image', fr: 'Ajouter une image', de: 'Bild hochladen', pt: 'Enviar imagem', zh: '上传图片' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 업로드';
+                            btn.title = { es: 'Subir imagen', ja: '画像をアップロード', en: 'Upload image', fr: 'Ajouter une image', de: 'Bild hochladen', pt: 'Enviar imagem', zh: '上传图片' , 'zh-tw': '上傳圖片' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 업로드';
                             btn.innerHTML = '<span aria-hidden="true">📸</span>';
                             container.appendChild(btn);
                             this.imageUploadBtn = btn;
@@ -199,7 +199,7 @@ class UIManager {
                             const remBtn = document.createElement('button');
                             remBtn.id = 'remove-image-btn';
                             remBtn.type = 'button';
-                            remBtn.title = { es: 'Eliminar imagen', ja: '画像を削除', en: 'Remove image', fr: 'Supprimer l\'image', de: 'Bild entfernen', pt: 'Remover imagem', zh: '移除图片' }[(window.GAME_LANG || document.documentElement.lang)] || '미리보기 제거';
+                            remBtn.title = { es: 'Eliminar imagen', ja: '画像を削除', en: 'Remove image', fr: 'Supprimer l\'image', de: 'Bild entfernen', pt: 'Remover imagem', zh: '移除图片' , 'zh-tw': '移除圖片' }[(window.GAME_LANG || document.documentElement.lang)] || '미리보기 제거';
                             remBtn.textContent = '×';
                             previewDiv.appendChild(remBtn);
 
@@ -368,7 +368,9 @@ class UIManager {
             de: 'Wird hochgeladen',
             pt: 'Enviando',
             zh: '上传中'
-        }[String(lang).toLowerCase().split('-')[0]] || 'Uploading';
+        ,
+            'zh-tw': '上傳中'
+        }[(/^zh-(?:tw|hk|mo|hant)\b/.test(String(lang || '').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(lang || '').toLowerCase().split('-')[0])] || 'Uploading';
 
         if (previewSrc && this.imagePreview) {
             this.imagePreview.src = previewSrc;
@@ -396,11 +398,11 @@ class UIManager {
 
     handleImageUpload(file) {
         if (!file.type.startsWith('image/')) {
-            alert({ es: 'Solo se pueden subir archivos de imagen.', ja: '画像ファイルのみアップロードできます。', en: 'Only image files can be uploaded.', fr: 'Seuls les fichiers image peuvent être ajoutés.', de: 'Nur Bilddateien können hochgeladen werden.', pt: 'Apenas arquivos de imagem podem ser enviados.', zh: '只能上传图片文件。' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 파일만 올릴 수 있습니다.');
+            alert({ es: 'Solo se pueden subir archivos de imagen.', ja: '画像ファイルのみアップロードできます。', en: 'Only image files can be uploaded.', fr: 'Seuls les fichiers image peuvent être ajoutés.', de: 'Nur Bilddateien können hochgeladen werden.', pt: 'Apenas arquivos de imagem podem ser enviados.', zh: '只能上传图片文件。' , 'zh-tw': '只能上傳圖片檔案。' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 파일만 올릴 수 있습니다.');
             return;
         }
         if (file.size > 50 * 1024 * 1024) {
-            alert({ es: 'La imagen supera el límite de 50 MB.', ja: '画像サイズが50MBを超えています。', en: 'The image exceeds the 50 MB limit.', fr: "L’image dépasse la limite de 50 Mo.", de: 'Das Bild überschreitet das Limit von 50 MB.', pt: 'A imagem excede o limite de 50 MB.', zh: '图片超过了50 MB的限制。' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 크기가 50MB를 초과합니다.');
+            alert({ es: 'La imagen supera el límite de 50 MB.', ja: '画像サイズが50MBを超えています。', en: 'The image exceeds the 50 MB limit.', fr: "L’image dépasse la limite de 50 Mo.", de: 'Das Bild überschreitet das Limit von 50 MB.', pt: 'A imagem excede o limite de 50 MB.', zh: '图片超过了50 MB的限制。' , 'zh-tw': '圖片超過了50 MB的限制。' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 크기가 50MB를 초과합니다.');
             return;
         }
 
@@ -476,9 +478,7 @@ class UIManager {
             this.stagedImage = base64Data;
             if (this.imagePreview) {
                 this.imagePreview.src = base64Data;
-                const previewLang = String(window.GAME_LANG || document.documentElement.lang || 'ko')
-                    .toLowerCase()
-                    .split('-')[0];
+                const previewLang = (/^zh-(?:tw|hk|mo|hant)\b/.test(String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-')) ? 'zh-tw' : String(window.GAME_LANG || document.documentElement.lang || 'ko').toLowerCase().split('-')[0]);
                 this.imagePreview.alt = {
                     ko: '선택한 이미지',
                     en: 'Selected image',
@@ -488,6 +488,8 @@ class UIManager {
                     de: 'Ausgewähltes Bild',
                     pt: 'Imagem selecionada',
                     zh: '已选择的图片'
+                ,
+                    'zh-tw': '已選擇的圖片'
                 }[previewLang] || 'Selected image';
             }
             if (this.imagePreviewContainer) {
@@ -684,6 +686,8 @@ class UIManager {
             de: { Seoyeon: 'Seoyeon', Yuna: 'Yuna', Dain: 'Dain', Teacher: 'Klassenlehrerin', Nurse: 'Schulkrankenschwester', Haeun: 'Haeun' },
             pt: { Seoyeon: 'Seoyeon', Yuna: 'Yuna', Dain: 'Dain', Teacher: 'Professora da turma', Nurse: 'Enfermeira escolar', Haeun: 'Haeun' },
             zh: { Seoyeon: '书妍', Yuna: '由娜', Dain: '多因', Teacher: '班主任', Nurse: '保健老师', Haeun: '夏恩' }
+        ,
+            'zh-tw': { Seoyeon: '書妍', Yuna: '由娜', Dain: '多因', Teacher: '班主任', Nurse: '保健老師', Haeun: '夏恩' }
         };
         const nameMap = nameMapByLang[lang] || nameMapByLang['ko'];
 
@@ -891,7 +895,7 @@ class UIManager {
     goToHome() {
         if (window.soundManager) soundManager.stopBgm();
         const lang = (window.GAME_LANG || document.documentElement.lang) || 'ko';
-        window.location.href = { es: '/index-es', ja: '/index-ja', en: '/index-en', fr: '/index-fr', de: '/index-de', pt: '/index-pt', zh: '/index-zh' }[lang] || '/';
+        window.location.href = { es: '/index-es', ja: '/index-ja', en: '/index-en', fr: '/index-fr', de: '/index-de', pt: '/index-pt', zh: '/index-zh' , 'zh-tw': '/index-zh-tw' }[lang] || '/';
     }
 
     /**

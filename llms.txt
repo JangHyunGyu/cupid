@@ -21,6 +21,7 @@ Cupid is a web-based romantic visual novel game set in a Korean high school. Fol
 - German (Deutsch)
 - Portuguese (Português)
 - Simplified Chinese (简体中文)
+- Traditional Chinese (繁體中文)
 
 ## Links
 - Play now: https://cupid.archerlab.dev
@@ -34,6 +35,9 @@ Cupid is a web-based romantic visual novel game set in a Korean high school. Fol
 - Endings guide (Simplified Chinese): https://cupid.archerlab.dev/seo/cupid-jieju-gonglue
 - Free talk guide (Simplified Chinese): https://cupid.archerlab.dev/seo/cupid-ziyou-duihua-zhinan
 - Characters (Simplified Chinese): https://cupid.archerlab.dev/seo/cupid-renwu-jieshao
+- Endings guide (Traditional Chinese): https://cupid.archerlab.dev/seo/cupid-jieju-gonglue-tw
+- Free talk guide (Traditional Chinese): https://cupid.archerlab.dev/seo/cupid-ziyou-duihua-zhinan-tw
+- Characters (Traditional Chinese): https://cupid.archerlab.dev/seo/cupid-renwu-jieshao-tw
 - Free dating sim, no download (Simplified Chinese): https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai
 - Browser otome game (Simplified Chinese): https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi
 - Online dating sim (Simplified Chinese): https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi
@@ -46,6 +50,7 @@ Cupid is a web-based romantic visual novel game set in a Korean high school. Fol
 - German: https://cupid.archerlab.dev/index-de
 - Portuguese: https://cupid.archerlab.dev/index-pt
 - Simplified Chinese: https://cupid.archerlab.dev/index-zh
+- Traditional Chinese: https://cupid.archerlab.dev/index-zh-tw
 - Developer: https://archerlab.dev
 
 ## Genre
@@ -60,7 +65,10 @@ Web Browser (Chrome, Safari, Firefox, Edge — any modern browser)
 - Visual novel romance anime gratuit (French): https://cupid.archerlab.dev/seo/visual-novel-romance-anime-gratuit
 - Anime romance visual novel kostenlos (German): https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos
 - Jogo de namoro anime navegador gratis (Portuguese): https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis
-- Galgame 网页版 / 免費戀愛遊戲線上玩 (Chinese): https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan
+- Galgame 网页版 / 免费恋爱游戏在线玩 (Simplified Chinese): https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan
+- Galgame 網頁版 / 免費戀愛遊戲線上玩 (Traditional Chinese): https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw
+- Galgame 線上玩 (Traditional Chinese): https://cupid.archerlab.dev/seo/galgame-zaixian-wan-tw
+- 手機戀愛遊戲免費版 (Traditional Chinese): https://cupid.archerlab.dev/seo/shouji-lianai-youxi-mianfei-tw
 
 ## Service guide (what it is, pricing, how to use, FAQ)
 - Korean: https://cupid.archerlab.dev/seo/cupid-about

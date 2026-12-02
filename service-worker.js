@@ -640,10 +640,10 @@ async function networkFirst(request, cacheName) { var __oc4, __oc5;
         if (request.mode === 'navigate') {
             const requestUrl = new URL(request.url);
             const acceptLanguage = request.headers.get('Accept-Language') || '';
-            const pathLangMatch = requestUrl.pathname.match(/\/(?:index|game|gallery)-(en|es|ja|fr|de|pt|zh)(?:\.html)?$/i);
+            const pathLangMatch = requestUrl.pathname.match(/\/(?:index|game|gallery)-(zh-tw|en|es|ja|fr|de|pt|zh)(?:\.html)?$/i);
             const preferredLang = (((__oc4 = String(acceptLanguage).toLowerCase().match(/^[a-z]{2}/)) === null || __oc4 === void 0 ? void 0 : __oc4[0])) || 'ko';
             const pageLang = (((__oc5 = pathLangMatch === null || pathLangMatch === void 0 ? void 0 : pathLangMatch[1]) === null || __oc5 === void 0 ? void 0 : __oc5.toLowerCase()))
-                || (['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh'].includes(preferredLang) ? preferredLang : 'ko');
+                || (['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'].includes(preferredLang) ? preferredLang : 'ko');
             const offlineCopies = {
                 ko: { title: '오프라인', message: '인터넷 연결을 확인해 주세요.' },
                 en: { title: 'Offline', message: 'Check your internet connection.' },
@@ -653,9 +653,11 @@ async function networkFirst(request, cacheName) { var __oc4, __oc5;
                 de: { title: 'Offline', message: 'Überprüfe deine Internetverbindung.' },
                 pt: { title: 'Sem conexão', message: 'Verifique sua conexão com a internet.' },
                 zh: { title: '离线', message: '请检查网络连接。' }
+            ,
+                'zh-tw': { title: '離線', message: '請檢查網路連線。' }
             };
             const copy = offlineCopies[pageLang] || offlineCopies.en;
-            const offlineHtml = `<html lang="${pageLang === 'zh' ? 'zh-CN' : pageLang}"><body style="background:#000;color:#fff;display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif"><div style="text-align:center"><h1>${copy.title}</h1><p>${copy.message}</p></div></body></html>`;
+            const offlineHtml = `<html lang="${pageLang === 'zh-tw' ? 'zh-TW' : pageLang === 'zh' ? 'zh-CN' : pageLang}"><body style="background:#000;color:#fff;display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif"><div style="text-align:center"><h1>${copy.title}</h1><p>${copy.message}</p></div></body></html>`;
             return new Response(
                 offlineHtml,
                 { status: 503, headers: { 'Content-Type': 'text/html; charset=UTF-8' } }

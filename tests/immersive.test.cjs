@@ -45,11 +45,11 @@ test('every localized game shell has a local immersive helper and an unrestricte
   let entries;
   if (fs.existsSync(path.join(repo, 'config/games.json'))) {
     const games = JSON.parse(fs.readFileSync(path.join(repo, 'config/games.json'), 'utf8')).games;
-    entries = games.flatMap(game => fs.readdirSync(path.join(repo, game.id)).filter(name => /^index(?:-[a-z]+)?\.html$/.test(name)).map(name => `${game.id}/${name}`));
+    entries = games.flatMap(game => fs.readdirSync(path.join(repo, game.id)).filter(name => /^index(?:-[a-z-]+)?\.html$/.test(name)).map(name => `${game.id}/${name}`));
   } else if (fs.existsSync(path.join(repo, 'game.html'))) {
-    entries = fs.readdirSync(repo).filter(name => /^(?:index|game|gallery)(?:-[a-z]+)?\.html$/.test(name));
+    entries = fs.readdirSync(repo).filter(name => /^(?:index|game|gallery)(?:-[a-z-]+)?\.html$/.test(name));
   } else {
-    entries = ['index.html', ...['en','ja','es','fr','de','pt','zh'].map(lang => `${lang}/index.html`)];
+    entries = ['index.html', ...['en','ja','es','fr','de','pt', 'zh', 'zh-tw'].map(lang => `${lang}/index.html`)];
   }
   for (const entry of entries) {
     let html = fs.readFileSync(path.join(repo, entry), 'utf8');

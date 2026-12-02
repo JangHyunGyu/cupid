@@ -6,7 +6,7 @@ const path = require('node:path');
 const test = require('node:test');
 
 const root = path.resolve(__dirname, '..');
-const LANGUAGES = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh'];
+const LANGUAGES = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 
 function read(relativePath) {
     return fs.readFileSync(path.join(root, relativePath), 'utf8');

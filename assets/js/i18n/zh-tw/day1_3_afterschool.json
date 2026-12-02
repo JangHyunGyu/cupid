@@ -1,0 +1,552 @@
+{
+    "after_start": {
+        "name": "{name}",
+        "text": "*夕陽的紅光滲進放學後的走廊。我從口袋裡掏出正在震動的手機，檢視以前學校群聊的通知。*"
+    },
+    "after_kakao_1": {
+        "name": "{name}",
+        "text": "*“聽說素晶在新學校過得很好。”“那就好，哈哈。”我們在一起的時光裡熟悉的名字出現在螢幕上。*"
+    },
+    "after_kakao_3": {
+        "name": "{name}",
+        "text": "*“那就好哈哈”——視線停在那短短一行字上。我點了好幾次輸入框，閃爍的游標後卻一個字也打不出來。*"
+    },
+    "after_kakao_5": {},
+    "after_kakao_end": {
+        "name": "{name}",
+        "text": "*猶豫良久，我按下了退出舊群聊。聊天列表最上方，只剩下今天剛被拉進去的新班級群。*"
+    },
+    "after1_jealousy_seo_1": {
+        "name": "多因",
+        "text": "喂，你剛才午飯溜哪裡去了？我去福利社，怎麼找都找不著你。"
+    },
+    "after1_jealousy_seo_2": {
+        "name": "{name}",
+        "text": "*我把到了嘴邊的“和瑞妍”咽回去，停頓片刻斟酌回答。*"
+    },
+    "after1_jealousy_seo_3": {
+        "name": "多因",
+        "text": "剛才在樓梯那邊，我看到有個背影很像你的人跟在學生會長旁邊上樓。你們倆該不會一起去天台了吧？"
+    },
+    "after1_jealousy_seo_choice": {
+        "name": "{name}",
+        "text": "*走廊正中間，迎著多因眯起眼打量我的視線，我重新握緊了書包帶。*",
+        "choices": [
+            "和學生會長在天台吃了。",
+            "就自己一個人隨便逛了逛。",
+            "早知道你會這麼找我，就叫上你一起吃了",
+            "早知道你會吃醋，我就提前告訴你了"
+        ]
+    },
+    "after1_jealousy_seo_honest": {
+        "name": "{name}",
+        "text": "嗯，學生會長叫我上天台一起吃午飯，便當也帶得很足。"
+    },
+    "after1_jealousy_seo_honest_2": {
+        "name": "多因",
+        "text": "是嗎？嘖，要先走的話，好歹跟我說一聲啊。"
+    },
+    "after1_jealousy_seo_lie": {
+        "name": "{name}",
+        "text": "沒有，我想熟悉一下學校佈局，就一個人到處轉了轉。"
+    },
+    "after1_jealousy_seo_lie_2": {
+        "name": "多因",
+        "text": "真的是一個人？嗯……那大概是我把背影看錯了。"
+    },
+    "after1_jealousy_seo_yuna": {
+        "name": "由娜",
+        "text": "*等多因跑向體育館後，我展開夾在書包側袋裡的紙條。淡紫色的鋼筆字跡整齊地映入眼簾。* 午飯時看到你從天台下來了。和學生會長看起來挺熟的嘛。"
+    },
+    "after1_jealousy_dain_1": {
+        "name": "書妍",
+        "text": "剛才午飯的時候，你和多因一起在福利社的長椅上。第一天就適應得挺快嘛。"
+    },
+    "after1_jealousy_dain_2": {
+        "name": "{name}",
+        "text": "*書妍抱著資料夾規整好。* 放學後我還有事要處理，先走一步。 *她簡短告辭後便走了過去。*"
+    },
+    "after1_jealousy_yuna_1": {
+        "name": "多因",
+        "text": "喂，聽說你午休去了圖書館？還是和由娜兩個人？"
+    },
+    "after1_jealousy_yuna_2": {
+        "name": "多因",
+        "text": "真稀奇。她本來最討厭有人湊到旁邊。"
+    },
+    "after1_pre_miss": {
+        "name": "{name}",
+        "text": "*我把書包帶往肩上提了提，沿著斜陽拉長影子的走廊往前走。*"
+    },
+    "after_dain_skip": {},
+    "after_miss_dain_1": {
+        "name": "{name}",
+        "text": "*剛拐過走廊拐角，身後突然傳來一陣急促的運動鞋腳步聲朝我逼近。*"
+    },
+    "after_miss_dain_2": {
+        "name": "多因",
+        "text": "喂，前面小心！"
+    },
+    "after_miss_dain_3": {
+        "name": "多因",
+        "text": "呼，好險，剛好讓開了！ *她擦過我的肩膀，帶起一陣風，又跑了三步才勉強停下。*"
+    },
+    "after_miss_dain_4": {
+        "name": "多因",
+        "text": "喲，剛才反應挺快嘛！平時應該常運動吧？"
+    },
+    "after_miss_dain_5": {
+        "name": "{name}",
+        "text": "差一點就撞上了。走廊裡搞什麼全力衝刺？"
+    },
+    "after_miss_dain_6": {
+        "name": "多因",
+        "text": "排球部集合遲到了！我現在得馬上跑去體育館。明天早上見，轉學生！"
+    },
+    "after_miss_dain_6_b": {
+        "name": "{name}",
+        "text": "*剛邁出兩三步，多因停下來扶了下右膝，隨即甩甩手又加快了腳步。*"
+    },
+    "after_miss_dain_7": {
+        "name": "多因",
+        "text": "明早可別把鄰桌的名字忘了，我叫多因！*她在走廊盡頭的拐角甩了甩汗溼的劉海，高高揮了揮手。*"
+    },
+    "after_yuna_skip": {},
+    "after_miss_yuna_1": {
+        "name": "{name}",
+        "text": "*在別館圖書館前的走廊上，我迎面撞見抱著用厚書出來的由娜。挽起的校服袖子底下，小臂上深色的紋身清楚露了出來。*"
+    },
+    "after_miss_yuna_1_b": {
+        "name": "{name}",
+        "text": "那個，剛才這個從書裡掉出來了。"
+    },
+    "after_miss_yuna_1_c": {
+        "name": "{name}",
+        "text": "*我撿起掉在地上的舊書籤遞給她。由娜移動書本，從我的指尖接過書籤。*"
+    },
+    "after_miss_yuna_2": {
+        "name": "由娜",
+        "text": "幸好，邊角沒皺。 *她用白皙的手指順著書籤邊緣撫下去，輕輕吐了口氣。*"
+    },
+    "after_miss_yuna_3": {
+        "name": "由娜",
+        "text": "謝謝你幫我撿起來。"
+    },
+    "after_miss_yuna_3_b": {
+        "name": "由娜",
+        "text": "*她把書籤深深夾進書頁之間，無聲地轉身走遠了。*"
+    },
+    "after_miss_yuna_4": {},
+    "after_miss_seoyeon_1": {
+        "name": "{name}",
+        "text": "*我揹著書包正要下樓去鞋櫃，在樓梯前的走廊裡，和抱著檔案走來的書妍迎面碰上。*"
+    },
+    "after_miss_seoyeon_2": {
+        "name": "書妍",
+        "text": "你剛才午休的時候去哪裡了？"
+    },
+    "after_miss_seoyeon_3": {
+        "name": "{name}",
+        "text": "午休去哪裡是什麼意思？"
+    },
+    "after_miss_seoyeon_4": {
+        "name": "書妍",
+        "text": "我明明叫你午飯時間去天台的。轉學第一天就敢爽學生會長的約，你膽子不小嘛。"
+    },
+    "after_miss_seoyeon_5": {
+        "name": "{name}",
+        "text": "難道你一直在天台上等我？"
+    },
+    "after_miss_seoyeon_6": {
+        "name": "書妍",
+        "text": "誰等你了，我先吃自己的便當了。總之，下次來不了，提前說一聲。"
+    },
+    "after_miss_seoyeon_7": {
+        "name": "{name}",
+        "text": "*書妍把資料夾裡的檔案抱在胸前，垂下視線，輕輕按響了圓珠筆。*"
+    },
+    "after_miss_seoyeon_8": {
+        "name": "書妍",
+        "text": "明天午飯別再溜去別處。"
+    },
+    "after_end": {
+        "name": "{name}",
+        "text": "*放學廣播結束後，只剩夕照的走廊漸漸靜下來。*",
+        "choices": [
+            "教師辦公室",
+            "保健室",
+            "回家"
+        ]
+    },
+    "after_hidden_homeroom_1": {
+        "name": "{name}",
+        "text": "*我站在半開的辦公室門口，小心敲了敲門。* 老師，您現在方便嗎？"
+    },
+    "after_hidden_homeroom_cool": {
+        "name": "班主任",
+        "text": "*她攤開著點名冊，只朝門口抬了抬頭。* 抱歉，我正在做考勤收尾。不是急事的話，明天在教室說吧。"
+    },
+    "after_hidden_homeroom_neg": {
+        "name": "班主任",
+        "text": "*她把寫字板拉回懷裡，劃清界限。* 放學時間已經過了。今天就到這裡，回去吧。明天見。"
+    },
+    "after_hidden_homeroom_2": {
+        "name": "班主任",
+        "text": "咦，這不是{name}嗎？還沒走，有什麼事？"
+    },
+    "after_hidden_homeroom_3": {
+        "name": "班主任",
+        "text": "正好我這會兒有空，進來吧。*挽起的開衫袖口那邊，辦公桌上放著點名冊和校歷。*"
+    },
+    "after_hidden_homeroom_3_b": {
+        "name": "{name}",
+        "text": "以後在學校生活，有些事情得先知道，所以來問一下您。"
+    },
+    "after_hidden_homeroom_3_c": {
+        "name": "班主任",
+        "text": "啊，是這件事？來得正好，那裡隨便坐。"
+    },
+    "after_hidden_homeroom_4": {
+        "name": "班主任",
+        "text": "又不是闖了禍，不用那麼緊張。今天過下來，我們班的氣氛怎麼樣？"
+    },
+    "after_hidden_homeroom_choice": {
+        "name": "班主任",
+        "text": "*她把拿著的寫字板放到桌上，手輕輕托著下巴，靜靜看著我的臉。*",
+        "choices": [
+            "還好。不過還是覺得很陌生。",
+            "說實話？壓力很大。",
+            "您不用因為我是轉學生，就特意為我費心。"
+        ]
+    },
+    "after_homeroom_choice_trap": {
+        "name": "班主任",
+        "text": "*她拿起剪貼簿並舉了起來。* 這不是特殊對待。作為你的班主任，這只是例行的檢查。如果你感到不適，我們今天就到這裡為止吧。"
+    },
+    "after_homeroom_ok": {
+        "name": "班主任",
+        "text": "是嗎？那就好。要是碰到卡住的事，隨時來辦公室找我。轉學材料也還剩一些。"
+    },
+    "after_homeroom_ok_b": {
+        "name": "班主任",
+        "text": "*她把擋在辦公桌旁副椅前的一摞檔案推到一邊，給我騰出坐下的位置。*"
+    },
+    "after_homeroom_ok_3": {
+        "name": "班主任",
+        "text": "只是覺得有點陌生的話，已經很順利了。轉學第一天就自在得像在原來的學校，反而才奇怪呢。"
+    },
+    "after_homeroom_ok_4": {
+        "name": "班主任",
+        "text": "*班主任的指尖在正要翻過去的轉學材料一角稍稍停了一下。*"
+    },
+    "after_homeroom_ok_5": {
+        "name": "班主任",
+        "text": "如果你想從第一天起就完美融入，你會很快筋疲力盡的。慢慢來也沒關係。好了，現在回家吧。"
+    },
+    "after_homeroom_ok_6": {
+        "name": "班主任",
+        "text": "路上小心。 *她留下淡淡的咖啡香，把椅子轉回自己的書桌那邊。*"
+    },
+    "after_homeroom_honest_1": {
+        "name": "班主任",
+        "text": "也是，暈頭轉向才正常。陌生的教室裡，第一天就特別從容，那才更稀奇。"
+    },
+    "after_homeroom_honest_2": {
+        "name": "{name}",
+        "text": "老師，您學生時代也轉過學嗎？"
+    },
+    "after_homeroom_honest_3": {
+        "name": "班主任",
+        "text": "和轉學有點不一樣，不過我也曾經一個人，突然落到完全沒有熟人的陌生地方。"
+    },
+    "after_homeroom_honest_3_b": {
+        "name": "班主任",
+        "text": "*老師把手移到紙杯旁，輕笑了一下後平靜地接上話頭。*"
+    },
+    "after_homeroom_honest_4": {
+        "name": "班主任",
+        "text": "要是覺得教室裡悶了，隨時過來就行。剛好我手邊多買了一罐，今天先把桌上這罐果汁喝了歇口氣吧。"
+    },
+    "after_homeroom_honest_5": {
+        "name": "{name}",
+        "text": "來辦公室的話，您會親自給我買飲料嗎？"
+    },
+    "after_homeroom_honest_6": {
+        "name": "班主任",
+        "text": "就先當成對班上轉學生純粹的教育關心吧。"
+    },
+    "after_homeroom_honest_6_b": {
+        "name": "班主任",
+        "text": "*她帶著點玩笑似的笑容，把桌上的點名冊撥到一邊。*"
+    },
+    "after_homeroom_honest_choice2": {
+        "name": "{name}",
+        "text": "*把易拉罐果汁推到我面前的班主任靠在桌角，距離近了一掌，目光柔和地與我對視。*",
+        "choices": [
+            "您要是擔心，直說就行了。",
+            "那下次我也等著喝果汁了。",
+            "我可以理解成，我對您來說是特別的嗎？",
+            "下次，我還想喝您替我挑的那一杯。"
+        ]
+    },
+    "after_homeroom_honest_choice2a": {
+        "name": "班主任",
+        "text": "嗯，說實話，是有點擔心。我臉上就那麼明顯嗎？"
+    },
+    "after_homeroom_honest_choice2a_b": {
+        "name": "班主任",
+        "text": "*她沒來由地清了清嗓子，把點名冊對齊桌角的邊，擺得整整齊齊。*"
+    },
+    "after_homeroom_honest_choice2b": {
+        "name": "班主任",
+        "text": "*她用鋼筆尾端指了指走廊那邊的自動售貨機，笑了笑。* 別抱太大期待，就是門口售貨機裡買的罐裝果汁。"
+    },
+    "after_homeroom_honest_choice2b_b": {
+        "name": "班主任",
+        "text": "*正在合上點名冊整理的班主任停下指尖，又抬起頭叫住我。*"
+    },
+    "after_homeroom_honest_7": {
+        "name": "班主任",
+        "text": "對了，{name}。"
+    },
+    "after_homeroom_honest_8": {
+        "name": "{name}",
+        "text": "是，老師？"
+    },
+    "after_homeroom_honest_9": {
+        "name": "班主任",
+        "text": "要是看你一個人落單，或者適應不了，我會親自去把你抓回來。自己好好的。"
+    },
+    "after_homeroom_honest_9_b": {
+        "name": "{name}",
+        "text": "*走廊那頭傳來另一位老師的腳步聲，班主任自然地把桌上的檔案撥到一邊。*"
+    },
+    "after_homeroom_honest_10": {
+        "name": "班主任",
+        "text": "反正要出去，邊走走廊邊把話說完？ *她把點名冊抱在懷裡，和我並排走出門。*"
+    },
+    "after_homeroom_freetalk": {
+        "name": "班主任",
+        "text": "*她半掩著辦公室的門，把點名冊夾在腋下站到我身旁。* 還有什麼想問的嗎？",
+        "context": "[媒介：當面交談] 轉學生第一天放學後，在辦公室外面。學生來請教如何適應新環境，班主任認真傾聽了。請接著這段對話繼續，回應學生實際說的話，以及他來找老師的原因。",
+        "personality": "班主任是一位細心的二十八九歲女性，留著棕色長卷發，穿著米色開衫。她把諮詢和指導都限定在學校的正規流程之內。她曾夢想成為小說家，至今仍在意寫作。"
+    },
+    "after_hidden_nurse_intro": {
+        "name": "{name}",
+        "text": "*一陣突如其來的眩暈讓我停下腳步，我扶著走廊的牆壁。我身旁門上的校醫室標誌映入眼簾。*"
+    },
+    "after_hidden_nurse_choice": {
+        "name": "{name}",
+        "text": "*從早上起被陌生視線和嘈雜包圍的疲憊一下子湧上來，讓我在保健室門前停住了腳步。*",
+        "choices": [
+            "走進保健室",
+            "直接回家",
+            "說頭暈只是藉口想在床上躺著休息會兒",
+            "說沒別的事只是來參觀一下保健室"
+        ]
+    },
+    "after_hidden_nurse_intro_b": {
+        "name": "{name}",
+        "text": "*我把急促的呼吸緩了一緩，小心轉動冰涼的金屬門把手，把門開啟。*"
+    },
+    "after_nurse_d1_cool": {
+        "name": "保健老師",
+        "text": "*她合上病歷，抬起視線。* 我正在做下班前的藥品整理。沒有特別不舒服的地方，就回去吧。"
+    },
+    "after_nurse_d1_neg": {
+        "name": "保健老師",
+        "text": "*她合上診療記錄本整理好。* 今天的保健室已經結束了，直接回家吧。"
+    },
+    "after_nurse_enter_1": {
+        "name": "{name}",
+        "text": "*推開門，消毒水的氣味上浮著一縷淡淡的皂香。身穿白大褂的老師透過眼鏡望向我。* 打擾了。"
+    },
+    "after_nurse_enter_2": {
+        "name": "保健老師",
+        "text": "喲，放學後才來的客人。"
+    },
+    "after_nurse_enter_2_b": {
+        "name": "{name}",
+        "text": "*保健老師抽過一張新的診療記錄，纖細的指尖在第一行上點了點。*"
+    },
+    "after_nurse_enter_3": {
+        "name": "{name}",
+        "text": "我忽然有點噁心，還頭暈。"
+    },
+    "after_nurse_enter_4": {
+        "name": "保健老師",
+        "text": "你就是今天來的轉學生吧？第一天就找到保健室，今天挺累的吧。靠近一點。"
+    },
+    "after_nurse_enter_4_b": {
+        "name": "{name}",
+        "text": "您怎麼一下子就知道我是轉學生？"
+    },
+    "after_nurse_enter_4_c": {
+        "name": "保健老師",
+        "text": "一來是張沒見過的生面孔，二來校服袖子上的新衣服摺痕都還在呢。我猜對了吧？"
+    },
+    "after_nurse_enter_4_d": {
+        "name": "保健老師",
+        "text": "*她從容地彎著眼笑，遞過電子體溫計，又從桌下的架子上拿出血壓計。*"
+    },
+    "after_nurse_enter_5": {
+        "name": "保健老師",
+        "text": "*她確認體溫計上的數字，捲起我的袖子，用微涼的指尖把血壓計袖帶纏上我的上臂。*"
+    },
+    "after_nurse_enter_6": {
+        "name": "保健老師",
+        "text": "幸好沒發燒，不過血壓比平時低了一點。"
+    },
+    "after_nurse_enter_6_b": {
+        "name": "{name}",
+        "text": "其實今天早上太緊張，飯幾乎沒吃就出門了。"
+    },
+    "after_nurse_enter_7": {
+        "name": "保健老師",
+        "text": "空著肚子緊張了一整天，不暈才怪。來，去那邊床上躺下。就閉眼歇10分鐘。"
+    },
+    "after_nurse_enter_7_b": {
+        "name": "{name}",
+        "text": "*躺上裡側的病床時，漿洗得乾淨挺括的白床單沙沙作響，觸感微涼。*"
+    },
+    "after_nurse_enter_7_c": {
+        "name": "保健老師",
+        "text": "*她拉上了床簾一半，以阻擋夕陽的餘暉。* 想喝點什麼嗎？冷水，還是溫茶？"
+    },
+    "after_nurse_enter_7_d": {
+        "name": "{name}",
+        "text": "一杯溫水就夠了。"
+    },
+    "after_nurse_enter_choice": {
+        "name": "{name}",
+        "text": "*半掩的白簾那邊，映出保健老師填寫記錄時安靜的輪廓。*",
+        "choices": [
+            "說實話，您看起來比我還累。",
+            "保健室比我想像的要安靜。",
+            "這間屋子歸您一個人，一定很愜意吧。"
+        ]
+    },
+    "after_nurse_enter_choice_a": {
+        "name": "保健老師",
+        "text": "喲，都沒到能操心別人的地步，還是個眼色很快的病人。不過現在，先顧你的狀態。"
+    },
+    "after_nurse_enter_choice_b": {
+        "name": "保健老師",
+        "text": "對吧？我也最喜歡這間屋子的安靜。要是沒有那股刺鼻的消毒水味，睡午覺都完美。"
+    },
+    "after_nurse_enter_8": {
+        "name": "保健老師",
+        "text": "不用勉強把話說長。頭暈的時候，呼吸和回答都慢半拍就行。"
+    },
+    "after_nurse_enter_8_b": {
+        "name": "{name}",
+        "text": "就這樣躺一小會兒，很快就會平復嗎？"
+    },
+    "after_nurse_enter_8_c": {
+        "name": "保健老師",
+        "text": "*她從簾子縫隙間走近，遞來水杯的指尖掠過我的手背。* 慢慢喝幾口順順氣就會好些。要是還覺得反胃，也跟你們班主任說一聲吧。"
+    },
+    "after_nurse_enter_8_d": {
+        "name": "{name}",
+        "text": "*我嘴裡含著一口水，環顧著校醫室。在被夕陽照亮的窗邊角落，放著一個拳頭大小的盆栽。*"
+    },
+    "after_nurse_enter_9_b": {
+        "name": "{name}",
+        "text": "窗邊那盆綠色盆栽，也是老師您親手養的嗎？"
+    },
+    "after_nurse_enter_9_c": {
+        "name": "保健老師",
+        "text": "嗯，迷迭香。我以前在大學醫院上班的時候就開始帶著它，一直帶到現在。"
+    },
+    "after_nurse_enter_9_d": {
+        "name": "{name}",
+        "text": "您來學校之前，是在大醫院嗎？"
+    },
+    "after_nurse_enter_9_e": {
+        "name": "保健老師",
+        "text": "*老師修長的手指握住微微敞開的書桌抽屜把手，終究沒有推上便鬆開了手。*"
+    },
+    "after_nurse_enter_10": {
+        "name": "保健老師",
+        "text": "那都是過去的事了。我更喜歡這所學校。在這裡，只要敲響鈴聲，即使是生病的孩子，也都能精神飽滿地回到教室。"
+    },
+    "after_nurse_enter_10_b": {
+        "name": "保健老師",
+        "text": "*牆上的秒針又轉了一圈後，老師拉開簾子。* 好了，十分鐘到了。肚子覺得怎麼樣？ *半開著的抽屜裡面，隱約能看見一本泛黃的淺綠色筆記本。*"
+    },
+    "after_nurse_enter_10_c": {
+        "name": "{name}",
+        "text": "多虧您，已經平復很多了。謝謝您。"
+    },
+    "after_nurse_enter_11": {
+        "name": "保健老師",
+        "text": "那就好。如果你感到頭暈，隨時來。但你要知道，如果你固執地獨自硬撐並遲到，我會責備你的。"
+    },
+    "after_nurse_enter_11_b": {
+        "name": "{name}",
+        "text": "您也會訓病人嗎？"
+    },
+    "after_nurse_enter_11_c": {
+        "name": "保健老師",
+        "text": "*她將筆在病歷上轉動，眯起了眼睛。* 如果你把生病的樣子藏起來，一直撐到倒下，那當然會被責罵。我的職責就是阻止你硬撐下去。"
+    },
+    "after_nurse_enter_11_d": {
+        "name": "保健老師",
+        "text": "*她拿起空紙杯，把它放在桌上。*"
+    },
+    "after_nurse_enter_11_e": {
+        "name": "保健老師",
+        "text": "*她將手沿著頸部畫了一圈，越過病號服的衣領。*"
+    },
+    "after_nurse_enter_11_f": {
+        "name": "保健老師",
+        "text": "哦，對了。你之前說我看起來很累，對吧？我今天也該早點下班了。謝謝你的關心。"
+    },
+    "after_nurse_enter_11_g": {
+        "name": "保健老師",
+        "text": "*她在診療記錄單最後一欄寫下時間，收走空水杯。*"
+    },
+    "after_nurse_enter_11_h": {
+        "name": "保健老師",
+        "text": "如果教室裡的噪音太大，就告訴你的班主任，到這裡休息吧。"
+    },
+    "after_nurse_enter_11_i": {
+        "name": "保健老師",
+        "text": "*她把病床邊的隔簾徹底拉開，整齊地掛回固定扣上。*"
+    },
+    "after_nurse_enter_11_j": {},
+    "after_nurse_enter_11_k": {
+        "name": "保健老師",
+        "text": "啊，對了，轉學生。"
+    },
+    "after_nurse_enter_11_l": {
+        "name": "保健老師",
+        "text": "得寫在病歷上，你叫什麼名字？"
+    },
+    "after_nurse_enter_11_m": {
+        "name": "{name}",
+        "text": "我是3年級2班的{name}。"
+    },
+    "after_nurse_enter_12": {
+        "name": "保健老師",
+        "text": "我會記錄在你的病歷上的。如果路上又感到頭暈，不要硬扛著。馬上回來。"
+    },
+    "after_nurse_enter_12_b": {
+        "name": "{name}",
+        "text": "*我剛從床上坐起來，學校的護士就將她的旋轉椅轉向我。*"
+    },
+    "after_nurse_freetalk": {
+        "name": "保健老師",
+        "text": "*她把就診記錄夾在寫字板上，看了眼掛鐘。* 從明天起記得一定吃早飯再過來。今天第一天一定夠嗆吧，班裡氛圍怎麼樣？",
+        "context": "第一天放學後。轉學生感到頭暈，來到保健室。保健老師檢查了症狀，讓學生休息；她一邊觀察恢復情況和適應情況，一邊繼續與學生交談。",
+        "personality": "保健老師觀察力敏銳，性格隨和。她曾在醫院當護士，因為倦怠而調到學校，必要時會用輕鬆的幽默讓學生放鬆。她把治療和諮詢都控制在專業的界限之內。"
+    },
+    "after_nurse_skip": {
+        "name": "{name}",
+        "text": "*我深深吸了一口氣，慢慢朝晚霞沉落的校門走去。*"
+    },
+    "after_nurse_enter_trap": {
+        "name": "保健老師",
+        "text": "沒有學生的時候，我也得整理記錄、清點藥品。屋裡安靜，不代表我就一直在休息啊。"
+    }
+}

@@ -18,7 +18,7 @@ test('all collectible CGs have authored backgrounds, including appended multilin
     }
     const backgrounds = new Set(Object.values(context.SCENARIO).flatMap(day => Object.values(day).map(scene => scene.background)));
     const gallery = context.window.GalleryData;
-    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
+    for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const list = gallery.getCGList(lang);
         assert.equal(list.length, 35);
         assert.equal(list.some(cg => cg.id === 'nurse_home_event1'), false);

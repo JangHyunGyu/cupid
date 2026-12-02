@@ -5,7 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const LANGS = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const LANGS = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const BASE = path.join(__dirname, 'assets', 'js', 'i18n');
 const SCENARIO_DIR = path.join(__dirname, 'assets', 'js', 'scenario');
 
@@ -25,7 +25,12 @@ for (const [name, translated] of Object.entries({
     '서연': '书妍', '다인': '多因', '유나': '由娜', '담임선생님': '班主任',
     '보건선생님': '保健老师', '나': '我', '시스템': '系统', '{name}': '{name}',
     '민수': '敏秀', '하은': '夏恩'
-})) NAME_MAP[name].zh = translated;
+})) { NAME_MAP[name].zh = translated; }
+for (const [name, translated] of Object.entries({
+    '서연': '書妍', '다인': '多因', '유나': '由娜', '담임선생님': '班主任',
+    '보건선생님': '保健老師', '나': '我', '시스템': '系統', '{name}': '{name}',
+    '민수': '敏秀', '하은': '夏恩'
+})) NAME_MAP[name]['zh-tw'] = translated;
 
 const FILES = [
     'day1_1_morning','day1_2_lunch','day1_3_afterschool','day1_4_night',

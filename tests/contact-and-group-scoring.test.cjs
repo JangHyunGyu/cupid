@@ -14,7 +14,7 @@ const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
-const LANGS = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const LANGS = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const coreSandbox = { window: {}, TextDecoder, Uint8Array };
 vm.runInNewContext(read('assets/js/freetalk-core.js'), coreSandbox);
 const core = coreSandbox.window.CupidFreeTalkCore;

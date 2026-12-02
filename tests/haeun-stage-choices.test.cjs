@@ -10,7 +10,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
-const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const scenario = {};
 for (let day = 0; day <= 5; day++) scenario[day] = {};
 for (const file of fs.readdirSync(path.join(root, 'assets/js/scenario')).filter(f => /^day\d.*\.js$/.test(f)).sort()) {

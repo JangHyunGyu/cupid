@@ -1,0 +1,361 @@
+{
+    "hidden_homeroom_d2_low": {
+        "name": "班主任",
+        "text": "*我在教職工辦公室門口見到了我的班主任。她把資料夾翻向我。* 我今天很忙，不太方便單獨談。課上見。"
+    },
+    "hidden_homeroom_d2_neg": {
+        "name": "班主任",
+        "text": "*她把資料夾攏進懷裡，收回視線。* 今天沒有要單獨談的事。快回教室。"
+    },
+    "morning2_start": {
+        "name": "{name}",
+        "text": "*轉學第二天的早晨。校服袖口上的摺痕比昨天淡了一些。回想著昨天記下的課程表，我在自己班教室的前門外停下腳步。*"
+    },
+    "morning2_start_2": {},
+    "morning2_greet_seo_1": {},
+    "morning2_greet_seo_1_roof": {
+        "name": "書妍",
+        "text": "昨天在天台上跟我約好的事，沒忘，還照樣空著吧？"
+    },
+    "morning2_greet_seo_1_gate": {
+        "name": "書妍",
+        "text": "我是來做早上人數核對的。快坐下。"
+    },
+    "morning2_greet_seo_2": {
+        "name": "書妍",
+        "text": "今天來得挺早嘛。現在找來教室的路不會再迷糊了吧？ *聽到站在門口的書妍出聲，旁邊的多因挪動了一下椅子，窗邊的由娜翻過正在讀的那一頁。*"
+    },
+    "morning2_greet_seo_others_2": {
+        "name": "{name}",
+        "text": "*書妍用修長的手指輕敲寫字板背面，露出只有我看得見的笑眼。*"
+    },
+    "morning2_greet_dain_1": {},
+    "morning2_greet_dain_2": {
+        "name": "多因",
+        "text": "喂，你還沒醒嗎？我可不想一早見到別人的背影！ *她從我身後走過來，碰了碰我的肩膀。*"
+    },
+    "morning2_greet_dain_others": {
+        "name": "{name}",
+        "text": "多因學姐，我還沒上課就要被搞垮了。光是你的聲音，就感覺我跑了十圈操場。 *書妍從走廊的窗邊經過，翻動著她剪貼簿上的紙張。*"
+    },
+    "morning2_greet_dain_others_seo": {
+        "name": "書妍",
+        "text": "一大早就精力滿滿。"
+    },
+    "morning2_greet_dain_others_yuna": {
+        "name": "{name}",
+        "text": "*後座的由娜握著的鋼筆尖頓了一下，在攤開的筆記本一角留下一個小小的紫色墨點。*"
+    },
+    "morning2_greet_yuna_1": {},
+    "morning2_greet_yuna_2": {
+        "name": "{name}",
+        "text": "*我拿起放在桌上的紙條展開，淡紫色的墨水寫著一行字：“午飯時來圖書館別館。”*"
+    },
+    "morning2_greet_yuna_others": {
+        "name": "書妍",
+        "text": "大清早的，什麼秘密信？"
+    },
+    "morning2_greet_yuna_others_seo": {
+        "name": "書妍",
+        "text": "你手裡那張紙條，是學生會長我不能看的內容嗎？ *書妍的視線落在我手中紙的邊角上。*"
+    },
+    "morning2_greet_yuna_others_dain": {
+        "name": "多因",
+        "text": "誒，那是什麼！也趕緊給我看看！"
+    },
+    "morning2_greet_yuna_others_2": {
+        "name": "{name}",
+        "text": "*我趕緊把紙條對摺，藏進手心。滲著汗的掌心裡，摺痕被壓得緊緊的。*"
+    },
+    "morning2_yuna_seen": {
+        "name": "由娜",
+        "text": "……真奇怪。你總讓我覺得以前好像在哪裡見過。"
+    },
+    "morning2_note_1": {
+        "name": "{name}",
+        "text": "*我掛好書包正要坐下，書桌正中間放著一張折得整整齊齊的紙條。*"
+    },
+    "morning2_note_2": {
+        "name": "{name}",
+        "text": "*“午休來圖書館別館。——由娜”*"
+    },
+    "morning2_seo_1": {
+        "name": "書妍",
+        "text": "*正要走向走廊的書妍，又從敞開的教室前門探進半個腦袋。* 對了，昨晚沒翻來覆去吧，睡得好嗎？"
+    },
+    "morning2_seo_4": {
+        "name": "{name}",
+        "text": "大忙人學生會長從早上起就這麼頻繁地往別人班門口跑啊？"
+    },
+    "morning2_seo_5": {
+        "name": "書妍",
+        "text": "去辦公室送檔案，順路停一下。只是想看看你還好不好就走。"
+    },
+    "morning2_minsu_1": {
+        "name": "書妍",
+        "text": "我現在看到你了，我就先走了。如果我來找你卻遲到了，那可不好看。 *當書妍轉過身時，她剪貼簿的末端碰到了門框。*"
+    },
+    "morning2_minsu_1b": {
+        "name": "{name}",
+        "text": "*我正望著書妍長髮消失的走廊那邊，前排的敏秀像是難以置信，猛地轉過身來。*"
+    },
+    "morning2_minsu_3": {
+        "name": "敏秀",
+        "text": "喂，你才來兩天，學生會會長就跑來門口跟我打招呼了？我來了一整年，在走廊上都快沒機會讓她看我一眼。"
+    },
+    "morning2_dain_claim_1": {
+        "name": "{name}",
+        "text": "那不就是你不受歡迎嗎。"
+    },
+    "morning2_dain_claim_2": {
+        "name": "敏秀",
+        "text": "別扎這麼準。是事實沒錯，可現在重點不是這個啊！"
+    },
+    "morning2_dain_claim_3": {
+        "name": "{name}",
+        "text": "*走廊玻璃窗外，書妍把寫字板抱在胸前，撫著耳廓走過的身影一閃而過。*"
+    },
+    "morning2_dain_claim_4": {
+        "name": "多因",
+        "text": "喲，連高冷的會長對我們轉學生也挺感興趣嘛？你比我想的還受歡迎！"
+    },
+    "morning2_dain_claim_5": {
+        "name": "{name}",
+        "text": "你剛才說的是“我們”的轉學生？"
+    },
+    "morning2_dain_claim_6": {
+        "name": "多因",
+        "text": "當然啊，同班，還是緊挨著的同桌！這點所有權，我主張一下總可以吧。"
+    },
+    "morning2_break_transition": {
+        "name": "{name}",
+        "text": "*第1節課結束了，為了散一散吵鬧教室裡的熱氣，我走到走廊窗邊。*"
+    },
+    "morning2_break_transition_b": {
+        "name": "{name}",
+        "text": "*在教室門前，和抱著點名冊走過的班主任正面碰上了視線。*"
+    },
+    "hidden_homeroom_d2_1": {
+        "name": "班主任",
+        "text": "正好遇上了，{name}。現在跟我去一趟辦公室。"
+    },
+    "hidden_homeroom_d2_1_b": {
+        "name": "{name}",
+        "text": "我是不是出什麼問題了？"
+    },
+    "hidden_homeroom_d2_1_c": {
+        "name": "班主任",
+        "text": "別怕，轉學材料還有沒核對完的。純粹是行政手續。"
+    },
+    "hidden_homeroom_d2_2": {
+        "name": "{name}",
+        "text": "*班主任懷裡的點名冊中間，寫著我名字的轉學材料邊角微微露出來。*"
+    },
+    "hidden_homeroom_d2_2_b": {
+        "name": "{name}",
+        "text": "*當我走向班主任的桌子時，透過半開的抽屜可以看到一疊手稿紙。* 老師，坐這邊的椅子就可以嗎？"
+    },
+    "hidden_homeroom_d2_3": {
+        "name": "班主任",
+        "text": "嗯，坐吧。看你以前學校的學生檔案，語文成績格外突出，這門課很合你胃口嗎？"
+    },
+    "hidden_homeroom_d2_3_b": {
+        "name": "{name}",
+        "text": "只是覺得上課時讀讀課文沒那麼無聊而已。"
+    },
+    "hidden_homeroom_d2_3_c": {
+        "name": "{name}",
+        "text": "老師辦公桌上也放著不少文學書呢。 *班主任不動聲色地把點名冊疊放在半開抽屜裡的稿紙一沓上。*"
+    },
+    "hidden_homeroom_d2_3_d": {
+        "name": "班主任",
+        "text": "算是職業病吧。你自己平時沒有試著寫過點什麼嗎？"
+    },
+    "hidden_homeroom_d2_3_e": {
+        "name": "{name}",
+        "text": "*班主任的視線掠過半開的抽屜，隨即又筆直回到我身上。*"
+    },
+    "hidden_homeroom_d2_3_f": {
+        "name": "{name}",
+        "text": "自己動筆寫，我還不太確定是不是我喜歡的。"
+    },
+    "hidden_homeroom_d2_3_g": {
+        "name": "班主任",
+        "text": "咦，抽屜滑軌又卡住了。話說回來，除了課本之外，你平時也常看書嗎？ *她用膝蓋把卡住的抽屜往裡頂，正好迎上我的目光。*"
+    },
+    "hidden_homeroom_d2_choice1": {
+        "name": "{name}",
+        "text": "*班主任從抽屜上收回手，隔著咖啡杯上升起的熱氣等我回答。*",
+        "choices": [
+            "那您呢？您讀什麼？",
+            "我確實喜歡讀書。",
+            "您只讀很難的書，對吧？"
+        ]
+    },
+    "hidden_homeroom_d2_choice1_a": {
+        "name": "班主任",
+        "text": "我常讀推理小說。比起猜誰是犯人，更喜歡那種一路跟到最後、看人為什麼做出那樣選擇的故事。"
+    },
+    "hidden_homeroom_d2_choice1_b": {
+        "name": "班主任",
+        "text": "*她用指尖轉動咖啡杯的把手。* 是嗎？能安靜地窺探別人的故事，真是一個好愛好。"
+    },
+    "hidden_homeroom_d2_5": {
+        "name": "班主任",
+        "text": "也不是有什麼深意才問的，就是有點好奇。"
+    },
+    "hidden_homeroom_d2_6": {
+        "name": "班主任",
+        "text": "桌面有點亂吧？剛開學，要整理的檔案實在太多了。 *班主任把桌角的一摞列印資料理得整整齊齊。*"
+    },
+    "hidden_homeroom_d2_7": {
+        "name": "班主任",
+        "text": "那第二天待下來感覺怎麼樣？班裡的氛圍比昨天自在些了嗎？"
+    },
+    "hidden_homeroom_d2_7_b": {
+        "name": "{name}",
+        "text": "嗯，比昨天自在多了。班上的同學也會先跟我說話。"
+    },
+    "hidden_homeroom_d2_8": {
+        "name": "班主任",
+        "text": "你身邊的多因很吵，對吧？但惹事的孩子和精力旺盛的孩子是完全不一樣的。"
+    },
+    "hidden_homeroom_d2_8_b": {
+        "name": "{name}",
+        "text": "聽老師您這麼說，多因在辦公室裡也挺有名的吧。"
+    },
+    "hidden_homeroom_d2_8_c": {
+        "name": "班主任",
+        "text": "與其說有名，不如說當班主任的總會放在心上。 *她含了一口溫咖啡，低下視線。*"
+    },
+    "hidden_homeroom_d2_8_d": {
+        "name": "{name}",
+        "text": "*在攤開的點名冊上，“多因”兩個字旁邊，班主任握著的筆尖停了一停。*"
+    },
+    "hidden_homeroom_d2_8_e": {
+        "name": "班主任",
+        "text": "*她把咖啡杯無聲地放下。* 總之，你的轉學材料現在都處理好了，沒有問題。"
+    },
+    "hidden_homeroom_d2_8_f": {},
+    "hidden_homeroom_d2_9": {
+        "name": "{name}",
+        "text": "那就好。我還以為漏交了什麼材料，剛才有點緊張呢。"
+    },
+    "hidden_homeroom_d2_10": {
+        "name": "班主任",
+        "text": "這點事本來就是班主任該做的。別像欠了人情似的，覺得為難。"
+    },
+    "hidden_homeroom_d2_choice2": {
+        "name": "{name}",
+        "text": "*班主任的指尖在軟木杯墊的邊角上，同一處撫了兩下。*",
+        "choices": [
+            "嘴上說“只是工作”，您看起來倒挺高興的。",
+            "謝謝您關照我。",
+            "像這樣來關心我，也是您工作的一部分嗎？"
+        ]
+    },
+    "hidden_homeroom_d2_choice2_trap": {
+        "name": "班主任",
+        "text": "*轉著杯墊的手指一下子停住。* 把老師的關照往那種地方猜，就不好辦了。"
+    },
+    "hidden_homeroom_d2_choice2_a": {
+        "name": "班主任",
+        "text": "聽說我們班新來的學生適應得不錯，心情當然會好。"
+    },
+    "hidden_homeroom_d2_choice2_b": {
+        "name": "班主任",
+        "text": "好啦，有你這句話，我整理這些材料也算值了。"
+    },
+    "hidden_homeroom_d2_11": {
+        "name": "班主任",
+        "text": "班裡別的孩子有悶得慌的事，也常來找我。你也隨時輕鬆過來就行。"
+    },
+    "hidden_homeroom_d2_11_b": {
+        "name": "班主任",
+        "text": "你不需要為來教職間感到抱歉。對於那些還難以啟齒的事情，不說什麼也沒關係。 *她看著咖啡，低聲補充道。*"
+    },
+    "hidden_homeroom_d2_12": {},
+    "morning2_seo_dust_1": {
+        "name": "書妍",
+        "text": "你第一節課在幹什麼？ *在走廊裡，書妍停下腳步，看著我的肩膀。*"
+    },
+    "morning2_seo_dust_2": {
+        "name": "書妍",
+        "text": "別動，先老實待一下。"
+    },
+    "morning2_seo_dust_3": {
+        "name": "書妍",
+        "text": "*書妍走近了一步，她的指尖碰到了我的校服肩膀。她輕輕地拂去灰塵兩次。*"
+    },
+    "morning2_seo_dust_4": {
+        "name": "書妍",
+        "text": "肩膀上沾了像粉筆灰一樣的東西。"
+    },
+    "morning2_seo_dust_5": {
+        "name": "{name}",
+        "text": "話也不說一聲手就突然伸過來，嚇我一跳。 *我有些難為情地扯了扯校服外套。*"
+    },
+    "morning2_seo_dust_6": {
+        "name": "書妍",
+        "text": "至於嚇成那樣嗎？不過是幫你撣了下灰。"
+    },
+    "morning2_dain_react_1": {
+        "name": "{name}",
+        "text": "*明明灰塵已經拍乾淨了，書妍指尖碰過的肩膀卻還是有點發癢，我只好沒來由地摸了摸後頸。*"
+    },
+    "morning2_dain_react_3": {
+        "name": "多因",
+        "text": "喂，剛才那是怎麼回事？學生會長摸了你肩膀，沒錯吧？"
+    },
+    "morning2_dain_react_4": {
+        "name": "{name}",
+        "text": "不是摸，是把肩膀上沾的灰撣掉了。"
+    },
+    "morning2_dain_react_5": {
+        "name": "多因",
+        "text": "可疑啊，那裡真的沾著灰嗎？"
+    },
+    "morning2_dain_react_6": {
+        "name": "{name}",
+        "text": "真就只是幫我拍了下灰而已。幹嘛拿那種眼神看我？ *我悄悄把搭在肩上的手塞進褲兜裡。*"
+    },
+    "hidden_homeroom_d2_freetalk": {
+        "name": "班主任",
+        "text": "*她把椅子轉向我。*你還想問別的嗎？",
+        "context": "現在是第二天早上，剛在辦公室做完諮詢。轉學生偶然瞥見班主任抽屜裡有一份很長的稿子，但還不知道內容和來歷。兩人是剛開始建立信任的師生關係。不要編造稿件背後的秘密，也不要越過師生的界限。",
+        "personality": "班主任沉穩、負責，會先傾聽再給出建議。她對那份私人稿件的難為情，只體現在一瞬間的遲疑上，但她不會把情感上的責任壓給學生，並保持溫暖而恰當的界限。"
+    },
+    "hidden_homeroom_d2_choice1_trap": {
+        "name": "班主任",
+        "text": "當語文老師，也不代表休息時看的書就非得又難又枯燥吧。"
+    },
+    "morning2_greet_none_1": {
+        "name": "{name}",
+        "text": "*開啟教室門走進去，也沒有人先過來。只有把書包放到我座位上的聲音，沉沉地響著。*"
+    },
+    "morning2_greet_none_2": {
+        "name": "{name}",
+        "text": "*從走廊窗外經過的書妍只是翻看著資料夾，多因轉身朝向朋友們。窗邊的由娜連頭也沒從攤開的書頁上抬起。*"
+    },
+    "morning2_greet_none_tone": {},
+    "morning2_greet_none_neg_1": {
+        "name": "{name}",
+        "text": "*開啟教室前門，短暫聚過來的視線像約好了一樣冷冷散開。放下書包的聲音格外響地迴盪開來。*"
+    },
+    "morning2_greet_none_neg_2": {
+        "name": "{name}",
+        "text": "*三個人到最後都沒有往這邊看過一次。*"
+    },
+    "morning2_greet_dain_1_fun": {
+        "name": "多因",
+        "text": "喂，昨天真的很好玩吧！今天也跟我一起做點熱鬧的事！"
+    },
+    "morning2_greet_dain_1_plain": {
+        "name": "多因",
+        "text": "哦，早上好！今天也把精力備足！"
+    },
+    "morning2_greet_yuna_1_thanks": {
+        "name": "由娜",
+        "text": "*拿起放在桌角的便條時，我的視線與窗邊座位上的由娜輕輕擦過。* ……昨天謝謝你陪在我身邊。"
+    }
+}

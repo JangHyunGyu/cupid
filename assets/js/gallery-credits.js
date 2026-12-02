@@ -306,8 +306,47 @@
    close:'关闭',
    retry:'重新查询'
   }
+ ,
+  'zh-tw':{
+   balance:'餘額',
+   title:'畫廊聊天餘額',
+   loading:'正在查詢餘額…',
+   unavailable:'無法查詢餘額，請稍後重試。',
+   insufficient:'餘額不足，無法獲取本次回覆',
+   pill:'餘額 ₩{amount} · 每次回覆₩10',
+   pillTooltip:'在畫廊自由聊天中收到 AI 回覆時，將從與 Harem 共用的餘額中扣除 ₩10。首次問候和自動摘要免費。',
+   turns:'普通與畫廊對話可用 {n} 次',
+   cost:'畫廊自由聊天與 Harem（單人·群聊）：每次 AI 回覆扣除 ₩10（首次問候與自動摘要免費）',
+   chargePolicy:'在回覆開始到達前取消或失敗的請求不收費。收到任何部分的回覆後均不退款。',
+   roomFree:'Harem 公開房間（Cupid 房間與死角合計）：每日 {roomFreeLimit} 條免費（今日剩 {roomFree} 條），超出每條 ₩10 · 移動/重連 {move}',
+   roomAffinityNote:'Cupid 主線或畫廊好感度、玩家間的愛心/標記以及嫉妒等系統變化均不影響餘額。',
+   need:'獲取回覆需要 ₩10。Harem 公開房間（Cupid 房間與死角合計）每日包含 {roomFreeLimit} 條免費聊天，餘額為 ₩0 也可發言。',
+   conversion:'公開房間獎勵：角色好感·地位·執著每 +1 獲 +₩10（降分不扣餘額）',
+   daily:'今日公開房間獎勵 ₩{earned} / ₩{limit}',
+   remaining:'今日還可獲得 ₩{remaining}。',
+   limit:'今日公開房間獎勵上限 ₩{limit} 已滿。',
+   reset:'上限重置：{time}（韓國時間）',
+   attendance:'每日簽到',
+   attended:'今日已簽到',
+   attendanceAccountBlocked:'此帳號已領取今天的簽到獎勵。韓國時間明天零點後可再次領取。',
+   attendanceBrowserBlocked:'此瀏覽器已領取今天的簽到獎勵。韓國時間明天零點後可再次領取。',
+   attendanceAlreadyBlocked:'已領取今天的簽到獎勵。韓國時間明天零點後可再次領取。',
+   attendanceDeviceError:'無法驗證此瀏覽器。請允許 Cookie，重新整理頁面後重試。',
+   attendanceAuthError:'無法驗證當前會話。請重新整理頁面後重試。',
+   attendanceNetworkError:'未收到伺服器響應，無法確認簽到結果。請檢查網路連線後重試。',
+   attendanceServerError:'無法查詢簽到資訊。請稍後再試。',
+   attendanceInfo:'每日簽到獎勵 {amount}（未登入 ₩100 · 已登入 ₩200）',
+   attendanceConfirm:'確認領取今日 {amount} 簽到獎勵嗎？',
+   attendanceDone:'已領取 {amount} 簽到獎勵。',
+   loginBenefit:'首次登入贈送 +₩700（一次性合併未登入餘額與關係分數；每日獎勵上限 ₩1,000 · 簽到 ₩200）',
+   login:'登入',
+   room:'前往 Cupid 房間',
+   confirm:'確認',
+   close:'關閉',
+   retry:'重新查詢'
+  }
  };
- const lang=()=>String(root.GAME_LANG||document.documentElement.lang||'ko').slice(0,2);
+ const lang=()=>{ const r=String(root.GAME_LANG||document.documentElement.lang||'ko').toLowerCase().replace(/_/g,'-'); return /^zh-(?:tw|hk|mo|hant)\b/.test(r)?'zh-tw':r.slice(0,2); };
  const t=(key,vars={})=>String(((copy[lang()]||copy.en)[key])||copy.en[key]||'').replace(/\{(\w+)\}/g,(_,k)=>vars[k]!==undefined?vars[k]:`{${k}}`);
  const num=value=>new Intl.NumberFormat(lang()).format(Math.max(0,Math.trunc(Number(value)||0)));
  const money=value=>lang()==='ko'?`${num(value)}원`:lang()==='ja'?`${num(value)}ウォン`:`₩${num(value)}`;

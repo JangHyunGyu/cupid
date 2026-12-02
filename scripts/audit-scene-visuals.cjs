@@ -5,7 +5,7 @@ const vm = require('node:vm');
 const { createHash } = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const { resolveAssetSource } = require('./character-assets.cjs');
-const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const visualKeys = new Set(['background', 'backgroundVariant', 'character', 'characters', 'night', 'sunset', 'timeOfDay']);
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 

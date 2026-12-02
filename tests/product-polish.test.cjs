@@ -36,7 +36,7 @@ test('ending collection exposes 33 unique localized routes and resolves route va
     const ids = GalleryData.endingRoutes.map(ending => ending.id);
     assert.equal(ids.length, 33);
     assert.equal(new Set(ids).size, 33);
-    for (const language of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']) {
+    for (const language of ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
         const catalog = GalleryData.getEndingCatalog(language);
         assert.equal(catalog.length, 33);
         assert(catalog.every(ending => ending.name && ending.hint));
