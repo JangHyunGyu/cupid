@@ -13,7 +13,7 @@ const GAME_DESCRIPTION = 'Cupid is a free browser romance visual novel with a fi
 const GAME_DESCRIPTIONS = {
   de: 'Cupid ist eine kostenlose romantische Visual Novel für den Browser mit einer fünftägigen Schulgeschichte, fünf Charakterrouten, mehreren Enden und Unterstützung für acht Sprachen.'
 };
-const SOCIAL_IMAGE_ALTS = Object.fromEntries(['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'].map(lang => [lang, 'Seoyeon from Cupid against the sunset title-screen background']));
+const SOCIAL_IMAGE_ALTS = Object.fromEntries(['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'].map(lang => [lang, 'Seoyeon from Cupid against the sunset title-screen background']));
 const RELATED_NAV_LABELS = {
   ko: 'Cupid 관련 페이지',
   en: 'Related Cupid pages',
@@ -22,10 +22,11 @@ const RELATED_NAV_LABELS = {
   fr: 'Pages associées à Cupid',
   de: 'Weitere Seiten zu Cupid',
   pt: 'Páginas relacionadas a Cupid',
-  zh: '与 Cupid 相关的页面'
+  zh: '与 Cupid 相关的页面',
+  'zh-tw': '與 Cupid 相關的頁面'
 };
-// hreflang / inLanguage 값 (내부 코드 zh → zh-CN)
-const LANG_TAGS = { zh: 'zh-CN' };
+// hreflang / inLanguage 값 (내부 코드 zh → zh-CN, zh-tw → zh-TW)
+const LANG_TAGS = { zh: 'zh-CN', 'zh-tw': 'zh-TW' };
 const langTag = L => LANG_TAGS[L] || L;
 const GA_MEASUREMENT_ID = 'G-05YM7K3VX9';
 const ORIGIN_TRIAL_TOKEN = 'Agn9opFYdjvT/UqEIvt4RnCkmN8Kt+8/lzvg731pKSz7MpNoJkLvra/pLOIFgR9GZb39JbBGeJ+CDO++Tus3FggAAABmeyJvcmlnaW4iOiJodHRwczovL2FyY2hlcmxhYi5kZXY6NDQzIiwiZmVhdHVyZSI6IkhUTUxJbkNhbnZhcyIsImV4cGlyeSI6MTc5MjQ1NDQwMCwiaXNTdWJkb21haW4iOnRydWV9';
@@ -47,7 +48,8 @@ const LOCALES = {
   fr: 'fr_FR',
   de: 'de_DE',
   pt: 'pt_BR',
-  zh: 'zh_CN'
+  zh: 'zh_CN',
+  'zh-tw': 'zh_TW'
 };
 
 function siteUrl(pathname) {
@@ -67,7 +69,8 @@ const HOME = {
   ko: '/', en: '/index-en', ja: '/index-ja',
   es: '/index-es', fr: '/index-fr', de: '/index-de',
   pt: '/index-pt',
-  zh: '/index-zh'
+  zh: '/index-zh',
+  'zh-tw': '/index-zh-tw'
 };
 
 // 언어별 공통 카피 (한 번만 번역)

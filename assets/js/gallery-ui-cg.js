@@ -141,15 +141,15 @@ class CGRenderer {
      * @param {string} cgId - CG ID
      */
     showLockPopup(cgId) { var __oc2;
-        const L = (ko, en, es, ja, fr, de, pt, zh) => ({ ko, en, es, ja, fr, de, pt, zh })[this.ui.lang] || en;
+        const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.ui.lang] || en;
 
         // CG별 해금 힌트 가져오기
         const cgList = GalleryData.getCGList(this.ui.lang);
         const cgData = cgList.find(c => c.id === cgId);
-        const hint = (((__oc2 = cgData === null || cgData === void 0 ? void 0 : cgData.unlockHint) !== null && __oc2 !== void 0 ? __oc2 : L('게임에서 그 장면을 보면 열려요.', 'Experience this event in the game!', '¡Experimenta este evento en el juego!', 'ゲーム本編でこのイベントを迎えると解放されます。', 'Vivez cet événement dans le jeu !', 'Erlebe dieses Event im Spiel!', 'Experimente este evento no jogo!', '请在游戏中亲身体验这个事件！')));
+        const hint = (((__oc2 = cgData === null || cgData === void 0 ? void 0 : cgData.unlockHint) !== null && __oc2 !== void 0 ? __oc2 : L('게임에서 그 장면을 보면 열려요.', 'Experience this event in the game!', '¡Experimenta este evento en el juego!', 'ゲーム本編でこのイベントを迎えると解放されます。', 'Vivez cet événement dans le jeu !', 'Erlebe dieses Event im Spiel!', 'Experimente este evento no jogo!', '请在游戏中亲身体验这个事件！', '請在遊戲中親身體驗這個事件！')));
 
         this.ui.showUnlockPopup({
-            title: L('CG 미해금', 'CG Locked', 'CG bloqueado', '未解放のCG', 'CG verrouillé', 'CG gesperrt', 'CG bloqueado', 'CG未解锁'),
+            title: L('CG 미해금', 'CG Locked', 'CG bloqueado', '未解放のCG', 'CG verrouillé', 'CG gesperrt', 'CG bloqueado', 'CG未解锁', 'CG未解鎖'),
             message: L(
                 `이 이벤트 CG는 아직 안 열렸어요.<br><br><span class="condition-line">💕 해금 조건: ${hint}</span>`,
                 `This event CG is not yet unlocked.<br><br><span class="condition-line">💕 Condition: ${hint}</span>`,
@@ -158,7 +158,8 @@ class CGRenderer {
                 `Ce CG d'événement n'est pas encore débloqué.<br><br><span class="condition-line">💕 Condition : ${hint}</span>`,
                 `Dieses Event-CG ist noch nicht freigeschaltet.<br><br><span class="condition-line">💕 Bedingung: ${hint}</span>`,
                 `Este CG de evento ainda não foi desbloqueado.<br><br><span class="condition-line">💕 Condição: ${hint}</span>`,
-                `这张活动CG尚未解锁。<br><br><span class="condition-line">💕 解锁条件：${hint}</span>`
+                `这张活动CG尚未解锁。<br><br><span class="condition-line">💕 解锁条件：${hint}</span>`,
+                `這張活動CG尚未解鎖。<br><br><span class="condition-line">💕 解鎖條件：${hint}</span>`
             ),
             icon: '🖼️'
         });

@@ -315,8 +315,8 @@ class GalleryFreeTalk {
     // =========================================================================
 
     /** 다국어 헬퍼 */
-    _L(ko, en, es, ja, fr, de, pt, zh) {
-        return ({ ko, en, es, ja, fr, de, pt, zh })[this.lang] || en;
+    _L(ko, en, es, ja, fr, de, pt, zh, zhTw) {
+        return ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.lang] || en;
     }
 
     _getMessageEl() { var __oc0;
@@ -336,7 +336,8 @@ class GalleryFreeTalk {
             'Le personnage réfléchit à sa réponse',
             'Die Figur überlegt, was sie sagen soll',
             'A personagem está pensando no que dizer',
-            '角色正在思考该说什么'
+            '角色正在思考该说什么',
+            '角色正在思考該說什麼'
         );
     }
 
@@ -687,7 +688,8 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             'Affinité actuelle',
             'Aktuelle Zuneigung',
             'Afinidade atual',
-            '当前好感度'
+            '当前好感度',
+            '目前好感度'
         );
 
         this.overlayEl.innerHTML = `
@@ -709,23 +711,23 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
                     <div id="chat-container">
                         <div id="chat-guide">${this._getTip()}</div>
                         <div id="image-preview-container" style="display:none;">
-                            <img id="image-preview" src="" alt="${this._L('선택한 이미지', 'Selected image', 'Imagen seleccionada', '選択した画像', 'Image sélectionnée', 'Ausgewähltes Bild', 'Imagem selecionada', '已选择的图片')}">
-                            <button id="remove-image-btn" title="${this._L('이미지 삭제', 'Remove image', 'Eliminar imagen', '画像を削除', 'Supprimer l’image', 'Bild entfernen', 'Remover imagem', '删除图片')}">×</button>
+                            <img id="image-preview" src="" alt="${this._L('선택한 이미지', 'Selected image', 'Imagen seleccionada', '選択した画像', 'Image sélectionnée', 'Ausgewähltes Bild', 'Imagem selecionada', '已选择的图片', '已選擇的圖片')}">
+                            <button id="remove-image-btn" title="${this._L('이미지 삭제', 'Remove image', 'Eliminar imagen', '画像を削除', 'Supprimer l’image', 'Bild entfernen', 'Remover imagem', '删除图片', '刪除圖片')}">×</button>
                         </div>
                         <div id="chat-input-wrapper">
-                            <button id="upload-image-btn" title="${this._L('사진', 'Photo', 'Foto', '写真', 'Photo', 'Foto', 'Foto', '照片')}">
+                            <button id="upload-image-btn" title="${this._L('사진', 'Photo', 'Foto', '写真', 'Photo', 'Foto', 'Foto', '照片', '照片')}">
                                 <span>📸</span>
                             </button>
                             <input type="file" id="gft-file-input" accept="image/*" style="display:none;">
                             <textarea id="chat-input" maxlength="200" rows="1"
-                                      placeholder="${this._L('메시지를 입력하세요...', 'Type a message...', 'Escribe un mensaje...', 'メッセージを入力…', 'Saisissez un message...', 'Nachricht eingeben...', 'Digite uma mensagem...', '输入消息…')}"></textarea>
-                            <button type="button" id="action-toggle-btn" title="${this._L('행동 묘사 (*)', 'Action (*)', 'Acción (*)', '行動描写 (*)', 'Action (*)', 'Aktion (*)', 'Ação (*)', '动作描写 (*)')}">✱</button>
-                            <button id="chat-send" title="${this._L('전송', 'Send', 'Enviar', '送信', 'Envoyer', 'Senden', 'Enviar', '发送')}">
+                                      placeholder="${this._L('메시지를 입력하세요...', 'Type a message...', 'Escribe un mensaje...', 'メッセージを入力…', 'Saisissez un message...', 'Nachricht eingeben...', 'Digite uma mensagem...', '输入消息…', '請輸入訊息…')}"></textarea>
+                            <button type="button" id="action-toggle-btn" title="${this._L('행동 묘사 (*)', 'Action (*)', 'Acción (*)', '行動描写 (*)', 'Action (*)', 'Aktion (*)', 'Ação (*)', '动作描写 (*)', '動作描寫 (*)')}">✱</button>
+                            <button id="chat-send" title="${this._L('전송', 'Send', 'Enviar', '送信', 'Envoyer', 'Senden', 'Enviar', '发送', '傳送')}">
                                 <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
                             </button>
                         </div>
                     </div>
-                    <button class="gft-close-btn" title="${this._L('닫기', 'Close', 'Cerrar', '閉じる', 'Fermer', 'Schließen', 'Fechar', '关闭')}">✕</button>
+                    <button class="gft-close-btn" title="${this._L('닫기', 'Close', 'Cerrar', '閉じる', 'Fermer', 'Schließen', 'Fechar', '关闭', '關閉')}">✕</button>
                 </div>
             </div>
         `;
@@ -1047,7 +1049,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
 
         const msgEl = document.getElementById('message');
         const nameTag = document.getElementById('name-tag');
-        const playerName = this.progress.getPlayerName() || this._L('자기', 'Honey', 'Cariño', 'あなた', 'Chéri', 'Liebling', 'Amor', '亲爱的');
+        const playerName = this.progress.getPlayerName() || this._L('자기', 'Honey', 'Cariño', 'あなた', 'Chéri', 'Liebling', 'Amor', '亲爱的', '親愛的');
 
         // 이름표를 플레이어로 변경, 유저 메시지 표시
         if (nameTag) nameTag.textContent = playerName;
@@ -1058,7 +1060,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
                 const img = document.createElement('img');
                 img.src = stagedImage;
                 img.className = 'gft-chat-image';
-                img.alt = this._L('첨부 이미지', 'Attached image', 'Imagen adjunta', '添付画像', 'Image jointe', 'Angehängtes Bild', 'Imagem anexada', '附带图片');
+                img.alt = this._L('첨부 이미지', 'Attached image', 'Imagen adjunta', '添付画像', 'Image jointe', 'Angehängtes Bild', 'Imagem anexada', '附带图片', '附加圖片');
                 msgEl.appendChild(img);
             }
         }
@@ -1595,7 +1597,7 @@ window.saveCupidChatLog({
      * @private
      */
     _getPlayerDisplayName() { var __oc76, __oc77;
-        return (((__oc77 = (__oc76 = this.progress) === null || __oc76 === void 0 ? void 0 : __oc76.getPlayerName) === null || __oc77 === void 0 ? void 0 : __oc77.call(__oc76))) || this._L('자기', 'Honey', 'Cariño', 'あなた', 'Chéri', 'Liebling', 'Amor', '亲爱的');
+        return (((__oc77 = (__oc76 = this.progress) === null || __oc76 === void 0 ? void 0 : __oc76.getPlayerName) === null || __oc77 === void 0 ? void 0 : __oc77.call(__oc76))) || this._L('자기', 'Honey', 'Cariño', 'あなた', 'Chéri', 'Liebling', 'Amor', '亲爱的', '親愛的');
     }
 
     _sanitizePlayerPlaceholders(text) {
@@ -2273,7 +2275,8 @@ window.saveCupidChatLog({
             'Affinité actuelle',
             'Aktuelle Zuneigung',
             'Afinidade atual',
-            '当前好感度'
+            '当前好感度',
+            '目前好感度'
         );
 
         display.classList.remove('positive', 'negative', 'neutral');
@@ -2497,7 +2500,8 @@ window.saveCupidChatLog({
                 'Seuls les fichiers image peuvent être ajoutés.',
                 'Nur Bilddateien können hochgeladen werden.',
                 'Somente arquivos de imagem podem ser enviados.',
-                '只能上传图片文件。'
+                '只能上传图片文件。',
+                '只能上傳圖片檔案。'
             ));
             return;
         }
@@ -2510,7 +2514,8 @@ window.saveCupidChatLog({
                 "L’image dépasse la limite de 50 Mo.",
                 'Das Bild überschreitet das Limit von 50 MB.',
                 'A imagem excede o limite de 50 MB.',
-                '图片大小超过了50MB。'
+                '图片大小超过了50MB。',
+                '圖片大小超過 50MB 上限。'
             ));
             return;
         }
@@ -2606,7 +2611,8 @@ window.saveCupidChatLog({
             '<b>Astuce :</b> Décrivez le ton entre astérisques, par ex. : <i>*en souriant* Salut…</i>',
             '<b>Tipp:</b> Beschreibe den Ton zwischen Sternchen, z. B. <i>*lächelnd* Hey ...</i>',
             '<b>Dica:</b> Descreva o tom com asteriscos, ex: <i>*sorrindo* Oi...</i>',
-            '<b>小提示：</b>可以像<i>*笑着* 喂~</i>这样，把语气或情境也写出来。'
+            '<b>小提示：</b>可以像<i>*笑着* 喂~</i>这样，把语气或情境也写出来。',
+            '<b>小提示：</b>可以像<i>*笑著* 喂~</i>這樣，把語氣或情境也寫出來。'
         );
     }
 

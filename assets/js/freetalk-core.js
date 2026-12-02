@@ -2124,11 +2124,12 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
         de: 'Hypnose, Drogeneffekte, Erinnerungs- oder Affinitätsmanipulation sowie das Vorgeben von Dialogen, Gefühlen oder Körperzuständen anderer Charaktere werden nicht gesendet.',
         pt: 'Hipnose, efeitos de drogas, manipulação de memória ou afinidade e imposição de falas, sentimentos ou estado físico de outro personagem não são enviados.',
         zh: '催眠、药物效果、好感度或记忆操纵，以及擅自决定对方台词、感情或身体状态的内容不会被发送。',
-        'zh-tw': '催眠、藥物效果、好感度或記憶操縱，以及擅自決定對方台詞、感情或身體狀態的內容不會被髮送。',
+        'zh-tw': '更改時間或日期、催眠、藥物效果、好感度或記憶操縱，以及擅自決定對方台詞、行動或身體狀態的內容不會被傳送。',
     });
 
     function getControlBlockedNotice(lang = 'ko') {
-        const normalized = String(lang || 'ko').trim().toLowerCase().split(/[-_]/)[0];
+        const raw = String(lang || 'ko').trim().toLowerCase().replace(/_/g, '-');
+        const normalized = /^zh-(?:tw|hk|mo|hant)\b/.test(raw) ? 'zh-tw' : raw.split('-')[0];
         return CONTROL_BLOCKED_NOTICE[normalized] || CONTROL_BLOCKED_NOTICE.ko;
     }
 

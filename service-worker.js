@@ -641,7 +641,10 @@ async function networkFirst(request, cacheName) { var __oc4, __oc5;
             const requestUrl = new URL(request.url);
             const acceptLanguage = request.headers.get('Accept-Language') || '';
             const pathLangMatch = requestUrl.pathname.match(/\/(?:index|game|gallery)-(zh-tw|en|es|ja|fr|de|pt|zh)(?:\.html)?$/i);
-            const preferredLang = (((__oc4 = String(acceptLanguage).toLowerCase().match(/^[a-z]{2}/)) === null || __oc4 === void 0 ? void 0 : __oc4[0])) || 'ko';
+            const rawAccept = String(acceptLanguage).toLowerCase().replace(/_/g, '-');
+            const preferredLang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawAccept)
+                ? 'zh-tw'
+                : (((__oc4 = rawAccept.match(/^[a-z]{2}/)) === null || __oc4 === void 0 ? void 0 : __oc4[0])) || 'ko';
             const pageLang = (((__oc5 = pathLangMatch === null || pathLangMatch === void 0 ? void 0 : pathLangMatch[1]) === null || __oc5 === void 0 ? void 0 : __oc5.toLowerCase()))
                 || (['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'].includes(preferredLang) ? preferredLang : 'ko');
             const offlineCopies = {

@@ -117,9 +117,9 @@ class MusicRenderer {
      * @param {string} bgmId - BGM ID
      */
     showLockPopup(bgmId) {
-        const L = (ko, en, es, ja, fr, de, pt, zh) => ({ ko, en, es, ja, fr, de, pt, zh })[this.ui.lang] || en;
+        const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.ui.lang] || en;
         this.ui.showUnlockPopup({
-            title: L('음악 미해금', 'Music Locked', 'Música bloqueada', '未解放のBGM', 'Musique verrouillée', 'Musik gesperrt', 'Música bloqueada', '音乐未解锁'),
+            title: L('음악 미해금', 'Music Locked', 'Música bloqueada', '未解放のBGM', 'Musique verrouillée', 'Musik gesperrt', 'Música bloqueada', '音乐未解锁', '音樂未解鎖'),
             message: L(
                 '이 곡은 아직 잠겨 있어요.<br><br><span class="condition-line">🎵 해금 조건: 게임에서 이 곡이 나오면 알아서 열려요.</span>',
                 'This track is not yet unlocked.<br><br><span class="condition-line">🎵 Condition: It unlocks automatically when it plays in the game.</span>',
@@ -128,7 +128,8 @@ class MusicRenderer {
                 'Cette musique n\'est pas encore débloquée.<br><br><span class="condition-line">🎵 Condition : elle se débloquera automatiquement dès qu\'elle sera jouée dans le jeu.</span>',
                 'Dieses Musikstück ist noch nicht freigeschaltet.<br><br><span class="condition-line">🎵 Bedingung: Es wird automatisch freigeschaltet, sobald es im Spiel zu hören ist.</span>',
                 'Esta música de fundo ainda não foi desbloqueada.<br><br><span class="condition-line">🎵 Condição: ela será desbloqueada automaticamente quando tocar no jogo.</span>',
-                '这首音乐尚未解锁。<br><br><span class="condition-line">🎵 解锁条件：在游戏中播放到这首音乐时会自动解锁！</span>'
+                '这首音乐尚未解锁。<br><br><span class="condition-line">🎵 解锁条件：在游戏中播放到这首音乐时会自动解锁！</span>',
+                '這首音樂尚未解鎖。<br><br><span class="condition-line">🎵 解鎖條件：在遊戲中播放到這首音樂時會自動解鎖！</span>'
             ),
             icon: '🎵'
         });

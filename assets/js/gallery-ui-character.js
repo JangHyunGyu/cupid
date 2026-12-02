@@ -197,9 +197,9 @@ class CharacterRenderer {
         const met = this.ui.progress.isMet(charId);
 
         if (!met) {
-            const L = (ko, en, es, ja, fr, de, pt, zh) => ({ ko, en, es, ja, fr, de, pt, zh })[this.ui.lang] || en;
+            const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.ui.lang] || en;
             this.ui.showUnlockPopup({
-                title: L('캐릭터 미발견', 'Character Not Yet Met', 'Personaje aún no conocido', '未登場のキャラクター', 'Personnage encore inconnu', 'Figur noch unbekannt', 'Personagem ainda desconhecida', '尚未遇见的角色'),
+                title: L('캐릭터 미발견', 'Character Not Yet Met', 'Personaje aún no conocido', '未登場のキャラクター', 'Personnage encore inconnu', 'Figur noch unbekannt', 'Personagem ainda desconhecida', '尚未遇见的角色', '尚未遇見的角色'),
                 message: L(
                     '아직 이 캐릭터는 안 나왔어요.<br>이야기를 더 진행하면 만나요.',
                     'You haven\'t met this character yet.<br>Play the game to meet them!',
@@ -208,7 +208,8 @@ class CharacterRenderer {
                     'Vous ne l\'avez pas encore rencontrée.<br>Continuez à jouer pour faire sa connaissance !',
                     'Diese Figur ist dir noch unbekannt.<br>Spiele weiter, um sie kennenzulernen!',
                     'Você ainda não conhece esta personagem.<br>Continue jogando para conhecê-la!',
-                    '你还没有遇见这个角色。<br>继续游戏，去和她相遇吧！'
+                    '你还没有遇见这个角色。<br>继续游戏，去和她相遇吧！',
+                    '你還沒有遇見這個角色。<br>繼續遊戲，去和她相遇吧！'
                 ),
                 icon: '❓'
             });
@@ -415,18 +416,18 @@ class CharacterRenderer {
         if (!container) return;
 
         const unlocked = this.ui.progress.isFreeTalkUnlocked(charId);
-        const L = (ko, en, es, ja, fr, de, pt, zh) => ({ ko, en, es, ja, fr, de, pt, zh })[this.ui.lang] || en;
+        const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.ui.lang] || en;
 
         if (unlocked) {
             container.innerHTML = `
                 <button class="freetalk-btn" data-char-id="${charId}">
-                    💕 ${L('연인모드 비밀대화', 'Secret Love Chat', 'Chat secreto de pareja', '恋人モードの秘密トーク', 'Discussion secrète en couple', 'Geheimer Liebes-Chat', 'Conversa secreta de casal', '恋人模式悄悄话')}
+                    💕 ${L('연인모드 비밀대화', 'Secret Love Chat', 'Chat secreto de pareja', '恋人モードの秘密トーク', 'Discussion secrète en couple', 'Geheimer Liebes-Chat', 'Conversa secreta de casal', '恋人模式悄悄话', '戀人模式悄悄話')}
                 </button>
             `;
         } else {
             container.innerHTML = `
                 <button class="freetalk-btn locked" data-char-id="${charId}" data-char-name="${charName}">
-                    🔒 ${L('연인모드 비밀대화', 'Secret Love Chat', 'Chat secreto de pareja', '恋人モードの秘密トーク', 'Discussion secrète en couple', 'Geheimer Liebes-Chat', 'Conversa secreta de casal', '恋人模式悄悄话')}
+                    🔒 ${L('연인모드 비밀대화', 'Secret Love Chat', 'Chat secreto de pareja', '恋人モードの秘密トーク', 'Discussion secrète en couple', 'Geheimer Liebes-Chat', 'Conversa secreta de casal', '恋人模式悄悄话', '戀人模式悄悄話')}
                 </button>
             `;
         }
@@ -482,7 +483,7 @@ class CharacterRenderer {
     }
 
     _showFreeTalkLockPopup(charId, charName) { var __oc6, __oc7;
-        const L = (ko, en, es, ja, fr, de, pt, zh) => ({ ko, en, es, ja, fr, de, pt, zh })[this.ui.lang] || en;
+        const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.ui.lang] || en;
 
         const perfectEnding = (((__oc7 = (__oc6 = this.ui.progress.data.characters) === null || __oc6 === void 0 ? void 0 : __oc6[charId]) === null || __oc7 === void 0 ? void 0 : __oc7.perfectEndingCleared)) || false;
         const currentAffinity = this.ui.progress.getAffinity(charId);
@@ -490,7 +491,7 @@ class CharacterRenderer {
 
         if (charId === 'haeun') {
             this.ui.showUnlockPopup({
-                title: L('대화 미해금', 'Chat Locked', 'Chat bloqueado', 'トーク未解放', 'Discussion verrouillée', 'Chat gesperrt', 'Chat bloqueado', '对话未解锁'),
+                title: L('대화 미해금', 'Chat Locked', 'Chat bloqueado', 'トーク未解放', 'Discussion verrouillée', 'Chat gesperrt', 'Chat bloqueado', '对话未解锁', '對話未解鎖'),
                 message: L('하은을 선택하고 호감도 100으로 하은 엔딩을 보면 대화가 열립니다.',
                     'Choose Haeun and reach her ending with 100 affinity to unlock this chat.',
                     'Elige a Haeun y alcanza su final con 100 de afinidad para desbloquear este chat.',
@@ -498,7 +499,8 @@ class CharacterRenderer {
                     'Choisissez Haeun et atteignez sa fin avec 100 d’affinité pour débloquer cette discussion.',
                     'Wähle Haeun und erreiche ihr Ende mit 100 Zuneigung, um diesen Chat freizuschalten.',
                     'Escolha Haeun e alcance o final dela com 100 de afinidade para liberar esta conversa.',
-                    '选择夏恩，并以好感度100达成夏恩的结局，即可开启这段对话。'),
+                    '选择夏恩，并以好感度100达成夏恩的结局，即可开启这段对话。',
+                    '選擇夏恩，並以好感度100達成夏恩的結局，即可開啟這段對話。'),
                 icon: '🔒'
             });
             return;
@@ -511,7 +513,7 @@ class CharacterRenderer {
         const talkStatus = freeTalkCount >= 30 ? '✅' : '❌';
 
         this.ui.showUnlockPopup({
-            title: L('대화 미해금', 'Chat Locked', 'Chat bloqueado', '秘密トークは未解放です', 'Discussion verrouillée', 'Chat gesperrt', 'Chat bloqueado', '对话未解锁'),
+            title: L('대화 미해금', 'Chat Locked', 'Chat bloqueado', '秘密トークは未解放です', 'Discussion verrouillée', 'Chat gesperrt', 'Chat bloqueado', '对话未解锁', '對話未解鎖'),
             message: L(
                 `${charName}의 비밀대화를 열려면<br>세 가지를 모두 채워야 해요.<br><br><span class="condition-line">💘 PERFECT 엔딩 클리어 ${endingStatus}</span><span class="condition-line">💕 최대 호감도: ${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 프리토킹: ${freeTalkCount}/30회 ${talkStatus}</span>`,
                 `To unlock ${charName}'s secret chat,<br>complete all three requirements.<br><br><span class="condition-line">💘 Complete a PERFECT ending ${endingStatus}</span><span class="condition-line">💕 Highest Affinity: ${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 Free-talk sessions: ${freeTalkCount}/30 ${talkStatus}</span>`,
@@ -520,7 +522,8 @@ class CharacterRenderer {
                 `Pour débloquer la discussion secrète avec ${charName},<br>remplissez les trois conditions.<br><br><span class="condition-line">💘 Obtenir la fin PERFECT ${endingStatus}</span><span class="condition-line">💕 Affinité maximale : ${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 Discussions libres : ${freeTalkCount}/30 ${talkStatus}</span>`,
                 `Um den geheimen Chat mit ${charName} freizuschalten,<br>musst du alle drei Bedingungen erfüllen.<br><br><span class="condition-line">💘 Ein PERFECT-Ende abschließen ${endingStatus}</span><span class="condition-line">💕 Höchste Zuneigung: ${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 Freie Gespräche: ${freeTalkCount}/30 ${talkStatus}</span>`,
                 `Para desbloquear a conversa secreta com ${charName},<br>você precisa cumprir as três condições.<br><br><span class="condition-line">💘 Concluir um final PERFECT ${endingStatus}</span><span class="condition-line">💕 Afinidade máxima: ${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 Conversas livres: ${freeTalkCount}/30 ${talkStatus}</span>`,
-                `要开启${charName}的悄悄话，<br>需要同时满足三个条件！<br><br><span class="condition-line">💘 通关PERFECT结局 ${endingStatus}</span><span class="condition-line">💕 最高好感度：${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 自由对话：${freeTalkCount}/30次 ${talkStatus}</span>`
+                `要开启${charName}的悄悄话，<br>需要同时满足三个条件！<br><br><span class="condition-line">💘 通关PERFECT结局 ${endingStatus}</span><span class="condition-line">💕 最高好感度：${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 自由对话：${freeTalkCount}/30次 ${talkStatus}</span>`,
+                `要開啟${charName}的悄悄話，<br>需要同時滿足三個條件！<br><br><span class="condition-line">💘 通關PERFECT結局 ${endingStatus}</span><span class="condition-line">💕 最高好感度：${currentAffinity}/${affinityMax} ${affinityStatus}</span><span class="condition-line">💬 自由對話：${freeTalkCount}/30次 ${talkStatus}</span>`
             ),
             icon: '🔒'
         });

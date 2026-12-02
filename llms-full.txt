@@ -78,7 +78,7 @@ Cupid is a free browser visual novel (dating sim) in which your choices and conv
 - Structure: Five in-game days; one ending per playthrough
 - Endings: More than twenty, decided by factors such as whether you confess on day 4 and your affinity
 - Saving: Automatic, in the same browser on the same device (no account sync)
-- Languages: Korean, English, Japanese, Spanish, French, German, Portuguese, Simplified Chinese
+- Languages: Korean, English, Japanese, Spanish, French, German, Portuguese, Simplified Chinese, Traditional Chinese
 - Made by: ArcherLab (archerlab and Yujin Kim)
 
 ### Who it is for / 대상
@@ -122,7 +122,7 @@ More than twenty. The Endings Guide explains what decides them with minimal spoi
 A scene where you type your own sentences instead of choosing an option. An AI writes the character's reply, and your tone affects affinity. Each scene allows a limited number of lines.
 
 **Which languages are supported?**
-Korean, English, Japanese, Spanish, French, German, Portuguese and Simplified Chinese.
+Korean, English, Japanese, Spanish, French, German, Portuguese, Simplified Chinese and Traditional Chinese.
 
 ---
 
@@ -141,7 +141,7 @@ Cupid is a free romance visual novel (dating sim) that runs in your browser. Ope
 - Endings: More than twenty, decided by choices, affinity and the Day 4 confession
 - Free talk: Type your own lines to talk with characters; replies are AI-generated
 - Saving: Automatic, in the same browser on the same device (no account sync)
-- Languages: Korean, English, Japanese, Spanish, French, German, Portuguese, Simplified Chinese
+- Languages: Korean, English, Japanese, Spanish, French, German, Portuguese, Simplified Chinese, Traditional Chinese
 - Developer: archerlab
 
 ### What is the Cupid game?
@@ -189,7 +189,7 @@ More than twenty. What decides them is explained, with few spoilers, in the endi
 Yes, automatically in the same browser on the same device. It does not move to another device by itself.
 
 **What languages can I play in?**
-Korean, English, Japanese, Spanish, French, German, Portuguese and Simplified Chinese.
+Korean, English, Japanese, Spanish, French, German, Portuguese, Simplified Chinese and Traditional Chinese.
 
 ---
 
