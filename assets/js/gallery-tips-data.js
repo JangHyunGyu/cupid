@@ -52,7 +52,7 @@ class GalleryTipsData {
         });
     }
 }
-GalleryTipsData.LANGUAGES = Object.freeze(['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh']);
+GalleryTipsData.LANGUAGES = Object.freeze(['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw']);
 GalleryTipsData.items = Object.freeze([
         { id: 'basics', group: 'general', icon: '💬' },
         { id: 'earn', group: 'general', icon: '✨' },

@@ -167,8 +167,8 @@ class CharacterRenderer {
                     </div>
                     <div class="card-info">
                         <h3>${met ? char.name : '???'}</h3>
-                        <p>${met ? char.title : ({ ko: '아직 만나지 못함', en: 'Not yet met', es: 'Aún no la conoces', ja: 'まだ出会っていません', fr: 'Pas encore rencontrée', de: 'Noch nicht kennengelernt', pt: 'Você ainda não a conhece', zh: '还没有遇见' }[this.ui.lang] || 'Not yet met')}</p>
-                        ${met ? `<span class="expression-count">${{ ko: '표정', en: 'Expressions', es: 'Expresiones', ja: '表情', fr: 'Expressions', de: 'Ausdrücke', pt: 'Expressões', zh: '表情' }[this.ui.lang] || 'Expressions'} ${expressionCount}</span>` : ''}
+                        <p>${met ? char.title : ({ ko: '아직 만나지 못함', en: 'Not yet met', es: 'Aún no la conoces', ja: 'まだ出会っていません', fr: 'Pas encore rencontrée', de: 'Noch nicht kennengelernt', pt: 'Você ainda não a conhece', zh: '还没有遇见', 'zh-tw': '尚未遇見' }[this.ui.lang] || 'Not yet met')}</p>
+                        ${met ? `<span class="expression-count">${{ ko: '표정', en: 'Expressions', es: 'Expresiones', ja: '表情', fr: 'Expressions', de: 'Ausdrücke', pt: 'Expressões', zh: '表情', 'zh-tw': '表情' }[this.ui.lang] || 'Expressions'} ${expressionCount}</span>` : ''}
                     </div>
                 </div>
             `;

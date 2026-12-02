@@ -99,7 +99,7 @@ class MusicRenderer {
                     
                     <div class="music-info">
                         <h4>${unlocked ? bgm.name : '???'}</h4>
-                        <p>${unlocked ? bgm.artist : ({ ko: '미해금', en: 'Locked', es: 'Bloqueada', ja: '未解放', fr: 'Verrouillée', de: 'Gesperrt', pt: 'Bloqueada', zh: '未解锁' }[this.ui.lang] || 'Locked')}</p>
+                        <p>${unlocked ? bgm.artist : ({ ko: '미해금', en: 'Locked', es: 'Bloqueada', ja: '未解放', fr: 'Verrouillée', de: 'Gesperrt', pt: 'Bloqueada', zh: '未解锁', 'zh-tw': '未解鎖' }[this.ui.lang] || 'Locked')}</p>
                     </div>
 
                     <div class="music-duration">

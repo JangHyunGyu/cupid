@@ -432,7 +432,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         const rawLang = (typeof window !== 'undefined' && window.GAME_LANG)
             || (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang)
             || 'ko';
-        const lang = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'].includes(rawLang) ? rawLang : 'ko';
+        const lang = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'].includes(rawLang) ? rawLang : 'ko';
         const hasFlag = (name) => !!(this.stateManager && typeof this.stateManager.getFlag === 'function' && this.stateManager.getFlag(name));
 
         const CHAR_LABELS = {
@@ -1850,44 +1850,44 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 creditsLayer.innerHTML = `
                     <div id="credits-content">
                         <div class="credits-title">CUPID</div>
-                        <div class="credits-subtitle">${ct({ es: 'Donde cae la flecha de Cupido', ja: 'キューピッドの矢が届く場所', en: 'Where Cupid\'s Arrow Lands', fr: 'Là où la flèche de Cupidon se pose', de: 'Wo Amors Pfeil trifft', pt: 'Onde pousa a flecha de Cupido', zh: '丘比特之箭落下的地方', ko: '사랑의 화살이 닿는 곳' })}</div>
+                        <div class="credits-subtitle">${ct({ es: 'Donde cae la flecha de Cupido', ja: 'キューピッドの矢が届く場所', en: 'Where Cupid\'s Arrow Lands', fr: 'Là où la flèche de Cupidon se pose', de: 'Wo Amors Pfeil trifft', pt: 'Onde pousa a flecha de Cupido', zh: '丘比特之箭落下的地方', 'zh-tw': '邱比特之箭落下的地方', ko: '사랑의 화살이 닿는 곳' })}</div>
                         <div class="credits-divider">─ ─ ─</div>
                         <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Planificación · Guion', ja: '企画・シナリオ', en: 'Planning · Writing', fr: 'Conception · Scénario', de: 'Konzept · Szenario', pt: 'Planejamento · Roteiro', zh: '策划 · 编剧', ko: '기획 · 시나리오' })}</div>
-                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim · Sanghun Lee', ja: 'archerlab · Yujin Kim · Sanghun Lee', en: 'archerlab · Yujin Kim · Sanghun Lee', fr: 'archerlab · Yujin Kim · Sanghun Lee', de: 'archerlab · Yujin Kim · Sanghun Lee', pt: 'archerlab · Yujin Kim · Sanghun Lee', zh: 'ArcherLab', ko: 'archerlab · 김유진 · 이상훈' })}</div>
+                            <div class="credits-role">${ct({ es: 'Planificación · Guion', ja: '企画・シナリオ', en: 'Planning · Writing', fr: 'Conception · Scénario', de: 'Konzept · Szenario', pt: 'Planejamento · Roteiro', zh: '策划 · 编剧', 'zh-tw': '企劃 · 編劇', ko: '기획 · 시나리오' })}</div>
+                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim · Sanghun Lee', ja: 'archerlab · Yujin Kim · Sanghun Lee', en: 'archerlab · Yujin Kim · Sanghun Lee', fr: 'archerlab · Yujin Kim · Sanghun Lee', de: 'archerlab · Yujin Kim · Sanghun Lee', pt: 'archerlab · Yujin Kim · Sanghun Lee', zh: 'ArcherLab', 'zh-tw': 'ArcherLab', ko: 'archerlab · 김유진 · 이상훈' })}</div>
                         </div>
                         <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Programación · Dirección', ja: 'プログラミング・演出', en: 'Programming · Direction', fr: 'Programmation · Direction', de: 'Programmierung · Regie', pt: 'Programação · Direção', zh: '程序 · 演出', ko: '프로그래밍 · 연출' })}</div>
-                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim', ja: 'archerlab · Yujin Kim', en: 'archerlab · Yujin Kim', fr: 'archerlab · Yujin Kim', de: 'archerlab · Yujin Kim', pt: 'archerlab · Yujin Kim', zh: 'ArcherLab', ko: 'archerlab · 김유진' })}</div>
+                            <div class="credits-role">${ct({ es: 'Programación · Dirección', ja: 'プログラミング・演出', en: 'Programming · Direction', fr: 'Programmation · Direction', de: 'Programmierung · Regie', pt: 'Programação · Direção', zh: '程序 · 演出', 'zh-tw': '程式 · 演出', ko: '프로그래밍 · 연출' })}</div>
+                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim', ja: 'archerlab · Yujin Kim', en: 'archerlab · Yujin Kim', fr: 'archerlab · Yujin Kim', de: 'archerlab · Yujin Kim', pt: 'archerlab · Yujin Kim', zh: 'ArcherLab', 'zh-tw': 'ArcherLab', ko: 'archerlab · 김유진' })}</div>
                         </div>
                         <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Arte · Diseño', ja: 'アート・デザイン', en: 'Art · Design', fr: 'Art · Design', de: 'Kunst · Design', pt: 'Arte · Design', zh: '美术 · 设计', ko: '아트 · 디자인' })}</div>
-                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim', ja: 'archerlab · Yujin Kim', en: 'archerlab · Yujin Kim', fr: 'archerlab · Yujin Kim', de: 'archerlab · Yujin Kim', pt: 'archerlab · Yujin Kim', zh: 'ArcherLab', ko: 'archerlab · 김유진' })}</div>
+                            <div class="credits-role">${ct({ es: 'Arte · Diseño', ja: 'アート・デザイン', en: 'Art · Design', fr: 'Art · Design', de: 'Kunst · Design', pt: 'Arte · Design', zh: '美术 · 设计', 'zh-tw': '美術 · 設計', ko: '아트 · 디자인' })}</div>
+                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim', ja: 'archerlab · Yujin Kim', en: 'archerlab · Yujin Kim', fr: 'archerlab · Yujin Kim', de: 'archerlab · Yujin Kim', pt: 'archerlab · Yujin Kim', zh: 'ArcherLab', 'zh-tw': 'ArcherLab', ko: 'archerlab · 김유진' })}</div>
                         </div>
                         <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Música · Sonido', ja: '音楽・サウンド', en: 'Music · Sound', fr: 'Musique · Son', de: 'Musik · Sound', pt: 'Música · Som', zh: '音乐 · 音效', ko: '음악 · 사운드' })}</div>
-                            <div class="credits-name">${ct({ es: 'archerlab', ja: 'archerlab', en: 'archerlab', fr: 'archerlab', de: 'archerlab', pt: 'archerlab', zh: 'ArcherLab', ko: 'archerlab' })}</div>
-                        </div>
-                        <div class="credits-divider">─ ─ ─</div>
-                        <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Personajes', ja: '登場人物', en: 'Characters', fr: 'Personnages', de: 'Charaktere', pt: 'Personagens', zh: '登场人物', ko: '등장인물' })}</div>
-                            <div class="credits-name">${ct({ es: 'Seoyeon · Yuna · Dain', ja: 'ソヨン · ユナ · ダイン', en: 'Seoyeon · Yuna · Dain', fr: 'Seoyeon · Yuna · Dain', de: 'Seoyeon · Yuna · Dain', pt: 'Seoyeon · Yuna · Dain', zh: '书妍 · 由娜 · 多因', ko: '서연 · 유나 · 다인' })}</div>
-                            <div class="credits-name">${ct({ es: 'Enfermera escolar · Profesora tutora', ja: '保健室の先生・担任の先生', en: 'School Nurse · Homeroom Teacher', fr: 'Infirmière scolaire · Professeure principale', de: 'Schulkrankenschwester · Klassenlehrerin', pt: 'Enfermeira escolar · Professora da turma', zh: '保健老师 · 班主任', ko: '보건선생님 · 담임선생님' })}</div>
+                            <div class="credits-role">${ct({ es: 'Música · Sonido', ja: '音楽・サウンド', en: 'Music · Sound', fr: 'Musique · Son', de: 'Musik · Sound', pt: 'Música · Som', zh: '音乐 · 音效', 'zh-tw': '音樂 · 音效', ko: '음악 · 사운드' })}</div>
+                            <div class="credits-name">${ct({ es: 'archerlab', ja: 'archerlab', en: 'archerlab', fr: 'archerlab', de: 'archerlab', pt: 'archerlab', zh: 'ArcherLab', 'zh-tw': 'ArcherLab', ko: 'archerlab' })}</div>
                         </div>
                         <div class="credits-divider">─ ─ ─</div>
                         <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Producción', ja: '制作', en: 'Production', fr: 'Production', de: 'Produktion', pt: 'Produção', zh: '制作', ko: '제작' })}</div>
-                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim', ja: 'archerlab · Yujin Kim', en: 'archerlab · Yujin Kim', fr: 'archerlab · Yujin Kim', de: 'archerlab · Yujin Kim', pt: 'archerlab · Yujin Kim', zh: 'ArcherLab', ko: 'archerlab · 김유진' })}</div>
+                            <div class="credits-role">${ct({ es: 'Personajes', ja: '登場人物', en: 'Characters', fr: 'Personnages', de: 'Charaktere', pt: 'Personagens', zh: '登场人物', 'zh-tw': '登場人物', ko: '등장인물' })}</div>
+                            <div class="credits-name">${ct({ es: 'Seoyeon · Yuna · Dain', ja: 'ソヨン · ユナ · ダイン', en: 'Seoyeon · Yuna · Dain', fr: 'Seoyeon · Yuna · Dain', de: 'Seoyeon · Yuna · Dain', pt: 'Seoyeon · Yuna · Dain', zh: '书妍 · 由娜 · 多因', 'zh-tw': '書妍 · 由娜 · 多因', ko: '서연 · 유나 · 다인' })}</div>
+                            <div class="credits-name">${ct({ es: 'Enfermera escolar · Profesora tutora', ja: '保健室の先生・担任の先生', en: 'School Nurse · Homeroom Teacher', fr: 'Infirmière scolaire · Professeure principale', de: 'Schulkrankenschwester · Klassenlehrerin', pt: 'Enfermeira escolar · Professora da turma', zh: '保健老师 · 班主任', 'zh-tw': '保健老師 · 班主任', ko: '보건선생님 · 담임선생님' })}</div>
                         </div>
                         <div class="credits-divider">─ ─ ─</div>
                         <div class="credits-section">
-                            <div class="credits-role">${ct({ es: 'Agradecimientos especiales', ja: 'スペシャルサンクス', en: 'Special Thanks', fr: 'Remerciements', de: 'Besonderer Dank', pt: 'Agradecimentos especiais', zh: '特别鸣谢', ko: 'Special Thanks' })}</div>
-                            <div class="credits-name">${ct({ es: '¡Gracias por jugar!', ja: 'プレイしていただき、ありがとうございました。', en: 'Thank you for playing!', fr: 'Merci d\'avoir joué !', de: 'Vielen Dank fürs Spielen!', pt: 'Obrigado por jogar!', zh: '谢谢你来玩！', ko: '플레이해 주신 여러분께' })}</div>
-                            <div class="credits-name">${ct({ es: 'Te lo agradecemos de corazón.', ja: '心より感謝申し上げます。', en: 'We truly appreciate your support.', fr: 'Merci du fond du cœur.', de: 'Wir danken dir von Herzen.', pt: 'Agradecemos de coração.', zh: '衷心感谢你的支持。', ko: '진심으로 감사드립니다' })}</div>
+                            <div class="credits-role">${ct({ es: 'Producción', ja: '制作', en: 'Production', fr: 'Production', de: 'Produktion', pt: 'Produção', zh: '制作', 'zh-tw': '製作', ko: '제작' })}</div>
+                            <div class="credits-name">${ct({ es: 'archerlab · Yujin Kim', ja: 'archerlab · Yujin Kim', en: 'archerlab · Yujin Kim', fr: 'archerlab · Yujin Kim', de: 'archerlab · Yujin Kim', pt: 'archerlab · Yujin Kim', zh: 'ArcherLab', 'zh-tw': 'ArcherLab', ko: 'archerlab · 김유진' })}</div>
+                        </div>
+                        <div class="credits-divider">─ ─ ─</div>
+                        <div class="credits-section">
+                            <div class="credits-role">${ct({ es: 'Agradecimientos especiales', ja: 'スペシャルサンクス', en: 'Special Thanks', fr: 'Remerciements', de: 'Besonderer Dank', pt: 'Agradecimentos especiais', zh: '特别鸣谢', 'zh-tw': '特別鳴謝', ko: 'Special Thanks' })}</div>
+                            <div class="credits-name">${ct({ es: '¡Gracias por jugar!', ja: 'プレイしていただき、ありがとうございました。', en: 'Thank you for playing!', fr: 'Merci d\'avoir joué !', de: 'Vielen Dank fürs Spielen!', pt: 'Obrigado por jogar!', zh: '谢谢你来玩！', 'zh-tw': '謝謝你來玩！', ko: '플레이해 주신 여러분께' })}</div>
+                            <div class="credits-name">${ct({ es: 'Te lo agradecemos de corazón.', ja: '心より感謝申し上げます。', en: 'We truly appreciate your support.', fr: 'Merci du fond du cœur.', de: 'Wir danken dir von Herzen.', pt: 'Agradecemos de coração.', zh: '衷心感谢你的支持。', 'zh-tw': '衷心感謝你的支持。', ko: '진심으로 감사드립니다' })}</div>
                         </div>
                         <div class="credits-spacer"></div>
                         <div class="credits-final">Cupid © 2026 ArcherLab</div>
-                        <div class="credits-final">${ct({ es: 'Gracias por jugar', ja: 'プレイしていただき、ありがとうございました', en: 'Thank you for playing', fr: 'Merci d\'avoir joué', de: 'Vielen Dank fürs Spielen', pt: 'Obrigado por jogar', zh: '感谢游玩', ko: '플레이해 주셔서 감사합니다' })}</div>
+                        <div class="credits-final">${ct({ es: 'Gracias por jugar', ja: 'プレイしていただき、ありがとうございました', en: 'Thank you for playing', fr: 'Merci d\'avoir joué', de: 'Vielen Dank fürs Spielen', pt: 'Obrigado por jogar', zh: '感谢游玩', 'zh-tw': '感謝遊玩', ko: '플레이해 주셔서 감사합니다' })}</div>
                         <div class="credits-spacer"></div>
                     </div>`;
                 document.getElementById('game-container').appendChild(creditsLayer);

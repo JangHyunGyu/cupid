@@ -115,7 +115,7 @@ class CGRenderer {
                     </div>
                     <div class="card-info">
                         <h4>${cg.name}</h4>
-                        <p>${unlocked ? (cg.character || '') : ({ ko: '미해금', en: 'Locked', es: 'Bloqueado', ja: '未解放', fr: 'Verrouillé', de: 'Gesperrt', pt: 'Bloqueado', zh: '未解锁' }[this.ui.lang] || 'Locked')}</p>
+                        <p>${unlocked ? (cg.character || '') : ({ ko: '미해금', en: 'Locked', es: 'Bloqueado', ja: '未解放', fr: 'Verrouillé', de: 'Gesperrt', pt: 'Bloqueado', zh: '未解锁', 'zh-tw': '未解鎖' }[this.ui.lang] || 'Locked')}</p>
                     </div>
                 </div>
             `;
