@@ -365,8 +365,8 @@
             "assets/images/characters/dain_climax_02.png",
             "assets/characters/dain/expressions/climax/02/sprite.png"
           ],
-          "bytes": 835767,
-          "sha256": "fa7ccae9b078e285ce20349d03906c7b26f755253e840cdb462dd264039c548a"
+          "bytes": 2945045,
+          "sha256": "df2045888a467f6d0c51bd0377b9cd4919d0e56a483e47c28ea98d3aacc64524"
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/climax/02/sprite.webp",
@@ -374,8 +374,8 @@
             "assets/images/characters/dain_climax_02.webp",
             "assets/characters/dain/expressions/climax/02/sprite.webp"
           ],
-          "bytes": 146887,
-          "sha256": "3ff304c91f6f599639afc50031b295a80fcdf1dd8521de2424ac5658a1d4f004"
+          "bytes": 300477,
+          "sha256": "ec471faa1bcc409a21fa99933055d8c5e243169a1d63243fffca73a5a5d41eb5"
         }
       }
     },
@@ -392,8 +392,8 @@
             "assets/images/characters/dain_climax_03.png",
             "assets/characters/dain/expressions/climax/03/sprite.png"
           ],
-          "bytes": 815274,
-          "sha256": "547a9f52d202644ba57febf97136e36738b4487612781eefcbd153ad4dd92299"
+          "bytes": 3117449,
+          "sha256": "c2ce4b710f8d7c5412ce2242dd9aa09ce00d4c9422a3ad9d688812f3e0ecca35"
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/climax/03/sprite.webp",
@@ -401,8 +401,8 @@
             "assets/images/characters/dain_climax_03.webp",
             "assets/characters/dain/expressions/climax/03/sprite.webp"
           ],
-          "bytes": 144183,
-          "sha256": "5bf1d9246a8710937bcc61c57d8a8a6499a76bf0bd37f9dc56a0272ee62939b3"
+          "bytes": 310109,
+          "sha256": "64551414ef2f9617635d1766c6681157e26a75876f62cae60e7f00f54950b163"
         }
       }
     },
@@ -419,8 +419,8 @@
             "assets/images/characters/dain_climax_04.png",
             "assets/characters/dain/expressions/climax/04/sprite.png"
           ],
-          "bytes": 765140,
-          "sha256": "3b429da2736cb5c6fa1e9e6f4bcd9d413f5afa49b584b091c7bf736c3fba5355"
+          "bytes": 2554437,
+          "sha256": "55b1c1a743877d0a90c2137565d5f6b300818773c445415ce9aab971355d7b01"
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/climax/04/sprite.webp",
@@ -428,8 +428,8 @@
             "assets/images/characters/dain_climax_04.webp",
             "assets/characters/dain/expressions/climax/04/sprite.webp"
           ],
-          "bytes": 107291,
-          "sha256": "be06cf727d68778bfbdc1465e3d5655930eb3201d289cbd44f5f6014018180bc"
+          "bytes": 289345,
+          "sha256": "75c0df562f45369a3ce7acfb5bbfb0522d7a7e7c1051570b5d9ce1244352321e"
         }
       }
     },
@@ -473,8 +473,8 @@
             "assets/images/characters/dain_climax_06.png",
             "assets/characters/dain/expressions/climax/06/sprite.png"
           ],
-          "bytes": 805778,
-          "sha256": "8a8496072a3e23f7b8da96bbc70a5ec3d802c5d475a8fcbb9356ff64643bb770"
+          "bytes": 2728331,
+          "sha256": "f3e5999cddea1180c073aeada82c0396fcd1efebf1e23ab6b353a6f675191421"
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/climax/06/sprite.webp",
@@ -482,8 +482,8 @@
             "assets/images/characters/dain_climax_06.webp",
             "assets/characters/dain/expressions/climax/06/sprite.webp"
           ],
-          "bytes": 115017,
-          "sha256": "f277eb7ad09ef7d7c1b80459fcb7772e46d01d45ecd25ab8455c14416f8f1be2"
+          "bytes": 298969,
+          "sha256": "f093d514bf2c83a267ac9f861a05ccb4c6cfebb9d00055a37c9dbcc08b38d529"
         }
       }
     },
@@ -527,8 +527,8 @@
             "assets/images/characters/dain_climax_08.png",
             "assets/characters/dain/expressions/climax/08/sprite.png"
           ],
-          "bytes": 724262,
-          "sha256": "faa15f4a72c10d0a1db98f73362b1506bd505639cf94a1005cdd200dfb88a71e"
+          "bytes": 2523173,
+          "sha256": "203a0c2971da1b0494cc75967238cb9a3dbc5d30ff9723c7ed875ed00ac7fc6c"
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/climax/08/sprite.webp",
@@ -536,8 +536,8 @@
             "assets/images/characters/dain_climax_08.webp",
             "assets/characters/dain/expressions/climax/08/sprite.webp"
           ],
-          "bytes": 102321,
-          "sha256": "8eb60dfd6b9ca8f22a5f8eac4f7781d1fd6d78124dde9274089ae4de8d5899b0"
+          "bytes": 283907,
+          "sha256": "41a9e02a52138e12ca552fa61731c1dea6ca14dfce4db1d9e47a4088e2a8200a"
         }
       }
     },
@@ -581,8 +581,8 @@
             "assets/images/characters/dain_climax_10.png",
             "assets/characters/dain/expressions/climax/10/sprite.png"
           ],
-          "bytes": 733411,
-          "sha256": "575ea594d1eb658518358932e419bc16e838f2e0e07711d574fdada5deb608cd"
+          "bytes": 3484578,
+          "sha256": "0bca8a6ef3643b51a26c4889b6b23cba775baf343191ea965870006f054fc000"
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/climax/10/sprite.webp",
@@ -590,8 +590,8 @@
             "assets/images/characters/dain_climax_10.webp",
             "assets/characters/dain/expressions/climax/10/sprite.webp"
           ],
-          "bytes": 100225,
-          "sha256": "185f263a3d171072d4a7dfbb7130e1a5720606558b11d67144c15ed61e428da4"
+          "bytes": 379141,
+          "sha256": "573df3802a0a7da21cc51d965d606e7bd9ebbbecf6ca1ba38f5d26cf360eba52"
         }
       }
     },
@@ -3762,8 +3762,8 @@
             "assets/images/characters/haeun_climax.png",
             "assets/characters/haeun/expressions/climax/01/sprite.png"
           ],
-          "sha256": "485a5ad765a67fac994b9a277a1749dab122bcd6cc219bedc2bbb1f698c074cb",
-          "bytes": 663609
+          "sha256": "59a606c68594613395b4a8852d8ddae3a6d42882a6089c5e355d333f91a6b854",
+          "bytes": 2750124
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/climax/01/sprite.webp",
@@ -3771,8 +3771,8 @@
             "assets/images/characters/haeun_climax.webp",
             "assets/characters/haeun/expressions/climax/01/sprite.webp"
           ],
-          "sha256": "c2d5ba82a47b1ea7fa2a4076c4c42543e76f5a35fc74490c887257229b553e5c",
-          "bytes": 84567
+          "sha256": "4c7b610276e007768d8083c1c0d5d506db899b4c06a6ca5cd7d5f3d833c72e55",
+          "bytes": 263791
         }
       }
     },
@@ -3843,8 +3843,8 @@
             "assets/images/characters/haeun_climax_04.png",
             "assets/characters/haeun/expressions/climax/04/sprite.png"
           ],
-          "bytes": 637852,
-          "sha256": "ddda06de8c20d763c5dba189493fbe1b66699e6cede89d239e8b68602216a65c"
+          "bytes": 2647429,
+          "sha256": "13e677cdf7dad72f692190a57576b5d6be31ed848aa58022d6047ad4479d72b4"
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/climax/04/sprite.webp",
@@ -3852,8 +3852,8 @@
             "assets/images/characters/haeun_climax_04.webp",
             "assets/characters/haeun/expressions/climax/04/sprite.webp"
           ],
-          "bytes": 82375,
-          "sha256": "aaa4586225056afa44c15951edfba0e0a398cdf1fdd95a371ff1a5f084298440"
+          "bytes": 257597,
+          "sha256": "884631178815da867db908725cc64ecc1151e8bb3cf66954e0999f85df7c54b6"
         }
       }
     },
@@ -3870,8 +3870,8 @@
             "assets/images/characters/haeun_climax_05.png",
             "assets/characters/haeun/expressions/climax/05/sprite.png"
           ],
-          "bytes": 672243,
-          "sha256": "de9bfae164300deecfd943506141cc3c059342d1aa41cf9c37ae56e19ff4752d"
+          "bytes": 2631983,
+          "sha256": "165b06d423c3bde473c9cdea69c78d279d24e6d560d56522332ff176c5ce7214"
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/climax/05/sprite.webp",
@@ -3879,8 +3879,8 @@
             "assets/images/characters/haeun_climax_05.webp",
             "assets/characters/haeun/expressions/climax/05/sprite.webp"
           ],
-          "bytes": 90433,
-          "sha256": "d1bc502c2a89a30793639b3aedb1b36fd57fbf6f45d3740ecd4d07134fafba3b"
+          "bytes": 255441,
+          "sha256": "b90ce56ef451d2fa8202fd9d2809fb7cb5253453b05940a7f267cedcdc63aee4"
         }
       }
     },
@@ -3951,8 +3951,8 @@
             "assets/images/characters/haeun_climax_08.png",
             "assets/characters/haeun/expressions/climax/08/sprite.png"
           ],
-          "bytes": 689928,
-          "sha256": "8875a7c63f94f4969c73d597364c3f10aaf30adb480767f82c480b33311dcef0"
+          "bytes": 2335954,
+          "sha256": "e27ccab4caf08a3b6643ff47e8d89be366835cfa7958b2bba8d11f85536f4d7f"
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/climax/08/sprite.webp",
@@ -3960,8 +3960,8 @@
             "assets/images/characters/haeun_climax_08.webp",
             "assets/characters/haeun/expressions/climax/08/sprite.webp"
           ],
-          "bytes": 88099,
-          "sha256": "d10be4faf94e1e3e018479ddc2bf6d408f0d8ec6ec85a409f21921aae31cffc2"
+          "bytes": 219057,
+          "sha256": "194342fff4c05badc3ae2937821ae0fb45cf91502c27d8a6bce69399cce55667"
         }
       }
     },
@@ -6012,8 +6012,8 @@
             "assets/images/characters/minsu_climax_04.png",
             "assets/characters/minsu/expressions/climax/04/sprite.png"
           ],
-          "bytes": 846637,
-          "sha256": "34741dc122554f63f1b30e01c2af74fc9da05e809a63c7ff4e064a25971a7545"
+          "bytes": 3494107,
+          "sha256": "37cc33f93885bc93dbdb30ca80a139e38f0d41de594641c8ba0b2e79f4a717fd"
         },
         "sprite.webp": {
           "source": "assets/characters/minsu/expressions/climax/04/sprite.webp",
@@ -6021,8 +6021,8 @@
             "assets/images/characters/minsu_climax_04.webp",
             "assets/characters/minsu/expressions/climax/04/sprite.webp"
           ],
-          "bytes": 86555,
-          "sha256": "9a77a26a50ed25281446f98a2ffa7a15dd0938f37b2413004453961e0a1e81a2"
+          "bytes": 274401,
+          "sha256": "2ba5fa68f7bb7ce237249b46490cb9106e1a56a71a5532d2dea6b34ed0f85c98"
         }
       }
     },
@@ -6066,8 +6066,8 @@
             "assets/images/characters/minsu_climax_06.png",
             "assets/characters/minsu/expressions/climax/06/sprite.png"
           ],
-          "bytes": 3065757,
-          "sha256": "8dc5062e956d9b6ac4daab48c254699a8959d135ebfaa297a75109a717c2e82c"
+          "bytes": 3475034,
+          "sha256": "6f7f19261a894a6863d90f36625d0a9e594f8f108e494c4740e3074c7c384f83"
         },
         "sprite.webp": {
           "source": "assets/characters/minsu/expressions/climax/06/sprite.webp",
@@ -6075,8 +6075,8 @@
             "assets/images/characters/minsu_climax_06.webp",
             "assets/characters/minsu/expressions/climax/06/sprite.webp"
           ],
-          "bytes": 384623,
-          "sha256": "5627de9469150cc77c05821df34aeb97a64d979da5d53c26af5a95ef054f3264"
+          "bytes": 315599,
+          "sha256": "43e72dc0c275b518d7f78a3d06f8085cce854ba9a8fab2727cab6d6314cd6563"
         }
       }
     },
@@ -17190,8 +17190,8 @@
             "assets/images/characters/yuna_climax_03.png",
             "assets/characters/yuna/expressions/climax/03/sprite.png"
           ],
-          "bytes": 878891,
-          "sha256": "66aa7e03ed6022ea1a7d9c9d116e22ce62e735c3dba4d3cacb6a36fda1a0221b"
+          "bytes": 2968573,
+          "sha256": "5ad94f7a7527da6932d933b4c2650ab098e0615c223a890b26f94f8bf27f6755"
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/climax/03/sprite.webp",
@@ -17199,8 +17199,8 @@
             "assets/images/characters/yuna_climax_03.webp",
             "assets/characters/yuna/expressions/climax/03/sprite.webp"
           ],
-          "bytes": 129917,
-          "sha256": "ae431814efb4b424aea5ccac95cf627d9a9fe2ae966aa823adb23dde7a979e4a"
+          "bytes": 349839,
+          "sha256": "5186fc1a773ba2be96c86a828edbcf6be3232ac3cc0982c63c5bf9c7e40c2586"
         }
       }
     },
@@ -17217,8 +17217,8 @@
             "assets/images/characters/yuna_climax_04.png",
             "assets/characters/yuna/expressions/climax/04/sprite.png"
           ],
-          "bytes": 928584,
-          "sha256": "ca5bbe6b0eea3a0ed31009fb0fea1c3766b1d761849a8c3e66ffc9266ce987d0"
+          "bytes": 2914444,
+          "sha256": "eda14a267c00c8b2c04ccba36b1adf9cdbd29f440f3751bcc3b15614e6d85852"
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/climax/04/sprite.webp",
@@ -17226,8 +17226,8 @@
             "assets/images/characters/yuna_climax_04.webp",
             "assets/characters/yuna/expressions/climax/04/sprite.webp"
           ],
-          "bytes": 134895,
-          "sha256": "330d7a93502cc388a744c9a1a05aa395c84a2a0df4abf2a9a433125052361d85"
+          "bytes": 335307,
+          "sha256": "80a7952425a2a15631d9ecaf9d66b7322b479318583c89b9d5f8d59b3265c710"
         }
       }
     },
@@ -17244,8 +17244,8 @@
             "assets/images/characters/yuna_climax_05.png",
             "assets/characters/yuna/expressions/climax/05/sprite.png"
           ],
-          "bytes": 973048,
-          "sha256": "e75fe70ba01cd3a745c512e09ed427cfdb3580d3c01b33c69d194f5087c38d10"
+          "bytes": 2654407,
+          "sha256": "3bf4398b2d5bed6296f6c1b3d4ae1d77da35e23142a0807d5d0b412c581ca067"
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/climax/05/sprite.webp",
@@ -17253,8 +17253,8 @@
             "assets/images/characters/yuna_climax_05.webp",
             "assets/characters/yuna/expressions/climax/05/sprite.webp"
           ],
-          "bytes": 146817,
-          "sha256": "f70ac8054630bb809a646ee78040a67a23c6eda566544dbc5b78d72759eb0550"
+          "bytes": 293845,
+          "sha256": "dd6eeaf518fce14ce067c489e39e48d1d42936c26d504f52db946fb107757777"
         }
       }
     },
