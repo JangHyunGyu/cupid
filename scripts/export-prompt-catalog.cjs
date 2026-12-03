@@ -8,6 +8,9 @@ const { pathToFileURL } = require('node:url');
 const ROOT = path.resolve(__dirname, '..');
 const HAREM_ROOT = path.resolve(ROOT, '../harem');
 const CUPID_LANGS = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
+const KO_DEFAULTS = fs.existsSync(path.join(HAREM_ROOT, 'config/prompt-catalog-ko-defaults.json'))
+  ? JSON.parse(fs.readFileSync(path.join(HAREM_ROOT, 'config/prompt-catalog-ko-defaults.json'), 'utf8'))
+  : {};
 
 function parseOutArg(argv = process.argv.slice(2)) {
   const outIdx = argv.indexOf('--out');
@@ -40,15 +43,42 @@ function sortLangKeys(keys = []) {
   });
 }
 
+function inferCupidCategory(group = '') {
+  if (group === 'common.server') return 'server';
+  if (group === 'individual.characters') return 'characters';
+  if (group === 'individual.gallery') return 'gallery';
+  if (group === 'individual.scenes') return 'scenes';
+  return 'common_client';
+}
+
+function fillFallbackLangs(rawLangs = {}, targetLangs = CUPID_LANGS) {
+  const langs = {};
+  const fallbackLangs = [];
+  const enFallback = String(rawLangs.en || rawLangs.ko || '');
+  for (const l of targetLangs) {
+    const val = typeof rawLangs[l] === 'string' ? rawLangs[l] : '';
+    if (val) {
+      langs[l] = val;
+    } else if (enFallback) {
+      langs[l] = enFallback;
+      if (l !== 'en' && l !== 'ko') fallbackLangs.push(l);
+    }
+  }
+  return { langs, fallbackLangs };
+}
+
 function makeItem({
   scope,
+  category = '',
   group,
   promptKey,
   label,
   description = '',
   entityId = '',
+  entityLabel = '',
   field = '',
   langs = {},
+  fallbackLangs = [],
   sourceFile = '',
   notes = '',
 }) {
@@ -59,17 +89,21 @@ function makeItem({
     }
   }
   const availableLangs = sortLangKeys(Object.keys(cleanLangs));
+  const cleanFallbacks = sortLangKeys((fallbackLangs || []).filter((l) => Boolean(cleanLangs[l])));
   return {
     id: `${scope}|${promptKey}`,
     scope,
+    category: category || inferCupidCategory(group),
     group,
     promptKey,
     label,
     description,
     entityId,
+    entityLabel,
     field,
     langs: cleanLangs,
     availableLangs,
+    fallbackLangs: cleanFallbacks,
     placeholders: extractPlaceholders(Object.values(cleanLangs)),
     sourceFile,
     notes,
@@ -152,31 +186,45 @@ function extractCommonClientItems(rt) {
   };
 
   // common.client.main (prompts.js)
-  addPerLang('common.client.main', 'client.languageQualityGuard', '언어 품질 가드 (languageQualityGuard)', '출력 언어별 문장 품질 지침', 'assets/js/prompts.js', (l) => prompts.getLanguageQualityGuard(l));
-  addPerLang('common.client.main', 'client.nativeAntiTranslationGuard', '번역투 차단 가드 (nativeAntiTranslationGuard)', '번역투 문장 방지 가드', 'assets/js/prompts.js', (l) => prompts.getNativeAntiTranslationGuard(l));
-  addPerLang('common.client.main', 'client.nativeStylePolishGuard', '원어민 문체 가드 (nativeStylePolishGuard)', '원어민 말맛·호흡 다듬기 지침', 'assets/js/prompts.js', (l) => prompts.getNativeStylePolishGuard(l, 'Seoyeon', ''));
-  addPerLang('common.client.main', 'client.livingInitiativeCore', '살아있는 인물 주도성 코어 (livingInitiativeCore)', '캐릭터 능동적 장면 주도 규칙', 'assets/js/prompts.js', (l) => prompts.buildCupidLivingInitiativeCore(l));
-  addPerLang('common.client.main', 'client.lowInformationContinuationRule', '짧은 계속 입력 지침 (lowInformationContinuationRule)', '"...", "응" 등 짧은 입력 시 이어가기 규칙', 'assets/js/prompts.js', (l) => prompts.buildCupidLowInformationContinuationRule('...', l));
-  addPerLang('common.client.main', 'client.emotionalRangeRule', '감정 스펙트럼 규칙 (emotionalRangeRule)', '캐릭터 감정 변화·표현 폭 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidEmotionalRangeRule(l));
-  addPerLang('common.client.main', 'client.adultVocalizationRule', '성인 장면 발성·호흡 규칙 (adultVocalizationRule)', '성인 친밀 장면의 대사·신음 자연스러움 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidAdultVocalizationRule(l));
-  addPerLang('common.client.main', 'client.consensualAdultRoleplayRule', '합의된 성인 역할극 규칙 (consensualAdultRoleplayRule)', '성인 친밀·성적 장면 서술 계약', 'assets/js/prompts.js', (l) => prompts.buildCupidConsensualAdultRoleplayRule(l));
-  addPerLang('common.client.main', 'client.koreanBanmalRule', '한국어 반말·말투 규칙 (koreanBanmalRule)', '한국어 반말/존댓말 거리감 유지 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidKoreanBanmalRule(l, '{charName}'), ['ko']);
-  addPerLang('common.client.main', 'client.thirdPersonAdultCameraRule', '3인칭 성인 시점 카메라 규칙 (thirdPersonAdultCameraRule)', '본편 3인칭 시점·체온/접촉 서술 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidThirdPersonAdultCameraRule(l));
-  addPerLang('common.client.main', 'client.temptationRomanceGuidance', '유혹·로맨스 심화 가이던스 (temptationRomanceGuidance)', '유혹/친밀 이벤트 진행 가이던스', 'assets/js/prompts.js', (l) => prompts.buildCupidTemptationRomanceGuidance(l));
-  addPerLang('common.client.main', 'client.temptationSceneCanonRule', '유혹 장면 정본 규칙 (temptationSceneCanonRule)', '유혹 씬 일관성 유지 규칙', 'assets/js/prompts.js', (l) => prompts.buildCupidTemptationSceneCanonRule(l));
+  addPerLang('common.client.main', 'client.languageQualityGuard', '언어 품질 가드 (languageQualityGuard)', '출력 언어별 문체 자연스러움·어법 일관성을 지키는 기본 품질 가드', 'assets/js/prompts.js', (l) => prompts.getLanguageQualityGuard(l));
+  addPerLang('common.client.main', 'client.nativeAntiTranslationGuard', '번역투 차단 가드 (nativeAntiTranslationGuard)', '번역투 문장·어색한 직역을 방지하는 원어민 문장 가드', 'assets/js/prompts.js', (l) => prompts.getNativeAntiTranslationGuard(l));
+  addPerLang(
+    'common.client.main',
+    'client.nativeStylePolishGuard',
+    '원어민 문체 가드 (nativeStylePolishGuard)',
+    '원어민 구어 호흡·말맛·감각 다듬기 지침 (한국어 기본값 포함 9개국어)',
+    'assets/js/prompts.js',
+    (l) => {
+      const val = prompts.getNativeStylePolishGuard(l, 'Seoyeon', '');
+      if (l === 'ko' && !val) return String(KO_DEFAULTS['cupid.client.nativeStylePolishGuard'] || '');
+      return val;
+    }
+  );
+  addPerLang('common.client.main', 'client.livingInitiativeCore', '살아있는 인물 주도성 코어 (livingInitiativeCore)', '캐릭터가 수동 대기하지 않고 능동적으로 장면을 이끄는 핵심 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidLivingInitiativeCore(l));
+  addPerLang('common.client.main', 'client.lowInformationContinuationRule', '짧은 계속 입력 지침 (lowInformationContinuationRule)', '"...", "응" 등 짧은 입력에도 장면 흐름을 자연스럽게 이어가는 규칙', 'assets/js/prompts.js', (l) => prompts.buildCupidLowInformationContinuationRule('...', l));
+  addPerLang('common.client.main', 'client.emotionalRangeRule', '감정 스펙트럼 규칙 (emotionalRangeRule)', '고정된 표정/톤 대신 상황별 감정 변화 폭을 넓혀 주는 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidEmotionalRangeRule(l));
+  addPerLang('common.client.main', 'client.adultVocalizationRule', '성인 장면 발성·호흡 규칙 (adultVocalizationRule)', '성인 친밀 장면의 대사·신음·호흡을 캐릭터답게 유지하는 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidAdultVocalizationRule(l));
+  addPerLang('common.client.main', 'client.consensualAdultRoleplayRule', '합의된 성인 역할극 규칙 (consensualAdultRoleplayRule)', '본편/갤러리 성인 친밀·성적 장면의 동의 및 서술 계약', 'assets/js/prompts.js', (l) => prompts.buildCupidConsensualAdultRoleplayRule(l));
+  addPerLang('common.client.main', 'client.koreanBanmalRule', '한국어 반말·말투 규칙 (koreanBanmalRule)', '한국어 반말/존댓말 거리감을 끝까지 유지하는 한국어 전용 규칙', 'assets/js/prompts.js', (l) => prompts.buildCupidKoreanBanmalRule(l, '{charName}'), ['ko'], '한국어 페이지 전용 규칙 (다른 언어 미적용)');
+  addPerLang('common.client.main', 'client.thirdPersonAdultCameraRule', '3인칭 성인 시점 카메라 규칙 (thirdPersonAdultCameraRule)', '본편 3인칭 시점·체온/접촉 서술을 선명하게 묘사하는 지침', 'assets/js/prompts.js', (l) => prompts.buildCupidThirdPersonAdultCameraRule(l));
+  addPerLang('common.client.main', 'client.temptationRomanceGuidance', '유혹·로맨스 심화 가이던스 (temptationRomanceGuidance)', '유혹/친밀 이벤트 진행 시 로맨틱 긴장감 고조 가이던스', 'assets/js/prompts.js', (l) => prompts.buildCupidTemptationRomanceGuidance(l));
+  addPerLang('common.client.main', 'client.temptationSceneCanonRule', '유혹 장면 정본 규칙 (temptationSceneCanonRule)', '유혹 씬에서 캐릭터 원래 성격과 관계 설정 일관성을 지키는 규칙', 'assets/js/prompts.js', (l) => prompts.buildCupidTemptationSceneCanonRule(l));
 
   if (prompts.CUPID_GALLERY_ADULT_CHARACTER_CONTRAST) {
+    const contrastFilled = fillFallbackLangs({
+      ko: String(prompts.CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.ko || ''),
+      en: String(prompts.CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.en || ''),
+    });
     items.push(makeItem({
       scope: 'common',
+      category: 'common_client',
       group: 'common.client.main',
       promptKey: 'client.galleryAdultCharacterContrast',
       label: '갤러리 히로인 대비 성향 (GALLERY_ADULT_CHARACTER_CONTRAST)',
-      description: '갤러리 성인 모드 시 5인 히로인의 대조적 반응 요약',
+      description: '갤러리 성인 모드 시 5인 히로인의 서로 다른 성격/스킨십 대비 요약 (9개국어 동기화)',
       field: 'galleryAdultCharacterContrast',
-      langs: {
-        ko: String(prompts.CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.ko || ''),
-        en: String(prompts.CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.en || ''),
-      },
+      langs: contrastFilled.langs,
+      fallbackLangs: contrastFilled.fallbackLangs,
       sourceFile: 'assets/js/prompts.js',
     }));
   }
@@ -262,85 +310,115 @@ globalThis.__cupidServerHelpers = {
   const h = sandbox.__cupidServerHelpers;
   const items = [];
 
-  const guardLangs = {};
+  const guardRaw = {
+    ko: String(KO_DEFAULTS['server.cupidNativeQualityGuard'] || ''),
+  };
   for (const lang of CUPID_LANGS) {
-    guardLangs[lang] = String(h.buildCupidNativeQualityGuard([], { appType: 'cupid', outputLanguage: lang }) || '');
+    if (lang === 'ko') continue;
+    guardRaw[lang] = String(h.buildCupidNativeQualityGuard([], { appType: 'cupid', outputLanguage: lang }) || '');
   }
+  const guardFilled = fillFallbackLangs(guardRaw);
   items.push(makeItem({
     scope: 'common',
+    category: 'server',
     group: 'common.server',
     promptKey: 'server.cupidNativeQualityGuard',
     label: 'Cupid 원어민 문체·응답 품질 가드 (cupidNativeQualityGuard)',
-    description: 'openrouter-worker가 Cupid 모든 언어 응답에 삽입하는 원어민 문체 가드',
+    description: 'openrouter-worker가 Cupid 9개국어 응답 생성 시 원어민 문체와 JSON 형식을 강제하는 최상단 가드',
     field: 'cupidNativeQualityGuard',
-    langs: guardLangs,
+    langs: guardFilled.langs,
+    fallbackLangs: guardFilled.fallbackLangs,
     sourceFile: '../harem/assets/js/openrouter-worker.js',
   }));
 
-  items.push(makeItem({
-    scope: 'common',
-    group: 'common.server',
+  const makeMultilingualCupidServer = ({ promptKey, label, description, field, rawEn, sourceFile, notes = '' }) => {
+    const filled = fillFallbackLangs({
+      ko: String(KO_DEFAULTS[promptKey] || ''),
+      en: String(rawEn || ''),
+    });
+    return makeItem({
+      scope: 'common',
+      category: 'server',
+      group: 'common.server',
+      promptKey,
+      label,
+      description,
+      field,
+      langs: filled.langs,
+      fallbackLangs: filled.fallbackLangs,
+      sourceFile,
+      notes,
+    });
+  };
+
+  items.push(makeMultilingualCupidServer({
     promptKey: 'server.cupidStoryDecisionRules',
     label: 'Cupid 스토리 호감도 판정 규칙 (CUPID_STORY_DECISION_RULES)',
-    description: '본편/갤러리 호감도 결정 모델 루브릭',
+    description: '본편/갤러리 호감도 평가 모델이 매 턴 유저 입력에 따른 호감도(-20..+3) 변화를 채점하는 루브릭',
     field: 'cupidStoryDecisionRules',
-    langs: { '*': String(affinityMod.CUPID_STORY_DECISION_RULES || '') },
+    rawEn: affinityMod.CUPID_STORY_DECISION_RULES,
     sourceFile: '../harem/assets/js/affinity-decision.js',
   }));
 
   items.push(makeItem({
     scope: 'common',
+    category: 'server',
     group: 'common.server',
     promptKey: 'server.koreanRoleplayStyleRules',
     label: '한국어 원어민 호흡·구어체·감각 스타일 (DEEPSEEK_KOREAN_ROLEPLAY_STYLE_RULES)',
-    description: 'DeepSeek/Gemma 한국어 응답 시 공통 주입되는 한국어 문체 규정',
+    description: 'DeepSeek·Gemma 한국어 응답 시 Pro-drop·구어체·번역투/분열문 금지를 주입하는 한국어 전용 문체 규정',
     field: 'koreanRoleplayStyleRules',
-    langs: { '*': String(polishMod.DEEPSEEK_KOREAN_ROLEPLAY_STYLE_RULES || '') },
+    langs: { ko: String(KO_DEFAULTS['server.koreanRoleplayStyleRules'] || polishMod.DEEPSEEK_KOREAN_ROLEPLAY_STYLE_RULES || '') },
     sourceFile: '../harem/assets/js/korean-room-polish.js',
+    notes: '한국어 페이지 전용 규칙 (다른 언어 미적용)',
   }));
 
-  items.push(makeItem({
-    scope: 'common',
-    group: 'common.server',
+  items.push(makeMultilingualCupidServer({
     promptKey: 'server.roleplayAgencyGuard',
     label: '캐릭터 주도성·존재감 가드 (roleplayAgencyGuard)',
-    description: '현재 장면 주도성 서버 가드',
+    description: '현재 장면에 실재하는 인물 시점 유지·무음 속마음 독심 금지·행위별 동의 판단 서버 가드',
     field: 'roleplayAgencyGuard',
-    langs: { '*': String(h.buildRoleplayAgencyGuard({ appType: 'cupid', outputLanguage: 'ko' }, []) || '') },
+    rawEn: h.buildRoleplayAgencyGuard({ appType: 'cupid', outputLanguage: 'en' }, []),
     sourceFile: '../harem/assets/js/openrouter-worker.js',
   }));
 
-  items.push(makeItem({
-    scope: 'common',
-    group: 'common.server',
+  items.push(makeMultilingualCupidServer({
     promptKey: 'server.inputInterpretationRules',
     label: '유저 입력 물리·현실 판정 규칙 (INPUT_INTERPRETATION_RULES)',
-    description: '유저 입력 망상 분리 및 사실 해석 판정 규칙',
+    description: 'retained_speech_or_action·failed_attempt·imagined_result를 해석해 망상/초능력 조작을 차단하는 규칙',
     field: 'inputInterpretationRules',
-    langs: { '*': String(inputInterpMod.INPUT_INTERPRETATION_RULES || '') },
+    rawEn: inputInterpMod.INPUT_INTERPRETATION_RULES,
     sourceFile: '../harem/assets/js/input-interpretation.js',
   }));
 
-  items.push(makeItem({
-    scope: 'common',
-    group: 'common.server',
+  items.push(makeMultilingualCupidServer({
     promptKey: 'server.inputEffectRules',
     label: '입력 상태 효과·행위 판정 규칙 (INPUT_EFFECT_RULES)',
-    description: '수면/부상/구속 효과 판정 규칙',
+    description: '최면·약물·강제 조작·NPC 소환·결박 시도 등을 효과 무효로 분류할 때 사용하는 입력 효과 판정 규칙',
     field: 'inputEffectRules',
-    langs: { '*': String(inputInterpMod.INPUT_EFFECT_RULES || '') },
+    rawEn: inputInterpMod.INPUT_EFFECT_RULES,
     sourceFile: '../harem/assets/js/input-interpretation.js',
   }));
 
+  const koExprJson = KO_DEFAULTS['server.expressionCriteria'] && typeof KO_DEFAULTS['server.expressionCriteria'] === 'object'
+    ? JSON.stringify(KO_DEFAULTS['server.expressionCriteria'], null, 2)
+    : '';
+  const exprFilled = fillFallbackLangs({
+    ko: koExprJson,
+    en: JSON.stringify(exprCriteriaMod.EXPRESSION_CRITERIA || {}, null, 2),
+  });
   items.push(makeItem({
     scope: 'common',
+    category: 'server',
     group: 'common.server',
     promptKey: 'server.expressionCriteria',
     label: '표정 분류 기준 목록 (EXPRESSION_CRITERIA)',
-    description: 'JSON 객체 형식의 표정 코드별 선택 기준 목록',
+    description: '대화 완료 후 최종 표정 코드를 선택하는 모델에 전달되는 75종 표정별 판정 기준(JSON 객체)',
     field: 'expressionCriteria',
-    langs: { '*': JSON.stringify(exprCriteriaMod.EXPRESSION_CRITERIA || {}, null, 2) },
+    langs: exprFilled.langs,
+    fallbackLangs: exprFilled.fallbackLangs,
     sourceFile: '../harem/assets/js/expression-criteria.js',
+    notes: '유효한 JSON 객체({"표정코드": "설명"}) 형식을 유지하세요.',
   }));
 
   return items;
@@ -389,11 +467,13 @@ function extractIndividualCharacters(rt) {
       if (!Object.keys(langs).length) continue;
       items.push(makeItem({
         scope: 'individual',
+        category: 'characters',
         group: 'individual.characters',
         promptKey: `character.${meta.id}.${sec.field}`,
         label: `${meta.koName} (${meta.id}) · ${sec.label}`,
-        description: `${meta.koName}의 ${sec.label} 프롬프트`,
+        description: `${meta.koName} 본편 캐릭터의 ${sec.label} 프롬프트`,
         entityId: meta.id,
+        entityLabel: meta.koName,
         field: sec.field,
         langs,
         sourceFile: 'assets/js/prompts.js',
@@ -402,13 +482,27 @@ function extractIndividualCharacters(rt) {
 
     // Function-based per-character sections
     const fnSpecs = [
-      { field: 'addressing', label: '호칭 규칙', fn: (l) => prompts.getLocalizedAddressingGuideline(l, meta.id, '') },
-      { field: 'outfitGuard', label: '복장 설정 가드', fn: (l) => prompts.getCharacterOutfitGuard(l, meta.id, meta.koName) },
-      { field: 'canonGuard', label: '정본 설정 가드', fn: (l) => prompts.getCupidCharacterCanonGuard(l, meta.id, meta.koName) },
-      { field: 'adultIntimacy', label: '본편 성인 친밀 성향', fn: (l) => prompts.getCupidCharacterAdultIntimacy(meta.id, meta.koName, l, 'school') },
+      {
+        field: 'addressing',
+        label: '호칭 규칙',
+        desc: `${meta.koName}이(가) 호감도와 관계에 따라 주인공을 부르는 호칭·말높임 규칙`,
+        fn: (l) => {
+          const direct = prompts.getLocalizedAddressingGuideline(l, meta.id, '');
+          if (typeof direct === 'string' && direct.trim()) return direct;
+          const lookedUp = resolveLocalizedCharLookup(promptDataByLang[l], 'addressingGuidelines', meta, l);
+          if (typeof lookedUp === 'string' && lookedUp.trim()) return lookedUp;
+          if (l === 'ko') return '호감도와 관계 변화에 따라 사용자를 자연스럽게 부르세요.';
+          if (l === 'en') return 'Address the user naturally based on affinity and relationship.';
+          return '';
+        },
+      },
+      { field: 'outfitGuard', label: '복장 설정 가드', desc: `${meta.koName}의 계절·장면별 공식 복장과 스탠딩 일관성을 고정하는 가드`, fn: (l) => prompts.getCharacterOutfitGuard(l, meta.id, meta.koName) },
+      { field: 'canonGuard', label: '정본 설정 가드', desc: `${meta.koName}의 가족관계·나이·변치 않는 핵심 사실(Canon)을 잠그는 가드`, fn: (l) => prompts.getCupidCharacterCanonGuard(l, meta.id, meta.koName) },
+      { field: 'adultIntimacy', label: '본편 성인 친밀 성향', desc: `본편 자유대화 성인 장면에서 ${meta.koName}의 반응·선호·묘사 방향`, fn: (l) => prompts.getCupidCharacterAdultIntimacy(meta.id, meta.koName, l, 'school') },
       {
         field: 'voiceExamples',
         label: '말투 예시 대사',
+        desc: `${meta.koName} 고유 어투와 종결어미를 AI가 본뜨도록 주는 예시 문답(JSON)`,
         fn: (l) => {
           const list = prompts.getFreeTalkVoiceExampleList(l, meta.id, meta.koName);
           return Array.isArray(list) && list.length ? JSON.stringify(list, null, 2) : '';
@@ -417,23 +511,27 @@ function extractIndividualCharacters(rt) {
       },
     ];
     for (const spec of fnSpecs) {
-      const langs = {};
+      const rawLangs = {};
       for (const l of CUPID_LANGS) {
         try {
           const val = spec.fn(l);
-          if (typeof val === 'string' && val.trim()) langs[l] = val;
+          if (typeof val === 'string' && val.trim()) rawLangs[l] = val;
         } catch {}
       }
-      if (!Object.keys(langs).length) continue;
+      if (!Object.keys(rawLangs).length) continue;
+      const filled = fillFallbackLangs(rawLangs);
       items.push(makeItem({
         scope: 'individual',
+        category: 'characters',
         group: 'individual.characters',
         promptKey: `character.${meta.id}.${spec.field}`,
         label: `${meta.koName} (${meta.id}) · ${spec.label}`,
-        description: `${meta.koName}의 ${spec.label} 프롬프트`,
+        description: spec.desc,
         entityId: meta.id,
+        entityLabel: meta.koName,
         field: spec.field,
-        langs,
+        langs: filled.langs,
+        fallbackLangs: filled.fallbackLangs,
         sourceFile: 'assets/js/prompts.js',
         notes: spec.notes || '',
       }));
@@ -456,11 +554,13 @@ function extractIndividualGallery(rt) {
     if (Object.keys(langs).length) {
       items.push(makeItem({
         scope: 'individual',
+        category: 'gallery',
         group: 'individual.gallery',
         promptKey: `gallery.${meta.id}.adultIntimacy`,
         label: `[갤러리] ${meta.koName} (${meta.id}) · 성인 친밀/반응 프로필`,
         description: `갤러리 엔딩 이후 ${meta.koName} 성인 친밀·연인 반응 프롬프트`,
         entityId: meta.id,
+        entityLabel: meta.koName,
         field: 'galleryAdultIntimacy',
         langs,
         sourceFile: 'assets/js/prompts.js',
@@ -479,11 +579,13 @@ function extractIndividualGallery(rt) {
         const koPlaceName = place?.names?.ko || place.id;
         items.push(makeItem({
           scope: 'individual',
+          category: 'gallery',
           group: 'individual.gallery',
           promptKey: `outing.${meta.outingKey}.${place.id}`,
           label: `[외출] ${meta.koName} · ${koPlaceName} (${place.id})`,
           description: `${meta.koName} 퍼펙트 엔딩 외출 장소(${koPlaceName}) 분위기·행동 힌트`,
-          entityId: `${meta.outingKey}.${place.id}`,
+          entityId: meta.id,
+          entityLabel: meta.koName,
           field: 'outingHint',
           langs: langsHint,
           sourceFile: 'assets/js/gallery-outings.js',
@@ -610,11 +712,13 @@ function extractIndividualScenes() {
         if (!Object.keys(clean).length) continue;
         items.push(makeItem({
           scope: 'individual',
+          category: 'scenes',
           group: 'individual.scenes',
           promptKey: `haeunStage.${stageKey}`,
           label: `[하은 서사 단계] ${STAGE_LABELS[stageKey] || stageKey} (${stageKey})`,
-          description: `하은 루트 ${stageKey} 진행 시 주입되는 감정 단계 가이던스`,
-          entityId: `Haeun:${stageKey}`,
+          description: `하은 루트 ${STAGE_LABELS[stageKey] || stageKey} 진행 시 주입되는 감정 단계 가이던스`,
+          entityId: 'Haeun',
+          entityLabel: '하은',
           field: 'haeunStage',
           langs: clean,
           sourceFile: 'assets/js/modules/FreeTalkSystem.js',
@@ -640,14 +744,21 @@ async function main() {
   const catalog = {
     app: 'cupid',
     generatedAt: new Date().toISOString(),
+    categories: [
+      { id: 'characters', label: '💕 히로인·교사 (6인)', description: '서연·유나·다인·담임선생님·보건선생님·하은 6인의 본편 성격·상호작용·호칭·복장·정본·성인성향·말투 예시입니다.' },
+      { id: 'gallery', label: '🖼️ 갤러리·외출', description: '퍼펙트 엔딩 이후 해금되는 갤러리 성인 친밀 프로필(5인)과 외출 데이트 장소(20곳) 장면 프롬프트입니다.' },
+      { id: 'scenes', label: '📖 스토리 노드', description: 'day1~day5 본편 시나리오 자유대화 77개 노드의 상황/태도 및 하은 루트 7단계 서사 가이던스입니다.' },
+      { id: 'common_client', label: '🧩 클라이언트 공용', description: 'Cupid 클라이언트(prompts.js / freetalk-core.js / gallery-outings.js)가 매 턴 조립하는 공용 역할극 규칙입니다.' },
+      { id: 'server', label: '⚙️ 서버 공용', description: 'openrouter-worker 및 판정 워커가 Cupid 9개국어 응답·호감도·표정·입력 판정에 적용하는 서버 공용 규칙입니다.' },
+    ],
     groups: [
-      { id: 'common.client.main', scope: 'common', label: '공용 규칙 (prompts.js)', description: '화자/문체/성인/유혹/감정 공통 규칙 (9개 언어)' },
-      { id: 'common.client.core', scope: 'common', label: '공용 코어 (freetalk-core.js)', description: '주도성·갈등 여파·갤러리 사건 런타임 규칙 (9개 언어)' },
-      { id: 'common.client.gallery', scope: 'common', label: '갤러리·외출 공용 (gallery)', description: '갤러리 카메라 규칙 및 외출 템플릿 (9개 언어)' },
-      { id: 'common.server', scope: 'common', label: '서버(OpenRouter) 공용 규칙', description: 'openrouter-worker Cupid 품질·판정·입력·표정 서버 규칙' },
-      { id: 'individual.characters', scope: 'individual', label: '캐릭터 개별 프롬프트 (6인)', description: '서연·유나·다인·담임·보건·하은 9개 언어별 성격·호칭·복장·성인·대사' },
-      { id: 'individual.gallery', scope: 'individual', label: '갤러리·외출 개별 (5인+20장소)', description: '갤러리 성인 프로필 및 외출 데이트 20곳 힌트' },
-      { id: 'individual.scenes', scope: 'individual', label: '시나리오 자유대화 노드 (77+하은7)', description: 'day1~day5 자유대화 77개 노드 상황/태도(9개 언어) + 하은 7단계' },
+      { id: 'individual.characters', category: 'characters', scope: 'individual', label: '캐릭터 개별 프롬프트 (6인)', description: '서연·유나·다인·담임·보건·하은 각 인물의 기본 성격, 대화 지침, 관계 전개, 호칭, 복장, 정본, 말투 예시를 제어합니다.' },
+      { id: 'individual.gallery', category: 'gallery', scope: 'individual', label: '갤러리·외출 개별 (5인+20장소)', description: '갤러리 성인 모드 반응 프로필과 퍼펙트 엔딩 외출 장소 20곳의 분위기·행동 힌트를 제어합니다.' },
+      { id: 'individual.scenes', category: 'scenes', scope: 'individual', label: '시나리오 자유대화 노드 (77+하은7)', description: 'day1~day5 시나리오 자유대화 77개 노드의 상황/태도와 하은 루트 7단계 가이던스를 제어합니다.' },
+      { id: 'common.client.main', category: 'common_client', scope: 'common', label: '공용 규칙 (prompts.js)', description: '화자/문체/성인/유혹/감정/공유인물정보 등 클라이언트 기본 역할극 공용 규칙을 제어합니다.' },
+      { id: 'common.client.core', category: 'common_client', scope: 'common', label: '공용 코어 (freetalk-core.js)', description: '캐릭터 주도성·갈등 여파 잔존·갤러리 관계 사건 런타임 규칙을 제어합니다.' },
+      { id: 'common.client.gallery', category: 'common_client', scope: 'common', label: '갤러리·외출 공용 (gallery)', description: '퍼펙트 엔딩 외출 장소 선택 시 주입되는 공통 데이트 런타임 템플릿입니다.' },
+      { id: 'common.server', category: 'server', scope: 'common', label: '서버(OpenRouter) 공용 규칙', description: 'openrouter-worker의 Cupid 9개국어 원어민 문체 가드·호감도/입력/표정 판정 규칙을 제어합니다.' },
     ],
     counts: {
       total: items.length,
