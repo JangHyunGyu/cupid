@@ -224,7 +224,7 @@ window.__cupidShowGalleryLoadError = function() {
     if (window.CupidRuntimeSupport && !window.CupidRuntimeSupport.supported) return;
     if (window.CupidGalleryLoaderReady) return;
     const basePath = 'assets/js/';
-    const version = '2.9.403';
+    const version = '2.9.404';
     const LOAD_RETRIES = 3;
     const recoveryKey = 'cupid-gallery-load-recovery:' + window.location.pathname;
 
@@ -242,6 +242,7 @@ window.__cupidShowGalleryLoadError = function() {
         'gallery-tips-data.js',
         'gallery-progress.js',
         // 한국어 대화 예시와 공통 프롬프트 규칙
+        'prompt-overrides.js',
         'freetalk-core.js',
         'gallery-outings.js',
         'example-dialogues-ko.js',

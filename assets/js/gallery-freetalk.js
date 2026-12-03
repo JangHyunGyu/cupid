@@ -1071,6 +1071,9 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
         this._removeStagedImage();
 
         // 직전 턴에서 바뀐 현재 호감도와 관계 온도를 시스템 상태에 반영
+        await ((typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function')
+            ? globalThis.ArcherlabPromptOverrides.ensureFresh()
+            : Promise.resolve());
         const currentSystemPrompt = this._buildCachedSystemPrompt(requestCharId);
         if ((((__oc26 = requestHistory[0]) === null || __oc26 === void 0 ? void 0 : __oc26.role)) === 'system') {
             requestHistory[0].content = currentSystemPrompt;

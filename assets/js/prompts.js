@@ -74,6 +74,17 @@ window.FLAG_MEMORIES = [
  * 페이지는 출력 언어와 무관하게 간결한 영어 카드에 네이티브 언어 가드와
  * 해당 언어의 보이스 예시를 결합한다. 과거 boolean 호출도 호환한다.
  */
+function _cupidGetPromptOverrideRaw(scope, promptKey, lang) {
+    const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+    if (!store || typeof store.get !== 'function') return null;
+    return store.get(scope, promptKey, lang);
+}
+
+function _cupidResolveOverride(scope, promptKey, lang, fallback) {
+    const raw = _cupidGetPromptOverrideRaw(scope, promptKey, lang);
+    return raw !== null ? raw : fallback;
+}
+
 function getPromptData(lang = 'ko') {
     const effectiveLang = typeof lang === 'boolean' ? (lang ? 'en' : 'ko') : String(lang || 'ko').toLowerCase();
     const useKo = effectiveLang === 'ko';
@@ -224,6 +235,34 @@ function getPromptData(lang = 'ko') {
         relationshipGuidelines.Nurse = relationshipGuidelines['School Nurse'];
     }
 
+    const _ovStore = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+    if (_ovStore && typeof _ovStore.get === 'function') {
+        const charKeyAliases = [
+            { id: 'Seoyeon', aliases: ['서연', 'Seoyeon'] },
+            { id: 'Yuna', aliases: ['유나', 'Yuna'] },
+            { id: 'Dain', aliases: ['다인', 'Dain'] },
+            { id: 'Teacher', aliases: ['담임선생님', 'Homeroom Teacher', 'Teacher'] },
+            { id: 'Nurse', aliases: ['보건선생님', 'School Nurse', 'Health Teacher', 'Nurse'] },
+            { id: 'Haeun', aliases: ['하은', 'Haeun'] },
+        ];
+        const sections = [
+            ['personality', personalities],
+            ['interaction', interactionGuidelines],
+            ['relationship', relationshipGuidelines],
+            ['style', styleGuidelines],
+            ['general', generalInstructions],
+        ];
+        for (const charEntry of charKeyAliases) {
+            for (const [fieldName, targetMap] of sections) {
+                const hit = _ovStore.get('individual', 'character.' + charEntry.id + '.' + fieldName, effectiveLang);
+                if (hit !== null) {
+                    for (const alias of charEntry.aliases) {
+                        if (Object.prototype.hasOwnProperty.call(targetMap, alias)) targetMap[alias] = hit;
+                    }
+                }
+            }
+        }
+    }
     return {
         personalities,
         statCriteria: {},
@@ -406,6 +445,8 @@ function normalizeCupidPromptLang(value, fallback = 'ko') {
 }
 
 function getCupidSharedCastKnowledge(lang = 'ko', currentName = '', promptData = null) {
+    const _ovCast = _cupidGetPromptOverrideRaw('common', 'client.sharedCastKnowledge', lang);
+    if (_ovCast !== null) return _ovCast;
     const effectiveLang = normalizeCupidPromptLang(lang, 'ko');
     void promptData;
     const currentId = String(normalizePromptCharacterKey(currentName) || '').toLowerCase();
@@ -1277,6 +1318,7 @@ function getCharacterExpressionSet(sceneName, displayName) {
 
 function getFreeTalkVoiceExampleList(lang, sceneName, displayName) { var __oc3;
     const key = normalizePromptCharacterKey(sceneName) || normalizePromptCharacterKey(displayName);
+    if (key) { const _ovEx = _cupidGetPromptOverrideRaw('individual', 'character.' + key + '.voiceExamples', lang); if (_ovEx !== null) { try { const parsed = JSON.parse(_ovEx); if (Array.isArray(parsed) && parsed.length) return parsed; } catch (_) {} } }
     const useKo = lang === 'ko';
     const generatedKoExamples = (typeof EXAMPLE_DIALOGUES_KO !== 'undefined' && EXAMPLE_DIALOGUES_KO) || {};
     const examples = {
@@ -1412,6 +1454,8 @@ function getFreeTalkVoiceExamples(lang, sceneName, displayName, maxExamples = 4,
 window.getFreeTalkVoiceExamples = getFreeTalkVoiceExamples;
 
 function getLocalizedAddressingGuideline(lang, sceneName, fallback) { var __oc4;
+    const _addrCharKey = normalizePromptCharacterKey(sceneName);
+    if (_addrCharKey) { const _ovAddr = _cupidGetPromptOverrideRaw('individual', 'character.' + _addrCharKey + '.addressing', lang); if (_ovAddr !== null) return _ovAddr; }
     if (lang === 'ko' || lang === 'en') return fallback;
 
     const key = normalizePromptCharacterKey(sceneName);
@@ -1651,6 +1695,7 @@ function getLocalizedAddressingGuideline(lang, sceneName, fallback) { var __oc4;
 
 function getCharacterOutfitGuard(lang, sceneName, displayName) {
     const key = normalizePromptCharacterKey(sceneName) || normalizePromptCharacterKey(displayName);
+    if (key) { const _ovOutfit = _cupidGetPromptOverrideRaw('individual', 'character.' + key + '.outfitGuard', lang); if (_ovOutfit !== null) return _ovOutfit; }
     if (key !== 'Dain') return '';
 
     if (lang === 'ko') {
@@ -1676,6 +1721,7 @@ function getCharacterOutfitGuard(lang, sceneName, displayName) {
 }
 
 function getLanguageQualityGuard(lang) {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.languageQualityGuard', lang); if (_ov !== null) return _ov;
     const guards = {
         ko: `**[한국어 원문체]**
 - 주인공은 편입생이 아닌 전학생입니다. 2020년대 구어체와 일관된 호칭·경어법을 씁니다.`,
@@ -1703,6 +1749,7 @@ function getLanguageQualityGuard(lang) {
 }
 
 function getNativeAntiTranslationGuard(lang) {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.nativeAntiTranslationGuard', lang); if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `**[자연스러운 한국어 말투]**
 - 오타는 뜻만 받고 처음부터 한국어로 쓴 듯 인물의 즉각적인 말·행동·감각으로 시작합니다. 상대가 방금 한 말을 첫머리에 복창하지 않고 그 말속 눈치·태도·핑계·작은 디테일을 바로 짚어 반응하며 요약·해설·도우미 말투를 피합니다.
@@ -1745,6 +1792,7 @@ function getNativeAntiTranslationGuard(lang) {
 window.getCupidNativeAntiTranslationGuard = getNativeAntiTranslationGuard;
 
 function getNativeStylePolishGuard(lang, sceneName, displayName) {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.nativeStylePolishGuard', lang); if (_ov !== null) return _ov;
     const key = normalizePromptCharacterKey(sceneName) || normalizePromptCharacterKey(displayName);
 
     const englishCharacterLines = {
@@ -1901,6 +1949,7 @@ function buildCupidLivingInitiativeRule(lang = 'ko') {
 }
 
 function buildCupidLivingInitiativeCore(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.livingInitiativeCore', lang); if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[살아 있는 인물의 주도성]
 자기 욕구·판단으로 움직입니다. 사건·행동 할당량 없이 사용자의 말·행동·속마음·동의·거절·선택을 대신 정하지 않습니다.`;
@@ -1952,6 +2001,7 @@ function isCupidLowInformationContinuationInput(value) {
 
 function buildCupidLowInformationContinuationRule(value, lang = 'ko') {
     if (!isCupidLowInformationContinuationInput(value)) return '';
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.lowInformationContinuationRule', lang); if (_ov !== null) return _ov;
     const rules = {
         ko: `[이번 입력은 짧은 계속 신호]
 최신 사용자 입력은 새 사실을 거의 주지 않는 짧은 맞장구나 문장부호, 침묵 신호입니다. 입력 기호를 입 밖에 내지 않고, 직전 답변의 질문·확인·자세·소품·장소 묘사를 되풀이하지 않으며 캐릭터의 현재 욕구와 목표에서 이어지는 다음 박자를 고릅니다. 기다리거나 쉬거나 대화를 끝내는 선택도 가능하고 작은 변화만으로 충분합니다. 사용자의 행동·발화·속마음·동의·거절은 대신 만들지 않습니다. 성인끼리의 친밀 장면은 이미 명확한 동의 아래 진행 중일 때만 다음 박자를 이어 가며, 이 짧은 입력 자체를 새로운 동의로 해석하지 않습니다.`,
@@ -1981,6 +2031,7 @@ window.isCupidLowInformationContinuationInput = isCupidLowInformationContinuatio
 window.buildCupidLowInformationContinuationRule = buildCupidLowInformationContinuationRule;
 
 function buildCupidEmotionalRangeRule(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.emotionalRangeRule', lang); if (_ov !== null) return _ov;
     const rules = {
         "ko": "[감정의 파동]\n기분·기운·선택을 행동에 반영하고 다음 턴에도 잇습니다. 음수의 크기에 비례해 불신·원망·반감을 드러내되 고유 말투를 지킵니다. 사과·옛정으로 곧 풀거나 없는 사건을 만들지 않습니다.",
         "en": "[Emotional Range and Aftermath]\nMood, energy, and choices shape actions. Carry the state into the next turn.",
@@ -2008,6 +2059,7 @@ function buildCupidEmotionalRangeRule(lang = 'ko') {
 window.buildCupidEmotionalRangeRule = buildCupidEmotionalRangeRule;
 
 function buildCupidAdultVocalizationRule(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.adultVocalizationRule', lang); if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[성인 장면의 목소리]
 진행 중인 성행위의 소리와 신음은 실제 자극·절정의 흐름과 성격·주도권·수치심·감정에 맞춰 크기와 형태를 고릅니다. 몸이 통제를 놓으면 크고 거친 소리도 가능합니다. 실제 발화는 dialogue, 신체 반응은 narration에 두고, 같은 의성어나 횟수·단계 할당량을 반복하지 않습니다.`;
@@ -2038,6 +2090,7 @@ Ajuste respiração, fala entrecortada e gemidos ao estímulo e ao orgasmo, conf
 window.buildCupidAdultVocalizationRule = buildCupidAdultVocalizationRule;
 
 function buildCupidConsensualAdultRoleplayRule(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.consensualAdultRoleplayRule', lang); if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[합의된 성인 역할극]
 OOC 중단·안전어·명시적 동의 철회·의식 상실·합의 밖 실제 위험은 즉시 우선합니다. 성인·관계·흥분·신체 반응·이전 친밀감은 포괄 동의가 아닙니다.`;
@@ -2070,6 +2123,8 @@ window.buildCupidConsensualAdultRoleplayRule = buildCupidConsensualAdultRoleplay
 function buildCupidKoreanBanmalRule(lang = 'ko', characterName = '') {
     if (!String(lang || 'ko').toLowerCase().startsWith('ko')) return '';
     if (normalizePromptCharacterKey(characterName) === 'Haeun') return '';
+    const _ovBanmal = _cupidGetPromptOverrideRaw('common', 'client.koreanBanmalRule', lang);
+    if (_ovBanmal !== null) return String(_ovBanmal).split('{charName}').join(String(characterName || ''));
     return `누구에게나 반말만 씁니다. -요·-습니다·-세요는 인용 외엔 금지합니다.`;
 }
 
@@ -2325,17 +2380,16 @@ function getCupidCharacterAdultIntimacy(sceneName, displayName, lang = 'ko', pha
         : (profile[phase] || profile.school || profile.gallery);
     if (!block) return '';
     const isKo = String(lang || 'ko').toLowerCase().startsWith('ko');
-    const characterProfile = isKo ? block.ko : block.en;
+    const characterProfile = _cupidResolveOverride('individual', (phase === 'gallery' ? 'gallery.' : 'character.') + key + '.adultIntimacy', lang, isKo ? block.ko : block.en);
     if (phase !== 'gallery') return characterProfile;
-    const contrastRule = isKo
-        ? CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.ko
-        : CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.en;
+    const contrastRule = _cupidResolveOverride('common', 'client.galleryAdultCharacterContrast', lang, isKo ? CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.ko : CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.en);
     return `${characterProfile} ${contrastRule}`;
 }
 
 window.getCupidCharacterAdultIntimacy = getCupidCharacterAdultIntimacy;
 
 function buildCupidThirdPersonAdultCameraRule(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.thirdPersonAdultCameraRule', lang); if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[3인칭 서술 카메라]
 narration은 모두 3인칭으로 쓰고, 2인칭은 실제 dialogue에만 둡니다. 행동·감각·욕망·내면과 맥락상 사용자 반응을 서술하되, 사용자가 명시한 상태·선택·동의·거절과 충돌하지 않습니다. 성인 인물 사이의 성행위가 실제로 시작된 뒤에만 narration을 성인 소설의 본장면처럼 매우 구체적으로 씁니다. 접촉 위치와 몸의 움직임, 자세·깊이·속도·압력·마찰, 체액·호흡·소리·표정·감각 변화와 즉각적인 결과를 장면 순서대로 이어 쓰고 성기·삽입·애액·정액·절정을 완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다. 묘사 강도와 반응은 이 인물의 고유한 몸·성격·말투·주도권·현재 동의와 경계를 따르며 행위가 시작되기 전에는 수위를 앞당기지 않습니다. 보지·자지·삽입·애액·정액·마찰·깊이와 절정을 실제 접촉 그대로 쓰고, 이 인물만의 몸 반응으로 이어 갑니다.
@@ -2460,6 +2514,8 @@ function normalizeCupidQualityCharacterKey(value) {
 
 function getCupidCharacterCanonGuard(lang, sceneName, displayName) {
     const characterKey = normalizeCupidQualityCharacterKey(sceneName || displayName);
+    const _canonPromptId = normalizePromptCharacterKey(sceneName) || normalizePromptCharacterKey(displayName) || characterKey;
+    if (_canonPromptId) { const _ovCanon = _cupidGetPromptOverrideRaw('individual', 'character.' + _canonPromptId + '.canonGuard', lang); if (_ovCanon !== null) return _ovCanon; }
     if (characterKey === 'Yuna') {
         const localized = {
             ko: `**[유나 설정 잠금]** 풀네임은 설유나이며 머리는 언제나 은백색, 눈은 붉습니다. 흑발로 바꾸지 마세요.`,
@@ -2888,6 +2944,7 @@ window.buildCupidJsonOutputContract = buildCupidJsonOutputContract;
  * 시스템 프롬프트 생성 함수
  */
 function buildCupidTemptationRomanceGuidance(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.temptationRomanceGuidance', lang); if (_ov !== null) return _ov;
     const rules = {
         ko: '서로 곁에 남기로 한 짧은 로맨스 장면입니다. 직전 대본에서 이미 일어난 접촉과 유혹 대사는 현재 사실입니다. 사용자가 그 손·가슴·옷깃·거리를 말해도 조종 지문이 아니니 부정하거나 앉아 대화하는 장면으로 되돌리지 말고 그 자세에서 잇습니다. 스킨십을 먼저 이어 가도 됩니다. 방식은 캐릭터 고유의 말투와 취향을 따릅니다. 세 인물을 같은 손짓으로 움직이지 마세요. 원래 상대에게 주인공을 뺏길 위기감과 밀어내고 선택받으려는 욕망을 스킨십에 담되, 새 거절이 나오면 멈춥니다. 지금의 끌림을 과거 연애·용서·동의로 소급하지 않습니다. 호감도 100은 이 장면의 태도 기준이며 저장 점수가 아닙니다. 이번 언행의 호감 등락을 평가하고 친밀함 때문에 감점을 지우지 않습니다.',
         en: 'This is a brief romantic interlude both chose to share. Physical contact and the seduction line already established in the preceding scripted scene are present facts. If the user mentions that hand, chest, collar, or distance, it is shared memory, not player-imposed narration; do not deny it or reset to sitting and talking. Continue from that posture. In this scene the character may lead skinship first. How they lead follows this character’s own voice and tastes, not one shared move. Do not make all three pull a hand the same way. Fear of losing the protagonist to the original partner belongs in the skinship. Do not hide the desire to push that person aside and be chosen. Stop for a new refusal. Present attraction does not invent past dating, forgiveness, or consent. Affinity 100 sets this scene’s attitude, not the stored score. Evaluate the gains or losses caused by this turn’s words and actions; closeness does not erase a negative change.',
@@ -2904,6 +2961,7 @@ function buildCupidTemptationRomanceGuidance(lang = 'ko') {
 window.buildCupidTemptationRomanceGuidance = buildCupidTemptationRomanceGuidance;
 
 function buildCupidTemptationSceneCanonRule(lang = 'ko') {
+    const _ov = _cupidGetPromptOverrideRaw('common', 'client.temptationSceneCanonRule', lang); if (_ov !== null) return _ov;
     const rules = {
         ko: '장면 맥락의 직전 접촉은 이미 일어난 사실입니다. 사용자가 그 손·가슴·옷깃·거리를 언급해도 결과를 강요하는 지문이 아닙니다. “그런 적 없다”고 부정하거나 옷을 여미고 물러나 앉아 대화하는 장면으로 되돌리지 않습니다.',
         en: 'The preceding contact in the scene context already happened. If the user mentions that hand, chest, collar, or distance, it is not a dictated outcome. Do not deny it with “that never happened,” tidy the clothes, step back, and reset to sitting and talking.',

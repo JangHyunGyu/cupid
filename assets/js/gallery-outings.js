@@ -152,12 +152,20 @@
         ]
     });
 
-    function getPlaces(charId) {
-        return PLACES[charId] || [];
+    function getPlaces(charId, lang) {
+        const list = PLACES[charId] || [];
+        const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+        if (!store || typeof store.get !== 'function') return list;
+        return list.map(place => {
+            const ov = store.get('individual', `outing.${charId}.${place.id}`, lang || 'ko');
+            if (ov === null) return place;
+            const normLang = String(lang || 'ko').toLowerCase().split('_')[0];
+            return { ...place, hints: { ...(place.hints || {}), [normLang]: ov } };
+        });
     }
 
-    function getPlace(charId, placeId) {
-        return getPlaces(charId).find(place => place.id === placeId) || getPlaces(charId)[0] || null;
+    function getPlace(charId, placeId, lang) {
+        return getPlaces(charId, lang).find(place => place.id === placeId) || getPlaces(charId, lang)[0] || null;
     }
 
     function isBirthday(charId, now = new Date()) {
@@ -166,10 +174,25 @@
         return (now.getMonth() + 1) === stamp.month && now.getDate() === stamp.day;
     }
 
-    function buildOutingRuntimeBlock({ lang = 'ko', characterName = '', place = null, birthday = false } = {}) {
+    function buildOutingRuntimeBlock({ lang = 'ko', characterName = '', place = null, birthday = false, charId = '' } = {}) {
         if (!place) return '';
         const name = t(place.names, lang);
-        const hint = t(place.hints, lang);
+        const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+        let hint = t(place.hints, lang);
+        if (store && typeof store.get === 'function' && place.id) {
+            const ownerKey = charId || Object.keys(PLACES).find(k => (PLACES[k] || []).some(p => p.id === place.id)) || '';
+            if (ownerKey) {
+                const ovHint = store.get('individual', `outing.${ownerKey}.${place.id}`, lang);
+                if (ovHint !== null) hint = ovHint;
+            }
+        }
+        const _ovTpl = store && typeof store.get === 'function' ? store.get('common', 'client.gallery.outingRuntimeTemplate', lang) : null;
+        if (_ovTpl !== null) {
+            return String(_ovTpl)
+                .split('{placeName}').join(name)
+                .split('{placeHint}').join(hint)
+                .split('{characterName}').join(characterName || (String(lang || 'ko').toLowerCase().startsWith('ko') ? '상대' : 'the character'));
+        }
         if (String(lang || 'ko').toLowerCase().startsWith('ko')) {
             return `\n\n[오늘 외출]\n장소: ${name}\n${hint}\n- 이 장소의 물건·소리·동선만 쓰고, 다른 장소로 갑자기 옮기지 마세요.\n- ${characterName || '상대'}의 말투와 거리를 유지하세요.${birthday ? `\n- 오늘은 ${characterName || '상대'}의 생일입니다. 파티나 큰 이벤트로 키우지 말고, 그 사람이 받을 법한 작은 표시만 하세요.` : ''}`;
         }

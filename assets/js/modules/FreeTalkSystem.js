@@ -147,6 +147,19 @@ function getGroupContactTargetOptions(characterId, scene, participants) {
     return otherNames.length ? { contactSelfNames: selfNames, contactOtherNames: otherNames } : {};
 }
 
+function _getFreeTalkPromptOverridesRevision() {
+    const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+    return (store && typeof store.getRevision === 'function') ? String(store.getRevision() || '') : '';
+}
+
+function _resolveFreeTalkSceneOverride(sceneId, field, lang, fallback) {
+    if (!sceneId) return fallback;
+    const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+    return (store && typeof store.resolve === 'function')
+        ? store.resolve('individual', `scene.${sceneId}.${field}`, lang, fallback)
+        : fallback;
+}
+
 class FreeTalkSystem {
     /**
      * @param {StateManager} stateManager - 게임 상태 관리자
@@ -711,7 +724,13 @@ class FreeTalkSystem {
         };
         const stage = stageBySceneId[sceneId] || (((scene === null || scene === void 0 ? void 0 : scene.groupMode)) === 'haeun_switch' ? 'guilt' : ((scene === null || scene === void 0 ? void 0 : scene.groupMode)) === 'haeun_misunderstanding' ? 'misunderstanding' : '');
         const parts = [];
-        if (stage && STAGES[stage]) parts.push(pick(STAGES[stage]).replace(/\{R\}/g, rivalName));
+        if (stage && STAGES[stage]) {
+            const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
+            const resolvedStage = (store && typeof store.resolve === 'function')
+                ? store.resolve('individual', `haeunStage.${stage}`, language, pick(STAGES[stage]))
+                : pick(STAGES[stage]);
+            parts.push(String(resolvedStage || '').replace(/\{R\}/g, rivalName));
+        }
         // 하은이 말하는 모든 장면(자유 대화·그룹 대화·스위치 그룹·private_1/2)에 같은 호감도 기준을 붙인다.
         // 엔딩 후 대화처럼 점수가 잠긴 장면에는 붙이지 않는다.
         const HAEUN_FREE_TALK_IDS = ['haeun_freetalk', 'day4_haeun_personal', 'day5_haeun_personal', 'day5_haeun_private_1', 'day5_haeun_private_2'];
@@ -870,26 +889,39 @@ class FreeTalkSystem {
             : ({ es: "\n- MEDIO: Conversación CARA A CARA.", ja: "\n- 会話形式: 対面で話している。", en: "\n- MEDIUM: Talking FACE-TO-FACE.", fr: "\n- MOYEN : Conversation EN FACE À FACE.", de: "\n- MEDIUM: Persönliches Gespräch VOR ORT.", pt: "\n- MEIO: Conversa PRESENCIAL.", zh: "\n- 方式：正在面对面交谈。" , 'zh-tw': "\n- 方式：正在面對面交談。" }[lang] || "\n- 현재 서로 마주 보고 이야기하고 있습니다.");
 
         // 시스템 프롬프트 생성
-        const rawSystemPrompt = window.buildSystemPrompt ? window.buildSystemPrompt({
-            isEn,
-            lang,
-            sceneName: charKey,
-            displayName: scene.name,
-            locationName,
-            context: (charKey === 'Haeun' ? (scene.haeunRomance === true ? '[Current route state: the player explicitly chose Haeun. Mutual dating has NOT been agreed yet.] ' : '[Current route state: Haeun has NOT been chosen for romance.] ') + ((this._getHaeunStageGuidance(scene, sceneId, lang) || '') ? this._getHaeunStageGuidance(scene, sceneId, lang) + ' ' : '') : '') + (scene.context || ({ es: "La escena continúa a partir de la última intervención del protagonista.", ja: "主人公が直前に発した言葉や取った行動を受けて、場面を続けます。", en: "Continuing the scene from the protagonist's latest line or action.", fr: "La scène reprend après la dernière parole ou action du protagoniste.", de: "Die Szene wird nach der letzten Äußerung oder Handlung des Protagonisten fortgesetzt.", pt: "A cena continua a partir da última fala ou ação do protagonista.", zh: "接着主角最新的一句话或一个动作，继续这个场景。" , 'zh-tw': "接著主角最新的一句話或一個動作，繼續這個場景。" }[lang] || "주인공이 방금 한 말이나 행동에서 장면을 이어갑니다.")),
-            affinity: sceneDialogue.affinity,
-            romanticInterlude: sceneDialogue.romanticInterlude,
-            extraGuideline: [scene.personality, scene.extra_guideline].filter(Boolean).join("\n"),
-            gameContext,
-            mediumInstruction,
-            isRemote,
-            promptData,
-            playerName: this.stateManager.playerName,
-            knowsName,
-            datingGuideline,
-            affinityLocked: scene.affinityLocked === true
-        }) : "";
-        const systemPrompt = normalizeFreeTalkPromptBlockForCache(rawSystemPrompt);
+        const buildCurrentSingleSystemPrompt = () => {
+            const currentPromptData = window.getPromptData ? window.getPromptData(lang, this.stateManager.playerName) : promptData;
+            const resolvedSceneContext = _resolveFreeTalkSceneOverride(
+                sceneId,
+                'context',
+                lang,
+                scene.context || ({ es: "La escena continúa a partir de la última intervención del protagonista.", ja: "主人公が直前に発した言葉や取った行動を受けて、場面を続けます。", en: "Continuing the scene from the protagonist's latest line or action.", fr: "La scène reprend après la dernière parole ou action du protagoniste.", de: "Die Szene wird nach der letzten Äußerung oder Handlung des Protagonisten fortgesetzt.", pt: "A cena continua a partir da última fala ou ação do protagonista.", zh: "接着主角最新的一句话或一个动作，继续这个场景。" , 'zh-tw': "接著主角最新的一句話或一個動作，繼續這個場景。" }[lang] || "주인공이 방금 한 말이나 행동에서 장면을 이어갑니다.")
+            );
+            const resolvedScenePersonality = _resolveFreeTalkSceneOverride(sceneId, 'personality', lang, '');
+            const raw = window.buildSystemPrompt ? window.buildSystemPrompt({
+                isEn,
+                lang,
+                sceneName: charKey,
+                displayName: scene.name,
+                locationName,
+                context: (charKey === 'Haeun' ? (scene.haeunRomance === true ? '[Current route state: the player explicitly chose Haeun. Mutual dating has NOT been agreed yet.] ' : '[Current route state: Haeun has NOT been chosen for romance.] ') + ((this._getHaeunStageGuidance(scene, sceneId, lang) || '') ? this._getHaeunStageGuidance(scene, sceneId, lang) + ' ' : '') : '') + resolvedSceneContext,
+                affinity: sceneDialogue.affinity,
+                romanticInterlude: sceneDialogue.romanticInterlude,
+                extraGuideline: resolvedScenePersonality ? [resolvedScenePersonality, scene.extra_guideline].filter(Boolean).join("\n") : [scene.personality, scene.extra_guideline].filter(Boolean).join("\n"),
+                gameContext,
+                mediumInstruction,
+                isRemote,
+                promptData: currentPromptData,
+                playerName: this.stateManager.playerName,
+                knowsName,
+                datingGuideline,
+                affinityLocked: scene.affinityLocked === true
+            }) : "";
+            return normalizeFreeTalkPromptBlockForCache(raw);
+        };
+        const systemPrompt = buildCurrentSingleSystemPrompt();
+        this._rebuildActiveSystemPrompt = buildCurrentSingleSystemPrompt;
+        this._promptOverrideRevision = _getFreeTalkPromptOverridesRevision();
 
         this.freeTalkHistory = [{ role: "system", content: systemPrompt }, ...this.freeTalkHistory.filter(m => m.role !== "system")];
         const startHistory = this.freeTalkHistory;
@@ -1267,6 +1299,9 @@ class FreeTalkSystem {
             (((__oc76 = (__oc73 = (__oc72 = (__oc71 = this.stateManager).getAffinity) === null || __oc72 === void 0 ? void 0 : __oc72.call(__oc71, participant.id)) !== null && __oc73 !== void 0 ? __oc73 : (__oc75 = (__oc74 = this.stateManager.stats) === null || __oc74 === void 0 ? void 0 : __oc74[participant.id]) === null || __oc75 === void 0 ? void 0 : __oc75.affinity) !== null && __oc76 !== void 0 ? __oc76 : 0))
         ]
 ); }));
+        const groupSceneId = this.currentSceneId;
+        const resolvedGroupContext = _resolveFreeTalkSceneOverride(groupSceneId, 'context', lang, scene.context || '');
+        const resolvedGroupPersonality = _resolveFreeTalkSceneOverride(groupSceneId, 'personality', lang, '');
         return (((__oc77 = window.buildCupidGroupSystemPrompt) === null || __oc77 === void 0 ? void 0 : __oc77.call(window, {
         lang,
         groupMode: scene.groupMode || (scene.groupParticipants === 'counteroffer_confrontation'
@@ -1274,8 +1309,8 @@ class FreeTalkSystem {
             : 'route_social'),
         participants,
         locationName: this._getLocalizedGroupLocation(scene, lang),
-        context: [(__oc78 = this._getHaeunStageGuidance) === null || __oc78 === void 0 ? void 0 : __oc78.call(this, scene, this.currentSceneId, lang), scene.context || ''].filter(Boolean).join(' '),
-        extraGuideline: scene.personality || scene.extra_guideline || '',
+        context: [(__oc78 = this._getHaeunStageGuidance) === null || __oc78 === void 0 ? void 0 : __oc78.call(this, scene, groupSceneId, lang), resolvedGroupContext].filter(Boolean).join(' '),
+        extraGuideline: resolvedGroupPersonality || scene.personality || scene.extra_guideline || '',
         playerName: this.stateManager.playerName || '',
         choiceState: this._getGroupChoiceState(scene, lang),
         gameContexts,
@@ -1375,7 +1410,10 @@ class FreeTalkSystem {
         this.currentCharKey = `group:${participants.map(item => item.id).join(':')}`;
 
         const existingHistory = this.stateManager.getChatMemory(this.currentCharKey) || [];
-        const systemPrompt = normalizeFreeTalkPromptBlockForCache(this._buildCurrentGroupSystemPrompt(scene, lang));
+        const buildCurrentGroupPrompt = () => normalizeFreeTalkPromptBlockForCache(this._buildCurrentGroupSystemPrompt(scene, lang));
+        const systemPrompt = buildCurrentGroupPrompt();
+        this._rebuildActiveSystemPrompt = buildCurrentGroupPrompt;
+        this._promptOverrideRevision = _getFreeTalkPromptOverridesRevision();
         this.freeTalkHistory = [
             { role: 'system', content: systemPrompt },
             ...existingHistory.filter(message => { return (
@@ -1702,6 +1740,18 @@ class FreeTalkSystem {
 
         const charKey = this.charNameMap[scene.name] || scene.name;
         if (this.currentCharKey !== charKey) return;
+        if (typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function') {
+            await globalThis.ArcherlabPromptOverrides.ensureFresh();
+            const latestRev = _getFreeTalkPromptOverridesRevision();
+            if (latestRev && latestRev !== this._promptOverrideRevision && typeof this._rebuildActiveSystemPrompt === 'function') {
+                const rebuilt = this._rebuildActiveSystemPrompt();
+                if (rebuilt) {
+                    if (requestHistory[0] && requestHistory[0].role === 'system') requestHistory[0].content = rebuilt;
+                    else requestHistory.unshift({ role: 'system', content: rebuilt });
+                    this._promptOverrideRevision = latestRev;
+                }
+            }
+        }
         const resolvedDay = typeof window.resolveCupidConversationDay === 'function'
             ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
             : null;
@@ -2673,6 +2723,18 @@ window.saveCupidChatLog({
         const requestEpoch = this._freeTalkEpoch;
         const groupKey = this.currentCharKey;
         if (!scene || scene.type !== 'group_free_talk' || !((groupKey === null || groupKey === void 0 ? void 0 : groupKey.startsWith('group:')))) return;
+        if (typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function') {
+            await globalThis.ArcherlabPromptOverrides.ensureFresh();
+            const latestRev = _getFreeTalkPromptOverridesRevision();
+            if (latestRev && latestRev !== this._promptOverrideRevision && typeof this._rebuildActiveSystemPrompt === 'function') {
+                const rebuilt = this._rebuildActiveSystemPrompt();
+                if (rebuilt) {
+                    if (requestHistory[0] && requestHistory[0].role === 'system') requestHistory[0].content = rebuilt;
+                    else requestHistory.unshift({ role: 'system', content: rebuilt });
+                    this._promptOverrideRevision = latestRev;
+                }
+            }
+        }
         const resolvedDay = typeof window.resolveCupidConversationDay === 'function'
             ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
             : null;
