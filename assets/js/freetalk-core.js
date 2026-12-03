@@ -272,28 +272,13 @@
         return normalizeAffinityChange(value);
     }
 
-    // Welcomed intimacy (2026-11-26, user decision): a touch, kiss or sexual act loses no affinity when the character ends
-    // the reply plainly welcoming it of her own will, even if the act was forced or unasked. The shared worker asks the
-    // decision model how the character reacted and returns it as affinityEvaluation.reaction ("welcomed" | "resisted" |
-    // "not_intimate"). For a welcomed act the worker removes only that act's share of its score and keeps any penalty for
-    // other conduct in the same turn (an insult, a threat, jealousy over an act toward someone else). This keeps the
-    // client's low-affinity contact cap (-10/-12/-18 below the allowed tier) from adding the act's penalty back, while the
-    // worker's kept penalty stays. Positive scores are untouched, and a welcomed act below the tier still gains nothing.
-    // Haeun is 17, so nothing is ever excused for her, before or after the declaration.
-    function decisionIntimacyReaction(value) { var __oc36;
-        const reaction = String((((__oc36 = value === null || value === void 0 ? void 0 : value.affinityEvaluation) === null || __oc36 === void 0 ? void 0 : __oc36.reaction)) || '').trim().toLowerCase();
-        return ['welcomed', 'resisted', 'not_intimate'].includes(reaction) ? reaction : '';
+    // Zero post-hoc penalty exemption (welcomed_intimacy removed permanently, 2026-12-03).
+    function decisionIntimacyReaction() {
+        return '';
     }
 
-    function applyWelcomedIntimacyFloor(value, options = {}) {
-        const normalized = normalizeAffinityChange(value);
-        if (normalized >= 0 || options.reaction !== 'welcomed') return normalized;
-        if (options.nonRomance === true || String(options.characterId || '').trim().toLowerCase() === 'haeun') return normalized;
-        // workerChange is the decision score before the client cap: it already holds only the penalty for other conduct.
-        const keptByWorker = options.workerChange === undefined || options.workerChange === null
-            ? 0
-            : Math.min(0, normalizeAffinityChange(options.workerChange));
-        return Math.max(normalized, keptByWorker);
+    function applyWelcomedIntimacyFloor(value) {
+        return normalizeAffinityChange(value);
     }
 
     function buildCupidLatestTurnIntimacyBoundaryGate(lang = 'ko', currentAffinity = 0, latestUserText = '', options = {}) {

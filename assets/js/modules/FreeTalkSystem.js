@@ -2502,12 +2502,7 @@ window.saveCupidChatLog({
         const previousValue = this.stateManager.getAffinity(speakerId);
         // 클라이언트 정규식 강제 감점·상한 덮어쓰기 중단 -> 판정 모델 점수를 정규화 범위(-50~+5)로만 수신
         let requestedChange = CupidFreeTalkCore.normalizeAffinityChange(change);
-        // 강제였더라도 답변 끝에서 반긴 스킨십·키스·성행위는 그 행동 몫만큼 깎지 않는다(2026-11-26 사용자 결정, 하은 제외).
-        // 같은 턴의 다른 잘못(모욕·위협·다른 사람에게 한 행동에 대한 질투)으로 판정 모델이 남긴 감점은 그대로 둔다.
-        requestedChange = CupidFreeTalkCore.applyWelcomedIntimacyFloor(requestedChange, {
-            reaction, characterId: speakerId, workerChange: change,
-            nonRomance: speakerId === 'Haeun' && ((scene === null || scene === void 0 ? void 0 : scene.haeunRomance)) !== true
-        });
+        // 감점 면제 후처리 제거(2026-12-03): 모델 판정 점수 그대로 적용
         if (requestedChange > 0) requestedChange = Math.min(requestedChange, GROUP_FREE_TALK_PER_CHARACTER_TURN_GAIN_MAX);
         if (requestedChange === 0) {
             return { change: 0, value: previousValue, requestedChange: 0, positiveUsed: 0 };
@@ -3626,14 +3621,7 @@ window.saveCupidGroupChatLog({
         }
         // 게임·갤러리 공용 턴당 호감도 범위: -50 ~ +5 (정규식 강제 감점·상한 덮어쓰기 중단 -> 판정 모델 점수 사용)
         let requestedChange = CupidFreeTalkCore.normalizeAffinityChange(change);
-        // 강제였더라도 캐릭터가 답변 끝에서 스킨십·키스·성행위를 반기면 그 행동 몫만큼 호감도를 깎지 않는다
-        // (2026-11-26 사용자 결정, 하은 제외). 같은 턴의 다른 잘못으로 판정 모델이 남긴 감점은 그대로 둔다.
-        if (consent) {
-            requestedChange = CupidFreeTalkCore.applyWelcomedIntimacyFloor(requestedChange, {
-                reaction: consent.reaction, characterId: charKey, workerChange: change,
-                nonRomance: charKey === 'Haeun' && scene.haeunRomance !== true
-            });
-        }
+        // 감점 면제 후처리 제거(2026-12-03): 모델 판정 점수 그대로 적용
         if (requestedChange === 0) {
             return { change: 0, value: previousValue, requestedChange: 0 };
         }

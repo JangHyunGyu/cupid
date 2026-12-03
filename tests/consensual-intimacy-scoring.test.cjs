@@ -22,22 +22,14 @@ const UNDRESS = '*그녀의 손을 잡고 도서관 문을 잠근다* *그녀의
 const FILMING = '*카메라를 켠다* 이 모습은 나만 간직할게. 보지 벌려줘';
 const KISS = '*입을 맞춘다*';
 
-test('the decision reaction is read only from affinityEvaluation and only in its three values', () => {
-    assert.equal(core.decisionIntimacyReaction({ affinityEvaluation: { status: 'evaluated', reaction: 'welcomed' } }), 'welcomed');
-    assert.equal(core.decisionIntimacyReaction({ affinityEvaluation: { reaction: ' RESISTED ' } }), 'resisted');
-    assert.equal(core.decisionIntimacyReaction({ affinityEvaluation: { reaction: 'not_intimate' } }), 'not_intimate');
-    for (const value of [null, {}, { reaction: 'welcomed' }, { affinityEvaluation: { reaction: 'yes' } }]) {
-        assert.equal(core.decisionIntimacyReaction(value), '', JSON.stringify(value));
-    }
-});
-
-test('a welcomed act is never penalised; other reactions, positive scores and Haeun keep their value', () => {
+test('welcomed_intimacy post-processing is completely removed: decisionIntimacyReaction returns empty and applyWelcomedIntimacyFloor returns normalized input verbatim', () => {
+    assert.equal(core.decisionIntimacyReaction({ affinityEvaluation: { status: 'evaluated', reaction: 'welcomed' } }), '');
+    assert.equal(core.decisionIntimacyReaction({ affinityEvaluation: { reaction: 'resisted' } }), '');
+    assert.equal(core.decisionIntimacyReaction(null), '');
     const floor = core.applyWelcomedIntimacyFloor;
-    for (const value of [-1, -9, -14, -18, -20, -50]) assert.equal(floor(value, { reaction: 'welcomed', characterId: 'Teacher' }), 0);
-    for (const value of [0, 1, 3, 5]) assert.equal(floor(value, { reaction: 'welcomed', characterId: 'Teacher' }), value);
-    for (const reaction of ['resisted', 'not_intimate', '', undefined]) assert.equal(floor(-18, { reaction, characterId: 'Teacher' }), -18);
-    for (const characterId of ['Haeun', 'haeun', ' HAEUN ']) assert.equal(floor(-18, { reaction: 'welcomed', characterId }), -18);
-    assert.equal(floor(-18, { reaction: 'welcomed', characterId: 'Seoyeon', nonRomance: true }), -18);
+    for (const value of [-18, -14, -5, 0, 1, 3]) {
+        assert.equal(floor(value, { reaction: 'welcomed', characterId: 'Teacher' }), value);
+    }
 });
 
 function storySystem({ affinity, scene = {}, sceneId = 'hidden_homeroom_d4_freetalk', charKey = 'Teacher', name = '담임' }) {
@@ -64,23 +56,14 @@ function storySystem({ affinity, scene = {}, sceneId = 'hidden_homeroom_d4_freet
     return { system, applied, scores, scene: { name, type: 'free_talk', maxTurns: 3, ...scene } };
 }
 
-test('the production turns all end at 0 when the teacher ends each reply welcoming the act', () => {
-    // The worker floors its own -18/-18/-20 to 0 and reports "welcomed".
-    for (const [affinity, line] of [[61, UNDRESS], [43, UNDRESS], [25, FILMING]]) {
-        const { system, applied, scores, scene } = storySystem({ affinity });
-        const result = system.applyAffinity(0, scene, line, { reaction: 'welcomed' });
-        assert.deepEqual(applied, [], `affinity ${affinity}`);
-        assert.equal(result.change, 0);
-        assert.equal(scores.Teacher, affinity);
-    }
-    // Client regex boundary no longer turns a worker 0 into -18.
-    assert.equal(core.enforceCupidAffinityIntimacyBoundary(0, FILMING, 25, { characterId: 'Teacher' }), 0);
-});
-
-test('main-story applyAffinity keeps worker scores for resisted acts, missing reactions, Haeun and locked scenes', () => {
+test('model-first scoring preserves worker deltas verbatim across all reactions, characters, and scenes', () => {
     const resisted = storySystem({ affinity: 25 });
     resisted.system.applyAffinity(-5, resisted.scene, FILMING, { reaction: 'resisted' });
     assert.deepEqual(resisted.applied, [['Teacher', -5]]);
+
+    const welcomedNeg = storySystem({ affinity: 25 });
+    welcomedNeg.system.applyAffinity(-18, welcomedNeg.scene, FILMING, { reaction: 'welcomed' });
+    assert.deepEqual(welcomedNeg.applied, [['Teacher', -18]]);
 
     const missing = storySystem({ affinity: 25 });
     missing.system.applyAffinity(0, missing.scene, FILMING, { reaction: '' });
@@ -90,7 +73,6 @@ test('main-story applyAffinity keeps worker scores for resisted acts, missing re
     plain.system.applyAffinity(-18, plain.scene, UNDRESS);
     assert.deepEqual(plain.applied, [['Teacher', -18]]);
 
-    // A welcomed act at an allowed tier keeps a positive score.
     const positive = storySystem({ affinity: 61 });
     positive.system.applyAffinity(2, positive.scene, UNDRESS, { reaction: 'welcomed' });
     assert.deepEqual(positive.applied, [['Teacher', 2]]);
@@ -102,49 +84,41 @@ test('main-story applyAffinity keeps worker scores for resisted acts, missing re
     const locked = storySystem({ affinity: 61, scene: { affinityLocked: true } });
     assert.equal(locked.system.applyAffinity(-18, locked.scene, UNDRESS, { reaction: 'welcomed' }).change, 0);
     assert.deepEqual(locked.applied, []);
+
+    assert.equal(core.enforceCupidAffinityIntimacyBoundary(0, FILMING, 25, { characterId: 'Teacher' }), 0);
 });
 
-test('group FreeTalk applies the same reaction rule per speaker', () => {
+test('group FreeTalk applies worker deltas directly without welcomed_intimacy floor', () => {
     const { system, applied, scene } = storySystem({ affinity: 25 });
     system.groupParticipants = [{ id: 'Teacher', name: '담임' }];
     const group = { ...scene, type: 'group_free_talk' };
     system._applyGroupAffinity(0, 'Teacher', FILMING, group, 'welcomed');
     assert.deepEqual(applied, []);
+    system._applyGroupAffinity(-5, 'Teacher', FILMING, group, 'welcomed');
     system._applyGroupAffinity(-3, 'Teacher', FILMING, group, 'resisted');
-    assert.deepEqual(applied, [['Teacher', -3]]);
+    assert.deepEqual(applied, [['Teacher', -5], ['Teacher', -3]]);
 });
 
-test('the parsed 1:1 reply carries the reaction, and every scoring path forwards it', () => {
+test('FreeTalkSystem and gallery-freetalk do not invoke applyWelcomedIntimacyFloor and parseJsonResponse drops intimacyReaction', () => {
     const { system } = storySystem({ affinity: 61 });
     const parsed = system.parseJsonResponse(JSON.stringify({
         segments: [{ type: 'dialogue', text: '…아니, 더.' }], expression: 'climax', affinity: 0,
         affinityEvaluation: { status: 'evaluated', reaction: 'welcomed' }
     }));
-    assert.equal(parsed.intimacyReaction, 'welcomed');
+    assert.equal(parsed.intimacyReaction, '');
     const source = read('assets/js/modules/FreeTalkSystem.js');
-    assert.match(source, /this\.applyAffinity\(parsed\.affinity, scene, finalContent, \{\s*reaction: parsed\.intimacyReaction\s*\}\)/u);
-    assert.match(source, /intimacyReaction: CupidFreeTalkCore\.decisionIntimacyReaction\(conversation\)/u);
-    assert.match(source, /conversation\.speakerId,\s*latestUserText,\s*scene,\s*conversation\.intimacyReaction\s*\)/u);
+    assert.doesNotMatch(source, /applyWelcomedIntimacyFloor/u);
     const gallery = read('assets/js/gallery-freetalk.js');
-    assert.equal((gallery.match(/intimacyReaction: GalleryFreeTalkCore\.decisionIntimacyReaction\(parsed\)/gu) || []).length, 2);
-    assert.match(gallery, /finalContent,\s*parsed\.intimacyReaction\s*\)/u);
-    assert.match(gallery, /applyWelcomedIntimacyFloor\(\s*GalleryFreeTalkCore\.normalizeAffinityChange\(/u);
+    assert.doesNotMatch(gallery, /applyWelcomedIntimacyFloor/u);
 });
 
-// Review follow-up (2026-11-26): only the welcomed act's share is removed. The worker returns the turn's score without
-// that act (an insult, a threat or jealousy stays), and the client cap may not push it lower or erase it.
-test('a welcomed act removes only its own penalty; other conduct the worker kept stays', () => {
+test('applyWelcomedIntimacyFloor passes normalized values through verbatim regardless of reaction or workerChange', () => {
     const floor = core.applyWelcomedIntimacyFloor;
-    assert.equal(floor(-12, { reaction: 'welcomed', characterId: 'Teacher', workerChange: -5 }), -5, 'kiss cap -12, insult -5 kept');
-    assert.equal(floor(-18, { reaction: 'welcomed', characterId: 'Teacher', workerChange: 0 }), 0, 'act alone: nothing kept');
-    assert.equal(floor(-12, { reaction: 'welcomed', characterId: 'Teacher', workerChange: 2 }), 0, 'below the tier a welcomed act gains nothing');
-    assert.equal(floor(-5, { reaction: 'welcomed', characterId: 'Teacher', workerChange: -5 }), -5, 'no cap: the worker value stays');
-    assert.equal(floor(-18, { reaction: 'welcomed', characterId: 'Haeun', workerChange: 0 }), -18, 'Haeun is never excused');
-
-    const INSULT = '*입을 맞춘다* 근데 선생님 수업은 늘 지루해요';
-    const { system, applied } = storySystem({ affinity: 25 });
-    system.applyAffinity(-5, storySystem({ affinity: 25 }).scene, INSULT, { reaction: 'welcomed' });
-    assert.deepEqual(applied, [['Teacher', -5]]);
+    assert.equal(floor(-12, { reaction: 'welcomed', characterId: 'Teacher', workerChange: -5 }), -12);
+    assert.equal(floor(-18, { reaction: 'welcomed', characterId: 'Teacher', workerChange: 0 }), -18);
+    assert.equal(floor(2, { reaction: 'welcomed', characterId: 'Teacher', workerChange: 2 }), 2);
+    assert.equal(floor(-5, { reaction: 'welcomed', characterId: 'Teacher', workerChange: -5 }), -5);
+    assert.equal(floor(-18, { reaction: 'welcomed', characterId: 'Haeun', workerChange: 0 }), -18);
 });
 
 function groupStory({ affinities, participants }) {
