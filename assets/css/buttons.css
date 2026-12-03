@@ -184,3 +184,37 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   :is(.start-btn, .modal-btn, .contact-link, .lang-btn, .lang-combo-selected, .archerlab-link, .tab-btn, .back-btn, .choice-btn) { animation: none; transition: none; }
   .choice-btn { opacity: 1; transform: none; }
 }
+
+/* Account trigger shares Cupid petal-frame nine-slice artwork in guest and member states. */
+archerlab-account-badge::part(trigger) {
+  min-height: 44px;
+  padding: 5px 12px 5px 10px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--button-edge);
+  border-image-source: var(--button-frame);
+  border-image-slice: 64 112;
+  border-image-width: 10px 16px;
+  border-image-repeat: stretch;
+  border-radius: 4px;
+  background: var(--button-surface);
+  color: var(--button-ink);
+  text-shadow: 0 1px 3px #20101fed, 0 0 8px #20101f99;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+archerlab-account-badge[data-mode="inline"]::part(trigger) {
+  min-height: 36px;
+  padding: 3px 10px 3px 8px;
+}
+@media (hover: hover) and (pointer: fine) {
+  archerlab-account-badge::part(trigger):hover {
+    background-color: #b9668338;
+    border-color: #ffdfeba6;
+    filter: brightness(1.08);
+  }
+}
+archerlab-account-badge::part(trigger):active {
+  filter: brightness(.9);
+}
