@@ -1538,7 +1538,7 @@ window.saveCupidChatLog({
                         errorType: ((err === null || err === void 0 ? void 0 : err.retryExhausted)) ? 'freetalk_upstream_retries_exhausted' : GalleryFreeTalkCore.isClientCodeException(err) ? 'freetalk_client_exception' : (/^HTTP\s+\d+/.test(((err === null || err === void 0 ? void 0 : err.message)) || '') ? 'freetalk_http_error' : 'freetalk_request_failed'),
                         sessionId: 'gallery-freetalk',
                         context: {
-                            charId: requestCharKey || requestCharId || '',
+                            charId: requestCharKey || (requestCharId === 'seyoun' ? 'Seoyeon' : requestCharId) || '',
                             galleryCharId: requestCharId || '',
                             language: this.lang || '',
                             freeTalkCount: (((__oc75 = (__oc74 = this.progress) === null || __oc74 === void 0 ? void 0 : __oc74.getFreeTalkCount) === null || __oc75 === void 0 ? void 0 : __oc75.call(__oc74, requestCharId))) || 0

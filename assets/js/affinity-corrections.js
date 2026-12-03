@@ -169,6 +169,16 @@
         "perfectEnding": "perfect_haeun",
         "correctedPeak": 0,
         "correctedCurrent": 0
+    },
+    {
+        "id": "cheat-rollback-20260926-seoyeon",
+        "deviceSha256": "c338c2a08207737e9d4b3102065819ef7a588976b5536725b19f7920cec9c86f",
+        "character": "Seoyeon",
+        "galleryCharacter": "seyoun",
+        "perfectCG": "ending_perfect_seoyeon",
+        "perfectEnding": "perfect_seoyeon",
+        "correctedPeak": 0,
+        "correctedCurrent": 0
     }
 ];
     let matchedDevice = '';

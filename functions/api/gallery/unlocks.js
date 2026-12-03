@@ -19,13 +19,23 @@ import { createMediaGrant } from '../../_lib/media-grant.js';
 import { warmGrantedMedia } from '../../_lib/media-storage.js';
 
 const BATCH_CAP = 100;
+const PERFECT_CG_TO_CHAR = Object.freeze({
+  'background/ending_perfect_seoyeon': 'Seoyeon',
+  'background/ending_perfect_yuna': 'Yuna',
+  'background/ending_perfect_dain': 'Dain',
+  'background/ending_perfect_teacher': 'Teacher',
+  'background/ending_perfect_nurse': 'Nurse',
+  'background/ending_perfect_haeun': 'Haeun'
+});
+const CUPID_DEVICE_ID_RE = /^cupid_[a-z0-9]{4,24}_[a-z0-9]{4,24}$/i;
+const DEFAULT_UNLOCK_VERIFY_URL = 'https://chatbot-api.yama5993.workers.dev/cupid-perfect-unlock-check';
 
 function corsHeaders(request) {
   const origin = request.headers.get('Origin') || '';
   const headers = {
     'cache-control': 'no-store',
     'access-control-allow-methods': 'GET, POST, OPTIONS',
-    'access-control-allow-headers': 'content-type, x-cupid-guest'
+    'access-control-allow-headers': 'content-type, x-cupid-guest, x-cupid-device'
   };
   if (origin === new URL(request.url).origin) headers['access-control-allow-origin'] = origin;
   return headers;
@@ -117,8 +127,57 @@ export async function onRequestPost(context) {
     return jsonResponse({ error: 'no_valid_assets' }, 400, corsHeaders(request));
   }
 
+  const normalIds = logicalIds.filter((id) => !Object.hasOwn(PERFECT_CG_TO_CHAR, id));
+  const perfectIds = logicalIds.filter((id) => Object.hasOwn(PERFECT_CG_TO_CHAR, id));
+  const acceptedPerfect = [];
+  const rejected = [];
+  let verifyUnavailable = false;
+
+  if (perfectIds.length > 0) {
+    const deviceId = String(body?.deviceId || request.headers.get('X-Cupid-Device') || '').trim();
+    if (!CUPID_DEVICE_ID_RE.test(deviceId)) {
+      rejected.push(...perfectIds);
+    } else {
+      const fetchImpl = typeof env.CUPID_UNLOCK_VERIFY_FETCH === 'function' ? env.CUPID_UNLOCK_VERIFY_FETCH : fetch;
+      const baseUrl = String(env.CUPID_UNLOCK_VERIFY_URL || DEFAULT_UNLOCK_VERIFY_URL).replace(/\?.*$/, '');
+      const controller = typeof AbortController === 'function' ? new AbortController() : null;
+      const timer = controller ? setTimeout(() => controller.abort(), 5000) : null;
+      try {
+        const verifyRes = await fetchImpl(`${baseUrl}?userId=${encodeURIComponent(deviceId)}`, {
+          method: 'GET',
+          headers: { accept: 'application/json' },
+          ...(controller ? { signal: controller.signal } : {})
+        });
+        const verifyPayload = verifyRes && verifyRes.ok ? await verifyRes.json().catch(() => null) : null;
+        if (!verifyPayload?.ok || !Array.isArray(verifyPayload.eligible)) {
+          verifyUnavailable = true;
+          rejected.push(...perfectIds);
+        } else {
+          const eligibleSet = new Set(verifyPayload.eligible);
+          for (const id of perfectIds) {
+            if (eligibleSet.has(PERFECT_CG_TO_CHAR[id])) acceptedPerfect.push(id);
+            else rejected.push(id);
+          }
+        }
+      } catch {
+        verifyUnavailable = true;
+        rejected.push(...perfectIds);
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
+    }
+  }
+
+  const acceptedIds = [...normalIds, ...acceptedPerfect];
+  if (acceptedIds.length === 0) {
+    if (verifyUnavailable) {
+      return jsonResponse({ error: 'perfect_unlock_verify_unavailable', rejected }, 503, corsHeaders(request));
+    }
+    return jsonResponse({ error: 'perfect_unlock_unverified', rejected }, 403, corsHeaders(request));
+  }
+
   const now = Date.now();
-  const stmts = logicalIds.map((assetId) =>
+  const stmts = acceptedIds.map((assetId) =>
     env.DB.prepare(
       `INSERT INTO cupid_gallery_unlocks (guest_id, asset_id, unlocked_at)
        VALUES (?, ?, ?)
@@ -127,7 +186,7 @@ export async function onRequestPost(context) {
   );
   // Overlap storage with the grant write, rather than starting both after it.
   // No bytes/receipt reach the caller unless the D1 transaction commits.
-  if (context.waitUntil && logicalIds.length <= 3) context.waitUntil(warmGrantedMedia(context, logicalIds.map(id => {
+  if (context.waitUntil && acceptedIds.length <= 3) context.waitUntil(warmGrantedMedia(context, acceptedIds.map(id => {
     const files = MEDIA_MANIFEST[id].files;
     return files.find(file => file.path.endsWith('.webp')) || files[0];
   })));
@@ -135,7 +194,9 @@ export async function onRequestPost(context) {
 
   return jsonResponse({
     guestId,
-    upserted: logicalIds.length,
-    assets: logicalIds
-  }, 200, { ...corsHeaders(request), 'set-cookie': await createMediaGrant(env, guestId, logicalIds) });
+    upserted: acceptedIds.length,
+    assets: acceptedIds,
+    ...(rejected.length ? { rejected } : {}),
+    ...(verifyUnavailable ? { verifyUnavailable: true } : {})
+  }, 200, { ...corsHeaders(request), 'set-cookie': await createMediaGrant(env, guestId, acceptedIds) });
 }

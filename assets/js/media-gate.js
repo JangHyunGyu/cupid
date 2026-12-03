@@ -278,13 +278,16 @@
     var batch = pendingUnlocks.splice(0, BATCH_CAP);
     function sendBatch() {
       var guest = getGuestId();
-      return fetch('/api/gallery/unlocks', {
-      method: 'POST',
-      headers: {
+      var deviceId = String(storageGet('cupid_device_id') || '').trim();
+      var headers = {
         'content-type': 'application/json',
         'X-Cupid-Guest': guest
-      },
-      body: JSON.stringify({ guestId: guest, assets: batch }),
+      };
+      if (deviceId) headers['X-Cupid-Device'] = deviceId;
+      return fetch('/api/gallery/unlocks', {
+      method: 'POST',
+      headers: headers,
+      body: JSON.stringify(deviceId ? { guestId: guest, deviceId: deviceId, assets: batch } : { guestId: guest, assets: batch }),
       credentials: 'same-origin',
       keepalive: true
       });

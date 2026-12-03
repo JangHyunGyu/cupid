@@ -278,3 +278,73 @@ test('shared PUBLIC_IMAGE_BUCKET objects can back /api/media while preserving un
     assert.deepEqual(Buffer.from(await res.arrayBuffer()), f.plain);
   } finally { f.restore(); }
 });
+
+test('background/ending_perfect_* requires server verification and fails closed on missing device, ineligible user, mixed batch, or 503 outage', async () => {
+  const { MEDIA_MANIFEST } = await load('functions/_lib/media-manifest.js');
+  const f = await fixture();
+  const perfectSeo = 'background/ending_perfect_seoyeon';
+  const perfectYuna = 'background/ending_perfect_yuna';
+  const perfectDain = 'background/ending_perfect_dain';
+  const origPerfect = [MEDIA_MANIFEST[perfectSeo], MEDIA_MANIFEST[perfectYuna], MEDIA_MANIFEST[perfectDain]];
+  try {
+    for (const id of [perfectSeo, perfectYuna, perfectDain]) {
+      MEDIA_MANIFEST[id] = { version: 'b'.repeat(24), files: [{ path: 'assets/images/' + id + '.webp', key: 'images/p.webp', sha256: '0'.repeat(64), etag: '0'.repeat(32), size: f.plain.length }] };
+    }
+    const postWithBody = async (payload, extraHeaders = {}) => {
+      const unlockMod = await load('functions/api/gallery/unlocks.js');
+      return unlockMod.onRequestPost({
+        env: f.env,
+        waitUntil: p => f.writes.push(p),
+        request: new Request(origin + '/api/gallery/unlocks', {
+          method: 'POST',
+          headers: { Origin: origin, Cookie: f.cookie, 'Content-Type': 'application/json', ...extraHeaders },
+          body: JSON.stringify({ guestId: f.guestId, ...payload })
+        })
+      });
+    };
+
+    // 1. Missing/invalid deviceId -> 403 and 0 rows
+    const noDev = await postWithBody({ assets: [perfectSeo] });
+    assert.equal(noDev.status, 403);
+    assert.equal((await noDev.json()).error, 'perfect_unlock_unverified');
+    assert.equal(f.grants.size, 0);
+
+    // 2. Valid deviceId with eligible: [] -> 403 and 0 rows
+    f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: [] });
+    const inelig = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo] });
+    assert.equal(inelig.status, 403);
+    assert.equal(f.grants.size, 0);
+
+    // 3. Partial eligible ['Seoyeon'] on [seoyeon, yuna] -> 200 with only seoyeon granted
+    f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: ['Seoyeon'] });
+    const partial = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo, perfectYuna] });
+    assert.equal(partial.status, 200);
+    const partialJson = await partial.json();
+    assert.deepEqual(partialJson.assets, [perfectSeo]);
+    assert.deepEqual(partialJson.rejected, [perfectYuna]);
+    assert.equal(f.grants.has(f.guestId + ':' + perfectSeo), true);
+    assert.equal(f.grants.has(f.guestId + ':' + perfectYuna), false);
+
+    // 4. Mixed batch [dain_bikini, ending_perfect_dain] when ineligible -> 200 with only dain_bikini persisted
+    f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: [] });
+    const mixed = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [f.id, perfectDain] });
+    assert.equal(mixed.status, 200);
+    const mixedJson = await mixed.json();
+    assert.deepEqual(mixedJson.assets, [f.id]);
+    assert.deepEqual(mixedJson.rejected, [perfectDain]);
+    assert.equal(f.grants.has(f.guestId + ':' + f.id), true);
+    assert.equal(f.grants.has(f.guestId + ':' + perfectDain), false);
+
+    // 5. Upstream 500 -> fail-closed 503 on perfect-only batch and 0 new rows
+    const beforeSize = f.grants.size;
+    f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => new Response('down', { status: 500 });
+    const down = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectDain] });
+    assert.equal(down.status, 503);
+    assert.equal((await down.json()).error, 'perfect_unlock_verify_unavailable');
+    assert.equal(f.grants.size, beforeSize);
+  } finally {
+    [MEDIA_MANIFEST[perfectSeo], MEDIA_MANIFEST[perfectYuna], MEDIA_MANIFEST[perfectDain]] = origPerfect;
+    await Promise.all(f.writes);
+    f.restore();
+  }
+});

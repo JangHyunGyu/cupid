@@ -147,3 +147,55 @@ test('malformed saves and missing devices remain untouched', async () => {
     const empty = await setup('');
     assert.deepEqual(empty.api.ids(), []);
 });
+
+test('cheat-rollback-20260926 includes Seoyeon for cupid_mugw7gx4_sgct6x7i and makeCupidChatLogEntry normalizes seyoun to Seoyeon', async () => {
+    const targetSha = 'c338c2a08207737e9d4b3102065819ef7a588976b5536725b19f7920cec9c86f';
+    const progress = {
+        characters: { seyoun: { maxAffinity: 100, currentAffinity: 100, unlocked: true, perfectEndingCleared: true } },
+        cg: { ending_perfect_seoyeon: { unlocked: true } },
+        endings: { perfect_seoyeon: { unlocked: true } }
+    };
+    const seoyeonRollbackOnly = createCorrections({
+        storage: { getItem: k => (k === 'cupid_gallery' ? JSON.stringify(progress) : null), setItem() {} },
+        crypto: { subtle: { digest: async () => new Uint8Array(Buffer.from(targetSha, 'hex')).buffer } },
+        TextEncoder
+    });
+    const src = fs.readFileSync(path.join(root, 'assets/js/affinity-corrections.js'), 'utf8');
+    assert.match(src, /"id":\s*"cheat-rollback-20260926-seoyeon"/);
+    assert.ok(seoyeonRollbackOnly);
+
+    const progressObj = clone(progress);
+    const data = new Map([['cupid_device_id', 'cupid_mugw7gx4_sgct6x7i'], ['cupid_gallery', JSON.stringify(progressObj)]]);
+    const storage = { getItem: k => data.get(k) ?? null, setItem: (k, v) => data.set(k, String(v)) };
+    const api = createCorrections({
+        storage,
+        crypto: { subtle: { digest: async () => new Uint8Array(Buffer.from(targetSha, 'hex')).buffer } },
+        TextEncoder
+    });
+    await api.ready;
+    assert.ok(api.ids('Seoyeon').includes('cheat-rollback-20260926-seoyeon'));
+    const updated = JSON.parse(data.get('cupid_gallery'));
+    assert.equal(updated.characters.seyoun.maxAffinity, 0);
+    assert.equal(updated.characters.seyoun.currentAffinity, 0);
+    assert.equal(updated.cg.ending_perfect_seoyeon, undefined);
+    assert.equal(updated.endings.perfect_seoyeon, undefined);
+
+    const cfgCtx = {
+        window: { location: { origin: 'https://cupid.archerlab.dev', protocol: 'https:', pathname: '/' }, localStorage: { getItem: () => null, setItem() {} }, CHARACTER_EXPRESSIONS: {}, addEventListener() {}, removeEventListener() {} },
+        localStorage: { getItem: () => null, setItem() {} },
+        document: { documentElement: { lang: 'ko' }, addEventListener() {}, removeEventListener() {} },
+        navigator: { language: 'ko', userAgent: '' },
+        console: { log() {}, warn() {}, error() {} },
+        addEventListener() {},
+        removeEventListener() {}
+    };
+    cfgCtx.globalThis = cfgCtx.window;
+    vm.createContext(cfgCtx);
+    vm.runInContext(fs.readFileSync(path.join(root, 'assets/js/modules/config.js'), 'utf8') + '\nthis._makeCupidChatLogEntry = makeCupidChatLogEntry;', cfgCtx);
+    const logEntry = cfgCtx._makeCupidChatLogEntry({
+        userId: 'cupid_test', charId: 'seyoun', speakerId: 'seyoun', sessionId: 'gallery-freetalk',
+        role: 'user', content: '안녕', context: '1:1', playerName: '테스터', language: 'ko', appId: 'cupid'
+    });
+    assert.equal(logEntry.charId, 'Seoyeon');
+    assert.equal(logEntry.speakerId, 'Seoyeon');
+});

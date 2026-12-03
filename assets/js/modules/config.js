@@ -1134,6 +1134,24 @@ function getCupidPortraitLogFields(img, speaker, ...fallbackCandidates) {
     return { expression, expressionVariant: match[2] || '01', avatarAsset };
 }
 
+const CUPID_CANONICAL_LOG_CHAR_IDS = Object.freeze({
+    seyoun: 'Seoyeon',
+    seoyeon: 'Seoyeon',
+    yuna: 'Yuna',
+    dain: 'Dain',
+    teacher: 'Teacher',
+    nurse: 'Nurse',
+    haeun: 'Haeun',
+    minsu: 'Minsu',
+    junho: 'Junho'
+});
+
+function normalizeCupidLogCharId(value) {
+    const raw = String(value || '').trim();
+    if (!raw) return '';
+    return CUPID_CANONICAL_LOG_CHAR_IDS[raw.toLowerCase()] || raw;
+}
+
 function makeCupidChatLogEntry({
     userId,
     charId,
@@ -1163,10 +1181,12 @@ function makeCupidChatLogEntry({
     expressionVariant = '',
     avatarAsset = ''
 }) {
+    const canonicalCharId = normalizeCupidLogCharId(charId);
+    const canonicalSpeakerId = speakerId ? normalizeCupidLogCharId(speakerId) : '';
     const createdAt = new Date().toISOString();
     const entry = {
         userId,
-        charId,
+        charId: canonicalCharId,
         sessionId,
         role,
         content,
@@ -1178,7 +1198,7 @@ function makeCupidChatLogEntry({
         clientMsgId: String(clientMsgId || '').trim()
             || `cupid-${Date.now().toString(36)}-${role.charAt(0)}-${Math.random().toString(36).slice(2, 10)}`
     };
-    if (speakerId) entry.speakerId = String(speakerId);
+    if (canonicalSpeakerId) entry.speakerId = canonicalSpeakerId;
     if (Array.isArray(groupParticipants) && groupParticipants.length > 0) {
         entry.groupParticipants = groupParticipants.map(value => String(value)).filter(Boolean);
     }
@@ -1203,7 +1223,7 @@ function makeCupidChatLogEntry({
         const code = rawCode === 'shy2' ? 'very_shy' : (rawCode === 'neutral' ? 'normal' : rawCode);
         entry.expression = /^[a-z][a-z0-9_-]{0,63}$/.test(code) ? code : '';
         if (/^assets\/images\/characters\/[a-z0-9_-]+\.(?:webp|png)$/.test(avatarAsset)
-            && isCupidAvatarAssetOwnedBy(avatarAsset, speakerId || charId)) entry.avatarAsset = avatarAsset;
+            && isCupidAvatarAssetOwnedBy(avatarAsset, canonicalSpeakerId || canonicalCharId)) entry.avatarAsset = avatarAsset;
         const droppedForeignAvatar = Boolean(avatarAsset) && !entry.avatarAsset;
         const variant = droppedForeignAvatar
             ? ''
