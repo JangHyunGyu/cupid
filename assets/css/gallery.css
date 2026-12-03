@@ -1607,24 +1607,38 @@ body::before {
 
     /* 헤더 패딩 축소 */
     .gallery-header {
-        padding: 0 15px;
+        height: auto;
+        min-height: 54px;
+        padding: 6px 12px;
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+
+    .gallery-header h1 {
+        font-size: 1rem;
+        letter-spacing: 1px;
+        white-space: nowrap;
     }
 
     /* 헤더 버튼 간격 축소 */
     .header-actions {
+        margin-left: auto;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
         gap: 5px;
     }
 
     /* 버튼 크기 축소 */
     .back-btn,
     .lang-btn {
-        padding: 6px 12px;
-        font-size: 0.8rem;
+        padding: 5px 9px;
+        font-size: 0.78rem;
     }
 
     .lang-combo-selected {
-        padding: 6px 26px 6px 12px;
-        font-size: 0.8rem;
+        padding: 5px 22px 5px 9px;
+        font-size: 0.78rem;
     }
 
     .tab-btn {

@@ -218,3 +218,7 @@ archerlab-account-badge[data-mode="inline"]::part(trigger) {
 archerlab-account-badge::part(trigger):active {
   filter: brightness(.9);
 }
+.header-actions > [data-archerlab-account-slot] {
+  order: 99;
+  flex-shrink: 0;
+}

@@ -513,6 +513,8 @@
             display: flex;
             align-items: center;
             gap: 8px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
         }
 
         .archerlab-link {
@@ -854,7 +856,9 @@
                 top: max(12px, env(safe-area-inset-top));
                 left: max(12px, env(safe-area-inset-left));
                 right: max(12px, env(safe-area-inset-right));
-                gap: 8px;
+                gap: 6px;
+                flex-wrap: wrap;
+                justify-content: flex-end;
             }
 
             .archerlab-link {
@@ -951,8 +955,8 @@
             else document.addEventListener('DOMContentLoaded', mount);
         })();
     </script>
-  <script src="/assets/js/archerlab-session.js" defer data-archerlab-account data-account-theme="cupid" data-account-position="top-left"></script>
-  <script src="/assets/js/account-badge-clearance.js?v=20261203-v3" defer data-targets=".lang-switch .archerlab-link" data-row="#landing-settings-btn, .lang-combo" data-push="#landing-container .content"></script>
+  <script src="/assets/js/archerlab-session.js" defer data-archerlab-account data-account-theme="cupid" data-account-position="top-right"></script>
+  <script src="/assets/js/account-badge-clearance.js?v=20261203-v5" defer data-targets="#settings-btn" data-row="#home-btn, #gallery-btn"></script>
     <meta property="og:image:secure_url" content="https://cupid.archerlab.dev/assets/images/social/cupid-seoyeon-portrait.png">
     <script src="assets/js/school-bridge.js?v=1.0.1" defer></script>
 </head>
@@ -1009,6 +1013,7 @@
                 </div>
             </div>
         </div>
+            <span data-archerlab-account-slot style="flex-shrink:0"></span>
     </div>
     <div id="landing-container">
         <!-- Title Heroines -->
