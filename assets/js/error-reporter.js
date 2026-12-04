@@ -213,16 +213,47 @@
             || name === 'TypeError' && /load failed|failed to fetch|network request failed|fetch failed/i.test(message);
     }
 
+    function isS3ProxyUrl(value) {
+        return /^https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(String(value || '').trim());
+    }
+
+    function decodeProxyText(value) {
+        var text = String(value || '');
+        for (var depth = 0; depth < 3; depth += 1) {
+            try {
+                var next = decodeURIComponent(text);
+                if (next === text) break;
+                text = next;
+            } catch (_err) {
+                break;
+            }
+        }
+        return text;
+    }
+
     function classify(type, message, stack, source, profile, errorName) {
         var msg = String(message || '');
         var trace = String(stack || '');
         var src = String(source || '');
         var text = [msg, trace, src].join('\n');
         var appStack = /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(trace + '\n' + src);
+        var decodedTrace = decodeProxyText(trace + '\n' + src);
+        var decodedAppStack = appStack || /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(decodedTrace);
         if (profile === 'worker' && type === 'UnhandledRejection'
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
+        if (/ERROR FROM MAPLE INTERNALS/i.test(msg)
+            && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
+                || /\bRawProxy\b|Symbol\(xhr original args\)/i.test(text))) return 'external';
+        if (type !== 'ResourceError' && isS3ProxyUrl(src) && !decodedAppStack) {
+            var stackUrls = trace.match(/https?:\/\/[^\s)]+/gi) || [];
+            var allS3 = true;
+            for (var i = 0; i < stackUrls.length; i += 1) {
+                if (!isS3ProxyUrl(stackUrls[i])) { allS3 = false; break; }
+            }
+            if (allS3) return 'external';
+        }
         // Injected browser wrappers can use ordinary HTTPS URLs instead of extension URLs.
         if (!appStack && /https?:\/\/[^/\s)]+\.z\d+\.web\.core\.windows\.net\/(?:js\/chrome\.js|assets\/app\.js)(?:[?:\s)]|$)/i.test(trace + '\n' + src)) return 'external';
         if (/googletagmanager|google-analytics|gtag\/js|cdn\.jsdelivr\.net|wcs\.pstatic\.net\/wcslog\.js|ssl\.pstatic\.net\/melona\/libs\/gfp-nac-module\/synchronizer\.js|static\.cloudflareinsights\.com\/beacon\.min\.js/i.test(text)) return 'external';
