@@ -186,8 +186,12 @@
         if (signal.aborted) return Promise.reject(aborted(signal));
         return new Promise((resolve, reject) => {
             const cancel = () => reject(aborted(signal));
+            const cleanup = () => signal.removeEventListener('abort', cancel);
             signal.addEventListener('abort', cancel, { once: true });
-            promise.then(resolve, reject).finally(() => signal.removeEventListener('abort', cancel));
+            promise.then(resolve, reject).then(
+                value => { cleanup(); return value; },
+                error => { cleanup(); throw error; }
+            );
         });
     }
     function protectedUrl(url) {
@@ -350,6 +354,7 @@
             const error = await response.clone().json().catch(() => null);
             if (((error === null || error === void 0 ? void 0 : error.error)) !== 'AI_ACCESS_REQUIRED'
                 || !['BROWSER_VERIFICATION_FAILED', 'BROWSER_VERIFICATION_UNAVAILABLE'].includes(error.reason)) return response;
+            if (error.reason === 'BROWSER_VERIFICATION_FAILED') forceInteractive = true;
             await (((__oc19 = response.body) === null || __oc19 === void 0 ? void 0 : __oc19.cancel()));
         }
     }

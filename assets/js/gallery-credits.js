@@ -387,7 +387,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
    }else value=await post(base+'/api/session',{guest:true});
    if(epoch!==version||account()!==who||!value.token||!value.user_id||(who&&value.user_id!=='al:'+who))throw new Error('IDENTITY_CHANGED');
    return session={...value,account:who};
-  })().finally(()=>{if(version===epoch)pending=null;});
+  })().then(val=>{if(version===epoch)pending=null;return val;},err=>{if(version===epoch)pending=null;throw err;});
   return pending;
  }
  async function authorized(path,init={},auth){ var __oc5, __oc6;
@@ -423,7 +423,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
     if(version!==epoch||value.owner!==auth.user_id)throw new Error('IDENTITY_CHANGED');
     wallet=value;render();return wallet;
    }catch(error){lastRefreshError=error;throw error;}
-  })().finally(()=>{if(version===epoch)refreshPending=null;});return refreshPending;
+  })().then(val=>{if(version===epoch)refreshPending=null;return val;},err=>{if(version===epoch)refreshPending=null;throw err;});return refreshPending;
  }
  function toast(message){
   const existing=typeof document.querySelector==='function'?document.querySelector('.cupid-gallery-credit-toast'):null;

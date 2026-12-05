@@ -93,8 +93,12 @@
     }
     if (state.inflight) return state.inflight;
     state.lastAttemptAt = now;
-    state.inflight = fetchOverrides().finally(function () {
+    state.inflight = fetchOverrides().then(function (value) {
       state.inflight = null;
+      return value;
+    }, function (err) {
+      state.inflight = null;
+      throw err;
     });
     return state.inflight;
   }

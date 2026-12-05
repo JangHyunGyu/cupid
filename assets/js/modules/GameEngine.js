@@ -206,7 +206,10 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                     this._reportCaughtError(context, recoveryError, 'progress_recovery_failed');
                     this._resetAsyncControls();
                 })
-                .finally(() => { this._progressRecovery = null; });
+                .then(
+                    value => { this._progressRecovery = null; return value; },
+                    recoveryErr => { this._progressRecovery = null; throw recoveryErr; }
+                );
             return this._progressRecovery;
         }
         console.error(`[GameEngine] ${context} error:`, error);

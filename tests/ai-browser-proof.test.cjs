@@ -245,3 +245,15 @@ test('the Turnstile script is marked as managed so its load failure is not doubl
     assert.equal(script.attributes['data-cupid-managed-script'], 'true');
   }
 });
+
+test('server 403 BROWSER_VERIFICATION_FAILED switches retry Turnstile widget to interactive appearance', async () => {
+  let count = 0;
+  const h = harness(375, () => ++count === 1
+    ? Response.json({ error: 'AI_ACCESS_REQUIRED', reason: 'BROWSER_VERIFICATION_FAILED' }, { status: 403 })
+    : new Response('completed'));
+  const res = await h.window.fetch('/api/ai', { method: 'POST', body: '{"messages":[]}', headers: { 'x-request-type': 'character' } });
+  assert.equal(await res.text(), 'completed');
+  assert.equal(h.widgets.length, 2);
+  assert.equal(h.widgets[0].appearance, 'interaction-only');
+  assert.equal(h.widgets[1].appearance, 'always');
+});

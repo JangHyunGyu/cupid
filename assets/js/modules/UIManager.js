@@ -454,7 +454,7 @@ class UIManager {
         errorType: 'image_upload_fallback',
         context: { uploadContext: 'game-chat' }
     })));
-                    }).finally(() => {
+                    }).then(() => {
                         if (this._imageUploadVersion === uploadVersion) {
                             this._setImageUploadState(false);
                         }

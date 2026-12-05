@@ -263,6 +263,14 @@
         }
       });
     });
+    def(Promise.prototype, 'finally', function (onFinally) {
+      var P = this.constructor || Promise;
+      if (typeof onFinally !== 'function') return this.then(onFinally, onFinally);
+      return this.then(
+        function (value) { return P.resolve(onFinally()).then(function () { return value; }); },
+        function (reason) { return P.resolve(onFinally()).then(function () { throw reason; }); }
+      );
+    });
   }
   if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout !== 'function' && typeof AbortController === 'function') {
     def(AbortSignal, 'timeout', function (ms) {
@@ -546,7 +554,7 @@ async function protectedMedia(event) {
             // Bound disk usage on mobile. Writes never block the visible image.
             const keys = await cache.keys();
             await Promise.all(keys.slice(0, Math.max(0, keys.length - 64)).map(old => cache.delete(old)));
-        }).catch(() => {}).finally(() => mediaInFlight.delete(key)));
+        }).catch(() => {}).then(() => mediaInFlight.delete(key)));
     }
     return (await pending).clone();
 }

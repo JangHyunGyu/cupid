@@ -1526,8 +1526,12 @@ async function flushCupidChatLogQueue() {
             }
         }
         return sent;
-    })().finally(() => {
+    })().then(value => {
         cupidChatLogFlushPromise = null;
+        return value;
+    }, err => {
+        cupidChatLogFlushPromise = null;
+        throw err;
     });
     return cupidChatLogFlushPromise;
 }
@@ -1659,8 +1663,12 @@ async function flushCupidChatRenderAckQueue() {
             }
         }
         return sent;
-    })().finally(() => {
+    })().then(value => {
         cupidRenderAckFlushPromise = null;
+        return value;
+    }, err => {
+        cupidRenderAckFlushPromise = null;
+        throw err;
     });
     return cupidRenderAckFlushPromise;
 }
@@ -2202,7 +2210,10 @@ String((((__oc50 = (__oc49 = root.archerlabAccount) === null || __oc49 === void 
                 if (fp) headers['X-Device-Fp'] = fp;
                 await fetch(base + '/api/credits', { headers, credentials: 'include', cache: 'no-store', signal: AbortSignal.timeout(15000) }).catch(() => {});
                 return session;
-            })().finally(() => { if (version === epoch) pending = null; });
+            })().then(
+                value => { if (version === epoch) pending = null; return value; },
+                err => { if (version === epoch) pending = null; throw err; }
+            );
             return pending;
         }
         async function proofFor(expectedSubject = '') { var __oc57;
