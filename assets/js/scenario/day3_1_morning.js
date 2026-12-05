@@ -18,11 +18,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_start_2": {
         "background": "assets/images/background/school.png",
         "character": null,
-        "branches": [
-            { "condition": "homeroom_day2", "next": "hidden_homeroom_d3_1" },
-            { "condition": "nurse_day2", "next": "hidden_nurse_d3_check" },
-            { "next": "morning3_gate_branch" }
-        ]
+        "next": "morning3_gate_branch"
     },
     "morning3_gate_branch": {
         "affinityBranches": [
@@ -121,9 +117,6 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_seo_gate_cold_3": {
         "background": "assets/images/background/school.png",
         "character": null,
-        "setFlags": [
-            "morning3_companion_seoyeon"
-        ],
         "next": "morning3_classroom_1"
     },
     "morning3_yuna_gate_1": {
@@ -197,7 +190,6 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_yuna_gate_cold_2": {
         "background": "assets/images/background/school.png",
         "character": "assets/images/characters/yuna_normal.png",
-        "setFlags": ["morning3_companion_yuna"],
         "next": "morning3_classroom_1"
     },
     "morning3_dain_gate_1": {
@@ -261,7 +253,6 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_dain_gate_cold_2": {
         "background": "assets/images/background/school.png",
         "character": "assets/images/characters/dain_normal.png",
-        "setFlags": ["morning3_companion_dain"],
         "next": "morning3_classroom_1"
     },
     "morning3_classroom_1": {
@@ -271,7 +262,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             { "condition": "morning3_companion_seoyeon", "next": "morning3_react_seo_1" },
             { "condition": "morning3_companion_yuna", "next": "morning3_react_yuna_1" },
             { "condition": "morning3_companion_dain", "next": "morning3_react_dain_1" },
-            { "next": "morning3_react_seo_1" }
+            { "next": "morning3_hidden_check" }
         ]
     },
     "morning3_react_seo_1": {
@@ -282,7 +273,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_react_seo_2": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/yuna_bored.png",
-        "next": "morning3_date_intro_b"
+        "next": "morning3_hidden_check"
     },
     "morning3_react_yuna_1": {
         "background": "assets/images/background/room_school.png",
@@ -302,7 +293,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_react_yuna_2_b": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/seyoun_normal.png",
-        "next": "morning3_date_intro_b"
+        "next": "morning3_hidden_check"
     },
     "morning3_react_dain_1": {
         "background": "assets/images/background/room_school.png",
@@ -312,7 +303,15 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "morning3_react_dain_2": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "morning3_date_intro_b"
+        "next": "morning3_hidden_check"
+    },
+    "morning3_hidden_check": {
+        "routeBeforeRender": true,
+        "branches": [
+            { "condition": "homeroom_day2", "next": "hidden_homeroom_d3_1" },
+            { "condition": "nurse_day2", "next": "hidden_nurse_d3_check" },
+            { "next": "morning3_date_intro_b" }
+        ]
     },
     "morning3_date_intro_b": {
         "background": "assets/images/background/school_hallway.png",
@@ -389,7 +388,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 }
             },
             {
-                "next": "hidden_homeroom_d3_reveal_1",
+                "next": "hidden_homeroom_d3_pushback",
                 "stats": {
                     "Teacher": {
                         "affinity": -5
@@ -397,7 +396,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 }
             },
             {
-                "next": "hidden_homeroom_d3_reveal_1",
+                "next": "hidden_homeroom_d3_pushback",
                 "stats": {
                     "Teacher": {
                         "affinity": -6
@@ -573,7 +572,17 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "hidden_homeroom_d3_reveal_choice_trap": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_sad.png",
-        "next": "hidden_homeroom_d3_reveal_5",
+        "next": "hidden_homeroom_d3_reveal_trap_end",
+        "backgroundVariant": "empty"
+    },
+    "hidden_homeroom_d3_reveal_trap_end": {
+        "background": "assets/images/background/room_school.png",
+        "character": "assets/images/characters/teacher_sad.png",
+        "setFlags": [
+            "homeroom_day3",
+            "homeroom_route_unlocked"
+        ],
+        "next": "hidden_nurse_d3_check",
         "backgroundVariant": "empty"
     },
     "hidden_homeroom_d3_reveal_choice_a": {
@@ -639,6 +648,12 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "character": "assets/images/characters/teacher_smile.png",
         "next": "hidden_homeroom_d3_end"
     },
+    "hidden_homeroom_d3_pushback": {
+        "background": "assets/images/background/room_school.png",
+        "character": "assets/images/characters/teacher_worried.png",
+        "next": "hidden_homeroom_d3_end",
+        "backgroundVariant": "empty"
+    },
     "hidden_homeroom_d3_hide_1": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_normal.png",
@@ -665,11 +680,10 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "isRemote": false
     },
     "hidden_nurse_d3_check": {
-        "background": "assets/images/background/room_school.png",
-        "character": null,
+        "routeBeforeRender": true,
         "branches": [
             { "condition": "nurse_day2", "next": "hidden_nurse_d3_1" },
-            { "next": "morning3_date_seo_1" }
+            { "next": "morning3_date_intro_b" }
         ]
     },
     "hidden_nurse_d3_1": {
@@ -902,12 +916,12 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "hidden_nurse_d3_8_f": {
         "background": "assets/images/background/nurse_room.png",
-        "character": null,
+        "character": "assets/images/characters/nurse_normal.png",
         "next": "hidden_nurse_d3_8_h"
     },
     "hidden_nurse_d3_8_h": {
         "background": "assets/images/background/nurse_room.png",
-        "character": null,
+        "character": "assets/images/characters/nurse_normal.png",
         "next": "hidden_nurse_d3_choice2"
     },
     "hidden_nurse_d3_choice2": {
@@ -932,6 +946,11 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "hidden_nurse_d3_choice2_c": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_worried.png",
+        "next": "hidden_nurse_d3_choice2_c_2"
+    },
+    "hidden_nurse_d3_choice2_c_2": {
+        "background": "assets/images/background/nurse_room.png",
+        "character": "assets/images/characters/nurse_normal.png",
         "next": "hidden_nurse_d3_9"
     },
     "hidden_nurse_d3_9": {
@@ -985,13 +1004,18 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "choices": [
             { "next": "morning3_date_seo_accept", "stats": {"Seoyeon":{"affinity":4}}, "setFlags": ["accepted_seoyeon_date"] },
             { "next": "morning3_date_seo_decline", "stats": {"Seoyeon":{"affinity":-3}} },
-            { "next": "morning3_date_seo_accept", "stats": {"Seoyeon":{"affinity":-4}} },
-            { "next": "morning3_date_seo_accept", "stats": {"Seoyeon":{"affinity":-5}} }
+            { "next": "morning3_date_seo_accept_cool", "stats": {"Seoyeon":{"affinity":-4}}, "setFlags": ["accepted_seoyeon_date"] },
+            { "next": "morning3_date_seo_accept_cool", "stats": {"Seoyeon":{"affinity":-5}}, "setFlags": ["accepted_seoyeon_date"] }
         ]
     },
     "morning3_date_seo_accept": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/seyoun_shy.png",
+        "next": "morning3_date_dain_1"
+    },
+    "morning3_date_seo_accept_cool": {
+        "background": "assets/images/background/school_hallway.png",
+        "character": "assets/images/characters/seyoun_pout.png",
         "next": "morning3_date_dain_1"
     },
     "morning3_date_seo_decline": {
@@ -1016,13 +1040,18 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "choices": [
             { "next": "morning3_date_dain_accept", "stats": {"Dain":{"affinity":4}}, "setFlags": ["accepted_dain_date"] },
             { "next": "morning3_date_dain_decline", "stats": {"Dain":{"affinity":-3}} },
-            { "next": "morning3_date_dain_accept", "stats": {"Dain":{"affinity":-4}} },
-            { "next": "morning3_date_dain_accept", "stats": {"Dain":{"affinity":-5}} }
+            { "next": "morning3_date_dain_accept_cool", "stats": {"Dain":{"affinity":-4}}, "setFlags": ["accepted_dain_date"] },
+            { "next": "morning3_date_dain_accept_cool", "stats": {"Dain":{"affinity":-5}}, "setFlags": ["accepted_dain_date"] }
         ]
     },
     "morning3_date_dain_accept": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/dain_laugh.png",
+        "next": "morning3_date_yuna_1"
+    },
+    "morning3_date_dain_accept_cool": {
+        "background": "assets/images/background/room_school.png",
+        "character": "assets/images/characters/dain_pout.png",
         "next": "morning3_date_yuna_1"
     },
     "morning3_date_dain_decline": {
@@ -1057,13 +1086,18 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "choices": [
             { "next": "morning3_date_yuna_accept", "stats": {"Yuna":{"affinity":4}}, "setFlags": ["accepted_yuna_date"] },
             { "next": "morning3_date_yuna_decline", "stats": {"Yuna":{"affinity":-3}} },
-            { "next": "morning3_date_yuna_accept", "stats": {"Yuna":{"affinity":-4}} },
-            { "next": "morning3_date_yuna_accept", "stats": {"Yuna":{"affinity":-5}} }
+            { "next": "morning3_date_yuna_accept_cool", "stats": {"Yuna":{"affinity":-4}}, "setFlags": ["accepted_yuna_date"] },
+            { "next": "morning3_date_yuna_accept_cool", "stats": {"Yuna":{"affinity":-5}}, "setFlags": ["accepted_yuna_date"] }
         ]
     },
     "morning3_date_yuna_accept": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/yuna_shy.png",
+        "next": "morning3_check_multiple"
+    },
+    "morning3_date_yuna_accept_cool": {
+        "background": "assets/images/background/room_school.png",
+        "character": "assets/images/characters/yuna_worried.png",
         "next": "morning3_check_multiple"
     },
     "morning3_date_yuna_decline": {

@@ -21,7 +21,7 @@
     },
     "day4_teacher_dain_counteroffer": {
         "name": "Dain",
-        "text": "*De camino hacia la puerta del instituto, Dain me hace señas frente a las escaleras del gimnasio a oscuras. Sentada al borde del banco toqueteando su rodillera, detiene las manos cuando me acerco.* ¿Tienes que irte ya mismo? Hoy nada de entrenar, ¿no puedes sentarte a mi lado y charlar un rato conmigo? No va conmigo retener a nadie. Pero ahora mismo no quiero dejarte marchar.",
+        "text": "*De camino hacia la puerta del instituto, Dain me hace señas frente a las escaleras del gimnasio a oscuras. Se ajusta el vendaje de la rodilla mientras recupera el aliento, con gotas de sudor en la frente.* ¿Tienes que irte ya mismo? Ya no me forzaré a correr más, así que ¿no puedes sentarte hoy a mi lado y charlar un rato conmigo? No va conmigo retener a nadie, pero ahora mismo no quiero dejarte marchar.",
         "choices": [
             "Ir directo a casa y avisar",
             "Entrar al gimnasio y aceptar la propuesta de Dain",
@@ -41,7 +41,7 @@
     },
     "day4_nurse_seoyeon_counteroffer": {
         "name": "Seoyeon",
-        "text": "*Camino al portón tras ayudar en enfermería, me detengo ante la escalera principal. Seoyeon me sujeta la manga bajo una farola.* ¿Ya te vas a casa tras salir de enfermería? Tampoco pensé que pediría esto, pero ¿no puedes quedarte conmigo un poco más esta noche?",
+        "text": "*Camino al portón, mis pasos se detienen ante la entrada de las escaleras del edificio principal. Seoyeon, que esperaba bajo una farola, se acerca, me sujeta la manga y toma aire antes de hablar.* ¿Ya terminaste tus asuntos en el instituto y te vas a casa? Tampoco pensé que pediría esto, pero ¿no puedes quedarte conmigo un poco más esta noche?",
         "choices": [
             "Ir directo a casa y avisar",
             "Seguir a Seoyeon a la azotea y darle la mano",
@@ -51,7 +51,7 @@
     },
     "day4_nurse_dain_counteroffer": {
         "name": "Dain",
-        "text": "*Saliendo tras terminar los botiquines, Dain me llama desde los escalones oscuros del gimnasio mientras toca su rodillera.* ¿Te vas ya a casa? Quédate sentado un rato a charlar conmigo, hoy no quiero soltarte tan pronto.",
+        "text": "*De camino hacia la puerta del instituto, Dain me hace señas frente a las escaleras del gimnasio a oscuras. Se toca el vendaje de la rodilla mientras recupera el aliento, con la frente perlada de sudor.* Eh, ¿pasabas por el instituto a resolver algo? ¿Yo? Solo estaba estirando un momento y me senté. No me forzaré más, así que ¿no puedes sentarte hoy a mi lado y charlar un rato conmigo? Ahora no quiero dejarte marchar.",
         "choices": [
             "Ir directo a casa y avisar",
             "Entrar al gimnasio y aceptar la propuesta de Dain",
@@ -61,7 +61,7 @@
     },
     "day4_nurse_yuna_counteroffer": {
         "name": "Yuna",
-        "text": "*Al pasar por la esquina oscura del anexo tras terminar los botiquines, el móvil vibra. Llega una foto de una silla vacía y un mensaje de Yuna.* ¿Sigues en el colegio? Sube un momento, me gustaría que te quedaras un poco más conmigo esta noche.",
+        "text": "*Al pasar por la esquina oscura del anexo, el móvil vibra brevemente. Tras una foto de una silla vacía bajo la luz de una lámpara, llega un mensaje de Yuna.* ¿Sigues cerca del instituto? ¿Subes un momento? Me gustaría que esta noche te quedaras un poco más a mi lado. Pensé que si no lo decía, no lo sabrías.",
         "choices": [
             "Ir directo a casa y avisar",
             "Ir al anexo y quedarse con Yuna",
@@ -84,23 +84,20 @@
     "day4_adult_night_regret_target_branch": {},
     "day4_adult_night_regret_teacher": {
         "name": "Profesora",
-        "text": "*Llego a casa tarde y enciendo la pantalla del teléfono. Intento escribir una excusa para el mensaje de la profesora, que debía estar esperándome, pero mi mano se detiene incapaz de pulsar el teclado.* Te pedí que me avisaras en cuanto llegaras a casa, ¿ha pasado algo?"
+        "text": "*Llego tarde a casa y enciendo la pantalla del móvil. Bajo el aviso de confirmación de llegada del portal escolar aparece una nota adicional de la profesora. Mi dedo se detiene justo antes de pulsar el botón.* Todavía no figura tu confirmación de regreso; deja constancia de que llegaste sano y salvo a casa."
     },
     "day4_adult_night_regret_nurse": {
         "name": "Enfermera",
-        "text": "*Al llegar tarde a casa enciendo el móvil. Mis dedos se detienen ante el mensaje de la enfermera:* ¿Llegaste bien a casa desde que terminamos lo de esta mañana?"
+        "text": "*Al llegar tarde a casa enciendo el móvil. Lo primero que veo es el aviso de confirmación de regreso de la app de salud escolar. Mi dedo se detiene ante la pantalla cuando iba a marcar que todo estaba bien.* Te envío este recordatorio porque aún falta tu confirmación de regreso de la tarde. Si ya estás en casa sin novedad, pulsa confirmar."
     },
     "day4_student_night_branch": {
-        "text": "*Regreso a casa y dejo la mochila junto a la cama. En el momento en que voy a conectar el cable del cargador, una nueva notificación ilumina la habitación a oscuras.*",
+        "text": "*Regreso a casa y dejo la mochila junto a la cama. En el cuarto a oscuras, enchufo el cable del cargador al móvil y recupero el aliento.*",
         "name": "{name}"
     },
-    "wall_seo_1": {
-        "name": "{name}",
-        "text": "*Las 10 de la noche en punto. El móvil, que estaba en silencio, suena y el nombre de Seoyeon aparece en pantalla. La voz que se escucha al otro lado del teléfono no tiene nada de la calma o la risa habitual.*"
-    },
+    "wall_seo_1": {},
     "wall_seo_pre_high_1": {
         "name": "Seoyeon",
-        "text": "Perdona que llame a estas horas. Estoy en el banco del parque donde nos vimos hoy; ¿puedes salir un momento? ¿Te importa si esta noche me muestro un poco débil delante de ti?"
+        "text": "*Las diez en punto de la noche. El móvil, en silencio, suena con el nombre de Seoyeon en la pantalla. Al otro lado de la línea, su voz carece por completo de la serenidad habitual.* Perdona que llame a estas horas. Estoy en el banco del parque donde nos vimos hoy; ¿puedes salir un momento? ¿Te importa si esta noche me muestro un poco débil delante de ti?"
     },
     "wall_seo_pre_high_2": {
         "name": "{name}",
@@ -155,7 +152,7 @@
         "text": "Dice que volvió a tener una fuerte discusión por teléfono con su padre, que está de viaje de negocios."
     },
     "wall_seo_9": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon levanta apenas una comisura de los labios y enseguida la deja caer.*"
     },
     "wall_seo_9_b": {
@@ -204,11 +201,11 @@
     },
     "wall_seo_14_d": {
         "name": "{name}",
-        "text": "*Una vez que rompen a salir, las lágrimas resbalan sin ruido por las mejillas de Seoyeon. El dorso de la mano con la que se seca los ojos queda manchado de maquillaje oscuro cuando alza la vista hacia mí tras las gafas húmedas.*"
+        "text": "*Una vez que rompen a salir, las lágrimas resbalan sin ruido por las mejillas de Seoyeon. En el dorso de la mano con que se seca los ojos queda una mancha oscura mientras alza la vista hacia mí tras las gafas húmedas.*"
     },
     "wall_seo_hug_choice": {
-        "name": "Seoyeon",
-        "text": "*Con el dorso de la mano manchado de maquillaje apoyado en la rodilla, los hombros finos de Seoyeon tiemblan con cada respiración corta.*",
+        "name": "{name}",
+        "text": "*Con el dorso húmedo de la mano apoyado sobre la rodilla, los hombros finos de Seoyeon tiemblan levemente con cada respiración corta.*",
         "choices": [
             "Abrazarla",
             "Ofrecerle mi meñique",
@@ -229,12 +226,12 @@
         "text": "Desde que tenía diez años, durante ocho años seguidos, cada vez que sentía que me derrumbaba, cerraba la puerta del baño con llave, ya fuera en casa o en la escuela, y lloraba sola en silencio."
     },
     "wall_seo_hug_3": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Los dedos de Seoyeon aprietan la tela a mi espalda y su aliento tembloroso me roza cerca de la clavícula antes de disiparse.*"
     },
     "wall_seo_pinky_1": {
         "name": "{name}",
-        "text": "*Sin decir nada, extiendo la palma de mi mano sobre las rodillas de Seoyeon*"
+        "text": "*Sin decir palabra, extiendo en silencio mi dedo meñique frente a la mirada de Seoyeon.*"
     },
     "wall_seo_pinky_2": {
         "name": "{name}",
@@ -242,7 +239,7 @@
     },
     "wall_seo_pinky_3": {
         "name": "Seoyeon",
-        "text": "¿De verdad está bien aunque sea medianoche? ¿Significa que puedo buscarte yo primero sin contenerme? *Seoyeon mira mi palma abierta con los ojos húmedos.*"
+        "text": "¿De verdad está bien aunque sea medianoche? ¿Significa que puedo buscarte yo primero sin contenerme? *Con los ojos húmedos, baja la vista hacia el dedo que le tiendo.*"
     },
     "wall_seo_pinky_4": {
         "name": "Seoyeon",
@@ -250,15 +247,15 @@
     },
     "wall_seo_pinky_5": {
         "name": "Seoyeon",
-        "text": "Porque no olvidaré ni una sola palabra de lo que dijiste y me aferraré a ello toda la vida."
+        "text": "Porque no olvidaré ni una sola letra de la promesa que me hiciste y me aferraré a ella toda la vida."
     },
     "wall_seo_pinky_5_b": {
         "name": "{name}",
-        "text": "*Los dedos delgados de Seoyeon se posan sobre mi palma y entrelazan los suyos con los míos sin dejar espacio* Tienes la mano fría como el hielo. Puedes recordarlo toda la vida, así que no llores más a solas"
+        "text": "*El fino meñique de Seoyeon se engancha despacio al mío y enseguida me sujeta toda la mano.* Tienes la mano helada. Puedes recordarlo toda la vida, así que no llores más a solas."
     },
     "wall_seo_line_choice": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon parpadea con las pestañas húmedas y se limpia los ojos con el dorso de la mano, extendiendo aún más la mancha de maquillaje sobre su piel blanca*",
+        "name": "{name}",
+        "text": "*Seoyeon parpadea con las pestañas húmedas y se limpia los ojos con el dorso de la mano, dejando un rastro tenue de maquillaje oscuro.*",
         "choices": [
             "Se te corrió un poco la zona de los ojos.",
             "Sentémonos un momento.",
@@ -267,27 +264,27 @@
     },
     "wall_seo_line_react_1": {
         "name": "Seoyeon",
-        "text": "*Seoyeon se sonroja al darse cuenta tarde de la mancha de rímel negro en el dorso de su mano*"
+        "text": "Ay, ¿de verdad...? *Se da cuenta tarde de la mancha de rímel en el dorso de su mano y agacha deprisa la cabeza.*"
     },
     "wall_seo_line_react_2": {
         "name": "Seoyeon",
-        "text": "Sí, gracias"
+        "text": "Sí, gracias. *Se queda mirando el dorso de la mano con que se secó los ojos y deja escapar un leve suspiro.*"
     },
     "wall_seo_line_react_3": {
         "name": "Seoyeon",
         "text": "No lo digas tan a la ligera, como si ya lo supieras todo."
     },
     "wall_seo_line_react_3_b": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon gira ligeramente la cabeza y se limpia las lágrimas restantes con la punta de los dedos*"
+        "name": "{name}",
+        "text": "*Con la cabeza ligeramente girada, Seoyeon se limpia las últimas lágrimas con la yema de los dedos y se detiene al ver la mancha en el dorso de su mano.*"
     },
     "wall_seo_after_line": {
         "name": "Seoyeon",
-        "text": "Ah, de verdad se corrió todo... ¿Tendrás por casualidad un pañuelo o toallita en el bolsillo?"
+        "text": "Oye... ¿tendrás por casualidad un pañuelo o una toallita en el bolsillo?"
     },
     "wall_seo_after_line_2": {
         "name": "Seoyeon",
-        "text": "Por frotarme deprisa con la mano desnuda se me ha corrido todo. Contigo era con quien más quería verme arreglada siempre. *Seoyeon mira la mancha en el dorso de su mano y se muerde suavemente el labio inferior.*"
+        "text": "Por frotarme deprisa con la mano desnuda debo de tener un aspecto fatal. Contigo era con quien más quería verme siempre arreglada. *Se muerde suavemente el labio inferior.*"
     },
     "wall_seo_after_line_3": {
         "name": "{name}",
@@ -295,11 +292,11 @@
     },
     "wall_seo_after_line_4": {
         "name": "Seoyeon",
-        "text": "Gracias. Seguro que tengo la cara hecha un desastre ahora mismo y, aun así, qué raro que delante de ti no me salgan ganas de girar la cara ni esconderme. *Al aceptar la toallita húmeda, Seoyeon me sujeta suavemente la muñeca.*"
+        "text": "Gracias. Aunque ahora tenga la cara hecha un desastre, qué raro que delante de ti no sienta ganas de esconderme. *Al tomar la toallita húmeda, me sujeta suavemente la muñeca.*"
     },
     "wall_seo_after_line_4_b": {
-        "name": "Seoyeon",
-        "text": "*Sube ligeramente sus gafas y limpia con cuidado el contorno rojo de sus ojos y debajo de las pestañas.*"
+        "name": "{name}",
+        "text": "*Seoyeon levanta un poco las gafas y se limpia con cuidado debajo de los ojos enrojecidos.*"
     },
     "wall_seo_after_line_5": {
         "name": "Seoyeon",
@@ -307,7 +304,7 @@
     },
     "wall_seo_skin_check": {},
     "wall_seo_skin70_1": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon se acerca a mí y entrelaza sus dedos profundamente con los míos. Lleva nuestras manos unidas a su mejilla aún húmeda por las lágrimas, y su aliento caliente humedece mi palma.*"
     },
     "wall_seo_skin70_3": {},
@@ -317,7 +314,7 @@
     },
     "wall_seo_skin60_2": {
         "name": "Seoyeon",
-        "text": "Tu calor es tan agradable que no quiero levantarme. Quedémonos así un poco más."
+        "text": "Tu calor es tan agradable que no quiero levantarme. Quedémonos así apoyados un poco más."
     },
     "wall_seo_rival_rank": {
         "name": "Sistema",
@@ -325,11 +322,11 @@
     },
     "wall_seo_glimpse_1": {
         "name": "{name}",
-        "text": "*De camino al parque por el atajo junto al muro del instituto para la cita de las 10 de la noche, veo a Dain sola tras la verja cerrada, bajo la luz de emergencia del gimnasio, tocándose el vendaje de la rodilla.*"
+        "text": "*Por el atajo junto al muro del instituto, camino al parque para la cita de las diez, veo más allá de la puerta lateral entreabierta a Dain bajo la luz de emergencia del gimnasio, tocándose el vendaje de la rodilla mientras recupera el aliento.*"
     },
     "wall_seo_glimpse_2": {
         "name": "Dain",
-        "text": "Tranquilo, no voy a forzarme a entrenar a estas horas. *Dain aparta la mano de su rodilla, intenta sonreír y aprieta los labios sin bajar la mano con la que me ha llamado.* Esta noche, ¿no puedes abrazarme solo un momento? Se me hace demasiado cuesta arriba fingir sola que no pasa nada. Odio sonar como si te atara, pero dejarte ir me duele todavía más.",
+        "text": "Tranquilo, ya no me forzaré a correr más. *Aparta la mano de su rodilla, intenta sonreír y aprieta los labios sin bajar la mano con la que me ha llamado.* Esta noche, ¿no puedes abrazarme solo un momento? Se me hace demasiado cuesta arriba fingir sola que no pasa nada. Odio sonar como si te atara, pero dejarte ir me duele todavía más.",
         "choices": [
             "Cumplir la promesa e ir con Seoyeon al parque",
             "Entrar al gimnasio y quedarme con Dain",
@@ -347,7 +344,7 @@
     },
     "wall_seo_yuna_tempt_2": {
         "name": "Yuna",
-        "text": "Hace tiempo, la única persona que realmente me veía desapareció sin siquiera despedirse. Si esta noche te vas con alguien más, siento que volveré a quedar sola como aquel día. Solo por esta noche, quédate a mi lado",
+        "text": "Si esta noche te vas con otra persona, siento que volveré a quedarme sola en una habitación vacía. Solo por esta noche, quédate a mi lado.",
         "choices": [
             "Responder a Seoyeon y seguir hacia el parque",
             "Ir al anexo y quedarme junto a Yuna",
@@ -359,19 +356,16 @@
         "name": "Yuna",
         "text": "*Yuna se acerca apoyada en la estantería, deja deslizar la chaqueta y se baja el cuello mirando de reojo el móvil. En la pantalla luce el aviso de Seoyeon: 'Estoy en el banco del parque.'* Hoy no quiero ni una tela entre nosotros. Esta noche, solo tú."
     },
-    "wall_dain_1": {
-        "name": "{name}",
-        "text": "*Diez en punto de la noche. Rompiendo el silencio, llegan varios mensajes cortos de Dain uno tras otro*"
-    },
+    "wall_dain_1": {},
     "wall_dain_pre_high_1": {
         "name": "Dain",
-        "text": "Oye, ¿esta noche puedo hablarte de lo que realmente siento, en lugar de hablar de voleibol o deportes?"
+        "text": "*Las diez en punto de la noche. Rompiendo el silencio, llegan varios mensajes cortos de Dain uno tras otro.* Oye, ¿esta noche puedo hablarte de lo que siento de verdad, en lugar de hablar de voleibol o de deporte?"
     },
     "wall_dain_pre_high_2": {},
     "wall_dain_pre_low_1": {},
     "wall_dain_pre_low_2": {
         "name": "Dain",
-        "text": "¡Jaja, nos divertimos mucho hace un rato!"
+        "text": "*Las diez en punto de la noche. Rompiendo el silencio, llega un mensaje corto de Dain.* ¡Jaja, hoy durante el día nos lo pasamos genial, verdad!"
     },
     "wall_dain_2": {
         "name": "Dain",
@@ -387,7 +381,7 @@
     },
     "wall_dain_4": {
         "name": "{name}",
-        "text": "*En el gimnasio nocturno, iluminado solo por las luces verdes de emergencia, Dain está de pie en mitad de la pista vacía botando un balón contra el suelo. Al verme levanta la comisura de los labios, pero tiene los hombros rígidos.*"
+        "text": "*En el gimnasio nocturno, iluminado solo por las luces verdes de emergencia, Dain, con ropa de entrenamiento y su rodillera puesta, está de pie en mitad de la cancha vacía botando un balón contra el suelo. Al verme levanta la comisura de los labios, pero tiene los hombros rígidos.*"
     },
     "wall_dain_5": {
         "name": "Dain",
@@ -402,7 +396,7 @@
         "text": "A veces, cuando no puedo dormir, entro a escondidas del guardia. Para intentar practicar sola, como antes."
     },
     "wall_dain_7_b": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain me extiende el balón de voleibol que sostenía con ambas manos hacia mi pecho.*"
     },
     "wall_dain_8": {
@@ -446,15 +440,15 @@
         "text": "Dicen que es una rotura del ligamento cruzado anterior de la rodilla derecha"
     },
     "wall_dain_14_b": {
-        "name": "Dain",
-        "text": "*Dain no se atreve a girar la cabeza hacia donde rodó el balón de voleibol*"
+        "name": "{name}",
+        "text": "*Dain no se atreve a girar la cabeza hacia donde rodó el balón de voleibol.*"
     },
     "wall_dain_15": {
         "name": "Dain",
         "text": "Me lesioné en el último set de las eliminatorias del torneo nacional del verano pasado."
     },
     "wall_dain_16": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Todo rastro de la sonrisa que sostenía desaparece de su cara y la mirada de Dain queda fija en la línea blanca de la cancha.*"
     },
     "wall_dain_16_b": {
@@ -483,10 +477,10 @@
     },
     "wall_dain_19": {
         "name": "Dain",
-        "text": "Por eso, delante de todos fingí que la rehabilitación había acabado del todo. Tampoco pude contarle a nadie que la rodilla había vuelto a hincharse y a doler. Ni a mamá ni a papá. Oír «¡Si nuestra Dain no juega en la cancha, no es Dain!» me daba más miedo que morirme."
+        "text": "Por eso delante de todo el mundo fingí que la rehabilitación había terminado por completo. Tampoco pude contarle a nadie que la rodilla había vuelto a hincharse y a dolerme. Ni a mamá ni a papá. Tenía pánico de que mamá volviera a derrumbarse como aquel día llorando en el pasillo del hospital. Y encima, cada vez que oía a los demás reír diciendo «¡Si nuestra Dain no juega en la cancha, no es Dain!», menos aún me salían las palabras."
     },
     "wall_dain_19_b": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain agarra con las dos manos el delantero del uniforme hasta dejarlo arrugado.*"
     },
     "wall_dain_20": {
@@ -510,7 +504,7 @@
         "text": "*Me muevo junto a Dain, sentándome en el suelo de la cancha, y abrazo sus hombros fríos. El balón de voleibol rodante se detiene en las puntas de nuestras zapatillas.*"
     },
     "wall_dain_choice": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain, abrazada al balón, deja caer la cabeza contra mi pecho, y los hombros le tiemblan, cortos, con el llanto que venía aguantando.*",
         "choices": [
             "...No voy a decir nada. Me quedo aquí y ya está.",
@@ -523,7 +517,7 @@
         "text": "*Cuando acaricio en silencio la espalda y los hombros de Dain, la punta de su zapatilla deja poco a poco de rozar el suelo de la pista.*"
     },
     "wall_dain_newdream_2_b": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain, que estaba calmando la respiración entrecortada, alza los ojos húmedos y me mira, justo a su lado.*"
     },
     "wall_dain_newdream_3": {
@@ -548,10 +542,10 @@
     },
     "wall_dain_newdream_8": {
         "name": "{name}",
-        "text": "*Al asentir y apretarle fuerte la mano, Dain enciende el móvil con la mano libre y busca una clínica de rehabilitación. El balón descansa en silencio fuera de la línea de la cancha.*"
+        "text": "*Al asentir y apretarle fuerte la mano, Dain enciende el móvil con la mano libre y busca el horario de consulta de una clínica especializada en rehabilitación. El balón descansa en silencio fuera de la línea de la cancha.*"
     },
     "wall_dain_cry_1": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Nada más acabar yo de hablar, Dain se dobla sobre el suelo de la cancha, como si se le cayera el cuerpo, abraza el balón y rompe a llorar en sollozos.*"
     },
     "wall_dain_cry_2": {
@@ -568,11 +562,11 @@
     },
     "wall_dain_cry_5": {
         "name": "Dain",
-        "text": "Miraba ese texto de la alarma y practicaba delante del espejo a subir primero las comisuras. Todos los días, sin saltarme ni uno."
+        "text": "Apagaba esa alarma y, como no quería que nadie notara que cojeaba, antes de salir de casa practicaba caminar recto hasta el final del pasillo. Todos los días, sin fallar ni uno."
     },
     "wall_dain_cry_6": {
         "name": "Dain",
-        "text": "Voy a borrar esta alarma mentirosa. Mañana por la mañana empezaré contándole a mamá lo de mi rodilla. *Dain borra la alarma \"Sonríe hoy\" y guarda \"Hablar con mamá de la rodilla\".*"
+        "text": "Voy a apagar ya esta alarma mentirosa. Mañana por la mañana empezaré contándole a mamá lo de mi rodilla. *Saca el móvil del bolsillo y desactiva el interruptor de la alarma de las siete de la mañana «Sonríe hoy».*"
     },
     "wall_dain_lastspike_1": {
         "name": "{name}",
@@ -600,7 +594,7 @@
     },
     "wall_dain_lastspike_4_b": {
         "name": "Dain",
-        "text": "*Dain enciende la pantalla del móvil y abre la ventana para pedir cita en traumatología.* Menos mal. El lunes por la tarde hay un hueco libre ahora mismo."
+        "text": "*Enciende la pantalla del móvil y consulta el horario de atención de la clínica traumatológica donde la operaron antes.* El lunes después de clase tienen consulta abierta. En cuanto amanezca llamaré para pedir cita."
     },
     "wall_dain_lastspike_5": {
         "name": "Dain",
@@ -620,7 +614,7 @@
     },
     "wall_dain_mention_1": {
         "name": "Dain",
-        "text": "Oye, hoy durante el día me crucé un momento con Seoyeon cerca del instituto. Sin decir palabra, se quedó mirando en silencio mi rodillera y luego mi cara."
+        "text": "Oye, antes, de camino a casa después de despedirme de ti, me crucé un momento con Seoyeon en la parada de autobús frente al instituto. Sin decir nada, se quedó mirando en silencio mi rodillera y mi cara."
     },
     "wall_dain_mention_2": {
         "name": "Dain",
@@ -632,7 +626,7 @@
     },
     "wall_dain_skin_check": {},
     "wall_dain_skin70_1": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Bajo la sombra de la farola de la puerta trasera, Dain se detiene, abre un poco los brazos y espera mi respuesta con los ojos húmedos.*"
     },
     "wall_dain_skin70_2": {
@@ -645,7 +639,7 @@
     },
     "wall_dain_skin60_1": {
         "name": "{name}",
-        "text": "*Nos sentamos juntos en el banco de madera junto a la puerta trasera del instituto. Dain se inclina hacia mí y señala con la mirada el sitio junto a mi hombro y mi muslo.*"
+        "text": "*Nos sentamos juntos en el banco de madera junto a la puerta trasera del instituto. Dain se acerca un palmo más hacia mí y me da un golpecito suave en el hombro.*"
     },
     "wall_dain_skin60_2": {
         "name": "Dain",
@@ -669,11 +663,11 @@
     },
     "wall_dain_glimpse_4_b": {
         "name": "{name}",
-        "text": "*Las 10 en punto de la noche. Llega un mensaje de Yuna. En la línea de justo debajo de la pantalla aparece, al lado, el aviso de Dain: «He dejado abierta la puerta de atrás del gimnasio».*"
+        "text": "*Justo al echar a andar, suena el móvil con un mensaje de Yuna. En la línea de abajo aparece, al lado, el aviso que envió antes Dain: «He dejado abierta la puerta trasera del gimnasio».*"
     },
     "wall_dain_glimpse_4_c": {
         "name": "Yuna",
-        "text": "Hace tiempo, la única persona que estaba a mi lado desapareció sin despedirse. Si esta noche vuelvo a quedarme sola, siento que me quedaré esperando sin fin igual que entonces. No me importa que hayas pasado el día con Dain; ahora ven a mi lado.",
+        "text": "Bajé tras verte marchar desde la ventana. Si esta noche vuelvo a quedarme sola, siento que no haré más que esperar sin fin. No me importa que hayas estado con Dain durante el día; ven un momento ahora a la puerta trasera del instituto.",
         "choices": [
             "Responder a Dain y seguir hacia el gimnasio",
             "Volver a la puerta trasera y quedarme con Yuna",
@@ -687,7 +681,7 @@
     },
     "wall_dain_seo_tempt_2": {
         "name": "Seoyeon",
-        "text": "Si vuelvo a casa así ahora mismo, tendré que ensayar otra vez una sonrisa frente al espejo. Solo por esta noche, déjame respirar como Seoyeon delante de ti y no como la presidenta perfecta. Si subes conmigo a la azotea, no soltaré tu mano en toda la noche.",
+        "text": "Incluso si vuelvo a casa, todo allí me ahoga y no voy a poder aguantar sola. Solo por esta noche, déjame respirar como Seoyeon delante de ti y no como la presidenta perfecta. Si subes conmigo a la azotea, no soltaré tu mano en toda la noche.",
         "choices": [
             "Responder a Dain y seguir hacia el gimnasio",
             "Subir a la azotea con Seoyeon y tomar su mano",
@@ -699,13 +693,10 @@
         "name": "Seoyeon",
         "text": "*Cuando la puerta del techo se cierra, Seoyeon desabrocha los botones de su blusa y me jala la muñeca hacia ella. En el momento en que mi palma toca su pecho caliente, el mensaje de Dain, 'La puerta trasera del gimnasio está abierta', se ilumina en la pantalla de mi bolsillo.* ¿Sientes cómo late mi corazón?"
     },
-    "wall_yuna_1": {
-        "name": "Yuna",
-        "text": "*A las 10 en punto de la noche, un mensaje de Yuna llega e ilumina la habitación a oscuras.* Estoy delante de la puerta trasera del instituto. Ven ahora mismo."
-    },
+    "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
         "name": "Yuna",
-        "text": "Estoy frente a la puerta trasera del instituto. Esta noche no me esconderé detrás de notas de papel; te lo diré con mi propia voz, así que ven ahora."
+        "text": "*A las diez en punto de la noche, un mensaje de Yuna ilumina el cuarto a oscuras.* Estoy frente a la puerta trasera del instituto. Esta noche no me esconderé detrás de notas de papel; te lo diré con mi propia voz, así que ven ahora."
     },
     "wall_yuna_pre_high_2": {},
     "wall_yuna_pre_low_1": {
@@ -715,7 +706,7 @@
     "wall_yuna_pre_low_2": {},
     "wall_yuna_2": {
         "name": "{name}",
-        "text": "*Bajo la luz pálida de la farola de la puerta trasera está Yuna. Tiene un libro de relatos abierto en las dos manos, pero el viento solo lo mueve: no pasa ni una página.*"
+        "text": "*Bajo la luz pálida de la farola de la puerta trasera está Yuna, que salió cambiada con la camisa cómoda del uniforme. Tiene un libro de relatos abierto entre las manos, pero el viento solo mueve las hojas sin que pase ninguna página.*"
     },
     "wall_yuna_3": {
         "name": "Yuna",
@@ -742,7 +733,7 @@
         "text": "Era del club de literatura, de un curso superior. Hasta hace un año venía a este archivo a solas conmigo. La única persona del instituto que se sentaba a mi lado."
     },
     "wall_yuna_9_b": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna deja la hoja vieja en el borde de la mesa, con la yema temblándole.*"
     },
     "wall_yuna_10": {
@@ -754,8 +745,8 @@
         "text": "Al entrar en el instituto todo seguía igual hasta que apareció esa persona de un curso superior. Vio mi cuaderno y me dijo: «Yuna, me ha gustado mucho lo que has escrito». Fue la primera vez que sentí que mi voz llegaba a alguien."
     },
     "wall_yuna_12": {
-        "name": "Yuna",
-        "text": "*Yuna, que en un día normal se habría parado varias veces al hablar, lo suelta de corrido hasta ahí, sin tomar aire ni una vez.*"
+        "name": "{name}",
+        "text": "*La punta de los dedos de Yuna presiona con fuerza la carta sobre el borde del escritorio. Su voz, ligeramente temblorosa, continúa sin detenerse hacia la siguiente frase.*"
     },
     "wall_yuna_13": {
         "name": "Yuna",
@@ -774,7 +765,7 @@
         "text": "Por mucho que revolviera todas las estanterías, al final no había nada."
     },
     "wall_yuna_14_d": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna alza los ojos, que se le ponen rojos y húmedos, y en la oscuridad me mira desde abajo, de frente.*"
     },
     "wall_yuna_14_e": {
@@ -824,19 +815,19 @@
     },
     "wall_yuna_moved_3": {
         "name": "{name}",
-        "text": "Entonces, ahora mismo, en vez de a esa persona, ¿a quién ves en tus ojos? *Yuna suelta la vieja carta, da un paso hacia mí y me sostiene la mirada.*"
+        "text": "Con oír eso me basta. Yo también me alegro de ser quien está ahora frente a ti. *Yuna aparta las manos de la carta en el borde de la mesa y levanta la mirada.*"
     },
     "wall_yuna_moved_4": {
         "name": "Yuna",
-        "text": "Solo te veo a ti. Únicamente a ti, aquí de pie frente a mí."
+        "text": "Es curioso. Antes me faltaba el aire con solo recordar ese nombre, pero ahora lo primero que oigo es tu voz."
     },
     "wall_yuna_moved_5": {
         "name": "Yuna",
-        "text": "Pondré esta vieja carta al fondo del cajón. No tengo que sacarla y leerla de nuevo. *Yuna alisa el sobre y lo desliza en el fondo del estante.*"
+        "text": "Volveré a dejar esta carta en su sitio de siempre. Ya no necesito sacarla para comprobarla cada vez. *Mete de nuevo la carta en el sobre y la desliza en silencio al fondo del estante.*"
     },
     "wall_yuna_moved_5_b": {
-        "name": "Yuna",
-        "text": "*Yuna suelta el borde de su propia manga y acorta el último paso que quedaba entre las estanterías y yo.*"
+        "name": "{name}",
+        "text": "*Con las manos ya vacías, Yuna se vuelve medio paso hacia mí y toma aire en silencio.*"
     },
     "wall_yuna_skin_check": {},
     "wall_yuna_skin70_1": {
@@ -853,7 +844,7 @@
     },
     "wall_yuna_skin60_1": {
         "name": "{name}",
-        "text": "*Entre las estanterías del archivo, en silencio. Yuna se acerca hasta medio paso detrás de mi espalda y se detiene.*"
+        "text": "*Entre las estanterías del archivo, en silencio. Mientras me vuelvo para ordenar unos libros, Yuna se acerca justo detrás de mi espalda y se detiene.*"
     },
     "wall_yuna_skin60_2": {
         "name": "Yuna",
@@ -865,14 +856,14 @@
     },
     "wall_yuna_sub_2": {
         "name": "Yuna",
-        "text": "Gracias. Esta carta la vuelvo a meter en el sobre. *Yuna levanta apenas una comisura y mete la carta bien adentro del sobre.*"
+        "text": "Gracias. Volveré a guardar esta carta en el sobre. *Esboza una leve sonrisa con una comisura, mete la carta en el sobre y la devuelve al fondo del estante.*"
     },
     "wall_yuna_reject_1": {
         "name": "Yuna",
         "text": "¿La confesión que solté armándome de valor a ti solo te ha sonado así?"
     },
     "wall_yuna_reject_1_b": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna, con la mano ya fría, vuelve a coger la carta que había dejado.*"
     },
     "wall_yuna_reject_2": {
@@ -881,7 +872,7 @@
     },
     "wall_yuna_reject_3": {
         "name": "Yuna",
-        "text": "Hoy me vuelvo yo primero. *Yuna dobla la carta que tenía en las manos, la guarda en su bolso y se detiene agarrando el pomo de la puerta.*"
+        "text": "Siento que si me voy sin más, todo terminará con un malentendido por tu parte... *Dobla la carta que tenía en la mano, la guarda en el bolso, suelta el pomo de la puerta y se vuelve hacia el escritorio.*"
     },
     "wall_yuna_rival_rank": {
         "name": "Sistema",
@@ -897,7 +888,7 @@
     },
     "wall_yuna_glimpse_3_b": {
         "name": "Seoyeon",
-        "text": "Si entro ahora en casa tal como estoy, tendré que volver a ensayar una sonrisa frente al espejo. Solo por esta noche, déjame ser simplemente Seoyeon ante ti y no la presidenta del consejo. Si subes conmigo a la azotea, no te soltaré la mano.",
+        "text": "Incluso si entro en casa, todo allí me ahoga y no voy a poder aguantar sola. Solo por esta noche, déjame ser simplemente Seoyeon ante ti y no la presidenta del consejo. Si subes conmigo a la azotea, no te soltaré la mano.",
         "choices": [
             "Responder a Yuna y seguir hacia la puerta trasera",
             "Subir a la azotea con Seoyeon y tomar su mano",
@@ -911,11 +902,11 @@
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
-        "text": "*De camino a la puerta trasera donde espera Yuna, veo a Dain sola bajo la luz de emergencia del gimnasio a oscuras, ajustándose el vendaje de la rodilla. Al verme levanta la mano, pero no logra llamarme con su voz fuerte de siempre. En cambio, se acerca un paso y espera mi respuesta.*"
+        "text": "*De camino a la puerta trasera donde espera Yuna, veo a Dain bajo la luz de emergencia del gimnasio a oscuras, ajustándose el vendaje de la rodilla mientras recupera el aliento, con la frente perlada de sudor. Al verme levanta la mano, pero no logra llamarme con su voz fuerte de siempre. En cambio, se acerca un paso y espera mi respuesta.*"
     },
     "wall_yuna_dain_tempt_2": {
         "name": "Dain",
-        "text": "Tranquilo, hoy no voy a forzarme a entrenar. Ven solo un momento y abrázame. Esta noche se me hace demasiado duro aguantar sola fingiendo que estoy bien.",
+        "text": "Tranquilo, ya no me forzaré a correr más. Ven solo un momento y abrázame. Esta noche se me hace demasiado duro aguantar sola fingiendo que estoy bien.",
         "choices": [
             "Responder a Yuna y seguir hacia la puerta trasera",
             "Entrar al gimnasio y quedarme con Dain",
@@ -929,7 +920,7 @@
     },
     "day4_night_regret": {
         "name": "{name}",
-        "text": "*Vuelvo a la habitación ya tarde y me siento en el borde de la cama, pero la excusa del recuadro del chat al final no se completa ni en una línea.*"
+        "text": "*Vuelvo a mi cuarto ya entrada la noche y me siento al borde de la cama. Recordando la tensión que quedó flotando durante el día, me quedo un buen rato mirando el móvil.*"
     },
     "day4_night_regret_msg_branch": {
         "name": "Sistema",
@@ -949,15 +940,15 @@
     },
     "day4_night_regret_msg": {
         "name": "{name}",
-        "text": "*En la oscuridad del cuarto, la pantalla del móvil se enciende en blanco. Junto a ese escueto mensaje de una línea solo queda el hueco donde desapareció tarde el aviso.*"
+        "text": "*Enciendo la pantalla del móvil en el cuarto a oscuras, pero en el chat donde antes tracé aquella línea no hay ninguna notificación nueva.*"
     },
     "day4_night_regret_reply": {
         "name": "{name}",
-        "text": "*Después de teclear y borrar una y otra vez, el cuadro de texto vuelve a quedar en blanco.*"
+        "text": "*Escribo y borro en el teclado una y otra vez. Igual que aquel día en mi antiguo instituto cuando aparté la vista delante de Sojeong, acabo cerrando la pantalla sin enviar nada.*"
     },
     "day4_night_reflect": {
         "name": "{name}",
-        "text": "*Tumbado en la cama, repaso despacio, en orden cronológico, los mensajes que hemos cruzado hoy. En cuanto pase la medianoche, enseguida empieza el evento escolar del domingo.*"
+        "text": "*Tumbado en la cama, repaso en orden cronológico los mensajes que intercambiamos hoy. Mientras me prometo no volver a echarme atrás como hice con Sojeong en mi antiguo instituto, se acerca la medianoche.*"
     },
     "day4_hidden_msg_branch": {
         "name": "Sistema",
@@ -1005,7 +996,7 @@
     },
     "wall_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*De vuelta frente al escritorio tras guardar la carta en su bolso, Yuna me mira esta vez sin apartar la vista.* Todavía quedan cosas que quiero oír de ti.",
+        "text": "*De vuelta junto al escritorio tras soltar la correa del bolso, esta vez no aparta la vista y busca primero mis ojos.* Todavía quedan cosas que quiero oír de ti.",
         "context": "Noche del día 4 en el anexo. Tras leer la carta de Lee Junho, Yuna teme estar aferrándose al protagonista como sustituto del compañero que se marchó. Mantén las decisiones y la aceptación o aplazamiento de la confesión. No inviertas el temor: Yuna no es la sustituta. La carta está guardada en un libro y ambos siguen allí.",
         "personality": "Yuna es tranquila y reflexiva, pero ya no evita las preguntas importantes. En lugar de esconderse tras metáforas, habla directamente cuando hace falta y escucha sin deformar la respuesta para adaptarla a sus temores."
     },
@@ -1019,7 +1010,7 @@
     },
     "day4_final": {
         "name": "{name}",
-        "text": "*Las agujas del reloj de la habitación pasan la medianoche y se dirigen al quinto día. La pantalla del móvil, junto a la almohada, se oscurece en silencio dejando solo una línea: la alarma de mañana por la mañana.*"
+        "text": "*Mientras el sonido del viento tras la ventana se apaga, el reloj del cuarto pasa la medianoche. Mañana por fin es el día del festival escolar.*"
     },
     "forced_violation_day4_after_seoyeon": {
         "name": "Seoyeon",
@@ -1187,7 +1178,7 @@
     },
     "day4_student_checkin_return_home": {
         "name": "{name}",
-        "text": "*En cuanto llego a casa, dejo en la app de la escuela la confirmación de que ya he llegado. Justo cuando suelto la mochila y conecto el móvil al cargador, en la pantalla aparece un aviso nuevo de la noche.*"
+        "text": "*En cuanto llego a casa, dejo en la app del instituto la confirmación de llegada. Suelto la mochila, enchufo el móvil al cargador y me siento al borde de la cama.*"
     },
     "wall_seo_skip": {
         "name": "{name}",
@@ -1210,7 +1201,7 @@
         ]
     },
     "forced_violation_day4_haeun_apologize": {
-        "name": "Haeun",
+        "name": "{name}",
         "text": "*Haeun ni siquiera responde. Retrocede de espaldas hacia la sala de profesores y vigila, recelosa, que yo no la siga.*"
     },
     "forced_violation_day4_haeun_excuse": {

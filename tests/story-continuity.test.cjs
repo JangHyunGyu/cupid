@@ -488,3 +488,66 @@ test('counteroffer bitter router keeps ending_bittersweet before the ending free
     await engine.renderScene('day5_seo_ending_freetalk_router').catch(() => {});
     assert.equal(engine.sceneRenderer.currentSceneId, 'day5_seo_ending_freetalk_bittersweet');
 });
+
+test('day 1-5 scenario overhaul preserves speaker alignment, branching continuity, casual outfits, and deferred counteroffer flags', () => {
+    const sandbox = { window: {}, SCENARIO: {}, Object };
+    sandbox.window = sandbox;
+    const ctx = vm.createContext(sandbox);
+    const scenarioDir = path.join(root, 'assets/js/scenario');
+    for (const file of fs.readdirSync(scenarioDir).filter(f => /^day\d+.*\.js$/.test(f)).sort()) {
+        vm.runInContext(read(`assets/js/scenario/${file}`), ctx);
+    }
+    const all = Object.assign({}, ...Object.values(sandbox.SCENARIO));
+    const ko = {};
+    const koDir = path.join(root, 'assets/js/i18n/ko');
+    for (const file of fs.readdirSync(koDir).filter(f => f.endsWith('.json')).sort()) {
+        Object.assign(ko, JSON.parse(read(`assets/js/i18n/ko/${file}`)));
+    }
+
+    assert.equal(ko.seoyeon_meet_2.name, '{name}');
+    assert.equal(ko.seoyeon_meet_3.name, '서연');
+    assert.equal(ko.after1_jealousy_dain_2.name, '서연');
+    assert.equal(ko.after3_confront_lie.name, '다인');
+
+    assert.equal(
+        all.hidden_nurse_d2_choice2_a.branches.map(b => `${b.condition || 'default'}:${b.next}`).join('|'),
+        'day2_pe_done:hidden_nurse_d2_choice2_a_pe|default:hidden_nurse_d2_choice2_a_nope'
+    );
+    const after2Groups = Object.values(all).filter(s => s?.type === 'group_free_talk' && s.groupMode === 'route_rivalry' && s.next === 'after2_group_return');
+    assert.equal(after2Groups.length, 3);
+    for (const groupScene of after2Groups) {
+        assert.ok(groupScene.groupParticipants.tiePriority.every(c => ['Seoyeon', 'Dain', 'Yuna'].includes(c)));
+    }
+
+    assert.equal(all.morning3_start_2.background, 'assets/images/background/school.png');
+    assert.equal(all.after3_confront_dispatch.branches[0].condition, 'accepted_seoyeon_date && accepted_dain_date');
+    assert.equal(ko.hidden_nurse_d3_6_e.text.includes('동갑'), false);
+
+    assert.equal(all.wall_seo_freetalk.character, 'assets/images/characters/seyoun_date_cry.webp');
+
+    for (const [sceneId, expectedFlag] of [
+        ['morning5_caught_teacher_counteroffer', 'day5_abandoned_teacher'],
+        ['morning5_caught_nurse_counteroffer', 'day5_abandoned_nurse'],
+        ['morning5_caught_seoyeon_by_dain', 'day5_abandoned_seoyeon'],
+        ['morning5_caught_dain_by_seoyeon', 'day5_abandoned_dain'],
+        ['morning5_caught_yuna_by_seoyeon', 'day5_abandoned_yuna']
+    ]) {
+        assert.ok(all[sceneId].choices.every(c => (c.setFlags || []).includes(expectedFlag)), sceneId);
+    }
+
+    assert.equal(ko.day5_haeun_guilt_1.text.includes('서연 선배'), false);
+    assert.equal(
+        all.day5_haeun_resume.branches.map(b => `${b.condition || 'default'}:${b.next}`).join('|'),
+        [
+            'day4_counteroffer_penalty_deferred:tour_co_branch',
+            'route_dain:tour_dain_1_check',
+            'route_yuna:tour_yuna_1_check',
+            'route_seoyeon:tour_seo_1',
+            'default:after5_start'
+        ].join('|')
+    );
+
+    const gameEngine = read('assets/js/modules/GameEngine.js');
+    assert.equal(gameEngine.includes('day4_counteroffer_accepted'), false);
+    assert.equal(gameEngine.includes('day4_counteroffer_penalty_deferred'), true);
+});

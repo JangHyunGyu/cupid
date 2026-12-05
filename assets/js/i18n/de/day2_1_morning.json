@@ -1,7 +1,7 @@
 {
     "hidden_homeroom_d2_low": {
         "name": "Klassenlehrerin",
-        "text": "*Ich treffe meinen Klassenlehrer vor der Tür des Lehrerzimmer. Sie dreht ihren Aktenordner nach innen.* Ich bin heute beschäftigt, daher ist es schwierig, separat zu reden. Wir sehen uns im Unterricht."
+        "text": "*Als wir uns vor der Lehrerzimmertür begegnen, dreht sie ihren Aktenordner nach innen.* Heute bin ich ziemlich beschäftigt, für ein eigenes Gespräch reicht es kaum. Sehen wir uns im Unterricht."
     },
     "hidden_homeroom_d2_neg": {
         "name": "Klassenlehrerin",
@@ -15,7 +15,7 @@
     "morning2_greet_seo_1": {},
     "morning2_greet_seo_1_roof": {
         "name": "Seoyeon",
-        "text": "Das Versprechen von gestern auf dem Dach. Du hast es nicht vergessen und dir die Zeit freigehalten, oder?"
+        "text": "Die heutige Mittagspause, von der wir gestern auf dem Dach gesprochen haben – du hast sie nicht vergessen und freigehalten, oder?"
     },
     "morning2_greet_seo_1_gate": {
         "name": "Seoyeon",
@@ -23,20 +23,20 @@
     },
     "morning2_greet_seo_2": {
         "name": "Seoyeon",
-        "text": "Du bist heute früh dran. Den Weg zum Klassenzimmer verwechselst du jetzt nicht mehr, oder? *Bei Seoyeons Stimme an der Tür rückt Dains Stuhl neben mir, und am Fenster blättert Yuna eine Seite um.*"
+        "text": "Du bist heute früh dran. Den Weg zum Klassenzimmer verwechselst du jetzt nicht mehr, oder? *Bei der Stimme von der Flurtür rückt neben mir Dains Stuhl, und am Fenster blättert Yuna eine Seite um.*"
     },
     "morning2_greet_seo_others_2": {
         "name": "{name}",
-        "text": "*Seoyeon tippt mit den langen Fingern auf die Rückseite des Klemmbretts und lässt in den Augen ein Lächeln zurück, das nur ich sehe.*"
+        "text": "*Seoyeon rückt leicht ihre Brille zurecht und lächelt mir verstohlen mit den Augen zu – gerade so, dass nur ich es sehe.*"
     },
     "morning2_greet_dain_1": {},
     "morning2_greet_dain_2": {
         "name": "Dain",
-        "text": "Hey, bist du immer noch nicht wach? Ich will nicht als Erster jemanden morgens begrüßen! *Sie kommt mir von hinten und tippt auf meine Schulter.*"
+        "text": "Bist du noch gar nicht richtig wach? Wieso brauchst du so lange zum Antworten! *Sie tritt dicht neben mich und klopft mir leicht auf die Schulter.*"
     },
     "morning2_greet_dain_others": {
         "name": "{name}",
-        "text": "Dain, ich werde vor Beginn der Morgenstunde völlig erschöpft sein. Nur deine Stimme und es fühlt sich an, als hätte ich zehn Runden auf dem Feld gelaufen. *Seoyeon geht am Flurbalken vorbei und blättert in ihrem Klemmbrett.*"
+        "text": "Dain, bis der Morgenappell anfängt, bin ich schon völlig erledigt. Allein bei deiner Stimme fühlt es sich an, als wäre ich zehn Runden über den Sportplatz gelaufen. *Am Flurfenster geht Seoyeon vorbei und blättert in ihrem Ordner.*"
     },
     "morning2_greet_dain_others_seo": {
         "name": "Seoyeon",
@@ -49,7 +49,7 @@
     "morning2_greet_yuna_1": {},
     "morning2_greet_yuna_2": {
         "name": "{name}",
-        "text": "*Ich nehme den Zettel vom Tisch und falte ihn auf; in blasser Lavendeltinte steht dort: „Mittags in das Bibliotheks-Nebengebäude.“*"
+        "text": "*Als ich mich setzen will, fällt mir ein Zettel auf dem Tisch ins Auge. Ich falte ihn auf; in blasser Lavendeltinte steht dort: „Mittags in das Bibliotheks-Nebengebäude.“*"
     },
     "morning2_greet_yuna_others": {
         "name": "Seoyeon",
@@ -57,7 +57,7 @@
     },
     "morning2_greet_yuna_others_seo": {
         "name": "Seoyeon",
-        "text": "Ist der Zettel in deiner Hand etwas, das ich als Schülersprecherin nicht sehen darf? *Seoyeons Blick bleibt an der Ecke des Papiers in meiner Hand.*"
+        "text": "Ist der Zettel in deiner Hand etwas, das ich nicht sehen darf? *Ihr Blick streift kurz die Ecke des Papiers in meiner Hand.*"
     },
     "morning2_greet_yuna_others_dain": {
         "name": "Dain",
@@ -65,15 +65,15 @@
     },
     "morning2_greet_yuna_others_2": {
         "name": "{name}",
-        "text": "*Ich falte den Zettel schnell in der Mitte und verstecke ihn in der Hand. In der verschwitzten Handfläche drückt sich die Falz straff zusammen.*"
+        "text": "*Ich falte den Zettel hastig zusammen und verberge ihn in der Handfläche. Aus Angst, entdeckt zu werden, spannen sich meine Finger unwillkürlich an.*"
     },
     "morning2_yuna_seen": {
         "name": "Yuna",
-        "text": "...Seltsam. Du kommst mir wirklich vor wie jemand, den ich schon einmal irgendwo gesehen habe."
+        "text": "*Sie blickt mich von ihrem Fensterplatz ruhig an, legt den Kopf schief und murmelt.* Seltsam. Du kommst mir wirklich vor wie jemand, den ich schon einmal irgendwo gesehen habe."
     },
     "morning2_note_1": {
         "name": "{name}",
-        "text": "*Ich hänge die Tasche auf und will mich setzen, da liegt mitten auf dem Tisch ein ordentlich gefalteter Zettel.*"
+        "text": "*Nach diesen Worten dreht Yuna ohne Erklärung den Kopf wieder zum Fenster. Etwas verwundert gehe ich zu meinem Platz, um meine Tasche aufzuhängen – da liegt mitten auf dem Tisch ein ordentlich gefalteter Zettel.*"
     },
     "morning2_note_2": {
         "name": "{name}",
@@ -81,7 +81,7 @@
     },
     "morning2_seo_1": {
         "name": "Seoyeon",
-        "text": "*Auf dem Weg zurück in den Flur steckt Seoyeon noch einmal kurz den Kopf durch die offene Vordertür.* Ach übrigens, hast du letzte Nacht gut geschlafen, ohne dich herumzuwälzen?"
+        "text": "*Als es im Klassenzimmer kurz stiller wird, bleibt Seoyeon an der offenen Vordertür stehen und steckt den Kopf herein.* Hast du letzte Nacht gut geschlafen, ohne dich herumzuwälzen?"
     },
     "morning2_seo_4": {
         "name": "{name}",
@@ -93,7 +93,7 @@
     },
     "morning2_minsu_1": {
         "name": "Seoyeon",
-        "text": "Ich habe dich jetzt gesehen, also muss ich los. Es sähe nicht gut aus, wenn ich vorbeikomme und zu spät komme. *Als Seoyeon sich umdreht, berührt das Ende ihres Klemmbretts den Türrahmen.*"
+        "text": "Ich habe dein Gesicht gesehen, also gehe ich jetzt. Es wäre peinlich, wenn ich zu spät komme, weil ich nach dir geschaut habe. *Im Umdrehen stößt die Ecke des Klemmbretts leicht an den Türrahmen.*"
     },
     "morning2_minsu_1b": {
         "name": "{name}",
@@ -113,7 +113,7 @@
     },
     "morning2_dain_claim_3": {
         "name": "{name}",
-        "text": "*Hinter der Glasscheibe im Flur streift ein Bild vorbei: Seoyeon, das Klemmbrett an die Brust gedrückt, streicht sich im Gehen über die Ohrmuschel.*"
+        "text": "*Hinter der Fensterscheibe zum Flur zieht Seoyeon vorbei – die Unterlagen an die Brust gedrückt, fährt sie sich über ihr gerötetes Ohr.*"
     },
     "morning2_dain_claim_4": {
         "name": "Dain",
@@ -133,7 +133,7 @@
     },
     "morning2_break_transition_b": {
         "name": "{name}",
-        "text": "*Vor der Klassenzimmertür treffe ich frontal den Blick der Klassenlehrerin, die mit dem Klassenbuch im Arm vorbeigeht.*"
+        "text": "*Durch das Fenster begegnet mein Blick frontal dem der Klassenlehrerin, die auf dem Flur vorbeigeht. Im Arm hält sie das Klassenbuch.*"
     },
     "hidden_homeroom_d2_1": {
         "name": "Klassenlehrerin",
@@ -165,7 +165,7 @@
     },
     "hidden_homeroom_d2_3_c": {
         "name": "{name}",
-        "text": "Auf Ihrem Schreibtisch hier liegen auch ziemlich viele Literaturbücher. *Über das Bündel Manuskriptpapier in der offenen Schublade legt die Klassenlehrerin unauffällig das Klassenbuch.*"
+        "text": "Auf Ihrem Schreibtisch hier liegen auch ziemlich viele Literaturbücher. *Die Klassenlehrerin legt das Klassenbuch, das sie unter dem Arm trug, vorn auf den Schreibtisch vor die Schublade und verdeckt mir die Sicht.*"
     },
     "hidden_homeroom_d2_3_d": {
         "name": "Klassenlehrerin",
@@ -181,11 +181,11 @@
     },
     "hidden_homeroom_d2_3_g": {
         "name": "Klassenlehrerin",
-        "text": "Ach, die Schubladenschiene klemmt schon wieder. Jedenfalls, liest du abseits der Schulbücher sonst auch gern? *Während sie die klemmende Schublade mit dem Knie zuschiebt, trifft ihr Blick meinen.*"
+        "text": "Nanu, die Schubladenschiene klemmt schon wieder. Jedenfalls – liest du abseits der Schulbücher sonst auch gern? *Als sie die klemmende Schublade mit dem Knie zuschiebt, trifft ihr Blick meinen.*"
     },
     "hidden_homeroom_d2_choice1": {
         "name": "{name}",
-        "text": "*Die Klassenlehrerin nimmt die Hand von der Schublade und wartet hinter dem Dampf über ihrer Kaffeetasse auf meine Antwort.*",
+        "text": "*Die Klassenlehrerin schließt die Schublade, hebt den Kopf und wartet über den Schreibtisch hinweg auf meine Antwort.*",
         "choices": [
             "Und Sie? Was lesen Sie?",
             "Ja, ich lese gern",
@@ -198,7 +198,7 @@
     },
     "hidden_homeroom_d2_choice1_b": {
         "name": "Klassenlehrerin",
-        "text": "*Mit ihren Fingerspitzen dreht sie den Griff der Kaffeetasse.* Wirklich? In die Geschichte eines anderen Menschen zu schauen, ist ein gutes Hobby."
+        "text": "*Sie tippt mit dem Ende ihres Kugelschreibers leicht auf die Ecke des Ordners auf dem Schreibtisch.* Wirklich? In die Geschichte eines anderen Menschen einzutauchen ist ein schönes Hobby."
     },
     "hidden_homeroom_d2_5": {
         "name": "Klassenlehrerin",
@@ -206,7 +206,7 @@
     },
     "hidden_homeroom_d2_6": {
         "name": "Klassenlehrerin",
-        "text": "Mein Schreibtisch ist etwas unordentlich, nicht wahr? Zum Semesterbeginn stapeln sich die Unterlagen. *Sie richtet einen Stapel Ausdrucke an der Schreibtischecke ordentlich aus.*"
+        "text": "Mein Schreibtisch ist etwas unordentlich, oder? Zu Schuljahresbeginn stapeln sich die Unterlagen. *Sie richtet den Stapel Ausdrucke an der Schreibtischecke ordentlich aus.*"
     },
     "hidden_homeroom_d2_7": {
         "name": "Klassenlehrerin",
@@ -226,7 +226,7 @@
     },
     "hidden_homeroom_d2_8_c": {
         "name": "Klassenlehrerin",
-        "text": "Nicht weil sie bekannt ist. Als Klassenlehrerin geht sie mir einfach nicht aus dem Sinn. *Sie behält einen Schluck warmen Kaffee im Mund und senkt den Blick.*"
+        "text": "Nicht weil sie berühmt wäre – als Klassenlehrerin mache ich mir eben oft Gedanken um sie. *Ihr Blick wandert kurz zum Fenster und senkt sich dann auf das aufgeschlagene Klassenbuch auf dem Tisch.*"
     },
     "hidden_homeroom_d2_8_d": {
         "name": "{name}",
@@ -234,7 +234,7 @@
     },
     "hidden_homeroom_d2_8_e": {
         "name": "Klassenlehrerin",
-        "text": "*Sie stellt die Kaffeetasse lautlos ab.* Jedenfalls sind deine Unterlagen zum Schulwechsel jetzt alle durch, ohne Auffälligkeiten."
+        "text": "*Sie klappt das Klassenbuch lautlos zu.* Jedenfalls sind deine Unterlagen zum Schulwechsel jetzt vollständig und ohne Probleme bearbeitet."
     },
     "hidden_homeroom_d2_8_f": {},
     "hidden_homeroom_d2_9": {
@@ -243,11 +243,11 @@
     },
     "hidden_homeroom_d2_10": {
         "name": "Klassenlehrerin",
-        "text": "Das gehört zu dem, was ich als Klassenlehrerin zu tun habe. Mach dir daraus keine Schuld."
+        "text": "So viel gehört selbstverständlich zu den Aufgaben einer Klassenlehrerin. Mach dir deswegen keine Gedanken und nimm es nicht zu schwer."
     },
     "hidden_homeroom_d2_choice2": {
         "name": "{name}",
-        "text": "*Die Fingerspitzen der Klassenlehrerin streichen zweimal an derselben Stelle über den Rand des Korkuntersetzers.*",
+        "text": "*Die Fingerspitzen der Klassenlehrerin legen sich ruhig an den Rand des Korkuntersetzers.*",
         "choices": [
             "Für Arbeit sehen Sie ziemlich zufrieden aus",
             "Danke, dass Sie sich kümmern",
@@ -256,7 +256,7 @@
     },
     "hidden_homeroom_d2_choice2_trap": {
         "name": "Klassenlehrerin",
-        "text": "*Der Finger, der den Untersetzer drehte, hält abrupt an.* Die Fürsorge einer Lehrerin so umzudeuten, ist unangebracht."
+        "text": "*Ihre Finger auf dem Untersetzer halten abrupt inne.* Es ist unangebracht, wenn du meine Fürsorge so umdeutest."
     },
     "hidden_homeroom_d2_choice2_a": {
         "name": "Klassenlehrerin",
@@ -272,20 +272,20 @@
     },
     "hidden_homeroom_d2_11_b": {
         "name": "Klassenlehrerin",
-        "text": "Du musst dich nicht schuldig fühlen, dass du ins Lehrerzimmer kommst. Es ist in Ordnung, wenn du Dinge nicht sagen kannst, die noch schwer auszusprechen sind. *Sie blickt in den Kaffee und fügt leise hinzu.*"
+        "text": "Du musst dich nicht entschuldigen, wenn du ins Lehrerzimmer kommst. Und Dinge, über die du nicht sprechen willst, musst du auch nicht aussprechen. *Sie zieht den Ärmel ihrer Strickjacke leicht herunter und fügt leise hinzu.*"
     },
     "hidden_homeroom_d2_12": {},
     "morning2_seo_dust_1": {
         "name": "Seoyeon",
-        "text": "Was hast du denn in der ersten Stunde gemacht? *Im Flur hält Seoyeon an und blickt auf meine Schulter.*"
+        "text": "Was hast du denn bitte während der ersten Stunde getrieben? *Sie bleibt auf dem Flur stehen und mustert meine Schulter.*"
     },
     "morning2_seo_dust_2": {
         "name": "Seoyeon",
         "text": "Nicht bewegen. Bleib kurz still."
     },
     "morning2_seo_dust_3": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon tritt näher heran und ihre Fingerspitzen berühren meine Uniform an der Schulter. Mit einer sanften Berührung wischt sie zweimal leicht den Staub ab.*"
+        "name": "{name}",
+        "text": "*Seoyeon tritt näher, und ihre Fingerspitzen berühren meinen Uniformstoff an der Schulter. Behutsam klopft sie zweimal den Staub ab.*"
     },
     "morning2_seo_dust_4": {
         "name": "Seoyeon",
@@ -301,7 +301,7 @@
     },
     "morning2_dain_react_1": {
         "name": "{name}",
-        "text": "*Obwohl der Staub längst weg ist, kribbelt die Stelle an meiner Schulter noch immer, die Seoyeons Fingerspitzen berührt haben, und ich reibe mir verlegen den Nacken.*"
+        "text": "*Auch nachdem Seoyeon ans Ende des Flurs gegangen ist, kribbelt die Stelle an meiner Schulter noch immer, und ich streiche unwillkürlich mit der Handfläche darüber.*"
     },
     "morning2_dain_react_3": {
         "name": "Dain",
@@ -322,7 +322,7 @@
     "hidden_homeroom_d2_freetalk": {
         "name": "Klassenlehrerin",
         "text": "*Sie dreht ihren Stuhl zu mir.* Möchtest du sonst noch etwas wissen?",
-        "context": "Es ist der Morgen von Tag 2, direkt nach einem Beratungsgespräch im Lehrerzimmer. Der neue Schüler hat zufällig ein langes Manuskript in der Schublade der Klassenlehrerin gesehen, kennt aber weder Inhalt noch Vorgeschichte. Als Lehrerin und Schüler beginnen sie gerade erst, Vertrauen aufzubauen. Erfinde kein Geheimnis des Manuskripts und überschreite nicht die Lehrer-Schüler-Grenze.",
+        "context": "Es ist der Morgen von Tag 2, direkt nach dem Gespräch im Lehrerzimmer. Der Protagonist hat in der halb offenen Schublade der Klassenlehrerin ein Bündel Manuskriptpapier erhascht, kennt aber weder Inhalt noch Hintergründe. Beide sind Lehrerin und Schüler und beginnen gerade erst, Vertrauen aufzubauen. Stelle keine Behauptungen über den Inhalt des Manuskripts auf und überschreite nicht die Lehrer-Schüler-Grenze.",
         "personality": "Die Klassenlehrerin ist ruhig und verantwortungsbewusst und hört zu, bevor sie Rat gibt. Ihre Verlegenheit über das persönliche Manuskript zeigt sich in kurzem Zögern, doch sie lädt dem Schüler keine emotionale Verantwortung auf und wahrt eine warme, angemessene Grenze."
     },
     "hidden_homeroom_d2_choice1_trap": {
@@ -335,7 +335,7 @@
     },
     "morning2_greet_none_2": {
         "name": "{name}",
-        "text": "*Vor dem Flurfenster blättert Seoyeon im Vorbeigehen nur auf ihrem Klemmbrett, und Dain dreht sich zu ihren Freundinnen um. Am Fenster hebt Yuna den Blick nicht von ihrem aufgeschlagenen Buch.*"
+        "text": "*Am Flurfenster geht Seoyeon vorbei und blättert nur in ihrem Ordner, während Dain sich zu ihren Freundinnen dreht. Am Fenster hebt Yuna den Blick nicht von ihrem aufgeschlagenen Buch.*"
     },
     "morning2_greet_none_tone": {},
     "morning2_greet_none_neg_1": {
@@ -348,14 +348,14 @@
     },
     "morning2_greet_dain_1_fun": {
         "name": "Dain",
-        "text": "Hey, gestern war echt lustig! Heute machen wir auch zusammen was Aufregendes!"
+        "text": "*Hinter mir schließen schnelle Schritte auf.* Hey, gestern hat es echt Spaß gemacht! Heute machen wir zusammen auch wieder was Cooles!"
     },
     "morning2_greet_dain_1_plain": {
         "name": "Dain",
-        "text": "Oh, guten Morgen! Halt dir für heute die Energie schön voll!"
+        "text": "*Kaum bin ich auf dem Flur, fliegt mir von hinten eine muntere Stimme entgegen.* Oh, Neuer! Halt dir für heute die Energie von morgens an voll!"
     },
     "morning2_greet_yuna_1_thanks": {
         "name": "Yuna",
-        "text": "*Als ich den Zettel an der Ecke meines Pults aufhebe, streift mein Blick kurz Yuna auf ihrem Platz am Fenster.* ...Danke, dass du gestern neben mir geblieben bist."
+        "text": "*Als sich unsere Blicke am Fensterplatz treffen, spricht sie leise zu mir herüber.* Danke, dass du gestern neben mir geblieben bist."
     }
 }

@@ -1816,14 +1816,15 @@ test('day 2 through 5 rivalry copy stays synchronized across every supported loc
     ];
     // Reviewed dialogue-balance copy in all eight languages; see docs/qa/dialogue-balance-2026-10-04.json, docs/qa/scene-upgrade-20261015.json, and docs/qa/scenario-copy-polish-20261015.json.
     const expectedDigests = {
-        "ko": "8fe237e44dde4de575401910576cd2ce68aa1a64d3c831629780321ae5befaf6",
-        "en": "cd42d7f95081fef2ba899c0075b53844b74169ae257a7fcfb0af3bec88c4cf78",
-        "ja": "1555fa49490455190aa755d61c260a38368eb9ba8adc5f56dd8233e10cad825e",
-        "es": "cba8b2288951d986dae82ce90eac97c229860e796d094498c51fe237c538c374",
-        "fr": "a06d5a06495622a0d4c3a61e272c4ee4ef5dc25d07bd3d349f5f9a4fe0846676",
-        "de": "161c2b6333a196677ce696c7d18890dafafb3d663d6f9e939b19972dfa5cc8b0",
-        "pt": "fb79356c14f30e260e836f085f9daef8941dfb9a65bd1ac38a04cefea4e08f39",
-        "zh": "98b7434b908f1419bccdb5cef94611e02c102e1a7e5a5d08c7e6b6727a078912"
+        "ko": "bb780d48dbfca677f54345a7a303003876d2c5bd11e8e965c6f3c446fc9ee383",
+        "en": "dbcca3e385a18ff221bd76b34cc1bae31dc672a6681f532036f5c30a6b50e6ba",
+        "ja": "3841d2a8ec899cacec5ff28ad820ffa9d79c16f042d6fce7cca8e15344a48298",
+        "es": "9c7f65ccaa949aa7a94a96c5993739f0d65da225723fc4d2496a785bc9e49259",
+        "fr": "56b3e2883df98be8e89e54789145c5c7d8fdd1a9969c16f51aa1b0beb7eeebd2",
+        "de": "ab64294500f80903b9c1d5d7b31c1334366864e5ff27f534b65459669fbc6ea3",
+        "pt": "bed809571abc77d14ad816d4b1dd4a3c487c3c45416f33a051cdb4ea4e86db74",
+        "zh": "5bd351d871cef987885587bd182d0da9f61feef954e1020e1a08420af32953d1",
+        "zh-tw": "dd51fc92b6f69b09047c80b46891ec712a9ac1dfa735b3573ab3a7981ea219ed"
     };
 
     for (const [locale, expectedDigest] of Object.entries(expectedDigests)) {
@@ -1899,7 +1900,7 @@ test('character-specific trap choices retain their understated Korean wording an
         wall_seo_line_react_3: "다 아는 것처럼 그렇게 쉽게 말하지 마.",
         wall_dain_lastspike_2: "*공 보관함 쪽을 바라보던 다인이 불현듯 고개를 든다.* 잠깐만. 내 공인데 왜 네가 마음대로 다 정리하려고 해.",
         hidden_nurse_d5_choice_trap: "*단호하게 고개를 젓는다.* 정반대야. 이 카드는 너 혼자서 참아 내라고 쥐여 주는 부적이 아니야.",
-        after5_defer_seo: "*내 앞에 펼쳐 보였던 손을 천천히 거두어들인다.* ...그래. 네가 그렇게 정했다면 어쩔 수 없지.",
+        after5_defer_seo: "*내밀었던 오른손을 천천히 거두어 가방끈 위에 올린다.* ...그래. 네가 그렇게 정했다면 어쩔 수 없지.",
         after5_defer_dain: "*다인이 배구공을 다시 두 팔로 끌어안는다.* ...그래. 오늘도 여기서 멈추는 거네.",
         after5_defer_yuna: "*유나가 조금 내렸던 책을 다시 가슴팍으로 끌어안는다.* ...알겠어. 오늘도 우리 이야기는 여기서 멈추는 거네."
     };

@@ -1,7 +1,7 @@
 {
     "night2_start": {
         "name": "{name}",
-        "text": "*After finishing a shower and lying down, my phone goes off one after another. Notifications from all three pop up at once.*"
+        "text": "*After finishing a shower and lying down, my phone goes off one after another and new message notifications pop up.*"
     },
     "night2_msg_1": {},
     "night2_msg_dain_specific": {
@@ -59,11 +59,11 @@
     "night2_msg_generic_3": {},
     "night2_msg_7": {
         "name": "{name}",
-        "text": "*I look back and forth between the three chats that arrived side by side. I hesitate over who to open first.*"
+        "text": "*I glance back and forth across the chat list on my screen. I hesitate for a moment over who to reply to first.*"
     },
     "night2_choice": {
         "name": "{name}",
-        "text": "*Of the three bubbles, who should I reply to first?*",
+        "text": "*From the messenger list, who should I reply to first?*",
         "choices": [
             "Reply to Dain first",
             "Reply to Seoyeon first",
@@ -71,13 +71,18 @@
         ]
     },
     "night2_reply_dain_1": {},
-    "night2_reply_dain_2": {
+    "night2_reply_dain_2": {},
+    "night2_reply_dain_2_established": {
         "name": "Dain",
-        "text": "Wait, are you secretly weak with spicy food too?!"
+        "text": "Whoa, you acted totally fine when I was scrambling for water earlier—were you burning up too?!"
+    },
+    "night2_reply_dain_2_first": {
+        "name": "Dain",
+        "text": "Oh, tteokbokki—totally down! Wait, are you secretly weak with spicy food too?!"
     },
     "night2_reply_dain_3": {
         "name": "Dain",
-        "text": "Alright, next time let's order the mildest flavor! Honestly my mouth catches fire with spicy food too lol"
+        "text": "Alright, next time let's order the mildest flavor! My mouth catches fire with spicy food too lol"
     },
     "night2_reply_dain_4": {
         "name": "Dain",
@@ -179,13 +184,10 @@
         "context": "[Medium: phone messages] On the second night after the transfer, the student continues a quiet conversation with Yuna. Recall borrowed books, annex visits, and shared music only as confirmed by saved events and the messages just exchanged. They are not dating yet and are in separate places.",
         "personality": "Yuna is thoughtful and observant. She chooses her words before sending them, and as she grows comfortable she volunteers more of her tastes and questions. She does not treat silence as rejection and respects the other person's pace."
     },
-    "night2_hidden_check": {
-        "name": "{name}",
-        "text": "*As I go to clear the messenger, I spot one more school-system notification among the alerts at the top.*"
-    },
+    "night2_hidden_check": {},
     "night2_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*A new notification is up in the academic counseling system. 'Transfer student initial adjustment counseling complete. For further consultation, use homeroom counseling hours or book a session at the school counseling center.'*"
+        "text": "*As I go to clear the messenger, one more academic counseling system alert pops up among the top notifications. 'Transfer student initial adjustment counseling complete. For further consultation, use homeroom counseling hours or book a session at the school counseling center.'*"
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
@@ -197,7 +199,7 @@
     },
     "night2_hidden_nurse_1": {
         "name": "{name}",
-        "text": "*A notification is up in the health app. 'Nurse's office record: Elbow abrasion (minor). Keep the waterproof bandage until tomorrow before school. If a corner lifts, have it replaced at the nurse's office.'*"
+        "text": "*A school health app alert pops up in the top notifications. 'Nurse's office record: Elbow abrasion (minor). Keep the waterproof bandage until tomorrow before school. If a corner lifts, have it replaced at the nurse's office.'*"
     },
     "night2_hidden_nurse_2": {
         "name": "{name}",
@@ -209,7 +211,7 @@
     },
     "night2_flashback_1": {
         "name": "{name}",
-        "text": "*Looking down at the chats I still haven't answered, my thumb freezes over the screen. After typing and deleting over and over, my fingertips grow cold.*"
+        "text": "*With the unanswered chat still open, my fingertips grow cold after typing and deleting on the keyboard over and over.*"
     },
     "night2_flashback_2": {
         "name": "{name}",
@@ -217,7 +219,7 @@
     },
     "night2_flashback_3": {
         "name": "{name}",
-        "text": "*Sentences I couldn't send sit lined up in the phone's notes. 'Homeroom Teacher, on Sojeong's desk—' 'Today too, the kids—' All break off at the first line, and the last edit is at 2:17 a.m.*"
+        "text": "*Opening the notes app next, unsent lines sit stacked one after another. 'Homeroom Teacher, on Sojeong's desk—' 'Today too, the kids—' All break off at the first line, and the last edit is at 2:17 a.m.*"
     },
     "night2_flashback_5": {
         "name": "{name}",
@@ -225,19 +227,19 @@
     },
     "night2_flashback_7": {
         "name": "{name}",
-        "text": "*I place my trembling thumb on the trash delete icon, but I can't bring myself to press it and turn off the screen.*"
+        "text": "*I place my trembling thumb on the delete icon, but I can't bring myself to press it and close the notes app.*"
     },
     "night2_flashback_8": {
         "name": "{name}",
-        "text": "*In the messenger list after turning it back on, the names of the two people I haven't replied to remain with a '1' next to them.*"
+        "text": "*The gallery window still open below pops back up. Next to Sojeong smiling straight ahead, only I am turning awkwardly away.*"
     },
     "night2_flashback_9": {
         "name": "{name}",
-        "text": "*Switching back to the gallery, I reopen that photo. Next to Sojeong smiling straight at the camera, only I am looking awkwardly off to the side.*"
+        "text": "*Hurriedly closing the gallery, I return to the messenger list. Beside the names of the two people I haven't replied to, the unread '1' still sits there.*"
     },
     "night2_flashback_10": {
         "name": "{name}",
-        "text": "*I pull the messenger screen back up, only for the blinking cursor to hover in place inside the empty input bar.*"
+        "text": "*I tap into one of the chats, only for the blinking cursor to hover in place inside the empty input bar.*"
     },
     "night2_end_2": {
         "name": "{name}",
@@ -250,7 +252,7 @@
     },
     "night2_end_4_b": {
         "name": "{name}",
-        "text": "*I can't sleep, so I turn on the light in the kitchen. Beside the lunchbox for tomorrow, I set out the rice, eggs, and seaweed.*"
+        "text": "*I can't sleep, so I turn on the kitchen light. Beside the lunchbox for tomorrow, I set out rice, eggs, and sausages.*"
     },
     "night2_end_4_c": {
         "name": "{name}",
@@ -258,7 +260,7 @@
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*After a long silence, Seoyeon's icy reply comes back.* Don't think you can brush off what you just said and did. Stay out of my sight for a while, and don't contact me.",
+        "text": "*After a long silence, a cold reply comes back.* Don't think you can brush off what you just said and did. Stay out of my sight for a while, and don't contact me.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -266,15 +268,15 @@
     },
     "forced_violation_day2_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*Seoyeon's tone doesn't soften in the slightest.* I saw your apology. That still doesn't undo what just happened. Like I said, don't contact me for a while."
+        "text": "*Her stiff tone doesn't soften in the slightest.* I saw your apology. That still doesn't undo what just happened. Like I said, don't contact me for a while."
     },
     "forced_violation_day2_seoyeon_excuse": {
         "name": "Seoyeon",
-        "text": "*Seoyeon draws a hard line right away.* A misunderstanding? The moment I clearly told you to stop, it passed anything you could call a misunderstanding. Don't say another word."
+        "text": "*Her reply cuts me off immediately.* A misunderstanding? The moment I clearly told you to stop, it passed anything you could call a misunderstanding. Don't say another word."
     },
     "forced_violation_day2_after_yuna": {
         "name": "Yuna",
-        "text": "*After a long, frozen pause, Yuna's cold reply comes back.* You ignored me to the very end even after I told you to stop. Right now I don't want to exchange a single word with you. Don't contact me again.",
+        "text": "*After a long, frozen pause, a cold reply comes back.* You ignored me to the very end even after I told you to stop. Right now I don't want to exchange a single word with you. Don't contact me again.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -286,7 +288,7 @@
     },
     "forced_violation_day2_yuna_excuse": {
         "name": "Yuna",
-        "text": "*Yuna cuts off my excuse without entertaining another word.* I clearly told you no. This isn't something an excuse can fix."
+        "text": "*She draws the line without entertaining my excuse.* I clearly told you no. This isn't something an excuse can fix."
     },
     "forced_violation_day2_after_dain": {
         "name": "Dain",
@@ -298,15 +300,15 @@
     },
     "forced_violation_day2_dain_apologize": {
         "name": "Dain",
-        "text": "*Only after a long while does Dain leave a short reply.* Got it. We're done for today. Whether we talk again next time is up to me."
+        "text": "*Only after a long while does she leave a short reply.* Got it. We're done for today. Whether we talk again next time is up to me."
     },
     "forced_violation_day2_dain_excuse": {
         "name": "Dain",
-        "text": "*Dain cuts me off coldly.* No, don't make excuses. You're the one who kept pushing after I told you to stop."
+        "text": "*She cuts me off coldly.* No, don't make excuses. You're the one who kept pushing after I told you to stop."
     },
     "forced_violation_day2_after_teacher": {
         "name": "Homeroom Teacher",
-        "text": "*Homeroom Teacher draws the line in a firm voice.* What you just did clearly crossed a line. Don't come any closer. I'll handle this through the necessary procedures.",
+        "text": "*She draws the line in a firm tone.* What you just did clearly crossed a line. Don't come any closer. I'll handle this through the necessary procedures.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -314,15 +316,15 @@
     },
     "forced_violation_day2_teacher_apologize": {
         "name": "Homeroom Teacher",
-        "text": "*Homeroom Teacher takes a short breath and speaks.* I heard the apology. The necessary procedures will still follow the rules. Don't say any more."
+        "text": "*Taking a short breath, she speaks.* I heard the apology. The necessary procedures will still follow the rules. Don't say any more."
     },
     "forced_violation_day2_teacher_excuse": {
         "name": "Homeroom Teacher",
-        "text": "*Homeroom Teacher cuts the explanation off at once.* This isn't the time to start laying out excuses. Stop talking and keep your distance."
+        "text": "*Calmly yet firmly, she cuts off my excuse.* This isn't the time to start laying out excuses. Stop talking and keep your distance."
     },
     "forced_violation_day2_after_nurse": {
         "name": "School Nurse",
-        "text": "*The playfulness vanishes from the school nurse's face in an instant.* Keep your distance from now on. I'll record what just happened as it was, and tell the people who need to know.",
+        "text": "*The playfulness vanishes from her face in an instant.* Keep your distance from now on. I'll record what just happened as it was, and tell the people who need to know.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -330,11 +332,11 @@
     },
     "forced_violation_day2_nurse_apologize": {
         "name": "School Nurse",
-        "text": "*A moment later, the school nurse answers firmly.* I'll hear the apology. The official record and the contacts will still go ahead. Today's conversation ends here."
+        "text": "*A moment later, she answers firmly.* I'll hear the apology. The official record and the contacts will still go ahead. Today's conversation ends here."
     },
     "forced_violation_day2_nurse_excuse": {
         "name": "School Nurse",
-        "text": "*The school nurse's voice drops lower.* You think calling it a misunderstanding changes what just happened? I said no, and you ignored me."
+        "text": "*Her voice drops lower.* You think calling it a misunderstanding changes what just happened? I said no, and you ignored me."
     },
     "night2_reply_dain_1_established": {
         "name": "{name}",
@@ -351,6 +353,11 @@
     "night2_reply_yuna_1_first": {
         "name": "{name}",
         "text": "If I drop by the annex tomorrow, will you lend me one of your favorite books? I'll read it all the way through."
+    },
+    "night2_reply_yuna_1_music_check": {},
+    "night2_reply_yuna_1_music": {
+        "name": "{name}",
+        "text": "By the way, that piano piece we listened to together in the annex had such a great vibe. Next time I'll play you a song I like too"
     },
     "night2_reply_yuna_4_established": {
         "name": "Yuna",
@@ -370,7 +377,7 @@
     },
     "night2_reply_dain_react_neg": {
         "name": "Dain",
-        "text": "Got it. Just go to sleep. *Only the unread marker disappears, and no further reply comes.*"
+        "text": "Got it. Just go to sleep. *Only the unread '1' vanishes, and no further reply comes.*"
     },
     "night2_reply_seo_react_neg": {
         "name": "Seoyeon",

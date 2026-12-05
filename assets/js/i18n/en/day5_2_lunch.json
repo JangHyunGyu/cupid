@@ -17,7 +17,7 @@
     },
     "tour_seo_2": {
         "name": "Seoyeon",
-        "text": "*Looking up at the gate pillar with a faint smile.* Seeing the gate pillar just reminded me—this is right where we first said hello."
+        "text": "*Looking up at the gate pillar with a faint smile.* Seeing this gate pillar just reminded me—this is right where we first said hello."
     },
     "tour_seo_3": {
         "name": "{name}",
@@ -73,7 +73,7 @@
     },
     "tour_seo_end": {
         "name": "{name}",
-        "text": "*The moment I pocket the souvenir key ring Seoyeon gave me, the real rooftop key she hasn't returned yet clinks, a clear metal sound, inside her bag as the wind shifts it.*"
+        "text": "*While my fingertips toy with the souvenir key ring in my pocket, a clear metallic clink of keys comes on the breeze from the blazer pocket of Seoyeon, leaning on the railing beside me.*"
     },
     "tour_yuna_1_check": {
         "name": "{name}",
@@ -121,7 +121,7 @@
     },
     "tour_yuna_10": {
         "name": "Yuna",
-        "text": "Here. ...Ah, the corner caught a little on the lining of the bag. *Yuna carefully pulls the notebook free and holds it out to me with both hands. The fingertips wrapped around it are trembling, just barely.*"
+        "text": "*Carefully lifting the notebook resting on her lap with both hands, she holds it out to me. The fingertips wrapped around the cover tremble, just barely.* Here. Read it first."
     },
     "tour_yuna_11": {
         "name": "{name}",
@@ -129,11 +129,11 @@
     },
     "tour_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Yuna slowly runs a slender finger down the spine of the new notebook, then quietly lifts her head.* ...I talked a lot more than usual today, didn't I."
+        "text": "*Unable to take her eyes off the corner of the notebook she placed in my hands, she catches her breath quietly.* ...Of course. I left that spot open for you from the start. ...I did talk a bit more than usual today."
     },
     "tour_yuna_end": {
         "name": "Yuna",
-        "text": "The first reader of this ending. ...I left that place open for you from the start."
+        "text": "Even if you spot an awkward line while reading, don't laugh too hard. ...Still, wanting you to be the first to see this ending was real."
     },
     "tour_yuna_end_2": {
         "name": "{name}",
@@ -145,7 +145,7 @@
     },
     "tour_dain_1": {
         "name": "{name}",
-        "text": "*Beside the white court line where Dain and I made our bet on the first day, the volleyball rack we tidied side by side last night sits in a neat row. The gym lights, bright as midday, shine on the court floor.*"
+        "text": "*Beside the white court line where Dain and I made our bet on the first day, the ball rack holding the volleyballs sits in a neat row. The gym lights, bright as midday, shine on the court floor.*"
     },
     "tour_dain_1b": {
         "name": "{name}",
@@ -153,7 +153,7 @@
     },
     "tour_dain_2": {
         "name": "Dain",
-        "text": "Phew, commentary practice is done—now it's real free time! Today I'd rather just laze around with you than hit drills. *With a volleyball tucked under her arm, Dain waves brightly from the center of the court.*"
+        "text": "Phew, lunch match commentary wrapped up clean, so now it's real free time until the afternoon lineup! *Stepping down into the middle of the court after the crowd clears out, Dain tucks a volleyball under her arm and waves brightly.* Today I'd rather just laze around with you than hit drills."
     },
     "tour_dain_3": {
         "name": "Dain",
@@ -205,7 +205,7 @@
     },
     "tour_dain_freetalk": {
         "name": "Dain",
-        "text": "*She lightly pins, under the sole of her sneaker, a volleyball that rolled up to her toes.* It's lunch on festival day, for once. It'd be a shame for us to split up like this."
+        "text": "*Picking up the volleyball that had rolled off to the side and tucking it under her arm again, she takes half a step toward me.* It's festival day, for once—let's sit here and talk a little longer before we go. We still have plenty left to say."
     },
     "tour_dain_end_2": {
         "name": "{name}",
@@ -214,7 +214,7 @@
     "tour_co_branch": {},
     "tour_co_event_1": {
         "name": "{name}",
-        "text": "*The bell for lunch rings out, but the serving line is shorter than usual. In the messy hallway, all that's left is the dry clatter of someone opening and closing a lunchbox lid alone.*"
+        "text": "*Even with the food booths out on the field bustling around noon, nothing is in my hands. From a bench at the edge of the event grounds, only the distant click of someone closing a lunchbox lid alone drifts past.*"
     },
     "tour_co_event_2": {
         "name": "{name}",
@@ -278,7 +278,15 @@
     },
     "tour_yuna_event_1": {
         "name": "{name}",
-        "text": "*Stepping out briefly into the hall outside the annex, we spot two younger students in front of the literature club's display board. Pointing to the unsigned short story Yuna pinned up, they whisper about where they can read what comes next.*"
+        "text": "*I step out with Yuna into the display hallway outside the annex for a breath of air.*"
+    },
+    "tour_yuna_event_1_b": {
+        "name": "{name}",
+        "text": "*Two younger students stand in front of the literature club display board. Pointing to the unsigned short story Yuna pinned up, they whisper about where they can read what comes next.*"
+    },
+    "tour_yuna_event_broken": {
+        "name": "{name}",
+        "text": "*In the corner of the literature club display board, only empty thumbtack marks still remain. Yuna walks past it without a word, then turns ahead back toward the annex sofa.*"
     },
     "tour_yuna_event_2": {
         "name": "{name}",
@@ -298,7 +306,7 @@
     },
     "tour_dain_event_1": {
         "name": "{name}",
-        "text": "*In a corner of the gym, Dain's phone rings for a long time. After she checks the coach's name, she listens in silence all the way through as he asks whether she can play even briefly in the afternoon festival exhibition match.*"
+        "text": "*In a corner of the gym, Dain's phone rings for a long time. Checking the coach's name, she listens in silence all the way through as he asks whether she can play even briefly in the lunchtime friendly exhibition match.*"
     },
     "tour_dain_event_2": {
         "name": "Dain",
@@ -348,7 +356,7 @@
     "tour_dain_skip": {},
     "tour_seo_neg": {
         "name": "Seoyeon",
-        "text": "*Seoyeon never takes the key ring out of her pocket.* For the afternoon route, it's better if we go separately."
+        "text": "*Resting a hand briefly over her inside pocket before pulling it back empty, she looks away coldly.* For the afternoon, it's better if we walk around separately."
     },
     "tour_yuna_neg": {
         "name": "Yuna",
@@ -364,7 +372,7 @@
     },
     "day5_haeun_high_clasp": {
         "name": "Haeun",
-        "text": "Ah, senior, please don't move for a second. I think my bracelet clasp caught on your sleeve button. *Haeun puts the box down and lowers her head to untangle the chain. Just then, someone passing through the hallway stops beside us.*"
+        "text": "Ah, senior, please don't move for a second. I think my bracelet clasp caught on your sleeve button. *Setting the box down on the floor, she lowers her head close to my wrist to unhook the clasp and free the chain. Just then, someone passing down the hall stops beside us.*"
     },
     "day5_haeun_explain_choice": {
         "name": "{name}",
@@ -380,7 +388,7 @@
     },
     "day5_haeun_explain_delay": {
         "name": "{name}",
-        "text": "*I ask them to wait a moment, then turn back to finish freeing Haeun's bracelet. To the person stopped in the hallway, I only add that I'll explain separately later.*"
+        "text": "*Asking them briefly to wait a moment, I turn back to finish sliding the unhooked bracelet free. To the person stopped in the hallway, I only add that I'll explain separately later.*"
     },
     "day5_haeun_defends": {
         "name": "Haeun",
@@ -388,13 +396,13 @@
     },
     "day5_haeun_waver_1": {
         "name": "Haeun",
-        "text": "*After the moment has passed, Haeun fidgets with the bracelet clasp on her wrist.* Sunbae, what I said before about rooting for the two of you keeps catching in my throat. I'll just keep pretending not to notice and swallow it."
+        "text": "*As the broadcast coming from the speakers fades down, she lightly bites her lip.* Senior, what I said before about rooting for the two of you keeps catching in my throat. I'll just keep pretending not to notice and swallow it."
     },
     "day5_haeun_waver_choice": {
         "name": "Haeun",
         "text": "*Haeun clenches her fist and slowly opens it, over and over, forcing a smile.* I'm fine. It's really nothing. ...It really is nothing, but what are you thinking right now, senior?",
         "choices": [
-            "Someone's waiting. I'll go.",
+            "It's nothing big, so don't worry too much about it.",
             "You don't have to pretend you're fine.",
             "Let's leave it there.",
             "Stay beside her without a word"
@@ -460,9 +468,9 @@
     "day5_haeun_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
         "text": "*Haeun steps half a pace back with a troubled face, and Seoyeon waits for my answer, her gaze steady.*",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun and the protagonist carried paperwork to the broadcasting room. The other person saw her leaning close to free her student-council bracelet clasp from his sleeve button. Haeun defended him, saying she felt comfortable asking him for help, which deepened the misunderstanding about their relationship. The other person has already lost 15 affinity, or 20 if the protagonist delayed explaining. There has been no romance or sexual activity between Haeun and the protagonist.",
         "personality": "The other person asks for an explanation in their own voice and at their current affinity. Being ranked first does not establish a couple or past promises. Haeun remains polite and speaks only to what she witnessed, never for the protagonist’s feelings. Leave him room to explain; let the actual answers resolve or sustain the misunderstanding. Do not solve everything at the outset or turn suspicion into a factual betrayal. Do not repeat the initial penalty; score only changes caused by the current contribution. Score Haeun’s affinity just like a personal conversation: a sincere explanation that does not shift blame onto Haeun earns +2, and concretely caring for Haeun’s awkward position or worry after defending the protagonist earns up to +3.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist introduced Haeun and explained that they were carrying paperwork. Their apparent closeness and the bracelet incident still trouble the other person.",
             "delay": "The protagonist asked the other person to wait, turned back to Haeun and put off explaining. They took this as avoidance. The initial penalty for this choice has already been applied."
@@ -483,9 +491,9 @@
     "day5_haeun_yuna_group_talk": {
         "name": "Yuna · Haeun",
         "text": "*Haeun steps half a pace back while Yuna waits calmly for my answer.*",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun and the protagonist carried paperwork to the broadcasting room. The other person saw her leaning close to free her student-council bracelet clasp from his sleeve button. Haeun defended him, saying she felt comfortable asking him for help, which deepened the misunderstanding about their relationship. The other person has already lost 15 affinity, or 20 if the protagonist delayed explaining. There has been no romance or sexual activity between Haeun and the protagonist.",
         "personality": "The other person asks for an explanation in their own voice and at their current affinity. Being ranked first does not establish a couple or past promises. Haeun remains polite and speaks only to what she witnessed, never for the protagonist’s feelings. Leave him room to explain; let the actual answers resolve or sustain the misunderstanding. Do not solve everything at the outset or turn suspicion into a factual betrayal. Do not repeat the initial penalty; score only changes caused by the current contribution. Score Haeun’s affinity just like a personal conversation: a sincere explanation that does not shift blame onto Haeun earns +2, and concretely caring for Haeun’s awkward position or worry after defending the protagonist earns up to +3.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist introduced Haeun and explained that they were carrying paperwork. Their apparent closeness and the bracelet incident still trouble the other person.",
             "delay": "The protagonist asked the other person to wait, turned back to Haeun and put off explaining. They took this as avoidance. The initial penalty for this choice has already been applied."
@@ -506,9 +514,9 @@
     "day5_haeun_dain_group_talk": {
         "name": "Dain · Haeun",
         "text": "*Haeun steps half a pace back, looking awkward, and Dain waits for my answer with her arms crossed.*",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun and the protagonist carried paperwork to the broadcasting room. The other person saw her leaning close to free her student-council bracelet clasp from his sleeve button. Haeun defended him, saying she felt comfortable asking him for help, which deepened the misunderstanding about their relationship. The other person has already lost 15 affinity, or 20 if the protagonist delayed explaining. There has been no romance or sexual activity between Haeun and the protagonist.",
         "personality": "The other person asks for an explanation in their own voice and at their current affinity. Being ranked first does not establish a couple or past promises. Haeun remains polite and speaks only to what she witnessed, never for the protagonist’s feelings. Leave him room to explain; let the actual answers resolve or sustain the misunderstanding. Do not solve everything at the outset or turn suspicion into a factual betrayal. Do not repeat the initial penalty; score only changes caused by the current contribution. Score Haeun’s affinity just like a personal conversation: a sincere explanation that does not shift blame onto Haeun earns +2, and concretely caring for Haeun’s awkward position or worry after defending the protagonist earns up to +3.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist introduced Haeun and explained that they were carrying paperwork. Their apparent closeness and the bracelet incident still trouble the other person.",
             "delay": "The protagonist asked the other person to wait, turned back to Haeun and put off explaining. They took this as avoidance. The initial penalty for this choice has already been applied."
@@ -516,22 +524,22 @@
     },
     "day5_haeun_teacher_arrival": {
         "name": "Homeroom Teacher",
-        "text": "*Passing in the hall, the homeroom teacher lowers the folder she was holding and looks at the two of us.* ...What were you two doing in the middle of the hallway?"
+        "text": "*On hallway patrol, the homeroom teacher lowers the event checklist in her hand and looks at us.* What are you doing setting boxes down right in the middle of the walkway? Other students are going to trip."
     },
     "day5_haeun_teacher_escalation": {
         "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher shifts the folder under her arm.* Haeun doesn't need to cover for you. Explain it yourself. Did I see that wrong just now?"
+        "text": "*She shifts her grip on the folder.* Haeun doesn't need to cover for you. If those are supplies for the broadcasting room, they need to get there on time—explain yourself why you were holding things up here."
     },
     "day5_haeun_teacher_escalation_delay": {
         "name": "Homeroom Teacher",
-        "text": "*Shifting the folder under her arm, the homeroom teacher quietly calls me to a stop.* There's no need to put it off till later. Before things turn awkward, why don't you explain it yourself right here?"
+        "text": "*She quietly calls me to a stop as I try to step back.* Anything that needs checking during the event has to be addressed right away. Don't put it off till later—explain clearly what happened right here."
     },
     "day5_haeun_teacher_group_talk": {
         "name": "Homeroom Teacher · Haeun",
         "text": "*Haeun carefully steps half a pace back, and the homeroom teacher waits for my answer with a calm look.*",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun and the protagonist carried paperwork to the broadcasting room. The other person saw her leaning close to free her student-council bracelet clasp from his sleeve button. Haeun defended him, saying she felt comfortable asking him for help, which deepened the misunderstanding about their relationship. The other person has already lost 15 affinity, or 20 if the protagonist delayed explaining. There has been no romance or sexual activity between Haeun and the protagonist.",
         "personality": "The other person asks for an explanation in their own voice and at their current affinity. Being ranked first does not establish a couple or past promises. Haeun remains polite and speaks only to what she witnessed, never for the protagonist’s feelings. Leave him room to explain; let the actual answers resolve or sustain the misunderstanding. Do not solve everything at the outset or turn suspicion into a factual betrayal. Do not repeat the initial penalty; score only changes caused by the current contribution. Score Haeun’s affinity just like a personal conversation: a sincere explanation that does not shift blame onto Haeun earns +2, and concretely caring for Haeun’s awkward position or worry after defending the protagonist earns up to +3.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist introduced Haeun and explained that they were carrying paperwork. Their apparent closeness and the bracelet incident still trouble the other person.",
             "delay": "The protagonist asked the other person to wait, turned back to Haeun and put off explaining. They took this as avoidance. The initial penalty for this choice has already been applied."
@@ -539,22 +547,22 @@
     },
     "day5_haeun_nurse_arrival": {
         "name": "School Nurse",
-        "text": "*Coming back from checking the emergency kit, the school nurse slows down in front of us.* Oh my, you two look pretty close. What's going on?"
+        "text": "*Returning from a safety check near the gym, the school nurse slows down by the document boxes in the hall.* Oh my, did Haeun's bracelet catch on your sleeve? What if one of you gets hurt right in the middle of the walkway?"
     },
     "day5_haeun_nurse_escalation": {
         "name": "School Nurse",
-        "text": "*The light smile fades from the school nurse's mouth.* I'm not asking Haeun. I want to hear it from you. What are you two to each other?"
+        "text": "*The smile fades from her mouth.* Don't push it off on Haeun—tell me yourself, will you? Acting like you're hiding something just makes me need to check even more."
     },
     "day5_haeun_nurse_escalation_delay": {
         "name": "School Nurse",
-        "text": "*The light smile fades from the school nurse's lips.* Holding back like that only makes it harder to ignore. Don't put it off—let me hear it from you now. What's going on between you two?"
+        "text": "*The smile fades from her mouth.* Cutting off and turning away only makes it harder to ignore. Don't put off answering—tell me straight right here what was going on."
     },
     "day5_haeun_nurse_group_talk": {
         "name": "School Nurse · Haeun",
         "text": "*Haeun steps half a pace back, and the school nurse waits quietly for my answer.*",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun and the protagonist carried paperwork to the broadcasting room. The other person saw her leaning close to free her student-council bracelet clasp from his sleeve button. Haeun defended him, saying she felt comfortable asking him for help, which deepened the misunderstanding about their relationship. The other person has already lost 15 affinity, or 20 if the protagonist delayed explaining. There has been no romance or sexual activity between Haeun and the protagonist.",
         "personality": "The other person asks for an explanation in their own voice and at their current affinity. Being ranked first does not establish a couple or past promises. Haeun remains polite and speaks only to what she witnessed, never for the protagonist’s feelings. Leave him room to explain; let the actual answers resolve or sustain the misunderstanding. Do not solve everything at the outset or turn suspicion into a factual betrayal. Do not repeat the initial penalty; score only changes caused by the current contribution. Score Haeun’s affinity just like a personal conversation: a sincere explanation that does not shift blame onto Haeun earns +2, and concretely caring for Haeun’s awkward position or worry after defending the protagonist earns up to +3.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist introduced Haeun and explained that they were carrying paperwork. Their apparent closeness and the bracelet incident still trouble the other person.",
             "delay": "The protagonist asked the other person to wait, turned back to Haeun and put off explaining. They took this as avoidance. The initial penalty for this choice has already been applied."
@@ -582,7 +590,7 @@
     },
     "day5_haeun_concern_seoyeon_intro": {
         "name": "Haeun",
-        "text": "*Talking quietly at the corner of the hall, Haeun sees me coming and stops.* ...Honestly, when I talked with you last time, senior, I felt a little uncomfortable. I didn't know how to take it on my own, so I was asking."
+        "text": "*Talking with Seoyeon sunbae at the corner of the hall, she spots me approaching and stops short.* ...What we talked about last time kept weighing on my mind, so I was carefully asking Seoyeon sunbae how I ought to take it."
     },
     "day5_haeun_concern_seoyeon_arrival": {
         "name": "Seoyeon",
@@ -599,9 +607,9 @@
     "day5_haeun_concern_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
         "text": "*Seoyeon glances once at Haeun's stiff face, then asks me.* I didn't think I'd hear about you like this. What on earth did you say to Haeun?",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun lost trust during her earlier free talk with the protagonist. She described her discomfort to the person with the highest affinity, who is now more wary of him. All three meet in the hallway to discuss it. The other person has already lost 15 affinity, or 20 if the explanation was delayed. Haeun’s impression may differ from what was meant. Use only the prior transcript below as factual evidence. Do not invent insults, threats or broken promises. If the transcript is missing, discuss only her uneasy impression without quoting specific remarks.",
         "personality": "Haeun stays polite and separates words she actually heard from her interpretation. Descriptions such as frightening or strange require evidence in the prior conversation. The other person listens in their own voice at their current affinity and does not treat Haeun’s account as proven fact. Leave room for the user to explain; clarification may resolve a misunderstanding or establish responsibility. Do not erase actual harm by calling it a misunderstanding or force an apology. Do not repeat the initial penalty; score only the effect of the current contribution.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist asked what was reported and offered to explain with Haeun present. The actual explanation has not started yet.",
             "delay": "The protagonist said he did not want to discuss it now and tried to leave. The other person took this as avoidance. The initial penalty for that choice has already been applied."
@@ -609,7 +617,7 @@
     },
     "day5_haeun_concern_yuna_intro": {
         "name": "Haeun",
-        "text": "*Talking quietly at the corner of the hall, Haeun sees me coming and stops.* ...Honestly, when I talked with you last time, senior, I felt a little uncomfortable. I didn't know how to take it on my own, so I was asking."
+        "text": "*Speaking quietly to Yuna sunbae by the hallway window, she pulls her gaze back at the sound of my footsteps.* ...After talking with you last time, senior, it was hard to sort out on my own, so I was briefly asking Yuna sunbae."
     },
     "day5_haeun_concern_yuna_arrival": {
         "name": "Yuna",
@@ -625,10 +633,10 @@
     },
     "day5_haeun_concern_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Yuna calmly folds the earbud cord and puts it in her pocket.* What Haeun told me is too different from the you I know. Tell me yourself. What did you talk about?",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
+        "text": "*With her hands slipped into her pockets, Yuna looks at me with steady eyes.* What Haeun told me is too different from the you I know. Tell me yourself. What did you talk about?",
         "context": "Haeun lost trust during her earlier free talk with the protagonist. She described her discomfort to the person with the highest affinity, who is now more wary of him. All three meet in the hallway to discuss it. The other person has already lost 15 affinity, or 20 if the explanation was delayed. Haeun’s impression may differ from what was meant. Use only the prior transcript below as factual evidence. Do not invent insults, threats or broken promises. If the transcript is missing, discuss only her uneasy impression without quoting specific remarks.",
         "personality": "Haeun stays polite and separates words she actually heard from her interpretation. Descriptions such as frightening or strange require evidence in the prior conversation. The other person listens in their own voice at their current affinity and does not treat Haeun’s account as proven fact. Leave room for the user to explain; clarification may resolve a misunderstanding or establish responsibility. Do not erase actual harm by calling it a misunderstanding or force an apology. Do not repeat the initial penalty; score only the effect of the current contribution.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist asked what was reported and offered to explain with Haeun present. The actual explanation has not started yet.",
             "delay": "The protagonist said he did not want to discuss it now and tried to leave. The other person took this as avoidance. The initial penalty for that choice has already been applied."
@@ -636,7 +644,7 @@
     },
     "day5_haeun_concern_dain_intro": {
         "name": "Haeun",
-        "text": "*Talking quietly at the corner of the hall, Haeun sees me coming and stops.* ...Honestly, when I talked with you last time, senior, I felt a little uncomfortable. I didn't know how to take it on my own, so I was asking."
+        "text": "*Fidgeting with the schedule in her hands in front of Dain sunbae, she freezes when she sees me coming.* ...What you said last time kept bothering me, senior, so I was asking how Dain sunbae would see it."
     },
     "day5_haeun_concern_dain_arrival": {
         "name": "Dain",
@@ -653,9 +661,9 @@
     "day5_haeun_concern_dain_group_talk": {
         "name": "Dain · Haeun",
         "text": "*Dain stops in front of me.* What on earth did you say to Haeun? I believed you weren't someone who'd treat a junior carelessly. Let's hear your side, too.",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun lost trust during her earlier free talk with the protagonist. She described her discomfort to the person with the highest affinity, who is now more wary of him. All three meet in the hallway to discuss it. The other person has already lost 15 affinity, or 20 if the explanation was delayed. Haeun’s impression may differ from what was meant. Use only the prior transcript below as factual evidence. Do not invent insults, threats or broken promises. If the transcript is missing, discuss only her uneasy impression without quoting specific remarks.",
         "personality": "Haeun stays polite and separates words she actually heard from her interpretation. Descriptions such as frightening or strange require evidence in the prior conversation. The other person listens in their own voice at their current affinity and does not treat Haeun’s account as proven fact. Leave room for the user to explain; clarification may resolve a misunderstanding or establish responsibility. Do not erase actual harm by calling it a misunderstanding or force an apology. Do not repeat the initial penalty; score only the effect of the current contribution.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist asked what was reported and offered to explain with Haeun present. The actual explanation has not started yet.",
             "delay": "The protagonist said he did not want to discuss it now and tried to leave. The other person took this as avoidance. The initial penalty for that choice has already been applied."
@@ -663,7 +671,7 @@
     },
     "day5_haeun_concern_teacher_intro": {
         "name": "Haeun",
-        "text": "*Talking quietly at the corner of the hall, Haeun sees me coming and stops.* ...Honestly, when I talked with you last time, senior, I felt a little uncomfortable. I didn't know how to take it on my own, so I was asking."
+        "text": "*Speaking with the homeroom teacher on one side of the hall, she straightens her posture the moment she sees me coming.* ...I didn't mean to go to her first, senior, it's just that our last conversation left me confused, so I was briefly asking for her advice."
     },
     "day5_haeun_concern_teacher_arrival": {
         "name": "Homeroom Teacher",
@@ -680,9 +688,9 @@
     "day5_haeun_concern_teacher_group_talk": {
         "name": "Homeroom Teacher · Haeun",
         "text": "*The homeroom teacher lowers the folder she was holding.* I've trusted how you usually are, but I can't pretend I didn't hear this. Explain, step by step, what you said to Haeun.",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun lost trust during her earlier free talk with the protagonist. She described her discomfort to the person with the highest affinity, who is now more wary of him. All three meet in the hallway to discuss it. The other person has already lost 15 affinity, or 20 if the explanation was delayed. Haeun’s impression may differ from what was meant. Use only the prior transcript below as factual evidence. Do not invent insults, threats or broken promises. If the transcript is missing, discuss only her uneasy impression without quoting specific remarks.",
         "personality": "Haeun stays polite and separates words she actually heard from her interpretation. Descriptions such as frightening or strange require evidence in the prior conversation. The other person listens in their own voice at their current affinity and does not treat Haeun’s account as proven fact. Leave room for the user to explain; clarification may resolve a misunderstanding or establish responsibility. Do not erase actual harm by calling it a misunderstanding or force an apology. Do not repeat the initial penalty; score only the effect of the current contribution.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist asked what was reported and offered to explain with Haeun present. The actual explanation has not started yet.",
             "delay": "The protagonist said he did not want to discuss it now and tried to leave. The other person took this as avoidance. The initial penalty for that choice has already been applied."
@@ -690,7 +698,7 @@
     },
     "day5_haeun_concern_nurse_intro": {
         "name": "Haeun",
-        "text": "*Talking quietly at the corner of the hall, Haeun sees me coming and stops.* ...Honestly, when I talked with you last time, senior, I felt a little uncomfortable. I didn't know how to take it on my own, so I was asking."
+        "text": "*Standing with her eyes lowered in front of the school nurse, she stops talking as I walk up.* ...I kept wondering if I should just keep it to myself, so I was carefully asking the school nurse about it."
     },
     "day5_haeun_concern_nurse_arrival": {
         "name": "School Nurse",
@@ -707,9 +715,9 @@
     "day5_haeun_concern_nurse_group_talk": {
         "name": "School Nurse · Haeun",
         "text": "*The school nurse checks on Haeun first, then turns toward me.* I didn't expect to hear about you in a moment like this. I want to hear from you, too, why this is weighing on Haeun. What did you say then?",
-        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "context": "Haeun lost trust during her earlier free talk with the protagonist. She described her discomfort to the person with the highest affinity, who is now more wary of him. All three meet in the hallway to discuss it. The other person has already lost 15 affinity, or 20 if the explanation was delayed. Haeun’s impression may differ from what was meant. Use only the prior transcript below as factual evidence. Do not invent insults, threats or broken promises. If the transcript is missing, discuss only her uneasy impression without quoting specific remarks.",
         "personality": "Haeun stays polite and separates words she actually heard from her interpretation. Descriptions such as frightening or strange require evidence in the prior conversation. The other person listens in their own voice at their current affinity and does not treat Haeun’s account as proven fact. Leave room for the user to explain; clarification may resolve a misunderstanding or establish responsibility. Do not erase actual harm by calling it a misunderstanding or force an apology. Do not repeat the initial penalty; score only the effect of the current contribution.",
+        "groupLocation": "Hallway outside the broadcasting room during the school festival",
         "groupChoiceState": {
             "open": "The protagonist asked what was reported and offered to explain with Haeun present. The actual explanation has not started yet.",
             "delay": "The protagonist said he did not want to discuss it now and tried to leave. The other person took this as avoidance. The initial penalty for that choice has already been applied."
@@ -721,7 +729,7 @@
     },
     "day5_haeun_personal": {
         "name": "Haeun",
-        "text": "*Haeun quietly closes the broadcasting room door and stands beside me.* I couldn't bring myself to ask earlier, with someone else there... Senior, who did you originally most want to be with at the festival today?",
+        "text": "*Stepping half a pace toward the hall window, Haeun fidgets with the bracelet she has been holding on her wrist.* I couldn't bring myself to ask earlier, with someone else there... Senior, who did you originally most want to be with at the festival today?",
         "context": "Day 5 around lunch. You are talking alone with Haeun in the hallway outside the broadcast room, right after the box errand. Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity.",
         "personality": "Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity. Haeun knows her heart is wavering but tries to act as if she doesn't. She picks her words between what she said about cheering them on and what she feels now, and neither confesses nor acts like a partner."
     }

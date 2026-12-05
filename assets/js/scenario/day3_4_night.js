@@ -21,14 +21,30 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "character": null,
         "branches": [
             {
+                "condition": "harem_seed",
+                "next": "night3_faithful_check"
+            },
+            {
                 "condition": "day3_has_multiple_dates",
-                "next": "night3_cheat_msg_2"
+                "next": "night3_cheat_start_check"
             },
             {
                 "next": "night3_faithful_check"
             }
         ],
         "timeOfDay": "night"
+    },
+    "night3_cheat_start_check": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "accepted_seoyeon_date",
+                "next": "night3_cheat_msg_2"
+            },
+            {
+                "next": "night3_cheat_msg_4"
+            }
+        ]
     },
     "night3_faithful_check": {
         "background": "assets/images/background/room_my.png",
@@ -47,9 +63,53 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "next": "night3_faithful_msg_dain_1"
             },
             {
+                "condition": "seo_pity_broken",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "yuna_safe_zone_broken",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "dain_pity_broken",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "told_about_dain_knee",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "day3_kept_distance",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "seoyeon_day3_partial",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "yuna_day3_partial",
+                "next": "night3_heavy_1"
+            },
+            {
+                "condition": "dain_day3_partial",
+                "next": "night3_heavy_1"
+            },
+            {
                 "next": "night3_dream_1"
             }
         ],
+        "timeOfDay": "night"
+    },
+    "night3_heavy_1": {
+        "background": "assets/images/background/room_my.png",
+        "character": null,
+        "next": "night3_heavy_2",
+        "timeOfDay": "night"
+    },
+    "night3_heavy_2": {
+        "background": "assets/images/background/room_my.png",
+        "character": null,
+        "next": "night3_faithful_reflect_1",
         "timeOfDay": "night"
     },
     "night3_faithful_msg_seo_1": {
@@ -223,8 +283,31 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "routeBeforeRender": true
     },
     "night3_faithful_reflect_4_c": {
-        "next": "night3_dream_3",
+        "next": "night3_reflect_end_check",
         "routeBeforeRender": true
+    },
+    "night3_reflect_end_check": {
+        "routeBeforeRender": true,
+        "branches": [
+            { "condition": "seo_trust_deep", "next": "night3_dream_3" },
+            { "condition": "yuna_trust_deep", "next": "night3_dream_3" },
+            { "condition": "dain_trust_deep", "next": "night3_dream_3" },
+            { "condition": "seo_pity_broken", "next": "night3_heavy_end" },
+            { "condition": "yuna_safe_zone_broken", "next": "night3_heavy_end" },
+            { "condition": "dain_pity_broken", "next": "night3_heavy_end" },
+            { "condition": "told_about_dain_knee", "next": "night3_heavy_end" },
+            { "condition": "day3_kept_distance", "next": "night3_heavy_end" },
+            { "condition": "seoyeon_day3_partial", "next": "night3_heavy_end" },
+            { "condition": "yuna_day3_partial", "next": "night3_heavy_end" },
+            { "condition": "dain_day3_partial", "next": "night3_heavy_end" },
+            { "next": "night3_dream_3" }
+        ]
+    },
+    "night3_heavy_end": {
+        "background": "assets/images/background/room_my.png",
+        "character": null,
+        "next": "night3_end",
+        "timeOfDay": "night"
     },
     "night3_dream_3": {
         "background": "assets/images/background/room_my.png",
@@ -295,7 +378,15 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "opacity": 0.35
             }
         },
-        "next": "night3_cheat_msg_4",
+        "branches": [
+            {
+                "condition": "accepted_yuna_date",
+                "next": "night3_cheat_msg_4"
+            },
+            {
+                "next": "night3_cheat_msg_dain_1"
+            }
+        ],
         "timeOfDay": "night"
     },
     "night3_cheat_msg_4": {
@@ -339,17 +430,6 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "opacity": 0.35
             }
         },
-        "next": "night3_cheat_msg_dain_1",
-        "timeOfDay": "night"
-    },
-    "night3_cheat_msg_dain_1": {
-        "background": "assets/images/background/room_my.png",
-        "characters": {
-            "center": {
-                "src": "assets/images/characters/dain_normal.png",
-                "opacity": 0.35
-            }
-        },
         "next": "night3_cheat_msg_7",
         "timeOfDay": "night"
     },
@@ -361,6 +441,25 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "opacity": 0.35
             }
         },
+        "branches": [
+            {
+                "condition": "accepted_dain_date",
+                "next": "night3_cheat_msg_dain_1"
+            },
+            {
+                "next": "night3_nightmare_1"
+            }
+        ],
+        "timeOfDay": "night"
+    },
+    "night3_cheat_msg_dain_1": {
+        "background": "assets/images/background/room_my.png",
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/dain_normal.png",
+                "opacity": 0.35
+            }
+        },
         "next": "night3_nightmare_1",
         "timeOfDay": "night"
     },
@@ -368,11 +467,20 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "bgm": "night2.mp3",
-        "next": "night3_nightmare_2_b"
+        "branches": [
+            {
+                "condition": "accepted_seoyeon_date",
+                "next": "night3_nightmare_2_b"
+            },
+            {
+                "next": "night3_nightmare_3_b"
+            }
+        ]
     },
     "night3_nightmare_2_b": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "messenger": false,
         "next": "night3_nightmare_3",
         "characters": {
             "center": {
@@ -384,7 +492,15 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_nightmare_3": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_nightmare_3_b",
+        "branches": [
+            {
+                "condition": "accepted_yuna_date",
+                "next": "night3_nightmare_3_b"
+            },
+            {
+                "next": "night3_nightmare_4_b"
+            }
+        ],
         "characters": {
             "center": {
                 "src": "assets/images/characters/seyoun_sad.png",
@@ -395,6 +511,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_nightmare_3_b": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "messenger": false,
         "next": "night3_nightmare_4",
         "characters": {
             "center": {
@@ -406,7 +523,16 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_nightmare_4": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_nightmare_4_b",
+        "messenger": false,
+        "branches": [
+            {
+                "condition": "accepted_dain_date",
+                "next": "night3_nightmare_4_b"
+            },
+            {
+                "next": "night3_nightmare_6"
+            }
+        ],
         "characters": {
             "center": {
                 "src": "assets/images/characters/yuna_sad.png",
@@ -417,6 +543,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_nightmare_4_b": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "messenger": false,
         "next": "night3_nightmare_5",
         "characters": {
             "center": {
@@ -428,6 +555,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_nightmare_5": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "messenger": false,
         "next": "night3_nightmare_6",
         "characters": {
             "center": {

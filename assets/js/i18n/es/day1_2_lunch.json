@@ -17,15 +17,15 @@
     },
     "lunch_start_6": {
         "name": "Yuna",
-        "text": "Yo me voy a la biblioteca. *Pasa rozándome y reajusta un momento la correa de la mochila.*"
+        "text": "...Yo voy a la biblioteca del anexo. Si no te gusta el ruido, allí estarás mejor. *Lo dice breve y vuelve a sujetar la correa de la mochila.*"
     },
     "lunch_start_7": {
         "name": "{name}",
-        "text": "*Las escaleras que suben a la azotea, el pasillo que baja a la tienda escolar y el corredor hacia la biblioteca del anexo quedan a la vista.*"
+        "text": "*Las escaleras de la azotea, el camino que baja a la tienda y el pasillo hacia la biblioteca del anexo. Me detengo un instante sin saber adónde ir.*"
     },
     "lunch_choice": {
         "name": "{name}",
-        "text": "*El almuerzo del primer día. ¿Los pasos de quién sigo?*",
+        "text": "*Almuerzo del primer día, ¿adónde voy?*",
         "choices": [
             "Seguir a Seoyeon a la azotea",
             "Ir a la tienda con Dain",
@@ -33,8 +33,8 @@
         ]
     },
     "lunch_seo_1": {
-        "name": "Seoyeon",
-        "text": "*Con un chasquido metálico, Seoyeon abre la pesada puerta de hierro con una llave pequeña y una brisa fresca de abril me roza el flequillo.*"
+        "name": "{name}",
+        "text": "*Con un chasquido metálico, Seoyeon abre la puerta de hierro con una llave pequeña y una brisa fresca de abril me roza el flequillo.*"
     },
     "lunch_seo_1_aff_high": {
         "name": "Seoyeon",
@@ -58,7 +58,7 @@
     },
     "lunch_seo_5": {
         "name": "Seoyeon",
-        "text": "Normalmente no le abro este sitio a nadie más. *Sacude con la palma el banco de madera y me hace un hueco.* Hoy es una excepción."
+        "text": "Normalmente no le abro este sitio a nadie más. *Sacude con la palma la silla plegable de al lado y me invita a sentarme.* Hoy hago una excepción."
     },
     "lunch_seo_6": {
         "name": "{name}",
@@ -69,8 +69,8 @@
         "text": "*Con la punta de su zapato, empuja una pata de la silla para crear un espacio.* No seas tan desconfiado. Abajo hay mucho ruido y aquí está tranquilo. Por eso te traje."
     },
     "lunch_seo_8": {
-        "name": "Seoyeon",
-        "text": "*Saca de la bolsa sobre su regazo dos fiambreras pastel —de sobra para dos— y las coloca juntas sobre la mesita.*"
+        "name": "{name}",
+        "text": "*Seoyeon saca de la bolsa sobre su regazo dos fiambreras en tonos pastel y las coloca juntas sobre la mesita.*"
     },
     "lunch_seo_9": {
         "name": "{name}",
@@ -78,7 +78,7 @@
     },
     "lunch_seo_10": {
         "name": "Seoyeon",
-        "text": "Si la reunión del consejo se alarga, muchas veces no llego a comer a su hora. Suelo traer un poco de más."
+        "text": "Esta mañana preparé bastante guarnición y no me cabía todo en una sola fiambrera, así que lo repartí. De todos modos no iba a podérmelo comer sola, así que viene justo bien."
     },
     "lunch_seo_11": {
         "name": "{name}",
@@ -114,19 +114,19 @@
     },
     "lunch_seo_21": {
         "name": "Seoyeon",
-        "text": "*Seoyeon toca el separador de la fiambrera con la punta de los palillos y suelta una risa.* Te pregunté qué tal las clases y me sales con cumplidos para el almuerzo."
+        "text": "*Toca el separador de la fiambrera con la punta de los palillos y suelta una risa.* Te pregunté qué tal las clases y me sales con cumplidos para la comida."
     },
     "lunch_seo_22": {
-        "name": "Seoyeon",
-        "text": "*Tras dudar un instante, Seoyeon toma el trozo mejor formado de tortilla y lo acerca con cuidado a mis labios.*"
+        "name": "{name}",
+        "text": "*Con un brillo juguetón en la mirada, Seoyeon toma el trozo mejor enrollado de tortilla y me lo acerca.*"
     },
     "lunch_seo_23": {
         "name": "Seoyeon",
-        "text": "Toma, prueba esto también. Solo te doy un bocado."
+        "text": "Ya que lo has elogiado tanto, prueba un bocado del que mejor salió. A ver qué nota le pones."
     },
     "lunch_seo_choice": {
-        "name": "Seoyeon",
-        "text": "*El rollito de huevo amarillo se queda en la punta de los palillos, a un palmo de mis labios.*",
+        "name": "{name}",
+        "text": "*El rollito de huevo amarillo en la punta de los palillos se detiene a un palmo frente a mí.*",
         "choices": [
             "Aceptarlo",
             "Sabría mejor si te lo comes tú",
@@ -144,7 +144,7 @@
     },
     "lunch_seo_c1_2_b": {
         "name": "Seoyeon",
-        "text": "No te lo tragues todo de golpe. Mastica más despacio. *La etiqueta de plástico cruje en la mano de Seoyeon mientras oculta la boca detrás de la botella de agua.*"
+        "text": "No te lo tragues de golpe, mastica despacio. *Mientras gira apenas la cabeza, se le sonrojan las orejas.*"
     },
     "lunch_seo_c1_3": {
         "name": "Seoyeon",
@@ -166,25 +166,33 @@
         "name": "Seoyeon",
         "text": "Terminemos de comer antes de que se enfríe. *Con la vista fija en la fiambrera, acomoda los palillos y juguetea con el tapón de la botella.*"
     },
+    "lunch_seo_c3_1": {
+        "name": "Seoyeon",
+        "text": "*Recoge los palillos que había extendido y los vuelve hacia su propia fiambrera.* ¿Por qué hablas como si me hicieras un favor? Si no quieres, dilo y ya."
+    },
+    "lunch_seo_c4_1": {
+        "name": "Seoyeon",
+        "text": "*Deja los palillos y cierra la tapa de la fiambrera.* No lo des por hecho solo por haber probado una vez comida que traje yo. No soy tu encargada del almuerzo."
+    },
     "lunch_seo_after": {
         "name": "{name}",
         "text": "*Con el viento suben, lejanos, el golpe de un balón y las risas de los chicos desde el patio.*"
     },
     "lunch_seo_after_2": {
         "name": "Seoyeon",
-        "text": "Mañana tampoco hagas otros planes a la hora de comer. Déjatela libre."
+        "text": "*Al acercarse la hora del primer timbre, ordena con cuidado las fiambreras.* Vamos bajando ya. No conviene llegar tarde a quinta hora."
     },
     "lunch_seo_after_3": {
         "name": "{name}",
-        "text": "¿Mañana también me invitas a la azotea exclusiva de la presidenta?"
+        "text": "¿Puedo subir aquí también mañana en el almuerzo?"
     },
     "lunch_seo_after_4": {
         "name": "Seoyeon",
-        "text": "Tampoco es una gran invitación, solo para charlar un rato más. Dejaré la puerta abierta, así que sube cuando suene el timbre."
+        "text": "Si no encuentras un sitio tranquilo donde comer, pásate un rato. Eso sí, nada de hacer ruido."
     },
     "lunch_seo_after_5": {
-        "name": "Seoyeon",
-        "text": "*Ata con pulcritud el nudo del paño de la lonchera y me mira un instante desde abajo.*"
+        "name": "{name}",
+        "text": "*Seoyeon ata con pulcritud el nudo del paño de la fiambrera y me mira un instante desde abajo.*"
     },
     "lunch_seo_after_7": {},
     "lunch_seo_freetalk": {
@@ -195,11 +203,11 @@
     },
     "lunch_dain_1": {
         "name": "Dain",
-        "text": "¡Uf, llegamos los primeros! Esta es la tienda de la escuela. Elige rápido, antes de que se alargue la cola."
+        "text": "¡Uf, llegamos los primeros! Esta es la tienda de la escuela. Entremos antes de que se llene de gente."
     },
     "lunch_dain_1_aff_default": {
         "name": "Dain",
-        "text": "¡Vamos, entremos antes de que se acabe el pan de la tienda! Está algo lleno, sí, pero este sitio es lo mejor. *Me tira de la manga y entra con paso decidido.*"
+        "text": "¡Elijamos rápido antes de que vuelen los bollos buenos! *Me tira de la manga y entra decidida en la tienda abarrotada.*"
     },
     "lunch_dain_2": {
         "name": "Dain",
@@ -235,7 +243,7 @@
     },
     "lunch_dain_10": {
         "name": "{name}",
-        "text": "*Las tijeras bien abiertas de Dain se detienen justo frente a mi puño. Dain pierde.*"
+        "text": "*Los dos dedos en tijera que saca Dain se detienen justo frente a mi puño. Ha perdido.*"
     },
     "lunch_dain_11": {
         "name": "Dain",
@@ -250,8 +258,8 @@
         "text": "¡Ay, qué rabia das! ¡Vale, invito yo sin quejarme! ¡Señora, deme dos panes dulces y dos leches de fresa, por favor!"
     },
     "lunch_dain_14": {
-        "name": "Dain",
-        "text": "*Pasa la tarjeta por el lector y recoge dos bolsas de pan tibio junto con los cartones de leche de fresa.*"
+        "name": "{name}",
+        "text": "*Dain pasa la tarjeta por el lector y recoge dos bolsas de pan de soboro y leche de fresa fría.*"
     },
     "lunch_dain_15": {
         "name": "{name}",
@@ -282,16 +290,16 @@
         "text": "Ahora va de promoción. Que buscas un compañero con buena forma para correr a tu lado."
     },
     "lunch_dain_22": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*La esquina del cartón de leche de fresa que sostiene Dain se hunde un poco.*"
     },
     "lunch_dain_23": {
         "name": "Dain",
-        "text": "¡Ejem, me pillaste a la primera! Por cierto, esta mañana cuando salió el tema de los saques pusiste una cara muy atenta; ¿has jugado al voleibol alguna vez?"
+        "text": "Vaya, me pillaste. Por cierto, esta mañana cuando salió el tema de la recepción pusiste una mirada distinta; tú has jugado al voleibol antes, ¿verdad?"
     },
     "lunch_dain_choice": {
-        "name": "Dain",
-        "text": "*Dain, con la pajita en la boca, me mira a los ojos y acerca el torso, casi hasta rozarme el hombro.*",
+        "name": "{name}",
+        "text": "*Dain, con la pajita en la boca, me mira a los ojos y acerca el torso hasta casi rozarme el hombro.*",
         "choices": [
             "Un poco. ¿Me enseñarías?",
             "Solo fingí.",
@@ -304,7 +312,7 @@
     },
     "lunch_dain_c1_2": {
         "name": "Dain",
-        "text": "¡Oye, ya tengo ganas de verdad! *Se ríe contenta y se levanta de un salto del banco.*"
+        "text": "¡Oye, ya tengo ganas de verdad! *Se ríe ilusionada y aprieta el puño en el aire.*"
     },
     "lunch_dain_c2_1": {
         "name": "Dain",
@@ -312,7 +320,7 @@
     },
     "lunch_dain_after": {
         "name": "{name}",
-        "text": "*Sacudo las migas y voy a levantarme del banco, pero Dain se me pone delante.*"
+        "text": "*Sacudo las migas de pan y me levanto del banco; Dain se levanta detrás y se me pone delante.*"
     },
     "lunch_dain_after_2": {
         "name": "Dain",
@@ -327,12 +335,12 @@
         "text": "Desde que te trasladaste a esta escuela, la primera amiga con la que comes soy yo, ¿no? Esto es un día histórico."
     },
     "lunch_dain_after_5": {
-        "name": "Dain",
-        "text": "*Me da un toquecito en el hombro con el puño cerrado sin fuerza y retrocede un paso.*"
+        "name": "{name}",
+        "text": "*Dain me da un toquecito en el hombro con el puño cerrado sin fuerza y retrocede un paso.*"
     },
     "lunch_dain_freetalk": {
         "name": "Dain",
-        "text": "*Dobla pequeña la bolsa vacía del pan, se la mete en el bolsillo y apoya el brazo en el respaldo del banco.* Bueno, estudiante nuevo. ¿Qué nota le pones a tu primer tour por la tienda de la escuela?",
+        "text": "*Dobla pequeña la bolsa vacía del pan, se la mete en el bolsillo y apoya un brazo en el respaldo del banco sin sentarse.* Bueno, estudiante nuevo. ¿Qué nota le pones a tu primer tour por la tienda de la escuela?",
         "context": "Almuerzo del primer día, justo después de apostar a piedra, papel o tijera con Dain en la tienda escolar. Ella perdió y compró el pan. Apenas han empezado a conocerse.",
         "personality": "Dain es una jugadora de voleibol enérgica que suele actuar antes de pensarlo demasiado. Es franca y reacciona con rapidez; en ella conviven la competitividad y la amabilidad."
     },
@@ -341,7 +349,7 @@
         "text": "*Paso las escaleras donde se apaga el bullicio del pasillo y sigo a Yuna hasta la puerta de la biblioteca del anexo.*"
     },
     "lunch_yuna_1_aff_default": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Al abrir la puerta de la biblioteca del anexo, me envuelve el olor a papel. Yuna se sienta primero junto a la ventana bañada de sol y abre un libro.*"
     },
     "lunch_yuna_2": {
@@ -354,7 +362,7 @@
     },
     "lunch_yuna_5": {
         "name": "{name}",
-        "text": "*Pasa un breve silencio. Yuna solo acaricia la esquina doblada del recibo sin pasar la página.*"
+        "text": "*Mientras me quedo un momento de pie junto al escritorio, Yuna solo juguetea con la esquina de un recibo doblado sin pasar la página.*"
     },
     "lunch_yuna_5_b": {
         "name": "{name}",
@@ -374,7 +382,7 @@
     },
     "lunch_yuna_10_b": {
         "name": "{name}",
-        "text": "*Las yemas de los dedos de Yuna cubren las letras del marcapáginas. Aparto la vista y saco otro tomo de la estantería de atrás.*"
+        "text": "*Veo otros tomos de la misma serie que lee Yuna en la estantería de atrás. Me levanto en silencio y cojo uno.*"
     },
     "lunch_yuna_12": {
         "name": "Yuna",
@@ -402,7 +410,7 @@
     },
     "lunch_yuna_18": {
         "name": "Yuna",
-        "text": "Entonces leamos cada uno por su cuenta. *Sentados uno frente al otro con el escritorio de por medio, abrimos la primera página.*"
+        "text": "Entonces leamos cada uno por su cuenta. *Sentados uno al lado del otro en el escritorio, inclinamos la cabeza sobre los libros abiertos.*"
     },
     "lunch_yuna_20": {
         "name": "{name}",
@@ -414,7 +422,7 @@
     },
     "lunch_yuna_22": {
         "name": "Yuna",
-        "text": "*Yuna coloca un marcapáginas fino entre las hojas.* Nada, solo porque te quedaste leyendo en silencio hasta el final."
+        "text": "*Coloca un marcapáginas fino entre las hojas.* Nada, solo porque te quedaste leyendo en silencio a mi lado."
     },
     "lunch_yuna_23": {
         "name": "{name}",
@@ -425,8 +433,8 @@
         "text": "Más a gusto de lo que pensaba."
     },
     "lunch_yuna_25": {
-        "name": "Yuna",
-        "text": "*La mirada de Yuna roza la portada que tengo en las manos y se detiene en mis ojos. En ese breve silencio, nuestras miradas serenas se cruzan.*"
+        "name": "{name}",
+        "text": "*Yuna roza con la yema de los dedos la esquina del libro que sostengo y la retira.*"
     },
     "lunch_yuna_choice": {
         "name": "{name}",
@@ -440,7 +448,7 @@
     },
     "lunch_yuna_c1_1": {
         "name": "Yuna",
-        "text": "Sí, no pases las páginas con prisa; léelo con calma hasta el final. Cuanto más avanzas en los siguientes tomos, más profunda se vuelve la historia."
+        "text": "Sí, no pases las páginas con prisa; léelo despacio. Cuanto más avanzas en los siguientes tomos, más profunda se vuelve la historia."
     },
     "lunch_yuna_c1_2": {
         "name": "Yuna",
@@ -453,6 +461,10 @@
     "lunch_yuna_c2_2": {
         "name": "Yuna",
         "text": "Aun así, me gusta bastante este asiento del rincón. Nadie viene a buscarme."
+    },
+    "lunch_yuna_c3_1": {
+        "name": "Yuna",
+        "text": "*Cierra de golpe el libro que sostenía.* Si me seguiste hasta la biblioteca para soltar bromas tan ligeras, la próxima vez vete a la tienda."
     },
     "lunch_yuna_freetalk": {
         "name": "Yuna",
@@ -467,6 +479,10 @@
     "lunch_dain_trap_1": {
         "name": "Dain",
         "text": "Oye, si no te interesa, dilo sin más. Lo que peor llevo es que me sigan la corriente por obligación."
+    },
+    "lunch_dain_trap_2": {
+        "name": "Dain",
+        "text": "...Déjalo, me puse susceptible sin motivo desde el primer día. En fin, ya nos comimos el bollo juntos, así que da igual."
     },
     "lunch_seo_1_aff_neg": {
         "name": "Seoyeon",

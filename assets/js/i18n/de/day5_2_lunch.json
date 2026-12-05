@@ -17,7 +17,7 @@
     },
     "tour_seo_2": {
         "name": "Seoyeon",
-        "text": "*Mit einem leichten Lächeln schaut sie zum Torpfeiler hinauf.* Als ich den Pfeiler sah, fiel es mir ein – genau hier haben wir uns zuerst begrüßt."
+        "text": "*Sie blickt zum Torpfeiler hinauf und lächelt leicht.* Wenn ich diesen Pfeiler sehe, fällt es mir wieder ein. Genau hier haben wir uns zum ersten Mal begrüßt."
     },
     "tour_seo_3": {
         "name": "{name}",
@@ -73,7 +73,7 @@
     },
     "tour_seo_end": {
         "name": "{name}",
-        "text": "*In dem Moment, als ich den Erinnerungsanhänger von Seoyeon einstecke, schlägt in ihrer vom Wind bewegten Tasche der noch nicht abgegebene echte Dachschlüssel mit einem hellen Metallklang an.*"
+        "text": "*Während ich mit den Fingern am Erinnerungsanhänger in meiner Tasche spiele, mischt sich vom nahen Geländer her das helle Metallklirren eines Schlüssels aus der Tasche von Seoyeons Blazer in den Wind.*"
     },
     "tour_yuna_1_check": {
         "name": "{name}",
@@ -121,7 +121,7 @@
     },
     "tour_yuna_10": {
         "name": "Yuna",
-        "text": "Hier. ...Ah, die Ecke ist leicht am Futter der Tasche hängen geblieben. *Yuna zieht das Heft vorsichtig heraus und reicht es mir mit beiden Händen. Die Fingerspitzen um das Heft zittern ganz leicht.*"
+        "text": "*Sie hebt das Notizbuch, das auf ihrem Schoß lag, vorsichtig mit beiden Händen hoch und reicht es mir. Ihre Fingerspitzen am Einband zittern fein.* Hier. Lies du es zuerst."
     },
     "tour_yuna_11": {
         "name": "{name}",
@@ -129,11 +129,11 @@
     },
     "tour_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Yuna fährt mit einem schmalen Finger langsam den Rücken des neuen Hefts entlang und hebt dann still den Kopf.* ...Ich habe heute mehr geredet als sonst, oder?"
+        "text": "*Ohne den Blick von der Ecke des Notizbuchs in meiner Hand zu lösen, holt sie leise Luft.* …Natürlich. Dieser Platz war von Anfang an für dich freigehalten. …Heute habe ich wohl ein bisschen mehr geredet als sonst."
     },
     "tour_yuna_end": {
         "name": "Yuna",
-        "text": "Der erste Leser dieses Endes. ...Den Platz habe ich von Anfang an für dich freigehalten."
+        "text": "Lies nicht mit Lachen darüber weg, falls dir ein seltsamer Satz auffällt. …Schließlich wollte ich dieses Ende wirklich zuerst dir zeigen."
     },
     "tour_yuna_end_2": {
         "name": "{name}",
@@ -145,7 +145,7 @@
     },
     "tour_dain_1": {
         "name": "{name}",
-        "text": "*Neben der weißen Linie, an der ich am ersten Tag mit Dain gewettet habe, steht ordentlich der Ballschrank, den wir gestern Abend zusammen aufgeräumt haben. Das Hallenlicht, hell wie am hellen Tag, fällt auf den Boden des Spielfelds.*"
+        "text": "*Neben der weißen Linie, an der ich am ersten Tag mit Dain gewettet habe, steht ordentlich der Ballwagen mit den Volleybällen. Das Hallenlicht, hell wie am Tag, fällt auf den Boden des Spielfelds.*"
     },
     "tour_dain_1b": {
         "name": "{name}",
@@ -153,7 +153,7 @@
     },
     "tour_dain_2": {
         "name": "Dain",
-        "text": "Puh, die Kommentarprobe ist geschafft, jetzt haben wir endlich richtig frei! Heute will ich gar nicht groß Bälle schlagen, sondern einfach mit dir herumhängen. *Mit einem Volleyball unter dem Arm winkt Dain strahlend aus der Spielfeldmitte.*"
+        "text": "Puh, der Kommentar beim Mittagsspiel lief auch sauber – bis zum Nachmittagsprogramm haben wir jetzt endlich richtig frei! *Dain kommt mitten auf das inzwischen leere Spielfeld herunter, klemmt sich einen Volleyball unter den Arm und winkt strahlend.* Heute will ich gar keine Bälle schlagen, sondern einfach mit dir herumhängen."
     },
     "tour_dain_3": {
         "name": "Dain",
@@ -205,7 +205,7 @@
     },
     "tour_dain_freetalk": {
         "name": "Dain",
-        "text": "*Mit der Sohle ihres Turnschuhs tritt sie leicht auf den Volleyball, der an ihre Fußspitze gerollt ist, und stellt ihn hin.* Endlich mal Mittagspause am Festtag, da wäre es doch zu schade, wenn wir jetzt schon auseinandergehen."
+        "text": "*Sie hebt den Volleyball auf, der zur Seite gerollt und liegen geblieben ist, klemmt ihn sich wieder unter den Arm und tritt einen halben Schritt näher.* Endlich mal Schulfesttag – lass uns noch kurz hier sitzen und reden, bevor wir gehen. Wir haben doch noch so viel nicht zu Ende gesagt."
     },
     "tour_dain_end_2": {
         "name": "{name}",
@@ -214,7 +214,7 @@
     "tour_co_branch": {},
     "tour_co_event_1": {
         "name": "{name}",
-        "text": "*Der Gong zur Mittagspause hat geläutet, doch die Schlange an der Ausgabe ist kürzer als sonst. Im unordentlichen Flur bleibt nur das trockene Klappern, mit dem jemand allein den Deckel einer Lunchbox auf- und zumacht.*"
+        "text": "*Vor den Essensständen auf dem Schulhof herrscht um die Mittagszeit buntes Treiben, doch in meinen Händen liegt nichts. Nur von einer Bank am Rand des Festgeländes dringt von fern das Geräusch herüber, wie jemand allein den Deckel einer Lunchbox zuklappt.*"
     },
     "tour_co_event_2": {
         "name": "{name}",
@@ -278,7 +278,15 @@
     },
     "tour_yuna_event_1": {
         "name": "{name}",
-        "text": "*Als wir kurz vor das Nebengebäude treten, stehen zwei jüngere Schüler vor der Ausstellungstafel des Literaturklubs. Sie deuten auf Yunas namenlos ausgehängte Kurzgeschichte und tuscheln, wo man wohl die Fortsetzung lesen kann.*"
+        "text": "*Um kurz frische Luft zu schnappen, trete ich mit Yuna in den Ausstellungsflur vor dem Nebengebäude.*"
+    },
+    "tour_yuna_event_1_b": {
+        "name": "{name}",
+        "text": "*Vor der Ausstellungstafel des Literaturklubs stehen zwei jüngere Schülerinnen. Sie deuten auf die namenlose Kurzgeschichte, die Yuna aufgehängt hat, und flüstern miteinander, wo man wohl die Fortsetzung lesen kann.*"
+    },
+    "tour_yuna_event_broken": {
+        "name": "{name}",
+        "text": "*In der Ecke der Ausstellungstafel des Literaturklubs sind noch immer nur die leeren Einstichlöcher der Reißzwecken zu sehen. Yuna geht wortlos daran vorbei und schlägt als Erste wieder den Weg zum Sofa im Nebengebäude ein.*"
     },
     "tour_yuna_event_2": {
         "name": "{name}",
@@ -298,11 +306,11 @@
     },
     "tour_dain_event_1": {
         "name": "{name}",
-        "text": "*In einer Ecke der Turnhalle klingelt Dains Handy lange. Sie sieht den Namen des Trainers und hört mit angehaltenem Atem bis zum Ende zu, ob sie beim Schaukampf am Nachmittag wenigstens kurz spielen kann.*"
+        "text": "*In einer Ecke der Turnhalle klingelt Dains Handy lange. Als sie den Namen des Trainers sieht, hält sie den Atem an und hört bis zum Ende zu, ob sie beim Freundschafts-Schaukampf am Mittag wenigstens kurz auflaufen könne.*"
     },
     "tour_dain_event_2": {
         "name": "Dain",
-        "text": "*Dain sieht mich an und spricht mit fester Stimme.* Coach, ich werde heute nicht im Ausstellungspiel spielen. Ich habe es heute Morgen auch meiner Mutter gesagt. Stattdessen werde ich am Offiziellen-Stand das Kommentator-Mikrofon übernehmen!"
+        "text": "*Sie wirft mir einen kurzen Blick zu und spricht dann mit fester Stimme.* Coach, beim Schaukampf heute spiele ich nicht. Ich habe es heute Morgen auch meiner Mutter gesagt. Stattdessen übernehme ich das Mikrofon am Sprechertisch!"
     },
     "tour_dain_event_3": {
         "name": "{name}",
@@ -348,7 +356,7 @@
     "tour_dain_skip": {},
     "tour_seo_neg": {
         "name": "Seoyeon",
-        "text": "*Seoyeon holt den Schlüsselanhänger in ihrer Tasche am Ende doch nicht heraus.* Die Nachmittagsrunde drehen wir besser jeder für sich."
+        "text": "*Sie legt kurz die Hand an die Innentasche, zieht sie jedoch leer wieder zurück und wendet kühl den Blick ab.* Am Nachmittag geht besser jeder seinen eigenen Weg."
     },
     "tour_yuna_neg": {
         "name": "Yuna",
@@ -364,7 +372,7 @@
     },
     "day5_haeun_high_clasp": {
         "name": "Haeun",
-        "text": "Ah, Sunbae, bitte bewegen Sie sich nicht einen Moment. Ich glaube, der Verschluss meines Armbands hat sich an Ihrem Ärmelknopf eingeklemmelt. *Haeun legt die Box hin und senkt den Kopf, um die Kette zu entwirren. Genau in diesem Moment hält jemand, der den Flur durchquert, neben uns an.*"
+        "text": "Oh, Sunbae, bitte bewegen Sie sich kurz nicht. Ich glaube, der Verschluss meines Armbands hat sich an Ihrem Ärmelknopf verhakt. *Sie stellt die Kiste auf den Boden und beugt den Kopf dicht an mein Handgelenk, um den Verschluss zu lösen und das Kettchen herauszuziehen. Genau in diesem Moment bleiben Schritte, die den Flur entlangkamen, neben uns stehen.*"
     },
     "day5_haeun_explain_choice": {
         "name": "{name}",
@@ -380,7 +388,7 @@
     },
     "day5_haeun_explain_delay": {
         "name": "{name}",
-        "text": "*Ich bitte kurz um einen Moment und drehe mich wieder um, um Haeuns Armband erst zu Ende zu lösen. Der Person, die im Flur stehen geblieben ist, sage ich nur, dass ich es später extra erkläre.*"
+        "text": "*Ich bitte kurz um einen Moment und drehe mich wieder um, um erst den gelösten Armbandverschluss ganz abzunehmen. Der Person, die im Flur stehen geblieben ist, sage ich nur, dass ich es später in Ruhe erkläre.*"
     },
     "day5_haeun_defends": {
         "name": "Haeun",
@@ -388,15 +396,15 @@
     },
     "day5_haeun_waver_1": {
         "name": "Haeun",
-        "text": "*Nachdem der Moment vorbei ist, spielt Haeun mit dem Verschluss ihres Armbands an ihrem Handgelenk.* Sunbae, meine Worte von damals, dass ich euch beiden die Daumen drücke, bleiben mir immer wieder im Hals stecken. Ich werde weiter so tun, als würde ich es nicht bemerken, und es hinunterschlucken."
+        "text": "*Als die Durchsage aus den Lautsprechern abebbt, beißt sie sich leicht auf die Lippe.* Sunbae, was ich früher gesagt habe – dass ich euch beiden die Daumen drücke –, bleibt mir immer wieder im Hals stecken. Ich werde einfach weiter so tun, als wüsste ich von nichts, und es herunterschlucken."
     },
     "day5_haeun_waver_choice": {
         "name": "Haeun",
-        "text": "*Haeun ballt die Faust und öffnet sie langsam, wieder und wieder, und lächelt mit Mühe.* Schon gut, es ist wirklich nichts. …Es ist wirklich nichts, aber was denkst du gerade?",
+        "text": "*Sie ballt immer wieder fest die Faust und öffnet sie langsam wieder, während sie sich ein Lächeln abringt.* Schon gut, es ist wirklich nichts. …Es ist wirklich nichts, aber woran denken Sie gerade, Sunbae?",
         "choices": [
-            "Jemand wartet. Ich gehe.",
+            "Es ist nichts Großes, mach dir nicht zu viele Gedanken.",
             "Du musst nicht so tun, als wäre alles gut.",
-            "Lassen wir es dabei.",
+            "Lassen wir das Thema hier.",
             "Wortlos neben ihr bleiben"
         ]
     },
@@ -516,15 +524,15 @@
     },
     "day5_haeun_teacher_arrival": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin kommt den Flur entlang, senkt die Mappe in ihrer Hand und sieht uns beide an.* ...Was habt ihr zwei da mitten im Flur gemacht?"
+        "text": "*Die Klassenlehrerin, die auf dem Flur nach dem Rechten sieht, senkt die Fest-Checkliste in ihrer Hand und blickt vor uns auf den Boden.* Warum steht ihr mitten im Durchgang mit abgesetzten Kisten herum? Da stolpern gleich die anderen Schüler drüber."
     },
     "day5_haeun_teacher_escalation": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin rückt die Mappe unter ihrem Arm zurecht.* Haeun muss dich nicht in Schutz nehmen. Erklär es selbst. Habe ich das gerade falsch gesehen?"
+        "text": "*Sie fasst ihre Mappe fester.* Das ist nichts, wofür Haeun dich in Schutz nehmen müsste. Wenn die Sachen für den Rundfunkraum gedacht sind, müssen sie pünktlich ankommen – also erklär mir selbst, warum ihr hier trödelt."
     },
     "day5_haeun_teacher_escalation_delay": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin klemmt sich die Mappe fester unter den Arm und hält mich ruhig zurück.* Du musst das nicht auf später verschieben. Willst du es nicht lieber gleich hier selbst erklären, bevor es unangenehm wird?"
+        "text": "*Sie ruft mich ruhig zurück, als ich einen Schritt zurückweichen will.* Was während des Festbetriebs zu klären ist, klären wir sofort. Schieb es nicht auf später und erklär genau hier, was los war."
     },
     "day5_haeun_teacher_group_talk": {
         "name": "Klassenlehrerin · Haeun",
@@ -539,15 +547,15 @@
     },
     "day5_haeun_nurse_arrival": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester, die das Erste-Hilfe-Set geprüft hat und zurückkommt, wird vor uns langsamer.* Oh, ihr zwei seht ziemlich nah beieinander aus. Was ist los?"
+        "text": "*Die Schulkrankenschwester, die von der Sicherheitskontrolle an der Turnhalle zurückkommt, wird vor den Kartons im Flur langsamer.* Nanu, hat sich Haeun am Handgelenk im Ärmel verfangen? Passt auf, nicht dass sich mitten im Durchgang jemand verletzt."
     },
     "day5_haeun_nurse_escalation": {
         "name": "Schulkrankenschwester",
-        "text": "*Um den Mund der Schulkrankenschwester verschwindet das leichte Lächeln.* Ich frage nicht Haeun. Ich will es direkt von dir hören. Was seid ihr beide füreinander?"
+        "text": "*Das Lächeln schwindet von ihren Lippen.* Schieb es nicht auf Haeun ab, sondern sag es mir direkt selbst. Du benimmst dich schon die ganze Zeit so, als würdest du etwas verheimlichen – gerade deshalb muss ich jetzt nachhaken."
     },
     "day5_haeun_nurse_escalation_delay": {
         "name": "Schulkrankenschwester",
-        "text": "*Das leichte Lächeln schwindet von den Lippen der Schulkrankenschwester.* Wenn du so ausweichst, macht mich das erst recht nachdenklich. Schieb es nicht auf und sag es mir gleich selbst: Was ist zwischen euch beiden?"
+        "text": "*Das Lächeln schwindet von ihren Lippen.* Wenn du einfach das Gespräch abbrichst und dich wegdrehst, macht mich das erst recht stutzig. Drück dich nicht vor der Antwort und sag mir gleich hier offen, was zwischen euch los war."
     },
     "day5_haeun_nurse_group_talk": {
         "name": "Schulkrankenschwester · Haeun",
@@ -582,7 +590,7 @@
     },
     "day5_haeun_concern_seoyeon_intro": {
         "name": "Haeun",
-        "text": "*Haeun, die an der Flurecke leise im Gespräch ist, sieht mich kommen und hört auf zu reden.* ...Beim letzten Gespräch mit dir war mir ehrlich gesagt etwas unwohl. Ich wusste allein nicht, wie ich das auffassen soll, und war gerade dabei zu fragen."
+        "text": "*Als sie mit Seoyeon in einer Flurecke spricht und mich kommen sieht, bricht sie rasch ab.* …Das Gespräch mit Ihnen letztes Mal hat mir keine Ruhe gelassen, deshalb habe ich Seoyeon vorsichtig gefragt, wie ich das einordnen soll."
     },
     "day5_haeun_concern_seoyeon_arrival": {
         "name": "Seoyeon",
@@ -609,7 +617,7 @@
     },
     "day5_haeun_concern_yuna_intro": {
         "name": "Haeun",
-        "text": "*Haeun, die an der Flurecke leise im Gespräch ist, sieht mich kommen und hört auf zu reden.* ...Beim letzten Gespräch mit dir war mir ehrlich gesagt etwas unwohl. Ich wusste allein nicht, wie ich das auffassen soll, und war gerade dabei zu fragen."
+        "text": "*Als sie am Flurfenster leise mit Yuna spricht und meine Schritte hört, senkt sie den Blick.* …Nachdem ich letztes Mal mit Ihnen gesprochen habe, fiel es mir schwer, das allein für mich zu ordnen, also habe ich kurz Yuna gefragt."
     },
     "day5_haeun_concern_yuna_arrival": {
         "name": "Yuna",
@@ -625,7 +633,7 @@
     },
     "day5_haeun_concern_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Yuna faltet das Ohrhörerkabel ruhig zusammen und steckt es in die Tasche.* Was Haeun erzählt hat, weicht so stark von dem ab, wie ich dich kenne. Sag du es selbst. Worüber habt ihr gesprochen?",
+        "text": "*Yuna steckt die Hände in die Taschen und sieht mich mit unerschütterlichem Blick an.* Was Haeun mir erzählt hat, passt so gar nicht zu dem, wie ich dich kenne. Sag es mir selbst: Worüber habt ihr gesprochen?",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun verlor im vorherigen freien Gespräch Vertrauen zum Protagonisten. Sie schilderte ihr Unbehagen der Person mit der höchsten Zuneigung, die ihm jetzt skeptischer begegnet. Alle drei stehen im Flur. Die andere Person hat bereits 15 Punkte verloren, bei aufgeschobener Erklärung 20. Haeuns Eindruck kann von der Absicht abweichen. Nur das frühere Transkript unten dient als Tatsachengrundlage. Erfinde keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur ihr Unbehagen und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt Gehörtes von ihrer Deutung. Bezeichnungen wie beängstigend oder seltsam brauchen Belege im früheren Gespräch. Die andere Person hört in ihrer eigenen Stimme bei aktueller Zuneigung zu und behandelt Haeuns Bericht nicht als bewiesene Tatsache. Lass Raum zur Erklärung; diese kann das Missverständnis klären oder Verantwortung aufzeigen. Wische tatsächliche Verletzungen nicht als Missverständnis weg und erzwinge keine Entschuldigung. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung.",
@@ -636,7 +644,7 @@
     },
     "day5_haeun_concern_dain_intro": {
         "name": "Haeun",
-        "text": "*Haeun, die an der Flurecke leise im Gespräch ist, sieht mich kommen und hört auf zu reden.* ...Beim letzten Gespräch mit dir war mir ehrlich gesagt etwas unwohl. Ich wusste allein nicht, wie ich das auffassen soll, und war gerade dabei zu fragen."
+        "text": "*Als sie vor Dain nervös am Ablaufplan in ihren Händen nestelt und mich kommen sieht, hält sie inne.* …Was Sie letztes Mal gesagt haben, ging mir nicht aus dem Kopf, also habe ich Dain gefragt, wie sie das sieht."
     },
     "day5_haeun_concern_dain_arrival": {
         "name": "Dain",
@@ -663,7 +671,7 @@
     },
     "day5_haeun_concern_teacher_intro": {
         "name": "Haeun",
-        "text": "*Haeun, die an der Flurecke leise im Gespräch ist, sieht mich kommen und hört auf zu reden.* ...Beim letzten Gespräch mit dir war mir ehrlich gesagt etwas unwohl. Ich wusste allein nicht, wie ich das auffassen soll, und war gerade dabei zu fragen."
+        "text": "*Als sie auf einer Seite des Flurs mit der Klassenlehrerin spricht und mich näherkommen sieht, richtet sie sich sofort auf.* …Ich wollte es nicht einfach hinter Ihrem Rücken melden, aber wegen des Gesprächs letztes Mal war ich so durcheinander und habe kurz die Lehrerin gefragt."
     },
     "day5_haeun_concern_teacher_arrival": {
         "name": "Klassenlehrerin",
@@ -690,7 +698,7 @@
     },
     "day5_haeun_concern_nurse_intro": {
         "name": "Haeun",
-        "text": "*Haeun, die an der Flurecke leise im Gespräch ist, sieht mich kommen und hört auf zu reden.* ...Beim letzten Gespräch mit dir war mir ehrlich gesagt etwas unwohl. Ich wusste allein nicht, wie ich das auffassen soll, und war gerade dabei zu fragen."
+        "text": "*Sie steht mit gesenktem Blick vor der Schulkrankenschwester und verstummt, als ich näherkomme.* …Ich habe überlegt, ob ich es einfach weiter für mich behalten soll, und habe die Schulkrankenschwester vorsichtig um Rat gefragt."
     },
     "day5_haeun_concern_nurse_arrival": {
         "name": "Schulkrankenschwester",
@@ -721,7 +729,7 @@
     },
     "day5_haeun_personal": {
         "name": "Haeun",
-        "text": "*Haeun schließt leise die Tür zum Rundfunkraum und stellt sich neben mich.* Vorhin war noch jemand dabei, deshalb habe ich mich nicht getraut zu fragen... Mit wem wolltest du heute auf dem Schulfest ursprünglich am liebsten zusammen sein?",
+        "text": "*Haeun tritt einen halben Schritt ans Flurfenster hinüber und dreht an dem Armband an ihrem Handgelenk, das sie schon die ganze Zeit festhält.* Vorhin war noch jemand dabei, deshalb habe ich mich nicht getraut zu fragen… Mit wem wollten Sie heute auf dem Schulfest eigentlich am liebsten zusammen sein, Sunbae?",
         "context": "Tag 5, gegen Mittag. Du sprichst allein mit Haeun im Flur vor dem Sendestudio, direkt nach dem Kistenauftrag. Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen.",
         "personality": "Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen. Haeun weiß, dass ihr Herz schwankt, versucht aber, so zu tun, als wäre nichts. Sie wählt ihre Worte zwischen dem, was sie über ihre Unterstützung gesagt hat, und dem, was sie jetzt fühlt, und gesteht nichts und tut nicht wie eine Freundin."
     }

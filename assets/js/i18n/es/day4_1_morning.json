@@ -23,19 +23,19 @@
     "morning4_nightmare_check": {},
     "morning4_nightmare_seo": {
         "name": "{name}",
-        "text": "*Con una vibración corta, suena la alarma. En la pantalla que enciendo medio dormido, el nombre de Seoyeon, el que esperé toda la noche, aparece el primero.*"
+        "text": "*La alarma del alba titulada «Responder sin huir» suena en la pantalla. Al encenderla medio dormido, la frase de disculpa que dejé a medias anoche en el cuadro de texto de Seoyeon sigue ahí.*"
     },
     "morning4_nightmare_yuna": {
         "name": "{name}",
-        "text": "*Con una vibración corta, suena la alarma. Con la vista borrosa, en el centro de la pantalla que acabo de encender, el mensaje de Yuna está ahí, quieto.*"
+        "text": "*La alarma del alba titulada «Responder sin huir» suena en la pantalla. Con la vista aún borrosa al encenderla, la frase que dejé escrita en el chat de Yuna sigue intacta.*"
     },
     "morning4_nightmare_dain": {
         "name": "{name}",
-        "text": "*Con una vibración corta, suena la alarma. En cuanto enciendo la pantalla, me salta el mensaje de Dain, que ya viene lleno de energía desde por la mañana.*"
+        "text": "*La alarma del alba titulada «Responder sin huir» suena en la pantalla. Nada más encenderla, me salta a la vista la línea de «lo siento» que dejé detenida anoche en el chat de Dain.*"
     },
     "morning4_nightmare_after": {
         "name": "{name}",
-        "text": "*Con la mejilla hundida en la almohada, bajo despacio, una a una, las notificaciones acumuladas durante la noche.*"
+        "text": "*Tras recordar uno a uno la foto de Sojeong en la galería y los planes que se solaparon, apago la alarma. Decido que hoy no apartaré la vista como entonces.*"
     },
     "minsu_cheer_1": {
         "name": "{name}",
@@ -105,10 +105,7 @@
         "name": "{name}",
         "text": "*La habitación, en silencio, un sábado por la mañana. Ordeno las notificaciones que han llegado durante la noche y dejo el móvil sobre la sábana.*"
     },
-    "morning4_hidden_check": {
-        "name": "{name}",
-        "text": "*Todavía queda margen antes de la cita. Salgo temprano de casa y espero el semáforo en el cruce frente al instituto.*"
-    },
+    "morning4_hidden_check": {},
     "morning4_manuscript_check": {},
     "hidden_homeroom_d4_missed": {
         "name": "{name}",
@@ -116,7 +113,7 @@
     },
     "hidden_homeroom_d4_1": {
         "name": "{name}",
-        "text": "Buenos días, profesora. *En la puerta principal, me encuentro cara a cara con la maestra de grupo mientras ella sale con un sobre de papel marrón grueso.*"
+        "text": "Buenos días, profesora. *Salgo temprano de casa antes de la hora acordada y, al pasar frente al instituto, me encuentro en la puerta principal con mi tutora saliendo con un grueso sobre de papel marrón en los brazos.*"
     },
     "hidden_homeroom_d4_1_b": {
         "name": "{name}",
@@ -197,7 +194,7 @@
     },
     "hidden_homeroom_d4_cafe_1": {
         "name": "Profesora",
-        "text": "¿Ven a los chicos del club de literatura reunidos en esa mesa junto a la ventana? Sentémonos en esta esquina por ahora."
+        "text": "Mira, los chicos del club de literatura ya han llegado a la mesa junto a la ventana. ¿Nos sentamos en la de al lado para terminar de repartir las copias impresas?"
     },
     "hidden_homeroom_d4_cafe_1_b": {
         "name": "{name}",
@@ -209,7 +206,7 @@
     },
     "hidden_homeroom_d4_cafe_1_d": {
         "name": "Profesora",
-        "text": "Aun así, deberíamos tomar el café que pedimos antes de irnos. *Ella envuelve sus manos alrededor de la taza caliente. Dos marcas redondas de agua se superponen una al lado de la otra en el posavasos de corcho.*"
+        "text": "Aun así, deberíamos tomarnos el café que pedimos antes de irnos. *Rodea la taza caliente con ambas manos. Entre el tenue vapor que sube de la taza, su mirada baja un instante.*"
     },
     "hidden_homeroom_d4_cafe_1_e": {
         "name": "{name}",
@@ -274,7 +271,7 @@
     },
     "hidden_homeroom_d4_cafe_5_b": {
         "name": "{name}",
-        "text": "Este borrador va a dar bastante que comentar la semana que viene cuando lo lea todo el club. *Ella deja de tocar el cartón del vaso y sonríe.*"
+        "text": "Por el volumen de las copias impresas que acaba de sacar, debe de ser bastante largo. *La profesora detiene los dedos con los que acariciaba el cartón del vaso y sonríe.*"
     },
     "hidden_homeroom_d4_cafe_5_c": {
         "name": "Profesora",
@@ -290,7 +287,7 @@
     },
     "hidden_homeroom_d4_cafe_5_f": {
         "name": "{name}",
-        "text": "*Un miembro del club de literatura que esperaba en la mesa de dentro se acerca con cuidado y se lleva una copia más del manuscrito, con el número puesto.*"
+        "text": "*Un miembro del club de literatura que esperaba en la mesa de la ventana se acerca con naturalidad y recoge una copia numerada del manuscrito.*"
     },
     "hidden_homeroom_d4_cafe_5_g": {
         "name": "Profesora",
@@ -310,8 +307,8 @@
         "text": "Claro. Es fin de semana: lo que ya tenías queda primero. Las impresiones del manuscrito las recogeré en la escuela, de forma oficial, entre semana."
     },
     "hidden_homeroom_d4_decline_b": {
-        "name": "Profesora",
-        "text": "*La profesora comprueba el aviso del chat de grupo del club de literatura y, despacio, vuelve sobre sus pasos hacia dentro de la puerta de la escuela.*"
+        "name": "{name}",
+        "text": "*La profesora revisa la notificación del chat grupal del club de literatura, se acomoda el sobre de documentos bajo el brazo y echa a andar hacia el callejón de la cafetería.*"
     },
     "hidden_nurse_d4_morning_1": {
         "name": "{name}",
@@ -322,7 +319,7 @@
         "text": "Has llegado justo a la hora. Siéntate en esta silla, a gusto."
     },
     "hidden_nurse_d4_morning_4": {
-        "name": "Enfermera",
+        "name": "{name}",
         "text": "*La enfermera, con mano tranquila, abre la hoja de la consulta y da un clic al bolígrafo.*"
     },
     "hidden_nurse_d4_morning_5": {
@@ -334,7 +331,7 @@
         "text": "Sí. Quería verte la cara para saber si habías dormido algo y dejar pensado juntos a dónde puedes acudir enseguida cuando te sientas agobiado."
     },
     "hidden_nurse_d4_morning_7": {
-        "name": "Enfermera",
+        "name": "{name}",
         "text": "*La mirada de la enfermera baja, uno a uno, por los puntos de la lista que anotó con cuidado en la consulta anterior.*"
     },
     "hidden_nurse_d4_morning_8": {
@@ -346,7 +343,7 @@
         "text": "¿De qué se trata?"
     },
     "hidden_nurse_d4_morning_10": {
-        "name": "Enfermera",
+        "name": "{name}",
         "text": "*Gira el folleto de apoyo de la orientación escolar y lo deja bien derecho, hacia mí.*"
     },
     "hidden_nurse_d4_morning_11": {
@@ -392,15 +389,15 @@
     },
     "hidden_nurse_d4_1": {
         "name": "{name}",
-        "text": "*Hay cajas de primeros auxilios para el evento y herramientas desinfectantes apiladas sobre el escritorio en la oficina de enfermería. La enfermera de la escuela, que estaba pegando etiquetas, me nota de pie en el umbral.*"
+        "text": "*Tras guardar la hoja de consulta en el cajón, la enfermera gira la silla hacia los botiquines de la mesa de trabajo.*"
     },
     "hidden_nurse_d4_1_b": {
         "name": "Enfermera",
-        "text": "*La enfermera abre mucho los ojos al girarse hacia mí.* ¿De verdad has venido en pleno sábado por la mañana a ayudarme también con los botiquines?"
+        "text": "Bueno, hasta aquí la consulta individual. Por cierto, lo del voluntariado de hoy para empaquetar los botiquines de emergencia del evento, ¿de verdad lo solicitaste tú?"
     },
     "hidden_nurse_d4_2": {
         "name": "Enfermera",
-        "text": "Puse el aviso porque faltaban manos para empaquetar los botiquines que irán al recinto, pero no pensé que fueras a apuntarte."
+        "text": "Busqué voluntarios porque faltaban manos para empaquetar los botiquines del evento, pero no imaginaba que vendrías a echar una mano desde primera hora de la mañana."
     },
     "hidden_nurse_d4_2_b": {
         "name": "{name}",
@@ -424,15 +421,15 @@
     },
     "hidden_nurse_d4_2_g": {
         "name": "Enfermera",
-        "text": "Antes, en la planta del hospital universitario, encargarme sola de preparar material así, toda la noche, pasaba un montón de veces."
+        "text": "En los turnos de noche de planta en el hospital universitario, muchas veces me tocaba encargarme sola hasta de reponer todo este material."
     },
     "hidden_nurse_d4_2_h": {
         "name": "{name}",
-        "text": "¿Todo eso lo hizo usted sola?"
+        "text": "¿En esa época del hospital universitario de la que me habló ayer también iban tan justos?"
     },
     "hidden_nurse_d4_3": {
-        "name": "{name}",
-        "text": "Pero dijo que tenía compañeros al lado que le echaban una mano."
+        "name": "Enfermera",
+        "text": "Aunque hubiera relevos, si se juntaban varias llamadas de urgencia por la noche, nunca dábamos abasto."
     },
     "hidden_nurse_d4_4": {
         "name": "Enfermera",
@@ -440,19 +437,19 @@
     },
     "hidden_nurse_d4_4_b": {
         "name": "{name}",
-        "text": "Así que por eso se quedó sin cuerpo y le vino el burnout."
+        "text": "Entonces, aquel agotamiento del que me habló ayer también fue al final por esos turnos excesivos."
     },
     "hidden_nurse_d4_4_c": {
         "name": "Enfermera",
-        "text": "Es cierto que estaba ocupada. Pero no renuncié solo por el trabajo. *En el momento en que ella cierra el expediente, la punta del bolígrafo se desliza sobre la cubierta.*"
+        "text": "Es cierto que acabé desgastada, pero no lo dejé solo por el exceso de trabajo. *Deja el fajo de bolsitas y detiene las manos un instante.*"
     },
     "hidden_nurse_d4_4_d": {
         "name": "Enfermera",
-        "text": "En aquella época, lo que más me agotaba no era la cantidad interminable de pacientes."
+        "text": "Lo más difícil de soportar entonces no era la cantidad de pacientes que llegaban sin parar."
     },
     "hidden_nurse_d4_4_e": {
         "name": "{name}",
-        "text": "Si no era la cantidad de trabajo, ¿qué le resultó tan duro?"
+        "text": "¿Hubo algún motivo más aparte de lo de aquel paciente de diecisiete años?"
     },
     "hidden_nurse_d4_4_f": {
         "name": "Enfermera",
@@ -523,7 +520,7 @@
     },
     "hidden_nurse_d4_meal_walk": {
         "name": "{name}",
-        "text": "¿Está empaquetado según el número de personal, verdad? *En el puesto de comida de delante de la escuela, cojo con las dos manos las bolsas, de las que sale el vaho.*"
+        "text": "Los compañeros que llegaron antes ya tienen sitio guardado. *Sobre la mesa del puesto de comida frente al instituto reposan lado a lado un plato humeante de tteokbokki y las bolsas para llevar.*"
     },
     "hidden_nurse_d4_meal_1": {
         "name": "Enfermera",
@@ -563,19 +560,19 @@
     },
     "hidden_nurse_d4_meal_3_d": {
         "name": "{name}",
-        "text": "*Cojo la mochila y voy a salir de la enfermería cuando la enfermera se me acerca por detrás, con un papel en la mano.*"
+        "text": "*Me levanto para recoger la mochila cuando la enfermera se acerca hacia mí con una hoja en la mano.*"
     },
     "hidden_nurse_d4_meal_3_e": {
         "name": "Enfermera",
-        "text": "{name}, te dejas la hoja de confirmación del voluntariado, que es lo más importante."
+        "text": "{name}, no te olvides de llevarte la hoja de confirmación del voluntariado, que es lo más importante."
     },
     "hidden_nurse_d4_meal_4": {
         "name": "Enfermera",
         "text": "{name}, muchas gracias por echarme una mano en tu mañana libre. Cuídate de no hacerte daño mañana en el evento y el lunes revisa sin falta que tus horas de voluntariado hayan quedado registradas."
     },
     "hidden_nurse_d4_meal_4_b": {
-        "name": "Enfermera",
-        "text": "*La enfermera deja una sonrisa leve y entrega las cajas de los botiquines terminados a la profesora encargada del evento.*"
+        "name": "{name}",
+        "text": "*La enfermera sonríe con ligereza mientras apila una tras otra las cajas de los botiquines terminados sobre el carrito junto a la puerta.*"
     },
     "hidden_nurse_d4_pass": {
         "name": "Enfermera",
@@ -583,19 +580,19 @@
     },
     "hidden_homeroom_d4_freetalk": {
         "name": "Profesora",
-        "text": "*Deja bien alineado, junto a la taza de café ya fría, el fajo del manuscrito con las notas.* Lo de la crítica del club de literatura ya está, más o menos. Ahora, eso que de verdad querías contar, ¿lo escucho?",
+        "text": "*Acomoda con orden junto a la taza de café que se enfría el fajo de copias numeradas del manuscrito.* Todavía queda un momento antes de que se unan los del club; ¿quieres contarme un poco más qué pensaste al leer el manuscrito o hablar de tus cosas?",
         "context": "Es la mañana del día 4, justo después de comentar el antiguo manuscrito de la profesora en una cafetería cercana a la escuela. Ella agradece la opinión sincera del alumno, pero siguen siendo profesora y alumno. Usa solo los datos del manuscrito revelados en las escenas anteriores y no conviertas la cercanía privada en una relación que cruce esos límites.",
         "personality": "La profesora es prudente y responsable, como educadora y como escritora de muchos años. La tensión y el alivio sinceros se notan al escuchar críticas, pero nunca exige consuelo ni secretos a un alumno y conduce la conversación con madurez."
     },
     "hidden_nurse_d4_freetalk": {
         "name": "Enfermera",
-        "text": "*Cierra las notas de inventario sobre el escritorio y señala la silla de enfrente.* Gracias por ayudar. Antes de irte, tómate un respiro y cuéntame qué tal estás.",
+        "text": "*Cierra las notas de inventario sobre el escritorio y señala la silla vacía de enfrente.* Gracias por ayudar tanto. Antes de salir por la puerta, podemos tomarnos un respiro, ¿te parece?",
         "context": "Es la mañana del día 4 en la enfermería, después de preparar y ordenar botiquines para el evento escolar. Puede que compartieran un refrigerio o que el alumno eligiera descansar; trata como hechos solo los eventos guardados. Siguen siendo enfermera escolar y alumno: la confianza aumentó, pero se mantienen los límites profesionales.",
         "personality": "La enfermera es práctica, atenta y conserva el humor incluso cansada. Habla de su pasado solo hasta donde corresponde, sin dramatizar, y respeta la salud y las decisiones del alumno."
     },
     "morning4_end": {
         "name": "{name}",
-        "text": "*De vuelta en casa, me arreglo el cuello de la camisa y el pelo, y listo ya salgo hacia la entrada.*"
+        "text": "*De vuelta en casa, termino de prepararme para salir y me guardo el móvil en el bolsillo del abrigo.*"
     },
     "hidden_homeroom_d4_cafe_trap": {
         "name": "Profesora",
@@ -628,7 +625,7 @@
     },
     "day4_haeun_concern_clarify": {
         "name": "Haeun",
-        "text": "No inventé nada. Describí lo que honestamente me incomodó cuando hablamos ayer. *Haeun me mira fijamente.* Si quisiste decir otra cosa, por favor, dímelo."
+        "text": "No exageré nada. Solo mencioné con cautela que hubo algo que me incomodó ayer al hablar contigo. *Haeun me mira directamente.* Si fue un malentendido mío, por favor, acláramelo aquí mismo."
     },
     "day4_haeun_concern_seoyeon_intro": {
         "name": "Haeun",
@@ -636,15 +633,15 @@
     },
     "day4_haeun_concern_seoyeon_arrival": {
         "name": "Seoyeon",
-        "text": "¿De qué hablaste ayer con Haeun? *Seoyeon baja despacio la carpeta del consejo que llevaba entre los brazos.* No era algo que pudiera oír y quitarme de encima con una risa."
+        "text": "*Baja despacio la carpeta del consejo estudiantil que llevaba abrazada.* Después de oír a Haeun, no puedo dejarlo pasar sin más. Quédate a hablar un momento antes de irte."
     },
     "day4_haeun_concern_seoyeon_escalation": {
         "name": "Seoyeon",
-        "text": "Lo que más me inquieta es si eras consciente de lo incómoda que se sintió Haeun. *Seoyeon acomoda la carpeta entre los brazos y me mira a los ojos.* Cuéntame aquí mismo en qué contexto pasó lo de ayer."
+        "text": "*Acomoda la carpeta contra el pecho y me mira a los ojos.* Me alegra que no lo esquives y preguntes primero. Ya que Haeun se sintió incómoda, tengo que escuchar ambas versiones."
     },
     "day4_haeun_concern_seoyeon_escalation_delay": {
         "name": "Seoyeon",
-        "text": "Si te marchas así ahora, el malentendido solo se hará más grande. *Seoyeon avanza medio paso y me cierra el paso.* No lo esquives; explícalo tú mismo aquí y ahora."
+        "text": "*Da medio paso adelante y me corta el paso.* Si te marchas así ahora, el malentendido solo se hará más grande. Quédate un momento y hablemos."
     },
     "day4_haeun_concern_seoyeon_group_talk": {
         "name": "Seoyeon",
@@ -663,15 +660,15 @@
     },
     "day4_haeun_concern_yuna_arrival": {
         "name": "Yuna",
-        "text": "*Yuna aparta los ojos de Haeun y me mira a los míos, quieta.* Lo de ayer ya lo oí por Haeun. Ahora quiero oírlo de tu boca."
+        "text": "*Aparta la vista de Haeun y me sostiene la mirada en silencio.* Después de oír lo que contó Haeun, no podía dejarlo pasar, así que te esperé."
     },
     "day4_haeun_concern_yuna_escalation": {
         "name": "Yuna",
-        "text": "*Yuna guarda el móvil que tenía en la mano en el bolsillo de su bolso.* No voy a sacar conclusiones escuchando solo a Haeun. Dime tal cual con qué intención lo dijiste ayer."
+        "text": "*Guarda el móvil que tenía en la mano en el bolsillo del bolso.* Menos mal que quieres hablarlo primero. No puedo sacar conclusiones oyendo solo a Haeun, así que escucharé tu versión."
     },
     "day4_haeun_concern_yuna_escalation_delay": {
         "name": "Yuna",
-        "text": "*Yuna guarda el móvil que tenía en la mano en el bolsillo de su bolso.* Si das media vuelta así, me cuesta todavía más creerte. No te escondas y dime qué quisiste decir ayer."
+        "text": "*Guarda el móvil que tenía en la mano en el bolsillo del bolso.* Si das media vuelta así, todavía sé menos cómo creerte. Quédate quieto un momento."
     },
     "day4_haeun_concern_yuna_group_talk": {
         "name": "Yuna",
@@ -690,15 +687,15 @@
     },
     "day4_haeun_concern_dain_arrival": {
         "name": "Dain",
-        "text": "En cuanto ha visto que venías, Haeun ha dejado de hablar. *Dain se me planta delante, sin rastro de sonrisa, y me cierra el paso.* Yo también te voy a preguntar de frente qué pasó ayer."
+        "text": "En cuanto vio que venías, Haeun dejó de hablar. *Con el rostro serio, sin rastro de sonrisa, se detiene frente a mí.* No parecía algo para dejar pasar sin más, por eso te paré."
     },
     "day4_haeun_concern_dain_escalation": {
         "name": "Dain",
-        "text": "*Dain descruza los brazos y me mira de frente a los ojos.* Menos mal que quieres preguntar y aclararlo de cara. Si es un malentendido, resuélvelo claro, y si dijiste algo que dolió, reconócelo sin rodeos. Te escucho hasta el final."
+        "text": "*Descruza los brazos y me mira de frente a los ojos.* Menos mal que quieres aclararlo primero. Si es un malentendido, resuélvelo de una vez; y si dijiste algo hiriente, reconócelo. Escucharé hasta el final."
     },
     "day4_haeun_concern_dain_escalation_delay": {
         "name": "Dain",
-        "text": "*Dain da un paso firme al frente y me corta el paso.* Oye, no te vayas sin más. Si es un malentendido acláralo aquí, y si dijiste algo fuera de lugar admítelo."
+        "text": "*Da medio paso al frente y me corta el paso.* Oye, ¿cómo te vas a ir así sin más? Si es un malentendido acláralo aquí, y si dijiste algo malo reconócelo con franqueza."
     },
     "day4_haeun_concern_dain_group_talk": {
         "name": "Dain",
@@ -717,15 +714,15 @@
     },
     "day4_haeun_concern_teacher_arrival": {
         "name": "Profesora",
-        "text": "*La profesora se aparta medio paso, al lado de Haeun, y me llama.* No voy a juzgar a la ligera con una sola versión. Explícame con calma qué contexto había ayer."
+        "text": "*Se aparta un poco al lado de Haeun y me llama.* No puedo juzgar a la ligera oyendo solo una versión, así que hablemos un momento antes de que te vayas."
     },
     "day4_haeun_concern_teacher_escalation": {
         "name": "Profesora",
-        "text": "*La profesora me mira de frente con expresión seria.* Me alegra que quieras hablarlo enseguida. Aunque tu intención fuera otra, tenemos que revisar juntos por qué Haeun se sintió incómoda. ¿Qué pasó ayer?"
+        "text": "*Me mira directamente con expresión seria.* Puede que se entendiera distinto a tu intención original, pero tenemos que repasar juntos por qué Haeun se sintió incómoda. Me alegra que quieras hablarlo enseguida."
     },
     "day4_haeun_concern_teacher_escalation_delay": {
         "name": "Profesora",
-        "text": "*La profesora me detiene con un gesto sereno cuando intento dar media vuelta.* Si rehúyes el tema ahora, todo se volverá más pesado tanto para Haeun como para ti. Quédate un momento y veamos qué quisiste decir ayer."
+        "text": "*Con un gesto sereno, me detiene cuando intento dar media vuelta.* Si evitas esto ahora, la carga será mayor tanto para Haeun como para ti. Quédate un momento y aclarémoslo juntos."
     },
     "day4_haeun_concern_teacher_group_talk": {
         "name": "Profesora",
@@ -744,15 +741,15 @@
     },
     "day4_haeun_concern_nurse_arrival": {
         "name": "Enfermera",
-        "text": "*La enfermera observa el gesto de Haeun y luego fija la mirada en mí.* Que una de curso menor se haya sentido incómoda al hablar no es para dejarlo pasar. También tengo que oír tu explicación, directamente."
+        "text": "*Observa el semblante de Haeun y luego fija la mirada en mí.* Una alumna de curso menor dice que se sintió incómoda al hablar contigo y no puedo dejarlo pasar sin más. Espera un momento."
     },
     "day4_haeun_concern_nurse_escalation": {
         "name": "Enfermera",
-        "text": "*La enfermera borra la sonrisa de los labios y asiente con calma.* Gracias por ofrecerte a escucharlo primero. Aprovechemos que estamos los tres para aclarar poco a poco por qué Haeun se tomó así tus palabras."
+        "text": "*Borra la sonrisa de los labios y asiente con calma.* Gracias por querer escuchar primero. Aclarémoslo poco a poco ahora que estamos los tres."
     },
     "day4_haeun_concern_nurse_escalation_delay": {
         "name": "Enfermera",
-        "text": "*La enfermera recoge la sonrisa y me llama en voz baja cuando intento marcharme.* Si dejamos pasar esto así, los dos saldréis más heridos. Ya que estamos los tres, repasemos aunque sea brevemente la conversación de ayer."
+        "text": "*Cambia a un gesto serio y me llama en voz baja cuando intento marcharme.* Si lo dejas pasar así, ambos saldréis más heridos. Quédate un momento y aclarémoslo."
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "Enfermera",
@@ -771,7 +768,7 @@
     },
     "day4_haeun_finish": {
         "name": "{name}",
-        "text": "Estábamos tapando el paso delante de la entrada. Vamos un momento a esta sombra. *Recupero el aire y camino con Haeun hacia el muro de al lado de la verja.*"
+        "text": "*Tras terminar de hablar, asiente y se marcha primero. Recupero el aliento y me giro hacia Haeun, que sigue junto al pilar de la entrada.*"
     },
     "day4_haeun_notice_1": {
         "name": "Haeun",
@@ -789,11 +786,11 @@
     },
     "day4_haeun_notice_up": {
         "name": "Haeun",
-        "text": "*Haeun se sonroja y sonríe.* Gracias por tomarlo en serio en lugar de quitarle importancia, sénior. Contigo me siento mucho más tranquila."
+        "text": "*Se sonroja y sonríe con cautela.* Gracias por tomártelo en serio en lugar de quitarle importancia, sénior. Contigo me siento mucho más tranquila."
     },
     "day4_haeun_notice_down": {
         "name": "Haeun",
-        "text": "*Haeun apenas curva los labios y retrocede medio paso.* Ah... dije una tontería. Estábamos hablando de Seoyeon sénior, ¿verdad? Por favor olvide lo que acabo de decir."
+        "text": "*Apenas curva los labios y aprieta con fuerza el nudo de su pulsera.* Ah... dije una tontería. Estábamos hablando de Seoyeon sénior, ¿verdad? Por favor, olvide lo que acabo de decir. *Toma aire un instante y alza un poco la vista.*"
     },
     "day4_haeun_reputation_cg": {
         "name": "{name}",
@@ -801,7 +798,7 @@
     },
     "day4_haeun_personal": {
         "name": "Haeun",
-        "text": "Antes de que te vayas, ¿me puedes dejar un momento? Después de hablar ayer contigo, estuve dándole vueltas sola toda la noche. *Haeun da un paso hacia mí, bajo la sombra quieta del árbol junto a la verja.* Hoy, ¿puedo hablar un poco de mí, y no de los demás?",
+        "text": "Antes de irte, ¿tendrías un momento? *Retrocede medio paso bajo la sombra tranquila del árbol junto a la verja y observa mi reacción.* Me gustaría hablar también un poco de mí, y no solo de los demás.",
         "context": "Mañana del día 4. Hablas a solas con Haeun junto a la puerta de la escuela. Conversación privada con Haeun. Recuerda solo intercambios reales. Mantén su tono cortés y el trato a alguien de un curso superior. No establezcas un romance antes de elegir su ruta; incluso después, aún no ha aceptado salir. Responde según la conversación y la afinidad actuales.",
         "personality": "Conversación privada con Haeun. Recuerda solo intercambios reales. Mantén su tono cortés y el trato a alguien de un curso superior. No establezcas un romance antes de elegir su ruta; incluso después, aún no ha aceptado salir. Responde según la conversación y la afinidad actuales. Si antes salió realmente que Haeun animaba a Seoyeon, continúa ese hilo. A ella misma le resulta extraño que hablar de Seoyeon derive en hablar del protagonista, pero no define sus sentimientos ni se confiesa."
     }

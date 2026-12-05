@@ -11,52 +11,52 @@
         "name": "Dain",
         "text": "*Dain marche vers le gymnase éteint, s'arrête net, et rajuste la sangle de son sac à ballons.* Aujourd'hui, on rentre d'ici. Si on parle encore, ça va juste nous peser, tous les deux."
     },
-    "confess_seo_1": {
-        "name": "{name}",
-        "text": "*À l’heure où le couchant allonge les ombres sur le trottoir, Seoyeon et moi revenons côte à côte jusqu’au portail du lycée.*"
-    },
+    "confess_seo_1": {},
     "confess_seo_2": {
         "name": "Seoyeon",
-        "text": "Le soleil décline déjà. Maintenant qu’on est revenus devant le portail du lycée, j’ai du mal à te quitter tout de suite ; tu veux monter un moment sur le toit ?"
+        "text": "*À l'heure où le couchant étire longuement les ombres, Seoyeon et moi revenons côte à côte devant le portail du lycée.* Le soleil est déjà bas. Ça me fait quelque chose de te quitter tout de suite devant le portail... tu veux monter un instant sur le toit ?"
     },
     "confess_seo_3": {
         "name": "{name}",
         "text": "*Je suis Seoyeon jusqu'au toit de l'école. Sous la rambarde, le coucher de soleil s'estompe, et les lumières du terrain s'allument une par une.*"
     },
-    "confess_seo_3b": {},
+    "confess_seo_3b": {
+        "name": "{name}",
+        "text": "*Lorsque Seoyeon ouvre la porte métallique verrouillée du toit avec la clé argentée tirée de sa poche, le vent rougeoyant du soir s'engouffre d'un coup. Sous la rambarde du toit où je monte pour la première fois, le terrain baigné de crépuscule s'étend d'un seul regard.*"
+    },
     "confess_seo_4": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon fait un demi-pas en arrière de la rambarde et s'arrête devant moi. Quand elle glisse la clé dans sa poche, le vent du soir effleure ses longs cheveux sur ma joue.*"
+        "name": "{name}",
+        "text": "*Seoyeon recule d'un demi-pas de la rambarde et s'arrête devant moi. Le porte-clés du toit dans sa main cliquette doucement dans le vent du soir, et ses longs cheveux effleurent ma joue.*"
     },
     "confess_seo_4_b": {
         "name": "{name}",
-        "text": "*Au bout de mes doigts, dans la poche du pantalon, accroche toute froissée la note de confession que j'ai réécrite encore et encore, hier soir.*"
+        "text": "*Au fond de la poche de mon pantalon, le coin de mon téléphone effleure le bout de mes doigts. Le visage de Sojeong, devant qui j'avais détourné la tête sans réussir à dire un seul mot dans mon ancien lycée, me traverse soudain l'esprit.*"
     },
     "confess_seo_5": {
         "name": "{name}",
-        "text": "*Je lâche la note au fond de ma poche. J’inspire profondément et je plonge mon regard droit dans les yeux de Seoyeon éclairés par le couchant.*"
+        "text": "*Je sors la main de ma poche et inspire profondément. Cette fois, sans fuir, je plonge mon regard droit dans les yeux de Seoyeon éclairés par le couchant.*"
     },
     "confess_seo_choice": {
         "name": "{name}",
         "text": "*Dans ce silence, assez près pour que nos souffles se touchent, seul le porte-clés dans la paume de Seoyeon cliquette tout bas.*",
         "choices": [
-            "Lui dire qu’elle me plaît.",
+            "Lui dire qu'elle me plaît.",
             "Rester encore un peu.",
-            "Je dirai ce que je ressens quand Seoyeon le dira la première.",
-            "Avec ce qu’il y a entre nous, on ne devrait pas avoir besoin de mots pour se comprendre."
+            "Je ne sais pas encore très bien, mais toi, Seoyeon, qu'est-ce que tu en penses ?",
+            "Entre nous, on se comprend déjà sans avoir besoin de le dire."
         ]
     },
     "confess_seo_yes_1": {
         "name": "Seoyeon",
-        "text": "Attends. J'ai bien entendu ce que tu viens de dire, n'est-ce pas ? Ne pense même pas à l'ignorer comme une blague maintenant. *Les yeux incertain de Seoyeon se fixent sur les miens.*"
+        "text": "Attends. Ce que tu viens de dire, je n'ai pas mal entendu, hein ? *Ses yeux troublés accrochent mon regard.* Ne pense même pas à t'en sortir maintenant en disant que c'était une blague."
     },
     "confess_seo_yes_2": {
         "name": "{name}",
-        "text": "*J’humecte mes lèvres sèches, sors la main de ma poche et fais un demi-pas de plus vers Seoyeon.*"
+        "text": "*J'humecte mes lèvres sèches et fais un demi-pas de plus vers Seoyeon.*"
     },
     "confess_seo_yes_3": {
         "name": "{name}",
-        "text": "C'est pas une blague. Tu me plais, Seoyeon. Pas juste pour aujourd'hui. Je veux continuer à te voir, à rester à tes côtés."
+        "text": "Ce n'est pas une blague. Je t'aime vraiment, Seoyeon. Pas juste pour aujourd'hui : je veux rester à tes côtés à partir de maintenant."
     },
     "confess_seo_yes_4": {
         "name": "{name}",
@@ -91,12 +91,12 @@
         "text": "Voyons-nous rien que tous les deux demain midi pendant la pause de l’événement. J’ouvrirai la porte du toit à l’avance rien que pour toi."
     },
     "confess_seo_yes_11_b": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Quittant le garde-corps des mains, Seoyeon se tourne vers la porte de l’escalier.*"
     },
     "confess_seo_yes_12": {
         "name": "Seoyeon",
-        "text": "J’aurais peut-être dû mettre ma fierté de côté et parler la première. L’entendre de ta bouche fait battre mon cœur à toute vitesse. *Au seuil de l’escalier, les oreilles de Seoyeon qui se retourne sont toutes rouges.*"
+        "text": "Heureusement que ma fierté m'a empêchée de parler la première, finalement. L'entendre de ta bouche me brûle jusqu'au bout des doigts. *Au seuil de l'escalier, ses oreilles rougissent plus fort encore que le soleil couchant.*"
     },
     "confess_seo_no_1": {
         "name": "{name}",
@@ -107,7 +107,7 @@
         "text": "*Seoyeon regarde un instant mes lèvres, puis se décale en silence d'un demi-pas le long de la rambarde et me laisse une place.*"
     },
     "confess_seo_no_3": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Côte à côte, si près que nos épaules pourraient se toucher, on regarde en bas le terrain assombri. Dans le silence, une lampe du terrain s'allume encore.*"
     },
     "confess_seo_no_4": {
@@ -116,7 +116,7 @@
     },
     "confess_seo_no_4_b": {
         "name": "{name}",
-        "text": "*Tout en descendant l’escalier du toit derrière Seoyeon, le billet froissé dans ma poche s’humidifie au creux de ma paume moite.*"
+        "text": "*En descendant l'escalier du toit derrière Seoyeon, une sueur froide perle dans ma paume serrée autour du téléphone au fond de ma poche.*"
     },
     "confess_yuna_1": {
         "name": "{name}",
@@ -130,10 +130,13 @@
         "name": "{name}",
         "text": "*L'espace de lecture dans l'annexe, là où j'ai suivi Yuna. Le coucher de soleil filtrant par la fenêtre se dépose profondément sur l'accoudoir du vieux canapé.*"
     },
-    "confess_yuna_3b": {},
+    "confess_yuna_3b": {
+        "name": "{name}",
+        "text": "*Au bout du couloir frais, je pousse la vieille porte de l'annexe. Dans ce petit coin de lecture où j'entre pour la première fois flottent une odeur de vieux papier et une lumière crépusculaire qui descend jusque sur l'accoudoir du canapé.*"
+    },
     "confess_yuna_4": {
         "name": "Yuna",
-        "text": "Viens t'asseoir à côté de moi. Nous n'avons pas besoin d'ouvrir un livre aujourd'hui. *Yuna se laisse tomber sur le canapé et me regarde.*"
+        "text": "Viens t'asseoir à côté de moi. Nous n'avons pas besoin d'ouvrir un livre aujourd'hui. *Elle s'appuie sur le canapé et lève les yeux vers moi.*"
     },
     "confess_yuna_5": {
         "name": "{name}",
@@ -143,10 +146,10 @@
         "name": "{name}",
         "text": "*Du pouce, Yuna déplie lentement le coin replié du marque-page, et elle soutient mon regard, assez près pour que mon souffle l'atteigne.*",
         "choices": [
-            "Lui dire que je l’aime bien.",
-            "L’ambiance ici est vraiment agréable.",
-            "Je répondrai si Yuna pose la question d’abord.",
-            "Yuna doit comprendre ce que je ressens sans que je le dise."
+            "Lui dire qu'elle me plaît.",
+            "L'ambiance ici est vraiment agréable.",
+            "Moi je suis bien comme ça, dis-moi d'abord ce que tu penses, Yuna.",
+            "On n'a pas besoin de tout dire à voix haute pour se comprendre."
         ]
     },
     "confess_yuna_yes_1": {
@@ -186,7 +189,7 @@
         "text": "*Sur le canapé où s'est posée la lumière du couchant, à la place du marque-page, les doigts de Yuna cherchent le bord de ma manche.*"
     },
     "confess_yuna_yes_8": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Le regard baissé de biais vers les étagères, Yuna referme fermement la main sur le poignet de ma chemise.*"
     },
     "confess_yuna_yes_8_b": {
@@ -210,7 +213,7 @@
         "text": "La lumière du couchant est douce, et l'ambiance ici est vraiment bonne."
     },
     "confess_yuna_no_2": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Sans un mot, Yuna pousse le marque-page profondément entre les pages fermées, puis baisse légèrement le menton.*"
     },
     "confess_yuna_no_3": {
@@ -237,20 +240,23 @@
         "name": "{name}",
         "text": "*Je suis Dain dans le gymnase vide, un soir de week-end. Sous le haut plafond, seuls les éclairages d'appoint au bord du court brillent, doux.*"
     },
-    "confess_dain_3b": {},
+    "confess_dain_3b": {
+        "name": "{name}",
+        "text": "*Derrière Dain, j'entre pour la première fois avec elle dans le gymnase désert d'un soir de week-end. Au bord du terrain sombre aux volets baissés, seuls les éclairages de secours diffusent une lueur orangée.*"
+    },
     "confess_dain_4": {
         "name": "Dain",
-        "text": "Je ne suis pas venu à la pratique à cette heure. Mais est-ce que ça va si je tiens un ballon ? Si je me tiens devant toi les mains vides, mes doigts tremblent. *Dain tire un ballon de volley vers sa poitrine.*"
+        "text": "Je ne suis pas venue à cette heure pour m'entraîner. Mais ça va si je garde un ballon dans les bras ? Si je reste là les mains vides, j'ai les doigts qui tremblent. *Elle serre fort le ballon de volley contre sa poitrine.*"
     },
     "confess_dain_5": {},
     "confess_dain_choice": {
-        "name": "Dain",
-        "text": "*Le ballon de volley glisse de sa main, cogne le parquet et rebondit. Un temps trop tard, les doigts de Dain frôlent le flanc du ballon, dans le vide.*",
+        "name": "{name}",
+        "text": "*Alors que le silence s'étire, les jointures de Dain blanchissent sur le ballon de volley qu'elle serre contre sa poitrine.*",
         "choices": [
-            "Lui dire qu’elle me plaît.",
+            "Lui dire qu'elle me plaît.",
             "On reste encore un peu sur le banc ?",
-            "Je dirai ce que je ressens quand Dain le dira la première.",
-            "Avec ce qu’il y a entre nous, on ne devrait pas avoir besoin de mots pour se comprendre."
+            "Ce serait moins drôle si je parlais en premier. Dis-moi d'abord ce que tu penses.",
+            "Entre nous, on n'a pas besoin de mots pour en être sûrs."
         ]
     },
     "confess_dain_yes_1": {
@@ -295,19 +301,19 @@
     },
     "confess_dain_yes_9": {
         "name": "Dain",
-        "text": "Attends une seconde. Mon cœur tape si fort que j’ai la tête complètement vide."
+        "text": "Attends une seconde. J'ai le souffle coupé, j'ai la tête complètement vide."
     },
     "confess_dain_yes_9_b": {
         "name": "Dain",
-        "text": "Je souris parce que je suis heureux, alors pourquoi les coins de mes yeux deviennent-ils chauds aussi. *Dain me regarde à travers ses doigts et rit, puis se frotte les yeux du dos de la main.*"
+        "text": "Je ris parce que je suis contente, alors pourquoi j'ai les yeux qui brûlent aussi ? *Elle me regarde entre ses doigts en riant, puis s'essuie le coin des yeux du dos de la main.*"
     },
     "confess_dain_yes_10": {
         "name": "Dain",
-        "text": "Demain aussi, viens me voir. Sans faute. Cette fois, je ne me déroberai pas, et tu auras ma vraie réponse."
+        "text": "Moi aussi, je t'aime bien. Depuis le premier sourire que tu m'as fait en classe le jour de ton transfert, tu me trottes dans la tête. À partir d'aujourd'hui, on sort vraiment ensemble, pas vrai ?"
     },
     "confess_dain_yes_10_b": {
         "name": "Dain",
-        "text": "*Au lieu de ramasser le ballon au sol, Dain serre un instant le devant de ma chemise avant de le lâcher avec un grand sourire.*"
+        "text": "*Au lieu du ballon par terre, elle serre fort le devant de ma chemise avant de le lâcher avec un sourire radieux, les yeux plissés.* Demain pour la fête aussi, reste à mes côtés sans faute."
     },
     "confess_dain_no_1": {
         "name": "{name}",
@@ -318,7 +324,7 @@
         "text": "*Je m'assois à côté de Dain, sur le banc au coin du court. La confession remontée jusqu'à ma gorge ne sort pas de mes lèvres.*"
     },
     "confess_dain_no_3": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Assise, Dain fait rebondir deux fois le ballon sur le sol. Au troisième, il échappe à sa main et roule dans le noir, hors du court.*"
     },
     "confess_dain_no_4": {
@@ -331,7 +337,7 @@
     },
     "confess_seo_yes_mid_1": {
         "name": "Seoyeon",
-        "text": "*Elle reprend son souffle un instant, la main posée sur le garde-corps du toit.* Je ne m'attendais pas à ce que tu me le dises comme ça, ça m'a fait tourner la tête un moment. Ça ne veut pas dire non."
+        "text": "*Elle reprend son souffle un instant en s'appuyant sur la rambarde du toit.* Je ne m'attendais pas à ce que tu me le dises comme ça, j'ai eu un blanc. ...Ça ne me déplaît pas du tout non plus."
     },
     "confess_seo_yes_low_1": {
         "name": "Seoyeon",
@@ -339,7 +345,7 @@
     },
     "confess_yuna_yes_mid_1": {
         "name": "Yuna",
-        "text": "Sortir ma réponse en mots, tout de suite, c'est difficile. Quand même, ne disparais pas d'à côté de moi."
+        "text": "*Elle détourne légèrement la tête comme pour cacher ses joues rougies derrière sa frange.* Si tu me dis ça d'un coup, je ne peux pas répondre tout de suite. ...Mais ne disparais pas d'à côté de moi. Ça ne me déplaît pas non plus."
     },
     "confess_yuna_yes_low_1": {
         "name": "Yuna",
@@ -347,7 +353,7 @@
     },
     "confess_dain_yes_mid_1": {
         "name": "Dain",
-        "text": "Désolée, pour répondre tout de suite, c'est pas encore clair dans ma tête. Quand même, ne t'enfuis pas devant moi."
+        "text": "*Déconcertée, elle se couvre le visage avant de relâcher ses mains.* Attends, comment tu veux que je réagisse si tu débarques comme ça sans me laisser le temps de faire le point ! ...C'est bon, moi aussi je t'aime bien. Mais promis, tu ne t'enfuiras jamais devant moi ?"
     },
     "confess_dain_yes_low_1": {
         "name": "Dain",

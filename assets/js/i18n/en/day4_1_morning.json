@@ -23,19 +23,19 @@
     "morning4_nightmare_check": {},
     "morning4_nightmare_seo": {
         "name": "{name}",
-        "text": "*A short buzz, and the alarm goes off. On the screen I turn on half-asleep, Seoyeon's name, the one I waited for all night, comes up first.*"
+        "text": "*My pre-dawn alarm, labeled 'Answer—don't run,' buzzes on the screen. Half-asleep, I wake the display and see the apology I started typing in Seoyeon's chat box last night still sitting there, unfinished.*"
     },
     "morning4_nightmare_yuna": {
         "name": "{name}",
-        "text": "*A short buzz, and the alarm goes off. Through blurry eyes, a message from Yuna sits quietly in the middle of the screen I just turned on.*"
+        "text": "*My pre-dawn alarm, labeled 'Answer—don't run,' buzzes on the screen. Through blurry eyes, I wake the display and see the sentence I left typed in Yuna's chat box still sitting right there.*"
     },
     "morning4_nightmare_dain": {
         "name": "{name}",
-        "text": "*A short buzz, and the alarm goes off. The moment the screen comes on, Dain's message, already full of energy this early, catches my eye.*"
+        "text": "*My pre-dawn alarm, labeled 'Answer—don't run,' buzzes on the screen. The moment I wake the display, the single line of apology left stalled in Dain's chat box last night catches my eye.*"
     },
     "morning4_nightmare_after": {
         "name": "{name}",
-        "text": "*Cheek buried in the pillow, I scroll slowly through the notifications that piled up overnight, one by one.*"
+        "text": "*Thinking back over the photo of Sojeong in my gallery and all the overlapping plans, one after another, I turn the alarm off. Today, I decide not to look away the way I did back then.*"
     },
     "minsu_cheer_1": {
         "name": "{name}",
@@ -105,10 +105,7 @@
         "name": "{name}",
         "text": "*A quiet room on a weekend morning. I clear the notifications that came in overnight and set my phone down on the bedsheet.*"
     },
-    "morning4_hidden_check": {
-        "name": "{name}",
-        "text": "*There’s still plenty of time before my plans. Leaving home early, I wait for the light at the crosswalk in front of school.*"
-    },
+    "morning4_hidden_check": {},
     "morning4_manuscript_check": {},
     "hidden_homeroom_d4_missed": {
         "name": "{name}",
@@ -116,7 +113,7 @@
     },
     "hidden_homeroom_d4_1": {
         "name": "{name}",
-        "text": "Good morning. *At the main gate, I come face to face with the homeroom teacher as she steps out with a thick brown paper envelope.*"
+        "text": "Good morning. *Leaving home early before my plans, I pass by the school and run into my homeroom teacher at the main gate as she steps out holding a thick brown paper envelope.*"
     },
     "hidden_homeroom_d4_1_b": {
         "name": "{name}",
@@ -197,7 +194,7 @@
     },
     "hidden_homeroom_d4_cafe_1": {
         "name": "Homeroom Teacher",
-        "text": "See the literature club kids gathered at that table by the window? Let's sit in this corner for now."
+        "text": "The literature club kids are already here at that table by the window. Shall we sit right at the next table and finish sorting the printed copies first?"
     },
     "hidden_homeroom_d4_cafe_1_b": {
         "name": "{name}",
@@ -209,7 +206,7 @@
     },
     "hidden_homeroom_d4_cafe_1_d": {
         "name": "Homeroom Teacher",
-        "text": "Still, we ought to drink the coffee we ordered before we go. *She wraps her hands around the warm mug. Two round water marks overlap side by side on the cork coaster.*"
+        "text": "Still, we ought to drink the coffee we ordered before we go. *She wraps both hands around the warm mug, her gaze dipping briefly through the thin steam rising from the cup.*"
     },
     "hidden_homeroom_d4_cafe_1_e": {
         "name": "{name}",
@@ -274,7 +271,7 @@
     },
     "hidden_homeroom_d4_cafe_5_b": {
         "name": "{name}",
-        "text": "This draft looks pretty substantial if the whole club is reading it next week. *She pauses fiddling with her cup sleeve and smiles.*"
+        "text": "Looking at the printed draft you just took out, there's quite a bit to it. *She pauses fiddling with her cup sleeve and smiles.*"
     },
     "hidden_homeroom_d4_cafe_5_c": {
         "name": "Homeroom Teacher",
@@ -290,7 +287,7 @@
     },
     "hidden_homeroom_d4_cafe_5_f": {
         "name": "{name}",
-        "text": "*A literature club member waiting at the inner table comes over carefully and takes one more numbered copy of the manuscript.*"
+        "text": "*A literature club member waiting at the window table comes over naturally and takes a numbered copy of the manuscript.*"
     },
     "hidden_homeroom_d4_cafe_5_g": {
         "name": "Homeroom Teacher",
@@ -310,8 +307,8 @@
         "text": "Right. It's the weekend, so the plans you already made come first. I'll take the manuscript comments properly at school during the week."
     },
     "hidden_homeroom_d4_decline_b": {
-        "name": "Homeroom Teacher",
-        "text": "*Checking a notification in the literature club group chat, she slowly turns and heads back inside the school gate.*"
+        "name": "{name}",
+        "text": "*Checking a notification in the literature club group chat, the teacher shifts the paper envelope in her arms and heads down the alley toward the café.*"
     },
     "hidden_nurse_d4_morning_1": {
         "name": "{name}",
@@ -322,7 +319,7 @@
         "text": "Right on time. Sit over here. Make yourself comfortable."
     },
     "hidden_nurse_d4_morning_4": {
-        "name": "School Nurse",
+        "name": "{name}",
         "text": "*With a steady hand, the school nurse opens the counseling record and clicks her pen.*"
     },
     "hidden_nurse_d4_morning_5": {
@@ -334,7 +331,7 @@
         "text": "Yeah. I wanted to see your face, check if you got some sleep, and figure out together where you can lean right away whenever things feel heavy."
     },
     "hidden_nurse_d4_morning_7": {
-        "name": "School Nurse",
+        "name": "{name}",
         "text": "*The school nurse's eyes go down the checklist items she wrote out carefully last session, one by one.*"
     },
     "hidden_nurse_d4_morning_8": {
@@ -346,8 +343,8 @@
         "text": "What is it?"
     },
     "hidden_nurse_d4_morning_10": {
-        "name": "School Nurse",
-        "text": "*She turns the school counseling support sheet squarely toward me.*"
+        "name": "{name}",
+        "text": "*The school nurse turns the school counseling support sheet squarely toward me.*"
     },
     "hidden_nurse_d4_morning_11": {
         "name": "School Nurse",
@@ -392,15 +389,15 @@
     },
     "hidden_nurse_d4_1": {
         "name": "{name}",
-        "text": "*First-aid boxes for the event and disinfectant tools are piled on the desk in the nurse's office. The school nurse, who was sticking labels, notices me standing in the doorway.*"
+        "text": "*Sliding the counseling record into a drawer, the school nurse swivels her chair toward the first-aid boxes on the worktable.*"
     },
     "hidden_nurse_d4_1_b": {
         "name": "School Nurse",
-        "text": "*Her eyes widen as she turns toward me.* Did you really come on a weekend morning to help sort out the first-aid kits too?"
+        "text": "All right, that wraps up individual counseling. By the way, you really did sign up to volunteer packing today's event first-aid kits, right?"
     },
     "hidden_nurse_d4_2": {
         "name": "School Nurse",
-        "text": "I put a notice up because I was short on hands to pack the emergency kits for the event site, but I didn't think you'd sign up."
+        "text": "I put a notice up because I was short on hands to pack the emergency kits for the event site, but I didn't expect you to pitch in first thing in the morning."
     },
     "hidden_nurse_d4_2_b": {
         "name": "{name}",
@@ -424,15 +421,15 @@
     },
     "hidden_nurse_d4_2_g": {
         "name": "School Nurse",
-        "text": "Back when I was on a ward at the university hospital, getting stuck with supply prep like this alone all night happened all the time."
+        "text": "Back when I worked night shifts on the university hospital ward, nights where I got stuck restocking supplies like this alone happened all the time."
     },
     "hidden_nurse_d4_2_h": {
         "name": "{name}",
-        "text": "You did all of that by yourself?"
+        "text": "Was it that tight back during your university hospital days you mentioned yesterday too?"
     },
     "hidden_nurse_d4_3": {
-        "name": "{name}",
-        "text": "You said there were coworkers helping beside you."
+        "name": "School Nurse",
+        "text": "Even with shift staff, whenever emergency calls overlapped at night, we were hopelessly short-handed."
     },
     "hidden_nurse_d4_4": {
         "name": "School Nurse",
@@ -440,19 +437,19 @@
     },
     "hidden_nurse_d4_4_b": {
         "name": "{name}",
-        "text": "So your body wore out, and that's when the burnout hit."
+        "text": "Then the burnout you mentioned yesterday must have come from pushing through shifts like that."
     },
     "hidden_nurse_d4_4_c": {
         "name": "School Nurse",
-        "text": "It's true I was busy. But I didn't quit just because of the work. *The moment she closes the file, the tip of the pen slips across the cover.*"
+        "text": "It wore my body down, sure. But I didn't quit just because of the workload. *Setting a bundle of pouches down, she pauses her hands for a moment.*"
     },
     "hidden_nurse_d4_4_d": {
         "name": "School Nurse",
-        "text": "Back then, what wore me down most wasn’t the endless stream of patients."
+        "text": "Back then, what was hardest to bear wasn't the endless stream of patients."
     },
     "hidden_nurse_d4_4_e": {
         "name": "{name}",
-        "text": "If it wasn't the workload, what was so hard?"
+        "text": "Aside from that seventeen-year-old patient, was there another reason too?"
     },
     "hidden_nurse_d4_4_f": {
         "name": "School Nurse",
@@ -523,7 +520,7 @@
     },
     "hidden_nurse_d4_meal_walk": {
         "name": "{name}",
-        "text": "These are packed for the staff headcount, right? *At the snack shop in front of the school, I take the steaming bags in both hands.*"
+        "text": "The staff who got here earlier already took a table. *On the table at the snack shop in front of school, plates of steaming tteokbokki and takeout bags sit side by side.*"
     },
     "hidden_nurse_d4_meal_1": {
         "name": "School Nurse",
@@ -563,19 +560,19 @@
     },
     "hidden_nurse_d4_meal_3_d": {
         "name": "{name}",
-        "text": "*I grab my bag to leave the nurse's office, and she comes up behind me with a sheet of paper.*"
+        "text": "*I get up to grab my bag, and the school nurse walks over toward me with a sheet of paper.*"
     },
     "hidden_nurse_d4_meal_3_e": {
         "name": "School Nurse",
-        "text": "{name}, you're leaving the most important volunteer checklist behind."
+        "text": "{name}, don't forget to take the most important thing—your volunteer verification sheet."
     },
     "hidden_nurse_d4_meal_4": {
         "name": "School Nurse",
         "text": "{name}, thank you so much for lending a hand on your morning off. Stay safe at tomorrow’s event, and make sure to check on Monday that your volunteer hours posted properly."
     },
     "hidden_nurse_d4_meal_4_b": {
-        "name": "School Nurse",
-        "text": "*She leaves a light smile and hands the finished first-aid kit box to the teacher in charge of the event.*"
+        "name": "{name}",
+        "text": "*Smiling lightly, the school nurse stacks the finished first-aid kit boxes neatly on the cart by the door.*"
     },
     "hidden_nurse_d4_pass": {
         "name": "School Nurse",
@@ -583,19 +580,19 @@
     },
     "hidden_homeroom_d4_freetalk": {
         "name": "Homeroom Teacher",
-        "text": "*She stacks the noted manuscript pages neatly beside the coffee that has cooled.* The literature club critique is more or less done. Now, what you really wanted to say. Shall I hear it?",
+        "text": "*She neatly stacks the numbered manuscript bundle beside the cooling coffee cup.* We have a little time before the club members join us—want to tell me more about what you thought while reading the draft, or about yourself?",
         "context": "It is the morning of Day 4, just after discussing the homeroom teacher's old manuscript at a café near school. She appreciates the student's honest reaction, but they are still teacher and student. Use only manuscript facts revealed by the preceding scenes, and do not turn private closeness into a relationship that crosses the teacher-student boundary.",
         "personality": "The homeroom teacher is careful and responsible, as both an educator and a longtime writer. Honest tension and relief show when she hears criticism, but she never demands comfort or secrecy from a student and guides the conversation maturely."
     },
     "hidden_nurse_d4_freetalk": {
         "name": "School Nurse",
-        "text": "*She closes the checklist notes on the desk and points at the spare chair opposite her.* Thanks for helping out. Before you go, catch your breath and tell me how things are going.",
+        "text": "*She closes the checklist notes on the desk and gestures to the empty chair across from her.* Thanks for pitching in. Why not catch your breath for a bit before heading out?",
         "context": "It is the morning of Day 4 in the nurse's office, after preparations and first-aid kit sorting for the school event. They may have shared a snack or the student may have chosen to rest, so treat only saved events as fact. They remain a school nurse and student; trust has deepened, but professional boundaries remain.",
         "personality": "The school nurse is practical, attentive, and keeps her humor even when tired. She is honest only as far as appropriate rather than dramatizing her past, and she respects the student's health and choices."
     },
     "morning4_end": {
         "name": "{name}",
-        "text": "*Back home, I straighten my collar and hair, finish getting ready, and step toward the front door.*"
+        "text": "*Back home, I finish getting ready to go out and slip my phone into my jacket pocket.*"
     },
     "hidden_homeroom_d4_cafe_trap": {
         "name": "Homeroom Teacher",
@@ -628,7 +625,7 @@
     },
     "day4_haeun_concern_clarify": {
         "name": "Haeun",
-        "text": "I didn't make anything up. I described what honestly made me uncomfortable when we talked yesterday. *Haeun looks straight at me.* If you meant something else, please say so."
+        "text": "I didn't exaggerate anything. There was a part of our talk yesterday that made me uncomfortable, so I just brought it up carefully. *Haeun looks straight at me.* If it was a misunderstanding on my part, please tell me right here."
     },
     "day4_haeun_concern_seoyeon_intro": {
         "name": "Haeun",
@@ -636,22 +633,22 @@
     },
     "day4_haeun_concern_seoyeon_arrival": {
         "name": "Seoyeon",
-        "text": "What did you and Haeun talk about yesterday? *Seoyeon slowly lowers the student council folder she had been holding.* It wasn't something I could hear and just laugh off."
+        "text": "*She slowly lowers the student council folder held against her chest.* After hearing what Haeun just told me, I can't let it pass. Stay and talk for a minute."
     },
     "day4_haeun_concern_seoyeon_escalation": {
         "name": "Seoyeon",
-        "text": "What weighs on me most is whether you realized just how uncomfortable Haeun felt. *Seoyeon shifts the folder in her arms and looks me in the eye.* Tell me right here what the context was yesterday."
+        "text": "*Shifting the folder in her arms, she meets my eyes.* I'm glad you're willing to ask right away instead of dodging it. Since Haeun felt uncomfortable, I need to hear both sides."
     },
     "day4_haeun_concern_seoyeon_escalation_delay": {
         "name": "Seoyeon",
-        "text": "Walking away right now will only make the misunderstanding worse. *Seoyeon steps half a pace closer, blocking my path.* Don’t dodge this—explain it yourself right here."
+        "text": "*She steps half a pace forward, blocking my path.* Walking away right now will only make the misunderstanding worse. Stop for a minute and talk."
     },
     "day4_haeun_concern_seoyeon_group_talk": {
         "name": "Seoyeon",
         "text": "*Seoyeon checks Haeun's tense shoulder once, then turns her eyes to me.* I didn't think I'd hear about you this way. What on earth did you say to Haeun yesterday?",
-        "groupLocation": "School gate on Saturday morning, Day 4",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and Seoyeon at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told Seoyeon, who had the highest affinity, about the discomfort she felt in that conversation, and Seoyeon grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. Seoyeon's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. Seoyeon listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
+        "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. Seoyeon took this as avoiding the explanation. The initial penalty for this choice has already been applied."
@@ -663,22 +660,22 @@
     },
     "day4_haeun_concern_yuna_arrival": {
         "name": "Yuna",
-        "text": "*Yuna looks away from Haeun and holds my eyes, still.* I heard about yesterday from Haeun. Now I want to hear it from you."
+        "text": "*Looking away from Haeun, she holds my eyes quietly.* After hearing what Haeun said, I couldn't just walk past, so I waited."
     },
     "day4_haeun_concern_yuna_escalation": {
         "name": "Yuna",
-        "text": "*Yuna slips the phone in her hand into her bag pocket.* I won’t jump to conclusions from Haeun’s side alone. Tell me plainly what you meant yesterday."
+        "text": "*She slips the phone in her hand into her bag pocket.* I'm glad you want to hear this out first. I can't jump to conclusions from Haeun's side alone, so I'll hear yours too."
     },
     "day4_haeun_concern_yuna_escalation_delay": {
         "name": "Yuna",
-        "text": "*Yuna slips the phone in her hand into her bag pocket.* Turning your back like that only makes it harder to trust you. Don’t hide it—tell me what you meant yesterday."
+        "text": "*She slips the phone in her hand into her bag pocket.* Turning your back like that makes it even harder to know how to trust you. Hold on for a second."
     },
     "day4_haeun_concern_yuna_group_talk": {
         "name": "Yuna",
         "text": "*Yuna winds one earbud cord into her pocket and asks, calm.* What Haeun passed on is too different from the you I knew. Tell me yourself. What did you talk about yesterday?",
-        "groupLocation": "School gate on Saturday morning, Day 4",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and Yuna at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told Yuna, who had the highest affinity, about the discomfort she felt in that conversation, and Yuna grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. Yuna's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. Yuna listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
+        "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. Yuna took this as avoiding the explanation. The initial penalty for this choice has already been applied."
@@ -690,22 +687,22 @@
     },
     "day4_haeun_concern_dain_arrival": {
         "name": "Dain",
-        "text": "Haeun saw you coming and stopped talking. *Dain drops the smile from her face and stands in front of me, blocking the way.* I'm going to ask you straight what happened yesterday."
+        "text": "Haeun saw you coming and stopped talking. *Dropping her smile, she stops right in front of me.* This didn't seem like something to just brush off, so I held you up."
     },
     "day4_haeun_concern_dain_escalation": {
         "name": "Dain",
-        "text": "*Dain uncrosses her arms and looks me straight in the eye.* Glad you’re willing to ask and clear the air right now. If it’s an unfair misunderstanding, sort it out cleanly, and if something you said hurt her, own up honestly. I’ll listen to the end."
+        "text": "*She uncrosses her arms and looks me straight in the eye.* Glad you're willing to ask and clear the air. If it's an unfair misunderstanding, sort it out cleanly, and if something you said hurt her, own up to it. I'll listen to the end."
     },
     "day4_haeun_concern_dain_escalation_delay": {
         "name": "Dain",
-        "text": "*Dain steps forward and blocks my path.* Hey, you can't just walk away like that. If it's unfair, clear it up right here—or own up if you said something wrong."
+        "text": "*She steps half a pace forward, blocking my way.* Hey, you can't just walk off right now. If it's unfair, clear it up here—and if you said something wrong, own up to it honestly."
     },
     "day4_haeun_concern_dain_group_talk": {
         "name": "Dain",
         "text": "*Dain stops dead, right in front of my face.* What on earth did you say to Haeun yesterday? The you I know isn't someone who'd treat a junior carelessly. Say it yourself.",
-        "groupLocation": "School gate on Saturday morning, Day 4",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and Dain at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told Dain, who had the highest affinity, about the discomfort she felt in that conversation, and Dain grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. Dain's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. Dain listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
+        "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. Dain took this as avoiding the explanation. The initial penalty for this choice has already been applied."
@@ -717,22 +714,22 @@
     },
     "day4_haeun_concern_teacher_arrival": {
         "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher steps half a pace aside from Haeun and calls me over.* I won't judge from one side alone. Explain calmly what the context was yesterday."
+        "text": "*Stepping aside from Haeun, she calls me over.* I can't jump to conclusions from one side alone, so stay and talk for a moment before you go."
     },
     "day4_haeun_concern_teacher_escalation": {
         "name": "Homeroom Teacher",
-        "text": "*My homeroom teacher looks straight at me with serious eyes.* I’m glad you’re willing to talk it through right away. Even if it came out differently from what you meant, we still need to look at why Haeun felt uncomfortable. What happened yesterday?"
+        "text": "*She looks straight at me with serious eyes.* Even if it came across differently from what you meant, we still need to look at why Haeun felt uncomfortable. I'm glad you're willing to talk it through right away."
     },
     "day4_haeun_concern_teacher_escalation_delay": {
         "name": "Homeroom Teacher",
-        "text": "*My homeroom teacher raises a calm hand, stopping me as I turn to leave.* Stepping away now will only make things heavier for both Haeun and you. Stay a moment and let’s go over what you meant yesterday."
+        "text": "*She raises a calm hand, stopping me as I turn to leave.* Avoiding this now will only weigh heavier on both Haeun and your position. Stay a moment and let's sort this out before you go."
     },
     "day4_haeun_concern_teacher_group_talk": {
         "name": "Homeroom Teacher",
         "text": "*The homeroom teacher lowers the folder in her hand to her side.* I've thought of you as reliable, but I can't just let this pass. Explain honestly what you said to Haeun yesterday.",
-        "groupLocation": "School gate on Saturday morning, Day 4",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and the homeroom teacher at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told the homeroom teacher, who had the highest affinity, about the discomfort she felt in that conversation, and the homeroom teacher grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. The homeroom teacher's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. The homeroom teacher listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
+        "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. The homeroom teacher took this as avoiding the explanation. The initial penalty for this choice has already been applied."
@@ -744,22 +741,22 @@
     },
     "day4_haeun_concern_nurse_arrival": {
         "name": "School Nurse",
-        "text": "*The school nurse checks Haeun's expression, then meets my eyes.* A junior feeling uncomfortable in a conversation is hard to brush off. I need to hear your side directly too."
+        "text": "*Checking Haeun's expression, she meets my eyes straight on.* A junior said a conversation left her uncomfortable, so it's hard to just let you walk past. Hold on a second."
     },
     "day4_haeun_concern_nurse_escalation": {
         "name": "School Nurse",
-        "text": "*The school nurse lets her smile fade and nods calmly.* Thank you for offering to hear this out first. While all three of us are here, let’s calmly untangle why Haeun took your words that way."
+        "text": "*Letting her smile fade, she nods calmly.* Thank you for offering to hear this out first. While the three of us are here, let's untangle it step by step."
     },
     "day4_haeun_concern_nurse_escalation_delay": {
         "name": "School Nurse",
-        "text": "*The school nurse drops her smile and quietly calls me back as I start to turn.* Brushing past this now will only leave both of you hurting more. While the three of us are together, let’s go over yesterday’s talk, even briefly."
+        "text": "*Dropping her smile, she quietly calls me back as I turn to leave.* Walking past this now will only leave both of you hurting more. Stay a moment and let's go over it."
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "School Nurse",
         "text": "*The school nurse steadies tense Haeun first, as if to soothe her, then turns toward me.* I didn't think I'd hear about you in a setting like this. I want to hear from you, too, why this weighs on Haeun so much. What did you say yesterday?",
-        "groupLocation": "School gate on Saturday morning, Day 4",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and the school nurse at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told the school nurse, who had the highest affinity, about the discomfort she felt in that conversation, and the school nurse grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. The school nurse's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. The school nurse listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
+        "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. The school nurse took this as avoiding the explanation. The initial penalty for this choice has already been applied."
@@ -771,7 +768,7 @@
     },
     "day4_haeun_finish": {
         "name": "{name}",
-        "text": "We were blocking the path in front of the main gate. Let's step into this shade for a minute. *I steady my breath and walk with Haeun toward the wall beside the gate.*"
+        "text": "*Having said her piece, she nods and walks away first. Catching my breath, I turn toward Haeun, still standing beside the main gate pillar.*"
     },
     "day4_haeun_notice_1": {
         "name": "Haeun",
@@ -789,11 +786,11 @@
     },
     "day4_haeun_notice_up": {
         "name": "Haeun",
-        "text": "*Haeun flushes and smiles.* Thank you for taking me seriously instead of brushing it off, senior. I feel much lighter thanks to you."
+        "text": "*Flushing, she offers a careful smile.* It's just... thank you for taking me seriously instead of brushing it off, senior. I feel much lighter thanks to you."
     },
     "day4_haeun_notice_down": {
         "name": "Haeun",
-        "text": "*Haeun barely lifts the corners of her mouth and steps half a pace back.* Oh... sorry for rambling. We were talking about Seoyeon sunbae, right? Please forget what I just said."
+        "text": "*Barely lifting the corners of her mouth, she tightens her grip once on the knot of her bracelet.* Oh... sorry for saying something silly. We were talking about Seoyeon sunbae, right? Please forget what I just said. *She catches her breath for a second, then lifts her head slightly.*"
     },
     "day4_haeun_reputation_cg": {
         "name": "{name}",
@@ -801,7 +798,7 @@
     },
     "day4_haeun_personal": {
         "name": "Haeun",
-        "text": "Senior, could you spare a moment before you go? After we talked yesterday, there's something I thought about all night, on my own. *Haeun takes one step closer, under the quiet shade of the tree beside the gate.* Today, would it be all right if I talked a little about myself, and not about someone else?",
+        "text": "Senior, do you have a minute before you go? *Stepping half a pace back into the quiet shade of the tree beside the gate, she glances up to gauge my reaction.* Instead of talking about someone else, I wanted to share a little about myself too.",
         "context": "Day 4 morning. You are talking alone with Haeun beside the school gate. Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity.",
         "personality": "Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity. If Haeun cheering for Seoyeon actually came up earlier, continue that thread. She finds it unfamiliar that talking about Seoyeon keeps drifting to the protagonist, but she does not settle on her feelings or confess."
     }

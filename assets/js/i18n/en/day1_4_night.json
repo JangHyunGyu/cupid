@@ -25,7 +25,7 @@
     },
     "night_msg_seo_5": {
         "name": "{name}",
-        "text": "*After a brief beat, a separate bubble lands one line below—'Transfer student special service'—and the corner of my mouth lifts on its own.*"
+        "text": "*Looking back at that final line that popped up over the briefly blinking chat window, a quiet laugh slips out.*"
     },
     "night_msg_yuna_1": {
         "name": "Yuna",
@@ -53,35 +53,29 @@
     },
     "night_msg_dain_4": {
         "name": "{name}",
-        "text": "*Three lines fly in one after another, no time to breathe. A laugh bursts out of me, and before I know it I've typed “haha” into the reply box first.*"
+        "text": "Haha *Laughing at the three lines firing in without pause, I tap out a reply first.*"
     },
-    "night_hidden_check": {
-        "name": "{name}",
-        "text": "*Just as I go to close the messenger window, one more school-app notification catches my eye in the top bar.*"
-    },
+    "night_hidden_check": {},
     "night_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*In the school app notifications, a private note from my homeroom teacher sits beside the class notice: 'Bring your math workbook for 1st period tomorrow. And to today's transfer student, don't push yourself—just take your time settling in.'*"
+        "text": "*Just as I go to close the messenger window, a school-app notification pops up. Under the class notice sits a separate teacher's note: 'Bring your math workbook for 1st period tomorrow. And today's transfer student should take things slow and settle in without overdoing it.'*"
     },
     "night_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*I read that short note from my homeroom teacher one more time before resting the phone face-down on my chest.*"
+        "text": "*I read the teacher's note below the class notice one more time before resting my phone face-down on my chest.*"
     },
     "night_hidden_nurse_1": {
         "name": "{name}",
-        "text": "*An alert is up on the health management app. 'Nurse's office record: Temporary dizziness mild. Drink plenty of water tonight, and do not skip breakfast tomorrow.'*"
+        "text": "*Just as I go to close the messenger window, an alert pops up from the health app. 'Nurse's office record: Temporary dizziness mild. Drink plenty of water tonight, and do not skip breakfast tomorrow.'*"
     },
     "night_hidden_nurse_2": {
         "name": "{name}",
         "text": "*Remembering what the school nurse said this afternoon, I get up, pour a glass of water, and set it by my bed.*"
     },
-    "night_late_transition": {
-        "name": "{name}",
-        "text": "*I turn the light off and am about to close my eyes when the phone vibrates softly again. It's 11 at night. Who is it at this hour?*"
-    },
+    "night_late_transition": {},
     "night_late_branch": {
         "name": "{name}",
-        "text": "*In the dark room, the screen in my hand glows white.*"
+        "text": "*I turn off the light and am about to close my eyes when my phone gives another short buzz. 11:00 p.m. In the dark room, the screen in my hand glows white.*"
     },
     "night_seo_late_1": {
         "name": "Seoyeon",
@@ -93,23 +87,23 @@
     },
     "night_seo_late_3": {
         "name": "{name}",
-        "text": "*After sending a brief goodnight, I glance at the lock screen and see tomorrow morning’s alarm set along the top.*"
+        "text": "I won't be late tomorrow *After sending a short reply, I check the lock screen and see tomorrow morning's alarm set at the top.*"
     },
     "night_yuna_late_1": {
-        "name": "Yuna",
-        "text": "*I open the chat, and only a gray notice sits there alone: “This message was deleted.”*"
+        "name": "{name}",
+        "text": "*I tap the notification to open Yuna's chat, and a gray notice sits there first: \"This message was deleted.\"*"
     },
     "night_yuna_late_2": {
-        "name": "{name}",
-        "text": "*At the bottom of the chat window, the typing indicator blinks a few times and then quietly disappears.*"
+        "name": "Yuna",
+        "text": "Ah, sent that by mistake *The typing indicator blinks a few times and cuts off before a single short line finally appears.*"
     },
     "night_yuna_late_3": {
         "name": "{name}",
-        "text": "*I don't know how to speak first either, and while I only open and close the reply box, the screen light fades out.*"
+        "text": "Glad it's nothing serious, goodnight *Hesitating a moment over how to reply, I type out a brief goodnight.*"
     },
     "night_yuna_late_4": {
         "name": "{name}",
-        "text": "*On the glass screen, locked and black, only the faint mark of my hesitating thumb remains.*"
+        "text": "*The '1' beside my reply quietly vanishes, leaving only the faint smudge of my thumb on the dark locked screen.*"
     },
     "night_dain_late_1": {
         "name": "Dain",
@@ -125,7 +119,7 @@
     },
     "night_dain_late_4": {
         "name": "{name}",
-        "text": "*A laugh slips out of me, yet my thumb has already typed 'Deal' into the reply box.*"
+        "text": "Deal *A laugh slips out as I type the word into the reply box.*"
     },
     "night_dain_late_4_b": {
         "name": "{name}",
@@ -141,7 +135,7 @@
     },
     "forced_violation_day1_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*After a long silence, Seoyeon speaks in a voice hard as ice.* Don't think you can let what you just did pass like nothing happened. For a while, don't show up in front of me, and don't contact me.",
+        "text": "*Her gaze behind her glasses turns ice-cold.* Don't think you can let what you just pulled slide. Stay out of my sight for a while, and don't contact me.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -149,15 +143,15 @@
     },
     "forced_violation_day1_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*Seoyeon's cold expression doesn't ease at all.* I heard the apology. But apologizing doesn't make what just happened disappear. Like I said, don't contact me for a while."
+        "text": "*Her stiff face doesn't ease at all.* I heard the apology. That doesn't undo what just happened. Like I said, don't contact me for a while."
     },
     "forced_violation_day1_seoyeon_excuse": {
         "name": "Seoyeon",
-        "text": "*Seoyeon cuts me off flatly.* A misunderstanding? The moment I clearly drew the line and said no, it stopped being anything of the sort. Save your excuses."
+        "text": "*She cuts me off flatly.* A misunderstanding? I clearly drew the line and said no—what misunderstanding? Stop making excuses."
     },
     "forced_violation_day1_after_yuna": {
         "name": "Yuna",
-        "text": "*Yuna steps back, her eyes gleaming cold.* I made it obvious I didn't want it, and you ignored me to the end. Right now I don't even want to see your face. Don't contact me again.",
+        "text": "*She steps back, glaring coldly.* I told you no, and you ignored me to the end. Right now I don't even want to look at you. Don't talk to me again.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -165,15 +159,15 @@
     },
     "forced_violation_day1_yuna_apologize": {
         "name": "Yuna",
-        "text": "*After a long silence, Yuna answers low.* One apology doesn't make it like nothing happened. Just go now."
+        "text": "*After standing in silence for a long time, she spits out quietly.* One apology doesn't make it like nothing happened. Just go."
     },
     "forced_violation_day1_yuna_excuse": {
         "name": "Yuna",
-        "text": "*Yuna turns her head away without even hearing my explanation out.* I clearly told you to stop. I have nothing to hear from you."
+        "text": "*She turns her head away before I can finish.* I clearly told you no. I'm not listening to excuses."
     },
     "forced_violation_day1_after_dain": {
         "name": "Dain",
-        "text": "*The usual smile is completely gone from Dain's face. After a long pause, a stiff, locked voice comes out.* This isn't a joke. You forced it even though I said no. I'm not letting that go.",
+        "text": "*Her expression freezes in an instant. Her voice drops low.* This isn't a joke. Pushing past me when I said no—I'm never letting that slide.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -181,15 +175,15 @@
     },
     "forced_violation_day1_dain_apologize": {
         "name": "Dain",
-        "text": "*Dain bites her lip, and only after a long while does she spit out a short reply.* Fine. Let's stop here for today. Whether we talk again is up to me."
+        "text": "*Biting her lip, she only forces out a short reply after a long pause.* Fine. We're done for today. I'll decide whether we ever talk again."
     },
     "forced_violation_day1_dain_excuse": {
         "name": "Dain",
-        "text": "*Dain's voice turns rough and sharp.* No. Don't make some ridiculous excuse. You're the one who didn't stop even after I said no."
+        "text": "*Her voice turns rough and sharp.* Don't throw out ridiculous excuses. You're the one who didn't stop even after I told you no."
     },
     "forced_violation_day1_after_teacher": {
         "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher drops any trace of a smile and draws a firm line.* What you just did clearly crossed a line as a student. Don't come any closer. I'll handle this by the school rules and procedures.",
+        "text": "*Her expression turns cold and hard as she draws a firm line.* What you just did crossed a line as a student. Don't come any closer. I'll handle this by school rules.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -197,15 +191,15 @@
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher takes a short breath and speaks calmly.* I received your apology. Even so, the necessary procedures will go forward by the rules. Go back for today."
+        "text": "*Taking a short breath, she speaks in a firm tone.* I received your apology. Even so, the necessary procedures will go forward by the rules. Leave for today."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher raises a hand and cuts off the explanation.* This isn't the time to start laying out excuses. Don't say any more. Keep your distance right now."
+        "text": "*She raises a hand and cuts me off.* This isn't a situation for excuses. Don't say another word—keep your distance."
     },
     "forced_violation_day1_after_nurse": {
         "name": "School Nurse",
-        "text": "*The easy smile vanishes from the school nurse's face in an instant.* Don't come even one step closer from now on. What you just did goes on the chart as it happened, and I'll tell the homeroom teacher too.",
+        "text": "*Her gaze behind her glasses sinks ice-cold.* Don't come a single step closer. What you just did goes into the chart, and I'm reporting it to your homeroom teacher right away.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -213,10 +207,10 @@
     },
     "forced_violation_day1_nurse_apologize": {
         "name": "School Nurse",
-        "text": "*The school nurse closes the chart and answers firmly.* I'll hear the apology. But the official record and the report will go through the proper procedures. Let's end this conversation here."
+        "text": "*She closes the chart and answers firmly.* I'll hear the apology. But the record and report will proceed by the rules. We're ending this conversation here."
     },
     "forced_violation_day1_nurse_excuse": {
         "name": "School Nurse",
-        "text": "*The school nurse's voice drops, cold.* You think wrapping it up as a misunderstanding changes what just happened? You ignored me even after I clearly refused."
+        "text": "*Her voice drops even lower.* You think calling it a misunderstanding changes what just happened? You ignored me even after I clearly told you no."
     }
 }

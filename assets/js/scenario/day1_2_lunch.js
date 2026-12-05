@@ -135,7 +135,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "lunch_seo_16": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_shy.png",
         "next": "lunch_seo_17"
     },
     "lunch_seo_17": {
@@ -174,8 +174,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "choices": [
             { "next": "lunch_seo_c1_1", "stats": {"Seoyeon":{"affinity":4}} },
             { "next": "lunch_seo_c2_1", "stats": {"Seoyeon":{"affinity":-2}} },
-            { "next": "lunch_seo_c1_1", "stats": {"Seoyeon":{"affinity":-3}} },
-            { "next": "lunch_seo_c2_1", "stats": {"Seoyeon":{"affinity":-5}} }
+            { "next": "lunch_seo_c3_1", "stats": {"Seoyeon":{"affinity":-3}} },
+            { "next": "lunch_seo_c4_1", "stats": {"Seoyeon":{"affinity":-5}} }
         ]
     },
     "lunch_seo_c1_1": {
@@ -190,7 +190,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "lunch_seo_c1_2_b": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_shy.png",
         "next": "lunch_seo_c1_3"
     },
     "lunch_seo_c1_3": {
@@ -215,8 +215,18 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "lunch_seo_c2_3": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_pout.png",
         "next": "lunch_seo_after"
+    },
+    "lunch_seo_c3_1": {
+        "background": "assets/images/background/top_school.png",
+        "character": "assets/images/characters/seyoun_pout.png",
+        "next": "lunch_seo_after_2"
+    },
+    "lunch_seo_c4_1": {
+        "background": "assets/images/background/top_school.png",
+        "character": "assets/images/characters/seyoun_pout.png",
+        "next": "lunch_seo_after_2"
     },
     "lunch_seo_after": {
         "background": "assets/images/background/top_school.png",
@@ -341,7 +351,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "lunch_dain_14": {
         "background": "assets/images/background/store.png",
-        "character": "assets/images/characters/dain_pout.png",
+        "character": "assets/images/characters/dain_normal.png",
         "next": "lunch_dain_15"
     },
     "lunch_dain_15": {
@@ -416,6 +426,11 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "lunch_dain_trap_1": {
         "background": "assets/images/background/store.png",
         "character": "assets/images/characters/dain_normal.png",
+        "next": "lunch_dain_trap_2"
+    },
+    "lunch_dain_trap_2": {
+        "background": "assets/images/background/store.png",
+        "character": "assets/images/characters/dain_pout.png",
         "next": "lunch_dain_after"
     },
     "lunch_dain_after": {
@@ -586,7 +601,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "choices": [
             { "next": "lunch_yuna_c1_1", "stats": {"Yuna":{"affinity":4}} },
             { "next": "lunch_yuna_c2_1", "stats": {"Yuna":{"affinity":-2}} },
-            { "next": "lunch_yuna_c2_1", "stats": {"Yuna":{"affinity":-3}} },
+            { "next": "lunch_yuna_c3_1", "stats": {"Yuna":{"affinity":-3}} },
             { "next": "lunch_yuna_c2_1", "stats": {"Yuna":{"affinity":-4}} }
         ]
     },
@@ -608,6 +623,11 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "lunch_yuna_c2_2": {
         "background": "assets/images/background/library_old.png",
         "character": "assets/images/characters/yuna_normal.png",
+        "next": "lunch_yuna_freetalk"
+    },
+    "lunch_yuna_c3_1": {
+        "background": "assets/images/background/library_old.png",
+        "character": "assets/images/characters/yuna_bored.png",
         "next": "lunch_yuna_freetalk"
     },
     "lunch_yuna_freetalk": {

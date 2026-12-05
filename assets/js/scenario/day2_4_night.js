@@ -157,6 +157,11 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "opacity": 0.35
             }
         },
+        "affinityGuard": {
+            "character": "Seoyeon",
+            "minAffinity": -19,
+            "fallback": "night2_msg_seo_general_alt_gate"
+        },
         "branches": [
             {
                 "condition": "chose_seo_after2",
@@ -276,12 +281,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "night2_msg_7": {
         "background": "assets/images/background/room_my.png",
-        "characters": {
-            "center": {
-                "src": "assets/images/characters/yuna_normal.png",
-                "opacity": 0.35
-            }
-        },
+        "character": null,
+        "messenger": false,
         "next": "night2_choice",
         "timeOfDay": "night"
     },
@@ -353,6 +354,29 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "timeOfDay": "night"
     },
     "night2_reply_dain_2": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "chose_dain_after2",
+                "next": "night2_reply_dain_2_established"
+            },
+            {
+                "next": "night2_reply_dain_2_first"
+            }
+        ]
+    },
+    "night2_reply_dain_2_established": {
+        "background": "assets/images/background/room_my.png",
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/dain_normal.png",
+                "opacity": 0.35
+            }
+        },
+        "next": "night2_reply_dain_3",
+        "timeOfDay": "night"
+    },
+    "night2_reply_dain_2_first": {
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
@@ -619,7 +643,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "affinity": 4
             }
         },
-        "next": "night2_reply_yuna_2",
+        "next": "night2_reply_yuna_1_music_check",
         "timeOfDay": "night"
     },
     "night2_reply_yuna_1_first": {
@@ -633,6 +657,29 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "stats": {
             "Yuna": {
                 "affinity": 4
+            }
+        },
+        "next": "night2_reply_yuna_1_music_check",
+        "timeOfDay": "night"
+    },
+    "night2_reply_yuna_1_music_check": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "chose_yuna_after2",
+                "next": "night2_reply_yuna_1_music"
+            },
+            {
+                "next": "night2_reply_yuna_2"
+            }
+        ]
+    },
+    "night2_reply_yuna_1_music": {
+        "background": "assets/images/background/room_my.png",
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/yuna_normal.png",
+                "opacity": 0.35
             }
         },
         "next": "night2_reply_yuna_2",
@@ -825,8 +872,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "timeOfDay": "night"
     },
     "night2_hidden_check": {
-        "background": "assets/images/background/room_my.png",
-        "character": null,
+        "routeBeforeRender": true,
         "branches": [
             {
                 "condition": "homeroom_day2",
@@ -839,8 +885,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
             {
                 "next": "night2_end_1"
             }
-        ],
-        "timeOfDay": "night"
+        ]
     },
     "night2_hidden_homeroom_1": {
         "background": "assets/images/background/room_my.png",

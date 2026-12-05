@@ -1,7 +1,7 @@
 {
     "night2_start": {
         "name": "{name}",
-        "text": "*Nachdem ich geduscht und mich hingelegt hatte, gehen meine Telefonbenachrichtigungen nacheinander durch. Benachrichtigungen von allen dreien erscheinen gleichzeitig.*"
+        "text": "*Kaum liege ich nach dem Duschen im Bett, klingelt mein Handy mehrmals hintereinander, und neue Nachrichtenbenachrichtigungen poppen auf.*"
     },
     "night2_msg_1": {},
     "night2_msg_dain_specific": {
@@ -59,11 +59,11 @@
     "night2_msg_generic_3": {},
     "night2_msg_7": {
         "name": "{name}",
-        "text": "*Ich sehe hin und her zwischen den drei Chats, die nebeneinander eingegangen sind. Ich zögere, welchen ich zuerst öffnen soll.*"
+        "text": "*Ich blicke über die Liste der Chatverläufe auf dem Bildschirm und zögere kurz, wem ich zuerst antworten soll.*"
     },
     "night2_choice": {
         "name": "{name}",
-        "text": "*Wem von den drei Sprechblasen antworte ich zuerst?*",
+        "text": "*Wem in der Messenger-Liste antworte ich als Erstes?*",
         "choices": [
             "Zuerst Dain antworten",
             "Zuerst Seoyeon antworten",
@@ -71,13 +71,18 @@
         ]
     },
     "night2_reply_dain_1": {},
-    "night2_reply_dain_2": {
+    "night2_reply_dain_2": {},
+    "night2_reply_dain_2_established": {
         "name": "Dain",
-        "text": "Moment mal, bist du etwa auch heimlich empfindlich bei scharfem Essen?!"
+        "text": "Was?! Vorhin, als ich Wasser gesucht hab, hast du noch so getan, als wär nichts – dir war das also auch zu scharf?!"
+    },
+    "night2_reply_dain_2_first": {
+        "name": "Dain",
+        "text": "Oh, Tteokbokki auf jeden Fall!! Moment mal, bist du etwa auch heimlich empfindlich bei scharfem Essen?!"
     },
     "night2_reply_dain_3": {
         "name": "Dain",
-        "text": "Abgemacht, nächstes Mal bestellen wir die mildeste Stufe! Ehrlich gesagt brennt mir bei Scharfem auch sofort der Mund haha"
+        "text": "Abgemacht, nächstes Mal bestellen wir die mildeste Stufe! Mir brennt bei Scharfem auch sofort der ganze Mund haha"
     },
     "night2_reply_dain_4": {
         "name": "Dain",
@@ -179,13 +184,10 @@
         "context": "[Medium: Handynachrichten] Am zweiten Abend nach dem Schulwechsel läuft ein ruhiges Gespräch mit Yuna. Ausgeliehene Bücher, Besuche im Anbau und geteilte Musik nur im durch gespeicherte Ereignisse und aktuelle Nachrichten bestätigten Umfang aufgreifen. Die beiden sind noch kein Paar und befinden sich an verschiedenen Orten.",
         "personality": "Yuna schreibt sorgfältig und manchmal in literarischen Bildern, antwortet aber auf das tatsächlich Gesagte. Ihr Interesse zeigt sich in kleinen, ehrlichen Fragen, ohne Überinterpretation oder übereilte Nähe."
     },
-    "night2_hidden_check": {
-        "name": "{name}",
-        "text": "*Ich will das Messenger-Fenster aufräumen, da sehe ich oben zwischen den Benachrichtigungen noch eine Meldung vom Schulsystem.*"
-    },
+    "night2_hidden_check": {},
     "night2_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*In dem akademischen Beratungs-System erscheint eine neue Benachrichtigung. 'Erstberatung für den Austauschstudenten abgeschlossen. Für weitere Konsultationen nutzen Sie die Sprechstunden des Klassenlehrers oder buchen Sie einen Termin in der Schulberatungsstelle.'*"
+        "text": "*Gerade als ich den Messenger sortieren will, sehe ich oben zwischen den Benachrichtigungen noch eine Meldung des schulischen Beratungssystems: „Erstgespräch zur Eingewöhnung abgeschlossen. Für weitere Beratungstermine die Sprechzeiten der Klassenlehrerin oder die Schulberatungsstelle nutzen.“*"
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
@@ -197,7 +199,7 @@
     },
     "night2_hidden_nurse_1": {
         "name": "{name}",
-        "text": "*In der Gesundheits-App erscheint eine Benachrichtigung. 'Aufzeichnung der Krankenstation: Ellbogen-Schürfwunde (leicht). Halten Sie den wasserfesten Verband bis morgen vor der Schule. Wenn eine Ecke abhebt, lassen Sie ihn in der Krankenstation wechseln.'*"
+        "text": "*Oben in der Benachrichtigungsliste erscheint eine Meldung der schulischen Gesundheits-App: „Eintrag Krankenzimmer: Ellbogen-Schürfwunde (leicht). Bis zum Schulbeginn morgen das wasserfeste Pflaster belassen und bei Ablösen im Krankenzimmer wechseln lassen.“*"
     },
     "night2_hidden_nurse_2": {
         "name": "{name}",
@@ -209,7 +211,7 @@
     },
     "night2_flashback_1": {
         "name": "{name}",
-        "text": "*Als ich auf die noch unbeantworteten Chats hinunterblicke, hält mein Daumen über dem Display inne. Vom ständigen Tippen und Löschen werden meine Fingerspitzen kalt.*"
+        "text": "*Als ich in den noch unbeantworteten Chat schaue und wiederholt tippe und lösche, werden meine Fingerspitzen eiskalt.*"
     },
     "night2_flashback_2": {
         "name": "{name}",
@@ -217,7 +219,7 @@
     },
     "night2_flashback_3": {
         "name": "{name}",
-        "text": "*Sätze, die ich nicht senden konnte, stehen in den Notizen des Telefons. 'Klassenlehrer, an Sojeongs Schreibtisch—' 'Auch heute, die Kinder—' Alle brechen in der ersten Zeile ab, und die letzte Bearbeitung ist um 2:17 Uhr morgens.*"
+        "text": "*Als ich anschließend meine Notiz-App öffne, stehen dort lauter angefangene Sätze, die ich nie abgeschickt habe: „Frau Lehrerin, auf Sojeongs Schreibtisch—“ „Heute haben die anderen wieder—“ Alle brechen nach der ersten Zeile ab; zuletzt bearbeitet um 2:17 Uhr nachts.*"
     },
     "night2_flashback_5": {
         "name": "{name}",
@@ -225,19 +227,19 @@
     },
     "night2_flashback_7": {
         "name": "{name}",
-        "text": "*Ich lege meinen zitternden Daumen auf das Papierkorb-Löschen-Symbol, aber ich kann es nicht drücken und den Bildschirm ausschalten.*"
+        "text": "*Ich lege den zitternden Daumen auf das Papierkorb-Symbol, bringe es aber nicht über mich zu tippen, und schließe die Notizen wieder.*"
     },
     "night2_flashback_8": {
         "name": "{name}",
-        "text": "*In der Messenger-Liste, nachdem ich ihn wieder eingeschaltet habe, bleiben die Namen der beiden, auf die ich nicht geantwortet habe, mit einer '1' daneben stehen.*"
+        "text": "*Das darunter noch geöffnete Galerie-Fenster erscheint wieder auf dem Bildschirm. Neben Sojeong, die direkt in die Kamera lächelt, drehe nur ich verlegen den Kopf zur Seite.*"
     },
     "night2_flashback_9": {
         "name": "{name}",
-        "text": "*Ich gehe zurück in die Galerie und öffne das Foto erneut. Neben Sojeong, die direkt in die Kamera lächelt, drehe nur ich verlegen den Kopf zur Seite.*"
+        "text": "*Hastig schließe ich die Galerie und kehre zur Messenger-Liste zurück. Neben den Namen der beiden, denen ich noch nicht geantwortet habe, steht unverändert die Zahl „1“.*"
     },
     "night2_flashback_10": {
         "name": "{name}",
-        "text": "*Ich hole das Messenger-Fenster wieder nach vorn, doch im leeren Eingabefeld blinkt nur der Cursor auf der Stelle.*"
+        "text": "*Ich tippe auf einen der Chats, doch im leeren Eingabefeld blinkt nur der Cursor auf der Stelle.*"
     },
     "night2_end_2": {
         "name": "{name}",
@@ -250,7 +252,7 @@
     },
     "night2_end_4_b": {
         "name": "{name}",
-        "text": "*Ich kann nicht schlafen, also schalte ich das Licht in der Küche ein. Neben der Brotdose für morgen lege ich Reis, Eier und Nori bereit.*"
+        "text": "*Weil ich nicht einschlafen kann, schalte ich in der Küche das Licht an. Neben die Lunchbox für morgen lege ich Reis, Eier und Würstchen bereit.*"
     },
     "night2_end_4_c": {
         "name": "{name}",
@@ -258,7 +260,7 @@
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*Nach langem Schweigen kommt Seoyeons eiskalte Antwort zurück.* Glaub bloß nicht, dass ich über dein Verhalten gerade eben hinwegsehe. Komm mir vorerst nicht unter die Augen und melde dich nicht.",
+        "text": "*Nach langem Schweigen kommt ihre kühle Antwort zurück.* Glaub bloß nicht, du könntest über dein Verhalten und deine Worte gerade eben einfach hinweggehen. Komm mir vorerst nicht unter die Augen und melde dich nicht.",
         "choices": [
             "Sich ohne Ausreden entschuldigen und das Gespräch beenden.",
             "Versuchen, es als Missverständnis zu erklären."
@@ -266,15 +268,15 @@
     },
     "forced_violation_day2_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*Seoyeons Haltung weicht kein bisschen auf.* Deine Entschuldigung habe ich zur Kenntnis genommen. Ungeschehen macht das die Sache trotzdem nicht. Wie gesagt, melde dich vorerst nicht."
+        "text": "*Ihr harter Tonfall weicht kein bisschen auf.* Deine Entschuldigung habe ich zur Kenntnis genommen. Ungeschehen wird es dadurch trotzdem nicht. Wie gesagt: Meld dich vorerst nicht."
     },
     "forced_violation_day2_seoyeon_excuse": {
         "name": "Seoyeon",
-        "text": "*Seoyeon zieht sofort einen klaren Schlussstrich.* Ein Missverständnis? In dem Moment, in dem ich deutlich Nein gesagt habe, war die Grenze für jedes Missverständnis überschritten. Kein Wort mehr."
+        "text": "*Ihre Antwort schneidet mir sofort das Wort ab.* Ein Missverständnis? In dem Moment, als ich deutlich Nein gesagt habe, war jede Grenze für ein Missverständnis überschritten. Kein Wort mehr."
     },
     "forced_violation_day2_after_yuna": {
         "name": "Yuna",
-        "text": "*Nach einer langen, erstarrten Pause kommt Yunas kühle Antwort.* Ich hab gesagt, dass ich das nicht will, und du hast es bis zuletzt ignoriert. Gerade will ich kein einziges Wort mehr mit dir wechseln. Melde dich nicht wieder.",
+        "text": "*Nach einer langen, erstarrten Pause kommt ihre eiskalte Antwort.* Ich habe gesagt, dass ich das nicht will, und du hast es bis zuletzt ignoriert. Gerade will ich kein einziges Wort mit dir wechseln. Melde dich nie wieder.",
         "choices": [
             "Sich ohne Ausreden entschuldigen und das Gespräch beenden.",
             "Versuchen, es als Missverständnis zu erklären."
@@ -286,7 +288,7 @@
     },
     "forced_violation_day2_yuna_excuse": {
         "name": "Yuna",
-        "text": "*Yuna geht gar nicht weiter auf meine Ausrede ein und zieht eine klare Grenze.* Ich habe deutlich Nein gesagt. Ausreden brauchst du mir gar nicht erst zu bringen."
+        "text": "*Auf meine Ausrede geht sie gar nicht erst ein und zieht eine klare Grenze.* Ich habe deutlich Nein gesagt. Mit Ausreden brauchst du mir gar nicht erst zu kommen."
     },
     "forced_violation_day2_after_dain": {
         "name": "Dain",
@@ -298,15 +300,15 @@
     },
     "forced_violation_day2_dain_apologize": {
         "name": "Dain",
-        "text": "*Erst nach einer ganzen Weile hinterlässt Dain eine knappe Antwort.* Schon gut. Für heute reicht's. Ob wir nächstes Mal wieder reden, entscheide ich."
+        "text": "*Erst nach einer ganzen Weile kommt eine knappe Antwort.* Schon gut. Für heute reicht es. Ob wir überhaupt wieder miteinander reden, entscheide ich."
     },
     "forced_violation_day2_dain_excuse": {
         "name": "Dain",
-        "text": "*Dain schneidet mir kühl das Wort ab.* Nein, spar dir die Ausreden. Du warst es doch, der weitergemacht hat, obwohl ich Nein gesagt habe."
+        "text": "*Sie schneidet mir eiskalt das Wort ab.* Nein, spar dir die Ausreden. Du warst es, der weitergemacht hat, obwohl ich Nein gesagt habe."
     },
     "forced_violation_day2_after_teacher": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin zieht mit fester Stimme eine Grenze.* Was du gerade getan hast, hat klar eine Grenze überschritten. Komm nicht näher. Ich behandle das nach den nötigen Verfahren.",
+        "text": "*Mit festem Tonfall zieht sie eine klare Grenze.* Dein Verhalten gerade hat eindeutig eine Grenze überschritten. Komm nicht näher. Das wird nach dem vorgeschriebenen Verfahren behandelt.",
         "choices": [
             "Sich ohne Ausreden entschuldigen und das Gespräch beenden.",
             "Versuchen, es als Missverständnis zu erklären."
@@ -314,15 +316,15 @@
     },
     "forced_violation_day2_teacher_apologize": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin holt kurz Atem und spricht.* Deine Entschuldigung habe ich gehört. Das nötige Verfahren läuft trotzdem nach Vorschrift. Sag nichts weiter."
+        "text": "*Sie holt kurz Atem und spricht.* Deine Entschuldigung habe ich gehört. Das nötige Verfahren läuft trotzdem nach Vorschrift. Sag nichts weiter."
     },
     "forced_violation_day2_teacher_excuse": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin schneidet die Erklärung sofort ab.* Jetzt ist nicht der Moment, Ausreden aufzuzählen. Sag nichts weiter und halt Abstand."
+        "text": "*Sie schneidet mir ruhig, aber bestimmt das Wort ab.* Das ist keine Situation für Ausreden. Sag nichts weiter und halt Abstand."
     },
     "forced_violation_day2_after_nurse": {
         "name": "Schulkrankenschwester",
-        "text": "*Aus dem Gesicht der Schulkrankenschwester verschwindet der spielerische Ausdruck sofort.* Halt von jetzt an Abstand. Was gerade passiert ist, notiere ich so, wie es war, und sage es denen, die es wissen müssen.",
+        "text": "*Jeder spielerische Ausdruck verschwindet sofort aus ihrem Gesicht.* Halt von jetzt an Abstand. Was gerade passiert ist, notiere ich genauso und melde es den zuständigen Stellen.",
         "choices": [
             "Sich ohne Ausreden entschuldigen und das Gespräch beenden.",
             "Versuchen, es als Missverständnis zu erklären."
@@ -330,11 +332,11 @@
     },
     "forced_violation_day2_nurse_apologize": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester antwortet nach einem Moment bestimmt.* Deine Entschuldigung höre ich an. Offizielle Akte und Meldung laufen trotzdem. Das Gespräch heute ist hier zu Ende."
+        "text": "*Nach einem kurzen Moment antwortet sie bestimmt.* Deine Entschuldigung höre ich an. Offizielle Akte und Meldung laufen trotzdem wie vorgesehen. Für heute endet das Gespräch hier."
     },
     "forced_violation_day2_nurse_excuse": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Stimme der Schulkrankenschwester wird noch tiefer.* Glaubst du, es ändert etwas, wenn du es Missverständnis nennst? Ich habe Nein gesagt, und du hast es ignoriert."
+        "text": "*Ihre Stimme sinkt noch tiefer ab.* Glaubst du, es ändert irgendetwas, wenn du es Missverständnis nennst? Ich habe Nein gesagt, und du hast es ignoriert."
     },
     "night2_reply_dain_1_established": {
         "name": "{name}",
@@ -351,6 +353,11 @@
     "night2_reply_yuna_1_first": {
         "name": "{name}",
         "text": "Wenn ich morgen im Nebengebäude vorbeischaue, leihst du mir dann eins deiner Lieblingsbücher? Ich les es auch bis zum Schluss."
+    },
+    "night2_reply_yuna_1_music_check": {},
+    "night2_reply_yuna_1_music": {
+        "name": "{name}",
+        "text": "Übrigens, das Klavierstück, das wir vorhin im Nebengebäude zusammen gehört haben, hatte echt eine tolle Stimmung. Nächstes Mal zeige ich dir auch mal ein Lied nach meinem Geschmack"
     },
     "night2_reply_yuna_4_established": {
         "name": "Yuna",
@@ -370,7 +377,7 @@
     },
     "night2_reply_dain_react_neg": {
         "name": "Dain",
-        "text": "Schon gut. Geh einfach schlafen. *Nur die Ungelesen-Markierung verschwindet, und es kommt keine Antwort mehr.*"
+        "text": "Verstanden. Geh einfach schlafen. *Nur die Ungelesen-Zahl „1“ verschwindet, und es kommt keine Antwort mehr.*"
     },
     "night2_reply_seo_react_neg": {
         "name": "Seoyeon",

@@ -209,7 +209,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "date_yuna_1": {
         "background": "assets/images/background/cafe.png",
         "character": "assets/images/characters/yuna_date_normal.webp",
-        "bgm": "night1.mp3",
+        "bgm": "date.mp3",
         "condition": "route_yuna",
         "affinityGuard": {
             "character": "Yuna",
@@ -349,7 +349,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     },
     "date_yuna_pretty_high_5_c": {
         "background": "assets/images/background/cafe.png",
-        "character": "assets/images/characters/yuna_date_normal.webp",
+        "character": "assets/images/characters/yuna_date_smile.webp",
         "next": "date_yuna_bookstore"
     },
     "date_yuna_pretty_low": {
@@ -452,7 +452,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "date_yuna_end_b"
     },
     "date_yuna_end_b": {
-        "background": "assets/images/background/street.png",
+        "background": "assets/images/background/bookstore.png",
         "character": "assets/images/characters/yuna_date_normal.webp",
         "next": "date_yuna_end_c"
     },
@@ -574,7 +574,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
                 }
             },
             {
-                "next": "date_dain_bright",
+                "next": "date_dain_trap_rude",
                 "stats": {
                     "Dain": {
                         "affinity": -4
@@ -582,7 +582,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
                 }
             },
             {
-                "next": "date_dain_bright",
+                "next": "date_dain_trap_rude",
                 "stats": {
                     "Dain": {
                         "affinity": -5
@@ -590,6 +590,11 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
                 }
             }
         ]
+    },
+    "date_dain_trap_rude": {
+        "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/dain_date_pout.webp",
+        "next": "date_dain_to_arcade"
     },
     "date_dain_pretty_high": {
         "background": "assets/images/background/school_back.png",
@@ -683,7 +688,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     },
     "date_dain_knee": {
         "background": "assets/images/background/arcade.png",
-        "character": "assets/images/characters/dain_date_laugh.webp",
+        "character": "assets/images/characters/dain_date_sad.webp",
         "next": "date_dain_knee_2"
     },
     "date_dain_knee_2": {
@@ -713,12 +718,12 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     },
     "date_dain_shop_3_b": {
         "background": "assets/images/background/street.png",
-        "character": "assets/images/characters/dain_date_normal.webp",
+        "character": "assets/images/characters/dain_date_sweat.webp",
         "next": "date_dain_end"
     },
     "date_dain_end": {
         "background": "assets/images/background/street.png",
-        "character": "assets/images/characters/dain_date_sweat.webp",
+        "character": "assets/images/characters/dain_date_soft_smile.webp",
         "next": "date_dain_end_b"
     },
     "date_dain_end_b": {
@@ -728,7 +733,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     },
     "date_dain_end_c": {
         "background": "assets/images/background/street.png",
-        "character": "assets/images/characters/dain_date_sweat.webp",
+        "character": "assets/images/characters/dain_date_shy.webp",
         "next": "pre_confess_minsu"
     },
     "pre_confess_minsu": {
@@ -757,7 +762,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/room_my_day.webp",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_sad.png",
+                "src": "assets/images/characters/seyoun_date_sad.webp",
                 "opacity": 0.35
             }
         },
@@ -796,7 +801,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "day4_harem_fallout_3",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_date_normal.webp",
                 "opacity": 0.35
             }
         },
@@ -806,11 +811,11 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/room_my_day.webp",
         "characters": {
             "left": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_date_normal.webp",
                 "opacity": 0.35
             },
             "right": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_date_normal.webp",
                 "opacity": 0.35
             }
         },

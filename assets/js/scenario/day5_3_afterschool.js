@@ -431,6 +431,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "after5_hidden_route_choice_check": {
         "background": "assets/images/background/school_back.png",
         "character": null,
+        "routeBeforeRender": true,
         "branches": [
             { "condition": "day4_confession_accepted", "next": "ending_start" },
             { "condition": "day4_waited", "next": "after5_hidden_route_choice" },
@@ -588,10 +589,15 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "next": "after5_last_chance_yuna_aff_check"
             },
             {
-                "next": "after5_last_chance_choice"
+                "next": "after5_last_chance_no_route"
             }
         ],
         "routeBeforeRender": true
+    },
+    "after5_last_chance_no_route": {
+        "background": "assets/images/background/school_back.png",
+        "character": null,
+        "next": "ending_start"
     },
     "after5_last_chance_seo_history_check": {
         "background": "assets/images/background/school_back.png",
@@ -851,7 +857,6 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "after5_last_chance_choice": {
         "background": "assets/images/background/school_back.png",
-        "character": null,
         "choices": [
             { "next": "after5_confess_yes", "setFlags": ["day5_confessed"] },
             { "next": "after5_confess_no" },
@@ -895,12 +900,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "after5_confess_yes": {
         "background": "assets/images/background/school_back.png",
-        "character": null,
         "next": "after5_confess_yes_2"
     },
     "after5_confess_yes_2": {
         "background": "assets/images/background/school_back.png",
-        "character": null,
         "branches": [
             { "condition": "route_seoyeon", "next": "after5_confess_aff_seo" },
             { "condition": "route_dain", "next": "after5_confess_aff_dain" },
@@ -934,6 +937,21 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "after5_confess_react_seo": {
         "background": "assets/images/background/school_back.png",
         "character": "assets/images/characters/seyoun_shy.png",
+        "next": "after5_confess_react_seo_b"
+    },
+    "after5_confess_react_seo_b": {
+        "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/seyoun_very_shy.png",
+        "next": "after5_confess_react_seo_c"
+    },
+    "after5_confess_react_seo_c": {
+        "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/seyoun_laugh.png",
+        "next": "after5_confess_react_seo_d"
+    },
+    "after5_confess_react_seo_d": {
+        "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/seyoun_soft_smile.png",
         "next": "ending_start"
     },
     "after5_confess_react_seo_low": {
@@ -966,7 +984,22 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "after5_confess_react_dain": {
         "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/dain_shy.png",
+        "next": "after5_confess_react_dain_b"
+    },
+    "after5_confess_react_dain_b": {
+        "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/dain_shy.png",
+        "next": "after5_confess_react_dain_c"
+    },
+    "after5_confess_react_dain_c": {
+        "background": "assets/images/background/school_back.png",
         "character": "assets/images/characters/dain_laugh.png",
+        "next": "after5_confess_react_dain_d"
+    },
+    "after5_confess_react_dain_d": {
+        "background": "assets/images/background/school_back.png",
+        "character": "assets/images/characters/dain_soft_smile.png",
         "next": "ending_start"
     },
     "after5_confess_react_dain_low": {
@@ -1449,10 +1482,40 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "day5_haeun_fallback": {
         "background": "assets/images/background/park.png",
         "character": "assets/images/characters/haeun_sad.png",
-        "next": "after5_original_start",
+        "next": "day5_haeun_fallback_after",
         "clearFlags": [
             "haeun_route_selected"
         ]
+    },
+    "day5_haeun_fallback_after": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "haeun_switch_declared",
+                "next": "day5_haeun_fallback_solo"
+            },
+            {
+                "next": "day5_haeun_fallback_return"
+            }
+        ]
+    },
+    "day5_haeun_fallback_solo": {
+        "background": "assets/images/background/park.png",
+        "character": null,
+        "clearFlags": [
+            "isDating_Seoyeon",
+            "isDating_Yuna",
+            "isDating_Dain",
+            "isDating_Teacher",
+            "isDating_Nurse",
+            "day4_confession_accepted"
+        ],
+        "next": "ending_start"
+    },
+    "day5_haeun_fallback_return": {
+        "background": "assets/images/background/school_hallway.png",
+        "character": null,
+        "next": "after5_original_start"
     },
     "day5_ending_haeun": {
         "background": "assets/images/background/ending_perfect_haeun.png",

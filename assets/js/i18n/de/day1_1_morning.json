@@ -1,11 +1,11 @@
 {
     "start": {
         "name": "{name}",
-        "text": "*April, Kirschblütenblätter vor dem Schultor verwehen. Ich glätte den Kragen meiner neuen Uniform und ordne den Rucksack mit meinen Überweisungsunterlagen.*"
+        "text": "*Vor dem fremden Schultor. Ich streiche mir den noch ungewohnten Kragen der neuen Uniform glatt und richte den Rucksackriemen auf meiner Schulter.*"
     },
     "start_again": {
         "name": "{name}",
-        "text": "*Ein plötzlicher Schwindel überkommt mich, und ich stütze mich am Torpfosten ab. Schwer atmend warte ich, bis sich mein flauer Magen beruhigt.*"
+        "text": "*Wohl weil ich kaum geschlafen und auch das Frühstück ausgelassen habe, dreht sich vor meinen Augen alles leicht. Ich stütze mich am Torpfosten ab und warte, bis sich mein flauer Magen beruhigt.*"
     },
     "start_3": {
         "name": "{name}",
@@ -24,16 +24,16 @@
         "text": "Bist du der Neue, der heute gekommen ist? {name}, richtig?"
     },
     "seoyeon_meet_2": {
-        "name": "Seoyeon",
-        "text": "Freut mich, {name}. Ich bin Seoyeon, die Schülersprecherin. *Sie setzt einen leichten Haken neben meinen Namen auf der Liste am Klemmbrett.*"
+        "name": "{name}",
+        "text": "Ja, stimmt. Aber wir kennen uns doch noch gar nicht – woher wusstest du meinen Namen?"
     },
     "seoyeon_meet_3": {
-        "name": "{name}",
-        "text": "Stimmt. Wir kennen uns doch noch gar nicht – wie hast du mich sofort erkannt?"
+        "name": "Seoyeon",
+        "text": "Freut mich, {name}. Ich bin Seoyeon, die Schülersprecherin. *Sie setzt auf der Liste am Klemmbrett einen leichten Haken neben meinen Namen.*"
     },
     "seoyeon_meet_4": {
         "name": "Seoyeon",
-        "text": "Wer sonst würde in einer nagelneuen Uniform zögernd vorm Schultor stehen? Neue Schüler in Empfang zu nehmen gehört eben auch zu meinen Aufgaben."
+        "text": "Wer sonst würde in einer nagelneuen Uniform zögernd vorm Schultor stehen? Die Liste der neuen Schüler und den Lageplan habe ich vorher schon bekommen."
     },
     "seoyeon_meet_5": {
         "name": "Seoyeon",
@@ -49,7 +49,7 @@
     },
     "seoyeon_meet_8": {
         "name": "Seoyeon",
-        "text": "So, gehen wir. *Als Seoyeon sich umdreht, streift vom Kragen ihres Uniformhemds ein leichter Duft von sonnengetrocknetem Weichspüler herüber.*"
+        "text": "So, gehen wir. *Als sie sich umdreht, weht von ihrem Uniformkragen ein leichter Duft nach frischem Weichspüler herüber.*"
     },
     "seoyeon_choice": {
         "name": "{name}",
@@ -66,39 +66,39 @@
     },
     "choice_dismiss_2": {
         "name": "Seoyeon",
-        "text": "Wenn du das möchtest, schleppe ich dich nicht mit. Klasse 3-2 liegt im 3. Stock des Hauptgebäudes ganz rechts am Flurende – und falls du mittags noch nichts vorhast, komm aufs Dach."
+        "text": "Wenn du das möchtest, schleppe ich dich nicht mit. Klasse 3-2 liegt im 3. Stock des Hauptgebäudes ganz rechts am Flurende. Wenn dir etwas unklar ist, komm ins Schülerratszimmer im 2. Stock."
     },
     "choice_dismiss_3": {
-        "name": "Seoyeon",
-        "text": "*Sie hält das Klemmbrett fest an der Brust und steigt mit ruhigem Schritt die Treppe innerhalb des Tors hinauf.*"
+        "name": "{name}",
+        "text": "*Mit dem Klemmbrett im Arm geht Seoyeon ruhigen, festen Schrittes zur Treppe des Hauptgebäudes.*"
     },
     "choice_flirt_1": {
-        "name": "Seoyeon",
-        "text": "*Sie bleibt stehen, dreht sich halb um, und hinter den klaren Brillengläsern biegen sich ihre Augenwinkel ganz leicht.*"
+        "name": "{name}",
+        "text": "*Seoyeon bleibt stehen, dreht sich um und lächelt hinter ihrer Brille leicht mit den Augen.*"
     },
     "choice_flirt_2": {
         "name": "Seoyeon",
-        "text": "Schon am ersten Tag Luft für Witze. Deinen Namen merk ich mir dadurch auf Anhieb."
+        "text": "Schon am ersten Tag ganz schön schlagfertig. Deinen Namen merke ich mir jedenfalls sofort."
     },
     "choice_flirt_3": {
         "name": "{name}",
-        "text": "Oh, vergibst du etwa gerade Punkte für den ersten Eindruck?"
+        "text": "Das nehme ich mal als Kompliment. Immerhin habe ich es am ersten Tag nicht gleich verdorben."
     },
     "choice_flirt_4": {
         "name": "Seoyeon",
-        "text": "Na ja. Die Stimmung an der Schule kennst du anscheinend noch nicht, aber für den ersten Eindruck kann ich ziemlich großzügig Punkte geben."
+        "text": "Na ja. Du kennst die Stimmung an dieser Schule sicher noch gar nicht, und trotzdem trittst du ganz schön selbstsicher auf."
     },
     "choice_flirt_5": {
         "name": "{name}",
-        "text": "Großzügige Punkte von der Schülersprecherin? Fühl mich geehrt."
+        "text": "Ist das nicht besser, als vor Nervosität ganz steif dazustehen?"
     },
     "choice_flirt_6": {
         "name": "Seoyeon",
-        "text": "Mal sehen, ob du in einer Woche immer noch so locker lächeln kannst."
+        "text": "Mal sehen, ob du in einer Woche immer noch so gelassen reden kannst."
     },
     "choice_flirt_7": {
         "name": "Seoyeon",
-        "text": "Wir kommen zu spät. Beeil dich und komm mit. *Seoyeon dreht den Kopf weg und geht einen Schritt voraus.*"
+        "text": "Wir kommen zu spät. Beeil dich und komm mit. *Sie wendet den Kopf leicht ab und geht einen Schritt voraus.*"
     },
     "choice_joke_1": {
         "name": "Seoyeon",
@@ -110,11 +110,11 @@
     },
     "choice_joke_3": {
         "name": "Seoyeon",
-        "text": "Neben mir wird das Schulleben wenigstens nicht langweilig."
+        "text": "Streng? Vernünftig würde ich sagen. So, komm hier entlang."
     },
     "hallway_1": {
         "name": "Seoyeon",
-        "text": "Du musst nicht langsamer werden, nur weil mich die anderen grüßen. Bleib einfach in meinem Schritttempo. *Die Grüße auf dem Flur erwidert sie nur mit einem leichten Heben der Hand.*"
+        "text": "Beachte die anderen im Vorbeigehen nicht weiter und bleib einfach in meinem Tempo. *Auf die vielen Grüße der Schüler auf dem Flur hebt sie nur leicht die Hand.*"
     },
     "hallway_3": {
         "name": "Seoyeon",
@@ -137,16 +137,16 @@
         "text": "*Das helle Klingeln des Schlüsselbunds bricht in ihrer Hand abrupt ab.* Du bist schneller von Begriff, als ich dachte."
     },
     "hallway_6_c": {
-        "name": "Seoyeon",
-        "text": "*Sie hebt leicht einen Mundwinkel und steckt den Schlüssel statt einer Antwort wieder tief in die Tasche.*"
+        "name": "{name}",
+        "text": "*Seoyeon hebt leicht einen Mundwinkel und steckt den Schlüssel statt einer Antwort wieder tief in die Tasche.*"
     },
     "hallway_7": {
         "name": "Seoyeon",
-        "text": "Ach ja, falls du heute Mittag noch keinen festen Platz hast – willst du mit auf das Dach kommen, von dem ich eben gesprochen habe?"
+        "text": "Das zeige ich dir ein anderes Mal, wenn sich die Gelegenheit ergibt. Erst einmal musst du den Vormittagsunterricht überstehen."
     },
     "hallway_8": {
         "name": "{name}",
-        "text": "*Seoyeon bleibt stehen, wendet den Blick leicht ab und deutet mit der Fingerspitze auf das von der Morgensonne beschienene Klassenschild.*"
+        "text": "*Seoyeon bleibt stehen und deutet mit der Fingerspitze auf das Klassenschild mit der Aufschrift „3-2“.*"
     },
     "hallway_10": {
         "name": "Seoyeon",
@@ -154,15 +154,15 @@
     },
     "hallway_11": {
         "name": "{name}",
-        "text": "Auf dem Dach also – bekomme ich in der Mittagspause etwa auch eine Eins-zu-eins-Betreuung?"
+        "text": "Heute Morgen hast du dir ja richtig Zeit für die Führung genommen. Sehen wir uns in der Mittagspause wieder?"
     },
     "hallway_12": {
         "name": "Seoyeon",
-        "text": "Mal sehen, ob du die Stunden heute Vormittag gut durchhältst."
+        "text": "Wenn sich beim Schülerrat nichts staut, laufen wir uns bestimmt auf dem Flur über den Weg. Halt dich im Vormittagsunterricht wacker."
     },
     "hallway_13": {
         "name": "Seoyeon",
-        "text": "*Halb umgedreht hebt Seoyeon kurz ihr Klemmbrett zum Gruß.* Bis zum Mittagessen."
+        "text": "*Halb umgedreht hebt sie kurz ihr Klemmbrett zum Gruß.* Bis später dann."
     },
     "hallway_13_b": {
         "name": "{name}",
@@ -198,15 +198,15 @@
     },
     "classroom_dain_2": {
         "name": "Dain",
-        "text": "Hier rüber, hier rüber! *Ein Mädchen mit kurzen braunen Haaren und Volleyballuniform steht auf und winkelt lebhaft.*"
+        "text": "Hier rüber, hier rüber! *Ein Mädchen mit kurzen braunen Haaren in Volleyballuniform steht von seinem Platz auf und winkt ausgelassen.*"
     },
     "classroom_dain_3": {
         "name": "Klassenlehrerin",
-        "text": "Dain, dämpf am Morgen die Stimme. Und die Hallenuniform ziehst du im Klassenzimmer aus, das habe ich gesagt."
+        "text": "Dain, dämpf am Morgen die Stimme. Und im Klassenzimmer ziehst du bitte die Schuluniform an, das habe ich dir schon gesagt."
     },
     "classroom_dain_4": {
         "name": "Dain",
-        "text": "Ach, Frau Lehrerin, echt. Das ist das bequemste Ding auf der Welt! Egal, Neuer, ich freu mich riesig!"
+        "text": "Ach, Frau Lehrerin, echt! Das hier ist nun mal am bequemsten! Jedenfalls – riesig schön, dass du da bist, Neuer!"
     },
     "classroom_dain_5": {
         "name": "Dain",
@@ -221,7 +221,7 @@
         "text": "Was machst du, wenn du die ganze Energie jetzt schon verbrauchst? Zur 1. Stunde hat es noch nicht mal geklingelt."
     },
     "classroom_dain_5_d": {
-        "name": "Klassenlehrerin",
+        "name": "{name}",
         "text": "*Mit einem kurzen Seufzer runzelt die Klassenlehrerin leicht die Stirn und schlägt das Klassenbuch auf.*"
     },
     "classroom_yuna_1": {
@@ -231,10 +231,10 @@
     "classroom_yuna_2": {},
     "classroom_yuna_4": {
         "name": "{name}",
-        "text": "*Ein Schüler aus der vorderen Reihe streift meinen Ärmel und flüstert: „Sprich sie lieber nicht an. Über die gehen ziemlich unheimliche Gerüchte um.“ Selbst im Gemurmel blättert das Mädchen am Fenster in gleichmäßigem Takt weiter.*"
+        "text": "*Selbst mitten im Stimmengewirr rundherum hebt das Mädchen am Fenster nicht den Kopf und blättert in gleichmäßigem Takt weiter.*"
     },
     "classroom_seat_1": {
-        "name": "Klassenlehrerin",
+        "name": "{name}",
         "text": "*Die Klassenlehrerin klappt das Klassenbuch zu und deutet auf einen freien Platz weiter hinten in der Fensterreihe.*"
     },
     "classroom_seat_2": {
@@ -247,7 +247,7 @@
     },
     "classroom_minsu_2": {
         "name": "Minsu",
-        "text": "Hey, Neuer, ausgerechnet den Platz hast du erwischt. Mach dich ab heute lieber auf was gefasst."
+        "text": "Hi, ich bin Minsu vor dir. Aber sag mal, ausgerechnet den Platz daneben hast du erwischt? Mach dich ab heute auf einiges gefasst."
     },
     "classroom_minsu_3": {
         "name": "{name}",
@@ -259,7 +259,7 @@
     },
     "classroom_dain_talk_1": {
         "name": "{name}",
-        "text": "*Auf dem Namensschild des Jungen vor mir, der sich grinsend wieder umdreht, ist der Name „Minsu“ zu erkennen.*"
+        "text": "*Kaum dreht sich Minsu weg, rückt der Stuhl neben mir schon näher, als hätte sie nur darauf gewartet.*"
     },
     "classroom_dain_talk_2": {
         "name": "Dain",
@@ -287,7 +287,7 @@
     },
     "classroom_dain_talk_8": {
         "name": "Dain",
-        "text": "Na, willst du es zusammen versuchen? *Dains Zeigefinger skizziert auf der Maserung meines Schreibtisches ein kleines Volleyballfeld und eine Netzlinie.*"
+        "text": "Na, willst du es zusammen versuchen? *Mit dem Finger zeichnet sie rasch ein kleines Volleyballfeld auf meinen Schreibtisch.*"
     },
     "classroom_yuna_note_1": {
         "name": "{name}",
@@ -299,10 +299,10 @@
     },
     "classroom_yuna_note_5": {
         "name": "{name}",
-        "text": "*Als ich noch einmal zurückblicke, lässt Yuna ihre Hand leise wieder unter den Tisch sinken.*"
+        "text": "*Ich falte den Zettel zusammen und stecke ihn ein. Als ich nach hinten blicke, tut Yuna so, als wäre nichts gewesen, und blättert weiter.*"
     },
     "classroom_yuna_note_6": {
         "name": "{name}",
-        "text": "*Das Klingeln zur ersten Stunde erfüllt das Klassenzimmer. Zwischen dem stillen Blick hinter mir und Dains lebhafter Energie neben mir beginnt mein erster Schultag.*"
+        "text": "*In dem Moment klingelt es zur ersten Stunde. Ich hole das Lehrbuch aus der Tasche und lege es auf den Tisch.*"
     }
 }

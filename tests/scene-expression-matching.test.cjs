@@ -27,7 +27,7 @@ test('fixed free-talk openings preserve their authored tone and outfit', () => {
     const expected = {
         lunch_seo_freetalk: 'seyoun_soft_smile.png',
         lunch_dain_freetalk: 'dain_smile.png',
-        wall_seo_freetalk: 'seyoun_cry.png',
+        wall_seo_freetalk: 'seyoun_date_cry.webp',
         after3_dain_freetalk: 'dain_relieved.png',
         day5_seo_ending_freetalk_late_good: 'seyoun_soft_smile.png',
         day5_dain_ending_freetalk_true_love: 'dain_smile.png',

@@ -96,7 +96,7 @@ test('PERFECT endings include route-specific agency codas', () => {
     }
 });
 
-test('all seven locales contain the new scenes and distinct failure labels', () => {
+test('all nine locales contain the new scenes and distinct failure labels', () => {
     const required = {
         day5_1_morning: ['morning5_sojeong_1', 'morning5_sojeong_2', 'morning5_sojeong_3', 'morning5_sojeong_4', 'morning5_sojeong_5'],
         day5_2_lunch: ['tour_seo_event_1', 'tour_seo_event_5', 'tour_yuna_event_1', 'tour_yuna_event_5', 'tour_dain_event_1', 'tour_dain_event_5'],
@@ -109,8 +109,18 @@ test('all seven locales contain the new scenes and distinct failure labels', () 
             for (const key of keys) assert.ok(data[key]?.text?.trim(), `${code}/${file}:${key}`);
         }
         const endings = locale(code, 'day5_4_night');
-        assert.equal(endings.confess_fail_5.text, code === 'zh' ? '─── 告白被拒结局 ───' : '─── CONFESSION REJECTED END ───');
-        assert.equal(endings.harem_8.text, code === 'zh' ? '─── 未解结局 ───' : '─── UNRESOLVED END ───');
+        const expectedConfessFail = code === 'zh'
+            ? '─── 告白被拒结局 ───'
+            : code === 'zh-tw'
+                ? '─── 告白被拒結局 ───'
+                : '─── CONFESSION REJECTED END ───';
+        const expectedHarem = code === 'zh'
+            ? '─── 未解结局 ───'
+            : code === 'zh-tw'
+                ? '─── 未解結局 ───'
+                : '─── UNRESOLVED END ───';
+        assert.equal(endings.confess_fail_5.text, expectedConfessFail);
+        assert.equal(endings.harem_8.text, expectedHarem);
     }
 });
 

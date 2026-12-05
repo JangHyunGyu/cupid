@@ -275,7 +275,11 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "next": "tour_yuna_1_check"
             },
             {
+                "condition": "route_seoyeon",
                 "next": "tour_seo_1"
+            },
+            {
+                "next": "after5_start"
             }
         ]
     },
@@ -311,7 +315,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_seoyeon_escalation_delay": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/seyoun_pout.png",
+        "character": "assets/images/characters/seyoun_cold.png",
         "next": "day5_haeun_seoyeon_group_talk",
         "stats": {
             "Seoyeon": {
@@ -1119,7 +1123,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_co_dain_3": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_angry.png",
+        "character": "assets/images/characters/dain_sad.png",
         "next": "after5_start"
     },
     "tour_seo_1": {
@@ -1319,7 +1323,25 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "tour_yuna_event_1": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
         "character": null,
+        "branches": [
+            {
+                "condition": "yuna_trust_broken",
+                "next": "tour_yuna_event_broken"
+            },
+            {
+                "next": "tour_yuna_event_1_b"
+            }
+        ]
+    },
+    "tour_yuna_event_1_b": {
+        "background": "assets/images/background/annex_exhibit_hallway.png",
+        "character": null,
         "next": "tour_yuna_event_2"
+    },
+    "tour_yuna_event_broken": {
+        "background": "assets/images/background/annex_exhibit_hallway.png",
+        "character": "assets/images/characters/yuna_sad.png",
+        "next": "tour_yuna_2"
     },
     "tour_yuna_event_2": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
@@ -1538,7 +1560,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_dain_12": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_sad.png",
+        "character": "assets/images/characters/dain_shy.png",
         "next": "tour_dain_13"
     },
     "tour_dain_13": {

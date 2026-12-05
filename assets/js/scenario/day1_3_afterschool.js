@@ -60,8 +60,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "choices": [
             { "next": "after1_jealousy_seo_honest", "stats": {"Dain":{"affinity":-2}}, "setFlags": ["day1_honest_to_dain"] },
             { "next": "after1_jealousy_seo_lie", "setFlags": ["day1_lied_to_dain"] },
-            { "next": "after1_jealousy_seo_honest", "stats": {"Dain":{"affinity":-3}} },
-            { "next": "after1_jealousy_seo_honest", "stats": {"Dain":{"affinity":-4}} }
+            { "next": "after1_jealousy_seo_tease", "stats": {"Dain":{"affinity":-3}} },
+            { "next": "after1_jealousy_seo_tease", "stats": {"Dain":{"affinity":-4}} }
         ]
     },
     "after1_jealousy_seo_honest": {
@@ -82,6 +82,11 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after1_jealousy_seo_lie_2": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/dain_laugh.png",
+        "next": "after1_jealousy_seo_yuna"
+    },
+    "after1_jealousy_seo_tease": {
+        "background": "assets/images/background/school_hallway.png",
+        "character": "assets/images/characters/dain_pout.png",
         "next": "after1_jealousy_seo_yuna"
     },
     "after1_jealousy_seo_yuna": {
@@ -179,6 +184,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "branches": [
             { "condition": "ate_lunch_seoyeon", "next": "after_end" },
             { "condition": "chose_seoyeon_lunch", "next": "after_end" },
+            { "condition": "chose_dain_lunch", "next": "after_end" },
             { "next": "after_miss_seoyeon_1" }
         ]
     },
@@ -226,6 +232,10 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
             },
             {
                 "condition": "chose_seoyeon_lunch",
+                "next": "after_end"
+            },
+            {
+                "condition": "chose_dain_lunch",
                 "next": "after_end"
             },
             {
@@ -430,8 +440,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "choices": [
             { "next": "after_homeroom_honest_choice2a", "stats": {"Teacher":{"affinity":8}} },
             { "next": "after_homeroom_honest_choice2b", "stats": {"Teacher":{"affinity":-2}} },
-            { "next": "after_homeroom_honest_choice2b", "stats": {"Teacher":{"affinity":-4}} },
-            { "next": "after_homeroom_honest_choice2b", "stats": {"Teacher":{"affinity":-5}} }
+            { "next": "after_homeroom_honest_choice2c", "stats": {"Teacher":{"affinity":-4}} },
+            { "next": "after_homeroom_honest_choice2c", "stats": {"Teacher":{"affinity":-5}} }
         ]
     },
     "after_homeroom_honest_choice2a": {
@@ -452,6 +462,11 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_homeroom_honest_choice2b_b": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_smile.png",
+        "next": "after_homeroom_honest_7"
+    },
+    "after_homeroom_honest_choice2c": {
+        "background": "assets/images/background/teacher_office.png",
+        "character": "assets/images/characters/teacher_normal.png",
         "next": "after_homeroom_honest_7"
     },
     "after_homeroom_honest_7": {
@@ -499,9 +514,14 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "choices": [
             { "next": "after_hidden_nurse_intro_b" },
             { "next": "after_nurse_skip", "stats": {"Nurse":{"affinity":0}} },
-            { "next": "after_hidden_nurse_intro_b", "stats": {"Nurse":{"affinity":-3}} },
-            { "next": "after_hidden_nurse_intro_b", "stats": {"Nurse":{"affinity":-4}} }
+            { "next": "after_nurse_d1_excuse", "stats": {"Nurse":{"affinity":-3}} },
+            { "next": "after_nurse_d1_excuse", "stats": {"Nurse":{"affinity":-4}} }
         ]
+    },
+    "after_nurse_d1_excuse": {
+        "background": "assets/images/background/nurse_room.png",
+        "character": null,
+        "next": "after_nurse_d1_cool"
     },
     "after_hidden_nurse_intro_b": {
         "background": "assets/images/background/school_hallway.png",

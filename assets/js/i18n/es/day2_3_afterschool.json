@@ -1,7 +1,7 @@
 {
     "hidden_nurse_d2_low": {
         "name": "Enfermera",
-        "text": "*Al abrir la puerta de la enfermería, la enfermera cierra la ficha que estaba leyendo.* Si no es un tratamiento que de verdad necesites, ahora mismo me cuesta alargar la charla. Vuelve a clase."
+        "text": "*Al abrir la puerta, cierra la ficha que estaba leyendo.* Si no es una cura que necesites de verdad, ahora mismo no puedo alargar la charla. Vete ya a casa."
     },
     "hidden_nurse_d2_neg": {
         "name": "Enfermera",
@@ -57,13 +57,53 @@
             "Si es usted quien me cura, hacerse daño no parece tan malo."
         ]
     },
+    "after2_nurse_nope_transition": {
+        "name": "{name}",
+        "text": "*Mientras ordeno la taquilla del fondo del aula, me rozo fuerte el codo con el borde metálico viejo. En la zona que escuece asoman unas gotitas rojas de sangre.*"
+    },
+    "hidden_nurse_d2_nope_1": {
+        "name": "{name}",
+        "text": "*Abro la puerta de la enfermería, entro y me subo la manga. Por suerte no es un corte profundo, pero sigue saliendo algo de sangre.*"
+    },
+    "hidden_nurse_d2_nope_2": {
+        "name": "Enfermera",
+        "text": "*Cierra la ficha clínica y alza la vista; al verme el codo, suaviza la mirada.* Anda, eres el alumno nuevo de ayer. ¿Cómo te has raspado el codo?"
+    },
+    "hidden_nurse_d2_nope_3": {
+        "name": "{name}",
+        "text": "Estaba ordenando la taquilla y me rocé con el borde metálico."
+    },
+    "hidden_nurse_d2_nope_4": {
+        "name": "Enfermera",
+        "text": "Es fácil hacerse daño cuando uno va con prisas en un aula nueva. Ven aquí y siéntate."
+    },
+    "hidden_nurse_d2_nope_5": {
+        "name": "Enfermera",
+        "text": "*Coloca una toalla limpia bajo el codo, limpia alrededor con un algodón con antiséptico y saca una tirita impermeable nueva.* Te va a escocer un poco."
+    },
+    "hidden_nurse_d2_nope_6": {
+        "name": "{name}",
+        "text": "*En el cajón abierto para guardar las tijeras veo una libreta verde claro descolorida, medio abierta. En cuanto distingo en lo alto de la primera página las palabras «Para ti, desde aquel día—», el cajón se cierra.*"
+    },
+    "hidden_nurse_d2_nope_7": {
+        "name": "Enfermera",
+        "text": "*Apoya la palma sobre el tirador del cajón y me mira.* Haz como que no has visto eso de refilón. Por mucho que mires, no pienso abrirlo."
+    },
     "hidden_nurse_d2_choice1_a": {
         "name": "Enfermera",
-        "text": "Sí. En una articulación que se mueve siempre hay que pegarlo en el sentido de la piel. Así no se arranca aunque te muevas."
+        "text": "Sí. Cuando estaba en urgencias del hospital, como los pacientes se mueven mucho, lo básico era calcular hacia dónde dobla cada articulación antes de poner el vendaje."
     },
     "hidden_nurse_d2_choice1_b": {
         "name": "Enfermera",
-        "text": "Claro, que este es mi trabajo. Si te lo pego de cualquier manera y se te cae otra vez en clase, el que lo pasa mal eres tú."
+        "text": "Claro, que este es mi trabajo. Si te lo pego de cualquier manera y se te despega camino a casa, el que lo pasa mal eres tú."
+    },
+    "hidden_nurse_d2_choice1_c": {
+        "name": "Enfermera",
+        "text": "*Deja el tono bromista y marca el límite con calma.* A cualquier otro alumno que venga herido lo atiendo igual. No digas cosas que puedan malinterpretarse."
+    },
+    "hidden_nurse_d2_choice1_d": {
+        "name": "Enfermera",
+        "text": "*Tras las gafas, su mirada se vuelve firme.* Ni en broma digas que no pasa nada por hacerse daño. Lo que duele, duele."
     },
     "hidden_nurse_d2_6": {
         "name": "{name}",
@@ -83,9 +123,18 @@
             "Puede contármelo todo a mí."
         ]
     },
-    "hidden_nurse_d2_choice2_a": {
+    "hidden_nurse_d2_choice2_a": {},
+    "hidden_nurse_d2_choice2_a_pe": {
         "name": "Enfermera",
-        "text": "*Da unos toques con el índice en el frente del cajón cerrado.* Si ya te conté hasta el secreto de que me gusta el cacao, con eso basta. De hoy no hay más secretos."
+        "text": "*Da unos toques con el índice en el frente del cajón cerrado.* Si ya te conté el secreto de que me gusta el cacao, con eso basta. Por hoy no hay más secretos."
+    },
+    "hidden_nurse_d2_choice2_a_nope": {
+        "name": "Enfermera",
+        "text": "*Da unos toques con el índice en el frente del cajón cerrado.* En compensación te cuento un secreto mío: prefiero mil veces el cacao al café. ¡Con esto cerramos los secretos de hoy!"
+    },
+    "hidden_nurse_d2_choice2_evade": {
+        "name": "Enfermera",
+        "text": "*Se mete las manos en los bolsillos de la bata y retrocede un paso.* Sí, lo más limpio es dejarlo como si no lo hubieras visto. No le des vueltas, termino de recoger."
     },
     "hidden_nurse_d2_choice2_b": {
         "name": "Enfermera",
@@ -93,12 +142,12 @@
     },
     "hidden_nurse_d2_8": {
         "name": "Enfermera",
-        "text": "Venga. Este lo he pegado mucho más firme. Esta noche, de verdad, que no le toque el agua."
+        "text": "Listo, ya está pegada. Esta noche ten mucho cuidado de que no se moje."
     },
     "hidden_nurse_d2_9": {},
     "after2_choice": {
         "name": "{name}",
-        "text": "*El atardecer empieza a teñir la ventana del aula después de clases. ¿Adónde debería ir?*",
+        "text": "*El atardecer empieza a teñir el cielo tras la ventana del pasillo después de clase. ¿Adónde voy?*",
         "choices": [
             "Al gimnasio (Dain)",
             "A la sala del consejo (Seoyeon)",
@@ -115,11 +164,11 @@
     },
     "after2_dain_3": {
         "name": "{name}",
-        "text": "Hace ni cinco minutos que sonó el timbre y bajé enseguida, ¿cómo va a ser llegar tarde?"
+        "text": "En cuanto recibí tu mensaje bajé enseguida, ¿cómo va a ser llegar tarde?"
     },
     "after2_dain_4": {
         "name": "Dain",
-        "text": "¡Yo sabía que vendrías, así que llevo esperando desde hace 10 minutos!"
+        "text": "¡Yo bajé corriendo en cuanto acabó la tutoría, calenté y todo mientras te esperaba!"
     },
     "after2_dain_5": {
         "name": "{name}",
@@ -159,7 +208,7 @@
     },
     "after2_dain_9_f": {
         "name": "Dain",
-        "text": "¡Uf, uf, 3 a 2, ganaste tú! ¡Fin del partido! *Dain se levanta jadeando, se frota sin pensar la rodilla derecha una vez y pasa el marcador.*"
+        "text": "*Tras remontar el último punto hasta el 3 a 2, se frota sin pensar la rodilla derecha mientras recupera el aliento.* Uf, uf... ¡Victoria tuya! ¡Fin del partido!"
     },
     "after2_dain_12": {
         "name": "Dain",
@@ -183,7 +232,7 @@
     },
     "after2_dain_skinship_1": {
         "name": "Dain",
-        "text": "¡Buen rally! Seguiste recibiendo así, así me involucré aún más. *La palma caliente de Dain golpeó la mía y solo se apartó de mi mano un latido después.*"
+        "text": "¡Buen rally! Como las devolvías tan bien me animé aún más a correr. *Detiene el paso y alza la palma. Al chocarla, su mano tarda un latido más en apartarse.*"
     },
     "after2_dain_skinship_2": {
         "name": "Dain",
@@ -195,7 +244,7 @@
     },
     "after2_dain_freetalk": {
         "name": "Dain",
-        "text": "*Al entrar en el local, empuja el vaso de tteokbokki hacia delante y levanta los palillos.* Hoy voy a comprobar cuánto picante aguantas."
+        "text": "*Nada más entrar en el local, empuja el vaso de tteokbokki hacia delante y coge los palillos.* Hoy compruebo si aguantas bien el picante."
     },
     "after2_dain_end": {},
     "after2_dain_end_b": {
@@ -204,7 +253,7 @@
     },
     "after2_dain_end_2": {
         "name": "Dain",
-        "text": "Oye, confiésalo claro. Antes aprendiste deporte bastante en serio, ¿no?"
+        "text": "Oye, tampoco soltaste prenda en el camino. ¿Qué tan en serio llegaste a entrenar antes?"
     },
     "after2_dain_end_2b": {
         "name": "{name}",
@@ -228,11 +277,11 @@
     },
     "after2_dain_end_3c": {
         "name": "{name}",
-        "text": "*En el instante en que termina el pasado de «había entrado», la mano de Dain salta al vaso de agua fría que está junto al vaso de papel.*"
+        "text": "*En cuanto suelto ese «había entrado», Dain deja el vaso de tteokbokki y se queda helada al coger el vaso de agua vacío.*"
     },
     "after2_dain_end_3d": {
         "name": "Dain",
-        "text": "¡Ss, ah, pica! ¡Agua, agua, rápido!"
+        "text": "¡Ss, ah, cómo pica! ¡Agua del dispensador, rápido!"
     },
     "after2_dain_end_3e": {
         "name": "Dain",
@@ -240,7 +289,7 @@
     },
     "after2_dain_rival_seo_high": {
         "name": "Seoyeon",
-        "text": "*Seoyeon se detiene ante el gran ventanal del local. Ve los dos vasos de tteokbokki enfrentados y enseguida llega un mensaje.* Hoy fuiste al gimnasio después de clase. La próxima vez no te olvides de pasar también por la sala del consejo."
+        "text": "*Se detiene ante el ventanal del local al pasar por delante. Tras ver los dos vasos de tteokbokki enfrentados, llega enseguida un mensaje al móvil.* Hoy fuiste al gimnasio después de clase. La próxima vez no te olvides de pasar también por la sala del consejo."
     },
     "after2_dain_rival_seo_mid": {
         "name": "{name}",
@@ -328,8 +377,8 @@
         "text": "Sí. Es un elogio de primera. Acéptalo agradecido."
     },
     "after2_seo_8b4_b": {
-        "name": "Seoyeon",
-        "text": "*Ella lo llama un cumplido, luego baja la mirada y endereza las esquinas de los papeles. Se jala el cuello de la camisa bajo la nuca sonrojada.*"
+        "name": "{name}",
+        "text": "*Lo llama cumplido y enseguida baja la mirada para alinear las esquinas de los papeles. Se tira con los dedos del cuello de la camisa bajo la nuca sonrojada.*"
     },
     "after2_seo_choice1": {
         "name": "{name}",
@@ -343,7 +392,7 @@
     },
     "after2_seo_sunset_joke": {
         "name": "{name}",
-        "text": "Te quedaste quieta un segundo, ¿eh? Menos mal que aclaré antes de que pensaras otra cosa. *Las gafas de Seoyeon se deslizan hasta la punta de su nariz y el bolígrafo se sale del recuadro de la fecha.*"
+        "text": "*Al decir «qué bonito atardecer», los dedos de Seoyeon dudan un instante y añado rápido «hablo de lo de fuera».* Menos mal que lo aclaré antes de que lo malinterpretaras. *Se le enrojecen las orejas a Seoyeon y la punta del bolígrafo se le escapa del recuadro de la fecha.*"
     },
     "after2_seo_sunset_joke_b": {},
     "after2_seo_sunset_react": {
@@ -355,9 +404,17 @@
         "name": "Seoyeon",
         "text": "Que esté acostumbrada no significa que no canse. Aun así, es mi parte y toca terminarla."
     },
-    "after2_seo_neck_react": {
+    "after2_seo_neck_takeover": {
         "name": "Seoyeon",
-        "text": "*Aunque lo dice así, gira despacio el hombro rígido y toma un poco de aire.*"
+        "text": "Si le paso a otro todos los documentos de firma de la presidenta, ¿quién asume la responsabilidad? Quédate solo en ayudarme."
+    },
+    "after2_seo_neck_tomorrow": {
+        "name": "Seoyeon",
+        "text": "Si dejo el cierre de hoy para mañana, se me atrasa toda la agenda de mañana también. Lo mío tiene que quedar acabado hoy."
+    },
+    "after2_seo_neck_react": {
+        "name": "{name}",
+        "text": "*Aunque Seoyeon dice eso, gira despacio el hombro rígido y toma un poco de aire.*"
     },
     "after2_seo_neck_react_b": {
         "name": "{name}",
@@ -389,7 +446,7 @@
     },
     "after2_seo_neck_high_2_b": {
         "name": "Seoyeon",
-        "text": "Vamos, terminemos de ordenar el resto por fecha. Deja esta caja justo aquí. *Tan cerca que nuestros hombros casi se rozan, Seoyeon pasa al siguiente documento.*"
+        "text": "Vamos, terminemos de ordenar el resto por fecha. Deja esta caja justo aquí. *Tan cerca que nuestros hombros casi se rozan, pasa al siguiente documento.*"
     },
     "after2_seo_neck_low": {
         "name": "{name}",
@@ -400,7 +457,7 @@
         "text": "Si te resulta incómoda y no la quieres, no hace falta que la uses."
     },
     "after2_seo_neck_low_c": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon, sin decir nada, acerca la caja y la deja justo al lado de su montón de papeles.*"
     },
     "after2_seo_neck_low_2": {
@@ -426,7 +483,7 @@
     },
     "after2_seo_stay": {
         "name": "Seoyeon",
-        "text": "No te mantengo aquí para que trabajes. Solo porque terminamos de clasificar no significa que tengas que levantarte de inmediato. *Seoyeon deja el bolígrafo y levanta la ceja ciega un poco.*"
+        "text": "No te retengo para ponerte a trabajar. Solo porque hayamos terminado no significa que tengas que salir corriendo ya. *Deja el bolígrafo y sube un poco la persiana.*"
     },
     "after2_seo_stay_2": {
         "name": "Seoyeon",
@@ -445,25 +502,25 @@
         "text": "Entonces te pido prestado el asiento de al lado hasta que termine el descanso de la presidenta. *Aparto la carpeta cerrada a un lado y miro el atardecer por la ventana junto a Seoyeon.*"
     },
     "after2_seo_leave": {
-        "name": "Seoyeon",
-        "text": "*Con las dos manos presiona ligera, por encima, el montón de papeles ya bien ordenado, para cuadrarlo.*"
+        "name": "{name}",
+        "text": "*Seoyeon presiona suavemente con ambas manos el montón de documentos ya ordenado para cuadrarlo.*"
     },
     "after2_seo_end": {},
     "after2_seo_skinship_1": {
-        "name": "Seoyeon",
-        "text": "*Justo cuando estaba a punto de irme, Seoyeon quita una mota de polvo de mi cuello, y la suave parte posterior de su mano roza mi cuello.*"
+        "name": "{name}",
+        "text": "*Caminamos lado a lado por el estrecho pasillo frente a la sala del consejo cuando de la esquina salen dos carros de limpieza empujados en paralelo.*"
     },
     "after2_seo_skinship_2": {
         "name": "Seoyeon",
-        "text": "No te muevas, quédate quieto. Listo, ya está. *Las yemas de los dedos de Seoyeon solo se apartan despacio cuando el carrito de limpieza termina de pasar por el pasillo.*"
+        "text": "Eh, un momento hacia aquí. *La mano que me tira de la muñeca hacia la pared estrecha roza mi piel descubierta con el dorso. Hasta que pasan los carros, la distancia se reduce a un roce de hombros.*"
     },
     "after2_seo_skinship_3": {
         "name": "Seoyeon",
-        "text": "Tenías algo como un hilito pegado en el cuello."
+        "text": "*Solo cuando el ruido de las ruedas se aleja me suelta el borde de la manga.* Por poco chocamos. Mira por dónde vas."
     },
     "after2_seo_rival_dain_high": {
         "name": "Dain",
-        "text": "*En el pasillo del gimnasio, Dain se detiene con el carro de balones de voleibol al vernos salir juntos.* Hoy el recado del consejo ha durado bastante, ¿eh? *Aprieta el asa y es la primera en darse la vuelta.*"
+        "text": "*En el pasillo frente al gimnasio, empujaba el carro de balones cuando se detiene al vernos salir juntos.* Hoy el recado del consejo ha durado bastante, ¿eh? *Aprieta con fuerza el asa del carro y es la primera en volver la cabeza y marcharse.*"
     },
     "after2_seo_rival_dain_mid": {
         "name": "Dain",
@@ -498,8 +555,8 @@
         "text": "*Al empujar la puerta, la bisagra cruje bajito. Yuna, hundida en el sofá del fondo, levanta la cabeza del libro.*"
     },
     "after2_yuna_2_b": {
-        "name": "Yuna",
-        "text": "*Coge el auricular blanco que tenía sobre la página abierta y lo aparta un poco a un lado.*"
+        "name": "{name}",
+        "text": "*Yuna retira la punta de los dedos con que tapaba la página abierta y acerca el libro hacia su regazo.*"
     },
     "after2_yuna_3": {
         "name": "Yuna",
@@ -514,7 +571,7 @@
         "text": "¿Es que solo vienes si te llamo con una nota?"
     },
     "after2_yuna_6": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*El índice fino de Yuna recorre despacio, dos veces, por debajo la misma frase de la página.*"
     },
     "after2_yuna_7": {
@@ -527,7 +584,7 @@
     },
     "after2_yuna_8b": {
         "name": "Yuna",
-        "text": "No te quedes de pie. Siéntate a mi lado. *Hay un auricular sobre el cojín interior del sofá. Yuna señala con la yema el sitio justo a su lado.*"
+        "text": "No te quedes de pie. Siéntate a mi lado. *Sobre el cojín interior del sofá hay un auricular. Señala con la punta del dedo el sitio justo a su lado.*"
     },
     "after2_yuna_8c": {
         "name": "Yuna",
@@ -539,7 +596,7 @@
     },
     "after2_yuna_choice_pre1": {
         "name": "Yuna",
-        "text": "*Desenreda una vez el cable enredado con las yemas y abre la boca en voz baja.* Alguien que viene hasta esta sala después de clase."
+        "text": "*Apoyada contra el respaldo del sofá, habla en voz baja.* Alguien que viene hasta esta sala después de clase."
     },
     "after2_yuna_choice_pre2": {
         "name": "{name}",
@@ -550,12 +607,12 @@
         "text": "Ni una sola persona desde que se marchó el mayor que solía compartir este sitio conmigo."
     },
     "after2_yuna_choice_pre3_b": {
-        "name": "Yuna",
-        "text": "*Yuna alza la vista por encima del libro y me mira con una quietud casi insistente. Entre sus dedos blancos, el cable del auricular enrollado no se mueve ni un milímetro.*"
+        "name": "{name}",
+        "text": "*Yuna alza la vista por encima del libro y me mira fijamente. Entre las notas suaves de un piano, solo queda nuestra respiración contenida.*"
     },
     "after2_yuna_choice": {
         "name": "{name}",
-        "text": "*En la distancia que se cierra hasta casi rozarnos los hombros, el cable enrollado en los dedos de Yuna se aprieta una vuelta más.*",
+        "text": "*En la distancia que se acorta hasta casi rozarnos los hombros, Yuna aprieta apenas los dedos en la esquina del libro.*",
         "choices": [
             "¿Vengo todos los días?",
             "Me gusta que sea tranquilo",
@@ -564,7 +621,7 @@
     },
     "after2_yuna_everyday": {
         "name": "Yuna",
-        "text": "Dices que vendrás todos los días tan fácilmente. Yo nunca dije que pudieras venir todos los días. *Ella desata el nudo del cordón del auricular en su dedo y lo enrolla de nuevo alrededor de su dedo índice.*"
+        "text": "Dices que vendrás todos los días tan fácilmente. Yo nunca dije que pudieras venir todos los días. *Da un toquecito con la yema en la esquina del libro sobre su regazo y la aparta.*"
     },
     "after2_yuna_everyday_b": {
         "name": "Yuna",
@@ -584,7 +641,7 @@
     },
     "after2_yuna_quiet_react": {
         "name": "Yuna",
-        "text": "Incluso contigo al lado puedo leer sin distraerme. *Pasa el marcapáginas una hoja más adelante sin recoger el cable del auricular que compartimos.*"
+        "text": "Incluso contigo al lado puedo leer sin distraerme. *Pasa la página sin apartar el hombro que apoya hacia mí.*"
     },
     "after2_yuna_end": {
         "name": "{name}",
@@ -596,7 +653,7 @@
     },
     "after2_yuna_skinship_2": {
         "name": "Yuna",
-        "text": "No era mi intención tomarte la mano primero. Llévate este libro. *Nuestros dedos superpuestos se detienen un instante antes de que Yuna retire la mano despacio.*"
+        "text": "No era mi intención cogerlo primero. Llévate este libro. *Nuestros dedos superpuestos se quedan quietos un instante antes de que retire la mano despacio.*"
     },
     "after2_yuna_skinship_3": {
         "name": "{name}",
@@ -620,7 +677,7 @@
     },
     "after2_yuna_rival_seo_mid": {
         "name": "Seoyeon",
-        "text": "Ah, estabas en el anexo. Ya he terminado lo urgente del consejo, así que mañana nos vemos en clase."
+        "text": "Ah, estabas en el anexo. Ya terminé lo urgente del consejo, así que mañana nos vemos en el instituto."
     },
     "after2_yuna_rival_seo_low": {
         "name": "Seoyeon",
@@ -628,7 +685,7 @@
     },
     "after2_group_seoyeon_companion": {
         "name": "Seoyeon",
-        "text": "*En la sala del consejo teñida de atardecer, Seoyeon alza la vista hacia mí por encima de sus gafas frente al último archivador. Sus dedos recorren el papel un poco más rápido de lo habitual.* Queda poco tiempo antes de que cierre la sala de profesores y solo falta cuadrar el último saldo del presupuesto. Hoy de verdad no quiero volver a quedarme sola en un aula vacía. No puedo dejárselo a nadie más; ¿me ayudas solo diez minutos a mi lado?",
+        "text": "*En la sala del consejo teñida de atardecer, alza la vista hacia mí por encima de sus gafas frente al último archivador. Sus dedos recorren el papel un poco más rápido de lo habitual.* Queda poco tiempo antes de que cierre la sala de profesores y solo falta cuadrar el último saldo del presupuesto. Hoy de verdad no quiero volver a quedarme sola en un aula vacía. No puedo dejárselo a nadie más; ¿me ayudas solo diez minutos a mi lado?",
         "context": "Al terminar de ajustar el presupuesto de primavera y las fichas de clubes con Seoyeon tras clase, apremia el cierre final. Justo cuando la normalmente serena Seoyeon deja entrever su deseo sincero de no volver a quedarse sola, llega la acompañante con mayor afinidad trayendo su propio plazo y su motivo personal.",
         "personality": "Sin inventar accidentes forzados, construye tensión afectiva desde la soledad sincera de Seoyeon y la petición apremiante de la acompañante. Ninguna cede por pura cortesía y cada una mantiene su tono y cercanía con el protagonista. Nunca resumas opciones como un árbitro.",
         "groupLocation": "Sala del consejo estudiantil",
@@ -643,7 +700,7 @@
     },
     "after2_group_yuna_companion": {
         "name": "Yuna",
-        "text": "*Junto al sofá donde hace un instante compartíamos auriculares, la luz baja del ocaso se apaga entre los estantes. Yuna aparta las manos de los libros y mira un segundo el borde de mi manga.* En cuanto caiga el sol esto volverá a quedar demasiado silencioso. Faltan solo unos libros por colocar, pero si te vas ahora volveré a quedarme sola. ¿No puedes quedarte un poco más a mi lado?",
+        "text": "*Junto a la estantería de la ventana, la luz baja del ocaso se apaga entre los estantes. Aparta las manos de los libros que estaba colocando y mira un segundo el borde de mi manga.* En cuanto caiga el sol esto volverá a quedar demasiado silencioso. Faltan solo unos libros por colocar, pero si te vas ahora volveré a quedarme sola. ¿No puedes quedarte un poco más a mi lado?",
         "context": "Mientras compartían libros y música en el anexo de la biblioteca, se acerca la hora de cierre. Justo cuando Yuna, tan temerosa de volver a quedar en silencio, pide bajito que no la deje sola aún, aparece en la puerta la acompañante con mayor afinidad cargando su propio plazo y sus ganas de llevarse al protagonista.",
         "personality": "Yuna no exagera sus emociones, pero su miedo sincero a quedarse atrás vuelve difícil irse. La acompañante tampoco oculta sus celos, su prisa ni su confianza. Deja poso emocional en quien se queda esperando.",
         "groupLocation": "Anexo de la biblioteca",
@@ -658,7 +715,7 @@
     },
     "after2_group_dain_companion": {
         "name": "Dain",
-        "text": "*Al volver del puesto de comida al gimnasio vacío, siguen en medio de la pista el carro de balones y la red sin recoger. Dain recoge un balón, cambia un segundo el peso del cuerpo y enseguida lo tapa con una gran sonrisa.* ¡Si fui yo la que te arrastró al puesto por hambre sin ni bajar la red! Después de reírnos juntos da demasiada pena recoger esto yo sola. Quédate conmigo hasta terminar de guardarlo, ¿sí?",
+        "text": "*Al volver del puesto de comida al gimnasio vacío, siguen en medio de la pista el carro de balones y la red sin recoger. Recoge un balón, cambia un segundo el peso del cuerpo y enseguida lo tapa con una gran sonrisa.* ¡Si fui yo la que te arrastró al puesto por hambre sin ni bajar la red! Después de reírnos juntos da demasiada pena recoger esto yo sola. Quédate conmigo hasta terminar de guardarlo, ¿sí?",
         "context": "Tras un intenso 3 a 2 y la parada en el puesto de comida, vuelven al gimnasio y encuentran el carro y la red aún fuera. Dain, siempre ocultando cualquier molestia bajo su sonrisa, deja ver que hoy no quiere quedarse sola justo cuando llega la acompañante más cercana con su propio cierre y sentimientos.",
         "personality": "Mantén a Dain disimulando su rodilla mientras asoman su cansancio real y sus ganas de compañía. Deja que la acompañante muestre los celos sutiles de haberlos visto en el puesto o la urgencia auténtica del final del día.",
         "groupLocation": "Gimnasio",
@@ -673,7 +730,7 @@
     },
     "after2_group_return": {
         "name": "{name}",
-        "text": "*Apenas terminada la ayuda a contrarreloj, me cuelgo la mochila y camino hacia la puerta bañada por el ocaso. No se me va fácil la mirada con que ambas intentaban retenerme.*"
+        "text": "*Tras terminar a toda prisa de recoger, me acomodo la mochila y camino hacia la puerta bañada por el ocaso. No se me va fácil la mirada con que ambas intentaban retenerme.*"
     },
     "minsu_warn_gate": {},
     "minsu_warn_1": {
@@ -681,8 +738,8 @@
         "text": "*El camino a casa, el sol se está poniendo. Acabo de salir de la puerta de la escuela cuando Minsu se acerca por detrás y se une a mí.*"
     },
     "minsu_warn_1_b": {
-        "name": "Minsu",
-        "text": "*Se coloca a mi lado, al mismo paso, y mete las dos manos en los bolsillos.*"
+        "name": "{name}",
+        "text": "*Minsu se pone a mi lado, al mismo paso, y se mete ambas manos en los bolsillos.*"
     },
     "minsu_warn_2": {
         "name": "Minsu",
@@ -707,7 +764,7 @@
     "hidden_nurse_d2_freetalk": {
         "name": "Enfermera",
         "text": "*Desecha el algodón usado y presiona una vez el borde de la venda.* Listo. Si te preocupa algo más aparte de la herida, puedes contármelo ahora.",
-        "context": "Es la tarde del día 2, justo después de que la enfermera atendiera una lesión de educación física. El alumno ha visto lo atenta que es y la confianza entre ambos ha crecido un poco. El tratamiento terminó; no inventes otra lesión ni un diagnóstico. Siguen siendo enfermera escolar y alumno, con los límites profesionales intactos.",
+        "context": "Es la tarde del día 2, justo después de que la enfermera atendiera una lesión en el codo. El alumno ha visto lo atenta que es y la confianza entre ambos ha crecido un poco. El tratamiento terminó; no inventes otra lesión ni un diagnóstico. Siguen siendo enfermera escolar y alumno, con los límites profesionales intactos.",
         "personality": "La enfermera es práctica y observadora, y suaviza su preocupación con un humor ligero. Cuida sin sobreproteger y deja en manos del alumno las decisiones sobre su salud y sus sentimientos."
     },
     "minsu_warn_6": {
@@ -720,7 +777,7 @@
     },
     "after2_yuna_trap_react": {
         "name": "Yuna",
-        "text": "Suena a que preguntas si puedes traer a otra persona la próxima vez. Nunca dije que cualquiera pudiera venir aquí. *Vuelve a meter el marcapáginas y se quita primero su propio auricular.*"
+        "text": "Suena a que preguntas si puedes traer a otra persona la próxima vez. Nunca dije que cualquiera pudiera venir aquí. *Cierra el libro, lo deja sobre su regazo y se quita primero su propio auricular.*"
     },
     "after2_seo_tone": {},
     "after2_dain_tone": {},
@@ -750,28 +807,28 @@
         "text": "*Sin levantar la vista ni una vez del libro abierto, pasa una página.* Hoy no quiero estar con nadie."
     },
     "after2_dain_rival_seo_neg": {
-        "name": "Seoyeon",
-        "text": "*Pasa frente a la tienda y, aun así, no mira ni una vez ni afloja el paso.*"
+        "name": "{name}",
+        "text": "*Seoyeon pasa frente a la tienda sin dirigir ni una mirada y sin aflojar el paso.*"
     },
     "after2_dain_rival_yuna_neg": {
         "name": "{name}",
         "text": "*Yuna camina hacia el anexo con la cabeza vuelta al otro lado, el libro apretado contra el pecho, y pasa de largo.*"
     },
     "after2_seo_rival_dain_neg": {
-        "name": "Dain",
-        "text": "*Sin decir nada, empuja con brusquedad el cesto de balones y entra en el gimnasio. Ni el saludo de mano de siempre.*"
+        "name": "{name}",
+        "text": "*Dain empuja sin responder el carro de balones y entra en el gimnasio. Ni el saludo de mano de siempre.*"
     },
     "after2_seo_rival_yuna_neg": {
         "name": "{name}",
         "text": "*Yuna, quieta en el rellano, mira solo la pared de enfrente con el libro en la mano. Ni un saludo breve con la cabeza.*"
     },
     "after2_yuna_rival_dain_neg": {
-        "name": "Dain",
-        "text": "*Recoge de un tirón el único balón de voleibol que rodó hasta el fondo del pasillo y, sin decir nada, da la espalda.*"
+        "name": "{name}",
+        "text": "*Dain recoge de un tirón el único balón de voleibol que rodó hasta el fondo del pasillo y, sin decir nada, da la espalda.*"
     },
     "after2_yuna_rival_seo_neg": {
-        "name": "Seoyeon",
-        "text": "*Con el registro de asistencia apretado contra el interior del brazo, pasa de largo por el pasillo. El sonido de los zapatos no se detiene ni una vez.*"
+        "name": "{name}",
+        "text": "*Seoyeon pasa de largo por el pasillo con el archivador apretado contra el interior del brazo. El sonido de sus pasos no se detiene ni una vez.*"
     },
     "after2_seo_neck_neg": {
         "name": "{name}",
@@ -799,7 +856,7 @@
     },
     "after2_yuna_cool_cont": {
         "name": "{name}",
-        "text": "*Leo en silencio una página del libro abierto. Yuna se vuelve a poner el auricular que se había quitado y pasa a la página siguiente.*"
+        "text": "*Paso páginas en silencio un rato y me levanto. Yuna se acomoda el auricular en el oído sin alzar ni una vez la mirada.*"
     },
     "after2_seo_cool_work": {
         "name": "{name}",

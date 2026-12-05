@@ -26,7 +26,7 @@ function faceToFaceTips() {
     const block = source.slice(start, source.indexOf(';', source.indexOf('처럼', end)) + 1);
     const tips = {};
     for (const lang of LANGS.filter(entry => entry !== 'ko')) {
-        const match = new RegExp(`${lang}: isRemote\\s*\\?\\s*"[^"]*"\\s*:\\s*"([^"]*)"`, 'u').exec(block);
+        const match = new RegExp(`(?:['"])?${lang}(?:['"])?: isRemote\\s*\\?\\s*"[^"]*"\\s*:\\s*"([^"]*)"`, 'u').exec(block);
         assert.ok(match, `${lang} face-to-face tip`);
         tips[lang] = match[1];
     }
@@ -44,7 +44,8 @@ const EXPECTED_TIP_EXAMPLES = {
     fr: '*lui tend une boisson* Tu avais l’air épuisée tout à l’heure. Bois ça et fais une pause.',
     de: '*reicht ihr ein Getränk* Du sahst vorhin ziemlich erschöpft aus. Trink das und mach kurz Pause.',
     pt: '*oferece uma bebida* Você parecia cansada mais cedo. Toma isto e descansa um pouco.',
-    zh: '*递给她一瓶饮料* 刚才看你挺累的。喝点这个，歇一会儿吧。'
+    zh: '*递给她一瓶饮料* 刚才看你挺累的。喝点这个，歇一会儿吧。',
+    'zh-tw': '*遞給她一瓶飲料* 剛才看你挺累的。喝點這個，歇一會兒吧。'
 };
 
 test('the face-to-face tip shows the same non-physical caring example in all eight languages', () => {

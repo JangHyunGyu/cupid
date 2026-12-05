@@ -11,30 +11,30 @@
         "name": "Dain",
         "text": "*Dain walks toward the dark gym, then stops short and adjusts the strap of her ball bag.* Let's just head in from here today. If we talk any more now, it'll only weigh on both of us."
     },
-    "confess_seo_1": {
-        "name": "{name}",
-        "text": "*As the sunset stretches our shadows down the street, Seoyeon and I walk side by side back to the front gate of the school.*"
-    },
+    "confess_seo_1": {},
     "confess_seo_2": {
         "name": "Seoyeon",
-        "text": "The sun’s already sinking low. Now that we’ve walked all the way back to the school gate, I hate to part ways right away—want to head up to the roof for a bit?"
+        "text": "*As the evening sunset casts long shadows, Seoyeon and I walk side by side back to the school's main gate.* The sun's already sinking low. Now that we've walked all the way back to the gate, I hate to part ways right away—want to head up to the roof for a bit?"
     },
     "confess_seo_3": {
         "name": "{name}",
         "text": "*I follow Seoyeon up to the school roof. Below the wire railing the sunset fades, and the field lights come on one by one.*"
     },
-    "confess_seo_3b": {},
+    "confess_seo_3b": {
+        "name": "{name}",
+        "text": "*As Seoyeon unlocks the closed rooftop iron door with the silver key from her pocket, the crimson evening wind rushes in all at once. Below the railing of this rooftop I've climbed up to for the first time, the sunset-lit field spreads out in full view.*"
+    },
     "confess_seo_4": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon steps half a step back from the railing and stops in front of me. When she slips the key into her pocket, the evening wind brushes her long hair across my cheek.*"
+        "name": "{name}",
+        "text": "*Seoyeon steps half a pace back from the railing and stops in front of me. The rooftop key ring in her hand clinks softly in the evening breeze, and her long hair brushes across my cheek.*"
     },
     "confess_seo_4_b": {
         "name": "{name}",
-        "text": "*The fingertips I slip into my pants pocket catch on the crumpled confession note I rewrote over and over last night.*"
+        "text": "*My fingertips brush the edge of my phone inside my pants pocket. Suddenly, Sojeong's face flashes across my mind—the way I turned away at my old school without ever managing to say a single word.*"
     },
     "confess_seo_5": {
         "name": "{name}",
-        "text": "*I let go of the note inside my pocket. Taking a deep breath, I look straight into Seoyeon’s sunset-lit eyes.*"
+        "text": "*I pull my hand out of my pocket and draw a deep breath. This time without running away, I look straight into Seoyeon's sunset-lit eyes.*"
     },
     "confess_seo_choice": {
         "name": "{name}",
@@ -42,21 +42,21 @@
         "choices": [
             "Tell her I like her.",
             "Stay a little longer",
-            "I’ll say how I feel once Seoyeon says it first.",
-            "At this point, we shouldn’t need words to know how we feel."
+            "I'm not sure yet—what do you think, Seoyeon?",
+            "Between us, we already know without putting it into words."
         ]
     },
     "confess_seo_yes_1": {
         "name": "Seoyeon",
-        "text": "Wait. I heard what you just said right, didn't I? Don't even think about brushing it off as a joke now. *Seoyeon's unsteady eyes lock onto mine.*"
+        "text": "Wait. I didn't mishear what you just said, did I? *Her unsteady eyes lock onto mine.* Don't even think about brushing it off as a joke now."
     },
     "confess_seo_yes_2": {
         "name": "{name}",
-        "text": "*Wetting my dry lips once, I take my hand out of my pocket and step half a pace closer to Seoyeon.*"
+        "text": "*Wetting my dry lips once, I step half a pace closer to Seoyeon.*"
     },
     "confess_seo_yes_3": {
         "name": "{name}",
-        "text": "I'm not joking. I like you, Seoyeon. This isn't just for today. I want to keep meeting you, right beside you, from now on."
+        "text": "I'm not joking. I really like you, Seoyeon. Not just for today—I want to stay beside you from now on."
     },
     "confess_seo_yes_4": {
         "name": "{name}",
@@ -72,7 +72,7 @@
     },
     "confess_seo_yes_7": {
         "name": "Seoyeon",
-        "text": "Let's not go down yet. I want to stand here like this a little longer. *Seoyeon gently tugs the end of my sleeve.*"
+        "text": "Let's not go down yet. I want to stand here like this a little longer. *She gently tugs the end of my sleeve.*"
     },
     "confess_seo_yes_8": {
         "name": "Seoyeon",
@@ -91,12 +91,12 @@
         "text": "Let’s meet just the two of us during lunch break at tomorrow’s event. I’ll unlock the rooftop door ahead of time so only you can come up."
     },
     "confess_seo_yes_11_b": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Letting go of the railing, Seoyeon turns toward the rooftop stairwell door.*"
     },
     "confess_seo_yes_12": {
         "name": "Seoyeon",
-        "text": "Maybe I should’ve dropped my pride and spoken up first. Hearing it straight from you makes my heart race like crazy. *As Seoyeon looks back from the stairwell doorway, the rims of her ears burn bright red.*"
+        "text": "It's almost a relief my pride kept me from speaking first. Hearing it straight from you makes me burn all the way to my fingertips. *As she looks back from the stairwell doorway, the rims of her ears flush redder than the sunset.*"
     },
     "confess_seo_no_1": {
         "name": "{name}",
@@ -107,7 +107,7 @@
         "text": "*Seoyeon looks at my lips for a moment, then quietly steps half a step aside by the railing and makes room for me.*"
     },
     "confess_seo_no_3": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Side by side, close enough that our shoulders almost touch, we look down at the darkening field. In the quiet, one more field light comes on.*"
     },
     "confess_seo_no_4": {
@@ -116,7 +116,7 @@
     },
     "confess_seo_no_4_b": {
         "name": "{name}",
-        "text": "*All the way down the rooftop stairs behind Seoyeon, the crumpled note in my pocket grows damp against my sweaty palm.*"
+        "text": "*All the way down the rooftop stairs behind Seoyeon, cold sweat dampens my palm as I grip the phone in my pocket.*"
     },
     "confess_yuna_1": {
         "name": "{name}",
@@ -130,7 +130,10 @@
         "name": "{name}",
         "text": "*The reading space in the annex, where I followed Yuna in. The sunset coming through the window settles deep onto the armrest of the old sofa.*"
     },
-    "confess_yuna_3b": {},
+    "confess_yuna_3b": {
+        "name": "{name}",
+        "text": "*Turning past the end of the cool hallway, I step inside the old annex door. In this small reading space I'm entering for the first time, sunset light settles deep across the sofa armrest alongside the scent of old paper.*"
+    },
     "confess_yuna_4": {
         "name": "Yuna",
         "text": "Come sit next to me. We don't have to open a book today. *Yuna leans back into the sofa and looks up at me.*"
@@ -145,8 +148,8 @@
         "choices": [
             "Tell her I like her.",
             "The atmosphere here is really nice.",
-            "Answer if Yuna asks first.",
-            "Yuna should know how I feel without saying it."
+            "I'm fine as things are—why don't you go first, Yuna?",
+            "We don't have to say it out loud to know."
         ]
     },
     "confess_yuna_yes_1": {
@@ -186,7 +189,7 @@
         "text": "*On the sofa where the sunset has settled, Yuna's fingertips search out the edge of my sleeve instead of the bookmark.*"
     },
     "confess_yuna_yes_8": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Keeping her gaze angled low toward the shelves, Yuna closes her hand tightly around the cuff of my shirt.*"
     },
     "confess_yuna_yes_8_b": {
@@ -210,7 +213,7 @@
         "text": "The sunset light is warm, and this place feels really nice."
     },
     "confess_yuna_no_2": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Without a word, Yuna pushes the bookmark deep between the closed pages, then dips her chin a little.*"
     },
     "confess_yuna_no_3": {
@@ -237,20 +240,23 @@
         "name": "{name}",
         "text": "*I follow Dain into the empty gym on a weekend evening. Under the high ceiling, only the side lights along the edge of the court are faintly on.*"
     },
-    "confess_dain_3b": {},
+    "confess_dain_3b": {
+        "name": "{name}",
+        "text": "*Following behind Dain, I step with her for the first time into the empty weekend-evening gym. With the shutters pulled down, only the emergency lights cast an amber glow along the edge of the dark court.*"
+    },
     "confess_dain_4": {
         "name": "Dain",
-        "text": "I didn't come to practice at this hour. But is it okay if I hold a ball? If I stand in front of you empty-handed, my fingertips shake. *Dain pulls a volleyball to her chest.*"
+        "text": "I didn't come to practice at this hour. But is it okay if I hold a ball? If I stand in front of you empty-handed, my fingertips shake. *She pulls the volleyball tight to her chest.*"
     },
     "confess_dain_5": {},
     "confess_dain_choice": {
-        "name": "Dain",
-        "text": "*The volleyball slips from her hand and thumps up off the wooden floor. A beat late, Dain's outstretched fingertips brush the side of the ball in midair.*",
+        "name": "{name}",
+        "text": "*As the silence stretches on, Dain's knuckles turn white around the volleyball hugged to her chest.*",
         "choices": [
             "Tell her I like her.",
             "Shall we sit on the bench a little longer?",
-            "I’ll say how I feel once Dain says it first.",
-            "At this point, we shouldn’t need words to know how we feel."
+            "No fun if I say it first—tell me what you think first.",
+            "Between us, we already know without spelling it out."
         ]
     },
     "confess_dain_yes_1": {
@@ -295,7 +301,7 @@
     },
     "confess_dain_yes_9": {
         "name": "Dain",
-        "text": "Give me a second. My heart’s pounding so hard my whole head just went blank."
+        "text": "Give me a second. I'm so out of breath my whole head just went blank."
     },
     "confess_dain_yes_9_b": {
         "name": "Dain",
@@ -303,11 +309,11 @@
     },
     "confess_dain_yes_10": {
         "name": "Dain",
-        "text": "Come see me tomorrow too. I won't dodge it then. I'll give you my answer properly."
+        "text": "I like you too. Ever since you first smiled at me in class the day you transferred, I couldn't stop thinking about you. Starting today, we're really dating, right?"
     },
     "confess_dain_yes_10_b": {
         "name": "Dain",
-        "text": "*Instead of picking up the ball on the floor, Dain tugs the front of my shirt tight once, lets go, and beams.*"
+        "text": "*Instead of the ball on the floor, she tugs the front of my shirt tight, lets go, and beams with crescent-moon eyes.* Stay right beside me at tomorrow's event too, okay?"
     },
     "confess_dain_no_1": {
         "name": "{name}",
@@ -318,7 +324,7 @@
         "text": "*I sit beside Dain on the bench in the corner of the court. The confession that rose all the way to my throat never makes it past my lips.*"
     },
     "confess_dain_no_3": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Still seated, Dain bounces the volleyball on the floor twice. On the third bounce it leaves her hand and rolls off into the dark beyond the court.*"
     },
     "confess_dain_no_4": {
@@ -331,7 +337,7 @@
     },
     "confess_seo_yes_mid_1": {
         "name": "Seoyeon",
-        "text": "*She catches her breath for a second with a hand on the rooftop railing.* I didn't expect you to say that—it made my head spin for a moment. I don't mean no."
+        "text": "*She catches her breath for a second with a hand on the rooftop railing.* I didn't expect you to say that—my mind went blank for a moment. ...I don't dislike it at all, either."
     },
     "confess_seo_yes_low_1": {
         "name": "Seoyeon",
@@ -339,7 +345,7 @@
     },
     "confess_yuna_yes_mid_1": {
         "name": "Yuna",
-        "text": "It's hard to put my answer into words right now. Even so, don't disappear from beside me."
+        "text": "*Turning her head slightly as if to hide her flushed cheeks behind her bangs, she murmurs.* If you say something like that out of nowhere, I can't answer right away. ...Just don't disappear from beside me. I don't dislike it either."
     },
     "confess_yuna_yes_low_1": {
         "name": "Yuna",
@@ -347,7 +353,7 @@
     },
     "confess_dain_yes_mid_1": {
         "name": "Dain",
-        "text": "Sorry. My feelings aren't sorted out enough to answer right away. Even so, don't run from in front of me."
+        "text": "*Flustered, she covers her face with her hands and lowers them again.* Wait, how can you just rush in like that without giving me a second to sort my head out! ...Okay, I like you too. Just promise you'll never run away from me from now on, got it?"
     },
     "confess_dain_yes_low_1": {
         "name": "Dain",

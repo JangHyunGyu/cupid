@@ -7,9 +7,18 @@
         "name": "{name}",
         "text": "*No quarto iluminado só pela luminária da mesa, viro o celular que estava de bruços e acendo a tela.*"
     },
+    "night3_cheat_start_check": {},
     "night3_faithful_check": {
         "name": "{name}",
         "text": "*A luz do celular se espalha sob o teto escuro. Confiro as notificações da noite que já chegaram.*"
+    },
+    "night3_heavy_1": {
+        "name": "{name}",
+        "text": "*Deitado na cama, acendo e apago a tela do celular. Sem nenhuma notificação nova aparecendo, só o silêncio pesado que sobrou depois da aula continua parado no quarto.*"
+    },
+    "night3_heavy_2": {
+        "name": "{name}",
+        "text": "*O dia terminou sem que eu conseguisse oferecer um consolo direito nem uma desculpa. Olhando para o teto, solto um suspiro longo e abro a galeria de fotos do celular.*"
     },
     "night3_faithful_msg_seo_1": {
         "name": "Seoyeon",
@@ -45,7 +54,7 @@
     },
     "night3_faithful_msg_dain_3": {
         "name": "{name}",
-        "text": "*Uma lacuna de 3 minutos entre o 'haha' brincalhão e a próxima frase. O toque de Dain em meu ombro retorna, vívido.*"
+        "text": "*Um intervalo de 3 minutos entre o \"kkk\" brincalhão e a frase seguinte. Volta nítido o toque quente de Dain cobrindo e apertando as costas da minha mão.*"
     },
     "night3_dream_1": {
         "name": "{name}",
@@ -85,6 +94,11 @@
     },
     "night3_faithful_reflect_4_b": {},
     "night3_faithful_reflect_4_c": {},
+    "night3_reflect_end_check": {},
+    "night3_heavy_end": {
+        "name": "{name}",
+        "text": "*Fecho a galeria e ajusto o alarme de amanhã. Com o peito pesado, o sono custa a vir.*"
+    },
     "night3_dream_3": {
         "name": "{name}",
         "text": "*Fecho a galeria e ajusto o alarme para amanhã. O calor que me tocou durante o dia impede que o sono chegue facilmente.*"
@@ -95,7 +109,7 @@
     },
     "night3_dream_yuna_bonus": {
         "name": "{name}",
-        "text": "*Quando fecho os olhos, no ar quieto do anexo, volta o toque da Yuna, fresco e já quente, puxando a palma da minha mão até a bochecha dela.*"
+        "text": "*Quando fecho os olhos, me lembro dos dedos frios de Yuna pousando sobre as costas da minha mão no anexo silencioso, e de sua bochecha quente encostada na minha palma.*"
     },
     "night3_dream_dain_bonus": {
         "name": "{name}",
@@ -135,7 +149,7 @@
     },
     "night3_cheat_msg_7": {
         "name": "Yuna",
-        "text": "Sei muito bem que você está lendo sem responder. Amanhã cedo vou segurar você antes de todo mundo. *Não consigo tirar os olhos da última mensagem da Yuna iluminando o quarto escuro.*"
+        "text": "Sei muito bem que você está lendo sem responder. Amanhã cedo vou segurar você antes de todo mundo. *Não consigo tirar os olhos da mensagem de Yuna iluminando o quarto escuro.*"
     },
     "night3_nightmare_1": {
         "name": "{name}",
@@ -167,7 +181,7 @@
     },
     "night3_nightmare_6": {
         "name": "{name}",
-        "text": "*Abro os três chats um por um, digito respostas que soam como desculpas, e depois apago todos elas.*"
+        "text": "*Abro uma por uma as conversas que chegaram, digito respostas que parecem desculpas e depois apago todas elas.*"
     },
     "night3_nightmare_choice": {
         "name": "{name}",
@@ -200,7 +214,7 @@
     },
     "night3_cheat_reflect_2": {
         "name": "{name}",
-        "text": "*Na foto da turma, Sojeong olha sem forças para a câmera, e ao lado dela eu já desviava o olhar de fininho diante de uma situação difícil.*"
+        "text": "*Na foto do passeio da primavera passada, Sojeong sorri aberta olhando para a frente, enquanto ao lado dela só eu desvio o olhar sem jeito para outro canto.*"
     },
     "night3_cheat_reflect_3_c": {
         "name": "{name}",
@@ -216,7 +230,7 @@
     },
     "night3_cheat_reflect_5": {
         "name": "{name}",
-        "text": "*Tiro o polegar do botão de enviar e viro o celular para baixo. Em vez de remendar tudo com meia dúzia de palavras, vou responder frente a frente quando amanhecer.*"
+        "text": "*Deixando vazio o campo de resposta que não enviei, viro o celular para baixo. Em vez de remendar tudo com poucas palavras, vou responder frente a frente quando amanhecer.*"
     },
     "night3_nightmare_end_4": {
         "name": "{name}",
@@ -236,15 +250,15 @@
     },
     "forced_violation_day3_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*A expressão de Seoyeon não se desfaz nem um pouco.* Eu ouvi a desculpa. Isso não apaga o fato de que você passou do limite. Como eu disse, não entre em contato por um tempo."
+        "text": "*A expressão dela não se desfaz nem um pouco.* Eu ouvi a desculpa. Isso não apaga o fato de que você passou do limite. Como eu disse antes, não entre em contato por um tempo."
     },
     "forced_violation_day3_seoyeon_excuse": {
         "name": "Seoyeon",
-        "text": "*Seoyeon corta a fala, decidida.* Mal-entendido? A partir do momento em que eu recusei e disse claramente que não queria, isso não pode ser mal-entendido nenhum. Não fale mais nem uma palavra."
+        "text": "*Ela corta a fala, decidida.* Mal-entendido? Eu disse claramente que não queria, como isso pode ser mal-entendido? Não fale mais nem uma palavra."
     },
     "forced_violation_day3_after_yuna": {
         "name": "Yuna",
-        "text": "*Yuna recua um passo e puxa o ar, pesado.* Eu disse que não queria, e você ignorou até o fim. Agora eu não quero nem olhar para o seu rosto. Não entre mais em contato.",
+        "text": "*Ela recua um passo e puxa o ar pesado.* Eu disse que não queria, e você ignorou até o fim. Agora não quero nem olhar para a sua cara, então não entre mais em contato.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -252,7 +266,7 @@
     },
     "forced_violation_day3_yuna_apologize": {
         "name": "Yuna",
-        "text": "*Depois de um longo silêncio, Yuna responde baixo.* Uma desculpa não faz o que acabou de acontecer virar nada. Agora para e volta."
+        "text": "*Após um breve silêncio, ela responde baixo.* Uma desculpa não faz o que acabou de acontecer virar nada. Agora chega, pode voltar."
     },
     "forced_violation_day3_yuna_excuse": {
         "name": "Yuna",
@@ -260,7 +274,7 @@
     },
     "forced_violation_day3_after_dain": {
         "name": "Dain",
-        "text": "*O resto de sorriso some por completo do rosto de Dain. A voz dura sai baixa.* Isso não passa como brincadeira. Você passou do limite à força, mesmo eu dizendo que não queria. Não vou deixar isso passar de jeito nenhum.",
+        "text": "*O resto de sorriso some por completo do rosto dela. A voz dura sai baixa.* Isso não é algo para relevar como brincadeira. Você insistiu até o fim mesmo eu dizendo que não queria; não vou deixar isso passar leve de jeito nenhum.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -300,7 +314,7 @@
     },
     "forced_violation_day3_haeun_apologize": {
         "name": "Haeun",
-        "text": "*Haeun nem responde. Recua de costas em direção à sala dos professores, de olho para ver se eu a sigo.*"
+        "text": "*Em vez de responder, ela recua de costas em direção à sala dos professores.* Não chegue mais perto."
     },
     "forced_violation_day3_haeun_excuse": {
         "name": "Haeun",
@@ -320,6 +334,6 @@
     },
     "forced_violation_day3_nurse_excuse": {
         "name": "Enfermeira",
-        "text": "*A voz da enfermeira baixa, fria.* Acha que chamar de mal-entendido muda o que acabou de acontecer? Eu recusei claramente, e você ignorou."
+        "text": "*A voz baixa, fria.* Acha que chamar de mal-entendido muda o que acabou de acontecer? Eu disse claramente que não queria, e foi você quem ignorou."
     }
 }

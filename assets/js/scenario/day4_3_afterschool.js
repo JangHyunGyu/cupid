@@ -37,6 +37,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/school.png",
         "backgroundVariant": "warm",
         "character": "assets/images/characters/seyoun_date_normal.webp",
+        "bgm": "confession.mp3",
         "affinityGuard": {
             "character": "Seoyeon",
             "minAffinity": 0,
@@ -59,8 +60,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "confess_seo_4"
     },
     "confess_seo_3b": {
-        "next": "confess_seo_4",
-        "routeBeforeRender": true
+        "background": "assets/images/background/top_school.png",
+        "backgroundVariant": "warm",
+        "character": "assets/images/characters/seyoun_date_normal.webp",
+        "next": "confess_seo_4"
     },
     "confess_seo_4": {
         "background": "assets/images/background/top_school.png",
@@ -280,7 +283,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "day4_night_start"
     },
     "confess_yuna_1": {
-        "background": "assets/images/background/cafe.png",
+        "background": "assets/images/background/street.png",
+        "backgroundVariant": "warm",
         "character": "assets/images/characters/yuna_date_normal.webp",
         "bgm": "confession.mp3",
         "affinityGuard": {
@@ -291,7 +295,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "confess_yuna_2"
     },
     "confess_yuna_2": {
-        "background": "assets/images/background/cafe.png",
+        "background": "assets/images/background/street.png",
+        "backgroundVariant": "warm",
         "character": "assets/images/characters/yuna_date_normal.webp",
         "branches": [
             {
@@ -309,8 +314,9 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "confess_yuna_4"
     },
     "confess_yuna_3b": {
-        "next": "confess_yuna_4",
-        "routeBeforeRender": true
+        "background": "assets/images/background/yuna_hideout_day.webp",
+        "character": "assets/images/characters/yuna_date_normal.webp",
+        "next": "confess_yuna_4"
     },
     "confess_yuna_4": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -541,8 +547,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "confess_dain_4"
     },
     "confess_dain_3b": {
-        "next": "confess_dain_4",
-        "routeBeforeRender": true
+        "background": "assets/images/background/gym.png",
+        "backgroundVariant": "lights-off",
+        "character": "assets/images/characters/dain_date_normal.webp",
+        "next": "confess_dain_4"
     },
     "confess_dain_4": {
         "background": "assets/images/background/gym.png",
@@ -596,8 +604,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         ],
         "bgm": "none",
         "bgmFadeOut": 1.5,
-        "ambient": "none",
-        "sfx": "synth:volleyball"
+        "ambient": "none"
     },
     "confess_dain_yes_1": {
         "background": "assets/images/background/gym.png",
@@ -648,7 +655,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "confess_dain_yes_6": {
         "background": "assets/images/background/gym.png",
         "backgroundVariant": "lights-off",
-        "character": "assets/images/characters/dain_date_laugh.webp",
+        "character": "assets/images/characters/dain_date_shy.webp",
         "next": "confess_dain_yes_7",
         "framing": "close"
     },
@@ -744,6 +751,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/gym.png",
         "backgroundVariant": "lights-off",
         "character": "assets/images/characters/dain_date_sweat.webp",
+        "sfx": "synth:volleyball",
         "next": "confess_dain_no_4"
     },
     "confess_dain_no_4": {
@@ -810,7 +818,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     },
     "confess_yuna_yes_mid_1": {
         "background": "assets/images/background/yuna_hideout_day.webp",
-        "character": "assets/images/characters/yuna_date_normal.webp",
+        "character": "assets/images/characters/yuna_date_shy.webp",
         "setFlags": [
             "day4_confession_accepted",
             "isDating_Yuna"
@@ -831,7 +839,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "confess_dain_yes_mid_1": {
         "background": "assets/images/background/gym.png",
         "backgroundVariant": "lights-off",
-        "character": "assets/images/characters/dain_date_normal.webp",
+        "character": "assets/images/characters/dain_date_shy.webp",
         "setFlags": [
             "day4_confession_accepted",
             "isDating_Dain"

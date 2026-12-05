@@ -25,7 +25,7 @@
     },
     "night_msg_seo_5": {
         "name": "{name}",
-        "text": "*Tras una breve pausa, llega otro globo una línea más abajo —«Servicio especial para el alumno nuevo»— y se me escapa una sonrisa.*"
+        "text": "*Vuelvo a mirar la última línea que acaba de aparecer en el chat tras parpadear un segundo y se me escapa una sonrisa.*"
     },
     "night_msg_yuna_1": {
         "name": "Yuna",
@@ -53,35 +53,29 @@
     },
     "night_msg_dain_4": {
         "name": "{name}",
-        "text": "*Tres líneas llegan una detrás de otra, sin tiempo para respirar. Sin darme cuenta se me escapa la risa y lo primero que pongo en el cuadro de respuesta es «jaja».*"
+        "text": "Jaja. *Ante las tres líneas seguidas que llegan sin dar respiro, suelto una risa y escribo la respuesta enseguida.*"
     },
-    "night_hidden_check": {
-        "name": "{name}",
-        "text": "*Cuando voy a cerrar la ventana del mensajero, veo otra notificación de la aplicación escolar en la barra superior.*"
-    },
+    "night_hidden_check": {},
     "night_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*En las notificaciones de la app escolar aparece un aviso de clase con una nota individual de la profesora: \"Mañana traer el libro de mates a primera hora. Y el estudiante nuevo que no se exija de más y se adapte poco a poco.\"*"
+        "text": "*Cuando voy a cerrar el mensajero, aparece un aviso de la aplicación escolar. Bajo el anuncio de la clase hay una nota aparte de la profesora: «Mañana traer el libro de matemáticas a primera hora. Y el estudiante nuevo que no se exija de más y se adapte poco a poco».*"
     },
     "night_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Releo una vez más esa breve frase añadida por la tutora antes de apoyar el móvil boca abajo sobre el pecho.*"
+        "text": "*Releo una vez más la nota de la profesora al pie del aviso de clase antes de dejar el móvil boca abajo sobre el pecho.*"
     },
     "night_hidden_nurse_1": {
         "name": "{name}",
-        "text": "*Hay una alerta en la aplicación de gestión de salud. 'Registro de la enfermería: Mareo temporal leve. Beban mucha agua esta noche y no se salten el desayuno mañana.'*"
+        "text": "*Cuando voy a cerrar el mensajero, salta una notificación de la aplicación de salud: «Registro de enfermería: mareo temporal leve. Beber abundante agua esta noche y no saltarse el desayuno mañana».*"
     },
     "night_hidden_nurse_2": {
         "name": "{name}",
         "text": "*Al acordarme de lo que dijo la enfermera por la tarde, me levanto, sirvo un vaso de agua y lo dejo en la mesilla.*"
     },
-    "night_late_transition": {
-        "name": "{name}",
-        "text": "*Apago la luz y estoy a punto de cerrar los ojos cuando el teléfono vibra suavemente de nuevo. Son las 11 de la noche. ¿Quién es a esta hora?*"
-    },
+    "night_late_transition": {},
     "night_late_branch": {
         "name": "{name}",
-        "text": "*En la habitación a oscuras, la pantalla que tengo en la mano brilla en blanco.*"
+        "text": "*Apago la luz y estoy por cerrar los ojos cuando el teléfono vibra brevemente de nuevo. Son las 11 de la noche. En la habitación a oscuras, la pantalla en mi mano brilla en blanco.*"
     },
     "night_seo_late_1": {
         "name": "Seoyeon",
@@ -93,23 +87,23 @@
     },
     "night_seo_late_3": {
         "name": "{name}",
-        "text": "*Tras enviar una breve despedida, miro la pantalla de bloqueo y veo arriba la hora de la alarma de mañana.*"
+        "text": "Mañana no llegaré tarde. *Envío la respuesta breve y, al comprobar la pantalla de bloqueo, veo arriba la hora de la alarma de mañana.*"
     },
     "night_yuna_late_1": {
-        "name": "Yuna",
-        "text": "*Al abrir el chat, solo queda el aviso gris, solo en medio: «Este mensaje fue eliminado».*"
+        "name": "{name}",
+        "text": "*Al pulsar la notificación y abrir el chat de Yuna, lo primero que aparece es el aviso gris: «Este mensaje fue eliminado».*"
     },
     "night_yuna_late_2": {
-        "name": "{name}",
-        "text": "*En la parte inferior del chat, el indicador de escritura parpadea unas cuantas veces y luego desaparece en silencio.*"
+        "name": "Yuna",
+        "text": "Ah, me equivoqué al enviarlo. *El indicador de escritura parpadea unas cuantas veces, se detiene y al final aparece una sola línea breve.*"
     },
     "night_yuna_late_3": {
         "name": "{name}",
-        "text": "*Yo tampoco sé qué decir para empezar, y mientras solo abro y cierro el cuadro de respuesta, la luz de la pantalla se apaga despacio.*"
+        "text": "Me alegra que no fuera nada, buenas noches. *Tras dudar un segundo qué contestar, envío una despedida breve.*"
     },
     "night_yuna_late_4": {
         "name": "{name}",
-        "text": "*Sobre la pantalla de cristal, bloqueada y negra, solo queda tenue la marca de mi pulgar, el que dudaba.*"
+        "text": "*El «1» junto a mi respuesta desaparece en silencio y sobre la pantalla negra bloqueada solo queda tenue la huella de mi pulgar.*"
     },
     "night_dain_late_1": {
         "name": "Dain",
@@ -125,7 +119,7 @@
     },
     "night_dain_late_4": {
         "name": "{name}",
-        "text": "*Se me escapa una risa incrédula, pero mi pulgar ya ha escrito «Hecho» en la barra de respuesta.*"
+        "text": "Hecho. *Suelto una risa y envío la palabra en el cuadro de respuesta.*"
     },
     "night_dain_late_4_b": {
         "name": "{name}",
@@ -141,7 +135,7 @@
     },
     "forced_violation_day1_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*Tras un largo silencio, Seoyeon habla con una voz fría como el hielo.* No pienses en pasar por alto lo que acabas de hacer, como si no hubiera pasado nada. Por un tiempo, no aparezcas delante de mí y no me contactes.",
+        "text": "*La mirada tras las gafas se vuelve helada.* Ni se te ocurra pasar por alto lo que acabas de hacer. Por un tiempo, no aparezcas delante de mí y no me escribas.",
         "choices": [
             "Pedir perdón sin excusas y terminar la conversación.",
             "Intentar explicar que fue un malentendido."
@@ -149,15 +143,15 @@
     },
     "forced_violation_day1_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*La expresión fría de Seoyeon no se suaviza ni un poco.* La disculpa la oí. Pero pedir perdón no borra lo que acaba de pasar. Como te dije, no me contactes por un tiempo."
+        "text": "*Su rostro rígido no se suaviza ni un poco.* La disculpa la he oído. Pero eso no hace que lo de hace un momento no haya pasado. Como te dije, no me escribas por un tiempo."
     },
     "forced_violation_day1_seoyeon_excuse": {
         "name": "Seoyeon",
-        "text": "*Seoyeon me corta en seco.* ¿Un malentendido? Desde el momento en que puse el límite y dije que no, deja de ser un malentendido. No pongas más excusas."
+        "text": "*Corta en seco.* ¿Malentendido? Si marqué el límite y dije que no, ¿qué malentendido va a ser? Deja de poner excusas."
     },
     "forced_violation_day1_after_yuna": {
         "name": "Yuna",
-        "text": "*Yuna da un paso atrás y los ojos le brillan, fríos.* Te dejé ver que no quería y aun así me ignoraste hasta el final. Ahora mismo ni siquiera quiero verte la cara. No vuelvas a contactarme.",
+        "text": "*Da un paso atrás y me clava una mirada gélida.* Te dije que no y aun así me ignoraste hasta el final. Ahora mismo no quiero ni verte la cara. No vuelvas a hablarme.",
         "choices": [
             "Pedir perdón sin excusas y terminar la conversación.",
             "Intentar explicar que fue un malentendido."
@@ -165,15 +159,15 @@
     },
     "forced_violation_day1_yuna_apologize": {
         "name": "Yuna",
-        "text": "*Tras un largo silencio, Yuna responde en voz baja.* Una disculpa no hace que esto no haya pasado. Ahora vete."
+        "text": "*Tras quedarse un buen rato callada, suelta en voz baja.* Una disculpa no borra lo que pasó. Vete ya."
     },
     "forced_violation_day1_yuna_excuse": {
         "name": "Yuna",
-        "text": "*Yuna aparta la cara sin escuchar siquiera el final de mi explicación.* Dije claramente que no. No voy a escuchar excusas."
+        "text": "*Gira la cabeza antes de que termine de hablar.* Dije claramente que no. No voy a escuchar excusas."
     },
     "forced_violation_day1_after_dain": {
         "name": "Dain",
-        "text": "*A Dain se le borra del todo la sonrisa de siempre. Un buen rato después, le sale una voz cerrada.* Esto no es una broma. Me lo impusiste a la fuerza aunque dije que no, y eso no lo voy a dejar pasar.",
+        "text": "*Su expresión se endurece en un instante. Habla con voz grave y contenida.* Esto no es una broma. Me forzaste aunque te dije que no, y esto no lo voy a dejar pasar.",
         "choices": [
             "Pedir perdón sin excusas y terminar la conversación.",
             "Intentar explicar que fue un malentendido."
@@ -181,15 +175,15 @@
     },
     "forced_violation_day1_dain_apologize": {
         "name": "Dain",
-        "text": "*Dain se muerde el labio y, solo después de un buen rato, lo suelta corto.* Vale. Por hoy lo dejamos aquí. Si volvemos a hablar o no, lo decido yo."
+        "text": "*Se muerde el labio y, tras un buen rato, lo suelta corto.* Vale. Por hoy lo dejamos aquí. Si vuelvo a cruzar palabra contigo o no, lo decido yo."
     },
     "forced_violation_day1_dain_excuse": {
         "name": "Dain",
-        "text": "*La voz de Dain se pone áspera y cortante.* No. No me vengas con una excusa absurda. El que no paró aunque dije que no fuiste tú."
+        "text": "*Su voz se vuelve áspera y cortante.* No me vengas con excusas absurdas. El que no paró aunque dije que no fuiste tú."
     },
     "forced_violation_day1_after_teacher": {
         "name": "Profesora",
-        "text": "*La profesora deja de sonreír y marca el límite, tajante.* Lo que acabas de hacer cruzó claramente la línea como estudiante. No te acerques más. Esto lo voy a tratar según las normas y el procedimiento de la escuela.",
+        "text": "*Su rostro se endurece con frialdad y marca el límite con firmeza.* Tu comportamiento cruzó la línea como alumno. No te acerques más. Esto se tratará según las normas del instituto.",
         "choices": [
             "Pedir perdón sin excusas y terminar la conversación.",
             "Intentar explicar que fue un malentendido."
@@ -197,15 +191,15 @@
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Profesora",
-        "text": "*La profesora toma aire un momento y habla con calma.* Recibí tu disculpa. Aun así, el procedimiento necesario seguirá según las normas. Por hoy, vuelve."
+        "text": "*Toma aire un momento y habla con tono firme.* Recibí tu disculpa. Aun así, el procedimiento necesario seguirá según las normas. Vuelve ya por hoy."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Profesora",
-        "text": "*La profesora levanta la mano y corta la explicación.* Ahora no es momento de soltar excusas. No digas más y guarda distancia ahora mismo."
+        "text": "*Levanta la mano y corta la frase.* No es momento de soltar excusas. No digas más y guarda distancia."
     },
     "forced_violation_day1_after_nurse": {
         "name": "Enfermera",
-        "text": "*A la enfermera se le borra de golpe la sonrisa relajada.* Desde ahora no te acerques ni un paso. Lo que acabas de hacer lo anoto tal cual en la ficha, y también se lo digo a la profesora.",
+        "text": "*Su mirada tras las gafas se enfría de golpe.* No te acerques ni un paso. Lo que acabas de hacer lo anoto en la ficha y se lo comunico de inmediato a tu tutora.",
         "choices": [
             "Pedir perdón sin excusas y terminar la conversación.",
             "Intentar explicar que fue un malentendido."
@@ -213,10 +207,10 @@
     },
     "forced_violation_day1_nurse_apologize": {
         "name": "Enfermera",
-        "text": "*La enfermera cierra la ficha y responde con firmeza.* La disculpa la voy a escuchar. Pero el registro oficial y el informe seguirán el procedimiento. Acabemos aquí la conversación de hoy."
+        "text": "*Cierra la ficha y responde con firmeza.* Escucho tu disculpa. Pero el registro y el aviso seguirán el procedimiento. La conversación de hoy termina aquí."
     },
     "forced_violation_day1_nurse_excuse": {
         "name": "Enfermera",
-        "text": "*La voz de la enfermera baja, fría.* ¿Crees que envolverlo en la palabra malentendido cambia lo que acaba de pasar? Me ignoraste aunque lo rechacé claramente."
+        "text": "*Su voz baja aún más.* ¿Crees que llamarlo malentendido cambia lo que acaba de pasar? Me ignoraste aunque te dije claramente que no."
     }
 }

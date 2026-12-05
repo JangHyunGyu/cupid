@@ -23,19 +23,19 @@
     "morning4_nightmare_check": {},
     "morning4_nightmare_seo": {
         "name": "{name}",
-        "text": "*Mit einem kurzen Vibrieren klingelt der Wecker. Auf dem Display, das ich im Halbschlaf einschalte, taucht als Erstes Seoyeons Name auf, auf den ich die ganze Nacht gewartet habe.*"
+        "text": "*Der frühe Wecker „Antworten, nicht weglaufen“ klingelt auf dem Display. Auf dem im Halbschlaf eingeschalteten Bildschirm steht noch der halb getippte Entschuldigungssatz, bei dem ich gestern Nacht in Seoyeons Chat stehen geblieben bin.*"
     },
     "morning4_nightmare_yuna": {
         "name": "{name}",
-        "text": "*Mit einem kurzen Vibrieren klingelt der Wecker. Mitten auf dem Display, das ich mit verschwommenem Blick einschalte, liegt still eine Nachricht von Yuna.*"
+        "text": "*Der frühe Wecker „Antworten, nicht weglaufen“ klingelt auf dem Display. Auf dem Bildschirm, den ich mit verschwommenem Blick einschalte, steht noch genau der Satz im Eingabefeld von Yunas Chat.*"
     },
     "morning4_nightmare_dain": {
         "name": "{name}",
-        "text": "*Mit einem kurzen Vibrieren klingelt der Wecker. Kaum ist der Bildschirm an, fällt mir Dains Nachricht ins Auge, schon am Morgen voller Energie.*"
+        "text": "*Der frühe Wecker „Antworten, nicht weglaufen“ klingelt auf dem Display. Kaum ist der Bildschirm an, fällt mir die Zeile „Tut mir leid“ ins Auge, die gestern Nacht in Dains Eingabefeld stehen geblieben ist.*"
     },
     "morning4_nightmare_after": {
         "name": "{name}",
-        "text": "*Mit der Wange im Kissen scrolle ich langsam, eine nach der anderen, durch die Benachrichtigungen, die über Nacht zusammengekommen sind.*"
+        "text": "*Ich denke nacheinander an Sojeongs Foto in der Galerie und die überschnittenen Verabredungen, dann schalte ich den Wecker aus. Heute nehme ich mir vor, nicht wie damals wegzusehen.*"
     },
     "minsu_cheer_1": {
         "name": "{name}",
@@ -105,10 +105,7 @@
         "name": "{name}",
         "text": "*Im stillen Zimmer am Wochenendmorgen. Ich sortiere die Benachrichtigungen der Nacht und lege das Handy auf das Bettlaken.*"
     },
-    "morning4_hidden_check": {
-        "name": "{name}",
-        "text": "*Bis zur Verabredung ist noch reichlich Zeit. Ich gehe früh aus dem Haus und warte an der Kreuzung vor der Schule auf Grün.*"
-    },
+    "morning4_hidden_check": {},
     "morning4_manuscript_check": {},
     "hidden_homeroom_d4_missed": {
         "name": "{name}",
@@ -116,7 +113,7 @@
     },
     "hidden_homeroom_d4_1": {
         "name": "{name}",
-        "text": "Guten Morgen, Frau Lehrerin. *Am Haupttor stehe ich der Klassenlehrerin gegenüber, als sie mit einem dicken braunen Papierumschlag herauskommt.*"
+        "text": "Guten Morgen, Frau Lehrerin. *Ich bin früher aus dem Haus gegangen als verabredet und komme an der Schule vorbei, als mir am Haupttor die Klassenlehrerin mit einem dicken braunen Papierumschlag entgegenkommt.*"
     },
     "hidden_homeroom_d4_1_b": {
         "name": "{name}",
@@ -197,7 +194,7 @@
     },
     "hidden_homeroom_d4_cafe_1": {
         "name": "Klassenlehrerin",
-        "text": "Seht ihr die Kinder des Literaturclubs an diesem Tisch am Fenster? Setzen wir uns erstmal in diese Ecke."
+        "text": "Dort am Fenster sitzen schon die Leute vom Literaturklub. Wollen wir uns an den Tisch direkt daneben setzen und erst einmal die Ausdrucke durchgehen?"
     },
     "hidden_homeroom_d4_cafe_1_b": {
         "name": "{name}",
@@ -209,7 +206,7 @@
     },
     "hidden_homeroom_d4_cafe_1_d": {
         "name": "Klassenlehrerin",
-        "text": "Trotzdem sollten wir den Kaffee trinken, den wir bestellt haben, bevor wir gehen. *Sie umschließt die warme Tasse mit ihren Händen. Zwei runde Wasserflecken überlappen nebeneinander auf dem Korkuntersetzer.*"
+        "text": "Trotzdem sollten wir den bestellten Kaffee auch austrinken. *Sie umschließt den warmen Becher mit beiden Händen, und zwischen den feinen Dampfschwaden sinkt ihr Blick kurz herab.*"
     },
     "hidden_homeroom_d4_cafe_1_e": {
         "name": "{name}",
@@ -274,7 +271,7 @@
     },
     "hidden_homeroom_d4_cafe_5_b": {
         "name": "{name}",
-        "text": "Dieses Manuskript ist ganz schön umfangreich, wenn nächste Woche der ganze Klub es liest. *Sie lässt vom Pappbecher ab und lächelt.*"
+        "text": "So wie der Ausdruck aussieht, den Sie gerade herausgeholt haben, hat das Manuskript ganz schön Umfang. *Sie lässt vom Pappbecherhalter ab und lächelt.*"
     },
     "hidden_homeroom_d4_cafe_5_c": {
         "name": "Klassenlehrerin",
@@ -290,7 +287,7 @@
     },
     "hidden_homeroom_d4_cafe_5_f": {
         "name": "{name}",
-        "text": "*Ein Mitglied des Literaturklubs, das am inneren Tisch gewartet hat, kommt vorsichtig her und nimmt noch ein nummeriertes Exemplar des Manuskripts mit.*"
+        "text": "*Ein Mitglied des Literaturklubs, das am Fenstertisch gewartet hat, kommt ganz selbstverständlich herüber und nimmt ein nummeriertes Exemplar des Manuskripts mit.*"
     },
     "hidden_homeroom_d4_cafe_5_g": {
         "name": "Klassenlehrerin",
@@ -310,8 +307,8 @@
         "text": "Ja. Es ist Wochenende, der Termin, den du schon hast, kommt zuerst. Deine Eindrücke zum Manuskript hole ich mir unter der Woche offiziell in der Schule."
     },
     "hidden_homeroom_d4_decline_b": {
-        "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin prüft die Meldung im Gruppenchat des Literaturklubs und wendet langsam die Schritte wieder ins Schultor.*"
+        "name": "{name}",
+        "text": "*Die Klassenlehrerin prüft die Benachrichtigung im Gruppenchat des Literaturklubs, drückt sich den Umschlag fester an die Seite und geht in Richtung der Gasse mit dem Café davon.*"
     },
     "hidden_nurse_d4_morning_1": {
         "name": "{name}",
@@ -322,8 +319,8 @@
         "text": "Du bist genau auf die Zeit da. Setz dich bequem auf den Stuhl hier."
     },
     "hidden_nurse_d4_morning_4": {
-        "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester schlägt mit ruhiger Hand das Beratungsprotokoll auf und lässt den Kuli klicken.*"
+        "name": "{name}",
+        "text": "*Die Schulkrankenschwester schlägt mit ruhiger Hand das Beratungsprotokoll auf und lässt den Kugelschreiber klicken.*"
     },
     "hidden_nurse_d4_morning_5": {
         "name": "{name}",
@@ -334,8 +331,8 @@
         "text": "Ja. Ich wollte schauen, ob du ein bisschen schlafen konntest, und gemeinsam mit dir festlegen, an wen du dich sofort wenden kannst, wenn dir alles zu eng wird."
     },
     "hidden_nurse_d4_morning_7": {
-        "name": "Schulkrankenschwester",
-        "text": "*Der Blick der Schulkrankenschwester geht einen nach dem anderen die Punkte der Checkliste hinunter, die sie bei der letzten Beratung sorgfältig notiert hat.*"
+        "name": "{name}",
+        "text": "*Der Blick der Schulkrankenschwester geht Punkt für Punkt die Checkliste durch, die sie bei der letzten Beratung sorgfältig notiert hat.*"
     },
     "hidden_nurse_d4_morning_8": {
         "name": "Schulkrankenschwester",
@@ -346,8 +343,8 @@
         "text": "Welchen Punkt meinen Sie?"
     },
     "hidden_nurse_d4_morning_10": {
-        "name": "Schulkrankenschwester",
-        "text": "*Sie dreht das Infoblatt zur schulischen Beratungshilfe gerade zu mir hin.*"
+        "name": "{name}",
+        "text": "*Die Schulkrankenschwester dreht das Infoblatt zur schulischen Beratungshilfe gerade zu mir hin.*"
     },
     "hidden_nurse_d4_morning_11": {
         "name": "Schulkrankenschwester",
@@ -392,15 +389,15 @@
     },
     "hidden_nurse_d4_1": {
         "name": "{name}",
-        "text": "*Erste-Hilfe-Kästen für die Veranstaltung und Desinfektionsmittel sind auf dem Schreibtisch im Schulgesundheitsraum gestapelt. Die Schulnotärin, die gerade Etiketten anbringend, bemerkt mich, wie ich in der Tür stehe.*"
+        "text": "*Nachdem sie das Beratungsprotokoll in die Schublade gelegt hat, dreht die Schulkrankenschwester ihren Stuhl zum Erste-Hilfe-Kasten auf dem Arbeitstisch.*"
     },
     "hidden_nurse_d4_1_b": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester dreht sich mit großen Augen zu mir um.* Bist du am Samstagmorgen etwa auch noch gekommen, um beim Packen der Erste-Hilfe-Sets zu helfen?"
+        "text": "So, die Einzelberatung ist damit durch. Übrigens: Die freiwillige Hilfe beim Packen der Notfallsets für das Schulfest heute – dafür hast du dich doch wirklich selbst angemeldet, oder?"
     },
     "hidden_nurse_d4_2": {
         "name": "Schulkrankenschwester",
-        "text": "Mir fehlen Hände, um die Notfallsets für den Veranstaltungsort zu packen, deshalb habe ich einen Aushang gemacht. Dass ausgerechnet du dich meldest, hätte ich nicht gedacht."
+        "text": "Mir fehlten Hände für die Notfallsets am Veranstaltungsort, deshalb habe ich Helfer gesucht – dass du aber gleich morgens mit anpackst, hätte ich nicht gedacht."
     },
     "hidden_nurse_d4_2_b": {
         "name": "{name}",
@@ -424,15 +421,15 @@
     },
     "hidden_nurse_d4_2_g": {
         "name": "Schulkrankenschwester",
-        "text": "Als ich früher auf der Station der Uniklinik war, musste ich solche Vorbereitungen oft die ganze Nacht allein schultern."
+        "text": "In den Nachtschichten auf der Station der Uniklinik blieb sogar das Nachfüllen solcher Vorräte oft allein an mir hängen."
     },
     "hidden_nurse_d4_2_h": {
         "name": "{name}",
-        "text": "Das alles haben Sie ganz allein gemacht?"
+        "text": "War es damals in der Uniklinik, von der Sie gestern erzählt haben, auch schon so knapp kalkuliert?"
     },
     "hidden_nurse_d4_3": {
-        "name": "{name}",
-        "text": "Sie haben doch gesagt, dass Kollegen neben Ihnen mit anpacken."
+        "name": "Schulkrankenschwester",
+        "text": "Selbst wenn es Schichtpersonal gab – wenn nachts mehrere Notfälle gleichzeitig reinkamen, fehlten überall Hände."
     },
     "hidden_nurse_d4_4": {
         "name": "Schulkrankenschwester",
@@ -440,19 +437,19 @@
     },
     "hidden_nurse_d4_4_b": {
         "name": "{name}",
-        "text": "Deshalb sind Sie also so ausgelaugt, dass der Burnout kam."
+        "text": "Und der Burnout, von dem Sie gestern gesprochen haben, kam dann am Ende auch von dieser Überlastung."
     },
     "hidden_nurse_d4_4_c": {
         "name": "Schulkrankenschwester",
-        "text": "Es stimmt, ich war beschäftigt. Aber ich habe nicht aufgegeben, nur weil die Arbeit zu viel war. *In dem Moment, als sie die Akte schließt, rutscht die Spitze des Stiftes über den Einband.*"
+        "text": "Es stimmt schon, es hat mich ausgezehrt, aber ich habe nicht aufgehört, weil mir einfach die Arbeit zu viel wurde. *Die Schulkrankenschwester legt ein Bündel Beutel ab und hält einen Moment inne.*"
     },
     "hidden_nurse_d4_4_d": {
         "name": "Schulkrankenschwester",
-        "text": "Was mich damals am meisten ausgelaugt hat, war gar nicht der endlose Strom an Patienten."
+        "text": "Was mich damals am meisten mitgenommen hat, war gar nicht der endlose Strom an Patienten."
     },
     "hidden_nurse_d4_4_e": {
         "name": "{name}",
-        "text": "Wenn nicht die Arbeitsmenge, was war dann so schwer für Sie?"
+        "text": "Gab es neben der Sache mit der siebzehnjährigen Patientin noch einen anderen Grund?"
     },
     "hidden_nurse_d4_4_f": {
         "name": "Schulkrankenschwester",
@@ -523,7 +520,7 @@
     },
     "hidden_nurse_d4_meal_walk": {
         "name": "{name}",
-        "text": "Das ist nach der Anzahl der Helfer verpackt, richtig? *Im Imbiss vor der Schule nehme ich die dampfenden Tüten in beide Hände.*"
+        "text": "Die Helfer, die früher da waren, sitzen schon an ihren Plätzen. *Auf dem Tisch im Imbiss vor der Schule stehen ein dampfender Teller Tteokbokki und die eingepackten Tüten nebeneinander.*"
     },
     "hidden_nurse_d4_meal_1": {
         "name": "Schulkrankenschwester",
@@ -563,19 +560,19 @@
     },
     "hidden_nurse_d4_meal_3_d": {
         "name": "{name}",
-        "text": "*Ich nehme die Tasche und will zur Tür vom Krankenzimmer hinaus, da kommt die Schulkrankenschwester mit einem Blatt hinter mir her.*"
+        "text": "*Als ich aufstehe und meine Tasche packe, kommt die Schulkrankenschwester mit einem Blatt Papier zu mir herüber.*"
     },
     "hidden_nurse_d4_meal_3_e": {
         "name": "Schulkrankenschwester",
-        "text": "{name}, du lässt das wichtigste Nachweisblatt für die Helferstunden liegen."
+        "text": "{name}, denk daran, deinen wichtigsten Nachweis für die Helferstunden einzustecken."
     },
     "hidden_nurse_d4_meal_4": {
         "name": "Schulkrankenschwester",
         "text": "{name}, vielen Dank, dass du an deinem freien Morgen mit angepackt hast. Pass morgen bei der Veranstaltung gut auf dich auf und prüf am Montag unbedingt nach, ob deine Sozialstunden richtig eingetragen sind."
     },
     "hidden_nurse_d4_meal_4_b": {
-        "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester lässt ein leichtes Lächeln zurück und übergibt die Kiste mit den fertigen Erste-Hilfe-Sets an die Lehrkraft, die für das Fest zuständig ist.*"
+        "name": "{name}",
+        "text": "*Die Schulkrankenschwester lächelt leicht und stapelt die Kisten mit den fertigen Erste-Hilfe-Sets ordentlich auf dem Rollwagen an der Tür.*"
     },
     "hidden_nurse_d4_pass": {
         "name": "Schulkrankenschwester",
@@ -583,19 +580,19 @@
     },
     "hidden_homeroom_d4_freetalk": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin legt den Manuskriptstapel mit den Notizen ordentlich neben die schon abgekühlte Kaffeetasse.* Über die Textbesprechung im Literaturklub sind wir so weit durch. Jetzt das, was du wirklich sagen wolltest. Soll ich zuhören?",
+        "text": "*Sie legt das nummerierte Manuskriptbündel ordentlich neben die abkühlende Kaffeetasse.* Bis die anderen dazukommen, haben wir noch kurz Zeit – magst du noch erzählen, was dir beim Lesen vorhin durch den Kopf ging oder wie es dir geht?",
         "context": "Es ist der Morgen von Tag 4, direkt nach dem Gespräch über das alte Manuskript der Klassenlehrerin in einem Café nahe der Schule. Sie schätzt die ehrliche Reaktion des Schülers, doch sie bleiben Lehrerin und Schüler. Nutze nur Manuskriptfakten aus den vorherigen Szenen und verwandle private Nähe nicht in eine Beziehung, die diese Grenze überschreitet.",
         "personality": "Die Klassenlehrerin ist als Pädagogin und langjährige Autorin umsichtig und verantwortungsbewusst. Ehrliche Anspannung und Erleichterung zeigen sich bei Kritik, doch sie verlangt von einem Schüler weder Trost noch Geheimhaltung und führt das Gespräch reif."
     },
     "hidden_nurse_d4_freetalk": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie klappt die Inventarnotizen auf dem Schreibtisch zu und zeigt auf den Stuhl gegenüber.* Danke fürs Helfen. Bevor du gehst, verschnauf kurz und erzähl mal, wie es dir geht.",
+        "text": "*Sie klappt die Inventarnotizen auf dem Schreibtisch zu und deutet auf den freien Stuhl gegenüber.* Danke für deine Hilfe. Bevor du zur Tür rausgehst – wollen wir noch einen Moment durchatmen?",
         "context": "Es ist der Morgen von Tag 4 im Krankenzimmer, nachdem die Erste-Hilfe-Sets für die Schulveranstaltung vorbereitet und sortiert wurden. Vielleicht teilten sie einen Snack, vielleicht ruhte sich der Schüler aus; nur gespeicherte Ereignisse gelten als Tatsache. Sie bleiben Schulkrankenschwester und Schüler. Das Vertrauen ist gewachsen, die professionellen Grenzen bestehen weiter.",
         "personality": "Die Schulkrankenschwester ist praktisch, aufmerksam und behält selbst müde ihren Humor. Sie dramatisiert ihre Vergangenheit nicht, ist nur im angemessenen Rahmen offen und respektiert Gesundheit und Entscheidungen des Schülers."
     },
     "morning4_end": {
         "name": "{name}",
-        "text": "*Wieder zu Hause richte ich Hemdkragen und Haare und gehe fertig angezogen zur Haustür.*"
+        "text": "*Wieder zu Hause mache ich mich zum Ausgehen fertig und stecke das Handy in die Jackentasche.*"
     },
     "hidden_homeroom_d4_cafe_trap": {
         "name": "Klassenlehrerin",
@@ -628,7 +625,7 @@
     },
     "day4_haeun_concern_clarify": {
         "name": "Haeun",
-        "text": "Ich habe nichts erfunden. Ich habe ehrlich erzählt, was mir an unserem Gespräch gestern unangenehm war. *Haeun schaut mich direkt an.* Wenn du etwas anderes gemeint hast, sag es bitte."
+        "text": "Ich habe nichts aufgebauscht. Weil mir gestern im Gespräch etwas unangenehm aufgefallen ist, habe ich es nur vorsichtig angesprochen. *Haeun sieht mich direkt an.* Wenn es ein Missverständnis meinerseits war, sag es mir bitte gleich hier."
     },
     "day4_haeun_concern_seoyeon_intro": {
         "name": "Haeun",
@@ -636,19 +633,19 @@
     },
     "day4_haeun_concern_seoyeon_arrival": {
         "name": "Seoyeon",
-        "text": "Was für ein Gespräch hattest du gestern mit Haeun? *Seoyeon senkt langsam die Schülerratsmappe, die sie an sich gedrückt hielt.* Das war nichts, worüber ich einfach hätte hinweglächeln können."
+        "text": "*Sie senkt langsam die Schülerratsmappe, die sie an sich gedrückt hielt.* Als ich gehört habe, was Haeun erzählt hat, konnte ich das nicht einfach übergehen. Lass uns kurz reden, bevor du gehst."
     },
     "day4_haeun_concern_seoyeon_escalation": {
         "name": "Seoyeon",
-        "text": "Am meisten beschäftigt mich, ob dir bewusst war, wie unwohl sich Haeun dabei gefühlt hat. *Seoyeon fasst ihre Mappe fester und sieht mir in die Augen.* Erklär mir gleich hier, in welchem Zusammenhang das gestern gefallen ist."
+        "text": "*Sie fasst ihre Mappe fester und sieht mir in die Augen.* Gut, dass du nicht ausweichst und zuerst fragst. Da Haeun sich unwohl gefühlt hat, sollte ich beide Seiten hören."
     },
     "day4_haeun_concern_seoyeon_escalation_delay": {
         "name": "Seoyeon",
-        "text": "Wenn du jetzt einfach gehst, wird das Missverständnis nur noch größer. *Seoyeon tritt einen halben Schritt vor und stellt sich mir in den Weg.* Weich nicht aus und erklär es direkt hier an Ort und Stelle."
+        "text": "*Sie tritt einen halben Schritt vor und stellt sich mir in den Weg.* Wenn du jetzt einfach gehst, wird das Missverständnis nur noch größer. Bleib kurz stehen und sprich mit uns."
     },
     "day4_haeun_concern_seoyeon_group_talk": {
         "name": "Seoyeon",
-        "text": "*Seoyeon sieht einmal nach Haeuns angespannter Schulter und wendet den Blick dann zu mir.* Dass man mir so etwas über dich erzählt, hätte ich nicht gedacht. Was hast du Haeun gestern überhaupt gesagt?",
+        "text": "*Sie sieht einmal nach Haeuns angespannter Schulter und wendet den Blick dann zu mir.* Dass man mir so etwas über dich erzählt, hätte ich nicht gedacht. Was hast du Haeun gestern überhaupt gesagt?",
         "groupLocation": "Schultor am Samstagmorgen, Tag 4",
         "context": "Es ist Samstagmorgen am vierten Tag. Der Protagonist hat seine morgendlichen Erledigungen beendet und trifft vor der Heimkehr am Schultor Haeun und Seoyeon. Im vorherigen freien Gespräch ist Haeuns Vertrauen zum Protagonisten gesunken. Sie hat Seoyeon, die bei der Zuneigung auf Platz 1 stand, das Unbehagen aus diesem Gespräch geschildert, und auch Seoyeon ist dem Protagonisten gegenüber vorsichtig geworden. Die drei klären am Schultor das Gespräch vom Vortag. Bei Seoyeon wurden bereits 15 Zuneigungspunkte abgezogen, bei aufgeschobener Erklärung 20 Zuneigungspunkte. Der Eindruck, den Haeun weitergegeben hat, und die Bedeutung der tatsächlichen Äußerung können auseinanderliegen. Als Tatsachengrundlage gilt nur das frühere Transkript unten. Erfinde ohne Beleg im Transkript keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur den Eindruck, dass es unangenehm war, und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt, was sie tatsächlich gehört hat, von ihrer eigenen Deutung. Ausdrücke wie beängstigend oder seltsam benutzt sie nur, wenn das frühere Gespräch sie belegt. Seoyeon hört in ihrer eigenen Sprechweise und passend zur aktuellen Zuneigung zu, beurteilt die Erklärung des Nutzers und behandelt Haeuns Worte nicht als feststehende Tatsache. Lass dem Nutzer Raum zur Erklärung. Je nach Erklärung wird das Missverständnis ausgeräumt oder Verantwortung eingefordert. Tatsächliches Fehlverhalten wird nicht mit der Begründung getilgt, es sei ein Missverständnis gewesen, und eine Entschuldigung wird nicht erzwungen. Den anfänglichen Abzug nicht wiederholen. In die Punkte geht nur die Veränderung der jetzigen Äußerung und Handlung ein.",
@@ -663,19 +660,19 @@
     },
     "day4_haeun_concern_yuna_arrival": {
         "name": "Yuna",
-        "text": "*Yuna löst den Blick von Haeun und sieht mir still in die Augen.* Von Haeun habe ich das von gestern gehört. Jetzt will ich es aus deinem Mund hören."
+        "text": "*Sie löst den Blick von Haeun und sieht mir still in die Augen.* Nachdem ich gehört habe, was Haeun erzählt hat, konnte ich nicht einfach weitergehen und habe auf dich gewartet."
     },
     "day4_haeun_concern_yuna_escalation": {
         "name": "Yuna",
-        "text": "*Yuna steckt das Handy in ihrer Hand in die Tasche ihrer Schultasche.* Ich werde mir kein Urteil bilden, ohne dich gehört zu haben. Sag mir offen, wie du das gestern gemeint hast."
+        "text": "*Sie steckt das Handy in die Tasche ihrer Schultasche.* Gut, dass du es dir erst anhören willst. Ich werde nicht nur nach Haeuns Worten urteilen, also höre ich mir auch deine Sicht an."
     },
     "day4_haeun_concern_yuna_escalation_delay": {
         "name": "Yuna",
-        "text": "*Yuna steckt das Handy in ihrer Hand in die Tasche ihrer Schultasche.* Wenn du dich einfach so umdrehst, fällt es mir noch schwerer, dir zu glauben. Versteck nichts und sag, was du gestern gemeint hast."
+        "text": "*Sie steckt das Handy in die Tasche ihrer Schultasche.* Wenn du dich einfach so umdrehst, fällt es mir noch schwerer, dir zu glauben. Bleib kurz stehen."
     },
     "day4_haeun_concern_yuna_group_talk": {
         "name": "Yuna",
-        "text": "*Yuna wickelt das Kabel eines Ohrhörers auf, steckt es in die Tasche und fragt ruhig.* Was Haeun weitergegeben hat, passt so wenig zu dem, den ich kenne. Sag es selbst. Worüber habt ihr gestern geredet?",
+        "text": "*Sie wickelt das Kabel eines Ohrhörers auf, steckt es in die Tasche und fragt ruhig.* Was Haeun weitergegeben hat, passt so wenig zu dem, wie ich dich kenne. Sag es mir selbst: Worüber habt ihr gestern geredet?",
         "groupLocation": "Schultor am Samstagmorgen, Tag 4",
         "context": "Es ist Samstagmorgen am vierten Tag. Der Protagonist hat seine morgendlichen Erledigungen beendet und trifft vor der Heimkehr am Schultor Haeun und Yuna. Im vorherigen freien Gespräch ist Haeuns Vertrauen zum Protagonisten gesunken. Sie hat Yuna, die bei der Zuneigung auf Platz 1 stand, das Unbehagen aus diesem Gespräch geschildert, und auch Yuna ist dem Protagonisten gegenüber vorsichtig geworden. Die drei klären am Schultor das Gespräch vom Vortag. Bei Yuna wurden bereits 15 Zuneigungspunkte abgezogen, bei aufgeschobener Erklärung 20 Zuneigungspunkte. Der Eindruck, den Haeun weitergegeben hat, und die Bedeutung der tatsächlichen Äußerung können auseinanderliegen. Als Tatsachengrundlage gilt nur das frühere Transkript unten. Erfinde ohne Beleg im Transkript keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur den Eindruck, dass es unangenehm war, und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt, was sie tatsächlich gehört hat, von ihrer eigenen Deutung. Ausdrücke wie beängstigend oder seltsam benutzt sie nur, wenn das frühere Gespräch sie belegt. Yuna hört in ihrer eigenen Sprechweise und passend zur aktuellen Zuneigung zu, beurteilt die Erklärung des Nutzers und behandelt Haeuns Worte nicht als feststehende Tatsache. Lass dem Nutzer Raum zur Erklärung. Je nach Erklärung wird das Missverständnis ausgeräumt oder Verantwortung eingefordert. Tatsächliches Fehlverhalten wird nicht mit der Begründung getilgt, es sei ein Missverständnis gewesen, und eine Entschuldigung wird nicht erzwungen. Den anfänglichen Abzug nicht wiederholen. In die Punkte geht nur die Veränderung der jetzigen Äußerung und Handlung ein.",
@@ -690,19 +687,19 @@
     },
     "day4_haeun_concern_dain_arrival": {
         "name": "Dain",
-        "text": "Als sie dich kommen sah, hat Haeun aufgehört zu reden. *Dain nimmt das Lächeln aus dem Gesicht und stellt sich mir in den Weg.* Ich frage auch dich geradeheraus, was gestern passiert ist."
+        "text": "Als sie dich kommen sah, hat Haeun aufgehört zu reden. *Sie nimmt das Lächeln aus dem Gesicht und bleibt vor mir stehen.* Das sieht nicht nach etwas aus, das man einfach so stehen lassen kann, darum habe ich dich aufgehalten."
     },
     "day4_haeun_concern_dain_escalation": {
         "name": "Dain",
-        "text": "*Dain löst die verschränkten Arme und sieht mir direkt in die Augen.* Gut, dass du von dir aus nachfragst. Wenn es ein Missverständnis ist, räum es offen aus, und falls du sie verletzt hast, gib es ehrlich zu. Ich höre bis zum Schluss zu."
+        "text": "*Sie löst die verschränkten Arme und sieht mir direkt in die Augen.* Gut, dass du zuerst nachfragst. Wenn es ein Missverständnis ist, räum es offen aus, und wenn du sie verletzt hast, steh dazu. Ich höre bis zum Schluss zu."
     },
     "day4_haeun_concern_dain_escalation_delay": {
         "name": "Dain",
-        "text": "*Dain tritt entschlossen nach vorn und verstellt mir den Weg.* Hey, du kannst nicht einfach gehen. Wenn es ein Missverständnis ist, klär es hier, sonst steh dazu."
+        "text": "*Sie tritt einen halben Schritt vor und verstellt mir den Weg.* Hey, du kannst nicht einfach gehen. Wenn es ein Missverständnis ist, klär es hier, und wenn du einen Fehler gemacht hast, musst du ihn ehrlich zugeben."
     },
     "day4_haeun_concern_dain_group_talk": {
         "name": "Dain",
-        "text": "*Dain bleibt dicht vor meinem Gesicht stehen.* Was hast du Haeun gestern überhaupt gesagt? So wie ich dich kenne, behandelst du eine Jüngere nicht so. Sag es selbst.",
+        "text": "*Sie bleibt dicht vor mir stehen.* Was hast du Haeun gestern überhaupt gesagt? So wie ich dich kenne, behandelst du eine Jüngere nicht einfach so von oben herab. Sag es mir selbst.",
         "groupLocation": "Schultor am Samstagmorgen, Tag 4",
         "context": "Es ist Samstagmorgen am vierten Tag. Der Protagonist hat seine morgendlichen Erledigungen beendet und trifft vor der Heimkehr am Schultor Haeun und Dain. Im vorherigen freien Gespräch ist Haeuns Vertrauen zum Protagonisten gesunken. Sie hat Dain, die bei der Zuneigung auf Platz 1 stand, das Unbehagen aus diesem Gespräch geschildert, und auch Dain ist dem Protagonisten gegenüber vorsichtig geworden. Die drei klären am Schultor das Gespräch vom Vortag. Bei Dain wurden bereits 15 Zuneigungspunkte abgezogen, bei aufgeschobener Erklärung 20 Zuneigungspunkte. Der Eindruck, den Haeun weitergegeben hat, und die Bedeutung der tatsächlichen Äußerung können auseinanderliegen. Als Tatsachengrundlage gilt nur das frühere Transkript unten. Erfinde ohne Beleg im Transkript keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur den Eindruck, dass es unangenehm war, und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt, was sie tatsächlich gehört hat, von ihrer eigenen Deutung. Ausdrücke wie beängstigend oder seltsam benutzt sie nur, wenn das frühere Gespräch sie belegt. Dain hört in ihrer eigenen Sprechweise und passend zur aktuellen Zuneigung zu, beurteilt die Erklärung des Nutzers und behandelt Haeuns Worte nicht als feststehende Tatsache. Lass dem Nutzer Raum zur Erklärung. Je nach Erklärung wird das Missverständnis ausgeräumt oder Verantwortung eingefordert. Tatsächliches Fehlverhalten wird nicht mit der Begründung getilgt, es sei ein Missverständnis gewesen, und eine Entschuldigung wird nicht erzwungen. Den anfänglichen Abzug nicht wiederholen. In die Punkte geht nur die Veränderung der jetzigen Äußerung und Handlung ein.",
@@ -717,19 +714,19 @@
     },
     "day4_haeun_concern_teacher_arrival": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin tritt einen halben Schritt neben Haeun zur Seite und ruft mich.* Ich urteile nicht vorschnell nach nur einer Seite. Erklär ruhig, in welchem Zusammenhang das gestern stand."
+        "text": "*Sie tritt neben Haeun zur Seite und ruft mich.* Ich urteile nicht vorschnell nach nur einer Seite, also lass uns kurz darüber sprechen."
     },
     "day4_haeun_concern_teacher_escalation": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin sieht mich mit ernstem Blick direkt an.* Gut, dass du gleich offen darüber sprechen willst. Selbst wenn du es anders gemeint hast, müssen wir gemeinsam klären, warum Haeun sich unwohl gefühlt hat. Wie war die Situation gestern?"
+        "text": "*Sie sieht mich mit ernstem Blick direkt an.* Selbst wenn deine Worte anders angekommen sind, als du es gemeint hast, müssen wir gemeinsam klären, warum Haeun sich unwohl gefühlt hat. Gut, dass du gleich darüber sprechen willst."
     },
     "day4_haeun_concern_teacher_escalation_delay": {
         "name": "Klassenlehrerin",
-        "text": "*Mit einer ruhigen Handbewegung hält die Klassenlehrerin mich zurück, als ich mich abwenden will.* Wenn du jetzt ausweichst, macht es das für Haeun und für dich nur noch schwerer. Bleib kurz stehen, damit wir klären, wie du es gestern gemeint hast."
+        "text": "*Mit einer ruhigen Handbewegung hält sie mich zurück, als ich mich abwenden will.* Wenn du jetzt ausweichst, macht es das für Haeun und für dich nur noch schwerer. Bleib kurz stehen, damit wir das klären."
     },
     "day4_haeun_concern_teacher_group_talk": {
         "name": "Klassenlehrerin",
-        "text": "*Die Klassenlehrerin senkt die Mappe, die sie gehalten hat, unter den Arm.* Sonst habe ich dich als verlässlich gesehen, aber über das hier kann ich nicht hinwegsehen. Erklär ehrlich, was du Haeun gestern gesagt hast.",
+        "text": "*Sie senkt die Mappe in ihrer Hand.* Sonst habe ich dich als verlässlich erlebt, aber über das hier kann ich nicht einfach hinwegsehen. Erklär ehrlich, was du Haeun gestern gesagt hast.",
         "groupLocation": "Schultor am Samstagmorgen, Tag 4",
         "context": "Es ist Samstagmorgen am vierten Tag. Der Protagonist hat seine morgendlichen Erledigungen beendet und trifft vor der Heimkehr am Schultor Haeun und die Klassenlehrerin. Im vorherigen freien Gespräch ist Haeuns Vertrauen zum Protagonisten gesunken. Sie hat der Klassenlehrerin, die bei der Zuneigung auf Platz 1 stand, das Unbehagen aus diesem Gespräch geschildert, und auch die Klassenlehrerin ist dem Protagonisten gegenüber vorsichtig geworden. Die drei klären am Schultor das Gespräch vom Vortag. Bei der Klassenlehrerin wurden bereits 15 Zuneigungspunkte abgezogen, bei aufgeschobener Erklärung 20 Zuneigungspunkte. Der Eindruck, den Haeun weitergegeben hat, und die Bedeutung der tatsächlichen Äußerung können auseinanderliegen. Als Tatsachengrundlage gilt nur das frühere Transkript unten. Erfinde ohne Beleg im Transkript keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur den Eindruck, dass es unangenehm war, und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt, was sie tatsächlich gehört hat, von ihrer eigenen Deutung. Ausdrücke wie beängstigend oder seltsam benutzt sie nur, wenn das frühere Gespräch sie belegt. Die Klassenlehrerin hört in ihrer eigenen Sprechweise und passend zur aktuellen Zuneigung zu, beurteilt die Erklärung des Nutzers und behandelt Haeuns Worte nicht als feststehende Tatsache. Lass dem Nutzer Raum zur Erklärung. Je nach Erklärung wird das Missverständnis ausgeräumt oder Verantwortung eingefordert. Tatsächliches Fehlverhalten wird nicht mit der Begründung getilgt, es sei ein Missverständnis gewesen, und eine Entschuldigung wird nicht erzwungen. Den anfänglichen Abzug nicht wiederholen. In die Punkte geht nur die Veränderung der jetzigen Äußerung und Handlung ein.",
@@ -744,19 +741,19 @@
     },
     "day4_haeun_concern_nurse_arrival": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester prüft Haeuns Miene und richtet den Blick dann auf mich.* Dass eine Jüngere sich im Gespräch unwohl gefühlt hat, kann ich nicht leicht übergehen. Ich muss auch deine Seite direkt hören."
+        "text": "*Sie prüft Haeuns Miene und richtet den Blick dann direkt auf mich.* Wenn eine Jüngere sich im Gespräch unwohl gefühlt hat, kann ich nicht einfach daran vorbeigehen. Bleib kurz stehen."
     },
     "day4_haeun_concern_nurse_escalation": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester lässt ihr Lächeln schwinden und nickt ruhig.* Danke, dass du es dir gleich anhören willst. Solange wir zu dritt hier sind, klären wir Schritt für Schritt, warum Haeun deine Worte so aufgefasst hat."
+        "text": "*Sie lässt ihr Lächeln schwinden und nickt ruhig.* Danke, dass du es dir gleich anhören willst. Klären wir das Schritt für Schritt, solange wir zu dritt hier sind."
     },
     "day4_haeun_concern_nurse_escalation_delay": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester nimmt ihr Lächeln zurück und ruft mich leise zurück, als ich gehen will.* Wenn du das jetzt einfach stehen lässt, tut es euch beiden nur noch mehr weh. Lass uns kurz zu dritt anschauen, wie das Gespräch gestern lief."
+        "text": "*Sie nimmt ihr Lächeln zurück und ruft mich leise zurück, als ich gehen will.* Wenn du jetzt einfach vorbeigehst, tut es euch beiden nur noch mehr weh. Bleib kurz stehen, damit wir das klären."
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulkrankenschwester fängt die angespannte Haeun zuerst beruhigend auf und dreht sich dann zu mir.* Dass ich hier so etwas über dich höre, hätte ich nicht gedacht. Ich will auch von dir hören, warum es Haeun so sehr belastet. Was hast du gestern gesagt?",
+        "text": "*Sie fängt die angespannte Haeun zuerst beruhigend auf und dreht sich dann zu mir.* Dass ich so etwas über dich höre, hätte ich nicht gedacht. Ich möchte auch von dir hören, warum es Haeun so sehr beschäftigt. Was hast du gestern gesagt?",
         "groupLocation": "Schultor am Samstagmorgen, Tag 4",
         "context": "Es ist Samstagmorgen am vierten Tag. Der Protagonist hat seine morgendlichen Erledigungen beendet und trifft vor der Heimkehr am Schultor Haeun und die Schulkrankenschwester. Im vorherigen freien Gespräch ist Haeuns Vertrauen zum Protagonisten gesunken. Sie hat der Schulkrankenschwester, die bei der Zuneigung auf Platz 1 stand, das Unbehagen aus diesem Gespräch geschildert, und auch die Schulkrankenschwester ist dem Protagonisten gegenüber vorsichtig geworden. Die drei klären am Schultor das Gespräch vom Vortag. Bei der Schulkrankenschwester wurden bereits 15 Zuneigungspunkte abgezogen, bei aufgeschobener Erklärung 20 Zuneigungspunkte. Der Eindruck, den Haeun weitergegeben hat, und die Bedeutung der tatsächlichen Äußerung können auseinanderliegen. Als Tatsachengrundlage gilt nur das frühere Transkript unten. Erfinde ohne Beleg im Transkript keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur den Eindruck, dass es unangenehm war, und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt, was sie tatsächlich gehört hat, von ihrer eigenen Deutung. Ausdrücke wie beängstigend oder seltsam benutzt sie nur, wenn das frühere Gespräch sie belegt. Die Schulkrankenschwester hört in ihrer eigenen Sprechweise und passend zur aktuellen Zuneigung zu, beurteilt die Erklärung des Nutzers und behandelt Haeuns Worte nicht als feststehende Tatsache. Lass dem Nutzer Raum zur Erklärung. Je nach Erklärung wird das Missverständnis ausgeräumt oder Verantwortung eingefordert. Tatsächliches Fehlverhalten wird nicht mit der Begründung getilgt, es sei ein Missverständnis gewesen, und eine Entschuldigung wird nicht erzwungen. Den anfänglichen Abzug nicht wiederholen. In die Punkte geht nur die Veränderung der jetzigen Äußerung und Handlung ein.",
@@ -771,7 +768,7 @@
     },
     "day4_haeun_finish": {
         "name": "{name}",
-        "text": "Wir haben den Weg vor dem Schultor blockiert. Weichen wir kurz in den Schatten hier aus. *Ich hole Luft und gehe mit Haeun zur Mauer neben dem Schultor.*"
+        "text": "*Nachdem das Gespräch beendet ist, nickt mein Gegenüber und geht als Erstes weiter. Ich hole tief Luft und drehe mich zu Haeun um, die neben dem Torpfeiler zurückgeblieben ist.*"
     },
     "day4_haeun_notice_1": {
         "name": "Haeun",
@@ -779,7 +776,7 @@
     },
     "day4_haeun_notice_choice": {
         "name": "Haeun",
-        "text": "*Haeuns unsichere Augen bleiben kurz an meinem Mundwinkel und sinken dann auf den Rand der Gehwegplatten.* Hat mein Gesicht gerade sehr seltsam ausgesehen?",
+        "text": "*Ihre unsicheren Augen bleiben kurz an meinem Mundwinkel hängen und sinken dann auf den Rand der Gehwegplatten.* Hat mein Gesicht gerade sehr seltsam ausgesehen?",
         "choices": [
             "So tun, als hätte man nichts gesehen, und auf die Uhr schauen",
             "Fragen, warum sich ihr Gesicht verändert hat",
@@ -789,11 +786,11 @@
     },
     "day4_haeun_notice_up": {
         "name": "Haeun",
-        "text": "*Haeun errötet und lächelt.* Danke, dass du es ernst genommen und nicht abgetan hast. Durch dich fühle ich mich gleich viel leichter."
+        "text": "*Sie errötet und lächelt vorsichtig.* Danke, dass du es ernst genommen und nicht einfach abgetan hast. Durch dich fühle ich mich gleich viel leichter."
     },
     "day4_haeun_notice_down": {
         "name": "Haeun",
-        "text": "*Haeun zieht kaum die Mundwinkel hoch und tritt einen halben Schritt zurück.* Ach… ich habe nur dummes Zeug geredet. Es ging ja um Seoyeon. Bitte vergiss das eben."
+        "text": "*Sie zieht kaum die Mundwinkel hoch und umklammert einmal fest den Knoten ihres Armbands.* Ach… ich habe nur dummes Zeug geredet. Eigentlich ging es doch um Seoyeon. Bitte vergiss das eben. *Sie holt kurz Luft und hebt leicht den Kopf.*"
     },
     "day4_haeun_reputation_cg": {
         "name": "{name}",
@@ -801,7 +798,7 @@
     },
     "day4_haeun_personal": {
         "name": "Haeun",
-        "text": "Kannst du dir kurz Zeit nehmen, bevor du gehst? Nach dem Gespräch mit dir gestern habe ich die ganze Nacht allein über etwas nachgedacht. *Haeun tritt einen Schritt in den stillen Baumschatten neben dem Schultor.* Darf ich heute ein wenig von mir erzählen, nicht von jemand anderem?",
+        "text": "Hast du vor dem Gehen noch kurz Zeit, Sunbae? *Sie tritt einen halben Schritt in den stillen Baumschatten neben dem Schultor zurück und beobachtet vorsichtig meine Miene.* Ich würde gern nicht nur über andere reden, sondern auch ein wenig von mir erzählen.",
         "context": "Morgen des vierten Tages. Du sprichst allein mit Haeun neben dem Schultor. Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen.",
         "personality": "Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen. Wenn Haeuns Unterstützung für Seoyeon früher tatsächlich zur Sprache kam, setze diesen Faden fort. Sie findet es selbst fremd, dass Gespräche über Seoyeon zum Protagonisten abdriften, legt sich aber nicht auf ihre Gefühle fest und gesteht nichts."
     }

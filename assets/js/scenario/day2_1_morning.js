@@ -199,7 +199,10 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "morning2_greet_yuna_others_2": {
         "background": "assets/images/background/room_school.png",
-        "next": "morning2_seo_4",
+        "next": "morning2_yuna_seen",
+        "setFlags": [
+            "morning2_yuna_note_seen"
+        ],
         "characters": {
             "left": "assets/images/characters/seyoun_normal.png",
             "center": "assets/images/characters/yuna_normal.png",
@@ -209,7 +212,10 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "morning2_yuna_seen": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "morning2_note_1"
+        "branches": [
+            { "condition": "morning2_yuna_note_seen", "next": "morning2_seo_1" },
+            { "next": "morning2_note_1" }
+        ]
     },
     "morning2_note_1": {
         "background": "assets/images/background/room_school.png",
@@ -290,10 +296,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "morning2_dain_claim_6": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/dain_laugh.png",
-        "branches": [
-            { "condition": "homeroom_day1", "next": "hidden_homeroom_d2_1" },
-            { "next": "morning2_break_transition" }
-        ]
+        "next": "morning2_break_transition"
     },
     "morning2_break_transition": {
         "background": "assets/images/background/school_hallway.png",
@@ -306,7 +309,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "morning2_break_transition_b": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "morning2_seo_dust_1"
+        "next": "hidden_homeroom_d2_1"
     },
     "hidden_homeroom_d2_1": {
         "background": "assets/images/background/school_hallway.png",
@@ -556,7 +559,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "morning2_dain_react_1": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": null,
         "next": "morning2_dain_react_3"
     },
     "morning2_dain_react_3": {

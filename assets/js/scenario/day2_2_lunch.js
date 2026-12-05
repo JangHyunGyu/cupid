@@ -168,22 +168,34 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "lunch2_seo_9": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_laugh.png"
+        },
         "next": "lunch2_seo_10"
     },
     "lunch2_seo_10": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_11"
     },
     "lunch2_seo_11": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_laugh.png"
+        },
         "next": "lunch2_seo_12"
     },
     "lunch2_seo_12": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "branches": [
             { "condition": "chose_dain_lunch", "next": "lunch2_seo_13" },
             { "next": "lunch2_seo_13b" }
@@ -191,52 +203,82 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "lunch2_seo_13": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_pout.png"
+        },
         "next": "lunch2_seo_14"
     },
     "lunch2_seo_13b": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_normal.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_13b_b"
     },
     "lunch2_seo_13b_b": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_14"
     },
     "lunch2_seo_14": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_normal.png",
+            "right": "assets/images/characters/dain_pout.png"
+        },
         "next": "lunch2_seo_15"
     },
     "lunch2_seo_15": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_normal.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_16"
     },
     "lunch2_seo_16": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_pout.png"
+        },
         "next": "lunch2_seo_17"
     },
     "lunch2_seo_17": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_pout.png"
+        },
         "next": "lunch2_seo_19"
     },
     "lunch2_seo_19": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_20"
     },
     "lunch2_seo_20": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_normal.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_choice"
     },
     "lunch2_seo_choice": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "choices": [
             { "next": "lunch2_seo_c1_1", "stats": {"Seoyeon":{"affinity":4}} },
             { "next": "lunch2_seo_c2_1", "stats": {"Seoyeon":{"affinity":2}} },
@@ -245,57 +287,87 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "lunch2_seo_c1_1": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "next": "lunch2_seo_c1_2"
     },
     "lunch2_seo_c1_2": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "next": "lunch2_seo_c1_2_b"
     },
     "lunch2_seo_c1_2_b": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "next": "lunch2_seo_c1_3"
     },
     "lunch2_seo_c1_3": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "next": "lunch2_seo_c1_3_b"
     },
     "lunch2_seo_c1_3_b": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "next": "lunch2_seo_c1_4"
     },
     "lunch2_seo_c1_4": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_shy.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_very_shy.png",
+            "right": "assets/images/characters/dain_surprised.png"
+        },
         "next": "lunch2_seo_c1_5"
     },
     "lunch2_seo_c1_5": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_shy.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_shy.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_end_c1"
     },
     "lunch2_seo_end_c1": {
         "background": "assets/images/background/top_school.png",
         "character": "assets/images/characters/dain_normal.png",
-        "next": "after2_start"
+        "next": "lunch2_dain_end_b"
     },
     "lunch2_seo_c2_1": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_c2_2"
     },
     "lunch2_seo_trap_1": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_end_c2"
     },
     "lunch2_seo_c2_2": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_pout.png",
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
         "next": "lunch2_seo_c2_3"
     },
     "lunch2_seo_c2_3": {
@@ -304,8 +376,11 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "lunch2_seo_end_c2": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_pout.png",
-        "next": "after2_start"
+        "characters": {
+            "left": "assets/images/characters/seyoun_pout.png",
+            "right": "assets/images/characters/dain_normal.png"
+        },
+        "next": "lunch2_dain_end_b"
     },
     "lunch2_dain_1_check": {
         "background": "assets/images/background/school_hallway.png",
@@ -506,6 +581,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_dain_end_b": {
         "background": "assets/images/background/playground.png",
         "character": null,
+        "setFlags": ["day2_pe_done"],
         "next": "lunch2_dain_end_c"
     },
     "lunch2_dain_end_c": {
@@ -1030,9 +1106,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "next": "lunch2_yuna_end"
     },
     "lunch2_yuna_end": {
-        "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "after2_start"
+        "next": "lunch2_dain_end_b"
     },
     "lunch2_seo_2_warm": {
         "background": "assets/images/background/top_school.png",
@@ -1055,7 +1130,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/top_school.png",
         "character": "assets/images/characters/seyoun_laugh.png",
         "stats": {"Seoyeon":{"affinity":6}},
-        "next": "lunch2_seo_3"
+        "next": "lunch2_seo_7"
     },
     "lunch2_seo_2b_cool": {
         "background": "assets/images/background/top_school.png",
@@ -1140,7 +1215,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_dain_neg_leave": {
         "background": "assets/images/background/school_hallway.png",
         "character": null,
-        "next": "after2_start"
+        "next": "lunch2_dain_end_b"
     },
     "lunch2_yuna_neg_leave": {
         "background": "assets/images/background/school_hallway.png",

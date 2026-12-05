@@ -100,9 +100,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "next": "night_hidden_check"
     },
     "night_hidden_check": {
-        "background": "assets/images/background/room_my.png",
-        "timeOfDay": "night",
-        "character": null,
+        "routeBeforeRender": true,
         "branches": [
             { "condition": "homeroom_day1", "next": "night_hidden_homeroom_1" },
             { "condition": "nurse_day1", "next": "night_hidden_nurse_1" },
@@ -112,12 +110,14 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "night_hidden_homeroom_1": {
         "background": "assets/images/background/room_my.png",
         "timeOfDay": "night",
+        "messenger": false,
         "characters": {"center":{"src":"assets/images/characters/teacher_normal.png","opacity":0.35}},
         "next": "night_hidden_homeroom_2"
     },
     "night_hidden_homeroom_2": {
         "background": "assets/images/background/room_my.png",
         "timeOfDay": "night",
+        "messenger": false,
         "characters": {"center":{"src":"assets/images/characters/teacher_normal.png","opacity":0.35}},
         "branches": [
             { "condition": "nurse_day1", "next": "night_hidden_nurse_1" },
@@ -127,22 +127,25 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "night_hidden_nurse_1": {
         "background": "assets/images/background/room_my.png",
         "timeOfDay": "night",
+        "messenger": false,
         "characters": {"center":{"src":"assets/images/characters/nurse_normal.png","opacity":0.35}},
         "next": "night_hidden_nurse_2"
     },
     "night_hidden_nurse_2": {
         "background": "assets/images/background/room_my.png",
         "timeOfDay": "night",
+        "messenger": false,
         "characters": {"center":{"src":"assets/images/characters/nurse_normal.png","opacity":0.35}},
         "next": "night_late_transition"
     },
     "night_late_transition": {
-        "background": "assets/images/background/room_my.png",
-        "character": null,
-        "next": "night_late_branch"
+        "routeBeforeRender": true,
+        "affinityBranches": [{"char":"Seoyeon","minAffinity":10,"next":"night_late_branch"},{"char":"Dain","minAffinity":10,"next":"night_late_branch"},{"char":"Yuna","minAffinity":10,"next":"night_late_branch"}],
+        "next": "night_end_1"
     },
     "night_late_branch": {
         "background": "assets/images/background/room_my.png",
+        "timeOfDay": "night",
         "character": null,
         "affinityBranches": [{"char":"Seoyeon","minAffinity":10,"next":"night_seo_late_1"},{"char":"Dain","minAffinity":10,"next":"night_dain_late_1"},{"char":"Yuna","minAffinity":10,"next":"night_yuna_late_1"}],
         "next": "night_end_1"
@@ -220,6 +223,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "forced_violation_day1_after_seoyeon": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
+        "character": "assets/images/characters/seyoun_angry.png",
         "choices": [
             { "next": "forced_violation_day1_seoyeon_apologize" },
             { "next": "forced_violation_day1_seoyeon_excuse" }
@@ -227,15 +231,18 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "forced_violation_day1_seoyeon_apologize": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/seyoun_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_seoyeon_excuse": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/seyoun_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_after_yuna": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
+        "character": "assets/images/characters/yuna_angry.png",
         "choices": [
             { "next": "forced_violation_day1_yuna_apologize" },
             { "next": "forced_violation_day1_yuna_excuse" }
@@ -243,15 +250,18 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "forced_violation_day1_yuna_apologize": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/yuna_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_yuna_excuse": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/yuna_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_after_dain": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
+        "character": "assets/images/characters/dain_angry.png",
         "choices": [
             { "next": "forced_violation_day1_dain_apologize" },
             { "next": "forced_violation_day1_dain_excuse" }
@@ -259,15 +269,18 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "forced_violation_day1_dain_apologize": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/dain_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_dain_excuse": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/dain_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_after_teacher": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
+        "character": "assets/images/characters/teacher_angry.png",
         "choices": [
             { "next": "forced_violation_day1_teacher_apologize" },
             { "next": "forced_violation_day1_teacher_excuse" }
@@ -275,15 +288,18 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "forced_violation_day1_teacher_apologize": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/teacher_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_teacher_excuse": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/teacher_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_after_nurse": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
+        "character": "assets/images/characters/nurse_angry.png",
         "choices": [
             { "next": "forced_violation_day1_nurse_apologize" },
             { "next": "forced_violation_day1_nurse_excuse" }
@@ -291,10 +307,12 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "forced_violation_day1_nurse_apologize": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/nurse_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_nurse_excuse": {
         "inheritVisualContext": true,
+        "character": "assets/images/characters/nurse_angry.png",
         "next": "forced_violation_day1_resume"
     },
     "forced_violation_day1_resume": {

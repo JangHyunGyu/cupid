@@ -1,11 +1,11 @@
 {
     "start": {
         "name": "{name}",
-        "text": "*Avril, les pétales de cerisier se dispersent devant le port de l'école. Je lisse le col de mon nouvel uniforme et je remets la sangle du sac contenant mes papiers de transfert.*"
+        "text": "*Devant le portail d'un lycée inconnu. Je rajuste le col de mon nouvel uniforme, encore raide sur moi, et resserre la bretelle du sac sur mon épaule.*"
     },
     "start_again": {
         "name": "{name}",
-        "text": "*Pris d'un brusque vertige, je m'arrête en prenant appui contre le pilier du portail. Je reprends mon souffle saccadé en attendant que ma nausée s'apaise.*"
+        "text": "*Entre une nuit agitée et un matin sans petit-déjeuner, la tête me tourne un peu. Je m'appuie contre le pilier du portail en attendant que la nausée s'apaise.*"
     },
     "start_3": {
         "name": "{name}",
@@ -24,16 +24,16 @@
         "text": "L'élève transféré d'aujourd'hui ? {name}, c'est bien toi ?"
     },
     "seoyeon_meet_2": {
-        "name": "Seoyeon",
-        "text": "Enchantée, {name}. Je suis Seoyeon, la présidente du conseil des élèves. *Elle trace une légère coche à côté de mon nom sur la liste de son porte-bloc.*"
+        "name": "{name}",
+        "text": "Oui, c'est bien moi. Mais on ne s'est jamais vus, comment tu connais mon nom ?"
     },
     "seoyeon_meet_3": {
-        "name": "{name}",
-        "text": "C'est bien moi. On ne s'est jamais vus, comment tu m'as reconnu du premier coup ?"
+        "name": "Seoyeon",
+        "text": "Enchantée, {name}. Je suis Seoyeon, la présidente du conseil des élèves. *Elle coche légèrement mon nom sur la liste de son porte-bloc.*"
     },
     "seoyeon_meet_4": {
         "name": "Seoyeon",
-        "text": "Qui d'autre hésiterait devant le portail dans un uniforme tout neuf ? Accueillir les nouveaux élèves fait aussi partie de mon rôle."
+        "text": "Qui d'autre hésiterait devant le portail dans un uniforme tout neuf ? Et puis j'avais déjà reçu la liste des nouveaux élèves et le plan d'accueil."
     },
     "seoyeon_meet_5": {
         "name": "Seoyeon",
@@ -49,7 +49,7 @@
     },
     "seoyeon_meet_8": {
         "name": "Seoyeon",
-        "text": "Allez, on y va. *Seoyeon se tourne. Du col de sa chemise d'uniforme passe, légère, une odeur d'adoucissant séché au soleil.*"
+        "text": "Allez, on y va. *En se retournant, une légère odeur d'adoucissant frais flotte depuis le col de son uniforme.*"
     },
     "seoyeon_choice": {
         "name": "{name}",
@@ -66,39 +66,39 @@
     },
     "choice_dismiss_2": {
         "name": "Seoyeon",
-        "text": "Si tu préfères ça, je ne vais pas te traîner de force. La terminale 2 est tout au bout à droite au 3e étage du bâtiment principal, et si tu ne sais pas où aller à midi, monte sur le toit."
+        "text": "Si tu préfères, je ne vais pas te traîner de force. La terminale 2 est tout au bout à droite au 3e étage du bâtiment principal. Si tu as besoin de quoi que ce soit, passe à la salle du conseil au 2e."
     },
     "choice_dismiss_3": {
-        "name": "Seoyeon",
-        "text": "*Le porte-bloc calé contre elle, elle monte d'un pas ferme les marches à l'intérieur du portail.*"
+        "name": "{name}",
+        "text": "*Le porte-bloc calé contre elle, Seoyeon se dirige d'un pas décidé vers l'escalier du bâtiment principal.*"
     },
     "choice_flirt_1": {
-        "name": "Seoyeon",
-        "text": "*Elle s'arrête, se retourne à moitié, et derrière les verres clairs un soupçon de sourire passe dans ses yeux.*"
+        "name": "{name}",
+        "text": "*Seoyeon s'arrête, se retourne et laisse passer un léger sourire dans ses yeux, derrière ses lunettes.*"
     },
     "choice_flirt_2": {
         "name": "Seoyeon",
-        "text": "Tu as déjà le temps de plaisanter, le jour de ton transfert. Grâce à ça, ton nom, je le retiens d'un coup."
+        "text": "Quel aplomb dès ton premier jour ici. Grâce à ça, au moins, je retiendrai ton nom sans faute."
     },
     "choice_flirt_3": {
         "name": "{name}",
-        "text": "Oh, tu notes les premières impressions, là ?"
+        "text": "Je prends ça comme un compliment. Au moins, je ne me suis pas fait mal voir dès le premier jour."
     },
     "choice_flirt_4": {
         "name": "Seoyeon",
-        "text": "Tu ne connais pas encore l'ambiance du lycée, on dirait. Mais pour la première impression, je peux mettre une note assez généreuse."
+        "text": "Tu n'as sans doute même pas encore pris la mesure de l'ambiance ici, mais tu ne manques pas d'assurance."
     },
     "choice_flirt_5": {
         "name": "{name}",
-        "text": "Une note généreuse de la présidente, c'est un honneur ?"
+        "text": "C'est toujours mieux que de rester crispé par le trac, non ?"
     },
     "choice_flirt_6": {
         "name": "Seoyeon",
-        "text": "On verra si dans une semaine tu souris encore aussi tranquillement."
+        "text": "On verra si dans une semaine tu gardes encore ce ton aussi détendu."
     },
     "choice_flirt_7": {
         "name": "Seoyeon",
-        "text": "On va être en retard. Dépêche-toi de me suivre. *Seoyeon détourne la tête et marche un pas devant.*"
+        "text": "On va être en retard. Dépêche-toi de suivre. *La tête légèrement détournée, elle marche un pas devant moi.*"
     },
     "choice_joke_1": {
         "name": "Seoyeon",
@@ -110,11 +110,11 @@
     },
     "choice_joke_3": {
         "name": "Seoyeon",
-        "text": "À côté de moi, au moins, le lycée ne sera pas ennuyeux."
+        "text": "Effrayant ? C'est juste logique. Allez, suis-moi par ici."
     },
     "hallway_1": {
         "name": "Seoyeon",
-        "text": "Pas besoin de ralentir pendant qu'on me salue. Garde simplement mon allure. *Elle répond d'un léger geste de la main aux salutations qui fusent dans le couloir.*"
+        "text": "Ne fais pas attention si d'autres élèves t'interpellent en passant, garde juste mon allure. *Elle répond d'un léger signe de la main aux salutations qui fusent dans le couloir.*"
     },
     "hallway_3": {
         "name": "Seoyeon",
@@ -137,16 +137,16 @@
         "text": "*Le tintement clair du porte-clés s'arrête net dans sa main.* Tu captes plus vite que je ne pensais."
     },
     "hallway_6_c": {
-        "name": "Seoyeon",
-        "text": "*Le coin des lèvres à peine relevé, elle glisse la clé tout au fond de sa poche au lieu de répondre.*"
+        "name": "{name}",
+        "text": "*Seoyeon relève à peine le coin des lèvres et, pour toute réponse, glisse la clé tout au fond de sa poche.*"
     },
     "hallway_7": {
         "name": "Seoyeon",
-        "text": "Au fait, si tu n'as nulle part où aller à la pause déjeuner aujourd'hui, tu veux monter sur le toit dont je t'ai parlé ?"
+        "text": "Je te le ferai visiter quand l'occasion se présentera. D'abord, il faut tenir les cours de ce matin."
     },
     "hallway_8": {
         "name": "{name}",
-        "text": "*Seoyeon s'arrête, détourne légèrement les yeux et désigne du bout du doigt la plaque de la classe éclairée par le soleil du matin.*"
+        "text": "*Seoyeon s'arrête et désigne du bout du doigt la plaque de la classe où il est écrit Terminale 2.*"
     },
     "hallway_10": {
         "name": "Seoyeon",
@@ -154,15 +154,15 @@
     },
     "hallway_11": {
         "name": "{name}",
-        "text": "Sur le toit ? Ça veut dire que j'ai aussi droit à un tête-à-tête à midi ?"
+        "text": "J'ai eu droit à une sacrée visite guidée dès le matin. On pourra se revoir à la pause de midi ?"
     },
     "hallway_12": {
         "name": "Seoyeon",
-        "text": "On verra si tu tiens les cours de ce matin."
+        "text": "Si le travail du conseil ne s'accumule pas trop, on se croisera sûrement dans le couloir. Tiens bon pour les cours du matin."
     },
     "hallway_13": {
         "name": "Seoyeon",
-        "text": "*À demi retournée, Seoyeon lève légèrement son porte-bloc pour me saluer.* À tout à l’heure pour le déjeuner."
+        "text": "*À demi retournée, elle lève légèrement son porte-bloc pour me saluer.* À plus tard, alors."
     },
     "hallway_13_b": {
         "name": "{name}",
@@ -198,15 +198,15 @@
     },
     "classroom_dain_2": {
         "name": "Dain",
-        "text": "Par ici, par ici ! *Une fille aux cheveux bruns courts et en uniforme de volley se lève de son siège et fait un signe de la main animé.*"
+        "text": "Par ici, par ici ! *Une fille aux cheveux bruns courts, en maillot du club de volley, se lève de sa chaise et agite franchement la main.*"
     },
     "classroom_dain_3": {
         "name": "Professeure principale",
-        "text": "Dain, on baisse un peu la voix dès le matin. Et je t'avais dit d'enlever la tenue du gymnase en classe."
+        "text": "Dain, baisse un peu la voix dès le matin. Et je t'avais dit de remettre ton uniforme en classe."
     },
     "classroom_dain_4": {
         "name": "Dain",
-        "text": "Mais madame, quand même. C'est ce qu'il y a de plus confortable au monde ! Bref, le nouveau, trop contente de te voir !"
+        "text": "Mais madame, quand même ! C'est tellement plus confortable comme ça ! Bref, le nouveau, trop contente de te voir !"
     },
     "classroom_dain_5": {
         "name": "Dain",
@@ -221,8 +221,8 @@
         "text": "Si tu dépenses toute cette énergie maintenant, comment tu fais ? La sonnerie du 1er cours n'a même pas encore sonné."
     },
     "classroom_dain_5_d": {
-        "name": "Professeure principale",
-        "text": "*Poussant un bref soupir, la professeure principale fronce légèrement les sourcils et ouvre le cahier d’appel.*"
+        "name": "{name}",
+        "text": "*Poussant un bref soupir, la professeure principale fronce légèrement les sourcils et ouvre le cahier d'appel.*"
     },
     "classroom_yuna_1": {
         "name": "{name}",
@@ -231,11 +231,11 @@
     "classroom_yuna_2": {},
     "classroom_yuna_4": {
         "name": "{name}",
-        "text": "*Un élève du premier rang effleure ma manche et murmure : « Ne lui parle pas. Les rumeurs font un peu peur. » Même au milieu du brouhaha, la fille près de la fenêtre tourne la page suivante d'un geste régulier.*"
+        "text": "*Même au milieu du brouhaha autour d'elle, la fille près de la fenêtre ne lève pas la tête et tourne la page suivante d'un rythme régulier.*"
     },
     "classroom_seat_1": {
-        "name": "Professeure principale",
-        "text": "*Le registre refermé, la professeure principale désigne du doigt un bureau libre vers le fond de la rangée côté fenêtre.*"
+        "name": "{name}",
+        "text": "*Le cahier d'appel refermé, la professeure principale désigne du bout du doigt une place libre à l'arrière, côté fenêtre.*"
     },
     "classroom_seat_2": {
         "name": "Dain",
@@ -247,7 +247,7 @@
     },
     "classroom_minsu_2": {
         "name": "Minsu",
-        "text": "Hé, le nouveau, il a fallu que tu tombes sur cette place. Prépare-toi psychologiquement dès aujourd'hui."
+        "text": "Salut, moi c'est Minsu, juste devant toi. Dis donc, t'es tombé pile à côté d'elle ? Prépare-toi bien dès aujourd'hui."
     },
     "classroom_minsu_3": {
         "name": "{name}",
@@ -259,7 +259,7 @@
     },
     "classroom_dain_talk_1": {
         "name": "{name}",
-        "text": "*Sur le badge d'uniforme du garçon de devant qui se retourne d'un air blagueur, je lis le prénom « Minsu ».*"
+        "text": "*À peine Minsu a-t-il tourné la tête que la chaise d'à côté racle le sol, tirée tout près comme si on n'attendait que ça.*"
     },
     "classroom_dain_talk_2": {
         "name": "Dain",
@@ -287,7 +287,7 @@
     },
     "classroom_dain_talk_8": {
         "name": "Dain",
-        "text": "Alors, on essaie ensemble ? *Le doigt de Dain dessine un minuscule terrain de volley et une ligne de filet sur le grain de mon bureau.*"
+        "text": "Alors, tu veux qu'on essaie ensemble ? *Du bout du doigt, elle trace rapidement un terrain de volley sur le dessus du bureau.*"
     },
     "classroom_yuna_note_1": {
         "name": "{name}",
@@ -299,10 +299,10 @@
     },
     "classroom_yuna_note_5": {
         "name": "{name}",
-        "text": "*Quand je me retourne encore, Yuna baisse discrètement sa main sous son bureau.*"
+        "text": "*Je plie le mot, le glisse dans ma poche et me retourne : Yuna continue de tourner les pages de son livre, comme si de rien n'était.*"
     },
     "classroom_yuna_note_6": {
         "name": "{name}",
-        "text": "*La sonnerie de la première heure résonne dans la classe. Entre le regard silencieux derrière moi et l'énergie de Dain juste à côté, ma première journée commence.*"
+        "text": "*À cet instant, la sonnerie de la première heure retentit. Je sors mon manuel du sac et le pose sur le bureau.*"
     }
 }

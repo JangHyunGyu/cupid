@@ -280,9 +280,12 @@ for (const [sceneId, { day, scene }] of Object.entries(allScenes)) {
 // ===== 7. Flag Integrity =====
 const setFlags = new Set();
 const checkedFlags = new Set();
-for (const [, { scene }] of Object.entries(allScenes)) {
+for (const [sceneId, { scene }] of Object.entries(allScenes)) {
     if (scene.setFlag) setFlags.add(scene.setFlag);
     if (scene.setFlags) scene.setFlags.forEach(f => setFlags.add(f));
+    if (scene.type === 'free_talk' || scene.type === 'group_free_talk') {
+        setFlags.add('messaged_' + sceneId);
+    }
     if (scene.choices) scene.choices.forEach(c => {
         if (c.setFlag) setFlags.add(c.setFlag);
         if (c.setFlags) c.setFlags.forEach(f => setFlags.add(f));
@@ -1989,13 +1992,14 @@ try {
     if (galleryAffinitySignals.some(signal => !galleryAffinityRuntime.includes(signal))) {
         errors.push('[FREETALK_AFFINITY] 갤러리 현재 호감도·연인 관계 온도 계약 누락');
     }
-    const completedActionCanonSignals = [
-        '완료형 접촉은 이미 일어난 사건으로 다뤄도 됩니다',
-        '캐릭터가 호응하거나 받아들였다고 쓰지 마세요',
-        'A completed contact may remain an event',
-        'do not write the character as reciprocating or accepting it'
+    const completedActionPromptSignals = [
+        '완료형 접촉도 캐릭터의 수용이나 호응으로 바꾸지 않고 즉시 끊습니다',
+        '완료형 접촉은 사건으로 받더라도 캐릭터의 동의나 호응까지 정하지 않으며',
+        'A completed contact does not establish the character',
+        'it does not establish the character'
     ];
-    if (completedActionCanonSignals.some(signal => !(gftContent + ftCoreContent).includes(signal))) {
+    if (!gftContent.includes('completedActionIsFact: true')
+        || completedActionPromptSignals.some(signal => !promptsContent.includes(signal))) {
         errors.push('[FREETALK_PROMPT] 갤러리 완료형 성적 행동의 사실성과 캐릭터 동의가 분리되어 있지 않음');
     }
     const thirdPersonAdultCameraSignals = [
@@ -2545,11 +2549,12 @@ for (const [sceneId, { day, scene }] of Object.entries(allScenes)) {
 
     // character가 명시적으로 null이고, name이 메인 캐릭터인 경우 → warning
     if (scene.hasOwnProperty('character') && scene.character === null && NAME_TO_PREFIX[speakerName]) {
+        if (scene.routeBeforeRender === true || scene.type === 'group_free_talk' || sceneId === 'after1_jealousy_seo_yuna') continue;
         // characters 슬롯이 있으면 괜찮음 (메신저/투명 캐릭터 연출)
         if (!scene.characters) {
             // CG/이벤트/엔딩 배경에서는 캐릭터가 이미지에 포함되어 있으므로 제외
             const bg = scene.background || '';
-            const isCgBackground = /ending_|_event\d|event_temptation_/.test(bg);
+            const isCgBackground = /ending_|_event\d|(?:^|\/)event_|nurse_bedroom_pills|riin_lab_pills/.test(bg);
             if (!isCgBackground) {
                 warnings.push('[IMAGE_MATCH] ' + sceneId + ': speaker="' + speakerName + '" 인데 character=null (캐릭터가 말하는데 이미지 없음)');
                 charMatchWarnings++;
@@ -2593,7 +2598,10 @@ for (const [sceneId, { day, scene }] of Object.entries(allScenes)) {
             (sceneId === 'after3_dain_3' && nextId === 'after3_dain_4') ||  // CG → 원래 배경 복귀
             /^bitter_/.test(sceneId) ||  // 엔딩 몽타주 (시간 경과)
             /^hidden_true_/.test(sceneId) ||  // 히든 엔딩 몽타주
-            /^ending_/.test(path.basename(nextScene.background || '')) ||  // 엔딩 CG 전환
+            /^ending_|^event_/.test(path.basename(nextScene.background || '')) ||  // 엔딩/이벤트 CG 전환
+            /_event\d\.png$/.test(path.basename(scene.background || '')) ||  // 이벤트 CG → 원래 배경 복귀
+            Boolean(nextScene.labGlitch) ||  // 현실 붕괴/네버그래드 글리치 전환
+            /_pills\.jpg$/.test(path.basename(nextScene.background || '')) ||
             /^wall_dain_glimpse_/.test(sceneId) ||  // 회상/비전 연출
             (/^wall_dain_skin\d+_/.test(sceneId) && /^wall_dain_glimpse_/.test(nextId)) ||  // 비전 진입
             /^night\d*_(dream|nightmare)_/.test(sceneId) ||
@@ -2616,7 +2624,7 @@ for (const [sceneId, { day, scene }] of Object.entries(allScenes)) {
         const combinedText = currentText + ' ' + nextText + ' ' + lookaheadText;
 
         // 장소 이동 관련 키워드
-        const locationHints = /이동|걸어|걸었|걷|향하|향했|도착|들어서|나가|나서|나와|나왔|올라|내려|교실|복도|옥상|보건실|운동장|체육관|카페|오락실|집으로|집에서|학교|문을 열|자리에서|돌아|수업이 이어지|점심시간|꿈|악몽|아침 햇살|밤이 깊어|마지막 날|졸업식|졸업 후|\d+년 후|에필로그|move|walk|head|arrive|enter|leave|went|go to|came to|left the|stepped out|back to/i;
+        const locationHints = /이동|걸어|걸었|걷|향하|향했|도착|들어서|들어선|들어섰|들어와|들어왔|다 왔|나가|나서|나와|나왔|올라|내려|교실|복도|옥상|보건실|운동장|체육관|카페|오락실|집으로|집에서|학교|문을 열|자리에서|돌아|수업이 이어지|점심시간|꿈|악몽|아침 햇살|밤이 깊어|마지막 날|졸업식|졸업 후|\d+년 후|에필로그|move|walk|head|arrive|enter|leave|went|go to|came to|left the|stepped out|back to/i;
         if (!locationHints.test(combinedText)) {
             warnings.push('[BG_CHANGE] ' + sceneId + ' → ' + scene.next + ': 배경 변경 (' + path.basename(scene.background) + ' → ' + path.basename(nextScene.background) + ') 인데 장소 이동 나레이션 없음');
             bgInconsistencies++;

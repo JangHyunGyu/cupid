@@ -28,7 +28,7 @@
         "text": "*O canto da boca de Seoyeon sobe com um ar irritante.* 6 de 10, no meu critério, já é uma nota bem generosa, não?"
     },
     "lunch3_meal_6": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna, que observa em silêncio, estende os hashis e pega a salsicha mais apetitosa, bem no meio da marmita.*"
     },
     "lunch3_meal_7": {
@@ -41,18 +41,18 @@
     },
     "lunch3_meal_10": {
         "name": "{name}",
-        "text": "Ah, espera! Esse é o último pedaço que sobrou. *No mesmo instante do meu grito, as pontas dos hashis das três param no ar, por um triz, bem em cima da marmita.*"
+        "text": "Hã, espera! Esse é o único que sobrou. *No mesmo instante em que falo, o olhar das três se volta para o meio da marmita.*"
     },
     "lunch3_meal_10_b": {
         "name": "{name}",
-        "text": "*No meio da marmita vazia, só um pedaço da última omelete enrolada, bem dourada, fica largado sozinho.*"
+        "text": "*Num dos cantos vazios resta só um pedaço dourado de omelete enrolada, e três pares de hashis parados se enfrentam tensos bem acima dele.*"
     },
     "lunch3_meal_10_c": {},
     "lunch3_meal_10_d": {},
     "lunch3_meal_10_e": {},
     "lunch3_choice": {
         "name": "{name}",
-        "text": "*Sobre as carteiras encostadas, onde até a respiração ficou baixa, escolho para quem oferecer o último acompanhamento.*",
+        "text": "*Entre os hashis estendidos ao mesmo tempo do outro lado e dos dois lados da mesa, escolho para quem empurrar o acompanhamento.*",
         "choices": [
             "Dar pra Seoyeon",
             "Dar pra Dain",
@@ -104,7 +104,7 @@
         ]
     },
     "lunch3_seo_chase_dain_1": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Quando eu me levanto, Seoyeon pousa a marmita em silêncio e alinha direitinho os cantos da tampa.*"
     },
     "lunch3_seo_chase_dain_2": {
@@ -112,15 +112,15 @@
         "text": "*Parada diante do bebedouro do corredor, Dain olha para trás, só mexendo na garrafa.* Por que você veio atrás? Sem terminar de comer com a presidente."
     },
     "lunch3_seo_chase_dain_2b": {
-        "name": "{name}",
-        "text": "*Depois de acalmar a Dain no corredor, voltamos lado a lado para os nossos lugares na sala.*"
+        "name": "Dain",
+        "text": "*Enquanto me ouve, Dain enche a garrafa de água e dá meia-volta rumo à sala.* ...Tá bom, acabei ficando sensível à toa. Mas da próxima vez tem que guardar o meu acompanhamento também, hein?"
     },
     "lunch3_seo_focus_2": {
         "name": "Seoyeon",
         "text": "*Seoyeon escolhe um acompanhamento com a ponta do hashi e pergunta baixo.* Você está comigo e o outro lado ainda te preocupa?"
     },
     "lunch3_give_seo_3": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna, em silêncio, dobra duas vezes a embalagem do pão que sobrou e a enfia no fundo da mochila.*"
     },
     "lunch3_give_dain_1": {
@@ -150,11 +150,11 @@
     },
     "lunch3_dain_witness_1": {
         "name": "{name}",
-        "text": "*Yuna alterna o olhar entre Dain, que ri aberta, e o meu rosto. Logo, sem uma palavra, leva o livro que lia para além da marmita e tapa a própria vista.*"
+        "text": "*Yuna alterna o olhar entre Dain e o meu rosto. Logo, sem dizer nada, coloca o livro que lia além da marmita para tapar a própria vista.*"
     },
     "lunch3_dain_witness_2b": {},
     "lunch3_give_dain_3": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna segura firme, com a ponta dos dedos, a boca enrolada da embalagem vazia do pão e vira o rosto para fora da janela.*"
     },
     "lunch3_give_yuna_1": {
@@ -194,58 +194,111 @@
         "name": "Dain",
         "text": "Ué, que isso! A minha parte não existe?"
     },
+    "lunch3_give_neg_multi_check": {},
     "lunch3_expose_1": {
         "name": "{name}",
-        "text": "*Quando a refeição vai acabando, Dain, ao fechar a tampa da garrafa, abre a boca de repente.*"
+        "text": "*Quando o almoço vai chegando ao fim, enquanto arrumamos as marmitas vazias, o assunto do fim de semana surge de repente.*"
     },
     "lunch3_expose_2": {
         "name": "Dain",
-        "text": "Ah, é verdade! A gente combinou de se encontrar neste fim de semana. Já definiu a hora e o lugar?"
+        "text": "Ah, é verdade! Sobre a gente ir ao fliperama neste fim de semana, a que horas e onde a gente combinou de se encontrar mesmo?"
+    },
+    "lunch3_expose_2_seo": {
+        "name": "Seoyeon",
+        "text": "Aliás, {name}. Sobre o nosso passeio no parque neste fim de semana, seria melhor a gente se encontrar no sábado de manhã?"
     },
     "lunch3_expose_3": {
         "name": "{name}",
         "text": "Hã? Espera um segundo, Dain, vamos falar disso depois. *Um frio percorre minha espinha e os hashis param na minha mão.*"
     },
+    "lunch3_expose_3_seo": {
+        "name": "{name}",
+        "text": "Hã? Seoyeon, a gente conversa disso depois, em particular. *Olho de soslaio para a reação de Yuna ao lado e paro os hashis.*"
+    },
     "lunch3_expose_4": {
         "name": "{name}",
-        "text": "*A ponta do hashi de Seoyeon aperta a borda da marmita de plástico até ficar branca, e Yuna para de abrir a embalagem do pão e olha para Dain com um olhar frio.*"
+        "text": "*Com a minha fala, o ar ao redor das carteiras encostadas esfria num instante. Os nós dos dedos de Seoyeon ficam brancos, e Yuna também para com o pacote de pão na mão.*"
+    },
+    "lunch3_expose_4_seo": {
+        "name": "{name}",
+        "text": "*Yuna dobra em silêncio o pacote do pão que estava comendo, pousa na mesa e alterna o olhar entre Seoyeon e mim.*"
     },
     "lunch3_expose_5": {},
     "lunch3_expose_6": {
-        "name": "Seoyeon",
-        "text": "*Todo o calor some da voz de Seoyeon.* Espera um pouco. Isso quer dizer que eu não sou a única pessoa com quem você marcou neste fim de semana?"
+        "name": "{name}",
+        "text": "*O estalo de alguém fechando a tampa da marmita ecoa alto, como se a sala estivesse vazia.*"
+    },
+    "lunch3_expose_6_yuna": {
+        "name": "Yuna",
+        "text": "Espera um pouco. Você acabou de dizer que vai ao fliperama? Então o que foi aquilo de escrever \"eu vou\" no verso do meu bilhete mais cedo?"
+    },
+    "lunch3_expose_6_sy": {
+        "name": "Yuna",
+        "text": "Vai ao parque no fim de semana? Você escreveu no verso do meu bilhete que viria ao sebo neste fim de semana e ainda marcou com a Seoyeon também?"
     },
     "lunch3_expose_7": {
-        "name": "Dain",
-        "text": "*O sorriso vai sumindo devagar do rosto de Dain.* Ué, que estranho. Por que a conversa sobre o compromisso do fim de semana não está batendo?"
+        "name": "Seoyeon",
+        "text": "*Todo o calor some da voz dela.* Quando a Dain puxou assunto de manhã já achei estranho, mas você ainda não resolveu nada? Você combinou de ir ao parque comigo no fim de semana."
     },
     "lunch3_expose_7_b": {
-        "name": "{name}",
-        "text": "*Yuna pousa o pão que comia e, sem som, enrola a boca da embalagem até o fim.*"
+        "name": "Dain",
+        "text": "*O sorriso vai sumindo devagar do rosto dela.* O quê? Espera aí, você também combinou de sair com a presidente no fim de semana? Mesmo tendo dito pra mim que ia ao fliperama?"
+    },
+    "lunch3_expose_7_dy": {
+        "name": "Dain",
+        "text": "*O sorriso some num instante.* Hã... espera aí, com a Yuna também você marcou de se ver no fim de semana? Ei, você tá jogando dos dois lados com a gente?"
+    },
+    "lunch3_expose_7_sy": {
+        "name": "Seoyeon",
+        "text": "*Ela pousa os hashis que tinha na mão.* Espera um pouco, bilhete... Você respondeu a um combinado de fim de semana naquele bilhete que passou na sala mais cedo?"
     },
     "lunch3_expose_9": {
         "name": "Yuna",
-        "text": "Eu já sabia."
+        "text": "Eu também recebi resposta no bilhete mais cedo. Dizendo que viria ao sebo neste fim de semana."
+    },
+    "lunch3_expose_9_witness": {
+        "name": "Yuna",
+        "text": "Já tinha achado estranho você assentir para as duas desde de manhã. Então deixou as duas presas."
     },
     "lunch3_expose_10": {
         "name": "{name}",
         "text": "*Um hashi de metal, de alguém, bate na tampa da marmita e solta um som metálico e frio. Ninguém pega esse hashi.*"
     },
+    "lunch3_expose_10_dy": {
+        "name": "Seoyeon",
+        "text": "*Ela pousa os hashis e fala fria.* Andou bem ocupado circulando pelas carteiras desde de manhã, e no fim deu a mesma resposta para as duas."
+    },
+    "lunch3_expose_10_sy": {
+        "name": "Dain",
+        "text": "Hã... espera aí. Vocês duas estão mesmo falando de combinado para este fim de semana, né?"
+    },
     "lunch3_expose_11": {
         "name": "Yuna",
-        "text": "Eu ouvi quando a Seoyeon e a Dain perguntaram do seu fim de semana. Não me diga que você aceitou compromissos sobrepostos sem recusar nenhum."
+        "text": "Eu ouvi na sala quando você respondeu para a Dain de manhã. Mesmo assim, como respondeu o meu bilhete separado, achei que viria comigo... Então marcou com nós três."
+    },
+    "lunch3_expose_11_witness": {
+        "name": "Yuna",
+        "text": "Todo mundo na sala ouviu quando você respondeu para a Dain de manhã. E ainda tinha combinado com a Seoyeon também? Na frente de todo mundo assim é demais."
+    },
+    "lunch3_expose_11_dy": {
+        "name": "Yuna",
+        "text": "Eu ouvi na sala quando você respondeu para a Dain de manhã. Mesmo assim escreveu no meu bilhete que vinha... Não imaginei que fosse marcar com as duas."
+    },
+    "lunch3_expose_11_sy": {
+        "name": "Yuna",
+        "text": "Só descobri agora ouvindo a Seoyeon. Se ela não tivesse falado do parque, eu ia ficar esperando sozinha até o fim de semana."
     },
     "lunch3_expose_12": {
         "name": "Minsu",
-        "text": "Ei, vem aqui um instante. *Na fileira ao lado, Minsu, que media o clima, cobre a boca com a palma e faz um sinal urgente.*"
+        "text": "*Na fileira ao lado, Minsu, que observava o clima, cobre a boca com a palma e faz um sinal urgente. Quando recuo meio passo atrás da carteira, ele sussurra baixo.* Ei, espera aí."
     },
     "lunch3_expose_14": {
         "name": "Minsu",
-        "text": "*Minsu segura meu ombro, solta um suspiro baixo e sussurra.* Cara, você perdeu o juízo? Quantos encontros você empilhou num único fim de semana?"
+        "text": "*Ele puxa de leve meu cotovelo e solta um suspiro.* Você tá muito ferrado agora. Quantos encontros empilhou num único fim de semana? Vai lá falar alguma coisa direito logo."
     },
     "lunch3_expose_choice": {
         "name": "{name}",
-        "text": "*O olhar frio das três crava no canto dos meus lábios. O que eu respondo agora?*",
+        "text": "*Quando desvio os olhos de Minsu de volta para o meu lugar, o olhar frio das três continua cravado em mim. O que eu respondo agora?*",
         "choices": [
             "Desculpa. Todas vocês são tão legais que eu não consegui recusar.",
             "Os horários são diferentes, então achei que dava...",
@@ -265,7 +318,7 @@
         "text": "Um sorriso pela metade, dado só para não sair como vilão, faz quem está esperando acreditar que é especial."
     },
     "lunch3_expose_honest_4": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon fecha, com um estalo, a tampa da marmita que não chegou a esvaziar.*"
     },
     "lunch3_expose_honest_4_b": {},
@@ -274,12 +327,16 @@
         "text": "Eu não fico num lugar vago, só mais uma entre várias. Se for assim, eu saio primeiro."
     },
     "lunch3_expose_honest_6": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon pega a bolsa da marmita e sai pela porta da sala, sem olhar para trás.*"
     },
     "lunch3_expose_honest_7": {
+        "name": "Yuna",
+        "text": "*Yuna, que ficou para trás, segura firme a boca enrolada do pacote de pão e fala baixo.* A Seoyeon tem razão. Não querer ser odiado por ninguém acaba sendo a desculpa mais irresponsável de todas."
+    },
+    "lunch3_expose_honest_8": {
         "name": "{name}",
-        "text": "*Dain, que ficou para trás, apenas assente de leve e desvia o olhar. Nos lábios firmemente fechados não resta nem sombra da animação de sempre.*"
+        "text": "*Dain apenas assente de leve e desvia o olhar. Nos lábios firmemente fechados não resta nem sombra da animação de sempre.*"
     },
     "lunch3_expose_excuse_1": {
         "name": "{name}",
@@ -290,7 +347,7 @@
         "text": "*O olhar de Seoyeon endurece, frio.* Você realmente não entende que o problema agora não é se os horários batem ou não?"
     },
     "lunch3_expose_excuse_2_b": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain empurra a cadeira para trás com força, se levanta e põe a mochila num ombro só.*"
     },
     "lunch3_expose_excuse_3": {
@@ -298,8 +355,12 @@
         "text": "Minha cabeça também embolou. Me dá um tempo pra pensar."
     },
     "lunch3_expose_excuse_4": {
-        "name": "Dain",
-        "text": "*Dain enfia de qualquer jeito na mochila o pão soboro, ainda fechado, e sai com o rosto duro.*"
+        "name": "{name}",
+        "text": "*Dain enfia de qualquer jeito na mochila o pão soboro ainda fechado e sai pela porta de trás.*"
+    },
+    "lunch3_expose_excuse_5": {
+        "name": "Yuna",
+        "text": "*Ela pega a mochila, se levanta e solta baixo.* Achar que bastava dividir o horário... Não preciso ouvir mais nada."
     },
     "lunch3_expose_run_1": {
         "name": "{name}",
@@ -350,7 +411,7 @@
         "text": "*Yuna olha em silêncio o acompanhamento que foi pra Seoyeon e dobra a embalagem do pão.* Da próxima, deixa um pouco pra mim também."
     },
     "lunch3_give_seo_yuna_low": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna põe na boca o resto do pão, sem deixar transparecer nada.*"
     },
     "lunch3_give_dain_2_check": {},
@@ -360,7 +421,7 @@
         "text": "*Seoyeon pousa os hashis e alinha os cantos da tampa da marmita.* Da próxima, leva em conta a nota que eu dei."
     },
     "lunch3_give_dain_seo_low": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon ajeita direitinho o acompanhamento que sobrou e só faz um aceno curto com a cabeça.*"
     },
     "lunch3_give_dain_3_check": {},
@@ -369,7 +430,7 @@
         "text": "Hoje vai pra Dain. Da próxima, pergunta pra mim primeiro."
     },
     "lunch3_give_dain_yuna_low": {
-        "name": "Yuna",
+        "name": "{name}",
         "text": "*Yuna dobra a embalagem vazia do pão, guarda, e toma um gole de água.*"
     },
     "lunch3_give_yuna_2_check": {},
@@ -379,7 +440,7 @@
         "text": "Você separa pra Yuna primeiro. Tá. Entendi."
     },
     "lunch3_give_yuna_seo_low": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon, em silêncio, arruma a própria marmita e o estojo dos talheres.*"
     },
     "lunch3_give_yuna_3_check": {},
@@ -392,7 +453,7 @@
         "text": "*Dain enfia a garrafa vazia no bolso lateral da mochila.* Eu tô bem. Come bastante."
     },
     "lunch3_give_seo_dain_neg": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain leva só a garrafa e sai pro corredor. Não solta nem um tchau.*"
     },
     "lunch3_give_seo_yuna_neg": {
@@ -400,7 +461,7 @@
         "text": "*Yuna dobra a embalagem do pão, põe na mochila e se levanta antes de todo mundo.*"
     },
     "lunch3_give_dain_seo_neg": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Seoyeon fecha a tampa da marmita e sai da sala, com só o livro de chamada abraçado no braço.*"
     },
     "lunch3_give_dain_yuna_neg": {
@@ -408,11 +469,11 @@
         "text": "*Quando eu olho, o lugar de Yuna já está vazio. Nem aparece o bilhete que ela sempre deixava.*"
     },
     "lunch3_give_yuna_seo_neg": {
-        "name": "Seoyeon",
+        "name": "{name}",
         "text": "*Ao sair pela porta de trás da sala, Seoyeon some pelo corredor sem lançar um único olhar na direção da minha carteira.*"
     },
     "lunch3_give_yuna_dain_neg": {
-        "name": "Dain",
+        "name": "{name}",
         "text": "*Dain prende só uma bola de vôlei debaixo do braço e segue pro ginásio. Não olha pra trás nenhuma vez.*"
     }
 }

@@ -617,7 +617,6 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             hidden_true_nurse_ending_title: ['true', 'nurse', 'rose'],
             hidden_good_homeroom_ending_title: ['good', 'teacher', 'amber'],
             hidden_good_nurse_ending_title: ['good', 'nurse', 'amber'],
-            hidden_bitter_nurse_ending_title: ['bittersweet', 'nurse', 'violet'],
             friend_12: ['friend', null, 'amber'],
             mayhem_8: ['mayhem', null, 'crimson'],
             harem_8: ['unresolved', null, 'slate'],
@@ -635,14 +634,22 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             ch = sceneId.endsWith('seo') ? 'seo' : (sceneId.endsWith('yuna') ? 'yuna' : 'dain');
             theme = kind === 'lateGood' ? 'rose' : 'amber';
         } else if (sceneId === 'bitter_epilogue_3') {
-            const abandoned = hasFlag('day5_abandoned_seoyeon') || hasFlag('day4_counteroffer_accepted');
+            const abandoned = hasFlag('day5_abandoned_seoyeon')
+                || hasFlag('day5_abandoned_yuna')
+                || hasFlag('day5_abandoned_dain')
+                || hasFlag('day4_counteroffer_penalty_deferred');
             kind = abandoned ? 'counteroffer' : 'bittersweet';
             ch = routeChar;
             theme = abandoned ? 'crimson' : 'violet';
         } else if (sceneId === 'hidden_bitter_homeroom_ending_title') {
-            const abandoned = hasFlag('day5_abandoned_teacher') || hasFlag('day4_counteroffer_accepted');
+            const abandoned = hasFlag('day5_abandoned_teacher') || hasFlag('day4_counteroffer_penalty_deferred');
             kind = abandoned ? 'counteroffer' : 'bittersweet';
             ch = 'teacher';
+            theme = abandoned ? 'crimson' : 'violet';
+        } else if (sceneId === 'hidden_bitter_nurse_ending_title') {
+            const abandoned = hasFlag('day5_abandoned_nurse') || hasFlag('day4_counteroffer_penalty_deferred');
+            kind = abandoned ? 'counteroffer' : 'bittersweet';
+            ch = 'nurse';
             theme = abandoned ? 'crimson' : 'violet';
         } else if (sceneId === 'confess_fail_5') {
             kind = 'confessFail';

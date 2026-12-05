@@ -95,7 +95,7 @@ test('typing profiles keep Yuna hesitant and Dain rapid without new dialogue tex
     assert.match(source, /Yuna: \{ base: 1300[^}]*pause: 450/);
     assert.match(source, /Dain: \{ base: 260[^}]*pause: 0/);
     assert.match(source, /MESSENGER_CONTACT_KEYS = new Set\(\['Seoyeon', 'Yuna', 'Dain', 'Haeun'\]\)/);
-    for (const lang of LANGS) assert.match(source, new RegExp(`\\b${lang}: \\{ panel: `), `${lang} messenger labels`);
+    for (const lang of LANGS) assert.match(source, new RegExp(`['"]?${lang}['"]?: \\{ panel: `), `${lang} messenger labels`);
 });
 
 test('game engine routes bubbles through the messenger and lets a click skip the typing indicator', () => {
