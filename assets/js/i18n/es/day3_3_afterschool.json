@@ -701,39 +701,39 @@
     },
     "after3_group_teacher_companion": {
         "name": "Profesora",
-        "text": "*La brisa que entra por la ventana abierta agita las esquinas de los manuscritos. Sujetando los papeles con la punta del bolígrafo, la tutora sonríe levemente.* Tenían que juntarse todas las entregas a la vez. Apenas da la luz para terminar una parte, ¿a quién ayudas primero?",
-        "context": "Después de clase, el protagonista revisa con la profesora un borrador para un evento literario escolar en un aula abierta cuando el otro personaje con mayor afinidad se suma con otros materiales o una petición. Solo hay tiempo para terminar una tarea, así que la profesora pregunta a quién ayudará primero el protagonista.",
-        "personality": "La profesora mantiene la distancia profesional y guía la conversación con humor seco y observaciones precisas. Haz que el acompañante aporte opiniones reales desde su propia voz e intereses. No conviertas la escena en una relación privada entre profesora y alumno ni en una reunión a puerta cerrada.",
+        "text": "*Las ráfagas de la ventana abierta levantan decenas de cuartillas mientras la profesora las sujeta deprisa con ambas manos. Su voz habitualmente serena se acelera sin disimulo.* Quedan quince minutos para el cierre de imprenta, y el archivo dañado omitió la mitad de los trabajos y desordenó todo el resto. Si no lo cotejamos los dos contra los originales para reenviarlo ya, semanas de esfuerzo de los chicos se imprimirán incompletas. Sola no llego a revisarlo a tiempo. Quédate a cuadrar esto conmigo ahora, ¿me ayudas?",
+        "context": "En el aula abierta tras clase, un archivo dañado amenaza con dejar fuera la mitad de los textos estudiantiles salvo que se coteje contra los originales en 15 minutos antes de imprenta. Justo entonces irrumpe la acompañante ante la cancelación del contrato, pérdida de originales, descalificación del torneo de la próxima semana o recorte sanitario del domingo.",
+        "personality": "La profesora mantiene su distancia profesional y el aula abierta mientras muestra alarma real por la obra de sus alumnos. La acompañante pide disculpas a la docente sin ceder ante su propia urgencia minuto a minuto. Mantén el entorno escolar público sin giros privados.",
         "buttonText": "Hablar",
         "groupLocation": "Aula abierta",
-        "groupChoiceState": "el protagonista debe decir si ayudará primero con el borrador de la profesora o con la petición de la otra persona",
-        "groupAftermathCause": "a quién decidió ayudar primero el protagonista en el aula abierta y por qué",
+        "groupChoiceState": "entre la crisis de imprenta en 15 minutos y la emergencia límite de la acompañante, el protagonista debe elegir a quién ayudar primero",
+        "groupAftermathCause": "si el protagonista se quedó a salvar la edición en el aula o salió primero por la emergencia de la acompañante, y por qué",
         "companionTexts": {
-            "Seoyeon": "*Abrazando el archivador del consejo contra el pecho, Seoyeon se detiene junto al estrado.* Con perdón de la profesora, las pruebas del consejo también salen hoy o se retrasa la imprenta. ¿Revisas primero conmigo las correcciones?",
-            "Yuna": "*Entrando desde el pasillo, Yuna se acerca en silencio y me tiende una carpeta fina.* Material del club de literatura. Hay que entregarlo hoy mismo. ¿Me ayudas un momento a verlo?",
-            "Dain": "*Recuperando el aliento como si hubiera corrido por el pasillo, Dain levanta el calendario que trae bajo el brazo.* Oye, el horario deportivo también se entrega hoy. Cuadrarlo sola me va a explotar la cabeza, ¿me salvas primero a mí?",
-            "Nurse": "*En el umbral del aula, la enfermera alza un sobre de papel.* Aquí también se os ve atareados. Siento sumarme, pero los papeles de apoyo de enfermería deben quedar listos antes de que salga. ¿Despachamos esto juntos primero?"
+            "Seoyeon": "*Aferrando la orden de impresión del consejo, Seoyeon corre sin aliento hasta la tarima.* Perdóneme de veras, profesora, pero si no enviamos ya el folleto definitivo del festival cancelan el contrato de imprenta y toda la penalización recae sobre mí. *Seoyeon se vuelve deprisa hacia mí.* Ahora mismo solo puedo fiarme de ti; ¿vienes primero conmigo al consejo?",
+            "Yuna": "*Irrumpiendo desde el pasillo con los ojos enrojecidos, Yuna abraza hojas sueltas con voz temblorosa.* Disculpe, profesora, es una urgencia. La mitad de los originales del festival literario cayó en el contenedor de reciclaje y si el camión carga ahora se pierden para siempre. *Yuna me sujeta apenas la manga alzando la vista suplicante.* Sola no puedo revolver esos montones. Por favor, ven conmigo a buscarlos.",
+            "Dain": "*Entrando a toda carrera desde el pasillo, Dain se inclina un segundo para recuperar el aliento y tiende un cuadro arrugado.* ¡Profesora, perdóneme! *Me toca el brazo apremiante.* ¡Oye, faltaron los cuadros de partidos y los permisos de seguridad en el sobre de oficina; si pasa el cierre nos descalifican del torneo de la próxima semana! El equipo lleva meses entrenando y sola no doy abasto para rehacerlo y entregarlo. ¡Sálvame ahora!",
+            "Nurse": "*Detenida en la puerta del aula, la enfermera borra cualquier gesto bromista.* Perdona, colega, acaba de llegar un aviso urgente. *Me hace una seña directa con apremio.* Hay que subir hoy a Educación la lista de seguridad de los puestos del domingo y el reparto médico antes de salir, o reducen a la mitad el personal sanitario del festival pasado mañana. Sola no verifico tantas cifras; baja conmigo a la enfermería ya."
         }
     },
     "after3_group_nurse_companion": {
         "name": "Enfermera",
-        "text": "*Frente al escritorio donde flota un suave aroma a romero, la enfermera deja la lista de salud deportiva y me observa el rostro.* Hoy sí que se acumuló todo de golpe. Hay que sacar ambos antes de irme y no puedes desdoblarte, ¿por cuál empezamos?",
-        "context": "Después de clase, el protagonista ayuda a la enfermera con las revisiones médicas de los clubes deportivos cuando el otro personaje con mayor afinidad llega con un problema urgente de suministros. Solo hay tiempo para empezar una tarea, así que la enfermera pregunta a quién ayudará primero el protagonista.",
-        "personality": "La enfermera puede aliviar la tensión con una broma, pero nunca usa el cuidado o el tratamiento como excusa afectiva. El acompañante reacciona según su personalidad y estado actual. No conviertas una tarea rutinaria en un accidente ni en una reunión secreta.",
+        "text": "*Listas de control y etiquetas médicas cubren la mesa entre un leve aroma a romero. Sin rastro de bromas, la enfermera me mira con gravedad.* El listado de alergias y los controles de salud para el festival al aire libre del domingo deben entrar hoy en administración antes del cierre para liberar el presupuesto y los botiquines. Un solo renglón mal y el domingo quedamos cortos ante cualquier urgencia. Sola me salto líneas seguro; ¿te quedas un poco más para ayudarme con esto?",
+        "context": "En la enfermería tras clase, el cotejo de alergias y controles de salud para el festival del domingo antes del cierre administrativo choca con otra urgencia de la acompañante que arriesga la previa deportiva de la próxima semana, los puestos del domingo o la apertura de la exposición.",
+        "personality": "La enfermera deja aparte cualquier broma ante la responsabilidad real sobre la seguridad estudiantil. La acompañante tampoco cede al ver en peligro una actividad que le importa mucho. Mantén ambos casos en urgencias reales escolares.",
         "buttonText": "Hablar",
         "groupLocation": "Enfermería",
-        "groupChoiceState": "el protagonista debe decir si atenderá primero la revisión de la enfermera o el problema de suministros de la otra persona",
-        "groupAftermathCause": "a quién decidió ayudar primero el protagonista en la enfermería y por qué",
+        "groupChoiceState": "entre el control de alergias previo al cierre y la cancelación inminente de la acompañante, el protagonista debe decir quién va primero",
+        "groupAftermathCause": "si el protagonista priorizó el cierre sanitario en la enfermería o la crisis de cancelación de la acompañante, y por qué",
         "companionTexts": {
-            "Dain": "*Señalando dentro del botiquín abierto, Dain abre mucho los ojos.* Mira, el club de deportes se quedó sin medicinas de emergencia. Hay que reponerlo antes del entreno de mañana, ¿me ayudas a prepararlo primero?",
-            "Seoyeon": "*Seoyeon extiende sobre el borde del escritorio una lista doblada con pulcritud.* Faltan varios artículos del botiquín para el evento del consejo. Hay que cuadrarlo antes de que cierres la enfermería, ¿revisamos esta lista primero?",
-            "Yuna": "*Acercándose en silencio junto al escritorio, Yuna saca una solicitud de su mochila.* El pedido de reposición del botiquín del anexo lleva días atascado. Si no pasa hoy, se va a la semana que viene. ¿Vemos esto primero?",
-            "Teacher": "*Apoyada en el marco de la enfermería, la tutora da un toque suave con un sobre.* Parece que aquí también hay fila hoy. El cotejo de material de la sala de profesores cierra hoy mismo, ¿me echas una mano primero?"
+            "Dain": "*Levantando una bolsa de primeros auxilios vacía, Dain no deja de mover los pies nerviosa.* ¡Enfermera, un segundo! Antes de que cierren el cuarto de material necesito el sello de recuento del botiquín deportivo o no nos aprueban la fase previa de la próxima semana. *Dain me hace señas urgentes.* Comparar todo sola con el registro tardará una eternidad; ¡corre conmigo al cuarto de material primero!",
+            "Seoyeon": "*Apretando una gruesa lista de seguridad, Seoyeon toma aire y habla deprisa.* Discúlpeme, enfermera, están por retenernos el permiso de los puestos del consejo. Sin su sello de cantidades de botiquín hoy, no podremos abrir ningún puesto el domingo. *Seoyeon se interpone justo frente a mí.* Me pierdo revisando tantos números sola; ¿vienes primero a comprobarlo conmigo?",
+            "Yuna": "*Frenando en la puerta mientras estruja un impreso entre ambas manos, Yuna habla apremiante.* Perdón, enfermera. Si no entrego ahora en secretaría la conformidad del botiquín de nuestra zona de exposición, cancelan sin más la apertura del domingo. *Da unos pasos rápidos hacia mí.* Llevamos meses preparando esta muestra y no me da tiempo a revisar cada línea sola. Ven a repasar primero mi hoja.",
+            "Teacher": "*Asomando por la puerta de la enfermería con gesto inusualmente grave, la profesora levanta un fajo de actas.* Perdona, enfermera, esto no admite ni un minuto. *Me mira directo y me hace seña urgente.* Los códigos digitales del informe de seguridad de la clase para el domingo están todos cruzados con los originales; si no subimos la corrección antes del cierre, rechazan el permiso del puesto entero. Solo entre dos llegamos a tiempo; ¿subes deprisa conmigo a profesores?"
         }
     },
     "after3_group_return": {
         "name": "{name}",
-        "text": "*Al acabar de echar una mano con lo que quedaba, salgo al pasillo, que ya oscurece.*"
+        "text": "*Tras resolver por los pelos el apuro sin respiro, salgo al pasillo envuelto en la penumbra del anochecer.*"
     },
     "after3_final": {
         "name": "{name}",

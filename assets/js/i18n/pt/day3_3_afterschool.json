@@ -701,39 +701,39 @@
     },
     "after3_group_teacher_companion": {
         "name": "Professora",
-        "text": "*A brisa da janela aberta faz a ponta dos originais balançar. Firmando a pilha com a ponta da caneta, a professora-chefe sorri de leve.* Todas as entregas resolveram cair juntas hoje. Antes de anoitecer mal dá para fechar um lado—o trabalho de quem você ajuda primeiro?",
-        "context": "Depois da aula, o protagonista revisa com a professora um rascunho para um evento literário da escola em uma sala aberta quando a outra personagem com maior afinidade chega com outros materiais ou um pedido. Só há tempo para concluir uma tarefa, então a professora pergunta quem o protagonista vai ajudar primeiro.",
-        "personality": "A professora mantém a distância profissional e conduz a conversa com humor seco e observações precisas. Faça a acompanhante contribuir de verdade com sua própria voz e interesses. Não transforme a cena numa relação privada entre professora e aluno nem numa reunião a portas fechadas.",
+        "text": "*O vento da janela aberta faz voar dezenas de páginas que a professora segura depressa com as duas mãos. Sua voz normalmente serena acelera visivelmente.* Faltam quinze minutos para o fechamento da gráfica e o arquivo enviado corrompeu: metade dos textos dos alunos sumiu e a ordem embaralhou toda. Se nós dois não conferirmos nos originais para reenviar já, semanas de trabalho saem cortadas na impressão. Sozinha não venço a tempo. Fica e acerta só isso comigo agora, pode me ajudar?",
+        "context": "Na sala aberta depois da aula, um arquivo corrompido ameaça deixar metade dos textos dos alunos de fora sem conferência com os originais em 15 minutos antes da gráfica. Nesse momento entra a acompanhante ameaçada de cancelamento de contrato, perda na reciclagem, exclusão do torneio da semana que vem ou corte médico no domingo.",
+        "personality": "A professora mantém postura profissional e ambiente aberto de sala de aula enquanto demonstra apreensão real pelos textos dos alunos. A acompanhante pede licença à docente sem recuar de seu próprio prazo em minutos. Nada de romance secreto ou sala fechada.",
         "buttonText": "Falar",
         "groupLocation": "Sala de aula aberta",
-        "groupChoiceState": "o protagonista deve dizer se vai ajudar primeiro a professora com o rascunho ou a acompanhante com o pedido",
-        "groupAftermathCause": "quem o protagonista decidiu ajudar primeiro na sala aberta e por quê",
+        "groupChoiceState": "entre a crise de impressão de 15 minutos e a urgência crítica da acompanhante, o protagonista deve escolher quem ajudar primeiro",
+        "groupAftermathCause": "se o protagonista ficou na sala salvando a edição ou saiu antes para a emergência da acompanhante, e por quê",
         "companionTexts": {
-            "Seoyeon": "*Segurando a pasta do grêmio junto ao peito, Seoyeon para ao lado do tablado.* Com licença da professora, mas a revisão do grêmio também tem que ir hoje senão a gráfica atrasa. Dá para revisar comigo primeiro?",
-            "Yuna": "*Vindo do corredor, Yuna se aproxima em silêncio e estende uma pasta fina.* Documentos do clube de literatura. Precisam sair hoje. Me ajuda a ver rapidinho?",
-            "Dain": "*Tomando fôlego como se tivesse corrido pelo corredor, Dain ergue o cronograma sob o braço.* Ei, a tabela de esportes também vence hoje! Tentar encaixar tudo sozinha já está me dando nó na cabeça—me salva primeiro?",
-            "Nurse": "*Na porta da sala, a enfermeira levanta discretamente um envelope.* Aqui também está bem corrido, hein. Desculpa somar mais coisa, mas os papéis de apoio da enfermaria precisam fechar antes de eu sair. Matamos isso juntos primeiro?"
+            "Seoyeon": "*Segurando firme a autorização da gráfica do grêmio, Seoyeon corre ofegante até a mesa.* Desculpa mesmo, professora, mas se o livreto do festival do grêmio não entrar agora, cancelam o contrato da gráfica e toda a multa cai nas minhas costas. *Seoyeon se vira depressa para mim.* Hoje só tenho você em quem confiar; vem comigo primeiro ao grêmio?",
+            "Yuna": "*Entrando correndo do corredor com os olhos vermelhos, Yuna abraça papéis espalhados com voz trêmula.* Desculpa, professora, é urgente. Metade dos originais do clube literário foi misturada na reciclagem e se o caminhão levar já era pra sempre. *Yuna segura de leve minha manga olhando suplicante.* Sozinha não consigo revirar todas aquelas pilhas. Por favor, vem procurar comigo.",
+            "Dain": "*Entrando em disparada do corredor, Dain inclina um pouco o tronco para puxar o ar e estende uma tabela amassada.* Professora, mil desculpas! *Ela toca meu braço com urgência.* Ei, as chaves dos jogos e os termos de segurança ficaram de fora do envelope da secretaria — se bater a hora, cortam o time inteiro do torneio da semana que vem! A gente treina há meses e sozinha não dou conta de refazer e levar. Me salva agora!",
+            "Nurse": "*Parando na porta da sala, a enfermeira tira toda brincadeira do rosto.* Desculpa interromper, colega, acabou de cair um aviso urgente. *Ela faz sinal direto para mim com firmeza.* Temos que subir hoje para a diretoria regional a lista de segurança das barracas de domingo e a escala médica antes de bater o ponto, senão cortam pela metade a equipe de socorro de depois de amanhã. Sozinha não confiro tudo; desce comigo à enfermaria agora."
         }
     },
     "after3_group_nurse_companion": {
         "name": "Enfermeira",
-        "text": "*Diante da mesa onde paira um leve cheiro de alecrim, a enfermeira pousa a ficha médica dos clubes e observa minha expressão.* Hoje tudo resolveu acumular de uma vez só. Tenho que fechar os dois antes de sair e você é um só... por onde começamos?",
-        "context": "Depois da aula, o protagonista ajuda a enfermeira com as avaliações dos clubes esportivos quando a outra personagem com maior afinidade chega com um problema urgente de materiais. Só há tempo para começar uma tarefa, então a enfermeira pergunta quem o protagonista vai ajudar primeiro.",
-        "personality": "A enfermeira pode aliviar a tensão com uma brincadeira, mas nunca usa cuidado ou tratamento como desculpa para afeto. A acompanhante reage de acordo com sua personalidade e condição atual. Não transforme uma tarefa rotineira em acidente nem em encontro secreto.",
+        "text": "*Fichas de inspeção e rótulos de remédios cobrem a mesa sob um leve perfume de alecrim. Sem sombra de brincadeira, a enfermeira me encara séria.* A lista de alergias dos alunos e as fichas médicas do festival ao ar livre de domingo têm de entrar hoje na secretaria antes do fechamento para liberar verba e estoques. Se uma linha escapar, domingo ficamos descobertos no atendimento de emergência. Conferindo sozinha eu sempre pulo linha; fica só mais um pouco para me ajudar?",
+        "context": "Na enfermaria após a aula, a conferência final de alergias e saúde para o festival de domingo antes do fechamento administrativo colide com outra crise urgente da acompanhante que ameaça as eliminatórias da semana que vem, as barracas de domingo ou a abertura da exposição.",
+        "personality": "A enfermeira abandona qualquer leveza diante da responsabilidade real pela segurança dos alunos. A acompanhante também não cede vendo algo valioso prestes a ser cancelado na hora. Mantenha tudo em riscos escolares verossímeis.",
         "buttonText": "Falar",
         "groupLocation": "Enfermaria",
-        "groupChoiceState": "o protagonista deve dizer se vai cuidar primeiro da avaliação da enfermeira ou do problema de materiais da acompanhante",
-        "groupAftermathCause": "quem o protagonista decidiu ajudar primeiro na enfermaria e por quê",
+        "groupChoiceState": "entre a checagem de alergias antes do fechamento e o cancelamento iminente da acompanhante, o protagonista deve dizer quem vem primeiro",
+        "groupAftermathCause": "se o protagonista priorizou o prazo sanitário da enfermaria ou a crise de cancelamento da acompanhante, e por quê",
         "companionTexts": {
-            "Dain": "*Apontando para dentro da caixa aberta de primeiros socorros, Dain arregala os olhos.* Olha, o clube de esportes zerou os remédios de emergência. Precisa repor antes do treino de amanhã cedo—ajuda a montar isso comigo primeiro?",
-            "Seoyeon": "*Seoyeon abre na ponta da mesa uma lista dobrada com capricho.* Faltam alguns itens do kit médico para o evento do grêmio. Preciso bater isso antes de você fechar a sala—conferimos essa lista primeiro?",
-            "Yuna": "*Parando quieta ao lado da mesa, Yuna tira um pedido da bolsa.* A reposição da caixa do anexo está travada há dias. Se não passar hoje, fica só para a semana que vem. Vê isso primeiro?",
-            "Teacher": "*Encostada no batente da enfermaria, a professora-chefe bate de leve com o envelope na madeira.* Pelo visto aqui também encheu hoje. A conferência da sala dos professores fecha hoje—dá uma força lá comigo primeiro?"
+            "Dain": "*Erguendo uma bolsa médica vazia do esporte, Dain bate os pés ansiosa.* Enfermeira, espera aí! Antes que tranquem a sala de material preciso do carimbo de conferência da caixa de socorros ou não aprovam nossa fase classificatória da semana que vem! *Dain me chama agitada.* Conferir tudo sozinha no livro de saída vai levar séculos — corre comigo até o depósito primeiro, vai?",
+            "Seoyeon": "*Segurando uma pasta grossa de segurança, Seoyeon retoma o fôlego e fala rápido.* Perdão, enfermeira, vão segurar a aprovação das barracas do grêmio. Sem seu carimbo de quantidade de primeiros socorros hoje, não podemos abrir nenhuma barraca no domingo. *Seoyeon para bem diante de mim.* Estou com medo de errar a soma sozinha; vem conferir comigo primeiro?",
+            "Yuna": "*Parada à porta amassando um formulário com as duas mãos, Yuna fala apressada.* Desculpa, enfermeira. Se eu não protocolar agora na administração o atestado do kit de socorros da área de exposição, cancelam na hora a abertura da mostra no domingo. *Ela dá passos rápidos em minha direção.* Passamos meses preparando tudo e não tenho tempo de conferir a lista sozinha. Vem ver a minha folha primeiro.",
+            "Teacher": "*Aparecendo à porta da enfermaria com expressão invulgarmente séria, a professora ergue um maço de papéis.* Desculpa, colega, é questão de minutos mesmo. *Ela me olha firme e acena urgente.* Os códigos digitais do relatório de segurança das barracas da turma para domingo estão todos trocados em relação aos originais; sem enviar a correção antes do fechamento, recusam o alvará da turma inteira. Só em dois dá tempo; sobe rápido comigo à sala dos professores?"
         }
     },
     "after3_group_return": {
         "name": "{name}",
-        "text": "*Depois de ajudar no que ainda faltava, eu saio pro corredor que vai escurecendo.*"
+        "text": "*Vencendo por um triz a correria sem fôlego, saio para o corredor já mergulhado na penumbra.*"
     },
     "after3_final": {
         "name": "{name}",
