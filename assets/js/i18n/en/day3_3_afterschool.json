@@ -701,7 +701,7 @@
     },
     "after3_group_teacher_companion": {
         "name": "Homeroom Teacher",
-        "text": "*On the teacher's desk in the classroom with the windows open, a stack of literary-festival manuscripts sits beside papers from another division.* Even one side is tight to finish before sunset. Whose work do you want to help with first?",
+        "text": "*A breeze through the open window flutters the corners of the manuscripts. Pressing the stack down with the tip of her pen, the homeroom teacher smiles faintly.* Every deadline had to land at the exact same hour, huh. We barely have daylight for one side—whose work are you helping with first?",
         "context": "After school, the protagonist is reviewing a draft for a public school literature event with the homeroom teacher in an open classroom when the other character with the highest affinity joins them with separate event materials or a request. There is only enough time to finish one task, so the teacher asks whose work the protagonist will help with first.",
         "personality": "The teacher keeps professional distance while guiding the discussion with dry humor and precise notes. Let the companion contribute real opinions through their own voice and interests. Do not turn this into a private teacher-student relationship or a closed-door meeting.",
         "buttonText": "Speak",
@@ -709,15 +709,15 @@
         "groupChoiceState": "the protagonist must say whether to help with the teacher's literature-event draft or the companion's request first",
         "groupAftermathCause": "whom the protagonist chose to help first in the open classroom, and why",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon sets another department’s stack beside the podium.* The student-council manuscript edits are due today too. Can you look at mine first?",
-            "Yuna": "*Yuna holds out a thin folder.* These are the literary-club event papers. They need work before sunset.",
-            "Dain": "*Dain catches her breath with a stack under one arm.* The PE event schedule is due today as well. I’d like you to check mine first.",
-            "Nurse": "*The school nurse sets a thin envelope on the podium corner.* These are the nurse’s-office event papers. They need a check before closing."
+            "Seoyeon": "*Clutching the student-council binder to her chest, Seoyeon stops beside the podium.* Sorry to the teacher, but the council's festival proofs have to go in today or printing falls behind. Can you go over the council edits with me first?",
+            "Yuna": "*Walking in from the hallway, Yuna steps up quietly and holds out a slim folder.* Literary-club festival papers. They have to be turned in today. Help me look them over?",
+            "Dain": "*Catching her breath as if she sprinted down the hall, Dain hoists the schedule tucked under her arm.* Hey, the athletics festival schedule is due today too! Trying to line it all up alone is making my head spin—save me first, please?",
+            "Nurse": "*Standing in the classroom doorway, the school nurse lifts a manila envelope.* Looks pretty hectic in here too. Hate to pile on, though the infirmary's event coordination forms have to be done before I clock out. Want to knock these out with me first?"
         }
     },
     "after3_group_nurse_companion": {
         "name": "School Nurse",
-        "text": "*On the desk in the nurse's office, the sports-club health checklist and the emergency-supply box sit side by side.* Both need checking before I leave today, and the times overlap. Which one should we start with?",
+        "text": "*At her desk where a faint scent of rosemary lingers, the school nurse sets down the sports-club health checklist and reads my expression.* Work really decided to pile up all at once today. Both have to be done before closing, and there's only one of you—which one should we tackle first?",
         "context": "After school in the nurse's office, the protagonist is helping the school nurse organize athletic health checks when the other character with the highest affinity arrives with an urgent supply problem. There is only time to begin with one task, so the nurse asks whose work the protagonist will handle first.",
         "personality": "The nurse may ease tension with a light joke, but she never uses care or treatment as an excuse for affection. The companion reacts to the health check or supplies according to their own personality and current condition. Do not inflate routine work into an accident or a secret meeting.",
         "buttonText": "Speak",
@@ -725,10 +725,10 @@
         "groupChoiceState": "the protagonist must say whether to handle the nurse's health check or the companion's supply problem first",
         "groupAftermathCause": "whom the protagonist chose to help first in the nurse's office, and why",
         "companionTexts": {
-            "Dain": "*Dain taps the latch on the emergency-supply box.* The PE club ran out of first-aid stock. It has to be refilled today.",
-            "Seoyeon": "*Seoyeon sets a small memo on the desk corner.* A student-council event supply list is missing. It needs to be matched before closing.",
-            "Yuna": "*Yuna pulls an order form from her bag.* The annex first-aid restock request got delayed. It has to be handled today.",
-            "Teacher": "*The homeroom teacher lifts a folder from the staff room.* There is still a supply check left for the office. Can we look at it together?"
+            "Dain": "*Pointing inside the open first-aid box, Dain's eyes go wide.* Look, the sports club is completely out of emergency supplies. We have to restock it before morning practice—can you help me pack this first?",
+            "Seoyeon": "*Seoyeon spreads a neatly folded supply list across the end of the desk.* A few first-aid items for the council event are missing from the count. We have to match them before the office closes, so could you check this list with me first?",
+            "Yuna": "*Stepping quietly up beside the desk, Yuna pulls a request form from her bag.* The annex first-aid restock order has been sitting unfiled. If it doesn't go in today, it gets pushed to next week. Look at this first?",
+            "Teacher": "*Leaning against the infirmary doorframe, the homeroom teacher taps the edge of the door with a folder.* Busy hour in the nurse's office too, I see. The staff-room supply check closes today as well—could you spare a minute to help me first?"
         }
     },
     "after3_group_return": {

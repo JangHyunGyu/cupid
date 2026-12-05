@@ -628,47 +628,47 @@
     },
     "after2_group_seoyeon_companion": {
         "name": "Seoyeon",
-        "text": "*Im Schülervertretungsraum zeigt sie auf zwei überschneidende Aufgaben.* Wir brauchen beide deine Hilfe. Wem hilfst du zuerst?",
+        "text": "*Sie legt den Stift bestimmt auf den Schreibtisch, auf dem die Abendsonne durch die Jalousien fällt.* Ausgerechnet jetzt überschneiden sich die Termine. Ich muss heute auch noch etwas fertig bekommen, und du kannst dich nicht zerteilen. Wem hilfst du zuerst?",
         "context": "Während der Protagonist und Seoyeon den Nachmittagsplan ordnen, kommt die andere Figur mit der höchsten Zuneigung mit einem eigenen Termin oder einer Bitte dazu. Die Arbeit des Schülerrats überschneidet sich mit einer anderen Schulaktivität, und die drei müssen sich einigen. Seoyeon fragt klar, wem der Protagonist zuerst helfen wird.",
         "personality": "Es wirkt wie ein kleines Terminproblem, doch beide achten darauf, wen der Protagonist bevorzugt. Lass daraus keine offene Feindseligkeit oder Demütigung werden. Weicht er aus, verlangt jede Figur auf ihre Art eine Antwort. Wird eine gewählt, tut die andere nicht gezwungen so, als mache es ihr nichts aus.",
         "groupLocation": "Schülerratsraum",
         "groupChoiceState": "Seoyeons Termin überschneidet sich mit der Bitte der Begleitung und der Protagonist muss sagen, wem er zuerst hilft",
         "groupAftermathCause": "wem der Protagonist im Schülerratsraum zuerst helfen wollte und warum",
         "companionTexts": {
-            "Dain": "*Dain tritt näher und richtet den Taschenriemen.* Die Turnhalle braucht dich auch. Kannst du zuerst mit mir kommen?",
-            "Yuna": "*Yuna dreht einen Zettel zwischen den Fingern.* Die Unterlagen im Anbau müssen heute auch sortiert werden. Hilfst du zuerst mir?",
-            "Teacher": "*Die Klassenlehrerin richtet eine Büroklammer.* Es ist noch ein Botengang fürs Lehrerzimmer offen. Können wir zuerst diese Seite ansehen?",
-            "Nurse": "*Die Krankenschwester hält einen kleinen Zettel hin.* Die Materialkontrolle im Krankenzimmer ist auch dringend. Hilfst du mir zuerst?"
+            "Dain": "*Mit der Schulter an den Türrahmen gelehnt steckt Dain den Kopf zu mir herein.* Wenn wir die Halle jetzt nicht aufräumen, wird es dunkel. Der Papierkram kann doch kurz warten. Komm erst mit mir, ja?",
+            "Yuna": "*Schweigend am Fenster stehend hebt Yuna den Blick und sieht mich an.* Die Unterlagen im Anbau müssen heute raus, bevor abgeschlossen wird. Dauert nicht lang. Kommst du mit rüber?",
+            "Teacher": "*An der offenen Tür, einen Aktenordner unter dem Arm, lächelt die Klassenlehrerin leicht.* Beim Schülerrat brennt es wohl, aber im Lehrerzimmer sitzt uns auch eine Frist im Nacken. Kommst du erst kurz mit mir rüber?",
+            "Nurse": "*Mit einer Hand in der Kitteltasche legt die Krankenschwester entspannt den Kopf schief.* Du schaust ja ratlos. Die Bestandsprüfung im Krankenzimmer muss heute auch noch durch. Schaust du zuerst dort vorbei?"
         }
     },
     "after2_group_yuna_companion": {
         "name": "Yuna",
-        "text": "*Zwei Stapel Unterlagen liegen auf dem Tisch im Anbau.* Die Zeit reicht kaum, um auch nur einen fertigzubekommen. Bei wem bleibst du?",
+        "text": "*Zwischen den alten Regalen fällt tiefes Abendlicht über den Boden. Yuna nimmt die Hände von den sortierten Unterlagen und blickt zu mir auf.* Gleich wird es dunkel. Für beides reicht die Zeit nicht—bei wem bleibst du?",
         "context": "Während der Protagonist und Yuna Material im Bibliotheksanbau sortieren, kommt die andere Figur mit der höchsten Zuneigung mit weiteren Unterlagen oder einer dringenden Bitte dazu. Die Zeit reicht nur, um eine der beiden Aufgaben ordentlich zu beenden. Yuna fragt kurz und direkt, bei wem der Protagonist bleibt.",
         "personality": "Yuna verlangt eine knappe, genaue Entscheidung, während die Begleitung auf ihre eigene Art nicht zurückweicht. Erzwinge keine Versöhnung und erfinde nicht sofort eine Lösung, die beide zufriedenstellt. Die Antwort darf eine Person erleichtern und die andere enttäuschen.",
         "groupLocation": "Bibliotheksanbau",
         "groupChoiceState": "es bleibt nur Zeit für einen von zwei Stapeln und der Protagonist muss sagen, bei wem er bleibt",
         "groupAftermathCause": "bei wem der Protagonist im Bibliotheksanbau bleiben wollte und warum",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon stellt ihren Terminplan neben den Aktenstapel.* Der Zeitplan des Schülerrats muss heute auch noch stehen. Hilf erst auf meiner Seite.",
-            "Dain": "*Dain tippt an die Tischkante.* Die Aufräumerei in der Turnhalle hängt auch. Hilf mir zuerst.",
-            "Teacher": "*Die Klassenlehrerin schiebt eine Akte ein Stück weiter.* Fürs Lehrerzimmer steht auch noch etwas aus. Kannst du hier erst kurz schauen?",
-            "Nurse": "*Die Krankenschwester stellt eine kleine Box ab.* Die Materialien im Krankenzimmer müssen heute auch stimmen. Hilfst du mir zuerst?"
+            "Seoyeon": "*Auf der anderen Seite des Tisches sieht Seoyeon über ihre Brille hinweg zwischen Yuna und mir hin und her.* Beim Schülerrat ist heute auch Abgabe, das lässt sich nicht mehr schieben. Gehst du erst mit mir rüber?",
+            "Dain": "*Als wäre ihr der stille Anbau nicht ganz geheuer, setzt sich Dain halb ans Tischende und senkt die Stimme.* Hör zu, das Hallen-Aufräumen staut sich auch bis unter die Decke. Zu zweit sind wir fix durch—gehen wir zuerst in die Halle.",
+            "Teacher": "*Neben den Regalen bleibt die Klassenlehrerin stehen und hebt kurz ihren Ordner.* Tut mir leid, euch zu stören. Im Lehrerzimmer muss heute auch noch etwas abgehakt werden. Kannst du mir dort zuerst kurz helfen?",
+            "Nurse": "*Mit einer leichten Materialkiste unter dem Arm tritt die Krankenschwester lächelnd an den Tisch.* Oha, ganz schön ernste Stimmung hier. Tut mir leid, aber meine Inventur läuft heute auch ab. Schaust du zuerst bei mir vorbei?"
         }
     },
     "after2_group_dain_companion": {
         "name": "Dain",
-        "text": "*Kaum sind wir vom Kiosk zurück in der Sporthalle, stützt Dain eine Hand auf den Ballwagen.* Die Veranstaltungssachen sollen zuerst aus dem Lager geholt werden. Mir wurde gesagt, ich soll zuerst die Bälle holen. Was prüfen wir zuerst?",
+        "text": "*Kaum sind wir aus dem Imbiss in die Sporthalle gegangen, packt Dain den Griff des Ballwagens.* Komisch. Ich habe doch klar gehört, dass erst die Bälle ins Lager sollen—und jetzt heißt es, das Event-Material geht vor. Wessen Aussage prüfen wir zuerst?",
         "context": "Auf dem Heimweg kehrten sie zur Halle zurück, um den Wagen abzugeben. Die Begleitung sollte zuerst Festmaterial bringen, Dain zuerst Bälle. Nur die Reihenfolge widerspricht sich; kein Unfall oder Lügner steht fest. Bei knapper Zeit muss der Spieler sagen, wessen Anweisung er zuerst prüft und wem er hilft.",
         "personality": "Erfinde weder einen schweren Unfall noch eine böswillige Lüge. Es geht nicht um die objektive Lösung eines Rätsels, sondern darum, wem der Protagonist zuerst glaubt. Dain verlangt offen eine Antwort, und die Begleitung zieht sich nicht in eine Nebenrolle zurück. Die Antwort darf eine der beiden verletzen.",
         "groupLocation": "Turnhalle",
         "groupChoiceState": "Entscheiden, wessen Anweisung zuerst geprüft wird und ob Ballwagen oder Festmaterial zuerst zurückkommt",
         "groupAftermathCause": "wem der Protagonist in der Turnhalle zuerst geglaubt hat und warum",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon hebt die Lagerpapiere an.* Mir wurde gesagt, zuerst das Veranstaltungsmaterial zu bewegen. Bestätigst du zuerst meine Seite?",
-            "Yuna": "*Yuna faltet einen kurzen Zettel auf.* Der Lagerverantwortliche wollte zuerst die Papiere. Bestätigst du das zuerst?",
-            "Teacher": "*Die Klassenlehrerin hebt die Ausdrucke kurz an.* Aus dem Lehrerzimmer hieß es zuerst die Unterlagen. Schaust du hier mal kurz drüber?",
-            "Nurse": "*Die Krankenschwester hält eine kleine Liste hin.* Die Materialliste sollte zuerst kommen. Bestätigst du das zuerst?"
+            "Seoyeon": "*Am Rand des Feldes schlägt Seoyeon den gefalteten Übergabezettel auf.* Ich habe es direkt von der Lagerleitung gehört: Wenn das Event-Material nicht zuerst reinkommt, blockiert alles. Schauen wir erst auf diesen Zettel?",
+            "Yuna": "*Direkt hinter der Hallentür hält Yuna still einen gefalteten Zettel hin.* Hat die Aufsicht vorhin auf dem Flur aufgeschrieben: die Materialkisten vor den Bällen. Willst du selbst lesen?",
+            "Teacher": "*An der Hallenschwelle schwenkt die Klassenlehrerin leicht ein gedrucktes Blatt.* Wie bei jeder Schulaktion haben sich zwei Ansagen gekreuzt. Im Lehrerzimmer hieß es, Material hat Vorrang. Schauen wir uns erst diesen Zettel an?",
+            "Nurse": "*Nachdem sie sich in der Halle umgesehen hat, hebt die Krankenschwester lächelnd eine kleine Liste.* Ich verstehe ja, dass Dain es eilig hat, aber das Lager wollte zuerst das Event-Zubehör abgeglichen haben. Hörst du dir erst meine Seite an?"
         }
     },
     "after2_group_return": {

@@ -628,47 +628,47 @@
     },
     "after2_group_seoyeon_companion": {
         "name": "Seoyeon",
-        "text": "*In the council room, she points at two overlapping tasks.* We both need your help. Who will you help first?",
+        "text": "*She sets her pen down firmly on the desk where sunset light slips through the blinds.* Of all times for two schedules to collide. I still have work to finish today, and you can't be in two places at once. Who are you helping first?",
         "context": "While the protagonist and Seoyeon are sorting the after-school schedule, the other character with the highest affinity arrives with a schedule or request of their own. Student-council work overlaps with another school activity, and the three of them must settle it. Seoyeon clearly asks whom the protagonist will help first.",
         "personality": "It looks like a small scheduling issue, but both characters are conscious of the protagonist's priority. Keep it from turning into open hostility or humiliation. If the protagonist dodges, each presses for an answer in their own way. If one is chosen, the other does not force a cheerful shrug.",
         "groupLocation": "Student Council Room",
         "groupChoiceState": "Seoyeon's schedule overlaps with the companion's request, and the protagonist must say whom he will help first",
         "groupAftermathCause": "whom the protagonist chose to help first in the student council room, and why",
         "companionTexts": {
-            "Dain": "*Dain steps closer, fixing her bag strap.* The gym needs your hands too. Can you come with me first?",
-            "Yuna": "*Yuna turns a note between her fingers.* The annex papers also need sorting today. Will you help my side first?",
-            "Teacher": "*The homeroom teacher adjusts a paper clip.* There is still an errand for the staff room. Can we take this side first?",
-            "Nurse": "*The school nurse holds out a small memo.* The nurse’s-office supply check is urgent too. Can you help me first?"
+            "Dain": "*Leaning a shoulder against the doorframe, Dain pokes her head toward me.* If we don't clear the gym now, it'll be dark before we finish. Paperwork can wait a minute—come with me first, yeah?",
+            "Yuna": "*Standing quietly by the window, Yuna lifts her gaze to meet mine.* The annex files have to be done before the building locks up. It won't take long. Come with me?",
+            "Teacher": "*Waiting by the open door with a folder tucked under one arm, the homeroom teacher gives a faint smile.* The council looks busy, though the staff-room deadline is right around the corner too. Could you step over there with me for a moment first?",
+            "Nurse": "*With one hand tucked into her white coat pocket, the school nurse tilts her head with an easy grin.* Now that's a conflicted face. I need to wrap up the nurse's-office inventory today too—want to swing by there with me first?"
         }
     },
     "after2_group_yuna_companion": {
         "name": "Yuna",
-        "text": "*Two bundles of material lie on the annex desk.* There's barely time to finish even one. Who will you stay beside?",
+        "text": "*Late sun settles low between the old bookshelves. Yuna lifts her hands from the papers she was sorting and looks up at me.* It'll be dark soon. There isn't time to finish both, so who are you staying with?",
         "context": "While the protagonist and Yuna sort material in the library annex, the other character with the highest affinity arrives with separate material or an urgent request. There is only enough time to finish one side properly. Yuna asks, briefly and directly, whom the protagonist will stay beside.",
         "personality": "Yuna demands a short, exact choice, while the companion holds their ground in their own voice. Do not force a reconciliation or instantly invent a solution that satisfies both. Let the answer bring relief to one person and disappointment to the other when appropriate.",
         "groupLocation": "Library Annex",
         "groupChoiceState": "there is time to sort only one of two stacks, so the protagonist must say whose side he will stay on",
         "groupAftermathCause": "whose side the protagonist chose in the library annex, and why",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon sets her schedule beside the stack of folders.* The council timeline has to match by today too. Help me on my side first.",
-            "Dain": "*Dain taps the desk corner.* Gym cleanup is behind too. Help me first.",
-            "Teacher": "*Homeroom Teacher slides a file halfway across.* There are staff-room confirmations left too. Could you take a look here first?",
-            "Nurse": "*The school nurse sets down a small box.* The nurse’s-office supplies also need matching today. Will you help me first?"
+            "Seoyeon": "*Standing across the desk, Seoyeon glances from Yuna to me over her glasses.* The council's deadline is today too, so it can't wait any longer. Can you head back to the council room with me first?",
+            "Dain": "*As if the quiet annex puts her on edge, Dain perches on the end of the desk and lowers her voice.* Hey, gym cleanup is piled sky-high too. With both of us on it we'll knock it out fast—let's hit the gym first.",
+            "Teacher": "*Stopping beside the shelves, the homeroom teacher lifts the folder in her hand.* Sorry to cut in while you two are busy, but the staff-room check has to finish today as well. Could you lend a hand over there first?",
+            "Nurse": "*Cradling a light supply box under one arm, the school nurse walks up to the desk with a smile.* My, serious atmosphere in here. Hate to interrupt, but the infirmary stock check is due today too—care to drop by my office first?"
         }
     },
     "after2_group_dain_companion": {
         "name": "Dain",
-        "text": "*As soon as we leave the snack shop and step back into the gym, Dain rests a hand on the ball cart.* They said to move the event materials from storage first. I was told to grab the balls first. What are we checking first?",
+        "text": "*The moment we leave the snack shop and step into the gym, Dain grips the handle of the volleyball cart.* Wait, that's weird. I clearly heard we're supposed to put the balls in storage first, so why are people saying the event materials go first? Which one are we checking?",
         "context": "On the way out, they returned to the gym with Dain to return the ball cart. The companion was asked by the storage attendant to bring festival materials first; Dain heard balls first. Only the order conflicts, with no accident or established liar. With little time left, the player must say whose instruction to verify and help with first.",
         "personality": "Do not invent a serious accident or malicious lie. The point is not a mystery's objective solution, but whose word the protagonist trusts first. Dain presses honestly, and the companion does not withdraw into a supporting role. Let one person be hurt by the answer when that fits.",
         "groupLocation": "Gym",
         "groupChoiceState": "Decide whose instruction to verify and whether to return the ball cart or festival materials first",
         "groupAftermathCause": "whose account the protagonist believed first in the gym, and why",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon lifts the warehouse papers.* They told me to move the event materials first. Will you check my side first?",
-            "Yuna": "*Yuna unfolds a short memo.* The warehouse lead asked for the papers first. Will you confirm that first?",
-            "Teacher": "*Homeroom Teacher raises the printed sheets slightly.* The staff room prioritized materials. Could you check this side first?",
-            "Nurse": "*The school nurse holds out a small list.* They asked for the supply list first. Will you confirm that first?"
+            "Seoyeon": "*Standing at the edge of the court, Seoyeon unfolds the handover sheet in her hands.* I heard it straight from the storage coordinator—if the event materials don't go inside first, everything clogs up. Want to check my sheet first?",
+            "Yuna": "*Just inside the gym doors, Yuna quietly holds out a folded memo.* The coordinator jotted it down in the hallway earlier—material boxes before the balls. Want to read it yourself?",
+            "Teacher": "*From the gym doorway, the homeroom teacher gives a printed notice a light shake.* Like every school event, the instructions got crossed somewhere. The memo sent to the staff room put event materials first. Shall we check this notice together?",
+            "Nurse": "*Glancing around the gym, the school nurse raises a small supply sheet with a smile.* I get why Dain's in a rush, though the storage crew asked us to match the event supplies first. Hear my side out first?"
         }
     },
     "after2_group_return": {

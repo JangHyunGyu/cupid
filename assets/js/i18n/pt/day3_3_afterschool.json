@@ -701,7 +701,7 @@
     },
     "after3_group_teacher_companion": {
         "name": "Professora",
-        "text": "*Na mesa do professor, na sala com a janela aberta, um maço de originais do evento literário fica ao lado do material de outro setor.* Antes de o sol se pôr, o tempo mal chega para concluir um dos lados. O trabalho de quem você quer ajudar primeiro?",
+        "text": "*A brisa da janela aberta faz a ponta dos originais balançar. Firmando a pilha com a ponta da caneta, a professora-chefe sorri de leve.* Todas as entregas resolveram cair juntas hoje. Antes de anoitecer mal dá para fechar um lado—o trabalho de quem você ajuda primeiro?",
         "context": "Depois da aula, o protagonista revisa com a professora um rascunho para um evento literário da escola em uma sala aberta quando a outra personagem com maior afinidade chega com outros materiais ou um pedido. Só há tempo para concluir uma tarefa, então a professora pergunta quem o protagonista vai ajudar primeiro.",
         "personality": "A professora mantém a distância profissional e conduz a conversa com humor seco e observações precisas. Faça a acompanhante contribuir de verdade com sua própria voz e interesses. Não transforme a cena numa relação privada entre professora e aluno nem numa reunião a portas fechadas.",
         "buttonText": "Falar",
@@ -709,15 +709,15 @@
         "groupChoiceState": "o protagonista deve dizer se vai ajudar primeiro a professora com o rascunho ou a acompanhante com o pedido",
         "groupAftermathCause": "quem o protagonista decidiu ajudar primeiro na sala aberta e por quê",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon deixa outro maço de papéis ao lado da mesa.* A revisão do manuscrito do grêmio também vence hoje. Dá para olhar o meu primeiro?",
-            "Yuna": "*Yuna estende uma pasta fina.* São os papéis do evento do clube literário. Precisa mexer nisso antes do sol baixar.",
-            "Dain": "*Dain toma fôlego com um maço no braço.* O cronograma do evento de educação física também é para hoje. Queria que você olhasse o meu primeiro.",
-            "Nurse": "*A enfermeira deixa um envelope fino na quina da mesa.* São os papéis de apoio da enfermaria. Precisa conferir antes de sair."
+            "Seoyeon": "*Segurando a pasta do grêmio junto ao peito, Seoyeon para ao lado do tablado.* Com licença da professora, mas a revisão do grêmio também tem que ir hoje senão a gráfica atrasa. Dá para revisar comigo primeiro?",
+            "Yuna": "*Vindo do corredor, Yuna se aproxima em silêncio e estende uma pasta fina.* Documentos do clube de literatura. Precisam sair hoje. Me ajuda a ver rapidinho?",
+            "Dain": "*Tomando fôlego como se tivesse corrido pelo corredor, Dain ergue o cronograma sob o braço.* Ei, a tabela de esportes também vence hoje! Tentar encaixar tudo sozinha já está me dando nó na cabeça—me salva primeiro?",
+            "Nurse": "*Na porta da sala, a enfermeira levanta discretamente um envelope.* Aqui também está bem corrido, hein. Desculpa somar mais coisa, mas os papéis de apoio da enfermaria precisam fechar antes de eu sair. Matamos isso juntos primeiro?"
         }
     },
     "after3_group_nurse_companion": {
         "name": "Enfermeira",
-        "text": "*Na mesa da enfermaria, a ficha de saúde dos times e a caixa de material de emergência ficam lado a lado.* Os dois têm que ser conferidos antes de eu sair hoje, e o horário coincidiu. Por qual a gente começa?",
+        "text": "*Diante da mesa onde paira um leve cheiro de alecrim, a enfermeira pousa a ficha médica dos clubes e observa minha expressão.* Hoje tudo resolveu acumular de uma vez só. Tenho que fechar os dois antes de sair e você é um só... por onde começamos?",
         "context": "Depois da aula, o protagonista ajuda a enfermeira com as avaliações dos clubes esportivos quando a outra personagem com maior afinidade chega com um problema urgente de materiais. Só há tempo para começar uma tarefa, então a enfermeira pergunta quem o protagonista vai ajudar primeiro.",
         "personality": "A enfermeira pode aliviar a tensão com uma brincadeira, mas nunca usa cuidado ou tratamento como desculpa para afeto. A acompanhante reage de acordo com sua personalidade e condição atual. Não transforme uma tarefa rotineira em acidente nem em encontro secreto.",
         "buttonText": "Falar",
@@ -725,10 +725,10 @@
         "groupChoiceState": "o protagonista deve dizer se vai cuidar primeiro da avaliação da enfermeira ou do problema de materiais da acompanhante",
         "groupAftermathCause": "quem o protagonista decidiu ajudar primeiro na enfermaria e por quê",
         "companionTexts": {
-            "Dain": "*Dain bate de leve na trava da caixa de emergência.* O clube de educação física ficou sem estoque de primeiros socorros. Precisa repor hoje.",
-            "Seoyeon": "*Seoyeon deixa um bilhete pequeno na quina da mesa.* Falta uma lista de materiais do grêmio. Tem de fechar isso antes de sair.",
-            "Yuna": "*Yuna tira um pedido da pasta.* A reposição do kit de primeiros socorros do anexo atrasou. Precisa resolver hoje.",
-            "Teacher": "*A professora-chefe ergue uma pasta trazida da sala dos professores.* Ainda falta conferir o material do escritório. Dá para olharmos juntos?"
+            "Dain": "*Apontando para dentro da caixa aberta de primeiros socorros, Dain arregala os olhos.* Olha, o clube de esportes zerou os remédios de emergência. Precisa repor antes do treino de amanhã cedo—ajuda a montar isso comigo primeiro?",
+            "Seoyeon": "*Seoyeon abre na ponta da mesa uma lista dobrada com capricho.* Faltam alguns itens do kit médico para o evento do grêmio. Preciso bater isso antes de você fechar a sala—conferimos essa lista primeiro?",
+            "Yuna": "*Parando quieta ao lado da mesa, Yuna tira um pedido da bolsa.* A reposição da caixa do anexo está travada há dias. Se não passar hoje, fica só para a semana que vem. Vê isso primeiro?",
+            "Teacher": "*Encostada no batente da enfermaria, a professora-chefe bate de leve com o envelope na madeira.* Pelo visto aqui também encheu hoje. A conferência da sala dos professores fecha hoje—dá uma força lá comigo primeiro?"
         }
     },
     "after3_group_return": {

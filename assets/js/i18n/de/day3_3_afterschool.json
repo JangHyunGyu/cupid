@@ -701,7 +701,7 @@
     },
     "after3_group_teacher_companion": {
         "name": "Klassenlehrerin",
-        "text": "*Auf dem Pult im Klassenzimmer mit offenem Fenster liegen ein Stapel Manuskripte für die Literaturveranstaltung und Unterlagen einer anderen Abteilung nebeneinander.* Bis Sonnenuntergang reicht die Zeit kaum, um auch nur eine Aufgabe abzuschließen. Wessen Arbeit hilfst du zuerst?",
+        "text": "*Ein Luftzug vom offenen Fenster lässt die Ecken der Manuskripte flattern. Die Klassenlehrerin drückt den Stapel mit der Kugelschreiberspitze fest und lächelt schwach.* Dass wirklich alle Fristen auf einmal fallen mussten. Vor Sonnenuntergang schaffen wir höchstens eine Seite—wessen Arbeit hilfst du zuerst?",
         "context": "Nach dem Unterricht prüft der Protagonist mit der Klassenlehrerin in einem offenen Klassenzimmer den Entwurf für eine schulische Literaturveranstaltung. Die andere Figur mit der höchsten Zuneigung kommt mit anderen Unterlagen oder einer Bitte dazu. Die Zeit reicht nur für eine Aufgabe, also fragt die Lehrerin, wem der Protagonist zuerst helfen wird.",
         "personality": "Die Lehrerin wahrt professionelle Distanz und führt das Gespräch mit trockenem Humor und präzisen Anmerkungen. Lass die Begleitung mit ihrer eigenen Stimme und ihren Interessen echte Beiträge liefern. Mache daraus weder eine private Lehrer-Schüler-Beziehung noch ein Treffen hinter verschlossener Tür.",
         "buttonText": "Sprechen",
@@ -709,15 +709,15 @@
         "groupChoiceState": "der Protagonist muss sagen, ob er zuerst der Lehrerin beim Veranstaltungsentwurf oder der Begleitung bei ihrer Bitte hilft",
         "groupAftermathCause": "wem der Protagonist im offenen Klassenzimmer zuerst helfen wollte und warum",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon legt einen anderen Aktenstapel neben das Katheder.* Die Manuskriptkorrektur der Schülervertretung ist auch heute fällig. Kannst du meine zuerst ansehen?",
-            "Yuna": "*Yuna hält eine dünne Mappe hin.* Das sind die Veranstaltungsunterlagen des Literaturclubs. Die müssen vor Sonnenuntergang dran.",
-            "Dain": "*Dain holt Luft, einen Stapel unterm Arm.* Der Sportveranstaltungsplan ist auch bis heute. Ich hätte gern, dass du meinen zuerst checkst.",
-            "Nurse": "*Die Krankenschwester legt einen dünnen Umschlag an die Kathederkante.* Das sind die Kooperationspapiere vom Krankenzimmer. Die brauchen vor Feierabend noch einen Check."
+            "Seoyeon": "*Mit dem Ordner des Schülerrats an die Brust gedrückt bleibt Seoyeon neben dem Pult stehen.* Entschuldigung an die Lehrerin, aber unsere Korrektur muss heute noch raus, sonst hängt der Druck. Schaust du erst mit mir drüber?",
+            "Yuna": "*Aus dem Flur kommend tritt Yuna leise näher und hält mir eine dünne Mappe hin.* Literaturclub-Unterlagen. Müssen heute noch raus. Hilfst du mir kurz?",
+            "Dain": "*Etwas außer Atem, als wäre sie über den Flur gerannt, hebt Dain den Zeitplan unter ihrem Arm hoch.* Du, der Sportclub-Plan muss heute auch noch abgegeben werden! Allein brummt mir schon der Schädel—rettest du mich zuerst?",
+            "Nurse": "*An der Klassentür hebt die Krankenschwester unauffällig einen Umschlag.* Hier ist ja auch ordentlich Betrieb. Tut mir leid, aber die Unterlagen vom Krankenzimmer müssen vor Feierabend durch. Erledigen wir das erst zusammen?"
         }
     },
     "after3_group_nurse_companion": {
         "name": "Schulkrankenschwester",
-        "text": "*Auf dem Schreibtisch im Krankenzimmer liegen die Gesundheitsliste der Sportteams und die Kiste mit dem Notfallmaterial nebeneinander.* Beides muss vor Feierabend noch durch, und ausgerechnet jetzt liegen die Zeiten übereinander. Womit fangen wir an?",
+        "text": "*Vor ihrem Schreibtisch, über dem ein zarter Rosmarinduft liegt, legt die Krankenschwester die Sportteam-Liste ab und mustert mich.* Ausgerechnet heute kommt alles auf einmal. Beides muss vor Feierabend fertig sein, und du bist nur einer—womit fangen wir an?",
         "context": "Nach dem Unterricht hilft der Protagonist der Schulkrankenschwester bei Gesundheitskontrollen der Sportklubs, als die andere Figur mit der höchsten Zuneigung mit einem dringenden Materialproblem dazukommt. Es bleibt nur Zeit, mit einer Aufgabe zu beginnen, also fragt die Schulkrankenschwester, wem der Protagonist zuerst helfen wird.",
         "personality": "Die Schulkrankenschwester darf die Spannung mit einem leichten Scherz lösen, nutzt Pflege oder Behandlung aber nie als Vorwand für Zuneigung. Die Begleitung reagiert gemäß ihrer Persönlichkeit und ihrem aktuellen Zustand. Mache aus Routinearbeit keinen Unfall und kein geheimes Treffen.",
         "buttonText": "Sprechen",
@@ -725,10 +725,10 @@
         "groupChoiceState": "der Protagonist muss sagen, ob er zuerst die Gesundheitskontrolle der Schulkrankenschwester oder das Materialproblem der Begleitung angeht",
         "groupAftermathCause": "wem der Protagonist im Krankenzimmer zuerst helfen wollte und warum",
         "companionTexts": {
-            "Dain": "*Dain tippt gegen den Riegel der Notfallkiste.* Dem Sportclub ist das Erste-Hilfe-Zeug ausgegangen. Das muss heute nachgefüllt werden.",
-            "Seoyeon": "*Seoyeon legt einen kleinen Zettel an die Tischkante.* Eine Materialliste der Schülervertretung fehlt. Die muss vor Feierabend stimmen.",
-            "Yuna": "*Yuna holt einen Bestellschein aus der Tasche.* Der Nachschubantrag für den Erste-Hilfe-Kasten im Anbau hängt. Das muss heute erledigt werden.",
-            "Teacher": "*Die Klassenlehrerin hebt eine Mappe aus dem Lehrerzimmer an.* Fürs Büro steht noch eine Materialkontrolle aus. Können wir sie zusammen ansehen?"
+            "Dain": "*Dain deutet in den offenen Erste-Hilfe-Kasten und reißt die Augen auf.* Schau mal, beim Sportclub sind die Notfallmittel komplett leer. Bis zum Morgentraining muss das wieder voll sein—packst du erst mit mir an?",
+            "Seoyeon": "*Seoyeon breitet am Tischrand eine ordentlich gefaltete Bedarfsliste aus.* Für die Schülerrat-Aktion fehlen noch ein paar Posten im Verbandsset. Bevor hier zugeschlossen wird, müssen wir das abgleichen—gehen wir die Liste zuerst durch?",
+            "Yuna": "*Leise neben den Tisch getreten, zieht Yuna ein Formular aus ihrer Tasche.* Der Nachfüllantrag für den Anbau liegt schon ewig fest. Wenn der heute nicht rausgeht, rutscht er wieder in die nächste Woche. Schaust du zuerst darauf?",
+            "Teacher": "*Im Türrahmen des Krankenzimmers klopft die Klassenlehrerin leicht mit einem Umschlag ans Holz.* Hier scheint auch Hochbetrieb zu herrschen. Im Lehrerzimmer ist heute Materialabgleich—kannst du mir zuerst kurz zur Hand gehen?"
         }
     },
     "after3_group_return": {

@@ -701,7 +701,7 @@
     },
     "after3_group_teacher_companion": {
         "name": "Professeure principale",
-        "text": "*Sur le bureau de la classe, fenêtres ouvertes, une liasse de manuscrits pour l'événement littéraire et des documents d'un autre service sont posés côte à côte.* Avant que le soleil se couche, même finir un seul des deux, le temps est déjà serré. Tu commences par le travail de qui ?",
+        "text": "*Une brise venue de la fenêtre ouverte fait frémir le coin des manuscrits. Maintenant la pile du bout de son stylo, la professeure principale sourit doucement.* Toutes les échéances devaient tomber au même moment, faut croire. On aura à peine le temps pour un côté avant la nuit, tu aides qui en premier ?",
         "context": "Après les cours, le protagoniste relit avec la professeure principale le brouillon d'une manifestation littéraire dans une salle ouverte quand le personnage ayant la meilleure affinité hors professeure les rejoint avec d'autres documents ou une demande. Il ne reste assez de temps que pour une tâche, alors la professeure demande qui le protagoniste aidera d'abord.",
         "personality": "La professeure garde une distance professionnelle tout en guidant l'échange avec son humour sec et des remarques précises. Laisse l'autre personnage apporter de vrais avis avec sa voix et ses centres d'intérêt. Ne transforme pas la scène en relation privée entre professeure et élève ni en rendez-vous à huis clos.",
         "buttonText": "Parler",
@@ -709,15 +709,15 @@
         "groupChoiceState": "le protagoniste doit dire s'il aidera d'abord la professeure avec son brouillon ou l'autre personne avec sa demande",
         "groupAftermathCause": "qui le protagoniste a choisi d'aider d'abord dans la salle ouverte, et pourquoi",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon pose une autre liasse à côté de l’estrade.* La relecture du manuscrit du conseil tombe aussi aujourd’hui. Tu peux regarder le mien d’abord ?",
-            "Yuna": "*Yuna tend un mince dossier.* Ce sont les papiers de l’événement du club littéraire. Il faut y toucher avant le coucher du soleil.",
-            "Dain": "*Dain reprend son souffle, une liasse sous le bras.* Le planning sportif est aussi pour aujourd’hui. J’aimerais que tu regardes le mien d’abord.",
-            "Nurse": "*L’infirmière pose une fine enveloppe au coin de l’estrade.* Ce sont les papiers de coopération de l’infirmerie. Il faut les vérifier avant de partir."
+            "Seoyeon": "*Serrant le classeur du conseil contre sa poitrine, Seoyeon s'arrête près de l'estrade.* Désolée pour Madame, mais les épreuves du conseil doivent partir aujourd'hui sinon l'impression prend du retard. On relit celles du conseil ensemble d'abord ?",
+            "Yuna": "*Entrant depuis le couloir, Yuna approche sans bruit et me tend une fine chemise.* Les documents du club de littérature. Il faut les rendre aujourd'hui. Tu m'aides un instant ?",
+            "Dain": "*Reprenant son souffle comme après un sprint dans le couloir, Dain brandit le planning qu'elle tenait sous le bras.* Dis, le planning sportif est aussi à rendre aujourd'hui ! Tout caler seule me fait tourner la tête, sauve-moi d'abord, s'il te plaît ?",
+            "Nurse": "*Sur le seuil de la classe, l'infirmière soulève discrètement une enveloppe.* Ça bosse dur par ici aussi. Désolée de rajouter, mais les papiers d'aide de l'infirmerie doivent être prêts avant mon départ. On règle ça ensemble d'abord ?"
         }
     },
     "after3_group_nurse_companion": {
         "name": "Infirmière",
-        "text": "*Sur le bureau de l'infirmerie, la fiche de contrôle de santé des clubs sportifs et la caisse de matériel d'urgence sont posées côte à côte.* Les deux, il faut les vérifier avant que je parte aujourd'hui, mais ça se chevauche. On commence par quel côté ?",
+        "text": "*Devant son bureau où flotte un léger parfum de romarin, l'infirmière pose la fiche médicale des clubs et m'observe.* Tout le travail a décidé de tomber aujourd'hui. Les deux doivent être finis avant que je parte et tu es tout seul... on commence par quoi ?",
         "context": "Après les cours, le protagoniste aide l'infirmière scolaire à organiser les contrôles des clubs sportifs quand le personnage ayant la meilleure affinité hors infirmière arrive avec un problème urgent de matériel. Il ne reste assez de temps que pour commencer une tâche, alors l'infirmière demande qui le protagoniste aidera d'abord.",
         "personality": "L'infirmière peut détendre l'atmosphère avec une plaisanterie, mais elle ne se sert jamais des soins comme prétexte affectif. L'autre personnage réagit selon sa personnalité et son état du moment. Ne transforme pas une tâche ordinaire en accident ni en rendez-vous secret.",
         "buttonText": "Parler",
@@ -725,10 +725,10 @@
         "groupChoiceState": "le protagoniste doit dire s'il s'occupera d'abord du contrôle de l'infirmière ou du problème de matériel de l'autre personne",
         "groupAftermathCause": "qui le protagoniste a choisi d'aider d'abord à l'infirmerie, et pourquoi",
         "companionTexts": {
-            "Dain": "*Dain tape légèrement sur le loquet de la caisse de secours.* Le club de sport a épuisé sa trousse. Il faut la remplir aujourd’hui.",
-            "Seoyeon": "*Seoyeon pose un petit mémo au coin du bureau.* Une liste de fournitures du conseil des élèves manque. Il faut la compléter avant de partir.",
-            "Yuna": "*Yuna sort un bon de commande de son sac.* La demande de réapprovisionnement de la trousse de l’annexe a pris du retard. Il faut s’en occuper aujourd’hui.",
-            "Teacher": "*La professeure principale soulève une chemise venue de la salle des professeurs.* Il reste encore une vérification de fournitures pour le bureau. On peut la regarder ensemble ?"
+            "Dain": "*Pointant l'intérieur de la trousse ouverte, Dain écarquille les yeux.* Regarde, le club de sport n'a plus rien en pharmacie d'urgence. Il faut la remplir avant l'entraînement de demain matin, tu m'aides à tout ranger d'abord ?",
+            "Seoyeon": "*Seoyeon déplie au bout du bureau une liste de matériel pliée au carré.* Il manque plusieurs quantités dans la trousse prévue pour l'événement du conseil. Il faut boucler ça avant la fermeture, on vérifie cette liste d'abord ?",
+            "Yuna": "*S'avançant doucement près du bureau, Yuna sort une demande de son sac.* Le réassort de la trousse de l'annexe traîne depuis un moment. Si ça ne part pas aujourd'hui, ce sera encore remis à la semaine prochaine. Tu regardes ça d'abord ?",
+            "Teacher": "*Appuyée au chambranle de l'infirmerie, la professeure principale tapote doucement l'enveloppe contre le montant.* C'est l'heure de pointe ici aussi, on dirait. La vérif des fournitures de la salle des profs se termine aujourd'hui, tu peux me filer un coup de main d'abord ?"
         }
     },
     "after3_group_return": {

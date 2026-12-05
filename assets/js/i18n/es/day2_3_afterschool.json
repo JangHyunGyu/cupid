@@ -628,47 +628,47 @@
     },
     "after2_group_seoyeon_companion": {
         "name": "Seoyeon",
-        "text": "*Señala dos horarios que se solapan en la sala del consejo estudiantil.* Las dos necesitamos tu ayuda. ¿A quién ayudarás primero?",
+        "text": "*Apoya el bolígrafo sobre el escritorio donde la luz del atardecer se filtra entre las persianas.* Justo tenían que coincidir los horarios. Yo también tengo trabajo pendiente para hoy y no puedes partirte en dos. ¿A quién vas a ayudar primero?",
         "context": "Mientras el protagonista y Seoyeon ordenan el horario de la tarde, el otro personaje con mayor afinidad llega con su propio compromiso o petición. Una tarea del consejo estudiantil coincide con otra actividad escolar y los tres deben ajustarlas. Seoyeon pregunta con claridad a quién ayudará primero el protagonista.",
         "personality": "Parece un pequeño problema de horarios, pero ambos personajes están pendientes de la prioridad del protagonista. No lo conviertas en hostilidad abierta ni humillación. Si evita responder, cada uno insiste a su manera. Si elige a uno, el otro no finge que no le importa.",
         "groupLocation": "Sala del consejo estudiantil",
         "groupChoiceState": "el horario de Seoyeon coincide con la petición del acompañante y el protagonista debe decir a quién ayudará primero",
         "groupAftermathCause": "a quién eligió ayudar primero el protagonista en la sala del consejo y por qué",
         "companionTexts": {
-            "Dain": "*Dain se acerca ajustando la correa de la mochila.* El gimnasio también te necesita. ¿Puedes venir primero conmigo?",
-            "Yuna": "*Yuna gira un billete entre los dedos.* Los papeles del anexo también hay que ordenarlos hoy. ¿Me ayudas primero a mí?",
-            "Teacher": "*La tutora acomoda un clip.* Todavía queda un recado de la sala de profesores. ¿Podemos ver este lado primero?",
-            "Nurse": "*La enfermera tiende un pequeño memo.* La revisión de suministros del consultorio también urge. ¿Me ayudas primero?"
+            "Dain": "*Apoyando el hombro en el marco de la puerta, Dain asoma la cabeza hacia mí.* Si no recogemos el gimnasio ahora, se nos va a hacer de noche. El papeleo puede esperar un poco. Ven conmigo primero, ¿sí?",
+            "Yuna": "*De pie en silencio junto a la ventana, Yuna alza la vista para mirarme.* Los archivos del anexo hay que ordenarlos antes de que cierren. No llevará mucho. ¿Vienes conmigo?",
+            "Teacher": "*En la puerta abierta, con una carpeta bajo el brazo, la tutora esboza una sonrisa tenue.* El consejo parece apurado, pero el cierre de la sala de profesores está encima. ¿Te importa acompañarme primero allá un momento?",
+            "Nurse": "*Con una mano en el bolsillo de su bata blanca, la enfermera ladea la cabeza con calma.* Qué cara de apuro pones. También tengo que terminar hoy el recuento de la enfermería. ¿Te pasas por allá primero?"
         }
     },
     "after2_group_yuna_companion": {
         "name": "Yuna",
-        "text": "*Hay dos montones de material sobre la mesa del anexo.* Apenas hay tiempo para terminar uno. ¿Con quién te quedarás?",
+        "text": "*La luz del ocaso cae baja entre las viejas estanterías. Yuna aparta las manos de los papeles que ordenaba y levanta la mirada hacia mí.* Va a oscurecer pronto. No da tiempo a terminar los dos, ¿con quién te quedas?",
         "context": "Mientras el protagonista y Yuna ordenan materiales en el anexo de la biblioteca, el otro personaje con mayor afinidad llega con otros documentos o una petición urgente. Solo hay tiempo para terminar bien uno de los dos trabajos. Yuna pregunta de forma breve y directa junto a quién se quedará el protagonista.",
         "personality": "Yuna exige una elección breve y precisa, y el acompañante no se retira. No fuerces una reconciliación ni inventes de inmediato una solución que deje contentos a ambos. La respuesta puede aliviar a uno y decepcionar al otro.",
         "groupLocation": "Anexo de la biblioteca",
         "groupChoiceState": "solo hay tiempo para ordenar uno de los dos grupos de documentos y el protagonista debe decir al lado de quién se quedará",
         "groupAftermathCause": "al lado de quién eligió quedarse el protagonista en el anexo y por qué",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon deja su agenda junto al fajo de papeles.* La agenda del consejo también hay que cerrarla hoy. Ayúdame primero por aquí.",
-            "Dain": "*Dain golpea la esquina del escritorio.* La limpieza del gimnasio también va atrasada. Ayúdame primero.",
-            "Teacher": "*La profesora desliza una carpeta a medias.* También quedan verificaciones de sala de profesores. ¿Puedes revisar esto primero?",
-            "Nurse": "*La enfermera deja una caja pequeña.* Los suministros del consultorio también hay que cuadrarlos hoy. ¿Me ayudas primero?"
+            "Seoyeon": "*Al otro lado de la mesa, Seoyeon nos mira a Yuna y a mí por encima de las gafas.* Lo del consejo también vence hoy y no lo puedo aplazar más. ¿Vamos primero a la sala del consejo?",
+            "Dain": "*Como si el silencio del anexo la incomodara, Dain se medio sienta en la punta de la mesa y baja la voz.* Oye, ordenar el gimnasio también está hasta arriba. Entre los dos acabamos rápido, vamos al gimnasio primero.",
+            "Teacher": "*Deteniéndose junto a los estantes, la tutora levanta ligeramente la carpeta que lleva.* Perdón por interrumpir mientras estáis ocupados, pero la revisión de sala de profesores también debe quedar lista hoy. ¿Podrías echarme una mano primero?",
+            "Nurse": "*Con una caja ligera de suministros bajo el brazo, la enfermera se acerca a la mesa sonriendo.* Vaya, qué ambiente tan serio. Siento cortar esto, pero el inventario de enfermería cierra hoy. ¿Te vienes un momento allí primero?"
         }
     },
     "after2_group_dain_companion": {
         "name": "Dain",
-        "text": "*Nada más dejar la tienda y volver al gimnasio, Dain apoya la mano en el carro de balones.* Han pedido que primero se lleve el material del evento desde el almacén. A mí me dijeron que trajera primero los balones. ¿Qué comprobamos primero?",
+        "text": "*Nada más salir del puesto y entrar al gimnasio, Dain agarra con fuerza el asa del carro de balones.* Qué raro. Yo escuché clarísimo que primero había que guardar los balones en el almacén, y ahora dicen que van antes los materiales del evento. ¿Qué versión comprobamos primero?",
         "context": "De camino a la salida regresaron al gimnasio para devolver el carro. Al acompañante le pidieron primero material del festival; Dain oyó balones primero. Solo discrepa el orden, sin accidente ni mentiroso establecido. Con poco tiempo, el protagonista debe decidir qué indicación comprobar y a quién ayudar antes.",
         "personality": "No inventes un accidente grave ni una mentira maliciosa. Lo importante no es resolver un misterio, sino a quién decide creer primero el protagonista. Dain exige sinceridad y el acompañante no queda reducido a un papel secundario. La respuesta puede herir a uno de los dos.",
         "groupLocation": "Gimnasio",
         "groupChoiceState": "Decidir qué indicación comprobar y si devolver primero los balones o el material del festival",
         "groupAftermathCause": "a quién creyó primero el protagonista en el gimnasio y por qué",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon alza los papeles del almacén.* Me dijeron que moviera primero el material del evento. ¿Confirmas mi lado primero?",
-            "Yuna": "*Yuna abre un memo corto.* El encargado del almacén pidió primero los papeles. ¿Lo confirmas primero?",
-            "Teacher": "*La profesora levanta un poco las hojas impresas.* De sala de profesores nos pidieron priorizar el material. ¿Puedes mirar esto primero?",
-            "Nurse": "*La enfermera tiende una lista pequeña.* Pidieron primero la lista de suministros. ¿Lo confirmas primero?"
+            "Seoyeon": "*De pie al borde de la pista, Seoyeon despliega la hoja de relevo.* Lo oí directamente del encargado del almacén: si no entran primero los materiales del evento, se tapona el paso. ¿Revisamos esta hoja primero?",
+            "Yuna": "*Justo dentro de la puerta del gimnasio, Yuna me tiende en silencio una nota doblada.* La escribió el encargado hace un rato en el pasillo: las cajas de material antes que los balones. ¿La ves tú mismo?",
+            "Teacher": "*Desde el umbral del gimnasio, la tutora agita suavemente un aviso impreso.* Como en todo evento escolar, las indicaciones se cruzaron en algún punto. A sala de profesores llegó que tenían prioridad los materiales. ¿Miramos este aviso juntos?",
+            "Nurse": "*Echando un vistazo al gimnasio, la enfermera levanta una pequeña lista con una sonrisa.* Entiendo las prisas de Dain, pero en el almacén pidieron cuadrar antes los suministros del evento. ¿Escuchas primero lo mío?"
         }
     },
     "after2_group_return": {

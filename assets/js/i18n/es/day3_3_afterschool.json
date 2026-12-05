@@ -701,7 +701,7 @@
     },
     "after3_group_teacher_companion": {
         "name": "Profesora",
-        "text": "*Sobre la mesa del aula, con la ventana abierta, quedan juntos un fajo de textos del festival literario y papeles de otro departamento.* Antes de que se ponga el sol, el tiempo va justo hasta para terminar solo una de las dos. ¿A quién ayudas primero?",
+        "text": "*La brisa que entra por la ventana abierta agita las esquinas de los manuscritos. Sujetando los papeles con la punta del bolígrafo, la tutora sonríe levemente.* Tenían que juntarse todas las entregas a la vez. Apenas da la luz para terminar una parte, ¿a quién ayudas primero?",
         "context": "Después de clase, el protagonista revisa con la profesora un borrador para un evento literario escolar en un aula abierta cuando el otro personaje con mayor afinidad se suma con otros materiales o una petición. Solo hay tiempo para terminar una tarea, así que la profesora pregunta a quién ayudará primero el protagonista.",
         "personality": "La profesora mantiene la distancia profesional y guía la conversación con humor seco y observaciones precisas. Haz que el acompañante aporte opiniones reales desde su propia voz e intereses. No conviertas la escena en una relación privada entre profesora y alumno ni en una reunión a puerta cerrada.",
         "buttonText": "Hablar",
@@ -709,15 +709,15 @@
         "groupChoiceState": "el protagonista debe decir si ayudará primero con el borrador de la profesora o con la petición de la otra persona",
         "groupAftermathCause": "a quién decidió ayudar primero el protagonista en el aula abierta y por qué",
         "companionTexts": {
-            "Seoyeon": "*Seoyeon deja otro fajo de papeles junto al estrado.* La corrección del manuscrito del consejo también vence hoy. ¿Puedes mirar el mío primero?",
-            "Yuna": "*Yuna tiende una carpeta delgada.* Son los papeles del evento del club literario. Hay que revisarlos antes del anochecer.",
-            "Dain": "*Dain toma aire con un fajo bajo el brazo.* El calendario del evento de educación física también es para hoy. Prefiero que mires el mío primero.",
-            "Nurse": "*La enfermera deja un sobre delgado en la esquina del estrado.* Son los papeles de apoyo del consultorio. Hay que revisarlos antes de salir."
+            "Seoyeon": "*Abrazando el archivador del consejo contra el pecho, Seoyeon se detiene junto al estrado.* Con perdón de la profesora, las pruebas del consejo también salen hoy o se retrasa la imprenta. ¿Revisas primero conmigo las correcciones?",
+            "Yuna": "*Entrando desde el pasillo, Yuna se acerca en silencio y me tiende una carpeta fina.* Material del club de literatura. Hay que entregarlo hoy mismo. ¿Me ayudas un momento a verlo?",
+            "Dain": "*Recuperando el aliento como si hubiera corrido por el pasillo, Dain levanta el calendario que trae bajo el brazo.* Oye, el horario deportivo también se entrega hoy. Cuadrarlo sola me va a explotar la cabeza, ¿me salvas primero a mí?",
+            "Nurse": "*En el umbral del aula, la enfermera alza un sobre de papel.* Aquí también se os ve atareados. Siento sumarme, pero los papeles de apoyo de enfermería deben quedar listos antes de que salga. ¿Despachamos esto juntos primero?"
         }
     },
     "after3_group_nurse_companion": {
         "name": "Enfermera",
-        "text": "*Sobre la mesa de la enfermería quedan juntas la hoja de revisión de salud de los equipos y la caja de material de urgencias.* Hay que revisar las dos antes de irme hoy, y se me han solapado. ¿Por cuál empezamos?",
+        "text": "*Frente al escritorio donde flota un suave aroma a romero, la enfermera deja la lista de salud deportiva y me observa el rostro.* Hoy sí que se acumuló todo de golpe. Hay que sacar ambos antes de irme y no puedes desdoblarte, ¿por cuál empezamos?",
         "context": "Después de clase, el protagonista ayuda a la enfermera con las revisiones médicas de los clubes deportivos cuando el otro personaje con mayor afinidad llega con un problema urgente de suministros. Solo hay tiempo para empezar una tarea, así que la enfermera pregunta a quién ayudará primero el protagonista.",
         "personality": "La enfermera puede aliviar la tensión con una broma, pero nunca usa el cuidado o el tratamiento como excusa afectiva. El acompañante reacciona según su personalidad y estado actual. No conviertas una tarea rutinaria en un accidente ni en una reunión secreta.",
         "buttonText": "Hablar",
@@ -725,10 +725,10 @@
         "groupChoiceState": "el protagonista debe decir si atenderá primero la revisión de la enfermera o el problema de suministros de la otra persona",
         "groupAftermathCause": "a quién decidió ayudar primero el protagonista en la enfermería y por qué",
         "companionTexts": {
-            "Dain": "*Dain golpea suavemente el cierre de la caja de suministros de emergencia.* Al club de educación física se le acabó el botiquín. Hay que reponerlo hoy.",
-            "Seoyeon": "*Seoyeon deja un pequeño memo en la esquina del escritorio.* Falta una lista de suministros del consejo estudiantil. Hay que completarla antes de salir.",
-            "Yuna": "*Yuna saca un pedido de su maletín.* La solicitud de reposición del botiquín del anexo se atrasó. Hay que resolverla hoy.",
-            "Teacher": "*La tutora alza una carpeta traída de la sala de profesores.* Todavía queda una revisión de suministros de la oficina. ¿Podemos mirarla juntos?"
+            "Dain": "*Señalando dentro del botiquín abierto, Dain abre mucho los ojos.* Mira, el club de deportes se quedó sin medicinas de emergencia. Hay que reponerlo antes del entreno de mañana, ¿me ayudas a prepararlo primero?",
+            "Seoyeon": "*Seoyeon extiende sobre el borde del escritorio una lista doblada con pulcritud.* Faltan varios artículos del botiquín para el evento del consejo. Hay que cuadrarlo antes de que cierres la enfermería, ¿revisamos esta lista primero?",
+            "Yuna": "*Acercándose en silencio junto al escritorio, Yuna saca una solicitud de su mochila.* El pedido de reposición del botiquín del anexo lleva días atascado. Si no pasa hoy, se va a la semana que viene. ¿Vemos esto primero?",
+            "Teacher": "*Apoyada en el marco de la enfermería, la tutora da un toque suave con un sobre.* Parece que aquí también hay fila hoy. El cotejo de material de la sala de profesores cierra hoy mismo, ¿me echas una mano primero?"
         }
     },
     "after3_group_return": {
