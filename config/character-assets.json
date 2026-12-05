@@ -1283,8 +1283,8 @@
             "assets/images/characters/dain_kiss.png",
             "assets/characters/dain/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "70791cfe4a577da035cbcff9044be329652a388356a4b824fa4ad8909b62fb5d",
-          "bytes": 898983
+          "sha256": "c677b7acca33e596a4999df51494e42265cdba036f9a14932006943434d7ee05",
+          "bytes": 878871
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/kiss/01/sprite.webp",
@@ -1292,8 +1292,8 @@
             "assets/images/characters/dain_kiss.webp",
             "assets/characters/dain/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "9e706693f238440c629fbd64df5e4813735086cac4f2ff0a9ce5f1b5fa2d7bfc",
-          "bytes": 122223
+          "sha256": "80dbc645df787f565c321d449b399319086c4ab24ee6e405c30e78b1fa64bd21",
+          "bytes": 122257
         }
       }
     },
@@ -4626,8 +4626,8 @@
             "assets/images/characters/haeun_kiss.png",
             "assets/characters/haeun/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "9bd8a4599fbacaaf3c933e57280603f7015d2f9bc46e7bc23ae232c37e1fc9a0",
-          "bytes": 645533
+          "sha256": "c99331c967e4a497a13492b91c1253913190ac987ee1b45a7eab64380797df4c",
+          "bytes": 686107
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/kiss/01/sprite.webp",
@@ -4635,8 +4635,8 @@
             "assets/images/characters/haeun_kiss.webp",
             "assets/characters/haeun/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "b55af9b579e24f0e87fcb7105a73fafc233b30919e4eae8ecb24d0048ae42a92",
-          "bytes": 81879
+          "sha256": "b0684bf5aeb7c8d0aeda26652795ec6855420e8b55199f7aa4f1d283ad91892f",
+          "bytes": 85641
         }
       }
     },
@@ -6741,8 +6741,8 @@
             "assets/images/characters/minsu_kiss.png",
             "assets/characters/minsu/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "efff4f14b05fb2f6c00817eea98e63c0358c5388c60d0ae1c9d28b8316979c92",
-          "bytes": 930782
+          "sha256": "e420c1a4b7a1f002b5c678ccf018aa48bd42cb129177782eebd7a8ca27333058",
+          "bytes": 1110067
         },
         "sprite.webp": {
           "source": "assets/characters/minsu/expressions/kiss/01/sprite.webp",
@@ -6750,8 +6750,8 @@
             "assets/images/characters/minsu_kiss.webp",
             "assets/characters/minsu/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "57947501b32ffbea37b56b7a3db70f97037ece4dabceb2e0bd34bf0907bc7b44",
-          "bytes": 120191
+          "sha256": "8e67c75d17944f343b4d5180f096e2d23702835249a5055fc9530239f3b81ccd",
+          "bytes": 153779
         }
       }
     },
@@ -8982,8 +8982,8 @@
             "assets/images/characters/nurse_kiss.png",
             "assets/characters/nurse/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "676bf9a764f086332795a88c94e9ed36d2003659046a35f2715167dbc548981b",
-          "bytes": 3374042
+          "sha256": "a48d8e6004aedeb261b7330aae70df1f71451049b62e353306249bc0d82a333f",
+          "bytes": 1065262
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/kiss/01/sprite.webp",
@@ -8991,8 +8991,8 @@
             "assets/images/characters/nurse_kiss.webp",
             "assets/characters/nurse/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "c521aab336054cd5362f75874c794b96984200fe9c4fb82ea2fb512c5fb7761c",
-          "bytes": 454041
+          "sha256": "dcb641bf5511fa152741bfbe5d33636d2d7acad7b539a846d5aa661fd3ea3c69",
+          "bytes": 129575
         }
       }
     },
@@ -12352,8 +12352,8 @@
             "assets/images/characters/seyoun_kiss.png",
             "assets/characters/seoyeon/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "c4bb1b447881e9fc03981f8cbb33b1ad22fe7ca45e114bc4aab209a6376f0820",
-          "bytes": 869824
+          "sha256": "5a7a13d2abf709adad76c3fb4cdd0026b0066e0299fe0a259b0bd92765dd8519",
+          "bytes": 876166
         },
         "sprite.webp": {
           "source": "assets/characters/seoyeon/expressions/kiss/01/sprite.webp",
@@ -12361,8 +12361,8 @@
             "assets/images/characters/seyoun_kiss.webp",
             "assets/characters/seoyeon/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "add049cf8d3b572bf5cc29f87af38d9f4c9bf05aa7fe91848ce266c9eb8d5ce5",
-          "bytes": 107871
+          "sha256": "d35de26cf9b58fb6e8fcd8d78511cd6810a0892e850c79e3d85d6f7cb6efa5c2",
+          "bytes": 112777
         }
       }
     },
@@ -15786,8 +15786,8 @@
             "assets/images/characters/teacher_kiss.png",
             "assets/characters/teacher/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "2082be99ac34022bbae73e6d089fac77fef9721beb8187fdc1c5838a33862bdd",
-          "bytes": 2959522
+          "sha256": "46b9cc1d977723f0410cfd05f705c31646cdbf2ece06b08fd279351bfe770e0c",
+          "bytes": 892259
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/kiss/01/sprite.webp",
@@ -15795,8 +15795,8 @@
             "assets/images/characters/teacher_kiss.webp",
             "assets/characters/teacher/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "6921b4df3aac03fcced23806498895e37d6e3097d4b8391eee5ac0139f391c70",
-          "bytes": 299263
+          "sha256": "9f05026017edcd6b9096cade9d2077624e27e83dffb21bc11fb648dd84f83a5c",
+          "bytes": 107413
         }
       }
     },
@@ -18054,8 +18054,8 @@
             "assets/images/characters/yuna_kiss.png",
             "assets/characters/yuna/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "061cd94950b670ffe2fcec1224992bf981fc43e9237e4e633e8eeed9a4f2c570",
-          "bytes": 1027945
+          "sha256": "cfdf63fb14dc54ca81b6704f5e192c3b01ef7fdffb30f69c15fa8cccbcd23fba",
+          "bytes": 1017440
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/kiss/01/sprite.webp",
@@ -18063,8 +18063,8 @@
             "assets/images/characters/yuna_kiss.webp",
             "assets/characters/yuna/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "a9150cc2da0fef1a61755fffb5cd8ad412162817d811ce0a3c92616995872157",
-          "bytes": 150601
+          "sha256": "ecdf97b667b30268425d040742242d04a5f7ed45415c13d1ec3b1493df7ffef5",
+          "bytes": 157443
         }
       }
     },

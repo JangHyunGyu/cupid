@@ -12,13 +12,14 @@ const BOUNDARY = '===CACHE_BOUNDARY===';
 // 언어별 기준 문구 머리표(헤더) — 하은이 말하는 장면 전체에 같은 기준이 붙는지 가리는 표지
 const HEADER = {
     ko: '[하은 호감도 기준]', en: '[Haeun affinity anchors]', ja: '[ハウンの好感度基準]', es: '[Criterios de afinidad de Haeun]',
-    fr: '[Repères d’affinité pour Haeun]', de: '[Maßstäbe für Haeuns Zuneigung]', pt: '[Referências de afinidade de Haeun]', zh: '[夏恩好感度标准]'
+    fr: '[Repères d’affinité pour Haeun]', de: '[Maßstäbe für Haeuns Zuneigung]', pt: '[Referências de afinidade de Haeun]', zh: '[夏恩好感度标准]',
+    'zh-tw': '[夏恩好感度標準]'
 };
 const SINGLE = [
     ['haeun_freetalk', 'day3_3_afterschool'], ['day4_haeun_personal', 'day4_1_morning'], ['day5_haeun_personal', 'day5_2_lunch'],
     ['day5_haeun_private_1', 'day5_3_afterschool'], ['day5_haeun_private_2', 'day5_3_afterschool']
 ];
-const LOW_BAND = { ko: '0~+1', en: '0 to +1', ja: '0〜+1', es: '0 a +1', fr: '0 et +1', de: '0 bis +1', pt: '0 a +1', zh: '0到+1' };
+const LOW_BAND = { ko: '0~+1', en: '0 to +1', ja: '0〜+1', es: '0 a +1', fr: '0 et +1', de: '0 bis +1', pt: '0 a +1', zh: '0到+1', 'zh-tw': '0到+1' };
 
 function runtime() {
     const context = { window: {}, console, setTimeout, clearTimeout, URL, Blob, FormData, CHAR_NAME_MAP: {},
@@ -151,10 +152,11 @@ test('single Haeun free-talk prompt carries the anchor only in the live tail and
 const SHORT = {
     ko: '짧거나 성의 없는 말도 마찬가지로 0~+1이다', en: 'Short or low-effort lines also stay at 0 to +1', ja: '短い言葉や手を抜いた言葉も同じく0〜+1にとどまる',
     es: 'Las frases cortas o sin esfuerzo también se quedan en 0 a +1', fr: 'Les répliques courtes ou sans effort restent aussi entre 0 et +1',
-    de: 'Kurze oder lieblose Zeilen bleiben ebenfalls bei 0 bis +1', pt: 'Falas curtas ou sem esforço também ficam em 0 a +1', zh: '简短或敷衍的话同样只给0到+1'
+    de: 'Kurze oder lieblose Zeilen bleiben ebenfalls bei 0 bis +1', pt: 'Falas curtas ou sem esforço também ficam em 0 a +1', zh: '简短或敷衍的话同样只给0到+1',
+    'zh-tw': '簡短或敷衍的話同樣只給0到+1'
 };
-const SHORT_EXAMPLE = { ko: "'뭔데'", en: '“what?”', ja: '「なに？」', es: '«¿qué?»', fr: '« quoi ? »', de: '„was denn?“', pt: '“o quê?”', zh: '“干嘛”' };
-const NO_PLUS_TWO = { ko: '+2 이상 주지 않는다', en: 'do not give +2 or more', ja: '+2以上を与えない', es: 'no des +2 o más', fr: 'ne donne pas +2 ou plus', de: 'gib nicht +2 oder mehr', pt: 'não dê +2 ou mais', zh: '不给+2及以上' };
+const SHORT_EXAMPLE = { ko: "'뭔데'", en: '“what?”', ja: '「なに？」', es: '«¿qué?»', fr: '« quoi ? »', de: '„was denn?“', pt: '“o quê?”', zh: '“干嘛”', 'zh-tw': '“幹嘛”' };
+const NO_PLUS_TWO = { ko: '+2 이상 주지 않는다', en: 'do not give +2 or more', ja: '+2以上を与えない', es: 'no des +2 o más', fr: 'ne donne pas +2 ou plus', de: 'gib nicht +2 oder mehr', pt: 'não dê +2 ou mais', zh: '不给+2及以上', 'zh-tw': '不給+2及以上' };
 
 test('short or low-effort lines stay at 0 to +1 with the same clause and score order in all eight languages', () => {
     const { context, state, scenes } = runtime();
@@ -187,7 +189,8 @@ const MISUNDERSTANDING_STAGE = {
     fr: '[Étape actuelle de Haeun : dissiper le malentendu et trouble]',
     de: '[Haeuns aktuelle Phase: Missverständnis klären und Schwanken]',
     pt: '[Etapa atual de Haeun: desfazer o mal-entendido e hesitação]',
-    zh: '[夏恩当前阶段：澄清误会与动摇]'
+    zh: '[夏恩当前阶段：澄清误会与动摇]',
+    'zh-tw': '[夏恩當前階段：澄清誤會與動搖]'
 };
 
 test('Day 5 high-trust misunderstanding group scenes score Haeun like a personal conversation in all eight languages', () => {

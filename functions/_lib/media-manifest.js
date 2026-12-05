@@ -2274,21 +2274,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/dain_kiss": {
-    "version": "7f1a8a2f2ca65ff6976a455f",
+    "version": "fc2e96efb4276414f586d70f",
     "files": [
       {
         "path": "assets/images/characters/dain_kiss.png",
-        "key": "images/01dc82b5e89e64c573f7aae01d1cc2c1915f40b479020aacdbfafd4e5c65cee9.png",
-        "sha256": "01dc82b5e89e64c573f7aae01d1cc2c1915f40b479020aacdbfafd4e5c65cee9",
-        "etag": "58c7d5d7c9979c11c2899dd9253469aa",
-        "size": 898946
+        "key": "images/82a05967c5f65351d779ba484e45c4c1590e1d1a3a9b6673621353834b720f6f.png",
+        "sha256": "82a05967c5f65351d779ba484e45c4c1590e1d1a3a9b6673621353834b720f6f",
+        "etag": "92437f0f0e739c8fd9716da614151580",
+        "size": 878834
       },
       {
         "path": "assets/images/characters/dain_kiss.webp",
-        "key": "images/b471a5675e6737cd5f7286b15196cfd68ae0b77a97a465f5677e2f043ff96d1a.webp",
-        "sha256": "b471a5675e6737cd5f7286b15196cfd68ae0b77a97a465f5677e2f043ff96d1a",
-        "etag": "0511d60b820c5bdd6f145f14be4f4271",
-        "size": 122186
+        "key": "images/7deac3d2889ca4cbebd2cd7d605e506267da43e3df593d9df8cbad246143ff03.webp",
+        "sha256": "7deac3d2889ca4cbebd2cd7d605e506267da43e3df593d9df8cbad246143ff03",
+        "etag": "3a559f59bef0bdafb69a0e02ec0d36bd",
+        "size": 122220
       }
     ]
   },
@@ -3851,21 +3851,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_kiss": {
-    "version": "853ee0876b22f643fa0e4ab5",
+    "version": "31e696c95be0d22bba96a4a7",
     "files": [
       {
         "path": "assets/images/characters/haeun_kiss.png",
-        "key": "images/a7f720102293ca7a4124dec7692ab42114a6ef9a20937e351365a3ba8171497a.png",
-        "sha256": "a7f720102293ca7a4124dec7692ab42114a6ef9a20937e351365a3ba8171497a",
-        "etag": "bcc0847bf4011c4dd4323ed554fcc78b",
-        "size": 645496
+        "key": "images/5b2016a44746e8bddb793f58f297c0e09975613177a77617bfcc664c561e8635.png",
+        "sha256": "5b2016a44746e8bddb793f58f297c0e09975613177a77617bfcc664c561e8635",
+        "etag": "64153f6560f4c25b768d7e84e0815e1c",
+        "size": 686070
       },
       {
         "path": "assets/images/characters/haeun_kiss.webp",
-        "key": "images/f91858643c8736d821f11f0e4e3617ffab9bbd92fb5122a5a56d7d0e2e80754f.webp",
-        "sha256": "f91858643c8736d821f11f0e4e3617ffab9bbd92fb5122a5a56d7d0e2e80754f",
-        "etag": "18228012742e338f6e18c18e0df37d12",
-        "size": 81842
+        "key": "images/3c35b42b693308c7e64b4c9bdc43bb2ff1155200fb14742c304ea937eeeb0b3e.webp",
+        "sha256": "3c35b42b693308c7e64b4c9bdc43bb2ff1155200fb14742c304ea937eeeb0b3e",
+        "etag": "f148ada6dd44dee960249433e162ac2a",
+        "size": 85604
       }
     ]
   },
@@ -5338,21 +5338,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/minsu_kiss": {
-    "version": "e49b98933d0cee7cf00927bc",
+    "version": "ebc4c1f206297f916677bd84",
     "files": [
       {
         "path": "assets/images/characters/minsu_kiss.png",
-        "key": "images/973b72f2a19cdcf6b6a41159abcbbc2857e0e112811a27971b682dfd5b326875.png",
-        "sha256": "973b72f2a19cdcf6b6a41159abcbbc2857e0e112811a27971b682dfd5b326875",
-        "etag": "5069003a63007879fe4480d7eda59115",
-        "size": 930745
+        "key": "images/8b86431ae22bdc6ce8d31051b556184edafca5ee8a53544831ebaaae1469a58c.png",
+        "sha256": "8b86431ae22bdc6ce8d31051b556184edafca5ee8a53544831ebaaae1469a58c",
+        "etag": "de07407e4aad59226c3030ab121be738",
+        "size": 1110030
       },
       {
         "path": "assets/images/characters/minsu_kiss.webp",
-        "key": "images/3816e42f17ec618681c028bb01ceb552204366654339dfd65e80203d68dcd37d.webp",
-        "sha256": "3816e42f17ec618681c028bb01ceb552204366654339dfd65e80203d68dcd37d",
-        "etag": "e28925c3495af26a02fd058367617f8f",
-        "size": 120154
+        "key": "images/d21c62113bddb26ec3fe8648db3248c4d9172f2c5a7e2ff24691a69ff98bce6f.webp",
+        "sha256": "d21c62113bddb26ec3fe8648db3248c4d9172f2c5a7e2ff24691a69ff98bce6f",
+        "etag": "95349f1841048cf2f83dfedaa0ff97f9",
+        "size": 153742
       }
     ]
   },
@@ -7611,21 +7611,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/nurse_kiss": {
-    "version": "d54da525b6e5dbd1528bfafe",
+    "version": "dc592cabb5395b7929bd823c",
     "files": [
       {
         "path": "assets/images/characters/nurse_kiss.png",
-        "key": "images/2c91d8bcbf08fcc9d29b3830d3887c5951d09f4bf5f24b2b491ded7c620420b0.png",
-        "sha256": "2c91d8bcbf08fcc9d29b3830d3887c5951d09f4bf5f24b2b491ded7c620420b0",
-        "etag": "4aa009e723a91fcc9fd6feece5fb5567",
-        "size": 3374005
+        "key": "images/8611ce2750d896671936479ead4fd9a761d4fa2065b8e4ad95c2708fec243282.png",
+        "sha256": "8611ce2750d896671936479ead4fd9a761d4fa2065b8e4ad95c2708fec243282",
+        "etag": "133d8ea8b1fac0c6b8dcc12950f5ee01",
+        "size": 1065225
       },
       {
         "path": "assets/images/characters/nurse_kiss.webp",
-        "key": "images/ddc333c764628d4c6f372c42599301f3cbad441912b06b896ab4c22b06087f4f.webp",
-        "sha256": "ddc333c764628d4c6f372c42599301f3cbad441912b06b896ab4c22b06087f4f",
-        "etag": "529a81dae25def0b7aa2d58b06ab8b41",
-        "size": 454004
+        "key": "images/39f7ebe7ca629c02a359d3f6d2cf1a94664953579923b4751445d30159b6ae50.webp",
+        "sha256": "39f7ebe7ca629c02a359d3f6d2cf1a94664953579923b4751445d30159b6ae50",
+        "etag": "8fc71a127837a3ace17602f058015921",
+        "size": 129538
       }
     ]
   },
@@ -9950,21 +9950,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/seyoun_kiss": {
-    "version": "53764a4721ef5c1fe8cad55b",
+    "version": "7262cbf5fe242e27972ae01a",
     "files": [
       {
         "path": "assets/images/characters/seyoun_kiss.png",
-        "key": "images/070f05f16491fdd4162e3b976e87522311ba7ead971bb006cb72c95dfb3d25fc.png",
-        "sha256": "070f05f16491fdd4162e3b976e87522311ba7ead971bb006cb72c95dfb3d25fc",
-        "etag": "afbb317967b077534f9ed1e9b62ba4d8",
-        "size": 869787
+        "key": "images/707cb74554e5fa1b459c99ea25ee327e9b35866e394a3cfc614c31268dec8261.png",
+        "sha256": "707cb74554e5fa1b459c99ea25ee327e9b35866e394a3cfc614c31268dec8261",
+        "etag": "df765bb4df4642025d66c1ee6bf8c9f3",
+        "size": 876129
       },
       {
         "path": "assets/images/characters/seyoun_kiss.webp",
-        "key": "images/149313993650c565992b62e12dfbb738d0c2f74e3792eb43f6d8b7b65bd993f4.webp",
-        "sha256": "149313993650c565992b62e12dfbb738d0c2f74e3792eb43f6d8b7b65bd993f4",
-        "etag": "51e80bec2ecf70470a7bf185df65a88e",
-        "size": 107834
+        "key": "images/d07282ace68491b70568bc969d7f35240d1a81c87e4a654c0d20f8626e013da8.webp",
+        "sha256": "d07282ace68491b70568bc969d7f35240d1a81c87e4a654c0d20f8626e013da8",
+        "etag": "bf147a516121f81e13705dfef938d403",
+        "size": 112740
       }
     ]
   },
@@ -11546,21 +11546,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_kiss": {
-    "version": "03dd17e01a839e0e345bcacc",
+    "version": "92acf542e2274a3c03c35582",
     "files": [
       {
         "path": "assets/images/characters/teacher_kiss.png",
-        "key": "images/4266b34e5f16853689ced7478307b3fbe5b4a83683abeb5dc1681bd62999c760.png",
-        "sha256": "4266b34e5f16853689ced7478307b3fbe5b4a83683abeb5dc1681bd62999c760",
-        "etag": "3b21f83839c14406e99c313b45860c86",
-        "size": 2959485
+        "key": "images/b03523feb1aae61d16ed7f183d823491b0fc787fe88fffdeab3ddb9b4f60a685.png",
+        "sha256": "b03523feb1aae61d16ed7f183d823491b0fc787fe88fffdeab3ddb9b4f60a685",
+        "etag": "4f670b43401a3c424abb3b4bd63f1505",
+        "size": 892222
       },
       {
         "path": "assets/images/characters/teacher_kiss.webp",
-        "key": "images/58f8fcb594d0e68859214962961a2c09bc65e69d086a41743b1d121e63da6e86.webp",
-        "sha256": "58f8fcb594d0e68859214962961a2c09bc65e69d086a41743b1d121e63da6e86",
-        "etag": "1e31d59cad259ece6149c6f16eaec949",
-        "size": 299226
+        "key": "images/af2f2064f43b3d68a1eb8fccdf5c1ad3afb52b60de0faa3a7365dd9b8a148330.webp",
+        "sha256": "af2f2064f43b3d68a1eb8fccdf5c1ad3afb52b60de0faa3a7365dd9b8a148330",
+        "etag": "e382711ec812ecf7c690b8622309a370",
+        "size": 107376
       }
     ]
   },
@@ -13838,21 +13838,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/yuna_kiss": {
-    "version": "b332c5f76b972016039f0fc8",
+    "version": "870a762043fe924a5b1ed661",
     "files": [
       {
         "path": "assets/images/characters/yuna_kiss.png",
-        "key": "images/4dd196f73d8a57352d197ecd1095ae2cee4936c379262a3ba59c826ffce956d3.png",
-        "sha256": "4dd196f73d8a57352d197ecd1095ae2cee4936c379262a3ba59c826ffce956d3",
-        "etag": "13b1ea9af8803d4b92c3d7ea71555441",
-        "size": 1027908
+        "key": "images/087aabbd80f34e66825f862188120fafc8494ed2f6882c09b21cbb301a1eeea4.png",
+        "sha256": "087aabbd80f34e66825f862188120fafc8494ed2f6882c09b21cbb301a1eeea4",
+        "etag": "5abf05b659f5bf27b15d20601d534727",
+        "size": 1017403
       },
       {
         "path": "assets/images/characters/yuna_kiss.webp",
-        "key": "images/cb31bca6aeb42e489c998ec67af1bc7629f2c2b38a8596e2aa77b1144b55c8af.webp",
-        "sha256": "cb31bca6aeb42e489c998ec67af1bc7629f2c2b38a8596e2aa77b1144b55c8af",
-        "etag": "b300884663e9e454ebeeeb5bd60b4a89",
-        "size": 150564
+        "key": "images/0210e269993e269b7bceaefe1d60be0fe5e364dc0306ef42cf3e33bac6911a48.webp",
+        "sha256": "0210e269993e269b7bceaefe1d60be0fe5e364dc0306ef42cf3e33bac6911a48",
+        "etag": "781aefcf263284a97204df17310f5631",
+        "size": 157406
       }
     ]
   },
