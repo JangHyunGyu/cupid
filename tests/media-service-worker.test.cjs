@@ -37,7 +37,18 @@ function boot(options = {}) {
     'https://cupid.test/api/media?asset=characters/dain_laugh&guest=' + guest + '&v=' + version);
   function serve(req = request()) {
     let result;
-    handlers.fetch({ request: req, respondWith: promise => result = promise, waitUntil: p => writes.push(p) });
+    let active = true;
+    handlers.fetch({
+      request: req,
+      respondWith: promise => result = promise,
+      waitUntil: p => {
+        if (!active) {
+          throw new Error("Failed to execute 'waitUntil' on 'ExtendableEvent': The event handler is already finished.");
+        }
+        writes.push(p);
+      }
+    });
+    active = false;
     return result;
   }
   return { serve, request, entries, writes, handlers, deleted, fetches: () => fetches };
@@ -80,4 +91,24 @@ test('application activation retains content-addressed media and removes legacy 
   f.handlers.activate({ waitUntil: promise => completion = promise });
   await completion;
   assert.deepEqual(f.deleted, ['cupid-v-old-media']);
+});
+
+test('service worker registers waitUntil synchronously and avoids Promise.prototype.finally', async () => {
+  const originalFinally = Promise.prototype.finally;
+  let releaseDisk;
+  const f = boot({ disk: new Promise(resolve => releaseDisk = resolve) });
+  Promise.prototype.finally = function () {
+    throw new TypeError('Promise.prototype.finally is not supported on Chrome 59');
+  };
+  try {
+    const response = await f.serve();
+    assert.equal(await response.text(), 'pixels');
+    assert.equal(f.writes.length, 1);
+    assert.equal(f.entries.size, 0, 'response resolves before background disk write settles');
+    releaseDisk();
+    await Promise.all(f.writes);
+    assert.equal(f.entries.size, 1);
+  } finally {
+    Promise.prototype.finally = originalFinally;
+  }
 });

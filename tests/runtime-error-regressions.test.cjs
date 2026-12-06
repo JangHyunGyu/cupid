@@ -336,6 +336,24 @@ test('same-origin script and stylesheet failures retry twice before reporting a 
     await settleMicrotasks();
     assert.equal(reports.length, 2);
     assert.equal(reports[1].errorType, 'ResourceError');
+
+    const seekeeTarget = {
+        tagName: 'SCRIPT',
+        src: 'https://cupid.archerlab.dev/seekeeseekeeseekeeseekeeseekee-comcomcom-seekee.js',
+        getAttribute() { return null; },
+        setAttribute() {}
+    };
+    const adbHideTarget = {
+        tagName: 'LINK',
+        rel: 'stylesheet',
+        href: 'https://cupid.archerlab.dev/adb_hide_css?url=https%3A%2F%2Fcupid.archerlab.dev%2Findex-en',
+        getAttribute() { return null; },
+        setAttribute() {}
+    };
+    listeners.get('error')({ target: seekeeTarget });
+    listeners.get('error')({ target: adbHideTarget });
+    await settleMicrotasks();
+    assert.equal(reports.length, 2);
 });
 
 test('gallery back button survives an opener that throws and falls back to the link', () => {

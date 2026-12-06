@@ -315,7 +315,7 @@
  * ============================================================================
  */
 
-const CACHE_VERSION = 'cupid-v3.3.323';
+const CACHE_VERSION = 'cupid-v3.3.324';
 const STATIC_CACHE = CACHE_VERSION + '-static';
 const MEDIA_CACHE = CACHE_VERSION + '-media';
 // Protected images carry their own content hash. App-only releases retain them.
@@ -479,7 +479,19 @@ self.addEventListener('fetch', (event) => {
 
     // 복호화된 캐릭터/CG. 주소에 버전이 들어 있어 캐시 우선으로 정적 이미지와 같게 재사용한다.
     if (path === '/api/media') {
-        event.respondWith(protectedMedia(event));
+        let finishBackground;
+        const backgroundDone = new Promise(resolve => { finishBackground = resolve; });
+        const backgroundTasks = [];
+        const trackBackground = promise => {
+            backgroundTasks.push(Promise.resolve(promise).catch(() => {}));
+        };
+        event.waitUntil(backgroundDone);
+        const responsePromise = protectedMedia(event.request, trackBackground);
+        const finalizeBackground = () => {
+            Promise.all(backgroundTasks).then(finishBackground, finishBackground);
+        };
+        responsePromise.then(finalizeBackground, finalizeBackground);
+        event.respondWith(responsePromise);
         return;
     }
 
@@ -535,8 +547,7 @@ async function cacheFirst(request, cacheName) {
     }
 }
 
-async function protectedMedia(event) {
-    const request = event.request;
+async function protectedMedia(request, trackBackground) {
     const url = new URL(request.url);
     const version = url.searchParams.get('v');
     if (!/^[a-f0-9]{24}$/.test(version || '')) return fetch(request);
@@ -548,13 +559,14 @@ async function protectedMedia(event) {
     if (!pending) {
         pending = fetch(request);
         mediaInFlight.set(key, pending);
-        event.waitUntil(pending.then(async response => {
+        const writeTask = pending.then(async response => {
             if (!cache || !response.ok || response.headers.get('x-cupid-media-version') !== version) return;
             await cache.put(request, response.clone());
             // Bound disk usage on mobile. Writes never block the visible image.
             const keys = await cache.keys();
             await Promise.all(keys.slice(0, Math.max(0, keys.length - 64)).map(old => cache.delete(old)));
-        }).catch(() => {}).then(() => mediaInFlight.delete(key)));
+        }).catch(() => {}).then(() => mediaInFlight.delete(key));
+        if (typeof trackBackground === 'function') trackBackground(writeTask);
     }
     return (await pending).clone();
 }

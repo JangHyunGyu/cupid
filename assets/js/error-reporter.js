@@ -707,11 +707,13 @@
         // Pretendard is an optional, same-origin font stylesheet; GA is optional too.
         // 둘 다 게임 오류가 아니며 로드가 취소되어도 핵심 기능을 중단시키지 않는다.
         if (tagName === 'LINK'
-            && /\/assets\/vendor\/pretendard\/pretendard\.css(?:[?#]|$)/i.test(resource || '')) {
+            && (/\/assets\/vendor\/pretendard\/pretendard\.css(?:[?#]|$)/i.test(resource || '')
+                || /^https?:\/\/[^/]+\/adb_hide_css(?:[?#]|$)/i.test(resource || ''))) {
             return true;
         }
         if (tagName === 'SCRIPT'
-            && /\/assets\/js\/(?:ga|ga-engagement)\.js(?:[?#]|$)/i.test(resource || '')) {
+            && (/\/assets\/js\/(?:ga|ga-engagement)\.js(?:[?#]|$)/i.test(resource || '')
+                || /^https?:\/\/[^/]+\/seekee[a-z0-9_-]*\.js(?:[?#]|$)/i.test(resource || ''))) {
             return true;
         }
         return false;
