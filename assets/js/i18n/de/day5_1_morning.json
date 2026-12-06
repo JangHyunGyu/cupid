@@ -16,7 +16,7 @@
     "morning5_temptation_counteroffer_branch": {},
     "morning5_caught_teacher_counteroffer": {
         "name": "Klassenlehrerin",
-        "text": "*Am noch kühlen Morgenfenster des Klassenzimmers. Genau in dem Moment, als auf meinem Handy eine Nachricht von der Person klingelt, die gestern Nacht bei mir geblieben ist, dreht mir die Klassenlehrerin die rote Ausstehend-Markierung in der Schul-App zu.* Du hast doch gesagt, du gehst direkt nach Hause. Wenn sich deine Pläne geändert haben, warum kam keine einzige Bestätigung und kein einziger Anruf?",
+        "text": "*Am noch kühlen Morgenfenster des Klassenzimmers. Genau in dem Moment, als auf meinem Handy eine Nachricht von der Person eingeht, die gestern Nacht bei mir geblieben ist, dreht mir die Klassenlehrerin die rote Markierung für die fehlende Rückmeldung in der Schul-App zu.* Du hast doch gesagt, du gehst direkt nach Hause. Wenn sich deine Pläne geändert haben, warum kam keine einzige Bestätigung und kein einziger Anruf?",
         "choices": [
             "Ihr offen erzählen, was gestern Nacht passiert ist",
             "Es als unwichtig abtun",
@@ -185,7 +185,7 @@
     },
     "morning5_yuna_story_1": {
         "name": "{name}",
-        "text": "*Der Erzähler des Manuskripts nähert sich jemandem, das an einem Schreibtisch in der Bibliothek schläft, und deckt ihn mit einem Cardigan zu. Jeder Satz darüber, bei ihm zu bleiben, kaum zu atmen, erinnert mich an Yunas Blick.*"
+        "text": "*Der Erzähler des Manuskripts nähert sich jemandem, der an einem Schreibtisch in der Bibliothek eingeschlafen ist, und deckt ihn mit einem Cardigan zu. Bei jedem Satz darüber, wie er leise bei ihm bleibt und kaum atmet, sehe ich Yunas Blick vor mir.*"
     },
     "morning5_yuna_story_2": {
         "name": "{name}",
@@ -193,7 +193,7 @@
     },
     "morning5_yuna_story_4": {
         "name": "{name}",
-        "text": "*Am unteren Rand steht noch ein winziger Zusatz mit Bleistift: ‚Das ist Fiktion. Es ist nicht echt.‘ Dort, wo der Radiergummi immer wieder angesetzt und dann doch abgesetzt wurde, sind die Papierfasern weiß aufgeraut.*"
+        "text": "*Am unteren Rand steht noch ein winziger Zusatz mit Bleistift: „Das ist nur eine Geschichte. Nicht echt.“ Dort, wo der Radiergummi immer wieder angesetzt und dann doch abgesetzt wurde, sind die Papierfasern weiß aufgeraut.*"
     },
     "morning5_dain_check": {},
     "morning5_dain_skip": {
@@ -232,7 +232,7 @@
     "hidden_homeroom_d5_check": {},
     "hidden_homeroom_d5_1": {
         "name": "{name}",
-        "text": "Sie sind immer noch da, Ma'am. Was ist das für ein Umschlag, den Sie halten? *Die Klassenlehrerin lehnt an der Vorderseite des Lehrer-Schreibtisches und spielt mit einem dicken braunen Dokumentenumschlags.*"
+        "text": "Sie sind ja noch da. Was ist das für ein Umschlag in Ihrer Hand? *Die Klassenlehrerin lehnt vorn am Lehrerpult und dreht einen dicken braunen Umschlag zwischen den Fingern.*"
     },
     "hidden_homeroom_d5_1_b": {
         "name": "Klassenlehrerin",
@@ -240,7 +240,7 @@
     },
     "hidden_homeroom_d5_1_c": {
         "name": "{name}",
-        "text": "Entschuldigen Sie."
+        "text": "Sagen Sie…"
     },
     "hidden_homeroom_d5_1_d": {
         "name": "Klassenlehrerin",
@@ -302,7 +302,7 @@
     },
     "hidden_homeroom_d5_praise_trap_7": {
         "name": "{name}",
-        "text": "Frau Lehrerin..."
+        "text": "Aber…"
     },
     "hidden_homeroom_d5_praise_trap_8": {
         "name": "Klassenlehrerin",
@@ -322,11 +322,11 @@
     },
     "hidden_homeroom_d5_praise_trap_12": {
         "name": "{name}",
-        "text": "*Ich schließe leise die Tür des leeren Klassenzimmers und gehe auf den Flur. Der braune Umschlag, allein auf dem Pult, und die fingernagelgroße Spur des abgerissenen Rücksendeaufklebers bleiben lange hinter den Augenlidern.*"
+        "text": "*Ich schließe leise die Tür des leeren Klassenzimmers und gehe auf den Flur. Der braune Umschlag, allein auf dem Pult, und die fingernagelgroße Spur des abgerissenen Rücksendeaufklebers gehen mir so schnell nicht mehr aus dem Kopf.*"
     },
     "hidden_homeroom_d5_correct_1": {
         "name": "{name}",
-        "text": "Frau Lehrerin, darf ich es gleich hier lesen? Ich möchte selbst sehen, an welcher Stelle Ihnen der Atem gestockt hat. *Ich öffne leicht den Umschlag in ihren Händen und ziehe das Manuskript halb heraus.*"
+        "text": "Darf ich es gleich hier lesen? Ich möchte selbst sehen, an welcher Stelle Ihnen der Atem gestockt hat. *Ich öffne leicht den Umschlag in meinen Händen und ziehe das Manuskript halb heraus.*"
     },
     "hidden_homeroom_d5_correct_2": {
         "name": "Klassenlehrerin",
@@ -395,11 +395,11 @@
     },
     "hidden_homeroom_d5_6_e": {
         "name": "{name}",
-        "text": "Entschuldigen Sie."
+        "text": "Eine Bitte noch."
     },
     "hidden_homeroom_d5_6_f": {
         "name": "{name}",
-        "text": "Dafür suchen Sie bitte nicht absichtlich an der Schrift, wer es geschrieben hat."
+        "text": "Dafür suchen Sie bitte nicht anhand der Handschrift absichtlich danach, wer es geschrieben hat."
     },
     "hidden_homeroom_d5_6_g": {
         "name": "Klassenlehrerin",
@@ -488,7 +488,7 @@
     },
     "hidden_nurse_d5_1_f": {
         "name": "{name}",
-        "text": "*Im untersten Feld des Beratungsprotokolls sind der Ablauf für den Besuch im Krankenzimmer und die Buchung der Wee-Class-Beratung nebeneinander abgedruckt.*"
+        "text": "*Im untersten Feld des Beratungsprotokolls sind der Ablauf für den Besuch im Krankenzimmer und die Terminbuchung für die schulische Beratung nebeneinander abgedruckt.*"
     },
     "hidden_nurse_d5_2_b": {},
     "hidden_nurse_d5_2_c": {},
@@ -498,7 +498,7 @@
     },
     "hidden_nurse_d5_3_b": {
         "name": "{name}",
-        "text": "Ich bin zur vereinbarten Zeit gekommen, aber ich füge nicht einfach nur zu Ihrer Arbeit hinzu, oder? Ich dachte, Sie wären mit der Veranstaltung beschäftigt. *Die Lehrerin schreibt das Datum und die Uhrzeit in die leeren Felder der Bestätigung.*"
+        "text": "Ich bin pünktlich wie verabredet gekommen, aber ich mache Ihnen doch nicht nur zusätzliche Arbeit, oder? Wegen des Festes sind Sie bestimmt eingespannt. *Die Schulkrankenschwester trägt Datum und Uhrzeit in die leeren Felder der Bestätigung ein.*"
     },
     "hidden_nurse_d5_3_c": {
         "name": "Schulkrankenschwester",
@@ -519,7 +519,7 @@
     },
     "hidden_nurse_d5_4_b": {
         "name": "{name}",
-        "text": "Entschuldigen Sie."
+        "text": "Vielen Dank."
     },
     "hidden_nurse_d5_4_c": {
         "name": "{name}",
@@ -560,7 +560,7 @@
     },
     "hidden_nurse_d5_choice_b_c": {
         "name": "Schulkrankenschwester",
-        "text": "Ein Tipp auf das Symbol in der Schul-App öffnet sofort das Terminfenster. Nimm das Krankenzimmer oder Wee-Class—ganz danach, wo du dich wohler fühlst."
+        "text": "Ein Tipp auf das Symbol in der Schul-App öffnet sofort das Terminfenster. Such dir einfach aus, was dir leichter fällt – das Krankenzimmer oder die Beratungsstelle."
     },
     "hidden_nurse_d5_choice_b_d": {
         "name": "Schulkrankenschwester",
@@ -631,7 +631,7 @@
     },
     "morning5_sojeong_5": {
         "name": "{name}",
-        "text": "*Anschließend öffne ich das Antragsformular in der Schul-Beratungs-App und fülle eine offizielle Anmeldung aus: „Ich möchte um eine Beratung wegen einer Sache bitten, vor der ich an meiner alten Schule weggesehen habe, und wegen dem, was ich seitdem allein mit mir herumtrage.“ Als die Sendebestätigung erscheint, löst sich endlich langsam die Anspannung aus meinen Schultern.*"
+        "text": "*Anschließend öffne ich das Antragsformular in der Schul-Beratungs-App und fülle eine offizielle Anmeldung aus: „Ich möchte um eine Beratung wegen einer Sache bitten, vor der ich an meiner alten Schule weggesehen habe, und wegen all dem, was ich seitdem allein mit mir herumtrage.“ Als die Sendebestätigung erscheint, löst sich endlich langsam die Anspannung aus meinen Schultern.*"
     },
     "morning5_caught_fallout_1": {
         "name": "{name}",
@@ -639,7 +639,7 @@
     },
     "morning5_caught_fallout_2": {
         "name": "{name}",
-        "text": "*Yuna verlässt zuerst durch die Hintertür mit den Führerbüchern. Dain geht mit ernstem Gesicht zur Vordertür. Sogar Seoyeon, die die Anwesenheitsliste sortiert, wendet sich nie zu mir um.*"
+        "text": "*Yuna geht mit den Programmheften als Erste durch die Hintertür hinaus. Dain verlässt mit ernster Miene den Raum durch die Vordertür. Sogar Seoyeon, die die Anwesenheitsliste sortiert, dreht sich kein einziges Mal zu mir um.*"
     },
     "morning5_caught_fallout_3": {
         "name": "{name}",
@@ -705,7 +705,7 @@
     "morning5_counteroffer_gather_join": {},
     "morning5_mood_neg": {
         "name": "{name}",
-        "text": "*Die erste Woche nach dem Schulwechsel geht schwer zu Ende. Ohne die Namen auf dem Sperrbildschirm über mich zu bringen, ziehe ich nur den Reißverschluss der Tasche ganz zu.*"
+        "text": "*Die erste Woche nach dem Schulwechsel geht schwer zu Ende. Ohne den Blick auf die Namen auf dem Sperrbildschirm zu ertragen, ziehe ich nur den Reißverschluss der Tasche ganz zu.*"
     },
     "hidden_homeroom_d5_skip": {},
     "hidden_nurse_d5_skip": {},

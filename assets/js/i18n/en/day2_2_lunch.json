@@ -1,15 +1,15 @@
 {
     "lunch2_start": {
         "name": "{name}",
-        "text": "*I hold Yuna’s note from this morning in my hand, pausing in the hallway where the path splits toward the roof stairs, the snack shop, and the library annex.*"
+        "text": "*I hold Yuna’s note from this morning in my hand, pausing in the hallway where the path splits toward the roof stairs, the school store, and the library annex.*"
     },
     "lunch2_choice": {
         "name": "{name}",
-        "text": "*Second day of lunch. Whose side do I head toward?*",
+        "text": "*Lunchtime on day two. Who do I eat with?*",
         "choices": [
             "Follow Yuna's note to the library annex",
             "Follow Seoyeon to the rooftop",
-            "Go to the snack bar with Dain"
+            "Go to the school store with Dain"
         ]
     },
     "lunch2_seo_1_check": {
@@ -40,7 +40,7 @@
     },
     "lunch2_seo_6b_dain": {
         "name": "Seoyeon",
-        "text": "You don't talk around it. I like that."
+        "text": "Straight to the point. I like that."
     },
     "lunch2_seo_2b_yuna": {
         "name": "Seoyeon",
@@ -60,7 +60,7 @@
     },
     "lunch2_seo_6b_yuna": {
         "name": "Seoyeon",
-        "text": "*She taps the corner of the lunchbox lid with the tip of a wooden chopstick and smiles.* That excuse is strangely convincing."
+        "text": "*She taps the corner of the lunchbox lid with the tip of a wooden chopstick and smiles.* For an excuse, that's pretty convincing."
     },
     "lunch2_seo_1": {
         "name": "{name}",
@@ -81,7 +81,7 @@
     },
     "lunch2_seo_6": {
         "name": "Seoyeon",
-        "text": "That sounds like you used the breeze as cover and slipped it in."
+        "text": "Sounds like you slipped that in under cover of the breeze."
     },
     "lunch2_seo_7": {
         "name": "{name}",
@@ -93,11 +93,11 @@
     },
     "lunch2_seo_10": {
         "name": "Seoyeon",
-        "text": "Rooftop access requires student council permission. Besides, I got this lunch slot first."
+        "text": "Rooftop access requires student council permission. Besides, I claimed lunch up here first."
     },
     "lunch2_seo_11": {
         "name": "Dain",
-        "text": "Oh, but the door was already open! I'll take that as permission on arrival. I'm sitting down, okay?"
+        "text": "Oh, but the door was already open! I'll take that as an open invitation. Mind if I sit down?"
     },
     "lunch2_seo_12": {
         "name": "Dain",
@@ -109,7 +109,7 @@
     },
     "lunch2_seo_13b": {
         "name": "Dain",
-        "text": "Hello, Madam President! This seat next to you is still free, right?"
+        "text": "Hey, Madam President! This seat next to you is still free, right?"
     },
     "lunch2_seo_13b_b": {
         "name": "Seoyeon",
@@ -158,11 +158,11 @@
     },
     "lunch2_seo_c1_2_b": {
         "name": "Dain",
-        "text": "Wait, I was just about to take a sausage. ...It's still okay for me to sit here, right? *With chopsticks frozen, Dain looks back and forth between the two of us.*"
+        "text": "Wait a sec, I was just reaching for a sausage. ...It's still okay for me to sit here, right? *With chopsticks frozen, Dain looks back and forth between the two of us.*"
     },
     "lunch2_seo_c1_3": {
         "name": "Dain",
-        "text": "Wait. You're picking the rice off their mouth with your own hand?"
+        "text": "Hold on—you're wiping rice off their mouth yourself?!"
     },
     "lunch2_seo_c1_3_b": {
         "name": "Seoyeon",
@@ -174,7 +174,7 @@
     },
     "lunch2_seo_c1_5": {
         "name": "Seoyeon",
-        "text": "Anyway, finish what you were saying. *She picks up the water bottle like nothing happened, but she never opens the cap.*"
+        "text": "Anyway, finish what you were saying. *She picks up the water bottle like nothing happened, though she never actually twists the cap open.*"
     },
     "lunch2_seo_end_c1": {
         "name": "Dain",
@@ -186,24 +186,24 @@
     },
     "lunch2_seo_c2_2": {
         "name": "Seoyeon",
-        "text": "Don't wipe it with your bare hand. I said use this wet wipe."
+        "text": "Don't wipe it with your bare hand. Use the wet wipe."
     },
     "lunch2_seo_c2_3": {},
     "lunch2_seo_end_c2": {
         "name": "{name}",
-        "text": "*As her hand pulls back, a cool breeze slips through the space between us. While Dain suppresses a needless cough, Seoyeon silently unties and reties the knot of her lunch cloth.*"
+        "text": "*As her hand pulls back, a cool breeze slips through the space between us. While Dain clears her throat awkwardly, Seoyeon silently unties and reties the knot of her lunch cloth.*"
     },
     "lunch2_dain_1_check": {
         "name": "{name}",
-        "text": "*I match Dain's lively steps and head down toward the basement shop.*"
+        "text": "*I match Dain's lively steps and head down toward the school store.*"
     },
     "lunch2_dain_1b": {
         "name": "{name}",
-        "text": "*Dain and I stand side by side in front of the shop. First rock-paper-scissors of the day, with today's lunch on the line.*"
+        "text": "*Dain and I stand side by side in front of the school store. First rock-paper-scissors of the day, with today's lunch on the line.*"
     },
     "lunch2_dain_1b_seo": {
         "name": "{name}",
-        "text": "*The shop I step into with Dain. Yesterday it was a quiet lunchbox on the roof. Today the sweet, toasty smell of bread hits my nose first.*"
+        "text": "*Stepping into the school store with Dain—yesterday it was a quiet lunchbox on the roof, and today the sweet, toasty smell of bread hits my nose first.*"
     },
     "lunch2_dain_2b_seo": {
         "name": "Dain",
@@ -211,7 +211,7 @@
     },
     "lunch2_dain_3b_seo": {
         "name": "{name}",
-        "text": "Yesterday the student council president invited me to lunch first, so today I wanted to try that school-store bread you mentioned."
+        "text": "Yesterday the student council president invited me to lunch first, so today I wanted to try the bread from the school store you mentioned."
     },
     "lunch2_dain_4b_seo": {
         "name": "Dain",
@@ -219,11 +219,11 @@
     },
     "lunch2_dain_1b_yuna": {
         "name": "{name}",
-        "text": "*Shoved along by Dain's shoulder, I step into the noisy crowd at the shop.*"
+        "text": "*Shoved along by Dain's shoulder, I step into the noisy crowd at the school store.*"
     },
     "lunch2_dain_2b_yuna": {
         "name": "Dain",
-        "text": "Hey, you were stuck in the library all day yesterday. Today you're actually going to hang out with me, right?"
+        "text": "Hey, you were cooped up in the library all day yesterday. Today you're actually going to hang out with me, right?"
     },
     "lunch2_dain_3b_yuna": {
         "name": "{name}",
@@ -231,27 +231,27 @@
     },
     "lunch2_dain_4b_yuna": {
         "name": "Dain",
-        "text": "Oh, I fully approve of that sense of balance! Then no waiting. One round, let's bet!"
+        "text": "Oh, nice balance! I respect that! Then no waiting. One round, let's bet!"
     },
     "lunch2_dain_1": {
         "name": "{name}",
-        "text": "*Back in front of the shop with Dain. A revenge round of rock-paper-scissors starts, to pay back yesterday's loss.*"
+        "text": "*Back in front of the school store with Dain. A revenge round of rock-paper-scissors starts, to pay back yesterday's loss.*"
     },
     "lunch2_dain_2": {
         "name": "Dain",
-        "text": "I ran it in my head all night yesterday. You're losing today, no question, so be ready to open your wallet!"
+        "text": "I practiced in my head all night. You're losing today, no question, so get ready to open your wallet!"
     },
     "lunch2_dain_3": {
         "name": "{name}",
-        "text": "Pretty sure you talked just as big when we walked into the shop yesterday."
+        "text": "Pretty sure you talked just as big when we walked into the store yesterday."
     },
     "lunch2_dain_4": {
         "name": "Dain",
-        "text": "Come on, yesterday was just a light warm-up so the transfer student could save face!"
+        "text": "Come on, yesterday was just a light warm-up to go easy on the transfer student!"
     },
     "lunch2_dain_5": {
         "name": "{name}",
-        "text": "*Rock-paper-scissors goes out with a shout. Today, too, Dain's hand loses, just like that.*"
+        "text": "*We throw on three with a shout—and once again, Dain loses flat out.*"
     },
     "lunch2_dain_3b": {
         "name": "{name}",
@@ -263,11 +263,11 @@
     },
     "lunch2_dain_5b": {
         "name": "{name}",
-        "text": "*Rock-paper-scissors, called with full confidence. The result is Dain's total loss.*"
+        "text": "*She calls it with full confidence—and loses completely.*"
     },
     "lunch2_dain_6": {
         "name": "Dain",
-        "text": "Wait, this isn't actually a scam or a fix, is it? You're reading my hand off my eyes!"
+        "text": "Wait, this isn't actually rigged, is it? You're reading my eyes to call my throw, aren't you!"
     },
     "lunch2_dain_7": {
         "name": "{name}",
@@ -275,11 +275,11 @@
     },
     "lunch2_dain_8": {
         "name": "Dain",
-        "text": "Ugh, fine, fine! I accept it! Ma'am, two soboro buns!"
+        "text": "Ugh, fine, fine! I give up! Ma'am, two soboro buns, please!"
     },
     "lunch2_dain_9": {
         "name": "{name}",
-        "text": "Let's eat leaning by this window. *Standing side by side by the glass door with our bread bags, I spot Seoyeon glancing our way as she walks past down the hall.*"
+        "text": "Let's eat leaning by this window. *We stand side by side by the glass door with our bread bags, and I spot Seoyeon glancing our way as she walks past down the hall.*"
     },
     "lunch2_dain_11": {
         "name": "Dain",
@@ -308,11 +308,11 @@
     },
     "lunch2_dain_c2_1": {
         "name": "Dain",
-        "text": "Just a tour of the school... Fine. I'll take it. *She takes a bite of the soboro, but glances at the faint trace of Seoyeon on the glass door.*"
+        "text": "Just a tour of the school... Fine. I'll take it. *She takes a bite of the soboro bun, though she glances toward the glass door where Seoyeon just passed.*"
     },
     "lunch2_dain_c3_1": {
         "name": "Dain",
-        "text": "W-what?! It's not like that! *Snapping her own soboro bun cleanly in half, she shoves the bigger piece right up to my chest.* Quit talking nonsense and just eat this!"
+        "text": "W-what?! It's not like that! *Snapping her own soboro bun cleanly in half, she holds the bigger piece right out to me.* Quit talking nonsense and just eat this!"
     },
     "lunch2_dain_c3_2": {
         "name": "Dain",
@@ -324,7 +324,7 @@
     },
     "lunch2_dain_end_b": {
         "name": "{name}",
-        "text": "*In afternoon 5th-period PE, I slam into a student from the next class who was chasing the ball. I fall, scrape my elbow, and red drops of blood bead up.*"
+        "text": "*During fifth-period PE, I slam into a student from the next class chasing the ball. I fall, scrape my elbow, and red drops of blood bead up.*"
     },
     "lunch2_dain_end_c": {
         "name": "PE Teacher",
@@ -332,11 +332,11 @@
     },
     "lunch2_dain_end_d": {
         "name": "{name}",
-        "text": "*I carefully open the infirmary door and step inside. Behind the sharp disinfectant smell from yesterday, a faint trace of perfume brushes past my nose again.*"
+        "text": "*I carefully open the infirmary door and step inside. Behind the sharp disinfectant smell from yesterday, a faint trace of perfume catches my nose again.*"
     },
     "lunch2_dain_end_e": {
         "name": "School Nurse",
-        "text": "*Sorting the charts, she looks up, and her eyes soften.* Oh. The transfer student from yesterday."
+        "text": "*Sorting the charts, she looks up, and her eyes soften.* Oh. You're the transfer student from yesterday."
     },
     "lunch2_dain_end_ins4_first": {
         "name": "{name}",
@@ -356,7 +356,7 @@
     },
     "lunch2_dain_end_ins7_first": {
         "name": "School Nurse",
-        "text": "You can get hurt running on a field you don't know. Come here. Let's disinfect it first."
+        "text": "You can get hurt running on an unfamiliar field. Come here. Let's disinfect it first."
     },
     "lunch2_dain_end_i": {
         "name": "{name}",
@@ -376,11 +376,11 @@
     },
     "lunch2_dain_end_n": {
         "name": "School Nurse",
-        "text": "Bend it slowly, once. Does the skin pull, or sting?"
+        "text": "Try bending it once. Does the skin pull or sting?"
     },
     "lunch2_dain_end_o": {
         "name": "{name}",
-        "text": "*I bend my arm deep and straighten it the way she holds it, but not one edge of the bandage lifts.*"
+        "text": "*I flex my arm all the way and straighten it like she showed me, and not one edge of the bandage lifts.*"
     },
     "lunch2_dain_end_p": {
         "name": "School Nurse",
@@ -393,7 +393,7 @@
     },
     "lunch2_dain_end_s": {
         "name": "School Nurse",
-        "text": "*She looks down at the closed drawer, then meets my eyes.* Pretend you didn't see that. I'll tell you another secret instead. I like cocoa much more than coffee."
+        "text": "*She looks down at the closed drawer, then meets my eyes.* Pretend you didn't see that. I'll trade you a secret instead—I like cocoa way more than coffee."
     },
     "lunch2_dain_end_t": {
         "name": "{name}",
@@ -406,7 +406,7 @@
     "lunch2_dain_end_v": {},
     "lunch2_dain_end_w": {
         "name": "School Nurse",
-        "text": "There, treatment's done, so head back carefully. When you shower tonight, be careful not to get water on it."
+        "text": "All patched up. Head back carefully. When you shower tonight, be careful not to get water on it."
     },
     "lunch2_dain_end_x": {
         "name": "{name}",
@@ -422,11 +422,11 @@
     },
     "lunch2_dain_end_c2": {
         "name": "School Nurse",
-        "text": "If the cut stings during the rest of PE, don't hold it in. Tell your teacher. Otherwise, stop by on a break."
+        "text": "If the cut stings during the rest of PE, don't hold it in—let your teacher know. Otherwise, stop by on a break."
     },
     "lunch2_dain_end_nurse_short1": {
         "name": "School Nurse",
-        "text": "Next time, don't just stare at the ball when you run—watch the people around you first."
+        "text": "Next time, don't just stare at the ball when you run—keep an eye on the people around you."
     },
     "lunch2_yuna_1": {
         "name": "{name}",
@@ -448,7 +448,7 @@
     },
     "lunch2_yuna_7": {
         "name": "Yuna",
-        "text": "In class you're always stuck with that loud one. Usually that's way more fun."
+        "text": "In class you're always hanging around that loud girl. Usually people find that way more fun."
     },
     "lunch2_yuna_8": {
         "name": "{name}",
@@ -492,7 +492,7 @@
     },
     "lunch2_yuna_6_yuna": {
         "name": "{name}",
-        "text": "Being with you yesterday was the most comfortable. So I came again."
+        "text": "Yesterday was the easiest I've felt around anyone. So I came again."
     },
     "lunch2_yuna_7_yuna": {
         "name": "Yuna",
@@ -532,7 +532,7 @@
     },
     "lunch2_yuna_17": {
         "name": "{name}",
-        "text": "There used to be one more?"
+        "text": "One other person?"
     },
     "lunch2_yuna_17_b": {
         "name": "{name}",
@@ -550,7 +550,7 @@
     },
     "lunch2_yuna_c1_1": {
         "name": "Yuna",
-        "text": "She left school. She transferred exactly 1 year ago."
+        "text": "She left school. She transferred exactly a year ago."
     },
     "lunch2_yuna_c1_2": {
         "name": "{name}",
@@ -574,15 +574,15 @@
     },
     "lunch2_yuna_c1_7": {
         "name": "{name}",
-        "text": "If they left without a word, that must've been pretty sudden. *Yuna lifts the cover of her open book until it hides the tip of her nose.*"
+        "text": "If she left without a word, that must've been pretty sudden. *Yuna lifts the cover of her open book until it hides the tip of her nose.*"
     },
     "lunch2_yuna_c1_9": {
         "name": "{name}",
-        "text": "Maybe she had to leave all of a sudden, too? When things are chaotic, people part without leaving word."
+        "text": "Maybe she had to leave all of a sudden, too? When things happen fast, people sometimes leave before they get a chance to say goodbye."
     },
     "lunch2_yuna_c1_9_b": {
         "name": "Yuna",
-        "text": "I know that's possible, in my head. But you don't know anything, so don't make excuses for that person. *She snaps the book shut.*"
+        "text": "I get that, logically. But you don't know anything, so don't make excuses for her. *She snaps the book shut.*"
     },
     "lunch2_yuna_c1_10": {
         "name": "Yuna",
@@ -590,15 +590,15 @@
     },
     "lunch2_yuna_c1_11": {
         "name": "{name}",
-        "text": "That must have felt really empty."
+        "text": "That must've felt pretty lonely."
     },
     "lunch2_yuna_c1_12": {
         "name": "Yuna",
-        "text": "...Yeah. Let's just read our own books now. *Reopening the book she had closed, she slowly smooths out the corner she creased earlier with her fingertip.*"
+        "text": "...Yeah. Let's just read our own books now. *Reopening the book she had closed, she smooths out the corner she creased earlier with her fingertip.*"
     },
     "lunch2_yuna_c2_1": {
         "name": "{name}",
-        "text": "*After a brief silence, I sit quietly at the end of the sofa, and Yuna silently pulls a book from the stack beside her and slides it toward me.*"
+        "text": "*After a brief silence, I take a seat at the end of the sofa, and Yuna pulls a book from the stack beside her and slides it toward me.*"
     },
     "lunch2_yuna_c2_3": {
         "name": "Yuna",
@@ -618,7 +618,7 @@
     },
     "lunch2_yuna_c2_8": {
         "name": "Yuna",
-        "text": "It's quiet, like the world is cut off. — But today I'm not alone."
+        "text": "None of the outside noise gets in here. ...Except today, I'm not alone."
     },
     "lunch2_yuna_c2_9": {
         "name": "{name}",
@@ -630,15 +630,15 @@
     },
     "lunch2_seo_trap_1": {
         "name": "Seoyeon",
-        "text": "*She quietly draws back the wet wipe she was holding out.* Right. You can handle that yourself."
+        "text": "*She draws back the wet wipe she was holding out.* Right. You can handle that yourself."
     },
     "lunch2_yuna_trap_compare": {
         "name": "Yuna",
-        "text": "*Sliding the bookmark deep into the pages, she averts her gaze.* You and he aren't people to compare so lightly. *As if telling me not to pry further, she turns her chin away and stares only at the stack of books.*"
+        "text": "*Sliding the bookmark deep into the pages, she averts her gaze.* You can't just compare yourself to her like it's nothing. *As if telling me not to pry further, she turns her chin away and stares only at the stack of books.*"
     },
     "lunch2_yuna_trap_exclusive": {
         "name": "Yuna",
-        "text": "*Pulling the book to her chest, she lowers it onto her lap.* I decide who I tell things to, and how much. *Looking out the window with a stiff expression, she lets out a quiet sigh.*"
+        "text": "*Pulling the book to her chest, she lowers it onto her lap.* I decide who I tell things to, and how much. *Looking out the window with a stiff expression, she lets out a small sigh.*"
     },
     "lunch2_seo_2_warm": {
         "name": "Seoyeon",
@@ -646,15 +646,15 @@
     },
     "lunch2_seo_2_cool": {
         "name": "Seoyeon",
-        "text": "You're here. I'll open the lunch box now, so wait a second."
+        "text": "You're here. I'll open the lunchbox now, so wait a second."
     },
     "lunch2_seo_2_neg": {
         "name": "Seoyeon",
-        "text": "*Without opening the lunch box, she only looks past the far railing.* I'm thinking about student council work right now. Don't stay long."
+        "text": "*Without opening the lunchbox, she only looks past the far railing.* I'm thinking about student council work right now. Don't stay long."
     },
     "lunch2_seo_2b_warm": {
         "name": "Seoyeon",
-        "text": "You came all the way up here yourself today. I'll give you the nerve."
+        "text": "You came all the way up here yourself today. I'll give you credit for guts."
     },
     "lunch2_seo_2b_cool": {
         "name": "Seoyeon",
@@ -683,19 +683,19 @@
     },
     "lunch2_seo_neg_leave": {
         "name": "{name}",
-        "text": "*In the cold air, I quietly shut the roof door and go down the stairs.*"
+        "text": "*In the cold air, I shut the roof door and go down the stairs.*"
     },
     "lunch2_dain_neg_leave": {
         "name": "{name}",
-        "text": "*I step out of the noisy snack-shop line and stand alone in the hallway.*"
+        "text": "*I step out of the noisy school-store line and stand alone in the hallway.*"
     },
     "lunch2_yuna_neg_leave": {
         "name": "{name}",
-        "text": "*I shut the annex door and go down the stairs, keeping my steps quiet.*"
+        "text": "*I shut the annex door and go down the stairs, keeping my footsteps light.*"
     },
     "lunch2_seo_cool_cont": {
         "name": "{name}",
-        "text": "*The lunch box lid opens quietly, and only a cool wind passes between us first.*"
+        "text": "*The lunchbox lid clicks open, and only a cool wind passes between us first.*"
     },
     "lunch2_dain_cool_cont": {
         "name": "{name}",
@@ -703,11 +703,11 @@
     },
     "lunch2_dain_cool_leave": {
         "name": "{name}",
-        "text": "*I finish paying and step into the hallway outside the shop. Dain doesn't look back and goes ahead to her classmates.*"
+        "text": "*I finish paying and step into the hallway outside the school store. Dain doesn't look back and goes ahead to her classmates.*"
     },
     "lunch2_seo_cool_leave": {
         "name": "{name}",
-        "text": "*After an awkward silence, I close the lunch box and step out the iron roof door.*"
+        "text": "*After an awkward silence, I close the lunchbox and step out the iron roof door.*"
     },
     "lunch2_yuna_cool_cont": {
         "name": "{name}",

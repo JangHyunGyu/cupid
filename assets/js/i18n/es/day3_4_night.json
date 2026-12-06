@@ -1,24 +1,24 @@
 {
     "night3_start": {
         "name": "{name}",
-        "text": "*Viernes por la noche. Agotada, llego a casa y cuelgo mi bolso del respaldo de la silla.*"
+        "text": "*Viernes por la noche. Agotado, llego a casa y cuelgo mi mochila en el respaldo de la silla.*"
     },
     "night3_start_2": {
         "name": "{name}",
-        "text": "*En el cuarto iluminado solo por la lámpara del escritorio, doy la vuelta al móvil y enciendo la pantalla.*"
+        "text": "*En el cuarto iluminado solo por la lámpara del escritorio, doy la vuelta al celular y enciendo la pantalla.*"
     },
     "night3_cheat_start_check": {},
     "night3_faithful_check": {
         "name": "{name}",
-        "text": "*Bajo el techo a oscuras se extiende la luz del móvil. Compruebo los avisos de la noche que ya han llegado.*"
+        "text": "*Bajo el techo a oscuras se extiende la luz del celular. Compruebo los avisos de la noche que ya llegaron.*"
     },
     "night3_heavy_1": {
         "name": "{name}",
-        "text": "*Tumbado en la cama, enciendo y apago el móvil. Sin ninguna notificación nueva en la pantalla, en el cuarto solo queda estancado el pesado silencio que dejó la tarde.*"
+        "text": "*Acostado en la cama, enciendo y apago el celular. Sin ninguna notificación nueva en la pantalla, en el cuarto solo queda estancado el pesado silencio que dejó la tarde.*"
     },
     "night3_heavy_2": {
         "name": "{name}",
-        "text": "*El día termina sin que pudiera ofrecer ni un consuelo torpe ni una excusa. Miro al techo, suelto un largo suspiro y abro la galería de fotos del móvil.*"
+        "text": "*El día termina sin que pudiera ofrecer ni un consuelo torpe ni una excusa. Miro al techo, suelto un largo suspiro y abro la galería de fotos del celular.*"
     },
     "night3_faithful_msg_seo_1": {
         "name": "Seoyeon",
@@ -34,11 +34,11 @@
     },
     "night3_faithful_msg_yuna_1": {
         "name": "Yuna",
-        "text": "*Con una breve vibración llega un mensaje nocturno de Yuna.* ¿Sigues despierto? Quería saber si te habías llevado bien el cuaderno que te di antes en el anexo."
+        "text": "*Con una breve vibración llega un mensaje nocturno de Yuna.* ¿Sigues despierto? Quería saber si guardaste bien el cuaderno que te di antes en el anexo."
     },
     "night3_faithful_msg_yuna_2": {
         "name": "Yuna",
-        "text": "La novela que te presté antes, el final todavía no lo he decidido. Cuando la acabes, lo decidimos juntos."
+        "text": "La novela que te presté antes, el final todavía no lo decido. Cuando la acabes, lo decidimos juntos."
     },
     "night3_faithful_msg_yuna_2_b": {
         "name": "{name}",
@@ -58,11 +58,11 @@
     },
     "night3_dream_1": {
         "name": "{name}",
-        "text": "*Tumbado en la cama, vuelvo a tomar el móvil. La cercanía de respirar hombro con hombro después de clase sigue viva en la punta de mis dedos.*"
+        "text": "*Acostado en la cama, vuelvo a tomar el celular. La cercanía de respirar hombro con hombro después de clase sigue viva en la punta de mis dedos.*"
     },
     "night3_dream_2_b": {
         "name": "{name}",
-        "text": "*Dejo el móvil junto a la almohada. Mientras elijo la primera frase que le diré mañana por la mañana, cara a cara, el corazón me late despacio.*"
+        "text": "*Dejo el celular junto a la almohada. Mientras elijo la primera frase que le diré mañana cara a cara, me cuesta conciliar el sueño.*"
     },
     "night3_faithful_reflect_1": {
         "name": "{name}",
@@ -78,7 +78,7 @@
     },
     "night3_faithful_reflect_2_d": {
         "name": "{name}",
-        "text": "*Toco Cancel en la confirmación. Borrar una foto no hará desaparecer el hecho de que me fui en aquel entonces.*"
+        "text": "*Toco Cancelar en la confirmación. Borrar una foto no hará desaparecer el hecho de que huí en aquel entonces.*"
     },
     "night3_faithful_reflect_3": {
         "name": "{name}",
@@ -153,7 +153,7 @@
     },
     "night3_nightmare_1": {
         "name": "{name}",
-        "text": "*Me tumbo en la cama a oscuras, pero el corazón me late con tanta fuerza que no logro cerrar los ojos. Solo el brillo frío de la pantalla me ilumina la palma.*"
+        "text": "*Me acuesto en la cama a oscuras, pero el corazón me late con tanta fuerza que no logro cerrar los ojos. Solo el brillo frío de la pantalla me ilumina la palma.*"
     },
     "night3_nightmare_2_b": {
         "name": "{name}",
@@ -169,7 +169,7 @@
     },
     "night3_nightmare_4": {
         "name": "{name}",
-        "text": "*«No evites mis ojos. Prométeme solo eso.» Más allá del breve bocadillo de texto, los penetrantes ojos carmesíes de Yuna resurgen con nitidez en la oscuridad.*"
+        "text": "*«No evites mis ojos. Prométeme solo eso.» Más allá de la breve burbuja de texto, los penetrantes ojos carmesíes de Yuna resurgen con nitidez en la oscuridad.*"
     },
     "night3_nightmare_4_b": {
         "name": "{name}",
@@ -230,7 +230,7 @@
     },
     "night3_cheat_reflect_5": {
         "name": "{name}",
-        "text": "*Dejo el cuadro de respuesta vacío sin enviar nada y pongo el móvil boca abajo. No pienso salir del paso con un mensaje corto: cuando amanezca daré la cara en persona.*"
+        "text": "*Dejo el cuadro de respuesta vacío sin enviar nada y pongo el celular boca abajo. No pienso salir del paso con un mensaje corto: cuando amanezca daré la cara en persona.*"
     },
     "night3_nightmare_end_4": {
         "name": "{name}",
@@ -238,7 +238,7 @@
     },
     "night3_end": {
         "name": "{name}",
-        "text": "*Tras la oscuridad de la ventana, la noche del viernes se va apagando despacio. Dejo el móvil boca abajo junto a la almohada y cierro los ojos esperando la mañana del fin de semana.*"
+        "text": "*Tras la oscuridad de la ventana, la noche del viernes se va apagando despacio. Dejo el celular boca abajo junto a la almohada y cierro los ojos esperando la mañana del fin de semana.*"
     },
     "forced_violation_day3_after_seoyeon": {
         "name": "Seoyeon",
@@ -290,7 +290,7 @@
     },
     "forced_violation_day3_after_teacher": {
         "name": "Profesora",
-        "text": "*Retrocede un paso con el gesto serio.* Lo que acabas de hacer cruzó claramente la línea. No te acerques más. Se tratará según las normas del instituto.",
+        "text": "*Retrocede un paso con el gesto serio.* Lo que acabas de hacer cruzó claramente la línea. No te acerques más. Se tratará según las normas de la escuela.",
         "choices": [
             "Pedir perdón sin excusas y terminar la conversación.",
             "Intentar explicar que fue un malentendido."

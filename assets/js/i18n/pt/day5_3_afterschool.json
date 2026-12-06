@@ -26,7 +26,7 @@
     },
     "after5_farewell_seo_3": {
         "name": "Seoyeon",
-        "text": "Eu pensei em fingir que não a vi e apenas passar. Fugir assim me incomoda ainda mais. Eu sei a escolha que você fez. *Ela passa o cabelo atrás da orelha e ajeita a pegada na alça da bolsa.*"
+        "text": "Pensei em fingir que não vi você e só passar reto. Mas fugir assim me incomoda ainda mais. Eu já sei da escolha que você fez. *Ela passa o cabelo atrás da orelha e ajeita a pegada na alça da bolsa.*"
     },
     "after5_farewell_seo_4": {
         "name": "Seoyeon",
@@ -214,7 +214,7 @@
     },
     "after5_last_chance_2_r": {
         "name": "{name}",
-        "text": "Eu repasse isso dezenas de vezes no caminho, mas no segundo em que vejo seus olhos, fico sem fôlego e as palavras não saem. ...Espere um pouco. *Dain limpa o canto avermelhado do olho com as costas da mão.*"
+        "text": "Eu treinei isso dezenas de vezes no caminho, mas no segundo em que vejo seus olhos, fico sem ar e as palavras não saem. ...Espera um pouco. *Dain limpa o canto avermelhado do olho com as costas da mão.*"
     },
     "after5_last_chance_2_s": {
         "name": "Dain",
@@ -348,7 +348,7 @@
     },
     "after5_confess_react_yuna_f": {
         "name": "{name}",
-        "text": "*O último caractere está pressionado profundamente, como se a ponta da caneta tinteiro tivesse ficado lá por muito tempo. O quadrado de papel ainda mantém os vincos suaves de ter sido dobrado e desdobrado repetidamente no bolso.*"
+        "text": "*O último caractere está pressionado profundamente, como se a ponta da caneta-tinteiro tivesse ficado lá por muito tempo. O quadrado de papel ainda mantém os vincos suaves de ter sido dobrado e desdobrado repetidamente no bolso.*"
     },
     "after5_confess_react_yuna_g": {
         "name": "Yuna",
@@ -392,7 +392,7 @@
     },
     "after5_harem_commit": {
         "name": "{name}",
-        "text": "Desculpa... No fim, eu não consegui escolher só uma de vocês. *Na frente dos três, que pararam, eu coloco meu celular no bolso. No ar frio, ninguém se apressa em falar.*"
+        "text": "Desculpa... No fim, eu não consegui escolher só uma de vocês. *Na frente das três, que pararam, eu coloco meu celular no bolso. No ar frio, ninguém se apressa em falar.*"
     },
     "after5_harem_walk_1": {
         "name": "{name}",
@@ -400,7 +400,7 @@
     },
     "after5_harem_walk_2": {
         "name": "{name}",
-        "text": "*As mensagens antigas, que não respondi a tempo, continuam congeladas na tela de bloqueio. Os passos pesados foram para a entrada do parque, no fim da tarde.*"
+        "text": "*As mensagens antigas, que não respondi a tempo, continuam congeladas na tela de bloqueio. Meus passos pesados seguem para a entrada do parque, no fim da tarde.*"
     },
     "after5_defer_route_check": {},
     "after5_defer_seo": {
@@ -631,7 +631,7 @@
     },
     "day5_haeun_route_choice": {
         "name": "Haeun",
-        "text": "Se você pegar a minha mão agora, vai ficar difícil continuar como antes com a pessoa em quem você já tinha posto o coração. *A Haeun dobra pequeno o cronograma que tinha na mão e me olha de baixo, com os olhos tremendo.* Antes de responder, por favor pensa só mais uma vez se não vai se arrepender.",
+        "text": "Se você pegar a minha mão agora, vai ficar difícil continuar como antes com a pessoa em quem você já tinha posto o coração. *A Haeun dobra o cronograma em quadradinhos pequenos e olha para cima, com os olhos tremendo.* Antes de responder, por favor pensa só mais uma vez se não vai se arrepender.",
         "choices": [
             "Passar esse tempo com a Haeun",
             "Voltar para quem já me importava"
@@ -662,18 +662,18 @@
     "day5_haeun_private_1": {
         "name": "Haeun",
         "text": "Então vamos conversar mais um pouco enquanto a gente caminha. Quero ouvir com que sentimento você está me vendo agora. Eu também... vou tentar contar, devagar, o que eu tinha escondido.",
-        "context": "Dia 5 depois da aula, no corredor. O protagonista acaba de dizer que quer passar um tempo com Haeun. Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento de um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais.",
-        "personality": "Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento de um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais. Haeun sente culpa misturada com a emoção de ter sido escolhida. Ela se baseia só no que realmente foi dito antes e mostra com cuidado o que sente agora, sem negar o incentivo que deu à outra pessoa. Ainda não combinaram namorar."
+        "context": "Dia 5 depois da aula, no corredor. O protagonista acaba de dizer que quer passar um tempo com Haeun. Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento respeitoso como a um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais.",
+        "personality": "Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento respeitoso como a um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais. Haeun sente culpa misturada com a emoção de ter sido escolhida. Ela se baseia só no que realmente foi dito antes e mostra com cuidado o que sente agora, sem negar o incentivo que deu à outra pessoa. Ainda não combinaram namorar."
     },
     "day5_haeun_walk": {
         "name": "Haeun",
-        "text": "*Depois de limpar, caminhamos pelas ruas banhadas pelo pôr do sol até o parque. Haeun coloca a bolsa em uma das extremidades de um banco.* Sunbae, sente-se aqui. Eu quero ouvir o resto do que não conseguimos terminar no corredor."
+        "text": "*Depois de arrumar tudo, caminhamos pelas ruas banhadas pelo pôr do sol até o parque. Haeun coloca a bolsa numa ponta do banco.* Senta aqui, por favor. Quero ouvir o resto do que não conseguimos terminar no corredor."
     },
     "day5_haeun_private_2": {
         "name": "Haeun",
         "text": "Quando a gente se encontrar de novo, depois que o festival de hoje acabar, eu queria poder sentar assim, lado a lado com você, e conversar. ...Que tipo de relação você quer ter comigo?",
-        "context": "Dia 5 ao entardecer, num banco do parque. Haeun tenta decidir se quer namorar. Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento de um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais.",
-        "personality": "Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento de um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais. Haeun tenta se decidir sem apagar a culpa. Ela lembra apenas do que realmente foi dito antes e responde conforme a outra pessoa recebe seus sentimentos. Até que combinem, não trata como casal."
+        "context": "Dia 5 ao entardecer, num banco do parque. Haeun tenta decidir se quer namorar. Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento respeitoso como a um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais.",
+        "personality": "Conversa particular com Haeun. Lembre apenas de falas reais anteriores. Preserve o jeito educado e o tratamento respeitoso como a um colega mais velho. Não estabeleça romance antes da escolha da rota; mesmo depois ela ainda não aceitou namorar. Responda conforme a conversa e a afinidade atuais. Haeun tenta se decidir sem apagar a culpa. Ela lembra apenas do que realmente foi dito antes e responde conforme a outra pessoa recebe seus sentimentos. Até que combinem, não trata como casal."
     },
     "day5_haeun_fallback": {
         "name": "Haeun",

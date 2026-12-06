@@ -158,6 +158,7 @@ test('casual-outfit FreeTalk keeps date/home sprites across applyExpression, tag
             }
         }
         const gft = new runtime.window.GalleryFreeTalk('en', {});
+        gft.currentCharId = 'nurse';
         const prevGetEl = runtime.document.getElementById;
         const gftImg = { dataset: { cupidAvatarAsset: 'assets/images/characters/nurse_home_smile.webp' } };
         runtime.document.getElementById = id => (id === 'gft-char-img' ? gftImg : image);
@@ -171,6 +172,75 @@ test('casual-outfit FreeTalk keeps date/home sprites across applyExpression, tag
             runtime.document.getElementById = prevGetEl;
         }
     } finally {
+        runtime.window.pickCharacterExpressionVariant = prevPicker;
+    }
+});
+
+test('casual-outfit FreeTalk keeps date/home sprites when scene.character and CHARACTER_EXPRESSIONS use canonical production paths', () => {
+    const prevExpressions = runtime.window.CHARACTER_EXPRESSIONS;
+    const prevPicker = runtime.window.pickCharacterExpressionVariant;
+    runtime.window.pickCharacterExpressionVariant = (charId, expr, base) =>
+        base.replace(/\/01\/sprite\.(png|webp)$/, '/02/sprite.$1');
+    try {
+        for (const [name, canonicalFolder, id, outfit] of [
+            ['Nurse', 'nurse', 'nurse', 'home'],
+            ['Seoyeon', 'seoyeon', 'seyoun', 'date'],
+            ['Yuna', 'yuna', 'yuna', 'date'],
+            ['Dain', 'dain', 'dain', 'date']
+        ]) {
+            runtime.window.CHARACTER_EXPRESSIONS = {
+                [name]: {
+                    normal: `assets/characters/${canonicalFolder}/expressions/normal/01/sprite.png`,
+                    shy: `assets/characters/${canonicalFolder}/expressions/shy/01/sprite.png`,
+                    angry: `assets/characters/${canonicalFolder}/expressions/angry/01/sprite.png`,
+                    flushed: `assets/characters/${canonicalFolder}/expressions/flushed/01/sprite.png`,
+                    climax: `assets/characters/${canonicalFolder}/expressions/climax/01/sprite.png`,
+                    exhausted: `assets/characters/${canonicalFolder}/expressions/exhausted/01/sprite.png`
+                }
+            };
+            const openingCanonical = `assets/characters/${canonicalFolder}/outfits/${outfit}/expressions/smile/01/sprite.webp`;
+            const slotImg = { dataset: {} };
+            const slot = { dataset: { groupCharId: name }, querySelector: () => slotImg };
+            const context = Object.assign(Object.create(main), {
+                uiManager: { charSlots: { center: slot } },
+                charNameMap: { [name]: name },
+                _sessionOutfitPortrait: openingCanonical
+            });
+            const pattern = new RegExp(`^assets/images/characters/${id}_${outfit}_[a-z0-9_]+\\.webp$`);
+            for (const expr of ['normal', 'shy', 'angry', 'flushed', 'climax', 'exhausted']) {
+                const sel = main.applyExpression.call(context, expr, { name, character: openingCanonical });
+                assert.match(sel.path, pattern);
+                assert.match(slotImg.selectedAsset, pattern);
+                main.processExpressionTags.call(context, `test [EXPRESSION: ${expr}]`, { name, character: openingCanonical });
+                assert.match(slotImg.selectedAsset, pattern);
+                const turnNoExplicit = main.applyExpression.call(context, expr, { name });
+                assert.match(turnNoExplicit.path, pattern);
+                assert.match(slotImg.selectedAsset, pattern);
+            }
+            assert.equal(
+                main.applyExpression.call(context, 'shy', { name }).path,
+                `assets/images/characters/${id}_${outfit}_shy.webp`
+            );
+        }
+
+        const gft = new runtime.window.GalleryFreeTalk('en', {});
+        gft.currentCharId = 'nurse';
+        const prevGetEl = runtime.document.getElementById;
+        const gftImg = { dataset: { cupidPending: 'assets/characters/nurse/outfits/home/expressions/smile/01/sprite.webp' }, getAttribute: k => (k === 'data-cupid-pending' ? gftImg.dataset.cupidPending : null), removeAttribute: k => { if (k === 'data-cupid-pending') delete gftImg.dataset.cupidPending; } };
+        runtime.document.getElementById = id => (id === 'gft-char-img' ? gftImg : image);
+        try {
+            gft._hydratePendingCharacterImage();
+            assert.equal(gftImg.selectedAsset, 'assets/images/characters/nurse_home_normal.webp');
+            for (const expr of ['shy', 'angry', 'climax', 'exhausted']) {
+                const sel = gft._updateExpression(expr, 'nurse');
+                assert.match(sel.path, /^assets\/images\/characters\/nurse_home_[a-z0-9_]+\.webp$/);
+                assert.match(gftImg.selectedAsset, /^assets\/images\/characters\/nurse_home_[a-z0-9_]+\.webp$/);
+            }
+        } finally {
+            runtime.document.getElementById = prevGetEl;
+        }
+    } finally {
+        runtime.window.CHARACTER_EXPRESSIONS = prevExpressions;
         runtime.window.pickCharacterExpressionVariant = prevPicker;
     }
 });

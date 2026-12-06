@@ -1,23 +1,23 @@
 {
     "date_seo_low": {
         "name": "Seoyeon",
-        "text": "*The bench by the fountain where we planned to meet is empty. As I listen to the splashing water and check my phone, a short message from Seoyeon arrives.* I’m sorry, I think it’s best we don’t meet one-on-one today. Let’s see each other at tomorrow’s school event."
+        "text": "*The bench by the fountain where we planned to meet is empty. As I listen to the splashing water and check my phone, a short message from Seoyeon arrives.* I'm sorry, I think it's best we don't meet one-on-one today. I'll see you at tomorrow's school event."
     },
     "date_yuna_low": {
         "name": "Yuna",
-        "text": "*Yuna got here first and is standing under the café eaves. She sees me, adjusts her bag strap, and takes a step back.* The way I feel right now, I don't think I can stay alone with you for long. Let's stop here today."
+        "text": "*Yuna got here first and is standing under the cafe eaves. She sees me, adjusts her bag strap, and takes a step back.* The way I feel right now, I don't think I can stay alone with you for long. Let's stop here today."
     },
     "date_dain_low": {
         "name": "Dain",
-        "text": "*Standing in front of the gym steps, Dain pulls the zipper of her sports bag shut with a stiff expression.* Sorry, I’m really not in the mood to laugh and hang out today. Let’s see each other at school during tomorrow’s event."
+        "text": "*Standing in front of the gym steps, Dain pulls the zipper of her sports bag shut with a stiff expression.* Sorry, I'm really not in the mood to laugh and hang out today. I'll see you at school tomorrow for the event."
     },
     "date_seo_1": {
         "name": "{name}",
-        "text": "Been waiting long? Without the uniform and the clipboard, you look like someone else. *In front of the fountain, Seoyeon stands in an ivory knit cardigan and a light skirt, holding her cross-body bag strap.*"
+        "text": "Been waiting long? Without the uniform and the clipboard, you look like someone else. *In front of the fountain, Seoyeon stands in an ivory knit cardigan and a light skirt, holding her crossbody bag strap.*"
     },
     "date_seo_compliment_choice": {
         "name": "{name}",
-        "text": "*A faint floral-soap scent drifts through the hair the morning breeze stirs, and the bag strap winds one more turn around Seoyeon's finger.*",
+        "text": "*A faint floral-soap scent drifts from her hair in the morning breeze, and the bag strap winds one more turn around Seoyeon's finger.*",
         "choices": [
             "You look pretty today.",
             "You went all out today, huh.",
@@ -26,7 +26,7 @@
     },
     "date_seo_pretty_high": {
         "name": "Seoyeon",
-        "text": "If you come at me like that the second we meet, I don't know what to say. *A pink flush spreads across her cheeks, and her gaze drops slightly.* Still, it feels good, so I can't help smiling first."
+        "text": "If you come at me like that the second we meet, I don't know what to say. *A pink flush spreads across her cheeks, and her gaze drops slightly.* Still, it makes me happy, so I can't help smiling anyway."
     },
     "date_seo_pretty_high_b": {
         "name": "Seoyeon",
@@ -34,11 +34,11 @@
     },
     "date_seo_pretty_high_2": {
         "name": "Seoyeon",
-        "text": "*She fans her cheek once with her palm and turns toward the fountain.* Let’s not just stand here—let’s walk down the path and catch some breeze."
+        "text": "*She fans her cheek once with her palm and turns toward the fountain.* Let's not just stand here—let's walk down the path and catch some breeze."
     },
     "date_seo_pretty_high_3": {
         "name": "{name}",
-        "text": "I didn't prepare it. It came out the moment I saw you in front of the fountain."
+        "text": "I didn't rehearse it. It came out the moment I saw you in front of the fountain."
     },
     "date_seo_pretty_high_3_b": {
         "name": "Seoyeon",
@@ -50,23 +50,23 @@
     },
     "date_seo_pretty_low": {
         "name": "Seoyeon",
-        "text": "What, out of nowhere. If you're going to say something like that, warn me first so I can brace myself."
+        "text": "What's that out of nowhere? If you're going to say something like that, warn me first so I can brace myself."
     },
     "date_seo_bright": {
         "name": "Seoyeon",
-        "text": "Does it show? We're meeting alone on the weekend, so I spent a long time in front of the mirror this morning picking this out."
+        "text": "Does it show? We're meeting one-on-one on a weekend—of course I spent forever in front of the mirror this morning picking this out."
     },
     "date_seo_walk": {
         "name": "{name}",
-        "text": "*We walk in step along the lakeside path. Seoyeon's skirt brushes past as we toss pieces of bread to the ducks gathered by the water.*"
+        "text": "*We walk in step along the lakeside path. Seoyeon's skirt swishes lightly past as we toss pieces of bread to the ducks gathered by the water.*"
     },
     "date_seo_duck": {
         "name": "Seoyeon",
-        "text": "They're sure honest. Toss them something to eat and they swarm right over, then the moment you dust your hands off they leave without looking back."
+        "text": "They sure don't hide what they want. Toss them something to eat and they swarm right over, then the moment you dust your hands off they leave without looking back."
     },
     "date_seo_duck_2": {
         "name": "{name}",
-        "text": "Once they're full, heading right off somewhere else is kind of cold."
+        "text": "Taking off the second they're full is kind of cold, though."
     },
     "date_seo_duck_3": {
         "name": "Seoyeon",
@@ -74,11 +74,11 @@
     },
     "date_seo_duck_4": {
         "name": "Seoyeon",
-        "text": "Oh, there's a little flower shop at the mouth of that alley. Let's stop and look for a second. *Seoyeon, who had been looking at the water, slows her steps and gently tugs the end of my sleeve.*"
+        "text": "Oh, there's a little flower shop at the corner of that alley. Let's stop and look for a second. *Seoyeon, who had been looking at the water, slows her steps and gently tugs the end of my sleeve.*"
     },
     "date_seo_flower_b": {
         "name": "Seoyeon",
-        "text": "*In front of the flower shop door, green pots filling the view past the full glass, Seoyeon turns and meets my eyes.* Want to go in?"
+        "text": "*In front of the flower shop door, green pots filling the view behind the glass, Seoyeon turns and meets my eyes.* Want to go in?"
     },
     "date_seo_flower_2": {
         "name": "Seoyeon",
@@ -86,7 +86,7 @@
     },
     "date_seo_succulent_2": {
         "name": "Seoyeon",
-        "text": "A succulent grows fine on its own if it gets enough sun, even if you don't water it often. It would be just right as a first plant on the windowsill in your room."
+        "text": "Succulents do fine on their own as long as they get plenty of sun, even if you forget to water them. It'd make a great first plant for your bedroom windowsill."
     },
     "date_seo_succulent_2_b": {
         "name": "{name}",
@@ -98,23 +98,23 @@
     },
     "date_seo_end": {
         "name": "Seoyeon",
-        "text": "*Holding out the little succulent wrapped in thin paper from the counter in both hands, she smiles.* I already paid, so take it with both hands. It means I want you thinking of me often. *As she hands over the wrapped pot, her fingers brush gently over my palms before letting go.*"
+        "text": "*Holding out the little succulent wrapped in thin paper from the counter in both hands.* I paid for it, so take it with both hands—it means you have to think of me often. *As she hands over the wrapped pot, her fingers rest lightly over my palms for a beat before letting go.*"
     },
     "date_seo_end_b": {
         "name": "{name}",
-        "text": "*We left the flower shop and walked side by side down the tree-lined street outside the park. The pot is in one hand. The back of my other hand swings close to the back of Seoyeon's, almost touching.*"
+        "text": "*Stepping out of the flower shop, we walk side by side down the tree-lined street outside the park. I hold the pot in one hand while the back of my other hand swings close to Seoyeon's, almost brushing.*"
     },
     "date_seo_end_c": {
         "name": "Seoyeon",
-        "text": "*When the wrapping paper on the pot rustles in my hand, Seoyeon slows by half a beat.* Hey. Today."
+        "text": "*When the wrapping paper on the pot rustles in my hand, Seoyeon slows by half a beat.* Hey... about today."
     },
     "date_seo_end_d": {
         "name": "Seoyeon",
-        "text": "I really liked coming out alone with you today. *Seoyeon leans her shoulder lightly against mine and smiles shyly with her eyes.*"
+        "text": "I had a really good time out alone with you today. *Seoyeon leans her shoulder lightly against mine and gives me a warm, crinkly-eyed smile.*"
     },
     "date_yuna_1": {
         "name": "{name}",
-        "text": "*Yuna, waiting at the café terrace in front of the station, catches my eye right away. Over her black dress, her pale collarbone and the tattoo on her shoulder stand out clearly. We head inside and sit across from each other by the window.* Been waiting long?"
+        "text": "*Yuna, waiting at the cafe terrace in front of the station, catches my eye right away. Against her black dress, her pale collarbone and the tattoo on her shoulder stand out sharply. We head inside and sit across from each other by the window.* Been waiting long?"
     },
     "date_yuna_compliment_choice": {
         "name": "{name}",
@@ -127,7 +127,7 @@
     },
     "date_yuna_pretty_high": {
         "name": "Yuna",
-        "text": "Say that out of nowhere and I can't think of anything else. *Yuna drops her gaze to the rim of the cup. Silver-white hair wraps her flushed cheek.*"
+        "text": "Say something like that out of nowhere and my mind goes blank. *Yuna drops her gaze to the rim of the cup. Silver-white hair falls around her flushed cheek.*"
     },
     "date_yuna_pretty_high_2": {
         "name": "Yuna",
@@ -143,7 +143,7 @@
     },
     "date_yuna_pretty_high_5": {
         "name": "{name}",
-        "text": "*Keeping her head bowed with her bangs shading her eyes, Yuna reaches across the table until her fingertips stop right in front of the back of my hand.*"
+        "text": "*Keeping her head bowed with her bangs shading her eyes, Yuna reaches across the table until her fingertips stop just short of my hand.*"
     },
     "date_yuna_pretty_high_5_b": {
         "name": "{name}",
@@ -151,11 +151,11 @@
     },
     "date_yuna_pretty_high_5_c": {
         "name": "Yuna",
-        "text": "*Yuna slowly runs her thumb over the cold droplets on the cup lid and lets out a small breath.* Yeah. That's enough."
+        "text": "*Yuna slowly runs her thumb over the cold droplets on the cup lid and lets out a small breath.* Yeah. That's all I needed."
     },
     "date_yuna_pretty_low": {
         "name": "Yuna",
-        "text": "Hearing that from someone. I'm still not used to it."
+        "text": "Hearing that from someone... I'm still not used to it."
     },
     "date_yuna_bright": {
         "name": "Yuna",
@@ -163,23 +163,23 @@
     },
     "date_yuna_bookstore": {
         "name": "{name}",
-        "text": "*We leave the café and head to the bookstore Yuna says she goes to often. Between the tall shelves, where the smell of paper has settled, she walks slowly in.*"
+        "text": "*We leave the cafe and head to the bookstore Yuna says she goes to often. She walks slowly between the tall shelves, where the scent of old paper hangs in the air.*"
     },
     "date_yuna_bookstore_2": {
         "name": "Yuna",
-        "text": "Have you been to the bookstore on this alley before?"
+        "text": "Have you been to the bookstore in this alley before?"
     },
     "date_yuna_bookstore_2_b": {
         "name": "{name}",
-        "text": "No. I followed you here today. First time."
+        "text": "No, today's my first time—since you brought me."
     },
     "date_yuna_bookstore_3": {
         "name": "Yuna",
-        "text": "I’m glad. This place means a lot to me, so I really wanted to be the one to show it to you first."
+        "text": "I'm glad. This place means a lot to me, so I really wanted to be the one to show it to you first."
     },
     "date_yuna_earphone": {
         "name": "Yuna",
-        "text": "I didn't just want to show you books. I wanted to listen to this song beside you too. *Yuna takes wired earphones and puts the left bud in my ear herself. Her cold fingertips brush my earlobe.*"
+        "text": "I didn't just want to show you books. I wanted to listen to this song beside you too. *Yuna pulls out a pair of wired earphones and slips the left earbud into my ear herself. Her cold fingertips brush my earlobe.*"
     },
     "date_yuna_earphone_2": {
         "name": "Yuna",
@@ -207,19 +207,19 @@
     },
     "date_yuna_oldbook_2": {
         "name": "Yuna",
-        "text": "When I read this novel alone a year ago, it was so sad I couldn’t get up for a long while even after closing the final page."
+        "text": "When I read this novel alone a year ago, it was so sad I couldn't get up for a long while even after closing the final page."
     },
     "date_yuna_oldbook_3": {
         "name": "{name}",
-        "text": "Seeing it again now, how is it?"
+        "text": "How does it feel reading it again now?"
     },
     "date_yuna_oldbook_4": {
         "name": "Yuna",
-        "text": "Strange. The ending reads completely differently now. Maybe because you're standing here next to me."
+        "text": "Oddly enough, the ending reads completely differently now. Maybe because you're standing here next to me."
     },
     "date_yuna_end": {
         "name": "{name}",
-        "text": "*Yuna lifts her head and looks deeply up into my eyes. Her slim fingers slowly close the open pages and carefully slide the book back into its place on the shelf.*"
+        "text": "*Yuna lifts her head and looks up deep into my eyes. Her slim fingers slowly close the open pages and carefully slide the book back into its place on the shelf.*"
     },
     "date_yuna_end_b": {
         "name": "{name}",
@@ -227,7 +227,7 @@
     },
     "date_yuna_end_c": {
         "name": "{name}",
-        "text": "*Standing out on the afternoon street outside the bookstore, I unfold the note. 'I talked so much more than usual today. Maybe it was because I was with you.' The lavender ink has bled slightly at the tip of the last letter.*"
+        "text": "*Standing out on the afternoon street outside the bookstore, I unfold the note. 'I talked so much more than usual today. Maybe it was because I was with you.' The lavender ink has feathered slightly at the tail of the last letter.*"
     },
     "date_dain_1": {
         "name": "{name}",
@@ -235,19 +235,19 @@
     },
     "date_dain_2": {
         "name": "Dain",
-        "text": "By the way, be honest with me. You overslept and almost showed up late today, didn't you?"
+        "text": "By the way, be honest with me. You overslept and nearly showed up late today, didn't you?"
     },
     "date_dain_3": {
         "name": "{name}",
-        "text": "What are you talking about? I got here a whole 10 minutes early."
+        "text": "What are you talking about? I got here ten minutes early."
     },
     "date_dain_4": {
         "name": "Dain",
-        "text": "Come on, I still win. I couldn't sit still at home, so I was here 20 minutes early."
+        "text": "Still counts as my win! I couldn't sit still at home, so I was here 20 minutes early."
     },
     "date_dain_compliment_choice": {
         "name": "{name}",
-        "text": "*Dain steps closer, taps the brim of her cap once, and waits for what I’ll say next. A crisp scent of fabric softener drifts from her tracksuit sleeve.*",
+        "text": "*Dain steps closer, taps the brim of her cap once, and waits for what I'll say next. A crisp scent of fabric softener drifts from her tracksuit sleeve.*",
         "choices": [
             "That cap looks good on you.",
             "Sportswear is definitely your look.",
@@ -257,11 +257,11 @@
     },
     "date_dain_pretty_high": {
         "name": "Dain",
-        "text": "Hold on, you’re not teasing me, right? Saying that while staring right at me leaves me completely tongue-tied. *Dain tugs the brim of her cap low to hide her flushed face.*"
+        "text": "Hold on, you're not teasing me, right? You can't just stare right at me and say that—it totally throws me off! *Dain tugs the brim of her cap low to hide her flushed face.*"
     },
     "date_dain_pretty_high_2": {
         "name": "Dain",
-        "text": "Hey, don't throw a line like that at me with no warning. My heart dropped."
+        "text": "Hey, don't throw a line like that at me with no warning. You nearly gave me a heart attack."
     },
     "date_dain_pretty_high_3": {
         "name": "{name}",
@@ -273,7 +273,7 @@
     },
     "date_dain_pretty_low": {
         "name": "Dain",
-        "text": "What, compliments out of nowhere. It's embarrassing, but it feels good."
+        "text": "What's with the sudden compliment? Kind of embarrassing, but I'll take it."
     },
     "date_dain_bright": {
         "name": "Dain",
@@ -281,15 +281,15 @@
     },
     "date_dain_trap_rude": {
         "name": "Dain",
-        "text": "*Her smile vanishes in an instant; Dain yanks her cap brim low and crosses her arms.* Hey, I actually put some thought into this outfit today, okay? Saying it like that really puts someone on the spot."
+        "text": "*Her smile vanishes in an instant; Dain yanks her cap brim low and crosses her arms.* Hey, I actually put some thought into this outfit today, okay? Saying it like that really makes me feel dumb."
     },
     "date_dain_to_arcade": {
         "name": "{name}",
-        "text": "*Shoulder to shoulder with Dain, we headed for an arcade on the busy street.*"
+        "text": "*Walking side by side with Dain, we head into an arcade on the busy strip.*"
     },
     "date_dain_arcade": {
         "name": "{name}",
-        "text": "*Deep inside the booming arcade, we stand side by side at a rhythm game cabinet. Rapidly flashing neon lights glint beneath the brim of Dain’s cap.*"
+        "text": "*Deep inside the booming arcade, we stand side by side at a rhythm game cabinet. Rapidly flashing neon lights glint beneath the brim of Dain's cap.*"
     },
     "date_dain_arcade_2": {
         "name": "Dain",
@@ -297,7 +297,7 @@
     },
     "date_dain_arcade_2_b": {
         "name": "{name}",
-        "text": "Even out on a date, you won't be satisfied until we settle another match?"
+        "text": "We're on a date and you still won't rest until we settle another bet?"
     },
     "date_dain_arcade_3": {
         "name": "Dain",
@@ -313,7 +313,7 @@
     },
     "date_dain_rhythm": {
         "name": "Dain",
-        "text": "*Beaming with flushed cheeks, she taps the leaderboard score at the very top of the screen.* Look right there—that’s the number 2 all-time record on this machine!"
+        "text": "*Beaming with flushed cheeks, she taps the leaderboard score at the very top of the screen.* Look right there—that's the number 2 all-time record on this machine!"
     },
     "date_dain_rhythm_2": {
         "name": "{name}",
@@ -321,11 +321,11 @@
     },
     "date_dain_rhythm_3": {
         "name": "Dain",
-        "text": "Hehe, of course. You play this one with your hands, so I don’t need my knees to aim for first place."
+        "text": "Hehe, of course. You play this one with your hands, so I don't need my knee to aim for first place."
     },
     "date_dain_knee": {
         "name": "{name}",
-        "text": "*“I don’t need my knees.” Right after those casual words leave her mouth, Dain’s smile fades half a beat late, her gaze dropping quietly to the black brace on her right knee.*"
+        "text": "*\"I don't need my knee.\" Right after those casual words leave her mouth, Dain's smile fades half a beat late, her gaze dropping quietly to the black brace on her right knee.*"
     },
     "date_dain_knee_2": {
         "name": "Dain",
@@ -341,15 +341,15 @@
     },
     "date_dain_shop_2_b": {
         "name": "Dain",
-        "text": "*Startled by me calling her, Dain snaps her head toward the other side of the window.* Ah, it's nothing! I'm done looking. Let's go!"
+        "text": "*Startled by me calling her, Dain whips her head toward the other side of the window.* Ah, it's nothing! I'm done looking. Let's go!"
     },
     "date_dain_shop_3": {
         "name": "Dain",
-        "text": "*Dain shoves both hands deep into the pockets of her track jacket and deliberately strides ahead.* Hey, why do you keep staring at my face like that. Don't look."
+        "text": "*Dain shoves both hands deep into the pockets of her track jacket and deliberately strides ahead.* Hey, why do you keep staring at my face like that? Don't look."
     },
     "date_dain_shop_3_b": {
         "name": "Dain",
-        "text": "*Even though she deliberately lengthens her stride, her right leg hitches slightly with every step.* Ask me if I’m okay one more time and I’m seriously leaving you behind."
+        "text": "*Even though she deliberately lengthens her stride, her right leg hitches slightly with every step.* Ask me if I'm okay one more time and I'm seriously leaving you behind."
     },
     "date_dain_end": {
         "name": "{name}",
@@ -357,11 +357,11 @@
     },
     "date_dain_end_b": {
         "name": "Dain",
-        "text": "Hey. So."
+        "text": "Hey, listen."
     },
     "date_dain_end_c": {
         "name": "Dain",
-        "text": "I really had a blast hanging out with you today. You know I don’t do empty flattery, right? *Dain stops walking, bumps her shoulder lightly against mine, and lets out a long breath.*"
+        "text": "I really had a blast hanging out with you today. You know I don't do empty flattery, right? *Dain stops walking, bumps her shoulder lightly against mine, and lets out a long breath.*"
     },
     "pre_confess_minsu": {
         "name": "Minsu",
@@ -377,7 +377,7 @@
     },
     "date_seo_role_trap": {
         "name": "Seoyeon",
-        "text": "*Seoyeon's fingers slowly loosen from her bag strap.* I didn't come here as student council president today."
+        "text": "*Seoyeon's fingers slowly loosen from her bag strap.* I'm not here as the student council president today."
     },
     "date_yuna_trap": {
         "name": "Yuna",
@@ -390,32 +390,32 @@
     },
     "date_seo_high_2": {
         "name": "Seoyeon",
-        "text": "I'll put the schedule at the bottom of my bag. I don't want to keep watching the clock even on a weekend out alone with you. *Giving a light smile, she steps half a pace closer to me.*"
+        "text": "I'll put the schedule at the bottom of my bag. I don't want to keep watching the clock even on a weekend out alone with you. *With an easy smile, she steps half a pace closer.*"
     },
     "date_seo_tentative_1": {
         "name": "{name}",
-        "text": "*All along the park path, Seoyeon avoids anything personal and sticks strictly to prep for tomorrow’s school event. Near a bench by the lake, she stops walking.*"
+        "text": "*All along the park path, Seoyeon avoids anything personal and sticks strictly to prep for tomorrow's school event. Near a bench by the lake, she stops walking.*"
     },
     "date_seo_tentative_2": {
         "name": "Seoyeon",
-        "text": "I’m sorry, I think we shouldn’t loop any farther today and should start heading back. Let’s just walk together as far as the school gate."
+        "text": "I'm sorry, I think we should skip the rest of the loop today and start heading back. Let's just walk together as far as the school gate."
     },
     "date_seo_tentative_3": {
         "name": "{name}",
-        "text": "*Unable to even bring up the next stop I’d planned, I walk back toward school with her half a step apart.*"
+        "text": "*Unable to even bring up the next stop I'd planned, I walk back toward school staying half a step apart.*"
     },
     "date_yuna_tier_check": {},
     "date_yuna_high_1": {
         "name": "Yuna",
-        "text": "*Yuna sets two silver bookmarks from her bag side by side on the café table.* When we finish the coffee and go to the bookstore, pick with me. I'll put it in the next book we read together."
+        "text": "*Yuna sets two silver bookmarks from her bag side by side on the cafe table.* When we finish our coffee and go to the bookstore, help me pick. I'll put it in the next book we read together."
     },
     "date_yuna_high_2": {
         "name": "Yuna",
-        "text": "I mean let's not end it with today. Let's meet alone again next week, too. You can write it on your schedule ahead of time."
+        "text": "I mean, let's not leave it at just today. Let's meet alone again next week, too. You can write it on your schedule ahead of time."
     },
     "date_yuna_tentative_1": {
         "name": "Yuna",
-        "text": "Today, let's skip anything personal and just talk about books a little, then go."
+        "text": "Let's skip personal stuff today—just talk about books for a bit, then head back."
     },
     "date_yuna_tentative_2": {
         "name": "{name}",
@@ -423,20 +423,20 @@
     },
     "date_yuna_tentative_3": {
         "name": "Yuna",
-        "text": "My head feels a bit too tangled to stop by the bookstore today. Let’s head out of the cafe now and walk slowly back toward school."
+        "text": "I've got too much on my mind to stop by the bookstore today. Let's head out of the cafe now and walk slowly back toward school."
     },
     "date_dain_tier_check": {},
     "date_dain_high_1": {
         "name": "Dain",
-        "text": "Oh, you're here early! Hey, if hanging out with you today is fun, keep next weekend free too. I'm calling you out again next week."
+        "text": "Oh, you're here early! Hey, if hanging out with you today is fun, keep next weekend free too. I'm dragging you out again next week."
     },
     "date_dain_high_2": {
         "name": "Dain",
-        "text": "*She takes out a new wristband and fastens it onto my wrist herself. Her warm fingertips brush the inside of my wrist.* There, couple item equipped! Let's go all out and have fun all day today."
+        "text": "*She takes out a new wristband and fastens it onto my wrist herself. Her warm fingertips brush the inside of my wrist.* There, matching gear equipped! Let's go all out and have fun all day today."
     },
     "date_dain_tentative_1": {
         "name": "Dain",
-        "text": "Sorry, but today let's not go far. I want to stay a little and head back. I should go easy on my knee, too."
+        "text": "Sorry, but today let's not go far. Let's just hang out for a bit and head back. I should go easy on my knee, too."
     },
     "date_dain_tentative_2": {
         "name": "{name}",
@@ -456,7 +456,7 @@
     },
     "day4_caught_fallout_3": {
         "name": "{name}",
-        "text": "*The unread count in the group chat drops, yet Yuna posts no reply at all. Right after, a short message from Dain pops up: “If you’re meeting me today, lock the time down first.” Swallowing hard, I look back down at the overlapping plans on my calendar.*"
+        "text": "*The unread count in the group chat drops, yet Yuna posts no reply at all. Right after, a short message from Dain pops up: \"If you're meeting me today, lock the time down first.\" Swallowing hard, I look back down at the overlapping plans on my calendar.*"
     },
     "day4_caught_fallout_4": {
         "name": "{name}",
@@ -468,7 +468,7 @@
     },
     "day4_harem_fallout_2": {
         "name": "Seoyeon",
-        "text": "I won't push you to pick just one of the three right now. But don't stay this vague and let each of us keep expecting something."
+        "text": "I won't push you to pick just one of the three right now. But don't stay this vague and lead all three of us on."
     },
     "day4_harem_fallout_3": {
         "name": "{name}",
@@ -476,14 +476,14 @@
     },
     "day4_harem_fallout_4": {
         "name": "{name}",
-        "text": "*I reply in the group chat promising to sort out today’s schedule cleanly, then push open the front door with the heavy screen still glowing.*"
+        "text": "*I reply in the group chat promising to sort out today's plans cleanly, then head out the front door with my phone still heavy in my hand.*"
     },
     "date_seo_skip": {},
     "date_yuna_skip": {},
     "date_dain_skip": {},
     "date_seo_neg": {
         "name": "Seoyeon",
-        "text": "*Past the time we were supposed to meet, the bench in front of the fountain stays cold and empty. A short line arrives on my phone.* Don't come to the meeting place today. See you at school."
+        "text": "*Past the time we were supposed to meet, the bench in front of the fountain stays cold and empty. A short line arrives on my phone.* Don't come to the meeting place today. I'll see you at school."
     },
     "date_yuna_neg": {
         "name": "Yuna",

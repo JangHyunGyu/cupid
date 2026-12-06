@@ -13,7 +13,7 @@
     },
     "date_seo_1": {
         "name": "{name}",
-        "text": "Hast du lange gewartet? Ohne Schuluniform und Klemmbrett wirkst du wie eine andere Person. *Vor dem Brunnen steht Seoyeon in einem cremefarbenen Strickcardigan und einem hellen Rock, sie hält den Riemens ihres Crossbody-Rucksacks.*"
+        "text": "Hast du lange gewartet? Ohne Schuluniform und Klemmbrett wirkst du wie ein ganz anderer Mensch. *Vor dem Brunnen steht Seoyeon in einem cremefarbenen Strickcardigan und einem leichten Rock; sie hält den Riemen ihrer Umhängetasche fest.*"
     },
     "date_seo_compliment_choice": {
         "name": "{name}",
@@ -58,7 +58,7 @@
     },
     "date_seo_walk": {
         "name": "{name}",
-        "text": "*Wir gehen Schritt für Schritt auf dem Weg am See entlang. Seoyeons Rock streift vorbei, als wir Brotwürfel den bei dem Wasser versammelten Enten werfen.*"
+        "text": "*Wir gehen im Gleichschritt auf dem Weg am See entlang. Seoyeons Rock streift vorbei, während wir den Enten, die sich am Ufer versammelt haben, Brotstückchen zuwerfen.*"
     },
     "date_seo_duck": {
         "name": "Seoyeon",
@@ -102,7 +102,7 @@
     },
     "date_seo_end_b": {
         "name": "{name}",
-        "text": "*Wir verließen den Blumenladen und gingen Seite an Seite die von Bäumen gesäumte Straße vor dem Park entlang. Der Topf ist in einer Hand. Die Rückseite meiner anderen Hand schwingt nahe an Seoyeons Rücken, fast berührend.*"
+        "text": "*Wir verlassen den Blumenladen und gehen Seite an Seite die Allee vor dem Park entlang. In der einen Hand trage ich den Topf, während meine andere Hand im Gehen fast ihre streift.*"
     },
     "date_seo_end_c": {
         "name": "Seoyeon",
@@ -127,7 +127,7 @@
     },
     "date_yuna_pretty_high": {
         "name": "Yuna",
-        "text": "Das so aus heiterem Himmel zu sagen, lässt mich nicht mehr an etwas anderem denken. *Yuna senkt ihren Blick auf den Rand der Tasse. Silberweiße Haare umrahmen ihre gerötete Wange.*"
+        "text": "Wenn du das so aus heiterem Himmel sagst, kann ich an nichts anderes mehr denken. *Yuna senkt ihren Blick auf den Rand des Bechers. Silberweiße Haare umrahmen ihre gerötete Wange.*"
     },
     "date_yuna_pretty_high_2": {
         "name": "Yuna",
@@ -179,7 +179,7 @@
     },
     "date_yuna_earphone": {
         "name": "Yuna",
-        "text": "Ich wollte dir nicht nur Bücher zeigen. Ich wollte dieses Lied auch neben dir hören. *Yuna nimmt kabellose Kopfhörer und steckt selbst den linken Ohrhörer in mein Ohr. Ihre kalten Fingerspitzen berühren meine Ohrläppchen.*"
+        "text": "Ich wollte dir nicht nur Bücher zeigen. Ich wollte dieses Lied auch neben dir hören. *Yuna holt Kabelkopfhörer hervor und steckt mir selbst den linken Ohrhörer ins Ohr. Ihre kalten Fingerspitzen streifen mein Ohrläppchen.*"
     },
     "date_yuna_earphone_2": {
         "name": "Yuna",
@@ -227,11 +227,11 @@
     },
     "date_yuna_end_c": {
         "name": "{name}",
-        "text": "*Draußen auf der Nachmittagsstraße vor der Buchhandlung falte ich den Zettel auseinander. „Ich habe heute viel mehr geredet als sonst. Vielleicht lag es daran, dass du vor mir warst.“ Am letzten Buchstaben ist die fliederfarbene Tinte leicht verlaufen.*"
+        "text": "*Draußen auf der Nachmittagsstraße vor der Buchhandlung falte ich den Zettel auseinander. „Ich habe heute viel mehr geredet als sonst. Wohl weil du bei mir warst.“ Am letzten Buchstaben ist die fliederfarbene Tinte leicht verlaufen.*"
     },
     "date_dain_1": {
         "name": "{name}",
-        "text": "*Vor der Sporthalle. Dain, in einer kurzen Trainingsjacke und einer tiefgezogenen Mütze, winkte aus der Ferne. Die schwarze Schiene um ihr rechtes Knie zieht die Blicke auf sich.*"
+        "text": "*Vor der Sporthalle. Dain, in einer kurzen Trainingsjacke mit tief ins Gesicht gezogener Kappe, winkt schon von Weitem. Die schwarze Bandage um ihr rechtes Knie zieht den Blick auf sich.*"
     },
     "date_dain_2": {
         "name": "Dain",
@@ -281,11 +281,11 @@
     },
     "date_dain_trap_rude": {
         "name": "Dain",
-        "text": "*Mit einem Schlag ist jedes Lächeln aus ihrem Gesicht verschwunden. Dain zieht sich die Schirmmütze tief ins Gesicht und verschränkt die Arme.* Hey, ich hab mir heute für mein Outfit echt Mühe gegeben, okay? Wenn du so was sagst, kommt man sich richtig blöd vor."
+        "text": "*Mit einem Schlag ist jedes Lächeln aus ihrem Gesicht verschwunden. Dain zieht sich die Kappe tief ins Gesicht und verschränkt die Arme.* Hey, ich hab mir heute für mein Outfit echt Mühe gegeben, klar? Wenn du so was sagst, kommt man sich richtig blöd vor."
     },
     "date_dain_to_arcade": {
         "name": "{name}",
-        "text": "*Schulter an Schulter mit Dain gehen wir zur Arcade in der Einkaufsstraße.*"
+        "text": "*Seite an Seite mit Dain betrete ich die Spielhalle in der Einkaufsstraße.*"
     },
     "date_dain_arcade": {
         "name": "{name}",
@@ -293,7 +293,7 @@
     },
     "date_dain_arcade_2": {
         "name": "Dain",
-        "text": "Na, hier gehen wir nicht einfach vorbei. Punktevette! Wer verliert, gibt nachher ein kaltes Getränk aus!"
+        "text": "Na, hier gehen wir nicht einfach vorbei. Punktewette! Wer verliert, gibt nachher ein kaltes Getränk aus!"
     },
     "date_dain_arcade_2_b": {
         "name": "{name}",
@@ -305,11 +305,11 @@
     },
     "date_dain_arcade_3_b": {
         "name": "Dain",
-        "text": "Verpasse keinen Höhepunkt! *Vor einer Knopfmaschine drückt Dain ihren Arm fest gegen meinen und schlägt die Noten. Die Kombination setzt sich bis zur letzten Note fort.*"
+        "text": "Beim Refrain bloß keinen Takt verpassen! *Vor dem Spielautomaten drückt sich Dain dicht an meinen Arm und haut die Tasten herunter. Die Kombo hält bis zum letzten Ton.*"
     },
     "date_dain_arcade_3_c": {
         "name": "Dain",
-        "text": "*Als das Ergebnisfenster aufgeht, packt Dain mir vor Begeisterung mit beiden Händen die Schulter und jubelt.* Full Kombo geschafft! Hast du eben meine Hände gesehen?"
+        "text": "*Als der Ergebnisbildschirm erscheint, packt mich Dain vor Begeisterung mit beiden Händen an der Schulter und jubelt.* Perfekte Kombo! Hast du gesehen, wie schnell meine Hände waren?"
     },
     "date_dain_rhythm": {
         "name": "Dain",
@@ -349,7 +349,7 @@
     },
     "date_dain_shop_3_b": {
         "name": "Dain",
-        "text": "*Obwohl sie absichtlich große Schritte macht, hinkt ihr rechtes Bein bei jedem Schritt leicht nach.* Frag mich noch ein einziges Mal, ob alles okay ist, dann lass ich dich echt stehen und geh vor."
+        "text": "*Obwohl sie absichtlich große Schritte macht, hinkt ihr rechtes Bein bei jedem Schritt leicht nach.* Frag mich noch ein einziges Mal, ob alles gut ist, dann lass ich dich echt stehen und geh vor."
     },
     "date_dain_end": {
         "name": "{name}",
@@ -432,7 +432,7 @@
     },
     "date_dain_high_2": {
         "name": "Dain",
-        "text": "*Sie holt ein neues Schweißband hervor und legt es mir selbst ums Handgelenk. Ihre warmen Fingerspitzen streifen die Innenseite meines Handgelenks.* So, Partner-Item ausgerüstet! Lass uns heute den ganzen Tag mit voller Power verbringen."
+        "text": "*Sie holt ein neues Schweißband hervor und legt es mir selbst ums Handgelenk. Ihre warmen Fingerspitzen streifen die Innenseite meines Handgelenks.* So, Partner-Armband angelegt! Heute geben wir den ganzen Tag lang Vollgas!"
     },
     "date_dain_tentative_1": {
         "name": "Dain",
@@ -452,11 +452,11 @@
     },
     "day4_caught_fallout_2": {
         "name": "Seoyeon",
-        "text": "Ich lasse das mit unseren überlappenden Verabredungen von gestern nicht durchgehen, als wäre nichts gewesen. Sag zuerst ehrlich, wen du heute zu treffen vorhast."
+        "text": "Ich lasse das mit unseren sich überschneidenden Verabredungen von gestern nicht durchgehen, als wäre nichts gewesen. Sag zuerst ehrlich, wen du heute treffen willst."
     },
     "day4_caught_fallout_3": {
         "name": "{name}",
-        "text": "*Die Zahl im Gruppenchat sinkt, doch Yuna schickt keinerlei Antwort. Gleich darauf erscheint eine kurze Nachricht von Dain: „Wenn du mich heute treffen willst, leg zuerst eine klare Uhrzeit fest.“ Ich schlucke trocken und blicke wieder auf die überlappenden Termine im Kalender.*"
+        "text": "*Die Zahl im Gruppenchat sinkt, doch Yuna schickt keinerlei Antwort. Gleich darauf erscheint eine kurze Nachricht von Dain: „Wenn du mich heute treffen willst, leg zuerst eine klare Uhrzeit fest.“ Ich schlucke trocken und blicke wieder auf die doppelten Termine im Kalender.*"
     },
     "day4_caught_fallout_4": {
         "name": "{name}",
@@ -464,7 +464,7 @@
     },
     "day4_harem_fallout_1": {
         "name": "Seoyeon",
-        "text": "*Oben im Gruppenchat erscheint Seoyeons Nachricht.* Nur weil wir es gestern vor Ort lachend abgetan haben, sind die Verabredungen, die du dir überlappend ausgemacht hast, noch nicht alle geklärt."
+        "text": "*Oben im Gruppenchat erscheint Seoyeons Nachricht.* Nur weil wir es gestern vor Ort weggelacht haben, sind die Termine, die du dir doppelt gelegt hast, noch lange nicht aus der Welt."
     },
     "day4_harem_fallout_2": {
         "name": "Seoyeon",
@@ -476,7 +476,7 @@
     },
     "day4_harem_fallout_4": {
         "name": "{name}",
-        "text": "*Im Gruppenchat schreibe ich, dass ich die Zeiten für heute noch kläre, und trete mit dem dunklen Bildschirm in der Hand vor die Tür.*"
+        "text": "*Im Gruppenchat antworte ich, dass ich die Uhrzeiten für heute noch einmal ordne und Bescheid gebe. Mit schwerem Gefühl und dem Handy noch in der Hand trete ich vor die Haustür.*"
     },
     "date_seo_skip": {},
     "date_yuna_skip": {},

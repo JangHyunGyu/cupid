@@ -60,7 +60,7 @@
     },
     "confess_seo_yes_4": {
         "name": "{name}",
-        "text": "*Seoyeon bei sich untere Lippe, unfähig, die Worte herauszubekommen. Zerfetzte Atemzüge steigen und fallen entlang ihres geröteten Ausschnitt-Bereichs.*"
+        "text": "*Seoyeon beißt sich auf die Unterlippe und bringt kein Wort heraus. Über ihren geröteten Hals geht ihr Atem schnell und flach.*"
     },
     "confess_seo_yes_5": {
         "name": "{name}",
@@ -140,7 +140,7 @@
     },
     "confess_yuna_5": {
         "name": "{name}",
-        "text": "*Als ich neben Yuna sitze, sinkt die Sofakissen und unsere Schultern berühren sich.*"
+        "text": "*Als ich mich neben Yuna setze, gibt das Sofakissen nach, und unsere Schultern berühren sich.*"
     },
     "confess_yuna_choice": {
         "name": "{name}",
@@ -246,7 +246,7 @@
     },
     "confess_dain_4": {
         "name": "Dain",
-        "text": "Ich bin um die Uhrzeit nicht zum Trainieren hergekommen. Aber ist es okay, wenn ich einen Ball festhalte? Mit leeren Händen vor dir zu stehen lässt meine Fingerspitzen zittern. *Sie drückt einen Volleyball fest an ihre Brust.*"
+        "text": "Ich bin um die Uhrzeit nicht zum Trainieren hergekommen. Aber darf ich wenigstens einen Ball festhalten? Mit leeren Händen vor dir zu stehen lässt meine Fingerspitzen zittern. *Sie drückt einen Volleyball fest an ihre Brust.*"
     },
     "confess_dain_5": {},
     "confess_dain_choice": {
@@ -289,7 +289,7 @@
     },
     "confess_dain_yes_7": {
         "name": "{name}",
-        "text": "*Unter dem orangen Licht der stillen Turnhalle reichen Dains kurzer Atem und ihre Wärme bis an mein Kinn.*"
+        "text": "*Unter dem orangen Licht der stillen Turnhalle spüre ich Dains Nähe und ihren warmen Atem ganz unmittelbar.*"
     },
     "confess_dain_yes_8": {
         "name": "Dain",
@@ -297,7 +297,7 @@
     },
     "confess_dain_yes_8_b": {
         "name": "{name}",
-        "text": "*Der Volleyball auf dem Boden stößt an meinen Turnschuh und rollt zur Seite, aber Dain denkt nicht einmal daran, ihm nachzugehen.*"
+        "text": "*Der Volleyball auf dem Boden stößt an meinen Hallenschuh und rollt zur Seite, aber Dain denkt nicht einmal daran, ihm nachzugehen.*"
     },
     "confess_dain_yes_9": {
         "name": "Dain",
@@ -313,7 +313,7 @@
     },
     "confess_dain_yes_10_b": {
         "name": "Dain",
-        "text": "*Statt den Ball vom Boden aufzuheben, packt sie einmal fest meine Hemdvorderseite, lässt wieder los und lächelt mich mit zu schmalen Halbmonden geschlossenen Augen strahlend an.* Bleib morgen beim Schulfest auch unbedingt an meiner Seite."
+        "text": "*Statt den Ball vom Boden aufzuheben, packt sie einmal fest mein Hemd, lässt wieder los und lächelt mich mit zu schmalen Halbmonden geschlossenen Augen strahlend an.* Bleib morgen beim Schulfest auch unbedingt an meiner Seite."
     },
     "confess_dain_no_1": {
         "name": "{name}",
@@ -357,7 +357,7 @@
     },
     "confess_dain_yes_low_1": {
         "name": "Dain",
-        "text": "*Mit starrem Gesicht rückt Dain den Riemen der Balltasche zurecht.* Das nehme ich noch nicht an. Geh für heute."
+        "text": "*Mit erstarrter Miene stößt Dain mit der Schuhspitze leicht gegen den Boden.* Das nehme ich noch nicht an. Geh für heute."
     },
     "confess_seo_yes_neg": {
         "name": "Seoyeon",
@@ -369,6 +369,6 @@
     },
     "confess_dain_yes_neg": {
         "name": "Dain",
-        "text": "*Mit erkaltetem Gesicht rückt Dain den Riemen der Balltasche zurecht.* Tut mir leid, aber das will ich jetzt kein bisschen von dir hören."
+        "text": "*Mit eisigem Gesicht tritt Dain einen Schritt zurück.* Tut mir leid, aber das will ich jetzt kein bisschen von dir hören."
     }
 }

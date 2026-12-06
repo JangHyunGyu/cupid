@@ -9,7 +9,7 @@
     },
     "hidden_nurse_d3_low": {
         "name": "School Nurse",
-        "text": "*The school nurse stands by the door without pulling out the counseling chair.* It's hard to keep a private session going right now. If you need something, come during official counseling hours."
+        "text": "*The school nurse stands by the door without pulling out the counseling chair.* I can't keep a private session going right now. If you need something, come during official counseling hours."
     },
     "hidden_nurse_d3_neg": {
         "name": "School Nurse",
@@ -54,7 +54,7 @@
     },
     "morning3_seo_gate_warm_4": {
         "name": "Seoyeon",
-        "text": "{name}, catch your breath first. We're fine even if we walk slowly. *Seoyeon slows her steps to match my breathing. A soap scent spreads between our brushing sleeves.*"
+        "text": "{name}, catch your breath first. There's no rush. *Seoyeon slows her steps to match my breathing. A soap scent drifts between our brushing sleeves.*"
     },
     "morning3_seo_gate_2": {
         "name": "Seoyeon",
@@ -98,7 +98,7 @@
     },
     "morning3_yuna_gate_1": {
         "name": "{name}",
-        "text": "*In the shade of the zelkova tree beside the gate, Yuna stands with lowered lashes, quietly looking down at the tips of her shoes.*"
+        "text": "*In the shade of the zelkova tree beside the gate, Yuna stands with lowered lashes, looking down at the tips of her shoes.*"
     },
     "morning3_yuna_gate_warm_1": {
         "name": "{name}",
@@ -142,7 +142,7 @@
     },
     "morning3_yuna_gate_7": {
         "name": "Yuna",
-        "text": "Eat slowly while we walk. Give me the empty wrapper. *Yuna watches the side of my face as I eat the bread she split, takes the empty bag, and folds it.*"
+        "text": "Take your time eating while we walk. Give me the empty wrapper. *Yuna watches the side of my face as I eat the bread she split, takes the empty bag, and folds it.*"
     },
     "morning3_yuna_gate_cold_1": {
         "name": "{name}",
@@ -166,7 +166,7 @@
     },
     "morning3_dain_gate_warm_3": {
         "name": "Dain",
-        "text": "{name}, hold my arm. You won't get out of breath at this pace, right? *Dain hooks her elbow through my arm and matches my stride.*"
+        "text": "{name}, hold my arm. You won't get out of breath at this pace, right? *Dain hooks her arm through mine and matches my stride.*"
     },
     "morning3_dain_gate_2": {
         "name": "Dain",
@@ -174,7 +174,7 @@
     },
     "morning3_dain_gate_3": {
         "name": "Dain",
-        "text": "Here, grab my hand! It's only fun if we hit the start together. *Dain holds out her palm and lowers her body like she's set on a track.*"
+        "text": "Here, grab my hand! It's only fun if we cross the gate together before the bell! *Dain holds out her palm and lowers her stance like she's set on a track.*"
     },
     "morning3_dain_gate_4": {
         "name": "{name}",
@@ -202,7 +202,7 @@
     },
     "morning3_classroom_1": {
         "name": "{name}",
-        "text": "*Opening the back door of the classroom as the warning bell fades, I step inside. While I set my bag down at my desk, a few glances around the room quietly brush past me.*"
+        "text": "*Opening the back door of the classroom as the warning bell fades, I step inside. While I set my bag down at my desk, a few eyes around the room flick over to me.*"
     },
     "morning3_react_seo_1": {
         "name": "Dain",
@@ -243,7 +243,7 @@
     },
     "hidden_homeroom_d3_1": {
         "name": "{name}",
-        "text": "*Break time after morning assembly and first period, I quietly slide open the empty classroom door.* Teacher, you were in here alone? *At the lectern, her fountain pen halts over the manuscript pages.*"
+        "text": "*During break after morning assembly and first period, I slide open the empty classroom door.* Ma'am, you're in here alone? *At the lectern, her fountain pen halts over the manuscript pages.*"
     },
     "hidden_homeroom_d3_3": {
         "name": "{name}",
@@ -285,15 +285,15 @@
     },
     "hidden_homeroom_d3_reveal_1": {
         "name": "Homeroom Teacher",
-        "text": "*The tension leaves the homeroom teacher's shoulders.* Too embarrassing to offer as a novel, and I've held on too long to call it a simple exercise. It's already been 7 years."
+        "text": "*The tension leaves the homeroom teacher's shoulders.* Too embarrassing to call it a novel, and I've held onto it too long to call it just a draft. It's been seven years already."
     },
     "hidden_homeroom_d3_reveal_1_b": {
         "name": "{name}",
-        "text": "7 years?"
+        "text": "Seven years?"
     },
     "hidden_homeroom_d3_reveal_1_c": {
         "name": "Homeroom Teacher",
-        "text": "Yeah, 7 years. I wrote the first line back when I was in creative writing in college."
+        "text": "Yeah, seven years. I wrote the first line back when I was in creative writing in college."
     },
     "hidden_homeroom_d3_reveal_1_d": {
         "name": "{name}",
@@ -313,7 +313,7 @@
     },
     "hidden_homeroom_d3_reveal_2_b": {
         "name": "Homeroom Teacher",
-        "text": "I thought I'd forget it once I settled in at school. But every time I moved a drawer, this stack always came along."
+        "text": "I thought I'd forget it once I settled in at school. But every time I moved desks, this stack always came along."
     },
     "hidden_homeroom_d3_reveal_2_c": {
         "name": "{name}",
@@ -329,7 +329,7 @@
     },
     "hidden_homeroom_d3_reveal_2_f": {
         "name": "{name}",
-        "text": "*Choosing her words for a moment, the homeroom teacher slowly leans back against her chair.*"
+        "text": "*Choosing her words for a moment, the homeroom teacher leans back against her chair.*"
     },
     "hidden_homeroom_d3_reveal_3": {
         "name": "Homeroom Teacher",
@@ -365,7 +365,7 @@
     },
     "hidden_homeroom_d3_reveal_4_f": {
         "name": "{name}",
-        "text": "*Even after finishing evenly, the tension lingers—the homeroom teacher slowly fingers a cardigan button with her thumb.*"
+        "text": "*Even after finishing evenly, the tension lingers—the homeroom teacher fiddles with a cardigan button with her thumb.*"
     },
     "hidden_homeroom_d3_reveal_4_g": {
         "name": "{name}",
@@ -390,7 +390,7 @@
     },
     "hidden_homeroom_d3_reveal_choice_a": {
         "name": "Homeroom Teacher",
-        "text": "*Keeping her head down for a moment, she slowly lifts her eyes, her gaze softening.* Calling it persistence suddenly makes it feel less pathetic."
+        "text": "*Keeping her head down for a moment, she lifts her eyes, her gaze softening.* Calling it persistence suddenly makes it feel less pathetic."
     },
     "hidden_homeroom_d3_reveal_choice_b": {
         "name": "Homeroom Teacher",
@@ -418,7 +418,7 @@
     },
     "hidden_homeroom_d3_reveal_6_e": {
         "name": "{name}",
-        "text": "*Falling silent for a moment, the homeroom teacher smooths her cardigan sleeve and quietly steadies her breath.*"
+        "text": "*Falling silent for a moment, the homeroom teacher smooths her cardigan sleeve and steadies her breath.*"
     },
     "hidden_homeroom_d3_reveal_6_f": {
         "name": "Homeroom Teacher",
@@ -453,7 +453,7 @@
     },
     "hidden_nurse_d3_1_b": {
         "name": "School Nurse",
-        "text": "*The school nurse looks up from the charts she was sorting, draws her gown closed, and stands.* Oh, back again? Where are you hurt today?"
+        "text": "*The school nurse looks up from the charts she was sorting, straightens her white coat, and stands.* Oh, back again? Where are you hurt today?"
     },
     "hidden_nurse_d3_1_c": {
         "name": "{name}",
@@ -506,11 +506,11 @@
     },
     "hidden_nurse_d3_5_h": {
         "name": "{name}",
-        "text": "*The school nurse quietly runs her fingers along the handle of her mug resting at the corner of the desk.*"
+        "text": "*The school nurse traces her fingers along the handle of her mug resting at the corner of the desk.*"
     },
     "hidden_nurse_d3_5_i": {
         "name": "School Nurse",
-        "text": "From what I'm hearing, this sounds like a love consultation."
+        "text": "From what I'm hearing, this sounds like relationship trouble."
     },
     "hidden_nurse_d3_5_j": {
         "name": "{name}",
@@ -542,7 +542,7 @@
     },
     "hidden_nurse_d3_choice1": {
         "name": "{name}",
-        "text": "*Her profile, hands slipped into the pockets of her gown, is unusually still.*",
+        "text": "*Her profile, hands slipped into the pockets of her white coat, is unusually still.*",
         "choices": [
             "What happened back then?",
             "You don't have to tell me if it's hard to talk about.",
@@ -571,11 +571,11 @@
     },
     "hidden_nurse_d3_6_c": {
         "name": "School Nurse",
-        "text": "I wanted to be a good nurse to everyone, and because of that greed, I ended up wearing away first."
+        "text": "I wanted to be a good nurse to everyone, and spreading myself that thin just wore me down first."
     },
     "hidden_nurse_d3_6_d": {
         "name": "{name}",
-        "text": "So is that why you ended up quitting the hospital? *She touches the drawer handle, then quietly draws her hand back.*"
+        "text": "So is that why you ended up quitting the hospital? *She touches the drawer handle, then draws her hand back.*"
     },
     "hidden_nurse_d3_6_e": {
         "name": "School Nurse",
@@ -612,7 +612,7 @@
     },
     "hidden_nurse_d3_8_h": {
         "name": "{name}",
-        "text": "Miss, just a moment. *I can't bring myself to open the door, and I turn. The rustle of paper inside the drawer stops.*"
+        "text": "Ma'am, wait a second. *I can't bring myself to open the door, and I turn. The rustle of paper inside the drawer stops.*"
     },
     "hidden_nurse_d3_choice2": {
         "name": "{name}",
@@ -657,7 +657,7 @@
     },
     "hidden_nurse_d3_9_f": {
         "name": "{name}",
-        "text": "*Open time slots for the infirmary and the counseling room are listed side by side on the sheet. I pick up a pen and quietly circle one blank slot.*"
+        "text": "*Open time slots for the infirmary and the counseling room are listed side by side on the sheet. I pick up a pen and circle one of the blank slots.*"
     },
     "hidden_nurse_d3_11": {
         "name": "School Nurse",
@@ -693,7 +693,7 @@
     },
     "morning3_date_seo_decline": {
         "name": "{name}",
-        "text": "This weekend might be tough for me. *When I turn down Seoyeon's offer, she quietly lowers her eyes. As I step back in from the hallway, Dain, who'd been watching through the doorway, briskly twists open her water bottle cap.*"
+        "text": "This weekend might be tough for me. *When I turn down Seoyeon's offer, she lowers her eyes. As I step back in from the hallway, Dain, who'd been watching through the doorway, briskly twists open her water bottle cap.*"
     },
     "morning3_date_dain_1": {
         "name": "Dain",
@@ -709,8 +709,8 @@
         "choices": [
             "Sure, let's do it",
             "This weekend might be tough.",
-            "Since you’re asking that hard, I’ll go.",
-            "Make it fun, and you’ve got a deal."
+            "Since you're asking so nicely, I'll go.",
+            "Make it fun, and you've got a deal."
         ]
     },
     "morning3_date_dain_accept": {
@@ -731,7 +731,7 @@
     },
     "morning3_date_yuna_1": {
         "name": "{name}",
-        "text": "*Just before lunch, Yuna quietly comes over and sets a neatly folded note on my desk. Seoyeon and Dain both look at her fingertips.*"
+        "text": "*Just before lunch, Yuna slips over and sets a neatly folded note on my desk. Seoyeon and Dain both look at her fingertips.*"
     },
     "morning3_date_yuna_1_b": {
         "name": "Seoyeon",
@@ -739,7 +739,7 @@
     },
     "morning3_date_yuna_2": {
         "name": "{name}",
-        "text": "*The unfolded note is written neatly in pale violet ink: 'This weekend, the used bookshop in the alley. Even if you have other plans, come if you want to be on my side. I'll wait.'*"
+        "text": "*The unfolded note is written neatly in pale violet ink: 'This weekend, the used bookshop in the alley. Even if you have other plans, come if you want to spend it with me. I'll wait.'*"
     },
     "morning3_date_yuna_choice": {
         "name": "Yuna",
@@ -757,18 +757,18 @@
     },
     "morning3_date_yuna_accept_cool": {
         "name": "Yuna",
-        "text": "*Her fingertips stop on the edge of the paper after reading the reply. Folding the note into her pocket, she murmurs low.* ...That wasn't why I asked you. Anyway, I'll wait at the used bookshop this weekend."
+        "text": "*Her fingertips stop on the edge of the paper after reading the reply. Folding the note into her pocket, she murmurs low.* ...That wasn't what I meant when I asked you. Anyway, I'll wait at the used bookshop this weekend."
     },
     "morning3_date_yuna_decline": {
         "name": "{name}",
-        "text": "*I write the refusal on the back of the note and set it on the book. Yuna slips her bookmark in first, and only then looks quietly down at that short sentence.*"
+        "text": "*I write the refusal on the back of the note and set it on the book. Yuna slips her bookmark in first, and only then looks down at that short sentence.*"
     },
     "morning3_check_multiple": {},
     "morning3_multi_from_seo": {},
     "morning3_multi_from_dain": {},
     "morning3_set_multiple": {
         "name": "{name}",
-        "text": "*Dates overlapping on one weekend. I can't bring myself to decide who to ask for understanding first, so I close the calendar on my phone.*"
+        "text": "*Overlapping plans all on the same weekend. I can't bring myself to decide who to let down first, so I close the calendar on my phone.*"
     },
     "morning3_multi_from_yuna": {},
     "morning3_end": {

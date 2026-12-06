@@ -5,11 +5,11 @@
     },
     "lunch3_start_2_b": {
         "name": "Dain",
-        "text": "Ich darf zuerst von der Eierrolle probieren, oder? Nur mal kosten! *Dains Stäbchen greifen einen halben Moment vor Yunas zu. Bevor Seoyeon ihre eigenen hebt, betrachtet sie still Dain gegenüber.*"
+        "text": "Ich darf zuerst vom gerollten Omelett probieren, oder? Nur mal kosten! *Dains Stäbchen greifen einen halben Moment vor Yunas zu. Bevor Seoyeon ihre eigenen hebt, betrachtet sie still Dain gegenüber.*"
     },
     "lunch3_meal_1": {
         "name": "Dain",
-        "text": "Oh, genau richtig gewürzt! Greifen Sie auch zu, Frau Präsidentin. Nur weil Sie zuerst den Platz neben ihm hatten, dürfen Sie nicht sämtliche Beilagen für sich beanspruchen."
+        "text": "Oh, genau richtig gewürzt! Greifen Sie auch zu, Frau Schülersprecherin. Nur weil Sie zuerst den Platz neben ihm hatten, dürfen Sie nicht sämtliche Beilagen für sich beanspruchen."
     },
     "lunch3_meal_2": {
         "name": "{name}",
@@ -17,15 +17,15 @@
     },
     "lunch3_meal_3": {
         "name": "Seoyeon",
-        "text": "*Seoyeon nimmt ein Stück Eierrolle aus meiner Brotdose und probiert es.* Ich will niemandes Mittagessen monopolisieren. Gut gewürzt, aber die Form fällt etwas auseinander. Sechs Punkte."
+        "text": "*Seoyeon nimmt ein Stück Omelett aus meiner Lunchbox und probiert es.* Ich will niemandes Mittagessen monopolisieren. Gut gewürzt, aber die Form fällt etwas auseinander. Sechs Punkte."
     },
     "lunch3_meal_4": {
         "name": "{name}",
-        "text": "Benot die Mittagsbeilagen von jemand anderem nicht so kalt."
+        "text": "Benote doch die Beilagen eines anderen nicht so eiskalt."
     },
     "lunch3_meal_5": {
         "name": "Seoyeon",
-        "text": "*Seoyeons Mundwinkel ziehen sich ärgerlich nach oben.* 6 von 10 ist nach meinen Maßstäben schon ziemlich großzügig, oder?"
+        "text": "*Seoyeons Mundwinkel ziehen sich leicht verärgert hoch.* Sechs von zehn ist nach meinen Maßstäben schon ziemlich großzügig, oder?"
     },
     "lunch3_meal_6": {
         "name": "{name}",
@@ -33,7 +33,7 @@
     },
     "lunch3_meal_7": {
         "name": "{name}",
-        "text": "Yuna, die eingeschnittene Wurst habe ich mir am meisten aufgehoben."
+        "text": "Yuna, die eingeschnittene Wurst habe ich mir extra bis zuletzt aufgehoben."
     },
     "lunch3_meal_7_b": {
         "name": "Yuna",
@@ -45,7 +45,7 @@
     },
     "lunch3_meal_10_b": {
         "name": "{name}",
-        "text": "*Im sonst geleerten Fach liegt nur noch ein einziges goldbraunes Stück Eierrolle, über dem nun drei Paar Stäbchen angespannt in der Luft verharren.*"
+        "text": "*Im sonst geleerten Fach liegt nur noch ein einziges goldbraunes Stück gerolltes Omelett, über dem nun drei Paar Stäbchen angespannt in der Luft verharren.*"
     },
     "lunch3_meal_10_c": {},
     "lunch3_meal_10_d": {},
@@ -75,7 +75,7 @@
     "lunch3_seo_skin_check": {},
     "lunch3_seo_skin_1": {
         "name": "Seoyeon",
-        "text": "Warte, da ist etwas bei deinem Mund. Beweg dich nicht. *Seoyeon beugt sich vor, nimmt meinen Kinn und entfernt den Reiskorn neben meinen Lippen.*"
+        "text": "Warte, da klebt etwas an deinem Mund. Beweg dich nicht. *Seoyeon beugt sich vor, hält mein Kinn leicht fest und nimmt das Reiskorn neben meinen Lippen ab.*"
     },
     "lunch3_seo_skin_2": {
         "name": "Seoyeon",
@@ -109,7 +109,7 @@
     },
     "lunch3_seo_chase_dain_2": {
         "name": "Dain",
-        "text": "*Vor dem Wasserspender im Flur bleibt Dain stehen, nestelt nur an der Flasche und dreht sich um.* Warum bist du mir nach. Statt mit der Schülersprecherin fertig zu essen."
+        "text": "*Vor dem Wasserspender im Flur bleibt Dain stehen, nestelt nur an der Flasche und dreht sich um.* Warum bist du mir nachgelaufen, statt mit der Schülersprecherin fertig zu essen?"
     },
     "lunch3_seo_chase_dain_2b": {
         "name": "Dain",
@@ -138,7 +138,7 @@
     "lunch3_dain_skin_check": {},
     "lunch3_dain_skin_1": {
         "name": "Dain",
-        "text": "Du lässt mir etwas so Leckeres schmecken. Darf ich dich umarmen? *Dain steht von ihrem Platz auf und drängt sich an mich, indem sie mich am Hals greift, bevor sie meine Antwort hört.*"
+        "text": "Du lässt mir etwas so Leckeres schmecken. Darf ich dich umarmen? *Dain steht von ihrem Platz auf, fällt mir um den Hals und drückt sich an mich, noch bevor ich antworten kann.*"
     },
     "lunch3_dain_skin_3": {
         "name": "Dain",
@@ -184,7 +184,7 @@
     },
     "lunch3_yuna_witness_1": {
         "name": "Seoyeon",
-        "text": "Du bedenkst sie direkt vor mir und guckst dann noch so vorsichtig. Was soll ich dann sein. Iss in Ruhe, ohne dir Gedanken zu machen."
+        "text": "Du kümmerst dich direkt vor mir so um sie und schaust dann auch noch so betreten. Wie steh ich denn dann da? Iss ruhig, ohne dir Gedanken zu machen."
     },
     "lunch3_yuna_witness_2": {
         "name": "{name}",
@@ -294,14 +294,14 @@
     },
     "lunch3_expose_14": {
         "name": "Minsu",
-        "text": "*Er zieht mich leicht am Ellbogen und stößt ein Seufzen aus.* Alter, du steckst richtig tief drin. Wie viele Verabredungen hast du auf ein einziges Wochenende gepackt? Mach wenigstens schnell reinen Tisch!"
+        "text": "*Er zieht mich leicht am Ellbogen und stößt ein Seufzen aus.* Mann, du steckst echt tief drin. Wie viele Verabredungen hast du auf ein einziges Wochenende gepackt? Mach wenigstens schnell reinen Tisch!"
     },
     "lunch3_expose_choice": {
         "name": "{name}",
         "text": "*Als ich meinen Blick von Minsu wieder zu meinem Platz richte, bohren sich die eisigen Augen aller drei direkt in mich. Was soll ich jetzt bloß sagen?*",
         "choices": [
             "Es tut mir leid. Ich mag euch alle und konnte deshalb nicht ablehnen.",
-            "Die Uhrzeiten sind verschieden, also müsste es doch okay sein, oder?",
+            "Die Uhrzeiten überschneiden sich nicht, also müsste das doch gehen, oder?",
             "Den Platz verlassen"
         ]
     },
@@ -340,7 +340,7 @@
     },
     "lunch3_expose_excuse_1": {
         "name": "{name}",
-        "text": "Da sich die Uhrzeiten nicht überschnitten haben, dachte ich, es wäre in Ordnung, euch nacheinander zu treffen."
+        "text": "Da sich die Uhrzeiten nicht überschnitten haben, dachte ich, es geht schon, euch nacheinander zu treffen."
     },
     "lunch3_expose_excuse_2": {
         "name": "Seoyeon",
@@ -368,7 +368,7 @@
     },
     "lunch3_expose_run_2": {
         "name": "{name}",
-        "text": "*Aus dem Klassenzimmer höre ich nur das Quietschen von Stühlen. Niemand folgt mir hinaus. Den ganzen Nachmittag im Unterricht sitze ich unter dem Schreibtisch und schalte meinen Handybildschirm immer wieder ein und aus.*"
+        "text": "*Aus dem Klassenzimmer höre ich nur das Quietschen von Stühlen. Niemand folgt mir hinaus. Den ganzen Nachmittagsunterricht über schalte ich nur unter dem Tisch immer wieder mein Handy ein und aus.*"
     },
     "lunch3_share_1": {
         "name": "{name}",
@@ -376,11 +376,11 @@
     },
     "lunch3_share_cool": {
         "name": "{name}",
-        "text": "*Ich teile das letzte Stück Eierrolle in drei Teile. Über den zusammengeschobenen Schultischen liegt nur kurzes Schweigen, kein Lachen folgt.*"
+        "text": "*Ich teile das letzte Stück Omelett in drei Teile. Über den zusammengeschobenen Schultischen liegt nur kurzes Schweigen, kein Lachen folgt.*"
     },
     "lunch3_share_neg": {
         "name": "{name}",
-        "text": "*Die zerschnittene Eierrolle bleibt in der Mitte der Lunchbox. Niemand bewegt die Stäbchen, und eine hat den Deckel schon zugemacht.*"
+        "text": "*Das zerschnittene Omelettstück bleibt in der Mitte der Lunchbox. Niemand bewegt die Stäbchen, und eine hat den Deckel schon zugemacht.*"
     },
     "lunch3_share_solo": {
         "name": "{name}",
@@ -402,7 +402,7 @@
     },
     "lunch3_give_seo_dain_low": {
         "name": "Dain",
-        "text": "*Dain isst ihr Brot auf und dreht den Flaschendeckel zu.* Ich bin schon satt, ist okay."
+        "text": "*Dain isst ihr Brot auf und dreht den Flaschendeckel zu.* Ich bin schon satt, passt schon."
     },
     "lunch3_give_seo_3_check": {},
     "lunch3_give_seo_yuna_affinity": {},
@@ -450,7 +450,7 @@
     },
     "lunch3_give_yuna_dain_low": {
         "name": "Dain",
-        "text": "*Dain steckt die leere Flasche ins Seitenfach der Tasche.* Mir geht's gut, iss ruhig viel."
+        "text": "*Dain steckt die leere Flasche ins Seitenfach der Tasche.* Mir geht's gut, iss ruhig ordentlich."
     },
     "lunch3_give_seo_dain_neg": {
         "name": "{name}",

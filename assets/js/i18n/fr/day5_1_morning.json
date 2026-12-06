@@ -40,7 +40,7 @@
     },
     "morning5_caught_teacher_lie": {
         "name": "Professeure principale",
-        "text": "*Le regard de la professeure principale passe lentement de mon visage à l'heure enregistrée dans l'appli.* Ça ne tient pas. N'ajoute pas des mots juste pour te sortir de là maintenant. Quand tu y verras plus clair, on en reparlera pendant le temps de consultation de l'école."
+        "text": "*Le regard de la professeure principale passe lentement de mon visage à l'heure enregistrée dans l'appli.* Ça ne tient pas. N'invente pas d'excuses juste pour te tirer d'affaire maintenant. Quand tu y verras plus clair, on en reparlera au moment des entretiens du lycée."
     },
     "morning5_caught_nurse_honest": {
         "name": "Infirmière",
@@ -181,7 +181,7 @@
     },
     "morning5_seo_note_1_c": {
         "name": "{name}",
-        "text": "*Plusieurs pages d'une nouvelle sont épinglées sur le tableau d'affichage du club de littérature. Le titre est 'À la personne que j'ai rencontrée à la bibliothèque.' L'encre lavande familière et une petite miette de pain sur un coin froissé attirent mon regard.*"
+        "text": "*Plusieurs pages d'une nouvelle sont épinglées sur le tableau d'affichage du club littéraire. Elle s'intitule « À la personne rencontrée à la bibliothèque ». L'encre lavande familière et une petite miette de pain sur un coin froissé attirent mon regard.*"
     },
     "morning5_yuna_story_1": {
         "name": "{name}",
@@ -189,7 +189,7 @@
     },
     "morning5_yuna_story_2": {
         "name": "{name}",
-        "text": "*Mes yeux atteignent la dernière phrase du manuscrit. « Quand cette personne a ouvert les yeux, j'étais partie. Je n'ai laissé qu'une note. — Je serai de retour la prochaine fois. » La même encre lavande pâle que celle de la note que j'ai trouvée dans mon casier le premier jour.*"
+        "text": "*Mes yeux atteignent la dernière phrase du manuscrit. « Quand cette personne a ouvert les yeux, j'étais partie. Je n'ai laissé qu'un mot. — La prochaine fois aussi, je serai là. » La même encre lavande pâle que celle du mot trouvé dans mon casier le premier jour.*"
     },
     "morning5_yuna_story_4": {
         "name": "{name}",
@@ -219,11 +219,11 @@
     "morning5_committed_start": {},
     "morning5_committed_seo": {
         "name": "{name}",
-        "text": "*Ce matin, mon bureau est tout à fait vide. En guise de mot secret, Seoyeon croise mon regard à l'avant de la classe, son presse-papiers contre elle, et me sourit. Yuna et Dain me transmettent posément le programme de la fête avant de passer leur chemin.*"
+        "text": "*Ce matin, mon bureau est tout à fait vide. Au lieu d'un mot secret, Seoyeon croise mon regard à l'avant de la classe, son presse-papiers contre elle, et me sourit. Yuna et Dain me transmettent posément le programme de la fête avant de passer leur chemin.*"
     },
     "morning5_committed_yuna": {
         "name": "{name}",
-        "text": "*Près de la fenêtre, Yuna tripote le marque-page lavande pâle et hoche la tête discrètement. Seoyeon et Dain ne me disent que brièvement ce qui doit être transmis pour la préparation du festival.*"
+        "text": "*Près de la fenêtre, Yuna tripote le marque-page lavande pâle et hoche la tête discrètement. Seoyeon et Dain ne font que me transmettre brièvement les consignes pour la préparation de la fête.*"
     },
     "morning5_committed_dain": {
         "name": "{name}",
@@ -232,7 +232,7 @@
     "hidden_homeroom_d5_check": {},
     "hidden_homeroom_d5_1": {
         "name": "{name}",
-        "text": "Vous êtes toujours là, madame. Qu'est-ce que cette enveloppe que vous tenez ? *L'enseignante est assise, appuyée contre le devant du bureau des professeurs, tripotant une épaisse enveloppe de document marron.*"
+        "text": "Vous êtes toujours là, madame. Qu'est-ce que cette enveloppe que vous tenez ? *La professeure est assise, appuyée contre l'estrade, tripotant une épaisse enveloppe kraft.*"
     },
     "hidden_homeroom_d5_1_b": {
         "name": "Professeure principale",
@@ -346,7 +346,7 @@
     },
     "hidden_homeroom_d5_correct_6": {
         "name": "Professeure principale",
-        "text": "*Debout près de l'estrade, elle baisse les yeux par-dessus mon épaule et demande tout bas :* ...Tu es déjà arrivé à la dernière page ?"
+        "text": "*Debout près de l'estrade, elle baisse les yeux par-dessus mon épaule et demande tout bas.*"
     },
     "hidden_homeroom_d5_correct_7": {
         "name": "Professeure principale",
@@ -366,11 +366,11 @@
     },
     "hidden_homeroom_d5_correct_11": {
         "name": "{name}",
-        "text": "Oui. Là, je ne lis pas en élève. Je lis comme le premier lecteur qui a suivi votre texte jusqu'au bout."
+        "text": "Oui. Là, je ne vous lis pas en tant qu'élève. Je lis comme le premier lecteur qui a suivi votre texte jusqu'au bout."
     },
     "hidden_homeroom_d5_correct_12": {
         "name": "Professeure principale",
-        "text": "...C'est exactement le genre de lecture dont j'avais besoin. Quand je le regarde seul, je ne vois pas où j'ai perdu le fil. *La professeure pose le presse-papiers qu'elle tenait et me tend le stylo rouge.*"
+        "text": "...C'est exactement le genre de lecture dont j'avais besoin. À se relire toute seule, on ne voit plus où l'on a perdu le fil. *La professeure pose son presse-papiers et me tend le stylo rouge.*"
     },
     "hidden_homeroom_d5_correct_13": {
         "name": "Professeure principale",
@@ -429,7 +429,7 @@
     },
     "hidden_homeroom_d5_6_o": {
         "name": "Professeure principale",
-        "text": "*À la fin, elle ne se retient plus, et le coin de ses lèvres dessine une courbe douce.* ...Tu m'as eue. Oui. Écris-moi au moins une ligne, du moment que c'est franc."
+        "text": "*Finalement, elle n'y tient plus et laisse échapper un petit rire.* ...Tu m'as eue. Oui. Écris-moi au moins une ligne, du moment que c'est franc."
     },
     "hidden_homeroom_d5_6_p": {},
     "hidden_homeroom_d5_6_q": {
@@ -438,7 +438,7 @@
     },
     "hidden_homeroom_d5_6_r": {
         "name": "Professeure principale",
-        "text": "Ta réponse, je la recevrai officiellement lundi, à l'heure du club littéraire. D'ici là, moi aussi, j'essaierai de pousser d'au moins une ligne la fin qui était restée bloquée."
+        "text": "Ta réponse, je la recevrai officiellement lundi, à l'heure du club littéraire. D'ici là, moi aussi, j'essaierai de faire avancer d'au moins une ligne la fin qui était restée bloquée."
     },
     "hidden_homeroom_d5_6_s": {
         "name": "Professeure principale",
@@ -455,7 +455,7 @@
     "hidden_homeroom_d5_7_b": {},
     "hidden_homeroom_d5_7_c": {
         "name": "Professeure principale",
-        "text": "Finis d'abord la fête de l'école, sans regret. La critique, on la reprend lundi, dans la salle du club littéraire."
+        "text": "Profite d'abord de la fête du lycée sans regret. La critique, on la reprendra lundi, dans la salle du club littéraire."
     },
     "hidden_homeroom_d5_8": {
         "name": "Professeure principale",
@@ -498,7 +498,7 @@
     },
     "hidden_nurse_d5_3_b": {
         "name": "{name}",
-        "text": "Je suis venu à l'heure convenue, mais je ne fais pas que compléter votre travail, n'est-ce pas ? Je pensais que vous étiez occupé par l'événement. *La professeure inscrit la date et l'heure dans les blancs de la confirmation.*"
+        "text": "Je suis venu à l'heure convenue, mais je ne vous donne pas juste du travail en plus, j'espère ? Je me disais que vous deviez être occupée avec la fête. *L'infirmière inscrit la date et l'heure dans les cases de l'attestation.*"
     },
     "hidden_nurse_d5_3_c": {
         "name": "Infirmière",
@@ -639,7 +639,7 @@
     },
     "morning5_caught_fallout_2": {
         "name": "{name}",
-        "text": "*Yuna part la première par la porte de derrière avec les guides. Dain marche vers la porte avant avec une expression impassible. Même Seoyeon, en train de classer la feuille de présence, ne me tourne jamais le dos.*"
+        "text": "*Yuna sort la première par la porte de derrière avec les guides. Dain se dirige vers la porte avant d'un air impassible. Même Seoyeon, occupée à trier les feuilles de présence, ne tourne pas la tête vers moi.*"
     },
     "morning5_caught_fallout_3": {
         "name": "{name}",
@@ -659,7 +659,7 @@
     },
     "morning5_counteroffer_choice": {
         "name": "{name}",
-        "text": "*Une fois les explications terminées, les deux personnes restées dans la classe attendent en silence ma prochaine parole.*",
+        "text": "*Une fois les explications terminées, les deux personnes restées dans la classe attendent en silence ce que je vais dire.*",
         "choices": [
             "Répondre d'abord à celle à qui j'avais promis en premier",
             "Choisir celle avec qui j'étais hier soir",

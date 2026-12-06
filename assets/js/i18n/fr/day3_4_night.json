@@ -5,7 +5,7 @@
     },
     "night3_start_2": {
         "name": "{name}",
-        "text": "*Dans la chambre éclairée uniquement par la lampe de bureau, je retourne mon téléphone posé face contre table et allume l’écran.*"
+        "text": "*Dans la chambre éclairée uniquement par la lampe de bureau, je retourne mon téléphone posé face contre table et allume l'écran.*"
     },
     "night3_cheat_start_check": {},
     "night3_faithful_check": {
@@ -62,7 +62,7 @@
     },
     "night3_dream_2_b": {
         "name": "{name}",
-        "text": "*Je pose le téléphone à mon chevet. Mon cœur bat lentement pendant que je cherche la première phrase à dire demain matin, en face.*"
+        "text": "*Je pose le téléphone à mon chevet. Je n'arrive pas à trouver le sommeil à force de chercher la première phrase à lui dire demain matin, en face.*"
     },
     "night3_faithful_reflect_1": {
         "name": "{name}",
@@ -70,11 +70,11 @@
     },
     "night3_faithful_reflect_2_b": {
         "name": "{name}",
-        "text": "*Une confirmation apparaît : \"Supprimer cette photo ?\" Mon pouce s'arrête au-dessus du bouton supprimer.*"
+        "text": "*Une confirmation apparaît : « Supprimer cette photo ? » Mon pouce s'arrête au-dessus du bouton Supprimer.*"
     },
     "night3_faithful_reflect_2_c": {
         "name": "{name}",
-        "text": "*Le graffiti couvrant le bureau de Sojeong me traverse l'esprit, tout comme les matins où je me suis détourné.*"
+        "text": "*Les gribouillis qui couvraient le bureau de Sojeong me traversent l'esprit, tout comme les matins où je me suis détourné.*"
     },
     "night3_faithful_reflect_2_d": {
         "name": "{name}",
@@ -82,11 +82,11 @@
     },
     "night3_faithful_reflect_3": {
         "name": "{name}",
-        "text": "*Au lieu du bouton supprimer, je touche Déplacer et je mets la photo dans un nouveau dossier appelé 'Enregistrements'.*"
+        "text": "*Au lieu du bouton Supprimer, je touche Déplacer et je range la photo dans un nouveau dossier nommé « Archives ».*"
     },
     "night3_faithful_reflect_3_b": {
         "name": "{name}",
-        "text": "*La seule façon de me faire pardonner pour les excuses que je n'ai jamais données à Sojeong est d'être honnête avec la personne à mes côtés maintenant.*"
+        "text": "*Les excuses que je n'ai pas pu faire à Sojeong, je ne pourrai plus les lui dire. À la place, je ne veux rien cacher à la personne qui est à mes côtés aujourd'hui.*"
     },
     "night3_faithful_reflect_4": {
         "name": "{name}",
@@ -125,7 +125,7 @@
     },
     "night3_cheat_msg_3_b": {
         "name": "Seoyeon",
-        "text": "*Dans la discussion de Seoyeon, la mention « écrit » clignote longuement avant de s'arrêter sur une courte ligne.* Désolée. Oublie ce que je viens d'envoyer."
+        "text": "*Dans la discussion de Seoyeon, la mention « en train d'écrire » clignote longuement avant de s'arrêter sur une courte ligne.* Désolée. Oublie ce que je viens d'envoyer."
     },
     "night3_cheat_msg_4": {
         "name": "Yuna",
@@ -173,7 +173,7 @@
     },
     "night3_nightmare_4_b": {
         "name": "{name}",
-        "text": "*Tout en bas, dans le fil de Dain, une seule ligne reste suspendue après le petit « mdr » léger ajouté à la fin.*"
+        "text": "*Tout en bas, dans le fil de Dain, une seule ligne reste suspendue après le petit « haha » léger.*"
     },
     "night3_nightmare_5": {
         "name": "{name}",
@@ -202,7 +202,7 @@
     },
     "night3_nightmare_dain": {
         "name": "{name}",
-        "text": "*Dans la zone de texte de Dain je tape : « Désolé de t’avoir laissée te tracasser seule. Je te parle dès demain matin. » Mon pouce s’arrête sur Envoyer.*"
+        "text": "*Dans la zone de texte de Dain je tape : « Désolé de t'avoir laissée te tracasser seule. Je te parle dès demain matin. » Mon pouce s'arrête sur Envoyer.*"
     },
     "night3_nightmare_end": {
         "name": "{name}",
@@ -290,7 +290,7 @@
     },
     "forced_violation_day3_after_teacher": {
         "name": "Professeure principale",
-        "text": "*Elle recule d'un pas, le visage fermé.* Ce que tu viens de faire a clairement franchi la ligne. N'approche plus. Ce sera traité conformément au règlement de l'école.",
+        "text": "*Elle recule d'un pas, le visage fermé.* Ce que tu viens de faire a clairement franchi la ligne. N'approche plus. Ce sera traité conformément au règlement du lycée.",
         "choices": [
             "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
             "Essayer d'expliquer qu'il s'agissait d'un malentendu."
@@ -298,7 +298,7 @@
     },
     "forced_violation_day3_teacher_apologize": {
         "name": "Professeure principale",
-        "text": "*Elle reprend brièvement son souffle.* J'ai entendu tes excuses. Malgré tout, je dois suivre la procédure de l'école, alors ne dis plus rien et sors."
+        "text": "*Elle reprend brièvement son souffle.* J'ai entendu tes excuses. Malgré tout, je dois suivre la procédure du lycée, alors ne dis plus rien et sors."
     },
     "forced_violation_day3_teacher_excuse": {
         "name": "Professeure principale",

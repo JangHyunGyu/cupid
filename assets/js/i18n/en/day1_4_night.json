@@ -1,7 +1,7 @@
 {
     "night_start": {
         "name": "{name}",
-        "text": "*Back home, I hang my still-unfamiliar new uniform on a hanger and stretch out across my mattress.*"
+        "text": "*Back home, I hang up my new uniform and flop onto my bed.*"
     },
     "night_start_3": {
         "name": "{name}",
@@ -17,15 +17,15 @@
     },
     "night_msg_seo_3": {
         "name": "Seoyeon",
-        "text": "Good. I'll have a cold drink ready tomorrow."
+        "text": "Good. I'll bring something cold to drink tomorrow."
     },
     "night_msg_seo_4": {
         "name": "Seoyeon",
-        "text": "Special service for the transfer student."
+        "text": "Special service just for the transfer student."
     },
     "night_msg_seo_5": {
         "name": "{name}",
-        "text": "*Looking back at that final line that popped up over the briefly blinking chat window, a quiet laugh slips out.*"
+        "text": "*Reading that final line over the blinking chat window again, I let out a small laugh.*"
     },
     "night_msg_yuna_1": {
         "name": "Yuna",
@@ -37,19 +37,19 @@
     },
     "night_msg_yuna_3": {
         "name": "{name}",
-        "text": "*While I reread the short, plain line “I'll keep the seat next to me open” over and over, the phone screen slowly dims.*"
+        "text": "*While I reread that short, plain line—“I'll keep the seat next to me open”—over and over, my phone screen dims.*"
     },
     "night_msg_dain_1": {
         "name": "Dain",
-        "text": "Hey, I never dreamed I'd lose a one-shot rock-paper-scissors."
+        "text": "Man, I never thought I'd actually lose a one-shot rock-paper-scissors"
     },
     "night_msg_dain_2": {
         "name": "Dain",
-        "text": "Lunch tomorrow is a rematch, no matter what. Be ready haha"
+        "text": "Lunch tomorrow is a mandatory rematch. Be ready haha"
     },
     "night_msg_dain_3": {
         "name": "Dain",
-        "text": "Ugh, the more I think about the soboro bread I got stuck paying for today, the more it stings. Seriously!"
+        "text": "Ugh, thinking about that soboro bun I got stuck paying for today still stings. Seriously!"
     },
     "night_msg_dain_4": {
         "name": "{name}",
@@ -66,7 +66,7 @@
     },
     "night_hidden_nurse_1": {
         "name": "{name}",
-        "text": "*Just as I go to close the messenger window, an alert pops up from the health app. 'Nurse's office record: Temporary dizziness mild. Drink plenty of water tonight, and do not skip breakfast tomorrow.'*"
+        "text": "*Just as I go to close the messenger window, an alert pops up from the health app. 'Nurse's office record: Mild temporary dizziness. Drink plenty of water tonight, and don't skip breakfast tomorrow.'*"
     },
     "night_hidden_nurse_2": {
         "name": "{name}",
@@ -103,7 +103,7 @@
     },
     "night_yuna_late_4": {
         "name": "{name}",
-        "text": "*The '1' beside my reply quietly vanishes, leaving only the faint smudge of my thumb on the dark locked screen.*"
+        "text": "*The unread '1' beside my reply disappears, leaving only the faint smudge of my thumb on the dark locked screen.*"
     },
     "night_dain_late_1": {
         "name": "Dain",
@@ -111,11 +111,11 @@
     },
     "night_dain_late_2": {
         "name": "Dain",
-        "text": "Don't oversleep tomorrow morning—get to the classroom early, first come first served for the first spot"
+        "text": "Don't oversleep tomorrow morning—get to class early, first come, first served for first in the door"
     },
     "night_dain_late_3": {
         "name": "Dain",
-        "text": "For the record, refusals are absolutely not accepted haha"
+        "text": "FYI, no backing out allowed haha"
     },
     "night_dain_late_4": {
         "name": "{name}",
@@ -135,7 +135,7 @@
     },
     "forced_violation_day1_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*Her gaze behind her glasses turns ice-cold.* Don't think you can let what you just pulled slide. Stay out of my sight for a while, and don't contact me.",
+        "text": "*Her gaze behind her glasses turns ice-cold.* Don't think I'm going to let what you just pulled slide. Stay out of my sight for a while, and don't contact me.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -151,7 +151,7 @@
     },
     "forced_violation_day1_after_yuna": {
         "name": "Yuna",
-        "text": "*She steps back, glaring coldly.* I told you no, and you ignored me to the end. Right now I don't even want to look at you. Don't talk to me again.",
+        "text": "*She steps back, glaring coldly.* I told you no, and you kept pushing anyway. Right now I don't even want to look at you. Don't talk to me again.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -159,7 +159,7 @@
     },
     "forced_violation_day1_yuna_apologize": {
         "name": "Yuna",
-        "text": "*After standing in silence for a long time, she spits out quietly.* One apology doesn't make it like nothing happened. Just go."
+        "text": "*After standing in silence for a long time, she says coldly.* One apology doesn't make it like nothing happened. Just go."
     },
     "forced_violation_day1_yuna_excuse": {
         "name": "Yuna",
@@ -191,7 +191,7 @@
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Homeroom Teacher",
-        "text": "*Taking a short breath, she speaks in a firm tone.* I received your apology. Even so, the necessary procedures will go forward by the rules. Leave for today."
+        "text": "*Taking a short breath, she speaks in a firm tone.* I heard your apology. Even so, this still gets handled by the book. Go home for today."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Homeroom Teacher",
@@ -207,7 +207,7 @@
     },
     "forced_violation_day1_nurse_apologize": {
         "name": "School Nurse",
-        "text": "*She closes the chart and answers firmly.* I'll hear the apology. But the record and report will proceed by the rules. We're ending this conversation here."
+        "text": "*She closes the chart and answers firmly.* I heard your apology. But the record and report will proceed by the rules. We're ending this conversation here."
     },
     "forced_violation_day1_nurse_excuse": {
         "name": "School Nurse",

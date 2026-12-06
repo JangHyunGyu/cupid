@@ -67,7 +67,7 @@
     },
     "after5_farewell_yuna_5": {
         "name": "Yuna",
-        "text": "*Là où la présence de Yuna a disparu, je regarde à nouveau la ligne sur le marque-page. Sous le dernier caractère, l'encre lavande pâle s'est répandue en une douce tache ronde.* ...Que tu aies lu mon histoire, c'était vraiment bien."
+        "text": "*Là où la présence de Yuna a disparu, je regarde à nouveau la ligne sur le marque-page. Sous le dernier caractère, l'encre lavande pâle s'est diffusée en un léger halo rond.* ...Que tu aies lu mon histoire, c'était vraiment bien."
     },
     "after5_farewell_yuna_5b": {
         "name": "{name}",
@@ -149,7 +149,7 @@
     },
     "after5_last_chance_2_d": {
         "name": "{name}",
-        "text": "*Seoyeon, qui s'était arrêtée, se tourne complètement vers moi. Derrière son dos, la banderole de la fête, teintée de rouge, claque une grande fois dans le vent du soir.*"
+        "text": "*Seoyeon, qui s'était arrêtée, se tourne complètement vers moi. Derrière son dos, la banderole de la fête, teintée de rouge, claque fort dans le vent du soir.*"
     },
     "after5_last_chance_2_e": {
         "name": "Seoyeon",
@@ -173,7 +173,7 @@
     },
     "after5_last_chance_2_j": {
         "name": "Seoyeon",
-        "text": "Si tu ne veux toujours pas le prendre, dis-le ici, franchement. Ne me laisse pas attendre à nouveau, en espérant seule. *Seoyeon me regarde sans retirer sa paume tremblante.*"
+        "text": "Si tu ne veux toujours pas la prendre, dis-le ici, franchement. Ne me laisse pas attendre à nouveau, en espérant seule. *Seoyeon me regarde sans retirer sa paume tremblante.*"
     },
     "after5_last_chance_seo_low_1": {
         "name": "{name}",
@@ -181,7 +181,7 @@
     },
     "after5_last_chance_seo_low_2": {
         "name": "Seoyeon",
-        "text": "*Seoyeon ne tourne qu'à moitié la tête vers moi. Le bout de ses chaussures reste tourné vers la sortie du portail.* ...Pourquoi tu m'appelles."
+        "text": "*Seoyeon ne tourne qu'à moitié la tête vers moi. Le bout de ses chaussures reste tourné vers la sortie du portail.* ...Pourquoi tu m'appelles ?"
     },
     "after5_last_chance_dain_aff_check": {},
     "after5_last_chance_2_k": {
@@ -319,7 +319,7 @@
     },
     "after5_confess_react_dain_low": {
         "name": "Dain",
-        "text": "*Dain suit lentement du pouce la rainure noire du cuir du ballon de volley.* ...J'ai entendu ta confession. Mais désolée, là, tout de suite, je crois que j'aurai du mal à te répondre en souriant."
+        "text": "*Dain suit lentement du pouce la rainure noire du cuir du ballon de volley.* ...J'ai entendu ta déclaration. Mais désolée, là, tout de suite, je crois que j'aurai du mal à te répondre en souriant."
     },
     "after5_confess_aff_yuna": {},
     "after5_confess_react_yuna": {
@@ -332,7 +332,7 @@
     },
     "after5_confess_react_yuna_b": {
         "name": "Yuna",
-        "text": "T'entendre le dire à voix haute comme ça... je n'ai plus à avoir peur d'avoir mal interprété ce que tu ressens, tout ça seule. *Yuna ajuste soigneusement sa prise sur le coin du livre dans ses bras.*"
+        "text": "T'entendre le dire à voix haute comme ça... je n'ai plus à avoir peur d'avoir tout imaginé toute seule. *Yuna ajuste soigneusement sa prise sur le coin du livre dans ses bras.*"
     },
     "after5_confess_react_yuna_c": {
         "name": "Yuna",
@@ -427,7 +427,7 @@
     },
     "after5_co_seo_2": {
         "name": "Seoyeon",
-        "text": "Aujourd'hui, je n'ai plus rien à te dire. Va."
+        "text": "Aujourd'hui, je n'ai plus rien à te dire. Tu peux partir."
     },
     "after5_co_yuna_1": {
         "name": "Yuna",
@@ -451,7 +451,7 @@
     },
     "after5_co_teacher_2": {
         "name": "Professeure principale",
-        "text": "Pour l'entretien personnel, on reprendra un créneau officiel la semaine prochaine. Aujourd'hui, je finis d'abord de ranger l'événement de la classe."
+        "text": "Pour l'entretien personnel, on reprendra un créneau officiel la semaine prochaine. Aujourd'hui, je finis d'abord de ranger les affaires de la classe."
     },
     "after5_co_nurse_1": {
         "name": "Infirmière",
@@ -537,7 +537,7 @@
     },
     "after5_hidden_nurse_low": {
         "name": "Infirmière",
-        "text": "*L'infirmière glisse la fiche d'entretien dans le dossier du casier et rabat la feuille de rendez-vous.* S'il te faut un prochain entretien, demande-le par la procédure officielle de l'école. Le dossier de cette fois, je le clos ici."
+        "text": "*L'infirmière glisse la fiche d'entretien dans le dossier du casier et rabat la feuille de rendez-vous.* S'il te faut un prochain entretien, demande-le par la procédure officielle du lycée. Le dossier de cette fois, je le clos ici."
     },
     "after5_last_chance_seo_history_check": {},
     "after5_last_chance_seo_postponed": {
@@ -631,7 +631,7 @@
     },
     "day5_haeun_route_choice": {
         "name": "Haeun",
-        "text": "Si tu prends ma main maintenant, tu ne pourras plus rester comme avant avec la personne à qui tu tenais déjà, tu le sais. *Haeun plie en petit la feuille du déroulé qu'elle tenait, et lève vers moi un regard qui tremble.* Avant de répondre, réfléchis encore une seule fois : est-ce que tu ne le regretteras pas ?",
+        "text": "Si vous prenez ma main maintenant, vous ne pourrez plus rester comme avant avec la personne à qui vous teniez déjà, vous le savez. *Haeun plie en petit la feuille du déroulé qu'elle tenait, et lève vers moi un regard qui tremble.* Avant de répondre, réfléchissez encore une seule fois : est-ce que vous ne le regretterez pas ?",
         "choices": [
             "Passer ce temps avec Haeun",
             "Revenir vers la personne qui comptait déjà"
@@ -639,11 +639,11 @@
     },
     "day5_haeun_guilt_1": {
         "name": "Haeun",
-        "text": "*Au bout du couloir, Haeun se tient debout, serrant la sangle de son sac.* Quand j'ai dit que je vous encourageais, sunbae, ce n'était pas un mensonge. Mais là, je n'arrive absolument pas à regarder en face la personne qui vous attendait en premier."
+        "text": "*Au bout du couloir, Haeun se tient debout, serrant la sangle de son sac.* Quand j'ai dit que je vous encourageais, ce n'était pas un mensonge. Mais là, je n'arrive absolument pas à regarder en face la personne qui vous attendait en premier."
     },
     "day5_haeun_guilt_choice": {
         "name": "Haeun",
-        "text": "*Haeun reprend un petit souffle, et lève la tête avec précaution.* Je me sens vraiment coupable envers cette personne, mais l'envie de rester à tes côtés ne disparaît pas, et ça me rend encore plus mal. ...Je suis trop égoïste, trop bizarre, non ?",
+        "text": "*Haeun reprend un petit souffle, et lève la tête avec précaution.* Je me sens vraiment coupable envers cette personne, mais l'envie de rester à vos côtés ne disparaît pas, et ça me rend encore plus mal. ...Je suis trop égoïste, trop bizarre, non ?",
         "choices": [
             "Demander ce qu’il est advenu de ses encouragements",
             "C’est normal de regretter tout en voulant rester ici.",
@@ -653,7 +653,7 @@
     },
     "day5_haeun_guilt_up": {
         "name": "Haeun",
-        "text": "*Le coin rougi des yeux de Haeun se détend, peu à peu.* ...Merci. Je garderai la culpabilité telle qu'elle est, et maintenant je ne forcerai plus mon vrai sentiment à se cacher."
+        "text": "*Le coin rougi des yeux de Haeun se détend, peu à peu.* ...Merci. Je garderai la culpabilité telle qu'elle est, et maintenant je ne me forcerai plus à cacher ce que je ressens vraiment."
     },
     "day5_haeun_guilt_down": {
         "name": "Haeun",
@@ -661,23 +661,23 @@
     },
     "day5_haeun_private_1": {
         "name": "Haeun",
-        "text": "Alors, marchons encore un peu et parlons. Je voudrais savoir avec quel sentiment tu me regardes, là. Moi aussi... je vais essayer de te dire, doucement, ce que j'avais caché.",
+        "text": "Alors, marchons encore un peu et parlons. Je voudrais savoir avec quel sentiment vous me regardez, là. Moi aussi... je vais essayer de vous dire, doucement, ce que j'avais caché.",
         "context": "Jour 5 après les cours, dans le couloir. Le protagoniste vient de dire qu’il veut passer du temps avec Haeun. Conversation privée avec Haeun. Ne rappeler que des échanges réels. Garder sa voix polie et sa façon de s’adresser à un élève plus âgé. Avant le choix de sa route, ne pas établir de romance ; même après, elle n’a pas encore accepté de sortir ensemble. Suivre la conversation et l’affinité actuelles.",
         "personality": "Conversation privée avec Haeun. Ne rappeler que des échanges réels. Garder sa voix polie et sa façon de s’adresser à un élève plus âgé. Avant le choix de sa route, ne pas établir de romance ; même après, elle n’a pas encore accepté de sortir ensemble. Suivre la conversation et l’affinité actuelles. Haeun ressent de la culpabilité mêlée à l’émoi d’avoir été choisie. Elle ne s’appuie que sur ce qui a réellement été dit avant et exprime avec prudence ce qu’elle ressent, sans renier les encouragements donnés à l’autre personne. Ils n’ont pas encore convenu de sortir ensemble."
     },
     "day5_haeun_walk": {
         "name": "Haeun",
-        "text": "*Après s'être nettoyées, nous marchons dans les rues baignées par le coucher du soleil jusqu'au parc. Haeun pose son sac à une extrémité d'un banc.* Sunbae, assieds-toi ici. Je veux entendre le reste de ce que nous n'avons pas pu finir dans le couloir."
+        "text": "*Une fois le rangement terminé, nous marchons dans les rues baignées par le coucher du soleil jusqu'au parc. Haeun pose son sac à une extrémité du banc.* Asseyez-vous ici, s'il vous plaît. Je veux entendre le reste de ce que nous n'avons pas pu finir dans le couloir."
     },
     "day5_haeun_private_2": {
         "name": "Haeun",
-        "text": "J'aimerais que, la prochaine fois qu'on se voit après le festival d'aujourd'hui, on puisse encore s'asseoir côte à côte et parler. ...Toi, tu voudrais qu'on soit quoi, toi et moi ?",
-        "context": "Jour 5 au crépuscule, sur un banc du parc. Haeun essaie de décider si elle veut sortir ensemble. Conversation privée avec Haeun. Ne rappeler que des échanges réels. Garder sa voix polie et sa façon de s’adresser à un élève plus âgé. Avant le choix de sa route, ne pas établir de romance ; même après, elle n’a pas encore accepté de sortir ensemble. Suivre la conversation et l’affinité actuelles.",
-        "personality": "Conversation privée avec Haeun. Ne rappeler que des échanges réels. Garder sa voix polie et sa façon de s’adresser à un élève plus âgé. Avant le choix de sa route, ne pas établir de romance ; même après, elle n’a pas encore accepté de sortir ensemble. Suivre la conversation et l’affinité actuelles. Haeun essaie de se décider sans effacer sa culpabilité. Elle ne se souvient que de ce qui a réellement été dit et répond selon la façon dont l’autre accueille ses sentiments. Tant qu’ils n’en ont pas convenu, elle ne le traite pas en couple."
+        "text": "J'aimerais que, la prochaine fois qu'on se voit après la fête d'aujourd'hui, on puisse encore s'asseoir côte à côte et parler. ...Vous, vous voudriez qu'on soit quoi, tous les deux ?",
+        "context": "Jour 5 au crépuscule, sur un banc du parc. Haeun essaie de décider si elle veut sortir ensemble. Conversation privée avec Haeun. Ne rappeler que des échanges réels. Garder son ton poli et son vouvoiement envers son aîné. Avant le choix de sa route, ne pas établir de romance ; même après, elle n’a pas encore accepté de sortir ensemble. Suivre la conversation et l’affinité actuelles.",
+        "personality": "Conversation privée avec Haeun. Ne rappeler que des échanges réels. Garder son ton poli et son vouvoiement envers son aîné. Avant le choix de sa route, ne pas établir de romance ; même après, elle n’a pas encore accepté de sortir ensemble. Suivre la conversation et l’affinité actuelles. Haeun essaie de se décider sans effacer sa culpabilité. Elle ne se souvient que de ce qui a réellement été dit et répond selon la façon dont l’autre accueille ses sentiments. Tant qu’ils n’en ont pas convenu, elle ne le traite pas en couple."
     },
     "day5_haeun_fallback": {
         "name": "Haeun",
-        "text": "Merci de m'avoir écoutée jusqu'au bout aujourd'hui, sunbae. Ce n'est pas que je n'aie pas de sentiments pour vous, mais le visage de cette personne me revient sans cesse. Je me sens encore trop coupable pour accepter qu'on sorte ensemble maintenant. *Elle prend son sac sur son épaule, salue et se dirige vers la sortie du parc.*"
+        "text": "Merci de m'avoir écoutée jusqu'au bout aujourd'hui. Ce n'est pas que je n'aie pas de sentiments pour vous, mais le visage de cette personne me revient sans cesse. Je me sens encore trop coupable pour accepter qu'on sorte ensemble maintenant. *Elle prend son sac sur son épaule, salue et se dirige vers la sortie du parc.*"
     },
     "day5_haeun_fallback_after": {},
     "day5_haeun_fallback_solo": {
@@ -690,19 +690,19 @@
     },
     "day5_ending_haeun": {
         "name": "Haeun",
-        "text": "*Quand je lui confie mes sentiments le premier, les yeux rougis, elle se rapproche tout contre moi et serre nos mains l'une contre l'autre.* Moi aussi, depuis plusieurs jours déjà, je n'attendais que vous, sunbae. Demain matin, je n'aurai plus besoin de prendre une caisse de dossiers comme prétexte pour venir simplement vous dire que vous m'avez manqué, pas vrai ?"
+        "text": "*Quand je lui confie mes sentiments le premier, les yeux rougis, elle se rapproche tout contre moi et serre nos mains l'une contre l'autre.* Moi aussi, depuis plusieurs jours déjà, je n'attendais que vous. Demain matin, je n'aurai plus besoin de prendre une caisse de dossiers comme prétexte pour venir simplement vous dire que vous m'avez manqué, pas vrai ?"
     },
     "day5_ending_haeun_apology_seoyeon": {
         "name": "Haeun",
-        "text": "*Jetant un regard vers le toit baigné par le crépuscule, Haeun dit d’une voix claire.* Demain après le travail du conseil, j’irai trouver Seoyeon sunbae moi-même. Je réglerai mes excuses honnêtement et resterai fièrement près de vous."
+        "text": "*Jetant un regard vers le toit baigné par le crépuscule, Haeun dit d’une voix claire.* Demain après le travail du conseil, j’irai trouver Seoyeon moi-même. Je présenterai mes excuses honnêtement et resterai fièrement près de vous."
     },
     "day5_ending_haeun_apology_yuna": {
         "name": "Haeun",
-        "text": "*Haeun se tourne vers l’annexe dorée par le soir et reprend son souffle.* Demain, j’irai moi-même vers la bibliothèque parler à Yuna sunbae. Même si cela me pèse, je ne cacherai plus mes sentiments et je resterai à vos côtés."
+        "text": "*Haeun se tourne vers l’annexe dorée par le soir et reprend son souffle.* Demain, j’irai moi-même vers la bibliothèque parler à Yuna. Même si cela me pèse, je ne cacherai plus mes sentiments et je resterai à vos côtés."
     },
     "day5_ending_haeun_apology_dain": {
         "name": "Haeun",
-        "text": "*Regardant le soir par-dessus le toit du gymnase, Haeun se retourne.* Demain j’irai au gymnase parler franchement à Dain sunbae. Sans esquiver ma gêne, je resterai à vos côtés."
+        "text": "*Regardant le soir par-dessus le toit du gymnase, Haeun se retourne.* Demain j’irai au gymnase parler franchement à Dain. Sans esquiver ma gêne, je resterai à vos côtés."
     },
     "day5_ending_haeun_apology_teacher": {
         "name": "Haeun",
@@ -714,11 +714,11 @@
     },
     "day5_ending_haeun_epilogue": {
         "name": "Haeun",
-        "text": "*Un deuxième printemps venu alors que même Haeun a quitté l'uniforme, près de la vitrine ensoleillée d'un café. Quand je pousse la porte vitrée, elle lève les yeux du menu qu'elle consultait, un fin bracelet argenté au poignet, et me fait un grand signe avec un sourire radieux.* Sunbae, aujourd'hui ce n'est pas une course du conseil des élèves, c'est un vrai rendez-vous ! Alors je suis venue exprès tôt pour garder une table près de la fenêtre. Je n'ai pas encore commandé pour qu'on choisisse ensemble : qu'est-ce qu'on boit ?"
+        "text": "*Un deuxième printemps venu alors que même Haeun a quitté l'uniforme, près de la vitrine ensoleillée d'un café. Quand je pousse la porte vitrée, elle lève les yeux du menu qu'elle consultait, un fin bracelet argenté au poignet, et me fait un grand signe avec un sourire radieux.* Aujourd'hui, ce n'est pas une course du conseil des élèves, c'est un vrai rendez-vous ! Alors je suis venue exprès tôt pour garder une table près de la fenêtre. Je n'ai pas encore commandé pour qu'on choisisse ensemble : qu'est-ce qu'on boit ?"
     },
     "day5_haeun_offer_seoyeon": {
         "name": "Haeun",
-        "text": "Tu n'allais pas, à l'origine, du côté où est Seoyeon ? Qu'est-ce que ça veut dire, maintenant, que tu veux rester encore avec moi ? Honnêtement, jusque-là, je souhaitais que ça marche entre toi et Seoyeon... Là, ce soutien n'arrête pas de vaciller, et je m'en veux."
+        "text": "Vous n'alliez pas, à l'origine, du côté où est Seoyeon ? Qu'est-ce que ça veut dire, maintenant, que vous vouliez rester encore avec moi ? Honnêtement, jusque-là, je souhaitais que ça marche entre vous et Seoyeon... Là, ce soutien n'arrête pas de vaciller, et je m'en veux."
     },
     "day5_haeun_leave_seoyeon": {
         "name": "{name}",
@@ -726,7 +726,7 @@
     },
     "day5_haeun_offer_yuna": {
         "name": "Haeun",
-        "text": "Tu n'allais pas, à l'origine, du côté où est Yuna ? Qu'est-ce que ça veut dire, maintenant, que tu veux rester encore avec moi ? Honnêtement, jusque-là, je souhaitais que ça marche entre toi et Yuna... Là, ce soutien n'arrête pas de vaciller, et je m'en veux."
+        "text": "Vous n'alliez pas, à l'origine, du côté où est Yuna ? Qu'est-ce que ça veut dire, maintenant, que vous vouliez rester encore avec moi ? Honnêtement, jusque-là, je souhaitais que ça marche entre vous et Yuna... Là, ce soutien n'arrête pas de vaciller, et je m'en veux."
     },
     "day5_haeun_leave_yuna": {
         "name": "{name}",
@@ -734,7 +734,7 @@
     },
     "day5_haeun_offer_dain": {
         "name": "Haeun",
-        "text": "Tu n'allais pas, à l'origine, du côté où est Dain ? Qu'est-ce que ça veut dire, maintenant, que tu veux rester encore avec moi ? Honnêtement, jusque-là, je souhaitais que ça marche entre toi et Dain... Là, ce soutien n'arrête pas de vaciller, et je m'en veux."
+        "text": "Vous n'alliez pas, à l'origine, du côté où est Dain ? Qu'est-ce que ça veut dire, maintenant, que vous vouliez rester encore avec moi ? Honnêtement, jusque-là, je souhaitais que ça marche entre vous et Dain... Là, ce soutien n'arrête pas de vaciller, et je m'en veux."
     },
     "day5_haeun_leave_dain": {
         "name": "{name}",
@@ -742,7 +742,7 @@
     },
     "day5_haeun_offer_teacher": {
         "name": "Haeun",
-        "text": "Tu n'allais pas retrouver la professeure principale pour finir de lui parler du manuscrit ? Qu'est-ce que ça veut dire, maintenant, que tu veux rester encore avec moi ? Honnêtement, jusque-là je souhaitais que tu t'occupes d'abord de ce que tu avais promis à madame... mais maintenant mon cœur vacille parce que j'ai envie de rester avec toi, moi aussi."
+        "text": "Vous n'alliez pas retrouver la professeure principale pour finir de lui parler du manuscrit ? Qu'est-ce que ça veut dire, maintenant, que vous vouliez rester encore avec moi ? Honnêtement, jusque-là je souhaitais que vous vous occupiez d'abord de ce que vous aviez promis à madame... mais maintenant mon cœur vacille parce que j'ai envie de rester avec vous, moi aussi."
     },
     "day5_haeun_leave_teacher": {
         "name": "{name}",
@@ -750,7 +750,7 @@
     },
     "day5_haeun_offer_nurse": {
         "name": "Haeun",
-        "text": "Tu n'allais pas retrouver l'infirmière pour finir de la saluer ? Qu'est-ce que ça veut dire, maintenant, que tu veux rester encore avec moi ? Honnêtement, jusque-là je pensais devoir t'encourager à écouter ce que l'infirmière te disait... mais j'ai tout le temps envie de te retenir et mon cœur vacille."
+        "text": "Vous n'alliez pas retrouver l'infirmière pour finir de la saluer ? Qu'est-ce que ça veut dire, maintenant, que vous vouliez rester encore avec moi ? Honnêtement, jusque-là je pensais devoir vous encourager à écouter ce que l'infirmière vous disait... mais j'ai tout le temps envie de vous retenir et mon cœur vacille."
     },
     "day5_haeun_leave_nurse": {
         "name": "{name}",
@@ -762,7 +762,7 @@
     },
     "day5_haeun_switch_seoyeon_haeun": {
         "name": "Haeun",
-        "text": "*Debout à côté de moi, Haeun reprend son souffle et regarde Seoyeon.* Moi aussi je veux continuer à parler avec vous. Je suis vraiment désolée, mais je ne veux pas tricher avec mes sentiments. J’écouterai Seoyeon sunbae jusqu’au bout."
+        "text": "*Debout à côté de moi, Haeun reprend son souffle et regarde Seoyeon.* Moi aussi je veux continuer à parler avec vous. Je suis vraiment désolée, mais je ne veux pas tricher avec mes sentiments. J’écouterai Seoyeon jusqu’au bout."
     },
     "day5_haeun_switch_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
@@ -778,7 +778,7 @@
     },
     "day5_haeun_switch_yuna_haeun": {
         "name": "Haeun",
-        "text": "*Haeun se tient près de moi et soutient le regard de Yuna.* Je veux parler davantage avec vous aussi. Je ne prétends pas être sans regret, mais je ne pouvais plus cacher ce que je ressens. J’écouterai Yuna sunbae."
+        "text": "*Haeun se tient près de moi et soutient le regard de Yuna.* Je veux parler davantage avec vous aussi. Je ne prétends pas être sans regret, mais je ne pouvais plus cacher ce que je ressens. J’écouterai Yuna jusqu'au bout."
     },
     "day5_haeun_switch_yuna_group_talk": {
         "name": "Yuna · Haeun",
@@ -794,7 +794,7 @@
     },
     "day5_haeun_switch_dain_haeun": {
         "name": "Haeun",
-        "text": "*Haeun se tient à côté de moi et regarde vers Dain.* Je pensais devoir parler franchement à Dain sunbae aussi. J’assume ma part de faute, alors dites-moi tout ce que vous avez sur le cœur."
+        "text": "*Haeun se tient à côté de moi et regarde vers Dain.* Je pensais devoir parler franchement à Dain aussi. J’assume ma part de faute, alors dites-moi tout ce que vous avez sur le cœur."
     },
     "day5_haeun_switch_dain_group_talk": {
         "name": "Dain · Haeun",
@@ -806,7 +806,7 @@
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Professeure principale",
-        "text": "*Elle baisse le classeur qu'elle tenait et demande d'une voix calme mais mordante :* J'ai compris que vous rentriez tous les deux ensemble. Mais vous n'aviez pas besoin de me faire venir spécialement pour me le signaler : pourquoi êtes-vous venus tous les deux ensemble ?"
+        "text": "*Elle baisse le classeur qu'elle tenait et demande d'une voix calme mais mordante.* J'ai compris que vous rentriez tous les deux ensemble. Mais vous n'aviez pas besoin de me faire venir spécialement pour me le signaler : pourquoi êtes-vous venus tous les deux ensemble ?"
     },
     "day5_haeun_switch_teacher_haeun": {
         "name": "Haeun",

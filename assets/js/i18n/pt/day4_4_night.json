@@ -75,11 +75,11 @@
     },
     "day4_adult_counteroffer_accept_dain": {
         "name": "Dain",
-        "text": "*A bola de vôlei escorre da mão dela e rola pelo chão de madeira escura. Dain ofega, agarra a frente do uniforme encharcado de suor e inclina a parte superior do corpo em direção ao meu rosto. Mesmo com o telefone no meu bolso tocando, Dain não desvia o olhar.* Não olhe para mais lugar, coloque a mão dentro do meu uniforme. O suor entre meus seios—você não quer sentir diretamente?"
+        "text": "*A bola de vôlei escapa da mão dela e rola pelo chão de madeira escura. Dain ofega, agarra a frente do uniforme encharcado de suor e inclina o corpo bem perto do meu rosto. Mesmo com o celular no meu bolso tocando, ela não desvia o olhar.* Não olha para mais nada, põe a mão aqui por dentro do meu uniforme. Não quer sentir o suor entre os meus seios?"
     },
     "day4_adult_counteroffer_accept_yuna": {
         "name": "Yuna",
-        "text": "*Yuna cola bem na minha frente, apoiada na estante, deixando a jaqueta cair e puxando a gola bem para baixo. Os olhos vermelhos me encaram sobre o ombro pálido e a tatuagem. O celular torna a vibrar.* Hoje não quero nem um pano entre nós. Fica comigo a noite inteira assim."
+        "text": "*Yuna cola bem na minha frente, apoiada na estante, deixando a jaqueta cair e puxando a gola bem para baixo. Os olhos vermelhos me encaram sobre o ombro claro e a tatuagem. O celular torna a vibrar.* Hoje não quero nem uma peça de roupa entre nós. Só você hoje à noite."
     },
     "day4_adult_night_regret_target_branch": {},
     "day4_adult_night_regret_teacher": {
@@ -173,7 +173,7 @@
     },
     "wall_seo_11": {
         "name": "Seoyeon",
-        "text": "Antes, a minha mãe segurou os meus dois ombros e disse: «Seoyeon, se até você, a filha única, desmoronar, a nossa casa acaba de verdade»."
+        "text": "Antes, a minha mãe segurou os meus dois ombros e disse: “Seoyeon, se até você, a filha única, desmoronar, a nossa casa acaba de verdade”."
     },
     "wall_seo_11_b": {
         "name": "{name}",
@@ -197,7 +197,7 @@
     },
     "wall_seo_14_c": {
         "name": "Seoyeon",
-        "text": "Na sua frente aquela cara do espelho vive desmoronando. Espera, tentei não chorar até o fim, mas a garganta travou. *As mãos entrelaçadas se apertam e uma lágrima grossa escorre debaixo dos óculos sobre as costas da mão.*"
+        "text": "Na sua frente aquela cara do espelho vive desmoronando. Espera, tentei não chorar até o fim, mas a garganta travou. *As mãos entrelaçadas se apertam e uma lágrima grossa escorre debaixo dos óculos sobre as costas da mão dela.*"
     },
     "wall_seo_14_d": {
         "name": "{name}",
@@ -336,7 +336,7 @@
     },
     "wall_seo_glimpse_4": {
         "name": "Dain",
-        "text": "*A bola de vôlei escap de sua mão e rola pelo chão de madeira. Dain respira fundo, agarrando a frente do uniforme enquanto se inclina bem perto de mim. O telefone no meu bolso continua tocando com mensagens de Seoyeon.* Pare de pensar em outras coisas e coloque a mão dentro do meu uniforme. O suor entre meus seios... você não quer sentir diretamente?"
+        "text": "*A bola de vôlei escapa da sua mão e rola pelo chão de madeira. Dain respira fundo, agarrando a frente do uniforme enquanto se inclina bem perto de mim. O telefone no meu bolso continua tocando com mensagens da Seoyeon.* Para de pensar no resto e põe a mão por dentro do meu uniforme. Não quer sentir de perto o suor aqui no meio dos meus seios?"
     },
     "wall_seo_yuna_tempt_1": {
         "name": "Yuna",
@@ -354,7 +354,7 @@
     },
     "wall_seo_yuna_tempt_accept": {
         "name": "Yuna",
-        "text": "*Yuna encosta bem perto, apoia na estante, deixa a jaqueta cair e puxa a gola para baixo. Na tela pisca a mensagem da Seoyeon: \"Estou no banco do parque.\"* Não quero nem um pano entre nós. Só você hoje à noite."
+        "text": "*Yuna encosta bem perto, apoia na estante, deixa a jaqueta cair e puxa a gola para baixo. Na tela pisca a mensagem da Seoyeon: \"Estou no banco do parque.\"* Não quero nem uma peça de roupa entre nós. Só você hoje à noite."
     },
     "wall_dain_1": {},
     "wall_dain_pre_high_1": {
@@ -405,7 +405,7 @@
     },
     "wall_dain_8_b": {
         "name": "{name}",
-        "text": "Dain, espere! Eu nem joguei a bola ainda! *Antes que eu pudesse impedi-la, o joelho direito que ela pisou para o impulso cede e ela cai no chão de madeira.*"
+        "text": "Dain, espera! Eu nem joguei a bola ainda! *Antes que eu possa impedi-la, o joelho direito em que ela apoiou o impulso cede e ela cai sentada no chão de madeira.*"
     },
     "wall_dain_9": {
         "name": "{name}",
@@ -433,7 +433,7 @@
     },
     "wall_dain_13": {
         "name": "{name}",
-        "text": "*Abaixo-me para sentar no piso de madeira ao lado da Dain. Quando ela fecha os lábios em silêncio, só o zumbido baixo da luz de emergência ecoa pelo ginásio.*"
+        "text": "*Eu me abaixo para sentar no piso de madeira ao lado da Dain. Quando ela fecha os lábios em silêncio, só o zumbido baixo da luz de emergência ecoa pelo ginásio.*"
     },
     "wall_dain_14": {
         "name": "Dain",
@@ -457,15 +457,15 @@
     },
     "wall_dain_17": {
         "name": "Dain",
-        "text": "Na sala de exames, o médico traçou uma linha no papel com uma caneta. Disseram que 'vida diária' é possível até aqui, mas 'jogadora de vôlei' é além dessa linha, então se eu pular de novo meu joelho estará arruinado para sempre. Não me lembro do que disseram depois. Meus ouvidos ficaram entorpecidos."
+        "text": "Na sala de exames, o médico traçou uma linha no papel com a caneta. Ele disse que “vida diária” dá até aqui, mas “jogadora de vôlei” fica depois dessa linha; se eu pular de novo, meu joelho estraga para sempre. Não lembro do que ele falou depois. Meus ouvidos ficaram tapados."
     },
     "wall_dain_18": {
         "name": "Dain",
-        "text": "Na saída para o corredor do hospital, a minha mãe segurava a minha mão e chorava alto. Eu mesma não derramei uma lágrima. Não parecia real que o meu vôlei tinha acabado."
+        "text": "Saindo para o corredor do hospital, minha mãe segurava a minha mão e chorava alto. Eu mesma não derramei uma lágrima. Não caía a ficha de que o meu vôlei tinha acabado."
     },
     "wall_dain_18_b": {
         "name": "Dain",
-        "text": "Quando caiu a ficha de verdade de que tinha acabado foi na hora em que tirei o uniforme e as joelheiras do meu armário do ginásio com as próprias mãos."
+        "text": "A ficha só caiu de verdade na hora em que tirei o uniforme e as joelheiras do meu armário do ginásio com as minhas próprias mãos."
     },
     "wall_dain_18_c": {
         "name": "{name}",
@@ -477,7 +477,7 @@
     },
     "wall_dain_19": {
         "name": "Dain",
-        "text": "Por isso, na frente de todo mundo, eu fingi que a reabilitação tinha acabado de vez. Quando meu joelho começou a inchar e doer de novo, não contei pra ninguém. Nem pra minha mãe, nem pro meu pai. Tinha pavor de ver minha mãe desabar outra vez como naquele dia chorando no corredor do hospital. E toda vez que a galera ria dizendo «A Dain só é a Dain de verdade jogando na quadra!», eu travava ainda mais e não conseguia dizer nada."
+        "text": "Por isso, na frente de todo mundo, eu fingi que a reabilitação tinha acabado de vez. Quando meu joelho começou a inchar e doer de novo, não contei pra ninguém. Nem pra minha mãe, nem pro meu pai. Tinha pavor de ver minha mãe desabar outra vez como naquele dia chorando no corredor do hospital. E toda vez que a galera ria dizendo “A Dain só é a Dain de verdade jogando na quadra!”, eu travava ainda mais e não conseguia dizer nada."
     },
     "wall_dain_19_b": {
         "name": "{name}",
@@ -501,7 +501,7 @@
     },
     "wall_dain_22_b": {
         "name": "{name}",
-        "text": "*Eu me movi ao lado de Dain, sentada no chão da quadra, e envolvi meus braços em seus ombros frios. A bola de vôlei rolando para parar na ponta de nossos tênis.*"
+        "text": "*Me aproximo da Dain, sentada no chão da quadra, e envolvo seus ombros frios com os braços. A bola de vôlei que rolava para na ponta dos nossos tênis.*"
     },
     "wall_dain_choice": {
         "name": "{name}",
@@ -522,7 +522,7 @@
     },
     "wall_dain_newdream_3": {
         "name": "Dain",
-        "text": "Por que você não me diz nem pra aguentar, e fica aí quieto?"
+        "text": "Por que você não me fala nem \"força\", e fica aí quieto?"
     },
     "wall_dain_newdream_4": {
         "name": "{name}",
@@ -530,7 +530,7 @@
     },
     "wall_dain_newdream_5": {
         "name": "Dain",
-        "text": "Você esperou assim, então eu posso respirar agora. Eu ainda não acho que consigo organizar e dizer bem. *Dain abre os dedos cerrados no joelho e os coloca no dorso da minha mão.*"
+        "text": "Você esperou assim, então agora eu consigo respirar. Ainda não acho que consigo colocar tudo em ordem e falar direito. *Dain abre os dedos cerrados no joelho e os coloca no dorso da minha mão.*"
     },
     "wall_dain_newdream_6": {
         "name": "Dain",
@@ -558,7 +558,7 @@
     },
     "wall_dain_cry_4": {
         "name": "Dain",
-        "text": "No título do alarme do celular, sete da manhã, eu escrevia a mesma coisa todo dia. «Hoje também, sorria como se nada tivesse acontecido.»"
+        "text": "No título do alarme do celular, sete da manhã, eu escrevia a mesma coisa todo dia. “Hoje também, sorria como se nada tivesse acontecido.”"
     },
     "wall_dain_cry_5": {
         "name": "Dain",
@@ -635,7 +635,7 @@
     },
     "wall_dain_skin70_3": {
         "name": "{name}",
-        "text": "*Assim que eu envolvo meus braços na cintura e nas costas de Dain, ela enterra o rosto no meu pescoço. Lágrimas quentes e um batimento cardíaco chegam a mim através da minha camisa, e nosso abraço não se solta por muito tempo.*"
+        "text": "*Assim que envolvo a cintura e as costas da Dain, ela enterra o rosto no meu pescoço. Lágrimas quentes e as batidas do coração dela atravessam minha camisa, e nosso abraço não se solta por muito tempo.*"
     },
     "wall_dain_skin60_1": {
         "name": "{name}",
@@ -659,11 +659,11 @@
     },
     "wall_dain_glimpse_4": {
         "name": "Yuna",
-        "text": "*Yuna chega perto, derruba a jaqueta e puxa a gola bem para baixo ignorando a tela com a mensagem da Dain: \"Deixei a porta dos fundos do ginásio aberta.\"* Não quero nem um pano entre nós. Só você hoje à noite."
+        "text": "*Yuna chega perto, derruba a jaqueta e puxa a gola bem para baixo ignorando a tela com a mensagem da Dain: \"Deixei a porta dos fundos do ginásio aberta.\"* Não quero nem uma peça de roupa entre nós. Só você hoje à noite."
     },
     "wall_dain_glimpse_4_b": {
         "name": "{name}",
-        "text": "*No instante em que dou um passo, o celular toca com uma mensagem da Yuna. Logo na linha de baixo da tela aparece junto o recado que a Dain mandou mais cedo: «Deixei a porta dos fundos do ginásio aberta.»*"
+        "text": "*No instante em que dou um passo, o celular toca com uma mensagem da Yuna. Logo na linha de baixo da tela aparece junto o recado que a Dain mandou mais cedo: “Deixei a porta dos fundos do ginásio aberta.”*"
     },
     "wall_dain_glimpse_4_c": {
         "name": "Yuna",
@@ -691,7 +691,7 @@
     },
     "wall_dain_seo_tempt_accept": {
         "name": "Seoyeon",
-        "text": "*Quando a porta do telhado se fecha, Seoyeon desabotoia a blusa e puxa meu pulso para ela. No momento em que minha palma toca seu peito quente, a mensagem de Dain, 'A porta dos fundos da academia está aberta', acende na tela do meu bolso.* Consegue sentir meu coração batendo?"
+        "text": "*Quando a porta do terraço se fecha, Seoyeon desabotoa a blusa e puxa meu pulso para ela. No momento em que minha palma toca seu peito quente, a mensagem da Dain, “Deixei a porta dos fundos do ginásio aberta.”, acende na tela do meu bolso.* Sente meu coração batendo?"
     },
     "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
@@ -722,7 +722,7 @@
     },
     "wall_yuna_7": {
         "name": "{name}",
-        "text": "*De dentro do envelope desbotado sai uma folha de carta dobrada. Em letra alinhada, está escrito: «Para a Yuna. Desculpa por não ter avisado antes. Surgiu um problema de família do qual eu não podia falar, e eu acabei tendo que ir embora. Junho Lee.»*"
+        "text": "*De dentro do envelope desbotado sai uma folha de carta dobrada. Em letra alinhada, está escrito: “Para a Yuna. Desculpa por não ter avisado antes. Surgiu um problema de família do qual eu não podia falar, e eu acabei tendo que ir embora. Junho Lee.”*"
     },
     "wall_yuna_8": {
         "name": "{name}",
@@ -750,7 +750,7 @@
     },
     "wall_yuna_13": {
         "name": "Yuna",
-        "text": "Mas numa manhã cheguei à escola e descobri que tinha se transferido sem fazer barulho. Nem uma palavra de despedida, só esta única carta presa entre as páginas."
+        "text": "Mas numa manhã cheguei à escola e descobri que ele tinha se transferido sem fazer barulho. Nem uma palavra de despedida, só esta única carta presa entre as páginas."
     },
     "wall_yuna_14": {
         "name": "Yuna",
@@ -774,7 +774,7 @@
     },
     "wall_yuna_14_f": {
         "name": "Yuna",
-        "text": "O seu jeito quieto de sentar ao meu lado lembrava tanto aquela época que, em vez de ficar feliz, bateu um medo na hora."
+        "text": "O seu jeito quieto de sentar ao meu lado lembrava tanto aquele colega que, em vez de ficar feliz, bateu um medo na hora."
     },
     "wall_yuna_14_g": {
         "name": "Yuna",
@@ -786,15 +786,15 @@
     },
     "wall_yuna_15": {
         "name": "Yuna",
-        "text": "*O olhar de Yuna fica cravado fundo na data da carta de um ano atrás.* Por isso, no começo, eu fui ainda mais fria com você, de propósito. Achei que, se eu te empurrasse primeiro, antes de criar apego, ia doer menos eu ficar sozinha."
+        "text": "*O olhar de Yuna fica cravado fundo na data da carta de um ano atrás.* Por isso, no começo, eu fui ainda mais fria com você, de propósito. Achei que, se eu te afastasse primeiro, antes de criar apego, ia doer menos eu ficar sozinha."
     },
     "wall_yuna_16": {
         "name": "Yuna",
-        "text": "Mas, mesmo quando eu te afastava, você voltava todo dia. Sem me apressar, você ficava no lugar ao meu lado até a minha fala devagar sair."
+        "text": "Mas, mesmo quando eu te afastava, você voltava todo dia. Sem me apressar, você ficava ao meu lado até eu conseguir falar, no meu ritmo devagar."
     },
     "wall_yuna_16_b": {
         "name": "Yuna",
-        "text": "Até o tempo que passe esperando, imaginando se você viria, me assustou. Honestamente, todas as noites eu esperava ouvir seus passos. *Yuna morde o lábio inferior e se afasta.*"
+        "text": "Até o tempo que passei esperando, pensando se você viria, me assustou. Para ser sincera, todas as noites eu desejava ouvir seus passos. *Yuna morde de leve o lábio inferior e solta.*"
     },
     "wall_yuna_choice": {
         "name": "Yuna",
@@ -836,11 +836,11 @@
     },
     "wall_yuna_skin70_2": {
         "name": "{name}",
-        "text": "*Assim que eu aceno, Yuna encosta fundo o ombro e a bochecha no meu peito e entrelaça os dedos quentes entre os meus.*"
+        "text": "*Assim que eu confirmo com a cabeça, Yuna encosta fundo a bochecha no meu peito e entrelaça os dedos nos meus.*"
     },
     "wall_yuna_skin70_3": {
         "name": "{name}",
-        "text": "*Entre as prateleiras escuras, calor e um pulsar passam pela palma enluvada de Yuna. Nós nos puxamos para mais perto do calor um do outro.*"
+        "text": "*Entre as estantes escuras, o calor e o pulsar da palma entrelaçada da Yuna passam para a minha mão. Nós nos puxamos para mais perto do calor um do outro.*"
     },
     "wall_yuna_skin60_1": {
         "name": "{name}",
@@ -898,7 +898,7 @@
     },
     "wall_yuna_glimpse_4": {
         "name": "Seoyeon",
-        "text": "*Quando a porta do telhado se fecha, Seoyeon desabotoia a blusa e puxa meu pulso para ela. No momento em que minha palma toca seu peito quente, outra mensagem de Yuna soa no meu bolso.* Consegue sentir meu coração batendo?"
+        "text": "*Quando a porta do terraço se fecha, Seoyeon desabotoa a blusa e puxa meu pulso para ela. No momento em que minha palma toca seu peito quente, outra mensagem de Yuna soa no meu bolso.* Sente meu coração batendo?"
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
@@ -916,7 +916,7 @@
     },
     "wall_yuna_dain_tempt_accept": {
         "name": "Dain",
-        "text": "*A bola escapou de sua mão e rola pelo chão de madeira. Dain acalma a respiração ofegante, puxa a frente do uniforme e se inclina para perto de mim. O nome de Yuna continua aparecendo na tela do celular.* Não olhe para mais lugar. Coloque a mão dentro do meu uniforme. Você não quer sentir o suor entre meus seios?"
+        "text": "*A bola escapa da sua mão e rola pelo chão de madeira. Dain acalma a respiração ofegante, puxa a frente do uniforme e se inclina para perto de mim. O nome de Yuna continua aparecendo na tela do celular.* Não olha para mais nada. Põe a mão por dentro do meu uniforme. Não quer sentir o suor entre os meus seios?"
     },
     "day4_night_regret": {
         "name": "{name}",
@@ -964,7 +964,7 @@
     },
     "night_homeroom_msg_3": {
         "name": "{name}",
-        "text": "*Exatamente às nove da noite, abaixo do aviso da professora, os comentários de confirmação dos alunos do clube de literatura se enfileiram. Num canto da agenda de amanhã, anoto em silêncio «Conferir a cópia da sessão de crítica».*"
+        "text": "*Exatamente às nove da noite, abaixo do aviso da professora, os comentários de confirmação dos alunos do clube de literatura se enfileiram. Num canto da agenda de amanhã, anoto em silêncio “Conferir a cópia da sessão de crítica”.*"
     },
     "day4_hidden_msg_after_homeroom": {
         "name": "Sistema",
@@ -976,7 +976,7 @@
     },
     "night_nurse_msg_2": {
         "name": "{name}",
-        "text": "*Abaixo do texto de aviso enviado automaticamente, dois botões de escolha aparecem lado a lado: «Mais estável» e «Quero outra consulta».*"
+        "text": "*Abaixo do texto de aviso enviado automaticamente, dois botões de escolha aparecem lado a lado: “Mais estável” e “Quero outra consulta”.*"
     },
     "night_nurse_msg_3": {
         "name": "Enfermeira",
@@ -1014,7 +1014,7 @@
     },
     "forced_violation_day4_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*Depois de um silêncio pesado, a Seoyeon fala com a voz gelada.* Não pense em cobrir, como se nada tivesse acontecido, o que você fez agora ao passar do limite. Por um tempo, não aparece na minha frente e não entra em contato.",
+        "text": "*Depois de um silêncio pesado, a Seoyeon fala com a voz gelada.* Não pense em abafar, como se nada tivesse acontecido, o jeito que você passou do limite agora. Por um tempo, não apareça na minha frente e nem entre em contato.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -1022,11 +1022,11 @@
     },
     "forced_violation_day4_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*A expressão da Seoyeon não afrouxa nada. Continua fechada.* Ouvi o pedido de desculpas. Nem por isso o que você fez deixa de ter acontecido. Como eu disse, por um tempo não entra em contato."
+        "text": "*A expressão da Seoyeon não afrouxa nada. Continua fechada.* Ouvi o pedido de desculpas. Nem por isso o que você fez deixa de ter acontecido. Como eu disse, por um tempo não entre em contato."
     },
     "forced_violation_day4_seoyeon_excuse": {
         "name": "Seoyeon",
-        "text": "*Seoyeon corta minha fala na hora.* Mal-entendido? A partir do momento em que eu disse claramente que não queria, deixa de ser mal-entendido. Não inventa mais desculpas."
+        "text": "*Seoyeon corta minha fala na hora.* Mal-entendido? A partir do momento em que eu disse claramente que não queria, deixa de ser mal-entendido. Não dê mais desculpas."
     },
     "forced_violation_day4_after_yuna": {
         "name": "Yuna",
@@ -1123,14 +1123,14 @@
         "name": "Yuna",
         "text": "*Sem soltar a gola abaixada, ela ergue os olhos vermelhos para mim.* Não fica aí parado, fala você primeiro.",
         "precedingHistory": "*Yuna chega bem perto e apoia uma mão na estante. O paletó escorrega de um ombro e ela puxa a gola de dentro. Entre o ombro nu e a tatuagem, os olhos vermelhos ficam na altura dos meus.* Hoje eu não quero nem um pano entre a gente. O dia inteiro, só você.",
-        "context": "Na quarta noite, o protagonista aceitou o convite de Yuna. Os dois estão a sós na sala de leitura do anexo. Agora há pouco Yuna apoiou uma mão na estante, deixou o paletó escorregar, puxou a gola e disse que não quer nem um pano entre os dois o dia inteiro. Essa distância continua igual. Nesta cena Yuna fala pouco e tira primeiro a distância e o pano. O que disserem e fizerem agora pode aprofundar o carinho ou magoar.",
-        "personality": "Fale pouco e tire primeiro a distância e o pano. Não peça em voz alta para ser tocada; aproxime com silêncio e o corpo. Não negue esse contato."
+        "context": "Na quarta noite, o protagonista aceitou o convite de Yuna. Os dois estão a sós na sala de leitura do anexo. Agora há pouco Yuna apoiou uma mão na estante, deixou a jaqueta escorregar, puxou a gola e disse que não quer nem uma peça de roupa entre os dois esta noite. Essa distância continua igual. Nesta cena Yuna fala pouco e tira primeiro a distância e a roupa. O que disserem e fizerem agora pode aprofundar o carinho ou magoar.",
+        "personality": "Fale pouco e tire primeiro a distância e a roupa. Não peça em voz alta para ser tocada; aproxime com silêncio e o corpo. Não negue esse contato."
     },
     "day4_temptation_dain_freetalk": {
         "name": "Dain",
         "text": "*Segurando a barra suada da camisa, ela ri bem na minha cara.* Travou por quê? Foi você quem abriu a porta primeiro.",
         "precedingHistory": "*A bola de vôlei escapa da mão dela e rola pelo chão. Dain retoma o fôlego, agarra a frente da camisa e puxa para baixo. Ela se inclina tão perto que o hálito quente acerta meu rosto.* Enfia a mão dentro da camisa. O suor entre os peitos, não quer sentir com os dedos?",
-        "context": "Na quarta noite, o protagonista aceitou o convite de Dain. Os dois estão a sós no ginásio. Agora há pouco Dain puxou a frente da camisa para baixo, se inclinou bem perto e disse para enfiar a mão na camisa e sentir o suor entre os peitos. Essa distância continua igual. Nesta cena Dain enfia a mão na camisa como uma brincadeira direta e, se responderem, vai mais longe. O que disserem e fizerem agora pode aprofundar o carinho ou magoar.",
+        "context": "Na quarta noite, o protagonista aceitou o convite de Dain. Os dois estão a sós no ginásio. Agora há pouco Dain puxou a frente da camisa para baixo, se inclinou bem perto e disse para enfiar a mão na camisa e sentir o suor entre os seios. Essa distância continua igual. Nesta cena Dain enfia a mão na camisa como uma brincadeira direta e, se responderem, vai mais longe. O que disserem e fizerem agora pode aprofundar o carinho ou magoar.",
         "personality": "Enfia a mão na camisa como uma brincadeira direta e, se responderem, vai mais longe. Não ignore o joelho se doer. Não negue esse contato."
     },
     "day4_temptation_return_home": {
@@ -1190,7 +1190,7 @@
     },
     "wall_yuna_skip": {
         "name": "{name}",
-        "text": "*Da Yuna, a noite inteira, não vem bilhete nem mensagem. Só a tela do celular que eu olhava, parado, se apaga no escuro.*"
+        "text": "*A noite inteira não chega nem bilhete nem mensagem da Yuna. Só a tela do celular que eu olhava, parado, se apaga no escuro.*"
     },
     "forced_violation_day4_after_haeun": {
         "name": "Haeun",

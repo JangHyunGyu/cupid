@@ -26,7 +26,7 @@
     },
     "after5_farewell_seo_3": {
         "name": "Seoyeon",
-        "text": "Ich habe darüber nachgedacht, dich nicht zu sehen und einfach vorbeizugehen. So wegzulaufen, sitzt bei mir noch schlimmer. Ich weiß, welche Wahl du getroffen hast. *Sie steckt ihr Haar hinter das Ohr und richtet ihren Griff um die Umhängetasche.*"
+        "text": "Ich habe überlegt, ob ich einfach so tun soll, als hätte ich dich nicht gesehen. Aber wegzulaufen geht mir noch mehr gegen den Strich. Ich weiß schließlich, wie du dich entschieden hast. *Sie streicht sich eine Haarsträhne hinters Ohr und fasst den Riemen ihrer Umhängetasche fester.*"
     },
     "after5_farewell_seo_4": {
         "name": "Seoyeon",
@@ -67,11 +67,11 @@
     },
     "after5_farewell_yuna_5": {
         "name": "Yuna",
-        "text": "*Wo Yunas Anwesenheit verschwunden ist, blicke ich wieder auf die Linie auf dem Lesezeichen. Unter dem letzten Zeichen hat sich die blasse lavendelfarbene Tinte zu einem weichen, runden Fleck ausgebreitet.* ...Es hat wirklich Spaß gemacht, dass du meine Geschichte gelesen hast."
+        "text": "*Dort, wo Yuna eben noch stand, sehe ich wieder auf die Zeile auf dem Lesezeichen. Unter dem letzten Buchstaben ist die blassviolette Tinte zu einem weichen runden Punkt verlaufen.* ...Es war wirklich schön, dass du meine Geschichte gelesen hast."
     },
     "after5_farewell_yuna_5b": {
         "name": "{name}",
-        "text": "*Ich trat leise auf den Flur hinaus, das Buch an die Brust gedrückt.*"
+        "text": "*Mit dem Buch an die Brust gedrückt trete ich leise auf den Flur hinaus.*"
     },
     "after5_farewell_dain_check": {},
     "after5_farewell_dain_1": {
@@ -108,7 +108,7 @@
     },
     "after5_farewell_dain_5b": {
         "name": "{name}",
-        "text": "*Ich strich über die Schwere in der Brust, verließ den Platz vor der Turnhalle und ging zur Rückseite der Schule.*"
+        "text": "*Mit schwerem Herzen fahre ich mir über die Brust, verlasse den Platz vor der Turnhalle und gehe zur Rückseite der Schule.*"
     },
     "after5_sunset_1": {
         "name": "{name}",
@@ -136,7 +136,7 @@
     "after5_last_chance_route_check": {},
     "after5_last_chance_no_route": {
         "name": "{name}",
-        "text": "*Ich gehe hinüber hinter das Schulgebäude, aber es gibt niemanden, dem ich nahe genug gekommen wäre, um mein Herz zu schenken. Unter der vom Abendrot gefärbten Mauer hindurch ging ich still nach Hause.*"
+        "text": "*Ich gehe hinüber hinter das Schulgebäude, aber es gibt niemanden, dem ich nahe genug gekommen wäre, um mein Herz zu verschenken. Unter der vom Abendrot gefärbten Mauer hindurch gehe ich still nach Hause.*"
     },
     "after5_last_chance_seo_aff_check": {},
     "after5_last_chance_2_b": {
@@ -247,7 +247,7 @@
     },
     "after5_last_chance_yuna_5": {
         "name": "Yuna",
-        "text": "Was du sagen willst, höre ich mir an, bevor ich gehe. ...Auch wenn ich jetzt nicht sagen kann, dass alles in Ordnung ist."
+        "text": "Was du sagen willst, höre ich mir an, bevor ich gehe. ...Auch wenn ich jetzt nicht sagen kann, dass alles wieder gut ist."
     },
     "after5_last_chance_yuna_6": {
         "name": "{name}",
@@ -290,7 +290,7 @@
     },
     "after5_confess_react_seo_c": {
         "name": "Seoyeon",
-        "text": "Aber jetzt kenne ich wenigstens deine wahren Gefühle. *Hinter ihrer Brille verengen sich ihre Augenwinkel zu einem feinen Lächeln.* Heute darf ich das Namensschild der Schulsprecherin abnehmen und einfach neben dir hergehen, oder?"
+        "text": "Aber jetzt kenne ich wenigstens deine wahren Gefühle. *Hinter ihrer Brille verengen sich ihre Augenwinkel zu einem feinen Lächeln.* Heute darf ich das Namensschild der Schülersprecherin abnehmen und einfach neben dir hergehen, oder?"
     },
     "after5_confess_react_seo_d": {
         "name": "{name}",
@@ -319,7 +319,7 @@
     },
     "after5_confess_react_dain_low": {
         "name": "Dain",
-        "text": "*Dain fährt mit dem Daumen langsam die schwarze Rille im Leder des Volleyballs nach.* ...Das Geständnis habe ich gehört. Sorry, aber jetzt sofort lächelnd zu antworten, wird wohl schwer."
+        "text": "*Dain fährt mit dem Daumen langsam die schwarze Rille im Leder des Volleyballs nach.* ...Das Geständnis habe ich gehört. Tut mir leid, aber jetzt sofort lächelnd zu antworten, fällt mir schwer."
     },
     "after5_confess_aff_yuna": {},
     "after5_confess_react_yuna": {
@@ -356,11 +356,11 @@
     },
     "after5_confess_react_yuna_h": {
         "name": "{name}",
-        "text": "*Wir gingen so dicht nebeneinander, dass sich unsere Handrücken fast streiften. Ohne viele Worte fühlte es sich kein bisschen unangenehm an.*"
+        "text": "*Wir gehen so dicht nebeneinander, dass sich unsere Handrücken fast streifen. Ohne viele Worte fühlt es sich kein bisschen unangenehm an.*"
     },
     "after5_confess_react_yuna_i": {
         "name": "{name}",
-        "text": "*Wir traten nebeneinander aus dem Schultor und zogen lange Schatten hinter uns her.*"
+        "text": "*Wir treten nebeneinander aus dem Schultor und ziehen lange Schatten hinter uns her.*"
     },
     "after5_confess_react_yuna_low": {
         "name": "Yuna",
@@ -384,7 +384,7 @@
     },
     "after5_confess_no_2b": {
         "name": "{name}",
-        "text": "*Das Geständnis, das mir schon auf der Zunge lag, begrub ich tief in der Brust, kehrte den leiser werdenden Schritten den Rücken zu und ging allein nach Hause.*"
+        "text": "*Das Geständnis, das mir schon auf der Zunge lag, begrabe ich tief in mir, kehre den leiser werdenden Schritten den Rücken zu und gehe allein nach Hause.*"
     },
     "after5_set_harem": {
         "name": "{name}",
@@ -392,7 +392,7 @@
     },
     "after5_harem_commit": {
         "name": "{name}",
-        "text": "Tut mir leid... Am Ende konnte ich nicht nur eine von euch wählen. *Vor den drei, die stehen blieben, stecke ich mein Handy in meine Tasche. In der kalten Luft spricht niemand schnell.*"
+        "text": "Tut mir leid... Am Ende konnte ich mich nicht für eine von euch allein entscheiden. *Vor den dreien, die stehen geblieben sind, stecke ich mein Handy in die Tasche. In der kalten Luft spricht niemand schnell.*"
     },
     "after5_harem_walk_1": {
         "name": "{name}",
@@ -400,7 +400,7 @@
     },
     "after5_harem_walk_2": {
         "name": "{name}",
-        "text": "*Die alten Nachrichten, auf die ich nicht rechtzeitig geantwortet habe, stehen eingefroren auf dem Sperrbildschirm. Meine schweren Schritte führten zum Eingang des Parks am Abend.*"
+        "text": "*Die alten Nachrichten, auf die ich nicht rechtzeitig geantwortet habe, stehen noch genauso auf dem Sperrbildschirm. Schweren Schrittes gehe ich zum abendlichen Parkeingang.*"
     },
     "after5_defer_route_check": {},
     "after5_defer_seo": {
@@ -487,7 +487,7 @@
     },
     "after5_normal_start": {
         "name": "{name}",
-        "text": "*Als das geschäftige Festival zu Ende geht, begegne ich im von der Abendsonne durchfluteten Flur nacheinander den beiden Personen, für die ich mich letztendlich nicht entschieden habe.*"
+        "text": "*Als das lebhafte Schulfest zu Ende geht, begegne ich im vom Abendrot durchfluteten Flur nacheinander den beiden Personen, für die ich mich am Ende nicht entschieden habe.*"
     },
     "after5_farewell_seo_affinity_check": {},
     "after5_farewell_seo_high_1": {},
@@ -524,7 +524,7 @@
     },
     "after5_hidden_teacher_low": {
         "name": "Klassenlehrerin",
-        "text": "*Sie verstaut den Manuskriptumschlag tief im Ordner.* Das Feedback zu den Texten erhältst du zur festgelegten Zeit im Literaturclub. Lass uns heute zuerst die Aufräumarbeiten für die Klassenveranstaltung abschließen."
+        "text": "*Sie verstaut den Manuskriptumschlag tief im Ordner.* Eindrücke zu den Texten nehme ich zur vereinbarten Zeit gemeinsam im Literaturklub entgegen. Lass uns heute zuerst die Aufräumarbeiten für die Klassenveranstaltung abschließen."
     },
     "after5_hidden_nurse_affinity_check": {},
     "after5_hidden_nurse_high": {
@@ -611,27 +611,27 @@
     },
     "after5_last_chance_dain_neg": {
         "name": "Dain",
-        "text": "*Dain geht mit der Balltasche auf der Schulter einfach an mir vorbei* ...ruf jetzt nicht meinen Namen."
+        "text": "*Dain geht mit der Balltasche auf der Schulter einfach an mir vorbei.* …Ruf jetzt nicht meinen Namen."
     },
     "after5_last_chance_yuna_neg": {
         "name": "Yuna",
-        "text": "*Yuna geht mit dem Buch im Arm in die entgegengesetzte Richtung* ...tut mir leid, heute werde ich dir nicht zuhören."
+        "text": "*Yuna geht mit dem Buch im Arm in die entgegengesetzte Richtung.* …Tut mir leid, heute höre ich dir nicht zu."
     },
     "after5_confess_react_seo_neg": {
         "name": "Seoyeon",
-        "text": "*Seoyeon steckt den Schlüsselanhänger mit einem kalten Blick in ihre Tasche* Wir stehen nicht in einer Beziehung, in der wir uns solche Worte gegenseitig sagen."
+        "text": "*Seoyeon steckt den Schlüsselanhänger mit kaltem Blick in ihre Tasche.* Wir stehen gerade nicht so zueinander, dass wir uns solche Dinge sagen."
     },
     "after5_confess_react_dain_neg": {
         "name": "Dain",
-        "text": "*Dain hebt den Ball vom Boden auf und dreht mir zuerst den Rücken zu* Diese Worte will ich gerade nicht von dir hören."
+        "text": "*Dain hebt den Ball vom Boden auf und dreht mir zuerst den Rücken zu.* Diese Worte will ich gerade nicht von dir hören."
     },
     "after5_confess_react_yuna_neg": {
         "name": "Yuna",
-        "text": "*Yuna senkt den Blick und blättert nur in dem Buch, das sie hält* ...Das nehme ich nicht an."
+        "text": "*Yuna senkt den Blick und blättert nur in dem Buch, das sie hält.* …Das nehme ich nicht an."
     },
     "day5_haeun_route_choice": {
         "name": "Haeun",
-        "text": "Wenn du jetzt meine Hand nimmst, wird es mit der Person, die du bisher mochtest, nicht mehr so sein wie früher. *Haeun faltet den Zeitplan in ihrer Hand klein zusammen und sieht mich mit zitternden Augen an* Denk bitte noch ein einziges Mal darüber nach, ob du es bereuen könntest, bevor du antwortest.",
+        "text": "Wenn du jetzt meine Hand nimmst, wird es mit der Person, die du bisher mochtest, nicht mehr so sein wie früher. *Haeun faltet den Zeitplan in ihrer Hand klein zusammen und sieht mich mit zitternden Augen an.* Denk bitte noch ein einziges Mal darüber nach, ob du es bereuen könntest, bevor du antwortest.",
         "choices": [
             "Die Zeit mit Haeun verbringen",
             "Zur Person zurückgehen, die mir schon wichtig war"
@@ -639,21 +639,21 @@
     },
     "day5_haeun_guilt_1": {
         "name": "Haeun",
-        "text": "*Am Ende des Flurs steht Haeun und umklammert fest den Riemen ihrer Tasche.* Als ich gesagt habe, dass ich Sie unterstütze, Sunbae, war das nicht gelogen. Aber gerade bringe ich es einfach nicht fertig, der Person, die zuerst auf Sie gewartet hat, offen in die Augen zu sehen."
+        "text": "*Am Ende des Flurs steht Haeun und umklammert fest den Riemen ihrer Tasche.* Als ich gesagt habe, dass ich dich unterstütze, war das nicht gelogen. Aber gerade bringe ich es einfach nicht fertig, der Person, die zuerst auf dich gewartet hat, offen in die Augen zu sehen."
     },
     "day5_haeun_guilt_choice": {
         "name": "Haeun",
-        "text": "*Haeun holt kurz Luft und hebt vorsichtig den Kopf.* Es tut mir dieser Person gegenüber so leid, und gleichzeitig verschwindet der Wunsch nicht, an deiner Seite zu bleiben, Sunbae. ...Bin ich so nicht furchtbar egoistisch und seltsam?",
+        "text": "*Haeun holt kurz Luft und hebt vorsichtig den Kopf.* Es tut mir dieser Person gegenüber so leid, und gleichzeitig verschwindet der Wunsch nicht, an deiner Seite zu bleiben. …Bin ich so nicht furchtbar egoistisch und seltsam?",
         "choices": [
             "Fragen, was aus dem Anfeuern geworden ist",
-            "Es ist okay, ein schlechtes Gewissen zu haben und hier bleiben zu wollen.",
+            "Es ist verständlich, ein schlechtes Gewissen zu haben und trotzdem hier bleiben zu wollen.",
             "Lass dir Zeit zum Nachdenken.",
             "Wortlos seufzen"
         ]
     },
     "day5_haeun_guilt_up": {
         "name": "Haeun",
-        "text": "*Haeuns gerötete Augen entspannen sich langsam* …Danke. Ich werde mit den Schuldgefühlen leben, aber meine wahren Gefühle nicht länger verleugnen."
+        "text": "*Haeuns gerötete Augen entspannen sich langsam.* …Danke. Ich werde mit den Schuldgefühlen leben, aber meine wahren Gefühle nicht länger verleugnen."
     },
     "day5_haeun_guilt_down": {
         "name": "Haeun",
@@ -662,22 +662,22 @@
     "day5_haeun_private_1": {
         "name": "Haeun",
         "text": "Dann lass uns noch ein bisschen gehen und reden. Ich möchte hören, was du gerade für mich empfindest. Und ich... ich werde versuchen, dir nach und nach zu sagen, was ich bisher für mich behalten habe.",
-        "context": "Tag 5 nach dem Unterricht, im Flur. Der Protagonist hat gerade gesagt, dass er Zeit mit Haeun verbringen möchte. Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen.",
-        "personality": "Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen. Haeun empfindet Schuldgefühle, vermischt mit dem Herzklopfen, gewählt worden zu sein. Sie stützt sich nur auf das, was früher tatsächlich gesagt wurde, und zeigt vorsichtig ihre jetzigen Gefühle, ohne die Ermutigung zu verleugnen, die sie der anderen Person gegeben hat. Sie haben noch nicht vereinbart, zusammenzukommen."
+        "context": "Tag 5 nach dem Unterricht, im Flur. Der Protagonist hat gerade gesagt, dass er Zeit mit Haeun verbringen möchte. Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihren höflichen, respektvollen Ton gegenüber dem älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen.",
+        "personality": "Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihren höflichen, respektvollen Ton gegenüber dem älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen. Haeun empfindet Schuldgefühle, vermischt mit dem Herzklopfen, gewählt worden zu sein. Sie stützt sich nur auf das, was früher tatsächlich gesagt wurde, und zeigt vorsichtig ihre jetzigen Gefühle, ohne die Ermutigung zu verleugnen, die sie der anderen Person gegeben hat. Sie haben noch nicht vereinbart, zusammenzukommen."
     },
     "day5_haeun_walk": {
         "name": "Haeun",
-        "text": "*Nachdem wir aufgeräumt haben, gehen wir durch die von der untergehenden Sonne beleuchteten Straßen zum Park. Haeun stellt ihren Rucksack an einem Ende einer Bank ab.* Sunbae, setz dich hier. Ich möchte den Rest hören, was wir im Flur nicht beenden konnten."
+        "text": "*Nachdem wir aufgeräumt haben, gehen wir durch die vom Abendrot beleuchteten Straßen zum Park. Haeun stellt ihren Rucksack an einem Ende der Bank ab.* Setz dich hierher. Ich möchte den Rest hören, den wir im Flur nicht beenden konnten."
     },
     "day5_haeun_private_2": {
         "name": "Haeun",
-        "text": "Ich hoffe, dass ich auch nach dem heutigen Festival, wenn wir uns das nächste Mal treffen, wieder so mit dir nebeneinander sitzen und reden kann. ...Was für eine Beziehung wünschst du dir mit mir?",
-        "context": "Tag 5 in der Dämmerung, auf einer Parkbank. Haeun versucht zu entscheiden, ob sie zusammenkommen will. Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen.",
-        "personality": "Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihre höfliche Stimme und Anrede für den älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen. Haeun versucht, sich zu entscheiden, ohne ihre Schuldgefühle zu löschen. Sie erinnert sich nur an das, was tatsächlich gesagt wurde, und antwortet danach, wie die andere Person ihre Gefühle aufnimmt. Bevor sie sich einig sind, behandelt sie ihn nicht wie einen Partner."
+        "text": "Ich hoffe, dass ich auch nach dem heutigen Schulfest, wenn wir uns das nächste Mal treffen, wieder so mit dir nebeneinander sitzen und reden kann. …Was für eine Beziehung wünschst du dir mit mir?",
+        "context": "Tag 5 in der Dämmerung, auf einer Parkbank. Haeun versucht zu entscheiden, ob sie zusammenkommen will. Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihren höflichen, respektvollen Ton gegenüber dem älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen.",
+        "personality": "Ein Gespräch unter vier Augen mit Haeun. Nur tatsächliche frühere Gespräche erinnern. Ihren höflichen, respektvollen Ton gegenüber dem älteren Mitschüler beibehalten. Vor der Routenwahl keine Liebesbeziehung festlegen; auch danach hat sie einer Beziehung noch nicht zugestimmt. Auf das aktuelle Gespräch und die Zuneigung eingehen. Haeun versucht, sich zu entscheiden, ohne ihre Schuldgefühle zu löschen. Sie erinnert sich nur an das, was tatsächlich gesagt wurde, und antwortet danach, wie die andere Person ihre Gefühle aufnimmt. Bevor sie sich einig sind, behandelt sie ihn nicht wie einen Partner."
     },
     "day5_haeun_fallback": {
         "name": "Haeun",
-        "text": "Danke, dass Sie mir heute bis zum Ende zugehört haben, Sunbae. Es ist nicht so, dass ich nichts für Sie empfinde, aber mir geht das Gesicht der anderen Person nicht aus dem Kopf. Mein schlechtes Gewissen ist noch zu groß, um jetzt einer Beziehung zuzustimmen. *Sie schultert ihre Tasche, verabschiedet sich und wendet sich dem Ausgang des Parks zu.*"
+        "text": "Danke, dass du mir heute bis zum Ende zugehört hast. Es ist nicht so, dass ich nichts für dich empfinde, aber mir geht das Gesicht der anderen Person nicht aus dem Kopf. Mein schlechtes Gewissen ist noch zu groß, um jetzt einer Beziehung zuzustimmen. *Sie schultert ihre Tasche, verabschiedet sich und wendet sich dem Ausgang des Parks zu.*"
     },
     "day5_haeun_fallback_after": {},
     "day5_haeun_fallback_solo": {
@@ -690,7 +690,7 @@
     },
     "day5_ending_haeun": {
         "name": "Haeun",
-        "text": "*Als ich meine Gefühle zuerst ausspreche, rückt Haeun mit leicht geröteten Augen eine Handbreit näher und hält unsere Hände fest umschlossen.* Ich habe auch schon seit Tagen immer nur auf Sie gewartet, Sunbae. Morgen früh brauche ich keine Aktenkiste mehr als Vorwand – darf ich Sie dann einfach ansprechen, weil ich Sie sehen wollte?"
+        "text": "*Als ich meine Gefühle zuerst ausspreche, rückt Haeun mit leicht geröteten Augen eine Handbreit näher und hält unsere Hände fest umschlossen.* Ich habe auch schon seit Tagen immer nur auf dich gewartet. Morgen früh brauche ich keine Aktenkiste mehr als Vorwand – darf ich dich dann einfach ansprechen, weil ich dich sehen wollte?"
     },
     "day5_ending_haeun_apology_seoyeon": {
         "name": "Haeun",
@@ -714,7 +714,7 @@
     },
     "day5_ending_haeun_epilogue": {
         "name": "Haeun",
-        "text": "*Der zweite Frühling, nun da auch Haeun die Schuluniform abgelegt hat, am sonnendurchfluteten Fensterplatz eines Cafés. Als ich die Glastür öffne, trägt sie ein schmales silbernes Armband am Handgelenk, hebt den Blick von der Speisekarte und winkt mir strahlend zu.* Sunbae, heute ist kein Schülerrat-Botengang, sondern ein richtiges Date! Deshalb bin ich extra früher gekommen und habe uns einen Fensterplatz freigehalten. Ich habe extra noch nichts bestellt, damit wir gemeinsam aussuchen – was wollen wir trinken?"
+        "text": "*Der zweite Frühling, nun da auch Haeun die Schuluniform abgelegt hat, am sonnendurchfluteten Fensterplatz eines Cafés. Als ich die Glastür öffne, trägt sie ein schmales silbernes Armband am Handgelenk, hebt den Blick von der Speisekarte und winkt mir strahlend zu.* Heute ist kein Schülerrat-Botengang, sondern ein richtiges Date! Deshalb bin ich extra früher gekommen und habe uns einen Fensterplatz freigehalten. Ich habe noch nichts bestellt, damit wir gemeinsam aussuchen können – was wollen wir trinken?"
     },
     "day5_haeun_offer_seoyeon": {
         "name": "Haeun",
@@ -742,19 +742,19 @@
     },
     "day5_haeun_offer_teacher": {
         "name": "Haeun",
-        "text": "Sunbae, wollten Sie nicht eigentlich zur Klassenlehrerin, um wegen des Besprechungsexemplars weiterzusprechen? Was meinen Sie damit, dass Sie noch länger bei mir bleiben wollen? Ehrlich gesagt dachte ich immer, ich müsste Sie dabei unterstützen, Ihre Verabredung mit der Lehrerin einzuhalten… aber jetzt gerate ich ins Wanken, weil ich selbst einfach weiter bei Ihnen bleiben möchte."
+        "text": "Wolltest du nicht eigentlich zur Klassenlehrerin, um wegen des Besprechungsexemplars weiterzusprechen? Was meinst du damit, dass du noch länger bei mir bleiben willst? Ehrlich gesagt dachte ich immer, ich müsste dich dabei unterstützen, deine Verabredung mit der Lehrerin einzuhalten… aber jetzt gerate ich ins Wanken, weil ich selbst einfach weiter bei dir bleiben möchte."
     },
     "day5_haeun_leave_teacher": {
         "name": "{name}",
-        "text": "*Ich lasse die Klassenlehrerin wissen, dass ich sie kurz sprechen möchte, und wir stehen uns am Flurfenster gegenüber. Auch Haeun bleibt vorsichtig neben mir stehen.* Frau Lehrerin, ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen."
+        "text": "*Ich lasse die Klassenlehrerin wissen, dass ich sie kurz sprechen möchte, und wir stehen uns am Flurfenster gegenüber. Auch Haeun bleibt vorsichtig neben mir stehen.* Hätten Sie kurz Zeit? Ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen."
     },
     "day5_haeun_offer_nurse": {
         "name": "Haeun",
-        "text": "Sunbae, wollten Sie sich nicht eigentlich noch bei der Schulkrankenschwester verabschieden? Was meinen Sie damit, dass Sie noch länger bei mir bleiben wollen? Ehrlich gesagt dachte ich, ich müsste Sie unterstützen, auf die Schulkrankenschwester zu hören… aber mein Herz schwankt, weil ich Sie einfach selbst hierbehalten möchte."
+        "text": "Wolltest du dich nicht eigentlich noch bei der Schulkrankenschwester verabschieden? Was meinst du damit, dass du noch länger bei mir bleiben willst? Ehrlich gesagt dachte ich, ich müsste dich unterstützen, auf die Schulkrankenschwester zu hören… aber mein Herz schwankt, weil ich dich einfach selbst hierbehalten möchte."
     },
     "day5_haeun_leave_nurse": {
         "name": "{name}",
-        "text": "*Ich lasse die Schulkrankenschwester wissen, dass ich sie kurz sprechen möchte, und wir stehen uns am Flurfenster gegenüber. Auch Haeun bleibt vorsichtig neben mir stehen.* Entschuldigen Sie – ich wollte den Rest der Zeit heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden."
+        "text": "*Ich lasse die Schulkrankenschwester wissen, dass ich sie kurz sprechen möchte, und wir stehen uns am Flurfenster gegenüber. Auch Haeun bleibt vorsichtig neben mir stehen.* Hätten Sie kurz Zeit? Ich wollte den Rest des Tages heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden."
     },
     "day5_haeun_switch_seoyeon_response": {
         "name": "Seoyeon",
@@ -762,7 +762,7 @@
     },
     "day5_haeun_switch_seoyeon_haeun": {
         "name": "Haeun",
-        "text": "*Neben mir holt Haeun Luft und blickt zu Seoyeon.* Ich möchte auch weiter mit dir reden. Es tut mir schrecklich leid, aber ich will nicht lügen. Ich höre mir alles an, was Seoyeon zu sagen hat."
+        "text": "*Neben mir holt Haeun Luft und blickt zu Seoyeon.* Ich möchte auch weiter mit dir reden. Es tut mir schrecklich leid, aber ich will nicht lügen. Ich höre mir alles an, was du zu sagen hast, Seoyeon."
     },
     "day5_haeun_switch_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
@@ -774,11 +774,11 @@
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
-        "text": "*Yunas Fingerspitzen klammern sich so fest an das Buchcover, dass sie weiß werden* ...Hattest du keine Zeit, mir das zuerst unter vier Augen zu sagen? Dachtest du, wenn ihr beide so zusammen hier steht, würde ich dich einfach wortlos gehen lassen?"
+        "text": "*Yunas Fingerspitzen klammern sich so fest an den Buchdeckel, dass sie weiß werden.* …Hattest du keine Zeit, mir das zuerst unter vier Augen zu sagen? Dachtest du, wenn ihr beide so zusammen hier steht, würde ich dich einfach wortlos gehen lassen?"
     },
     "day5_haeun_switch_yuna_haeun": {
         "name": "Haeun",
-        "text": "*Haeun steht neben mir und sieht Yuna offen an.* Auch ich möchte mehr mit dir reden. Ich tue nicht so, als täte es mir nicht leid, aber ich konnte mein Gefühl nicht länger verstecken. Ich höre Yuna genau zu."
+        "text": "*Haeun steht neben mir und sieht Yuna offen an.* Auch ich möchte mehr mit dir reden. Ich tue nicht so, als täte es mir nicht leid, aber ich konnte meine Gefühle nicht länger verstecken. Ich höre mir alles an, was du zu sagen hast, Yuna."
     },
     "day5_haeun_switch_yuna_group_talk": {
         "name": "Yuna · Haeun",
@@ -790,7 +790,7 @@
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
-        "text": "*Dain starrt mich an und unterdrückt ein fassungsloses Lachen* Hey, glaubst du wirklich, dass ich einfach nur nicke und sage 'Ach, ist ja gut', wenn du Haeun mitbringst, um mir das so zu sagen?"
+        "text": "*Dain starrt mich an und unterdrückt ein fassungsloses Lachen.* Hey, glaubst du wirklich, dass ich einfach nur nicke und sage: „Ach, schon gut“, wenn du Haeun mitbringst, um mir das so zu sagen?"
     },
     "day5_haeun_switch_dain_haeun": {
         "name": "Haeun",
@@ -810,15 +810,15 @@
     },
     "day5_haeun_switch_teacher_haeun": {
         "name": "Haeun",
-        "text": "*Sie steht neben mir und blickt zur Klassenlehrerin.* Es tut mir leid, dass wir so plötzlich vorbeikommen, Frau Lehrerin. Bevor ich mit meinem Sunbae spreche, hielt ich es für richtig, Ihnen direkt Bescheid zu geben, deshalb bin ich mitgekommen."
+        "text": "*Sie steht neben mir und blickt zur Klassenlehrerin.* Es tut mir leid, dass wir Sie so plötzlich überfallen. Bevor wir alles Weitere unter uns besprechen, hielt ich es für richtig, Ihnen direkt Bescheid zu geben, deshalb bin ich mitgekommen."
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Klassenlehrerin · Haeun",
         "text": "Es geht wohl kaum darum, dass du für deine Freundschaften oder den Heimweg meine Erlaubnis bräuchtest. Lass mich direkt hören, was du mir eigentlich sagen wolltest, als du mich hergebeten hast.",
-        "context": "Tag 5 nach Schulschluss. Im Flur stehen der Protagonist, die Klassenlehrerin und Haeun zusammen. Der Protagonist hat gerade gesagt: „Frau Lehrerin, ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen.“ Er hat Haeun gewählt, doch eine Beziehung wurde noch nicht vereinbart. Vor der Wahl hatte die Klassenlehrerin die höchste Zuneigung. Haeun +20 und Klassenlehrerin -30 wurden bereits angewandt.",
+        "context": "Tag 5 nach Schulschluss. Im Flur stehen der Protagonist, die Klassenlehrerin und Haeun zusammen. Der Protagonist hat gerade gesagt: „Hätten Sie kurz Zeit? Ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen.“ Er hat Haeun gewählt, doch eine Beziehung wurde noch nicht vereinbart. Vor der Wahl hatte die Klassenlehrerin die höchste Zuneigung. Haeun +20 und Klassenlehrerin -30 wurden bereits angewandt.",
         "personality": "Die drei prüfen unmittelbar die Bedeutung der gerade gemachten Aussage. Haeun freut sich, gewählt worden zu sein, hat aber noch keiner Beziehung zugestimmt. Die andere Figur zeigt in ihrer eigenen Sprechweise Enttäuschung und Fragen. Frühere Beziehungen und Versprechen werden nur so weit behandelt, wie sie tatsächlich in den Erinnerungen vorkommen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Die bereits angewandten +20 bei Haeun und -30 bei der anderen Figur werden nicht wiederholt; bewertet wird nur die neue Haltung in diesem Zug.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Frau Lehrerin, ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen."
+        "groupChoiceState": "Hätten Sie kurz Zeit? Ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen."
     },
     "day5_haeun_switch_nurse_response": {
         "name": "Schulkrankenschwester",
@@ -831,9 +831,9 @@
     "day5_haeun_switch_nurse_group_talk": {
         "name": "Schulkrankenschwester · Haeun",
         "text": "Da Haeun gerade auch hier steht, redet so, dass ihr beide euch klar und deutlich versteht.",
-        "context": "Tag 5 nach Schulschluss. Im Flur stehen der Protagonist, die Schulkrankenschwester und Haeun zusammen. Der Protagonist hat gerade gesagt: „Entschuldigen Sie – ich wollte den Rest der Zeit heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden.“ Er hat Haeun gewählt, doch eine Beziehung wurde noch nicht vereinbart. Vor der Wahl hatte die Schulkrankenschwester die höchste Zuneigung. Haeun +20 und Schulkrankenschwester -30 wurden bereits angewandt.",
+        "context": "Tag 5 nach Schulschluss. Im Flur stehen der Protagonist, die Schulkrankenschwester und Haeun zusammen. Der Protagonist hat gerade gesagt: „Hätten Sie kurz Zeit? Ich wollte den Rest des Tages heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden.“ Er hat Haeun gewählt, doch eine Beziehung wurde noch nicht vereinbart. Vor der Wahl hatte die Schulkrankenschwester die höchste Zuneigung. Haeun +20 und Schulkrankenschwester -30 wurden bereits angewandt.",
         "personality": "Die drei prüfen unmittelbar die Bedeutung der gerade gemachten Aussage. Haeun freut sich, gewählt worden zu sein, hat aber noch keiner Beziehung zugestimmt. Die andere Figur zeigt in ihrer eigenen Sprechweise Enttäuschung und Fragen. Frühere Beziehungen und Versprechen werden nur so weit behandelt, wie sie tatsächlich in den Erinnerungen vorkommen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Die bereits angewandten +20 bei Haeun und -30 bei der anderen Figur werden nicht wiederholt; bewertet wird nur die neue Haltung in diesem Zug.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Entschuldigen Sie – ich wollte den Rest der Zeit heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden."
+        "groupChoiceState": "Hätten Sie kurz Zeit? Ich wollte den Rest des Tages heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden."
     }
 }

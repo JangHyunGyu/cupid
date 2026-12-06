@@ -38,7 +38,7 @@
     },
     "night2_msg_dain_general_merge": {
         "name": "Seoyeon",
-        "text": "Hoje o dia também foi corrido, né? Não fique acordado até muito tarde"
+        "text": "Hoje o dia também foi corrido, né? Não fica acordado até muito tarde"
     },
     "night2_msg_seo_general_alt": {
         "name": "Seoyeon",
@@ -86,7 +86,7 @@
     },
     "night2_reply_dain_4": {
         "name": "Dain",
-        "text": "Ah, mas, falando sério, o que não arde nem devia se chamar de tteokbokki kkk"
+        "text": "Ah, mas, falando sério, o que não arde nem devia se chamar tteokbokki kkk"
     },
     "night2_reply_dain_5": {
         "name": "{name}",
@@ -114,7 +114,7 @@
     },
     "night2_reply_seo_4": {
         "name": "Seoyeon",
-        "text": "Amanhã no almoço também vou deixar a porta do terraço aberta, então vem sem atrasar."
+        "text": "Então amanhã no almoço não dá pra furar, hein. Te espero no terraço"
     },
     "night2_reply_seo_5": {
         "name": "{name}",
@@ -156,7 +156,7 @@
     },
     "night2_reply_yuna_7": {
         "name": "{name}",
-        "text": "*Logo abaixo do título da playlist, a linha curta que Yuna escreveu entra no meu campo de visão. «A terceira é a menos quieta.»*"
+        "text": "*Logo abaixo do título da playlist, a linha curta que Yuna escreveu entra no meu campo de visão. \"A terceira é a menos quieta.\"*"
     },
     "night2_reply_yuna_react_high": {
         "name": "Yuna",
@@ -174,7 +174,7 @@
     },
     "night2_seo_freetalk": {
         "name": "Seoyeon",
-        "text": "Ah, espere. Você ainda está acordado, né?",
+        "text": "Ah, espera. Você ainda está acordado, né?",
         "context": "É a noite do segundo dia após a transferência, e Seoyeon e o protagonista continuam conversando um pouco mais por mensagens. O que aconteceu hoje na escola e as mensagens que acabaram de trocar são fatos confirmados. Eles ainda não são namorados e estão apenas começando a se conhecer melhor. Como a conversa acontece pelo celular, não crie contato físico nem ações no mesmo espaço.",
         "personality": "Seoyeon é uma presidente do grêmio calma e com critérios claros. Mesmo quando se interessa por alguém, não exagera; demonstra curiosidade entre brincadeiras breves e perguntas sinceras. Não tenta controlar o que a outra pessoa diz nem age como se a relação já estivesse definida."
     },
@@ -191,7 +191,7 @@
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Sob o nome da Professora Regente, estão escritos os horários após o horário escolar em que o escritório da faculdade está livre.*"
+        "text": "*Abaixo do nome da professora da turma, estão anotados os horários depois da aula em que a sala dos professores fica mais vazia.*"
     },
     "night2_hidden_homeroom_3": {
         "name": "{name}",
@@ -223,7 +223,7 @@
     },
     "night2_flashback_5": {
         "name": "{name}",
-        "text": "*O rascunho salvo número 38 é o último. O assento de Sojeong permaneceu vazio até o último período da aula do dia seguinte, quando nossa professora apenas disse brevemente que havia transferido.*"
+        "text": "*O rascunho salvo número 38 é o último. O assento de Sojeong permaneceu vazio até o fim das aulas do dia seguinte, quando nossa professora apenas disse brevemente que ela havia se transferido.*"
     },
     "night2_flashback_7": {
         "name": "{name}",
@@ -248,7 +248,7 @@
     "night2_end_2_b": {},
     "night2_end_3_b": {
         "name": "{name}",
-        "text": "*Mesmo com a luz apagada, não consigo largar o telefone por muito tempo.*"
+        "text": "*Mesmo com a luz apagada, não consigo largar o celular por muito tempo.*"
     },
     "night2_end_4_b": {
         "name": "{name}",
@@ -256,13 +256,13 @@
     },
     "night2_end_4_c": {
         "name": "{name}",
-        "text": "*Com mãos desajeitadas, coloco o omelete enrolado, as salsichas e o arroz na lancheira e a coloco na geladeira.*"
+        "text": "*Com mãos desajeitadas, coloco a omelete enrolada, as salsichas e o arroz na marmita e a guardo na geladeira.*"
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",
         "text": "*Após uma longa pausa, vem uma resposta fria.* Nem pense que vou fingir que o que você acabou de dizer e fazer não aconteceu. Não apareça na minha frente por um tempo e não entre em contato.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -278,7 +278,7 @@
         "name": "Yuna",
         "text": "*Depois de uma longa pausa gelada, vem a resposta fria de Yuna.* Eu disse que não queria e mesmo assim você ignorou até o fim. Agora não quero trocar nenhuma palavra com você. Não fale mais comigo.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -294,7 +294,7 @@
         "name": "Dain",
         "text": "*Sem nenhum vestígio da brincadeira de sempre, a resposta chega após um silêncio pesado.* Isso não é brincadeira. Forçar a barra mesmo depois de eu dizer que não, eu não vou deixar barato.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -310,7 +310,7 @@
         "name": "Professora",
         "text": "*Ela traça o limite com a voz firme.* O que você acabou de fazer passou claramente do limite. Não chegue mais perto. Vou tratar isso pelos procedimentos necessários.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -326,7 +326,7 @@
         "name": "Enfermeira",
         "text": "*O ar de brincadeira some num instante do rosto dela.* De agora em diante, mantenha distância. Vou registrar o que acabou de acontecer do jeito que foi e avisar quem precisar saber.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },

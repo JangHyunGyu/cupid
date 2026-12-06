@@ -200,6 +200,7 @@ class FreeTalkSystem {
         this._activeRequestContext = null;
         this._activeChatTurnId = null;
         this.currentCharKey = null;
+        this._sessionOutfitPortrait = '';
 
         /** 2인 대면 프리토킹 상태 */
         this.isGroupMode = false;
@@ -780,6 +781,11 @@ class FreeTalkSystem {
 
         const charKey = this.charNameMap[scene.name] || scene.name;
         this.currentCharKey = charKey;
+        const _openingPortrait = this._getScenePortraitPath(scene);
+        const _slotAsset = this._getSlotAssetPath(this.uiManager && this.uiManager.charSlots ? this.uiManager.charSlots.center : null);
+        this._sessionOutfitPortrait = this._isCasualOutfitPath(_openingPortrait)
+            ? _openingPortrait
+            : (!(_openingPortrait) && this._isCasualOutfitPath(_slotAsset) ? _slotAsset : '');
 
         // 게임 내 이벤트 기억 수집
         const gameContext = this.getGameContext(charKey, lang);
@@ -1403,6 +1409,7 @@ class FreeTalkSystem {
         this.isFreeTalking = true;
         this.isProcessingChat = false;
         this.isGroupMode = true;
+        this._sessionOutfitPortrait = '';
         this.currentMaxTurns = scene.maxTurns || 3;
         this.freeTalkTurns = Math.min(this.currentMaxTurns, ((checkpoint === null || checkpoint === void 0 ? void 0 : checkpoint.turns)) || 0);
         this.currentSceneId = sceneId;
@@ -1546,6 +1553,7 @@ class FreeTalkSystem {
             this.isProcessingChat = false;
             this.isGroupMode = false;
             this.groupParticipants = [];
+            this._sessionOutfitPortrait = '';
             this._clearGroupPresentation();
             try {
                 (((__oc88 = window.saveGameState) === null || __oc88 === void 0 ? void 0 : __oc88.call(window)));
@@ -1616,6 +1624,7 @@ class FreeTalkSystem {
         this._freeTalkEpoch += 1;
         this._activeChatTurnId = null;
         this._lastExpressionSelection = null;
+        this._sessionOutfitPortrait = '';
         if (!preserveRequestOwner) {
             this._activeRequestOwner = null;
             this._activeRequestContext = null;
@@ -1641,6 +1650,7 @@ class FreeTalkSystem {
         this._isRemote = false;
         this._activeChatTurnId = null;
         this._lastExpressionSelection = null;
+        this._sessionOutfitPortrait = '';
         (((__oc97 = (__oc96 = this.uiManager) === null || __oc96 === void 0 ? void 0 : __oc96.removeStagedImage) === null || __oc97 === void 0 ? void 0 : __oc97.call(__oc96)));
     }
 
@@ -2520,7 +2530,7 @@ window.saveCupidChatLog({
         const outfitSrc = baseSrc
             ? ((((__oc168 = (__oc167 = window.GalleryData) === null || __oc167 === void 0 ? void 0 : __oc167.resolveOutfitExpression) === null || __oc168 === void 0 ? void 0 : __oc168.call(__oc167, outfitScene, baseSrc))) || baseSrc)
             : baseSrc;
-        const isCasualOutfit = /(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i.test(String(outfitSrc || ''));
+        const isCasualOutfit = this._isCasualOutfitPath(outfitSrc);
         const src = (!isCasualOutfit && outfitSrc && typeof window.pickCharacterExpressionVariant === 'function')
             ? window.pickCharacterExpressionVariant(speakerId, normalized, outfitSrc, Math.random, { scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
             : outfitSrc;
@@ -3596,14 +3606,56 @@ window.saveCupidGroupChatLog({
         img.src = url;
     }
 
-    _getEffectiveOutfitScene(scene, slotEl = null) { var __oc240, __oc241, __oc242, __oc243, __oc244, __oc245, __oc246;
-        const outfitRe = /(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i;
-        const explicit = String(((scene === null || scene === void 0 ? void 0 : scene.character)) || (((__oc241 = (__oc240 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc240 === void 0 ? void 0 : __oc240.center) === null || __oc241 === void 0 ? void 0 : __oc241.src)) || (((__oc242 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc242 === void 0 ? void 0 : __oc242.center)) || '');
-        if (explicit) return scene;
+    _unwrapMediaAssetPath(rawPath) {
+        let text = String(rawPath || '').trim();
+        if (!text) return '';
+        if (text.includes('/api/media?')) {
+            const match = text.match(/[?&]asset=([^&#]+)/i);
+            if (!match) return '';
+            try {
+                text = decodeURIComponent(match[1].replace(/\+/g, ' '));
+            } catch (_) {
+                text = match[1];
+            }
+        }
+        return text.split('?')[0].split('#')[0].replace(/\\/g, '/').replace(/^\/+/, '');
+    }
+
+    _isCasualOutfitPath(rawPath) { var __ocGD;
+        if ((__ocGD = window.GalleryData) === null || __ocGD === void 0 ? void 0 : __ocGD.isCasualOutfitAsset) {
+            return Boolean(window.GalleryData.isCasualOutfitAsset(rawPath));
+        }
+        const clean = this._unwrapMediaAssetPath(rawPath);
+        if (!clean) return false;
+        return /^assets\/characters\/(?:seoyeon|seyoun|yuna|dain|nurse)\/outfits\/(?:date|home)\/expressions\/[a-z0-9_]+\/\d{2}\/sprite\.(?:png|webp)$/i.test(clean)
+            || /(?:^|\/)(?:seoyeon|seyoun|yuna|dain|nurse)_(?:date|home)_[^/?]+\.(?:png|webp)$/i.test(clean);
+    }
+
+    _getScenePortraitPath(scene) { var __oc240, __oc241, __oc242;
+        return String(((scene === null || scene === void 0 ? void 0 : scene.character)) || (((__oc241 = (__oc240 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc240 === void 0 ? void 0 : __oc240.center) === null || __oc241 === void 0 ? void 0 : __oc241.src)) || (((__oc242 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc242 === void 0 ? void 0 : __oc242.center)) || '');
+    }
+
+    _getSlotAssetPath(slotEl = null) { var __oc243, __oc244, __oc245, __oc246;
         const img = (((__oc243 = slotEl === null || slotEl === void 0 ? void 0 : slotEl.querySelector) === null || __oc243 === void 0 ? void 0 : __oc243.call(slotEl, 'img')));
-        const activeAsset = (((__oc244 = window.getCupidChatAvatarAsset) === null || __oc244 === void 0 ? void 0 : __oc244.call(window, img))) || (((__oc245 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc245 === void 0 ? void 0 : __oc245.cupidAvatarAsset)) || (((__oc246 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc246 === void 0 ? void 0 : __oc246.rawSrc)) || '';
-        if (outfitRe.test(String(activeAsset))) {
+        if (!img) return '';
+        return (((__oc244 = window.getCupidChatAvatarAsset) === null || __oc244 === void 0 ? void 0 : __oc244.call(window, img))) || (((__oc245 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc245 === void 0 ? void 0 : __oc245.cupidAvatarAsset)) || (((__oc246 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc246 === void 0 ? void 0 : __oc246.rawSrc)) || '';
+    }
+
+    _getEffectiveOutfitScene(scene, slotEl = null) {
+        const explicit = this._getScenePortraitPath(scene);
+        if (explicit) {
+            if (!this.isGroupMode && this._isCasualOutfitPath(explicit)) {
+                this._sessionOutfitPortrait = explicit;
+            }
+            return scene;
+        }
+        const activeAsset = this._getSlotAssetPath(slotEl);
+        if (this._isCasualOutfitPath(activeAsset)) {
+            if (!this.isGroupMode) this._sessionOutfitPortrait = activeAsset;
             return { ...(scene || {}), character: activeAsset };
+        }
+        if (!this.isGroupMode && this._isCasualOutfitPath(this._sessionOutfitPortrait)) {
+            return { ...(scene || {}), character: this._sessionOutfitPortrait };
         }
         return scene;
     }
@@ -3637,9 +3689,10 @@ window.saveCupidGroupChatLog({
         if (!centerSlot) return;
 
         const effectiveScene = this._getEffectiveOutfitScene(scene, centerSlot);
-        const basePath = (((__oc253 = (__oc252 = window.GalleryData) === null || __oc252 === void 0 ? void 0 : __oc252.resolveOutfitExpression) === null || __oc253 === void 0 ? void 0 : __oc253.call(__oc252, effectiveScene, charExprs[name]))) || charExprs[name];
-        const isCasualOutfit = /(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i.test(basePath);
-        const rawPath = (!isCasualOutfit && basePath === charExprs[name] && typeof window.pickCharacterExpressionVariant === 'function')
+        const resolvedExprSrc = charExprs[name];
+        const basePath = (((__oc253 = (__oc252 = window.GalleryData) === null || __oc252 === void 0 ? void 0 : __oc252.resolveOutfitExpression) === null || __oc253 === void 0 ? void 0 : __oc253.call(__oc252, effectiveScene, resolvedExprSrc))) || resolvedExprSrc;
+        const isCasualOutfit = this._isCasualOutfitPath(basePath);
+        const rawPath = (!isCasualOutfit && basePath === resolvedExprSrc && typeof window.pickCharacterExpressionVariant === 'function')
             ? window.pickCharacterExpressionVariant(expressionOwner || scene.name, name, basePath, Math.random, { scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
             : basePath;
         const avatarAsset = (((__oc254 = window.getCupidChatAvatarAssetFromPath) === null || __oc254 === void 0 ? void 0 : __oc254.call(window, rawPath)))
@@ -3827,9 +3880,10 @@ window.saveCupidGroupChatLog({
                     if (!centerSlot) continue;
 
                     const effectiveScene = this._getEffectiveOutfitScene(scene, centerSlot);
-                    const basePath = (((__oc285 = (__oc284 = window.GalleryData) === null || __oc284 === void 0 ? void 0 : __oc284.resolveOutfitExpression) === null || __oc285 === void 0 ? void 0 : __oc285.call(__oc284, effectiveScene, charExprs[normalizedExpr]))) || charExprs[normalizedExpr];
-                    const isCasualOutfit = /(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i.test(basePath);
-                    const rawPath = (!isCasualOutfit && basePath === charExprs[normalizedExpr] && typeof window.pickCharacterExpressionVariant === 'function')
+                    const resolvedExprSrc = charExprs[normalizedExpr];
+                    const basePath = (((__oc285 = (__oc284 = window.GalleryData) === null || __oc284 === void 0 ? void 0 : __oc284.resolveOutfitExpression) === null || __oc285 === void 0 ? void 0 : __oc285.call(__oc284, effectiveScene, resolvedExprSrc))) || resolvedExprSrc;
+                    const isCasualOutfit = this._isCasualOutfitPath(basePath);
+                    const rawPath = (!isCasualOutfit && basePath === resolvedExprSrc && typeof window.pickCharacterExpressionVariant === 'function')
                         ? window.pickCharacterExpressionVariant((((__oc286 = this.charNameMap) === null || __oc286 === void 0 ? void 0 : __oc286[scene.name])) || scene.name, normalizedExpr, basePath, Math.random, { scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
                         : basePath;
 
@@ -3893,6 +3947,7 @@ window.saveCupidGroupChatLog({
             this.isFreeTalking = false;
             this.isGroupMode = false;
             this.groupParticipants = [];
+            this._sessionOutfitPortrait = '';
             this._clearGroupPresentation();
 
             // 종료 안내 메시지

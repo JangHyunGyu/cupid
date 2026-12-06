@@ -21,11 +21,11 @@
     },
     "after2_msg_yuna": {
         "name": "{name}",
-        "text": "*Von Yuna kommt keine eigene Nachricht. Stattdessen streichen meine Fingerspitzen über die fünf Zeichen „Bibliotheksanbau“ auf dem Morgenzettel in der Tasche.*"
+        "text": "*Von Yuna kommt keine eigene Nachricht. Stattdessen streichen meine Fingerspitzen über die Worte „Bibliothek im Nebengebäude“ auf dem Morgenzettel in meiner Tasche.*"
     },
     "after2_nurse_transition": {
         "name": "{name}",
-        "text": "*Die Ecke des Ellbogenverbandes vom Sportunterricht nach der 5. Stunde bleibt hängen. Selbst wenn ich ihn mit den Fingerspitzen drücke, hebt er sofort wieder an.*"
+        "text": "*Die Ecke des Ellbogenpflasters vom Sportunterricht nach der 5. Stunde steht ab. Selbst wenn ich es mit dem Finger andrücke, löst es sich sofort wieder.*"
     },
     "hidden_nurse_d2_1": {
         "name": "{name}",
@@ -45,7 +45,7 @@
     },
     "hidden_nurse_d2_5": {
         "name": "Schulkrankenschwester",
-        "text": "*Die Schulnotärztin entfernt den losen Verband, reinigt die Wunde mit antiseptischen Wattepads und holt einen neuen hervor.* Diesmal wird es auch ein wenig brennen."
+        "text": "*Die Schulkrankenschwester entfernt das gelöste Pflaster, reinigt die Wunde mit antiseptischen Wattepads und holt ein neues hervor.* Diesmal wird es auch ein wenig brennen."
     },
     "hidden_nurse_d2_choice1": {
         "name": "{name}",
@@ -83,7 +83,7 @@
     },
     "hidden_nurse_d2_nope_6": {
         "name": "{name}",
-        "text": "*Als sie die Schublade öffnet, um die Schere wegzuräumen, fällt mein Blick auf ein halb aufgeschlagenes, verblasstes hellgrünes Notizbuch. Im selben Moment, als ich oben auf der ersten Seite „An dich von jenem Tag—“ erkenne, schließt sich die Schublade.*"
+        "text": "*Als sie die Schublade öffnet, um die Schere wegzuräumen, fällt mein Blick auf ein halb aufgeschlagenes, verblasstes hellgrünes Notizbuch. Im selben Moment, als ich oben auf der ersten Seite „An dich von jenem Tag –“ erkenne, schließt sich die Schublade.*"
     },
     "hidden_nurse_d2_nope_7": {
         "name": "Schulkrankenschwester",
@@ -107,7 +107,7 @@
     },
     "hidden_nurse_d2_6": {
         "name": "{name}",
-        "text": "*Sie wirft den neuen Verbandbehälter in den Mülleimer. Die Schublade ihres Schreibtisches, die sie früher hastig geschlossen hatte, ist immer noch verschlossen.*"
+        "text": "*Sie wirft den neuen Verbandbehälter in den Mülleimer. Die Schublade ihres Schreibtisches, die sie vorhin hastig geschlossen hatte, ist immer noch verschlossen.*"
     },
     "hidden_nurse_d2_7": {
         "name": "Schulkrankenschwester",
@@ -151,7 +151,7 @@
         "choices": [
             "Zur Turnhalle (Dain)",
             "Zum Schülerratsraum (Seoyeon)",
-            "Am Bibliotheksanbau vorbeischauen (Yuna)"
+            "In der Bibliothek im Nebengebäude vorbeischauen (Yuna)"
         ]
     },
     "after2_dain_1": {
@@ -168,7 +168,7 @@
     },
     "after2_dain_4": {
         "name": "Dain",
-        "text": "Ich bin gleich nach dem Schlussappell losgerannt, habe mich schon aufgewärmt und hier auf dich gewartet!"
+        "text": "Ich bin gleich nach Unterrichtsschluss losgerannt, habe mich schon aufgewärmt und hier auf dich gewartet!"
     },
     "after2_dain_5": {
         "name": "{name}",
@@ -176,7 +176,7 @@
     },
     "after2_dain_6": {
         "name": "Dain",
-        "text": "Lass uns das eigentliche Spiel beginnen! Wenn du bei fünf Aufprallversuchen drei oder mehr schaffst, gewinnst du! Wenn du es nicht schaffst, kaufst du die Tteokbokki vor der Schule!"
+        "text": "Jetzt geht's richtig los! Wenn du von fünf Aufschlägen drei oder mehr rüberbringst, gewinnst du! Wenn du es nicht schaffst, gehen die Tteokbokki vor der Schule auf dich!"
     },
     "after2_dain_7": {
         "name": "{name}",
@@ -184,15 +184,15 @@
     },
     "after2_dain_8": {
         "name": "Dain",
-        "text": "Vom Herumrennen hab ich eben schon Hunger! Hier, ich werf dir den Ball zu — mach mal Aufschlag!"
+        "text": "Vom Herumrennen hab ich eben schon Hunger! Hier, ich werf dir den Ball zu – mach mal einen Aufschlag!"
     },
     "after2_dain_9": {
         "name": "{name}",
-        "text": "*Mein erster Aufprall landet im Netz, aber sobald ich das Gefühl dafür habe, fliegt der zweite Ball innerhalb der Begrenzung des Platzes.*"
+        "text": "*Mein erster Aufschlag bleibt im Netz hängen, aber sobald ich das Gefühl dafür habe, schlägt der zweite Ball scharf im Feld ein.*"
     },
     "after2_dain_9_b": {
         "name": "Dain",
-        "text": "*Sie schnappt sich den hüpfenden Ball mit beiden Händen, ihre Augen weiten sich.* Was? Ich hatte dich für eine Anfängerin gehalten und wollte es locker angehen. Das wurde fast ernst."
+        "text": "*Sie schnappt sich den abprallenden Ball mit beiden Händen, ihre Augen weiten sich.* Was? Ich hatte dich für einen Anfänger gehalten und wollte es locker angehen. Das wäre fast schiefgegangen."
     },
     "after2_dain_9_c": {
         "name": "Dain",
@@ -204,7 +204,7 @@
     },
     "after2_dain_9_e": {
         "name": "{name}",
-        "text": "*Während des Rallye beobachte ich. Jedes Mal, wenn Dain landet, setzt ihr linker Fuß zuerst auf, und sie setzt ihren rechten Fuß einen halben Schlag später auf.*"
+        "text": "*Während des Ballwechsels fällt es mir auf. Jedes Mal, wenn Dain landet, setzt ihr linker Fuß zuerst auf, und den rechten setzt sie einen halben Schlag später auf.*"
     },
     "after2_dain_9_f": {
         "name": "Dain",
@@ -212,7 +212,7 @@
     },
     "after2_dain_12": {
         "name": "Dain",
-        "text": "Argh, um Haaresbreite hab ich verloren! Wettschulden sind Ehrenschulden, das Tteokbokki vorm Schultor geht auf mich! Aber sag mal, deine Schlaghaltung war echt nicht ohne — meintest du nicht, du machst keinen Sport?"
+        "text": "Argh, um Haaresbreite hab ich verloren! Wettschulden sind Ehrenschulden, die Tteokbokki vorm Schultor gehen auf mich! Aber sag mal, deine Schlaghaltung war echt nicht ohne – meintest du nicht, du machst keinen Sport?"
     },
     "after2_dain_13": {
         "name": "{name}",
@@ -228,7 +228,7 @@
     },
     "after2_dain_16": {
         "name": "Dain",
-        "text": "*Sie ballt die Faust, lacht kurz und steckt sie an ihre Seite.* Du hinterhältige Betrügerin. Es ist ewig her, dass ich Spaß hatte, der mich wirklich ins Schwitzen gebracht hat!"
+        "text": "*Sie ballt die Faust, lacht kurz und steckt sie an ihre Seite.* Du schlauer Fuchs! Es ist ewig her, dass ich so viel Spaß hatte und richtig ins Schwitzen gekommen bin!"
     },
     "after2_dain_skinship_1": {
         "name": "Dain",
@@ -249,7 +249,7 @@
     "after2_dain_end": {},
     "after2_dain_end_b": {
         "name": "{name}",
-        "text": "*Im Imbiss vor der Schule zieht süß der Geruch von Chilipaste. Dain nimmt ein rotes Reiskuchenstück, spitzt die Lippen und pustet es kühl.*"
+        "text": "*Im Imbiss vor der Schule liegt der süß-scharfe Geruch von Chilipaste in der Luft. Dain nimmt ein rotes Reiskuchenstück, spitzt die Lippen und pustet es kühl.*"
     },
     "after2_dain_end_2": {
         "name": "Dain",
@@ -273,11 +273,11 @@
     },
     "after2_dain_end_3b": {
         "name": "Dain",
-        "text": "Na klar. Ich bin doch damals als Volleyball-Spezialschülerin reingekommen."
+        "text": "Na klar. Ich war doch damals als Volleyball-Sportstipendiatin hier reingekommen."
     },
     "after2_dain_end_3c": {
         "name": "{name}",
-        "text": "*Kaum ist mir das „war“ herausgerutscht, stellt Dain ihren Tteokbokki-Becher ab, greift nach dem leeren Wasserbecher und hält inne.*"
+        "text": "*Kaum ist ihr das „war“ herausgerutscht, stellt Dain ihren Tteokbokki-Becher ab, greift nach dem leeren Wasserbecher und hält inne.*"
     },
     "after2_dain_end_3d": {
         "name": "Dain",
@@ -309,7 +309,7 @@
     },
     "after2_dain_rival_yuna_low": {
         "name": "{name}",
-        "text": "*Yuna nickt uns durch die Scheibe kurz zu und wendet sich dann dem Bibliotheksanbau zu.*"
+        "text": "*Yuna nickt uns durch die Scheibe kurz zu und geht dann weiter zum Nebengebäude der Bibliothek.*"
     },
     "after2_seo_1": {
         "name": "{name}",
@@ -317,7 +317,7 @@
     },
     "after2_seo_2": {
         "name": "Seoyeon",
-        "text": "Du bist wirklich gekommen. — Ehrlich gesagt hab ich gedacht, du sagst, du bist beschäftigt, und bleibst weg."
+        "text": "Du bist wirklich gekommen. – Ehrlich gesagt hab ich gedacht, du sagst, du bist beschäftigt, und bleibst weg."
     },
     "after2_seo_3": {
         "name": "{name}",
@@ -337,7 +337,7 @@
     },
     "after2_seo_6": {
         "name": "Seoyeon",
-        "text": "Das ist eine besondere Höflichkeit, weil ich dankbar bin, dass du gekommen bist, als ich es bat."
+        "text": "Das ist eine besondere Höflichkeit, weil ich dankbar bin, dass du gekommen bist, als ich dich gerufen habe."
     },
     "after2_seo_6_b": {
         "name": "{name}",
@@ -346,7 +346,7 @@
     "after2_seo_7": {},
     "after2_seo_8": {
         "name": "Seoyeon",
-        "text": "Die Budgets nach Datum, das da drüben nach Club. — Hast du solche Unterlagen schon mal sortiert?"
+        "text": "Die Budgets nach Datum, das da drüben nach Club. – Hast du solche Unterlagen schon mal sortiert?"
     },
     "after2_seo_8a2": {
         "name": "{name}",
@@ -438,7 +438,7 @@
     },
     "after2_seo_neck_high_c": {
         "name": "{name}",
-        "text": "*Seoyeon gibt vor, nachzugeben, und legt den Stapel Papiere auf die Aktenschacht. Da er nun näher auf Augenhöhe liegt, entspannt sich der Winkel ihres gesenkten Kopfes.*"
+        "text": "*Seoyeon gibt vor, nachzugeben, und legt den Stapel Papiere auf die Aktenbox. Da er nun näher auf Augenhöhe liegt, entspannt sich der Winkel ihres gesenkten Kopfes.*"
     },
     "after2_seo_neck_high_2": {
         "name": "Seoyeon",
@@ -499,7 +499,7 @@
     },
     "after2_seo_stay_3c": {
         "name": "{name}",
-        "text": "Dann leih ich mir den Platz neben der Schulsprecherin, bis ihre Pause vorbei ist. *Ich schiebe den geschlossenen Ordner beiseite und blicke neben Seoyeon hinaus ins Abendrot.*"
+        "text": "Dann leih ich mir den Platz neben der Schülersprecherin, bis ihre Pause vorbei ist. *Ich schiebe den geschlossenen Ordner beiseite und blicke neben Seoyeon hinaus ins Abendrot.*"
     },
     "after2_seo_leave": {
         "name": "{name}",
@@ -544,7 +544,7 @@
     },
     "after2_yuna_1": {
         "name": "{name}",
-        "text": "*Mit dem Zettel von heute Morgen im Kopf gehe ich zum menschenleeren Flur im Bibliotheksnebengebäude.*"
+        "text": "*Mit dem Zettel von heute Morgen im Kopf gehe ich zum menschenleeren Flur im Nebengebäude der Bibliothek.*"
     },
     "after2_yuna_1_b": {
         "name": "{name}",
@@ -592,7 +592,7 @@
     },
     "after2_yuna_8d": {
         "name": "{name}",
-        "text": "Ein sanftes Klavierstück. Stört die Musik dir beim Lesen? *Zwischen uns auf dem Sofa, jeder mit einem Ohrhörerkopf, zieht das dünne Kabel straff.*"
+        "text": "Ein sanftes Klavierstück. Stört die Musik dich nicht beim Lesen? *Zwischen uns auf dem Sofa, jeder mit einem Ohrhörer im Ohr, spannt sich das dünne Kabel leicht.*"
     },
     "after2_yuna_choice_pre1": {
         "name": "Yuna",
@@ -604,7 +604,7 @@
     },
     "after2_yuna_choice_pre3": {
         "name": "Yuna",
-        "text": "Kein einziger Mensch mehr, seit der Ältere weg ist, der früher mit mir hier war."
+        "text": "Kein einziger Mensch mehr, seit die Ältere weg ist, die früher mit mir hier war."
     },
     "after2_yuna_choice_pre3_b": {
         "name": "{name}",
@@ -661,7 +661,7 @@
     },
     "after2_yuna_rival_dain_high": {
         "name": "Dain",
-        "text": "Hey, ich hatte gesagt, du sollst zur Sporthalle kommen, und du flüchtest in den Bibliotheksanbau? Morgen kommst du gefälligst zu mir!"
+        "text": "Hey, ich hatte gesagt, du sollst zur Sporthalle kommen, und du flüchtest ins Nebengebäude zur Bibliothek? Morgen kommst du gefälligst zu mir!"
     },
     "after2_yuna_rival_dain_mid": {
         "name": "Dain",
@@ -669,11 +669,11 @@
     },
     "after2_yuna_rival_dain_low": {
         "name": "Dain",
-        "text": "Ach, du warst beim Bibliotheksanbau? Komm gut nach Hause, bis morgen!"
+        "text": "Ach, du warst in der Bibliothek im Nebengebäude? Komm gut nach Hause, bis morgen!"
     },
     "after2_yuna_rival_seo_high": {
         "name": "Seoyeon",
-        "text": "Du warst also im Bibliotheksanbau. Lass dich nächstes Mal auch beim Schülerrat sehen."
+        "text": "Du warst also im Nebengebäude. Lass dich nächstes Mal auch beim Schülerrat sehen."
     },
     "after2_yuna_rival_seo_mid": {
         "name": "Seoyeon",
@@ -694,16 +694,16 @@
         "companionTexts": {
             "Dain": "*Außer Atem durch den Türspalt gestürzt wischt sich Dain mit dem Handrücken den Schweiß von der Stirn und bringt mit flehendem Gesicht sofort ihre Nachricht von vorhin auf.* Hey, ich hab dir extra geschrieben, du sollst zur Halle kommen! Bevor zugesperrt wird, müssen Ballwagen und Netz noch rein, und alle anderen sind schon weg. Ich bin extra bis hierher gerannt – du lässt mich doch jetzt nicht hängen, oder? Hilf mir bitte zuerst, ja?",
             "Yuna": "*Still in der offenen Tür stehend drückt Yuna ein paar dünne Bücher an sich und sieht mich an. Nach einem kurzen Zögern findet sie ihre Stimme.* Die Sachen von heute müssen noch ins Regal, ehe der Anbau schließt. Ich dachte einfach, mit dir zusammen sind wir gleich fertig, deshalb bin ich heraufgekommen. Kommst du kurz mit runter?",
-            "Teacher": "*Auf der Schwelle hält die Klassenlehrerin an, dreht einmal ihren Kugelschreiber zwischen den Fingern und lächelt leicht; dem Arm mit dem Anthologie-Stoß sieht man die Müdigkeit an.* Unsere Schulsprecherin hat wohl auch heute genug am Hals. Tut mir leid, aber die Texte für die Schüleranthologie müssen ebenfalls heute sortiert sein, da brauche ich ruhige Hände. Schaust du kurz im Lehrerzimmer vorbei und hilfst mir?",
+            "Teacher": "*Auf der Schwelle hält die Klassenlehrerin an, dreht einmal ihren Kugelschreiber zwischen den Fingern und lächelt leicht; dem Arm mit dem Anthologie-Stoß sieht man die Müdigkeit an.* Unsere Schülersprecherin hat wohl auch heute genug am Hals. Tut mir leid, aber die Texte für die Schüleranthologie müssen ebenfalls heute sortiert sein, da brauche ich ruhige Hände. Schaust du kurz im Lehrerzimmer vorbei und hilfst mir?",
             "Nurse": "*Mit leicht schwingendem Kittel bleibt die Schulkrankenschwester an der Tür stehen, wirft einen Blick auf das Pflaster, das sie mir vorhin am Ellbogen angeklebt hat, und schmunzelt.* Das Pflaster hält ja noch tadellos. Aber im Ernst – im Krankenzimmer stapeln sich schwere Materialkisten und allein schaffe ich die nicht. Rettest du mich heute ausnahmsweise mal? Auf dem Weg nach unten reden wir weiter."
         }
     },
     "after2_group_yuna_companion": {
         "name": "Yuna",
         "text": "*Neben dem Regal am Fenster sinkt das späte Abendrot zwischen die Bücherreihen. Sie nimmt die Hand von den Bänden, die sie gerade einräumt, und sieht kurz auf meinen Ärmelsaum.* Sobald die Sonne untergeht, wird es hier sofort wieder still. Es fehlen nur noch ein paar Bücher, aber wenn du jetzt gehst, bin ich gleich wieder allein. Kannst du nicht noch ein wenig bei mir bleiben?",
-        "context": "Während sie im Bibliotheksanbau Bücher und Musik teilten, rückt die Schließzeit näher. Genau als Yuna aus Angst vor der wiederkehrenden Stille leise bittet zu bleiben, erscheint die Begleitung mit höchster Zuneigung und ihrer eigenen Frist an der Tür.",
+        "context": "Während sie im Nebengebäude Bücher und Musik teilten, rückt die Schließzeit näher. Genau als Yuna aus Angst vor der wiederkehrenden Stille leise bittet zu bleiben, erscheint die Begleitung mit höchster Zuneigung und ihrer eigenen Frist an der Tür.",
         "personality": "Yuna macht kein großes Aufheben um Gefühle, doch ihre ehrliche Furcht vorm Alleinbleiben hält den Protagonisten zurück. Auch die Begleitung verbirgt Eifersucht, Dringlichkeit oder Vertrauen nicht. Lass echte Gefühlsnachklänge bei der wartenden Person.",
-        "groupLocation": "Bibliotheksanbau",
+        "groupLocation": "Bibliothek im Nebengebäude",
         "groupChoiceState": "zwischen Yuna, die vor Schließung des Anbaus leise ums Bleiben bittet, und der Begleitung an der Tür muss der Protagonist entscheiden, bei wem er zuerst bleibt",
         "groupAftermathCause": "ob der Protagonist zuerst auf Yunas stillen Wunsch im Anbau einging oder der Begleitung folgte und warum",
         "companionTexts": {
@@ -735,7 +735,7 @@
     "minsu_warn_gate": {},
     "minsu_warn_1": {
         "name": "{name}",
-        "text": "*Der Heimweg, die Sonne geht unter. Ich bin gerade aus dem Schultor getreten, als Minsu von hinten her auf mich zustürmt und sich neben mich setzt.*"
+        "text": "*Der Heimweg, die Sonne geht unter. Ich bin gerade aus dem Schultor getreten, als Minsu von hinten mit schnellen Schritten zu mir aufschließt.*"
     },
     "minsu_warn_1_b": {
         "name": "{name}",
@@ -769,7 +769,7 @@
     },
     "minsu_warn_6": {
         "name": "Minsu",
-        "text": "Mittags eine, nach der Schule noch eine. Dir macht das bestimmt Spaß. — Na ja, von der Seite sieht es halt so aus. *Er zuckt einmal leicht mit den Schultern, und sobald die Ampel umspringt, geht er voraus.*"
+        "text": "Mittags eine, nach der Schule noch eine. Dir macht das bestimmt Spaß – na ja, von außen sieht es halt so aus. *Er zuckt einmal leicht mit den Schultern, und sobald die Ampel umspringt, geht er voraus.*"
     },
     "after2_yuna_trap": {
         "name": "Yuna",

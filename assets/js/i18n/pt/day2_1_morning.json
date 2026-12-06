@@ -89,7 +89,7 @@
     },
     "morning2_seo_5": {
         "name": "Seoyeon",
-        "text": "Parei um instante no caminho para deixar uns papéis na sala dos professores. Só queria ver se o seu rosto continua bem e seguir."
+        "text": "Parei um instante no caminho para deixar uns papéis na sala dos professores. Só queria dar uma olhada pra ver como você tá e seguir."
     },
     "morning2_minsu_1": {
         "name": "Seoyeon",
@@ -101,7 +101,7 @@
     },
     "morning2_minsu_3": {
         "name": "Minsu",
-        "text": "Ei, você está aqui há apenas dois dias, e a presidente do conselho estudantil já vem até a porta para dizer oi? Eu estou aqui há um ano inteiro e mal consigo cruzar com o olhar dela no corredor."
+        "text": "Ei, você tá aqui há só dois dias, e a presidente do grêmio já vem até a porta dar oi? Eu tô aqui há um ano inteiro e mal consigo cruzar com o olhar dela no corredor."
     },
     "morning2_dain_claim_1": {
         "name": "{name}",
@@ -109,7 +109,7 @@
     },
     "morning2_dain_claim_2": {
         "name": "Minsu",
-        "text": "Não precisa doer tanto. É verdade, mas agora o ponto não é esse!"
+        "text": "Não precisa jogar na cara. É verdade, mas agora o ponto não é esse!"
     },
     "morning2_dain_claim_3": {
         "name": "{name}",
@@ -121,11 +121,11 @@
     },
     "morning2_dain_claim_5": {
         "name": "{name}",
-        "text": "Você acabou de dizer «nosso» transferido?"
+        "text": "Você acabou de dizer \"nosso\" transferido?"
     },
     "morning2_dain_claim_6": {
         "name": "Dain",
-        "text": "Claro que sim. Mesma turma e ainda sou a sua dupla da carteira do lado! Esse tanto de direito de posse eu posso reivindicar."
+        "text": "Claro que sim. Mesma turma e ainda sou sua dupla da carteira do lado! Esse direito aí eu posso cobrar, sim!"
     },
     "morning2_break_transition": {
         "name": "{name}",
@@ -153,7 +153,7 @@
     },
     "hidden_homeroom_d2_2_b": {
         "name": "{name}",
-        "text": "*Ao me aproximar da mesa da professora regente, uma pilha de papéis de manuscrito é visível através da gaveta meio aberta.* Professora, posso sentar nesta cadeira?"
+        "text": "*Ao me aproximar da mesa da professora, dá pra ver um maço de folhas de manuscrito pela gaveta entreaberta.* Professora, posso sentar nesta cadeira?"
     },
     "hidden_homeroom_d2_3": {
         "name": "Professora",
@@ -218,7 +218,7 @@
     },
     "hidden_homeroom_d2_8": {
         "name": "Professora",
-        "text": "A Dain perto de você é muito barulhenta, certo? Mas uma criança que causa problemas e uma criança com energia transbordante são completamente diferentes."
+        "text": "A Dain aí do seu lado faz bastante barulho, né? Mas ela não é aluna de arrumar confusão, é só que tem energia demais."
     },
     "hidden_homeroom_d2_8_b": {
         "name": "{name}",
@@ -230,7 +230,7 @@
     },
     "hidden_homeroom_d2_8_d": {
         "name": "{name}",
-        "text": "*No diário de classe aberto, ao lado dos dois caracteres «Dain», a ponta da caneta na mão da professora para por um instante.*"
+        "text": "*No diário de classe aberto, ao lado do nome \"Dain\", a ponta da caneta na mão da professora para por um instante.*"
     },
     "hidden_homeroom_d2_8_e": {
         "name": "Professora",
@@ -250,7 +250,7 @@
         "text": "*A ponta dos dedos da professora toca devagar a borda do porta-copos de cortiça.*",
         "choices": [
             "Pra quem tá a trabalho, a senhora tá sorrindo demais.",
-            "Obrigado por cuidar.",
+            "Obrigado por cuidar de mim.",
             "Me chamar para saber como estou também faz parte do trabalho?"
         ]
     },
@@ -293,7 +293,7 @@
     },
     "morning2_seo_dust_5": {
         "name": "{name}",
-        "text": "Sua mão veio do nada sem avisar, levei um susto. *Meio sem jeito, ajeito o blazer do uniforme.*"
+        "text": "Você chegou com a mão do nada sem avisar, tomei um susto. *Meio sem jeito, ajeito o blazer do uniforme.*"
     },
     "morning2_seo_dust_6": {
         "name": "Seoyeon",
@@ -340,7 +340,7 @@
     "morning2_greet_none_tone": {},
     "morning2_greet_none_neg_1": {
         "name": "{name}",
-        "text": "*Ao abrir a porta da frente da sala, os olhares que tinham se voltado por um instante se dispersam, frios, como se estivesse combinado. O som de pousar a mochila ecoa alto demais.*"
+        "text": "*Ao abrir a porta da frente da sala, os olhares que tinham se voltado por um instante se voltam logo para outro lado. O som de pousar a mochila ecoa alto demais.*"
     },
     "morning2_greet_none_neg_2": {
         "name": "{name}",
@@ -352,7 +352,7 @@
     },
     "morning2_greet_dain_1_plain": {
         "name": "Dain",
-        "text": "*Mal entro no corredor e uma voz animada já chega atrás de mim.* Opa, transferido! Já deixa a energia no máximo desde cedo para o dia de hoje também!"
+        "text": "*Mal entro no corredor e uma voz animada já chega atrás de mim.* Opa, novato! Já deixa a energia no máximo desde cedo para o dia de hoje também!"
     },
     "morning2_greet_yuna_1_thanks": {
         "name": "Yuna",

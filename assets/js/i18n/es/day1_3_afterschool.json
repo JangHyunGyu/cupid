@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*'Oye, escuché que Sojeong se está portando bien en su nueva escuela.' 'Eso es un alivio, jaja.' Nombres familiares de los días que pasamos juntos aparecen en la pantalla.*"
+        "text": "*«Oye, dicen que a Sojeong le está yendo bien en su escuela nueva.» «Qué alivio, jaja.» Los nombres conocidos de mis antiguos compañeros aparecen uno tras otro en la pantalla.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -44,7 +44,7 @@
     },
     "after1_jealousy_seo_honest_2": {
         "name": "Dain",
-        "text": "¿Ah, sí? Anda, podías haberme dicho al menos que te ibas primero."
+        "text": "¿Ah, sí? Ash, por lo menos me hubieras avisado que te ibas primero."
     },
     "after1_jealousy_seo_lie": {
         "name": "{name}",
@@ -60,7 +60,7 @@
     },
     "after1_jealousy_seo_yuna": {
         "name": "Yuna",
-        "text": "*Después de que Dain se va, saco y desdoblo la nota que recogí del cajón de mi pupitre. Alguien debió dejarla justo antes de quinta hora; en tinta lavanda se ve la letra prolija de Yuna.* Te vi bajar de la azotea en el almuerzo. Parecían bastante cercanos tú y la presidenta."
+        "text": "*Después de que Dain se va, saco y desdoblo la nota que recogí del cajón de mi pupitre. Alguien debió dejarla justo antes de la quinta hora; en tinta lavanda se ve la letra prolija de Yuna.* Te vi bajar de la azotea en el almuerzo. Se veían bastante cercanos tú y la presidenta."
     },
     "after1_jealousy_dain_1": {
         "name": "Seoyeon",
@@ -68,11 +68,11 @@
     },
     "after1_jealousy_dain_2": {
         "name": "Seoyeon",
-        "text": "*Acomoda recto el portapapeles contra el pecho.* Mañana en el almuerzo también dejaré hueco en la azotea, así que sube sin tardar mucho. Me queda trabajo pendiente y me adelanto."
+        "text": "*Acomoda recto el portapapeles contra el pecho.* Mañana en el almuerzo también dejaré un lugar en la azotea, así que sube sin tardar mucho. Me queda trabajo pendiente y me adelanto."
     },
     "after1_jealousy_yuna_1": {
         "name": "Dain",
-        "text": "Oye, me han dicho que fuiste a la biblioteca a la hora de comer. ¿Y a solas con Yuna?"
+        "text": "Oye, me contaron que fuiste a la biblioteca a la hora del almuerzo. ¿Y a solas con Yuna?"
     },
     "after1_jealousy_yuna_2": {
         "name": "Dain",
@@ -93,7 +93,7 @@
     },
     "after_miss_dain_3": {
         "name": "Dain",
-        "text": "¡Uf, te apartaste por los pelos! *Se frena rozándome el hombro y toma una bocanada de aire.*"
+        "text": "¡Uf, te libraste por un pelo! *Se frena rozándome el hombro y toma aire.*"
     },
     "after_miss_dain_4": {
         "name": "Dain",
@@ -118,7 +118,7 @@
     "after_yuna_skip": {},
     "after_miss_yuna_1": {
         "name": "{name}",
-        "text": "*Salgo del edificio principal y, al cruzar el pasillo frente al anexo, me topo con Yuna cargando un libro grueso. Bajo la manga remangada asoma el tatuaje del antebrazo mientras un papelito se desliza de entre las páginas y cae al suelo.*"
+        "text": "*Salgo del edificio principal y, al cruzar el pasillo frente al anexo, me topo con Yuna cargando un libro grueso. Bajo la manga arremangada asoma el tatuaje del antebrazo mientras un papelito se desliza de entre las páginas y cae al suelo.*"
     },
     "after_miss_yuna_1_b": {
         "name": "{name}",
@@ -163,7 +163,7 @@
     },
     "after_miss_seoyeon_6": {
         "name": "Seoyeon",
-        "text": "¿Quién iba a esperarte? Me estaba comiendo la lonchera. En fin, la próxima vez, si no puedes venir, avísame antes."
+        "text": "¿Quién iba a esperarte? Estaba comiendo mi almuerzo. En fin, la próxima vez, si no puedes venir, avísame antes."
     },
     "after_miss_seoyeon_7": {
         "name": "{name}",
@@ -184,11 +184,11 @@
     },
     "after_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*Me quedo en la puerta entreabierta de la sala de profesores y llamo con cuidado.* Profesora, ¿tiene un momento ahora?"
+        "text": "*Me quedo en la puerta entreabierta de la sala de profesores y toco con cuidado.* Profe, ¿tiene un momento ahora?"
     },
     "after_hidden_homeroom_cool": {
         "name": "Profesora",
-        "text": "*Con los documentos abiertos, solo alza la cabeza hacia la puerta.* Perdón, ahora estoy cerrando unos trámites administrativos. Si no es urgente, hablamos mañana en el aula."
+        "text": "*Con los documentos abiertos, solo alza la cabeza hacia la puerta.* Perdón, ahorita estoy cerrando unos trámites administrativos. Si no es urgente, hablamos mañana en el salón."
     },
     "after_hidden_homeroom_neg": {
         "name": "Profesora",
@@ -237,7 +237,7 @@
     },
     "after_homeroom_ok_3": {
         "name": "Profesora",
-        "text": "Si solo te resulta un poco extraño, vas muy bien. Lo raro sería sentirte como en tu antiguo instituto desde el primer día."
+        "text": "Si solo te resulta un poco extraño, vas muy bien. Lo raro sería sentirte como en tu antigua escuela desde el primer día."
     },
     "after_homeroom_ok_4": {
         "name": "{name}",
@@ -245,7 +245,7 @@
     },
     "after_homeroom_ok_5": {
         "name": "Profesora",
-        "text": "Si intentas encajar perfectamente desde el primer día, te agotarás rápido. Está bien ir despacio. Muy bien, ve a casa ahora."
+        "text": "Si intentas encajar perfecto desde el primer día, te vas a agotar rápido. Está bien ir despacio; por hoy ya vete a casa."
     },
     "after_homeroom_ok_6": {
         "name": "Profesora",
@@ -253,11 +253,11 @@
     },
     "after_homeroom_honest_1": {
         "name": "Profesora",
-        "text": "Claro, es normal ir aturdido. En un aula extraña, lo raro sería ir tan suelto desde el primer día."
+        "text": "Claro, es normal sentirse aturdido. En un salón desconocido, lo raro sería andar tan suelto desde el primer día."
     },
     "after_homeroom_honest_2": {
         "name": "{name}",
-        "text": "Profesora, ¿usted también se trasladó de escuela cuando estudiaba?"
+        "text": "Profe, ¿usted también se cambió de escuela cuando estudiaba?"
     },
     "after_homeroom_honest_3": {
         "name": "Profesora",
@@ -269,7 +269,7 @@
     },
     "after_homeroom_honest_4": {
         "name": "Profesora",
-        "text": "Cuando el ambiente del aula se te haga pesado, ven por aquí cuando quieras. Justo tenía una lata comprada, así que hoy tómate este jugo del escritorio y respira un poco."
+        "text": "Cuando el ambiente del salón se te haga pesado, ven por aquí cuando quieras. Justo tenía una lata comprada, así que hoy tómate este jugo del escritorio y respira un poco."
     },
     "after_homeroom_honest_5": {
         "name": "{name}",
@@ -277,7 +277,7 @@
     },
     "after_homeroom_honest_6": {
         "name": "Profesora",
-        "text": "Digamos que es puro interés pedagógico por el alumno transferido de mi clase."
+        "text": "Digamos que es puro interés pedagógico por el alumno nuevo de mi salón."
     },
     "after_homeroom_honest_6_b": {
         "name": "{name}",
@@ -323,7 +323,7 @@
     },
     "after_homeroom_honest_9": {
         "name": "Profesora",
-        "text": "Si te veo al margen o con pinta de no adaptarte, iré yo misma a buscarte. Así que arréglatelas."
+        "text": "Si te veo aislado o con cara de no adaptarte, voy yo misma a buscarte. Así que ponte las pilas."
     },
     "after_homeroom_honest_9_b": {
         "name": "{name}",
@@ -335,13 +335,13 @@
     },
     "after_homeroom_freetalk": {
         "name": "Profesora",
-        "text": "*Nos detenemos lado a lado en el pasillo frente a la sala de profesores mientras acomoda su bolso.* ¿Te queda algo más por preguntar sobre la vida en el instituto?",
+        "text": "*Nos detenemos lado a lado en el pasillo frente a la sala de profesores mientras acomoda su bolso.* ¿Te queda algo más por preguntar sobre la vida en la escuela?",
         "context": "[Medio: presencial] Frente a la sala de profesores, al acabar el primer día del alumno. Él pidió consejo para adaptarse y su tutora lo escuchó. Continúa esa conversación a partir de lo que dijo y del motivo de su visita.",
         "personality": "La tutora es una profesora que ronda los treinta y, aunque parece indiferente, no pierde de vista el estado de sus alumnos. Tiene el cabello largo, castaño y ondulado, usa un cárdigan beige y realiza la orientación y el acompañamiento mediante los procedimientos formales de la escuela. Antes soñaba con ser novelista y todavía le interesa la escritura creativa."
     },
     "after_hidden_nurse_intro": {
         "name": "{name}",
-        "text": "*Un repentino mareo me detiene, apoyando la mano en la pared del pasillo. El letrero de la enfermería en la puerta justo a mi lado aparece.*"
+        "text": "*Un mareo repentino me obliga a detenerme, apoyando la mano en la pared del pasillo. Justo a mi lado alcanzo a ver el letrero de la enfermería sobre la puerta.*"
     },
     "after_hidden_nurse_choice": {
         "name": "{name}",
@@ -367,11 +367,11 @@
     },
     "after_nurse_d1_neg": {
         "name": "Enfermera",
-        "text": "*Cierra y ordena el registro de la enfermería.* La atención de hoy ya ha terminado. Vete directo a casa."
+        "text": "*Cierra y ordena el registro de la enfermería.* La atención de hoy ya terminó. Vete directo a casa."
     },
     "after_nurse_enter_1": {
         "name": "{name}",
-        "text": "*Al abrir la puerta, un suave aroma a jabón se mezcla con el olor a antiséptico. Una profesora de bata blanca me mira tras sus gafas.* Con permiso."
+        "text": "*Al abrir la puerta, un suave aroma a jabón se mezcla con el olor a antiséptico. Una enfermera de bata blanca me mira detrás de sus lentes.* Con permiso."
     },
     "after_nurse_enter_2": {
         "name": "Enfermera",
@@ -387,11 +387,11 @@
     },
     "after_nurse_enter_4": {
         "name": "Enfermera",
-        "text": "Eres el alumno transferido que llegó hoy, ¿no? Si el primer día ya vienes a la enfermería, el día se te habrá hecho bastante duro. Acércate."
+        "text": "Eres el chico nuevo que llegó hoy, ¿no? Si el primer día ya vienes a la enfermería, el día se te habrá hecho bastante pesado. Acércate."
     },
     "after_nurse_enter_4_b": {
         "name": "{name}",
-        "text": "¿Cómo supo usted tan pronto que soy el alumno transferido?"
+        "text": "¿Cómo supo tan rápido que soy el alumno nuevo?"
     },
     "after_nurse_enter_4_c": {
         "name": "Enfermera",
@@ -415,11 +415,11 @@
     },
     "after_nurse_enter_7": {
         "name": "Enfermera",
-        "text": "Sin desayunar y en tensión todo el primer día, normal que te marees. Venga, túmbate en aquella cama. Cierra los ojos y descansa solo 10 minutos."
+        "text": "Sin desayunar y en tensión todo el primer día, normal que te marees. A ver, recuéstate en esa cama. Cierra los ojos y descansa solo diez minutos."
     },
     "after_nurse_enter_7_b": {
         "name": "{name}",
-        "text": "*Al tumbarme en la cama del fondo, la sábana blanca recién lavada cruje con un tacto fresco.*"
+        "text": "*Al recostarme en la cama del fondo, la sábana blanca recién lavada cruje con un tacto fresco.*"
     },
     "after_nurse_enter_7_c": {
         "name": "Enfermera",
@@ -431,7 +431,7 @@
     },
     "after_nurse_enter_choice": {
         "name": "{name}",
-        "text": "*Tras la cortina blanca a medio cerrar se recorta la silueta de la enfermera pasando fichas, quitándose las gafas y presionándose un instante el contorno de los ojos.*",
+        "text": "*Tras la cortina blanca a medio cerrar se recorta la silueta de la enfermera pasando fichas, quitándose los lentes y presionándose un instante el contorno de los ojos.*",
         "choices": [
             "Usted parece más cansada que yo",
             "La enfermería es muy tranquila.",
@@ -440,7 +440,7 @@
     },
     "after_nurse_enter_choice_a": {
         "name": "Enfermera",
-        "text": "Vaya, no estás para preocuparte de los demás y aun así pillas las cosas enseguida. Pero ahora miremos primero cómo estás."
+        "text": "Vaya, no estás en situación de preocuparte por los demás y aun así eres muy observador. Pero ahora revisemos primero cómo estás tú."
     },
     "after_nurse_enter_choice_b": {
         "name": "Enfermera",
@@ -448,11 +448,11 @@
     },
     "after_nurse_enter_8": {
         "name": "Enfermera",
-        "text": "No hace falta que alargues las frases a la fuerza. Con el mareo, el aire y la respuesta van medio tiempo más despacio."
+        "text": "No tienes que esforzarte por hablar tanto. Cuando estés mareado, respira despacio y descansa."
     },
     "after_nurse_enter_8_b": {
         "name": "{name}",
-        "text": "¿Si me quedo tumbado un momento así, se me pasará enseguida?"
+        "text": "¿Si me quedo recostado un momento así, se me pasará enseguida?"
     },
     "after_nurse_enter_8_c": {
         "name": "Enfermera",
@@ -480,7 +480,7 @@
     },
     "after_nurse_enter_10": {
         "name": "Enfermera",
-        "text": "Eso es todo del pasado. Me gusta mucho más esta escuela. Aquí, solo hace falta la campana, e incluso los niños que estaban enfermos regresan a clase luciendo bien."
+        "text": "Eso ya es cosa del pasado. Me gusta mucho más esta escuela. Aquí basta con que suene el timbre para que hasta los chicos que se sentían mal vuelvan al salón llenos de energía."
     },
     "after_nurse_enter_10_b": {
         "name": "Enfermera",
@@ -488,11 +488,11 @@
     },
     "after_nurse_enter_10_c": {
         "name": "{name}",
-        "text": "Gracias a usted, se me ha pasado mucho. Gracias."
+        "text": "Gracias a usted, ya se me pasó bastante. Muchas gracias."
     },
     "after_nurse_enter_11": {
         "name": "Enfermera",
-        "text": "Eso es un alivio. Si te mareas, ven en cualquier momento. Solo ten en cuenta que si lo aguantas solo de forma terca y llegas tarde, te regañaré."
+        "text": "Qué alivio. Si te mareas, ven cuando quieras. Pero eso sí: si te aguantas por terco y llegas tarde, te voy a regañar."
     },
     "after_nurse_enter_11_b": {
         "name": "{name}",
@@ -500,7 +500,7 @@
     },
     "after_nurse_enter_11_c": {
         "name": "Enfermera",
-        "text": "*Ella hace rodar el bolígrafo sobre la ficha y entre las cejas.* Si ocultas lo enferma que estás y sigues adelante hasta colapsar, por supuesto que te regañarán. Es mi trabajo evitar que aguantes el dolor."
+        "text": "*Hace rodar el bolígrafo sobre la ficha y entrecierra los ojos.* Si ocultas que estás enfermo y sigues aguantando hasta desmayarte, claro que te toca regaño. Mi trabajo es impedir que te aguantes así."
     },
     "after_nurse_enter_11_d": {
         "name": "{name}",
@@ -516,11 +516,11 @@
     },
     "after_nurse_enter_11_g": {
         "name": "{name}",
-        "text": "*La enfermera deja el bolígrafo con el que anotó la hora de atención y echa un vistazo al espacio en blanco arriba de la ficha.*"
+        "text": "*La enfermera deja el bolígrafo con el que anotó la hora de atención y mira de reojo el espacio en blanco arriba de la ficha.*"
     },
     "after_nurse_enter_11_h": {
         "name": "Enfermera",
-        "text": "Cuando el ruido del salón sea demasiado, dile a tu profesor de curso y ven a descansar aquí."
+        "text": "Cuando el ruido del salón se te haga pesado, dile a tu tutora y ven a descansar aquí."
     },
     "after_nurse_enter_11_i": {
         "name": "{name}",
@@ -537,7 +537,7 @@
     },
     "after_nurse_enter_11_m": {
         "name": "{name}",
-        "text": "Soy {name}, de la clase 2 de 3.º."
+        "text": "Soy {name}, de 3.º 2."
     },
     "after_nurse_enter_12": {
         "name": "Enfermera",

@@ -112,6 +112,7 @@ class GalleryFreeTalk {
         this.currentCharId = null;
         this.currentCharKey = null;
         this.currentOuting = null;
+        this._sessionOutfitPortrait = '';
         this.chatHistory = [];
         this.isProcessing = false;
         this.isTyping = false;
@@ -571,7 +572,9 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
     open(charId, outingId = '') { var __oc3, __oc4, __oc5, __oc6, __oc7, __oc8, __oc9;
         if ((((__oc3 = this.progress) === null || __oc3 === void 0 ? void 0 : __oc3.isFreeTalkUnlocked)) && !this.progress.isFreeTalkUnlocked(charId)) return false;
         this._invalidateGalleryTalkContext();
+        this._sessionOutfitPortrait = '';
         const openEpoch = this._galleryTalkEpoch;
+        this._sessionOutfitPortrait = '';
         this.currentCharId = charId;
         this.currentCharKey = this.CHAR_ID_TO_KEY[charId];
         if (!this.currentCharKey) return;
@@ -643,6 +646,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
         const closingCharId = this.currentCharId;
         const closingHistory = this.chatHistory;
         this._invalidateGalleryTalkContext();
+        this._sessionOutfitPortrait = '';
 
         this.overlayEl.classList.remove('active');
         this.overlayEl.innerHTML = '';
@@ -2161,10 +2165,34 @@ window.saveCupidChatLog({
         }).join(' ');
     }
 
+    _isCasualOutfitPath(rawPath) { var __ocGD;
+        if ((__ocGD = window.GalleryData) === null || __ocGD === void 0 ? void 0 : __ocGD.isCasualOutfitAsset) {
+            return Boolean(window.GalleryData.isCasualOutfitAsset(rawPath));
+        }
+        let text = String(rawPath || '').trim();
+        if (!text) return false;
+        if (text.includes('/api/media?')) {
+            const match = text.match(/[?&]asset=([^&#]+)/i);
+            if (!match) return false;
+            try {
+                text = decodeURIComponent(match[1].replace(/\+/g, ' '));
+            } catch (_) {
+                text = match[1];
+            }
+        }
+        const clean = text.split('?')[0].split('#')[0].replace(/\\/g, '/').replace(/^\/+/, '');
+        return /^assets\/characters\/(?:seoyeon|seyoun|yuna|dain|nurse)\/outfits\/(?:date|home)\/expressions\/[a-z0-9_]+\/\d{2}\/sprite\.(?:png|webp)$/i.test(clean)
+            || /(?:^|\/)(?:seoyeon|seyoun|yuna|dain|nurse)_(?:date|home)_[^/?]+\.(?:png|webp)$/i.test(clean);
+    }
+
     _hydratePendingCharacterImage() {
         const img = document.getElementById('gft-char-img');
         const path = ((img === null || img === void 0 ? void 0 : img.getAttribute('data-cupid-pending')));
         if (!path) return;
+        if (this._isCasualOutfitPath(path)) {
+            this._sessionOutfitPortrait = path;
+            if (img.dataset) img.dataset.cupidAvatarAsset = path;
+        }
         img.removeAttribute('data-cupid-pending');
         this._updateExpression('normal');
     }
@@ -2182,12 +2210,13 @@ window.saveCupidChatLog({
         const img = document.getElementById('gft-char-img');
         if (!img) return;
         const defaultPath = `assets/images/characters/${charId}_${resolvedExpression}.png`;
-        const activeCasual = (((__oc82 = window.getCupidChatAvatarAsset) === null || __oc82 === void 0 ? void 0 : __oc82.call(window, img))) || (((__oc83 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc83 === void 0 ? void 0 : __oc83.cupidAvatarAsset)) || (((__oc84 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc84 === void 0 ? void 0 : __oc84.cupidPending)) || '';
-        const casualMatch = /(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i.test(String(activeCasual));
+        const activeCasual = (((__oc82 = window.getCupidChatAvatarAsset) === null || __oc82 === void 0 ? void 0 : __oc82.call(window, img))) || (((__oc83 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc83 === void 0 ? void 0 : __oc83.cupidAvatarAsset)) || (((__oc84 = img === null || img === void 0 ? void 0 : img.dataset) === null || __oc84 === void 0 ? void 0 : __oc84.cupidPending)) || this._sessionOutfitPortrait || '';
+        const casualMatch = this._isCasualOutfitPath(activeCasual);
+        if (casualMatch) this._sessionOutfitPortrait = activeCasual;
         const resolvedOutfitPath = casualMatch
             ? ((((__oc86 = (__oc85 = window.GalleryData) === null || __oc85 === void 0 ? void 0 : __oc85.resolveOutfitExpression) === null || __oc86 === void 0 ? void 0 : __oc86.call(__oc85, { character: activeCasual }, defaultPath))) || defaultPath)
             : '';
-        const isCasualOutfit = /(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i.test(resolvedOutfitPath);
+        const isCasualOutfit = this._isCasualOutfitPath(resolvedOutfitPath);
         const path = isCasualOutfit
             ? resolvedOutfitPath
             : (typeof window.pickCharacterExpressionVariant === 'function'

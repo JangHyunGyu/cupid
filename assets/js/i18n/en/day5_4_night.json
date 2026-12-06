@@ -25,19 +25,19 @@
     },
     "day5_ending_confess_fail": {
         "name": "{name}",
-        "text": "*After I get every word out, we walk side by side as far as the park streetlight where the evening dusk has settled, and I wait quietly for an answer.*"
+        "text": "*After getting everything out, I stand beneath the park streetlight in the quiet dusk and wait for an answer.*"
     },
     "confess_fail_cg_seo": {
         "name": "Seoyeon",
-        "text": "*After hearing me out to the end, Seoyeon parts her lips slightly, then slowly shakes her head.* ...I'm grateful you feel that way, and I'm really sorry. But my feelings don't go that far right now."
+        "text": "*After hearing me out to the end, Seoyeon parts her lips slightly, then slowly shakes her head.* ...I'm grateful you feel that way, and I'm really sorry. But my heart just isn't there yet."
     },
     "confess_fail_cg_yuna": {
         "name": "Yuna",
-        "text": "*In front of the park exit, Yuna looks at the shadow of the streetlight. Half a step apart, our fingertips never meet.* ...Sorry. I can't take the feelings you offered and hold them at the same weight."
+        "text": "*In front of the park exit, Yuna looks at the shadow of the streetlight. Half a step apart, our fingertips never meet.* ...Sorry. I can't return your feelings the same way."
     },
     "confess_fail_cg_dain": {
         "name": "Dain",
-        "text": "*Dain wipes the corner of her eye with the back of her hand and tries to smile, but her cracked voice stays steady and clear.* ...Sorry. Really sorry. I want to stay good friends with you, the way we are now."
+        "text": "*Dain wipes the corner of her eye with the back of her hand and tries to smile, but her voice cracks.* ...Sorry. Really sorry. I want to stay good friends with you, the way we are now."
     },
     "confess_fail_1": {
         "name": "{name}",
@@ -53,7 +53,7 @@
     },
     "confess_fail_4": {
         "name": "{name}",
-        "text": "*A moment later the 1 disappears, and the read mark stays. No reply comes, and I don't add anything under it either.*"
+        "text": "*A moment later the 1 disappears, marking it read. No reply comes, and I don't add anything under it either.*"
     },
     "confess_fail_5": {
         "name": "System",
@@ -69,7 +69,7 @@
     },
     "friend_2": {
         "name": "{name}",
-        "text": "*The words I kept putting off and swallowing, right up until I sent Sojeong that late apology, flash past. This time, I want to leave them in my own voice while I still can.*"
+        "text": "*The words I kept putting off and swallowing, right up until I sent Sojeong that late apology, flash past. This time, I want to say them properly, before it's too late.*"
     },
     "friend_3": {
         "name": "{name}",
@@ -129,7 +129,7 @@
     },
     "mayhem_2": {
         "name": "Yuna",
-        "text": "*Yuna's seat is empty. Only one note, folded square, sits on the corner of the desk. The sentence leaves no margin, and it ends in a hard period.* ...It was fun, all that time."
+        "text": "*On the corner of Yuna's empty desk sits a neatly folded square note.* ...It was fun while it lasted."
     },
     "mayhem_3": {
         "name": "Dain",
@@ -214,7 +214,7 @@
     },
     "hidden_perfect_homeroom_1b": {
         "name": "{name}",
-        "text": "*At the door of the empty classroom, the kids all gone, the teacher is making a last pass over the old critique-copy manuscripts on the desk, marked only with student numbers.*"
+        "text": "*At the door of the empty classroom, the kids all gone, the teacher is sorting through the old critique manuscripts on the lectern, marked only with student numbers.*"
     },
     "hidden_perfect_homeroom_2": {
         "name": "Homeroom Teacher",
@@ -222,7 +222,7 @@
     },
     "hidden_perfect_homeroom_2b": {
         "name": "{name}",
-        "text": "Teacher, the novel manuscript you were writing back then... did you finish it, all the way to the last chapter?"
+        "text": "By the way, the novel manuscript you were writing back then... did you finish it, all the way to the last chapter?"
     },
     "hidden_perfect_homeroom_2c": {
         "name": "Homeroom Teacher",
@@ -234,7 +234,7 @@
     },
     "hidden_perfect_homeroom_3b": {
         "name": "{name}",
-        "text": "*Walking home after working late one Friday evening, I spot a familiar three-syllable name—Seo Hyeran—on a book-talk sign at the entrance of a bookstore café. The moment I look up, my eyes meet my former teacher's as she packs up beside the stage.*"
+        "text": "*Walking home after working late one Friday evening, I spot a familiar name—Seo Hyeran—on a book-talk sign at the entrance of a bookstore cafe. The moment I look up, my eyes meet my former teacher's as she packs up beside the stage.*"
     },
     "hidden_perfect_homeroom_3c": {
         "name": "Homeroom Teacher",
@@ -242,7 +242,7 @@
     },
     "hidden_perfect_homeroom_3e": {
         "name": "Homeroom Teacher",
-        "text": "Yeah, I'm still going in to the same school. And as you can see... I did end up putting out a book under my own name. — Anyway, what kind of work are you doing these days?"
+        "text": "Yeah, I'm still going in to the same school. And as you can see... I did end up putting out a book under my own name. Anyway, what kind of work are you doing these days?"
     },
     "hidden_perfect_homeroom_3f": {
         "name": "Homeroom Teacher",
@@ -274,7 +274,7 @@
     },
     "hidden_perfect_homeroom_4g": {
         "name": "Homeroom Teacher",
-        "text": "*Adjusting the bouquet against her flushed cheeks, she holds my gaze warmly.* Thank you for waiting until my sentences stepped out into the world. Can I take this as your answer that you want to spend every season ahead with me?"
+        "text": "*Adjusting the bouquet against her flushed cheeks, she holds my gaze warmly.* Thank you for waiting until my sentences stepped out into the world. I want to spend every season ahead right beside you—would that be okay?"
     },
     "hidden_perfect_homeroom_ending_title": {
         "name": "",
@@ -282,11 +282,11 @@
     },
     "hidden_perfect_homeroom_5": {
         "name": "{name}",
-        "text": "*Inside the petal-strewn terrace, I wrap my hands over Seo Hyeran’s warm fingers holding the bouquet and answer quietly that I feel the same way.*"
+        "text": "*Inside the petal-strewn terrace, I wrap my hands over Seo Hyeran's warm fingers holding the bouquet and answer quietly that I feel the same way.*"
     },
     "hidden_perfect_homeroom_ep1": {
         "name": "{name}",
-        "text": "*That night at our table, we talk less about memories of the high school classroom than about the nights each of us endured over the past four years and the stories we'll fill together from now on.*"
+        "text": "*That night at our table, we barely talked about high school at all. Instead, we stayed up late talking about the four years each of us had pushed through and the days we'd build together next.*"
     },
     "hidden_perfect_homeroom_ep2": {
         "name": "{name}",
@@ -302,7 +302,7 @@
     },
     "hidden_true_homeroom_1": {
         "name": "{name}",
-        "text": "*Four years have passed since graduation. It's already been half a year since I finished college and started my first job. On my way home from work, my steps stop before a book-talk poster in the window of a neighborhood independent bookstore. A familiar three-syllable name—Seo Hyeran.*"
+        "text": "*Four years have passed since graduation. It's already been half a year since I finished college and started my first job. On my way home from work, my steps stop before a book-talk poster in the window of a neighborhood independent bookstore. A familiar name—Seo Hyeran.*"
     },
     "hidden_true_homeroom_2": {
         "name": "{name}",
@@ -326,11 +326,11 @@
     },
     "hidden_true_homeroom_4": {
         "name": "Homeroom Teacher",
-        "text": "*She looks at the company ID hanging over my shirt and smiles, eyes creasing, as if she's proud.* Is work life treating you all right? Are you eating on time?"
+        "text": "*She looks at the company ID hanging over my shirt and smiles, eyes creasing, as if she's proud.* How's work treating you? Are you actually remembering to eat?"
     },
     "hidden_true_homeroom_4_b": {
         "name": "{name}",
-        "text": "*The awkwardness lasts only a moment. Before any talk of the old school, work, and the books each of us opens night after night lately, come out first, easily.*"
+        "text": "*The awkwardness fades in seconds. Instead of rehashing old school days, we slip naturally into talking about our jobs and the books sitting open on our nightstands.*"
     },
     "hidden_true_homeroom_4_c": {
         "name": "{name}",
@@ -354,7 +354,7 @@
     },
     "hidden_true_homeroom_4_h": {
         "name": "Homeroom Teacher",
-        "text": "The bookstore event is over for today. Do you have time now? I'd like to have a cup of coffee together nearby. ...If that feels like even a little too much, it's fine to just say a glad hello here and go."
+        "text": "The bookstore event is over for today. Do you have time now? I'd like to have a cup of coffee together nearby. ...If that feels like even a little too much, it's fine to just say a quick hello here and head off."
     },
     "hidden_true_homeroom_5": {
         "name": "Homeroom Teacher",
@@ -386,11 +386,11 @@
     },
     "hidden_true_homeroom_7_c": {
         "name": "Homeroom Teacher",
-        "text": "From today, let's not force ourselves to erase the old titles. Instead, let's learn each other's real names again, one step at a time."
+        "text": "From today, let's not force ourselves to drop the old habits overnight. Instead, let's learn each other's real names again, one step at a time."
     },
     "hidden_true_homeroom_7_d": {
         "name": "{name}",
-        "text": "*Across the coffee-scented table, we try each other’s names once, low. From the seat opposite, dropping the old title, she says \"{name}\" warmly.*"
+        "text": "*Across the coffee-scented table, we say each other's names softly, trying them out. From the seat opposite, dropping the old title, she says \"{name}\" warmly.*"
     },
     "hidden_true_homeroom_8": {
         "name": "Homeroom Teacher",
@@ -410,7 +410,7 @@
     },
     "hidden_good_homeroom_3": {
         "name": "Homeroom Teacher",
-        "text": "Even after you leave school, keep writing your own words. I'll take my unfinished manuscript and finish it. That's on me. Let's each fill the life we're in charge of, and do it properly."
+        "text": "Even after you leave school, keep writing your own words. I'll finish my manuscript on my own now, too. Let's each do our best where we stand."
     },
     "hidden_good_homeroom_4": {
         "name": "{name}",
@@ -451,7 +451,7 @@
     "hidden_perfect_nurse_check": {},
     "hidden_perfect_nurse_1": {
         "name": "{name}",
-        "text": "*Five years have passed since I graduated high school. It has already been two years of working away from home and living alone. On a weekend afternoon I happen into a booth at a health fair, and I stop when I see the name tag on the chest of the first-aid instructor. A name I have never once forgotten. Lee Juwon.*"
+        "text": "*Five years have passed since I graduated high school. It's already been two years of working away from home and living alone. On a weekend afternoon I happen into a booth at a health fair, and I stop when I see the name tag on the chest of the first-aid instructor. A name I never once forgot: Lee Juwon.*"
     },
     "hidden_perfect_nurse_2": {
         "name": "School Nurse",
@@ -483,7 +483,7 @@
     },
     "hidden_perfect_nurse_ep1": {
         "name": "{name}",
-        "text": "*After months of weekend dates, we greet the same morning light in Juwon’s bedroom. Sunshine pours past the potted rosemary and sheer curtains onto the nightstand with a water glass and her folded glasses, while Juwon rests her cheek on her hand with an unbuttoned white shirt slipping off one bare shoulder.*"
+        "text": "*After months of weekend dates, we greet the same morning light in Juwon's bedroom. Sunshine pours past the potted rosemary and sheer curtains onto the nightstand with a water glass and her folded glasses, while Juwon rests her cheek on her hand with an unbuttoned white shirt slipping off one bare shoulder.*"
     },
     "hidden_perfect_nurse_ending_title": {
         "name": "",
@@ -491,7 +491,7 @@
     },
     "hidden_perfect_nurse_ep2": {
         "name": "{name}",
-        "text": "*From that Sunday morning at Juwon's home onward, our shared calendar filled steadily with weekend plans. Meanwhile, Juwon moved to the university hospital's nursing education team—and we became partners who call each other by name instead of 'teacher.'*"
+        "text": "*From that Sunday morning at Juwon's home onward, our shared calendar filled steadily with weekend plans. Meanwhile, Juwon moved to the university hospital's nursing education team—and we became partners who call each other by name instead of old school titles.*"
     },
     "hidden_perfect_nurse_ep3": {
         "name": "{name}",
@@ -499,7 +499,7 @@
     },
     "hidden_perfect_nurse_ep4": {
         "name": "{name}",
-        "text": "*On the last page of the old light-green notebook in the drawer, a line appears in Juwon’s handwriting: \"It took a long way around, yet here I am in the same place, right beside you.\"*"
+        "text": "*On the last page of the old light-green notebook in the drawer, a line appears in Juwon's handwriting: \"It took a long way around, yet here I am in the same place, right beside you.\"*"
     },
     "hidden_true_nurse_1": {
         "name": "{name}",
@@ -523,7 +523,7 @@
     },
     "hidden_true_nurse_3": {
         "name": "School Nurse",
-        "text": "*Juwon wraps both hands around her teacup and smiles a little.* Seeing you again, even what to call each other is hard. You're a grown adult now. If I told you to keep calling me teacher, like before, would that feel awkward?"
+        "text": "*Juwon wraps both hands around her teacup and smiles a little.* Funny how even knowing what to call each other feels tricky now. You're a grown adult—making you keep calling me \"teacher\" like before would just be awkward, wouldn't it?"
     },
     "hidden_true_nurse_3_b": {
         "name": "{name}",
@@ -539,7 +539,7 @@
     },
     "hidden_true_nurse_5_b": {
         "name": "{name}",
-        "text": "*Juwon slowly lets go of the warm coffee cup's handle and waits, with a deeper look in her eyes, for my answer.*"
+        "text": "*Juwon slowly lets go of the warm coffee cup's handle and waits for my answer, her gaze softening.*"
     },
     "hidden_true_nurse_5_c": {
         "name": "School Nurse",
@@ -567,7 +567,7 @@
     },
     "hidden_true_nurse_7_b": {
         "name": "School Nurse",
-        "text": "If next weekend is tough or your schedule clashes, just let me know easily once you get home."
+        "text": "If next weekend is tough or your schedule clashes, just text me once you're home."
     },
     "hidden_true_nurse_7_c": {
         "name": "{name}",
@@ -599,7 +599,7 @@
     },
     "hidden_true_nurse_8_f": {
         "name": "{name}",
-        "text": "Staying in the nurse's office to the end, back then, that was your choice, wasn't it, teacher?"
+        "text": "Staying in the nurse's office to the end back then—that was your own choice, wasn't it?"
     },
     "hidden_true_nurse_8_g": {
         "name": "School Nurse",
@@ -623,7 +623,7 @@
     },
     "hidden_good_nurse_2_b": {
         "name": "{name}",
-        "text": "Thank you, truly, for listening to me and looking after me all this time, teacher."
+        "text": "Thank you so much for listening to me and looking after me all this time, ma'am."
     },
     "hidden_good_nurse_2_c": {
         "name": "School Nurse",
@@ -639,7 +639,7 @@
     },
     "hidden_good_nurse_3_b": {
         "name": "School Nurse",
-        "text": "Take care. If we ever happen to meet on the street someday, greet me then as a spirited graduate, not as a patient in pain."
+        "text": "Take care. If we ever happen to meet on the street someday, say hello as a healthy graduate, not a patient in pain."
     },
     "hidden_good_nurse_4": {
         "name": "{name}",
@@ -707,7 +707,7 @@
     },
     "perfect_seo_4": {
         "name": "Seoyeon",
-        "text": "I'll leave the rest for tomorrow's us. Right now I'm only going to be with you."
+        "text": "The rest can wait until tomorrow's us. Right now I'm only going to be with you."
     },
     "perfect_seo_5": {
         "name": "Seoyeon",
@@ -727,7 +727,7 @@
     },
     "perfect_epilogue_2_seo": {
         "name": "{name}",
-        "text": "*On the restless morning of the university entrance ceremony, a photo arrived from Seoyeon. Two new pots side by side on the sunlit balcony of a small rented room, and one empty handspan of space left beside them.*"
+        "text": "*On the morning after the college entrance ceremony, a photo arrived from Seoyeon. Two new pots side by side on the sunlit balcony of a small home, and one empty handspan of space left beside them.*"
     },
     "perfect_epilogue_3_seo": {
         "name": "Seoyeon",
@@ -775,7 +775,7 @@
     },
     "true_seo_6": {
         "name": "{name}",
-        "text": "*Seoyeon comes over and carefully takes out the folded paper she had hidden under the plant saucer.* ...Did you write that down ahead of time? Because it was hard to say it out loud, right in front of me?"
+        "text": "*Seoyeon comes over and carefully pulls out the folded paper she hid under the plant saucer.* ...Did you write that down ahead of time, because it was hard to say out loud in front of me?"
     },
     "true_seo_6b": {
         "name": "Seoyeon",
@@ -880,7 +880,7 @@
     },
     "true_yuna_2_c": {
         "name": "{name}",
-        "text": "Wow, it opens right onto a small roof above the annex. So a secret passage like this was hidden here."
+        "text": "Whoa, it leads straight onto a little roof above the annex. I had no idea there was a secret passage tucked away here."
     },
     "true_yuna_2_d": {
         "name": "Yuna",
@@ -938,7 +938,7 @@
     },
     "perfect_dain_3b": {
         "name": "Dain",
-        "text": "When I listen to this commentator's broadcast, I keep adding the plays and the players' movement out loud, without meaning to. Playing it with my voice off the court is a much bigger rush than I thought. *Dain pauses the game broadcast and points at the commentator's name.*"
+        "text": "When I watch broadcast commentary clips, I catch myself calling out plays and player movement without meaning to. Calling the game with my voice from off the court is way more of a rush than I thought. *Dain pauses the game broadcast and points at the commentator's name.*"
     },
     "perfect_dain_4": {
         "name": "{name}",
@@ -946,7 +946,7 @@
     },
     "perfect_dain_5": {
         "name": "Dain",
-        "text": "...Hey, can I hug you for a second? *Opening both arms and drawing me in, Dain shifts her weight onto her left foot and wraps her arms around the back of my neck. Leaning against my arm supporting her waist, her injured right knee lifts slightly off the floor, and her breath against my shoulder is warm.*"
+        "text": "...Hey, can I hug you for a second? *As I open my arms and pull her close, Dain shifts her weight onto her left foot and wraps her arms around the back of my neck. Leaning against my arm supporting her waist, her injured right knee stays lifted slightly off the floor, and her breath against my shoulder is warm.*"
     },
     "perfect_epilogue_1_dain": {
         "name": "{name}",
@@ -1035,11 +1035,11 @@
     },
     "true_dain_8": {
         "name": "Dain",
-        "text": "*Dain's eyes light up.* Hey, no taking back what you just said! Even if I get nervous, stumble over my words, and it's boring, you have to stay and watch to the end!"
+        "text": "*Dain's eyes light up.* Hey, no taking back what you just said! Even if I get nervous and stumble over my words, you have to stay and watch to the end!"
     },
     "true_dain_8b": {
         "name": "Dain",
-        "text": "If that's just empty words to match my mood, I'll believe every bit of it like an idiot. So I hope it wasn't something you only said in passing. *Dain holds out the little finger of her right hand in front of me.*"
+        "text": "If you're just saying that to humor me, I'm idiot enough to believe every word. So don't just say it in passing, okay? *Dain holds out the little finger of her right hand in front of me.*"
     },
     "true_dain_bridge": {
         "name": "Dain",
@@ -1096,7 +1096,7 @@
     },
     "good_1_seo_b": {
         "name": "Seoyeon",
-        "text": "{name}, stop for a second. There's a petal on your shoulder. *Seoyeon steps closer and brushes the cherry blossom petal off my shoulder with a small smile.* I don't want to walk past you anymore, using being busy as an excuse."
+        "text": "{name}, stop for a second. There's a petal on your shoulder. *Seoyeon steps closer and brushes the cherry blossom petal off my shoulder with a small smile.* I don't want to walk past you anymore, using busywork as an excuse."
     },
     "good_1_seo_c": {
         "name": "Seoyeon",
@@ -1181,7 +1181,7 @@
     },
     "good_1_dain": {
         "name": "Dain",
-        "text": "Hey, just so you know, the awkwardness between us isn't a hundred percent gone yet! ...Still, I decided to go to the hospital this week and get my knee properly checked again."
+        "text": "Hey, just so you know, the awkwardness between us isn't 100% gone yet! ...Still, I decided to go to the hospital this week and get my knee properly checked again."
     },
     "good_2_dain": {
         "name": "{name}",
@@ -1189,7 +1189,7 @@
     },
     "good_3_dain": {
         "name": "{name}",
-        "text": "*When I take the leaflet in both hands, Dain finally relaxes her shoulders and breaks into a bright laugh.*"
+        "text": "*When I take the leaflet in both hands, Dain finally relaxes her shoulders and breaks into a bright smile.*"
     },
     "good_4_dain": {
         "name": "Dain",
@@ -1423,11 +1423,11 @@
     },
     "nurse_perfect_pills_black_3": {
         "name": "{name}",
-        "text": "*When the flickering fluorescent light snaps back on, a completely different person stands before me. Hair of deep violet dark as night, and chill golden eyes. Only the hands that held the two pills out to me a moment ago remain frozen, chillingly, in the exact same spot.*"
+        "text": "*When the flickering fluorescent light snaps back on, a completely different person stands before me. Deep violet hair dark as night, and icy golden eyes. Only the hands that held the two pills out to me a moment ago remain frozen, chillingly, in the exact same spot.*"
     },
     "nurse_perfect_pills_black_4": {
         "name": "Kang Riin",
-        "text": "...You finally opened your eyes. This is the real place."
+        "text": "...You finally opened your eyes. This is what's real."
     },
     "day5_nurse_ending_freetalk_intro": {},
     "day5_nurse_ending_freetalk_router": {
@@ -1448,7 +1448,7 @@
     },
     "day5_nurse_ending_freetalk_good": {
         "name": "School Nurse",
-        "text": "*She writes “Graduation, all clear” on the last line of the pale-green counseling notebook and closes the cover.* All right. As of today, the nurse's office visits are really over. I'll hear your graduation goodbye, then see you off.",
+        "text": "*She writes \"Graduation, all clear\" on the last line of the pale-green counseling notebook and closes the cover.* All right. As of today, the nurse's office visits are really over. I'll hear your graduation goodbye, then see you off.",
         "context": "Bonus conversation just after the School Nurse’s GOOD END graduation farewell. Juwon formally closed the final infirmary visit and offered neither contact information nor a private relationship. No adult reunion or romance occurred; keep this non-romantic nurse-student boundary.",
         "personality": "Juwon is a practical, caring school nurse who hears the final goodbye while keeping professional limits clear. She supports the graduate’s health and independence without creating dependency or secrecy."
     },
@@ -1523,7 +1523,7 @@
     },
     "date_perfect_yuna_book_4": {
         "name": "Yuna",
-        "text": "*Yuna's slender finger stops, steady, on the bookmark in my hand.* ...I'm here with {name} now. That's enough for me."
+        "text": "*Yuna closes her hand tightly around the bookmark I'm holding.* ...I'm here with {name} now. That's enough for me."
     },
     "date_perfect_yuna_roof_1": {
         "name": "{name}",
@@ -1611,7 +1611,7 @@
     },
     "date_perfect_nurse_home_1": {
         "name": "{name}",
-        "text": "*A weekend-morning living room, the sunlight stretching long. The white coat hangs deep in the closet, and on the low table only two cups of lukewarm water sit side by side.*"
+        "text": "*A weekend-morning living room, the sunlight stretching long. The white coat hangs deep in the closet, and on the low table only two glasses of lukewarm water sit side by side.*"
     },
     "date_perfect_nurse_home_2": {
         "name": "School Nurse",
@@ -1627,7 +1627,7 @@
     },
     "date_perfect_nurse_park_2": {
         "name": "School Nurse",
-        "text": "I left at home all the easy jokes where I pretend to be the grown-up. For now, don't say anything. Let's just stay close like this."
+        "text": "I left all my grown-up composure jokes back at the house. For now, don't say anything. Let's just stay close like this."
     },
     "date_perfect_nurse_park_3": {
         "name": "{name}",
@@ -1784,7 +1784,7 @@
     },
     "co_bitter_dain_2": {
         "name": "Dain",
-        "text": "I still don't regret crossing your name off the partner list that morning. No way we're laughing and syncing up on the court anymore."
+        "text": "I still don't regret crossing your name off the partner list that morning. There's no way I'm laughing and syncing up with you on the court anymore."
     },
     "co_bitter_dain_3": {
         "name": "{name}",
@@ -1852,7 +1852,7 @@
     },
     "forced_violation_day5_after_dain": {
         "name": "Dain",
-        "text": "*Dain doesn't laugh it off, easy, the way she usually does. After a heavy silence, a low, hard voice comes back.* This isn't something I can call a joke. You pushed it even when I said no. I am absolutely not letting that go.",
+        "text": "*Dain doesn't laugh it off, easy, the way she usually does. After a heavy silence, a low, hard voice comes back.* This isn't something I can call a joke. You pushed it even when I said no. I'm seriously not letting that slide.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -1880,7 +1880,7 @@
     },
     "forced_violation_day5_teacher_excuse": {
         "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher cuts the explanation off in one stroke.* This is not a situation you can smooth over with a clumsy explanation. Don't say any more. Keep your distance, now."
+        "text": "*The homeroom teacher cuts my explanation short.* This isn't something you can smooth over with a clumsy explanation. Don't say any more. Keep your distance, now."
     },
     "forced_violation_day5_after_nurse": {
         "name": "School Nurse",
@@ -1900,7 +1900,7 @@
     },
     "perfect_seo_coda_1": {
         "name": "{name}",
-        "text": "*Below the plant photo, a newly organized student council handover file is attached. On the last page, Haeun's name is written outright in the festival general-coordinator field, and Seoyeon has not left a single red-pen correction on it.*"
+        "text": "*Below the plant photo, a newly organized student council handover file is attached. On the last page, Haeun's name is written clearly in the festival general-coordinator field, and Seoyeon has not left a single red-pen correction on it.*"
     },
     "perfect_seo_coda_2": {
         "name": "Seoyeon",
@@ -1912,7 +1912,7 @@
     },
     "perfect_yuna_coda_1": {
         "name": "{name}",
-        "text": "*A new-book signing announcement goes up on the bookstore homepage. The three-syllable name 'Seol Yuna,' once written tiny in the corner of a notebook cover, now stands printed clearly beneath the book's title.*"
+        "text": "*A new-book signing announcement goes up on the bookstore homepage. The name \"Seol Yuna,\" once written tiny in the corner of a notebook cover, now stands printed clearly beneath the book's title.*"
     },
     "perfect_yuna_coda_2": {
         "name": "Yuna",
@@ -1924,11 +1924,11 @@
     },
     "perfect_dain_coda_1": {
         "name": "Dain",
-        "text": "Hey, my mom says she replayed my commentary from yesterday three whole times! My voice was louder than the players in the match, so it stuck right in her ears, or whatever she said!"
+        "text": "Hey, my mom says she replayed my commentary from yesterday three whole times! My voice was louder than the players in the match, so it stuck right in her ears, or something like that!"
     },
     "perfect_dain_coda_2": {
         "name": "{name}",
-        "text": "*On the very first line of the commentary script Dain prepared for the next match, written large in thick marker: \"If the knee hurts, stop immediately.\" Above it, not a single hesitant eraser mark.*"
+        "text": "*On the very first line of the commentary script Dain prepared for the next match, written cleanly in thick marker: \"If the knee hurts, stop immediately.\" Above it, not a single hesitant eraser mark.*"
     },
     "perfect_dain_coda_3": {
         "name": "Dain",

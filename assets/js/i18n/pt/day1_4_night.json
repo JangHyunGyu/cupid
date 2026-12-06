@@ -37,7 +37,7 @@
     },
     "night_msg_yuna_3": {
         "name": "{name}",
-        "text": "*Enquanto releio várias vezes a frase curta e simples «Vou deixar o lugar ao meu lado vazio.», a tela do celular escurece devagar.*"
+        "text": "*Enquanto releio várias vezes a frase curta e simples \"Vou deixar o lugar ao meu lado vazio.\", a tela do celular escurece devagar.*"
     },
     "night_msg_dain_1": {
         "name": "Dain",
@@ -107,7 +107,7 @@
     },
     "night_dain_late_1": {
         "name": "Dain",
-        "text": "Ei, não me diz que você já está dormindo."
+        "text": "Ei, não me diz que você já tá dormindo."
     },
     "night_dain_late_2": {
         "name": "Dain",
@@ -137,7 +137,7 @@
         "name": "Seoyeon",
         "text": "*O olhar por trás dos óculos esfria na hora.* Não pense em deixar passar o que você acabou de fazer como se nada tivesse acontecido. Por enquanto, não apareça na minha frente e não entre em contato.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -153,7 +153,7 @@
         "name": "Yuna",
         "text": "*Ela recua um passo e me encara, fria.* Eu disse que não queria, e mesmo assim você ignorou até o fim. Agora não quero nem olhar para a sua cara. Nunca mais fale comigo.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -169,7 +169,7 @@
         "name": "Dain",
         "text": "*O rosto dela endurece num instante, e a voz sai baixa.* Isso agora não é brincadeira. Você empurrou à força, mesmo eu dizendo que não queria. Não vou deixar isso passar.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -185,13 +185,13 @@
         "name": "Professora",
         "text": "*O rosto esfria e endurece enquanto ela traça o limite, firme.* O que você acabou de fazer passou do limite como aluno. Não chegue mais perto. Vou tratar isso pelo regulamento da escola.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Professora",
-        "text": "*Ela toma um fôlego curto e fala em tom firme.* Recebi o pedido de desculpas. Mesmo assim, os procedimentos necessários vão seguir a regra. Por hoje, volte."
+        "text": "*Ela toma um fôlego curto e fala em tom firme.* Recebi o pedido de desculpas. Mesmo assim, os procedimentos necessários vão seguir a regra. Por hoje, vá embora."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Professora",
@@ -201,7 +201,7 @@
         "name": "Enfermeira",
         "text": "*O olhar por trás dos óculos esfria num instante.* Não chegue nem um passo mais perto. O que você acabou de fazer vai para a ficha, e eu também vou avisar a professora da turma imediatamente.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },

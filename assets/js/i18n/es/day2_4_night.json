@@ -1,7 +1,7 @@
 {
     "night2_start": {
         "name": "{name}",
-        "text": "*Nada más salir de la ducha y tumbarme en la cama, el móvil suena seguido y aparecen notificaciones de nuevos mensajes.*"
+        "text": "*Nada más salir de la ducha y acostarme en la cama, el celular suena seguido y aparecen notificaciones de nuevos mensajes.*"
     },
     "night2_msg_1": {},
     "night2_msg_dain_specific": {
@@ -34,7 +34,7 @@
     },
     "night2_msg_dain_general": {
         "name": "Dain",
-        "text": "¡Oye, mañana en el almuerzo vamos sí o sí al kiosco juntos!"
+        "text": "¡Oye, mañana en el almuerzo vamos sí o sí a la tienda juntos!"
     },
     "night2_msg_dain_general_merge": {
         "name": "Seoyeon",
@@ -42,7 +42,7 @@
     },
     "night2_msg_seo_general_alt": {
         "name": "Seoyeon",
-        "text": "Mañana también dejo abierta la puerta de la azotea. Si te cuadra, sube."
+        "text": "Mañana también dejo abierta la puerta de la azotea. Si te da tiempo, sube."
     },
     "night2_msg_yuna_general": {
         "name": "Yuna",
@@ -98,7 +98,7 @@
     },
     "night2_reply_dain_react_default": {
         "name": "Dain",
-        "text": "Jaja, vale, entendido. Duerme a gusto. ¡Buenas noches!"
+        "text": "Jaja, está bien, entendido. Duerme a gusto. ¡Buenas noches!"
     },
     "night2_reply_seo_1": {
         "name": "{name}",
@@ -126,7 +126,7 @@
     },
     "night2_reply_seo_react_default": {
         "name": "Seoyeon",
-        "text": "Ja. Vale. No te acuestes tarde. Hasta mañana."
+        "text": "Ja. Está bien. No te acuestes tarde. Hasta mañana."
     },
     "night2_reply_yuna_1": {},
     "night2_reply_yuna_2": {
@@ -148,7 +148,7 @@
     },
     "night2_reply_yuna_6_b": {
         "name": "{name}",
-        "text": "*Pongo los audífonos y presiono reproducir. Detrás de la melodía suave del piano, se añade un ritmo como un latido de corazón.*"
+        "text": "*Me pongo los audífonos y presiono reproducir. Detrás de la melodía suave del piano, se añade un ritmo como un latido de corazón.*"
     },
     "night2_reply_yuna_6_c": {
         "name": "{name}",
@@ -160,7 +160,7 @@
     },
     "night2_reply_yuna_react_high": {
         "name": "Yuna",
-        "text": "Si la has oído hasta el final, mañana al vernos me cuentas qué te ha parecido. ¿Vienes al anexo?"
+        "text": "Si ya la escuchaste hasta el final, mañana al vernos me cuentas qué te pareció. ¿Vienes al anexo?"
     },
     "night2_reply_yuna_react_default": {
         "name": "Yuna",
@@ -169,7 +169,7 @@
     "night2_dain_freetalk": {
         "name": "Dain",
         "text": "Espera, antes de que te duermas. ¿Qué fue lo más divertido de hoy?",
-        "context": "[Medio: mensajes de móvil] La segunda noche tras el traslado, Dain y el alumno comentan su día. Solo recuerdan lugares o actividades compartidos si constan en los eventos guardados. Se continúa el intercambio de mensajes; aún no son pareja.",
+        "context": "[Medio: mensajes de celular] La segunda noche tras el traslado, Dain y el alumno comentan su día. Solo recuerdan lugares o actividades compartidos si constan en los eventos guardados. Se continúa el intercambio de mensajes; aún no son pareja.",
         "personality": "Dain es una jugadora de voleibol franca y de reacciones rápidas. Su energía se siente incluso en los mensajes, pero no presiona al otro para que responda. Cuando alguien le interesa, lo demuestra de forma natural mediante bromas y preguntas directas."
     },
     "night2_seo_freetalk": {
@@ -181,7 +181,7 @@
     "night2_yuna_freetalk": {
         "name": "Yuna",
         "text": "Espera. Si todavía estás despierto... ¿quieres que hablemos un poco más?",
-        "context": "[Medio: mensajes de móvil] La segunda noche tras el traslado, continúa una conversación tranquila con Yuna. Recordar préstamos de libros, visitas al anexo y música compartida solo cuando los eventos guardados o los mensajes recientes lo confirmen. Aún no son pareja y están en lugares distintos.",
+        "context": "[Medio: mensajes de celular] La segunda noche tras el traslado, continúa una conversación tranquila con Yuna. Recordar préstamos de libros, visitas al anexo y música compartida solo cuando los eventos guardados o los mensajes recientes lo confirmen. Aún no son pareja y están en lugares distintos.",
         "personality": "Yuna es una lectora prudente y observadora. Piensa bien las palabras antes de enviar un mensaje y, a medida que se siente cómoda, empieza a compartir poco a poco sus gustos y preguntas. No interpreta el silencio como ansiedad y respeta el ritmo de la otra persona."
     },
     "night2_hidden_check": {},
@@ -191,7 +191,7 @@
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Bajo el nombre del Maestro de Aula, se escriben las horas después de clases en las que la oficina del profesor está libre.*"
+        "text": "*Debajo del nombre de la tutora vienen anotados los horarios libres en la sala de profesores después de clases.*"
     },
     "night2_hidden_homeroom_3": {
         "name": "{name}",
@@ -199,11 +199,11 @@
     },
     "night2_hidden_nurse_1": {
         "name": "{name}",
-        "text": "*En la lista de notificaciones de arriba aparece una alerta de la aplicación de salud escolar: «Registro de enfermería: abrasión en el codo (leve). Mantener la tirita impermeable hasta mañana antes de venir a clase y cambiarla en enfermería si se despega».*"
+        "text": "*En la lista de notificaciones de arriba aparece una alerta de la aplicación de salud escolar: «Registro de enfermería: abrasión en el codo (leve). Mantener la curita impermeable hasta mañana antes de venir a clase y cambiarla en enfermería si se despega».*"
     },
     "night2_hidden_nurse_2": {
         "name": "{name}",
-        "text": "*Doblo mi codo. El vendaje que puso la enfermera de la escuela está muy apretado y no se ha levantado.*"
+        "text": "*Doblo el codo. La curita que me puso la enfermera sigue bien pegada y no se ha levantado.*"
     },
     "night2_end_1": {
         "name": "{name}",
@@ -223,7 +223,7 @@
     },
     "night2_flashback_5": {
         "name": "{name}",
-        "text": "*El borrador guardado número 38 es el último. El asiento de Sojeong se quedó vacío hasta el último período de tutoría del día siguiente, cuando nuestro profesor solo dijo brevemente que se había transferido.*"
+        "text": "*El borrador guardado número 38 es el último. El lugar de Sojeong quedó vacío hasta la última hora del día siguiente, cuando el tutor solo dijo brevemente que se había cambiado de escuela.*"
     },
     "night2_flashback_7": {
         "name": "{name}",
@@ -252,11 +252,11 @@
     },
     "night2_end_4_b": {
         "name": "{name}",
-        "text": "*No consigo dormir, así que enciendo la luz de la cocina. Junto a la fiambrera de mañana dejo preparados arroz, huevos y salchichas.*"
+        "text": "*No consigo dormir, así que enciendo la luz de la cocina. Junto a la lonchera de mañana dejo preparados arroz, huevos y salchichas.*"
     },
     "night2_end_4_c": {
         "name": "{name}",
-        "text": "*Con manos torpes, pongo el rollo de huevo, las salchichas y el arroz en la lonchera y la pongo en el refrigerador.*"
+        "text": "*Con manos torpes, pongo el rollito de huevo, las salchichas y el arroz en la lonchera y la meto en el refrigerador.*"
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",
@@ -300,7 +300,7 @@
     },
     "forced_violation_day2_dain_apologize": {
         "name": "Dain",
-        "text": "*Solo deja una respuesta corta después de un buen rato.* Vale. Por hoy lo dejamos aquí. Si volvemos a hablar otro día, lo decidiré yo."
+        "text": "*Solo deja una respuesta corta después de un buen rato.* Está bien. Por hoy lo dejamos aquí. Si volvemos a hablar otro día, lo decidiré yo."
     },
     "forced_violation_day2_dain_excuse": {
         "name": "Dain",
@@ -369,7 +369,7 @@
     },
     "night2_msg_generic_3_established": {
         "name": "Yuna",
-        "text": "El libro que te presté, ¿hasta dónde lo has leído?"
+        "text": "El libro que te presté, ¿hasta dónde lo leíste ya?"
     },
     "night2_msg_generic_3_first": {
         "name": "Yuna",
@@ -377,7 +377,7 @@
     },
     "night2_reply_dain_react_neg": {
         "name": "Dain",
-        "text": "Vale. Ya duérmete. *Solo desaparece el «1» de no leído y no llega ninguna respuesta más.*"
+        "text": "Está bien. Ya duérmete. *Solo desaparece el «1» de no leído y no llega ninguna respuesta más.*"
     },
     "night2_reply_seo_react_neg": {
         "name": "Seoyeon",

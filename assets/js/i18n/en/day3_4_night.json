@@ -30,7 +30,7 @@
     },
     "night3_faithful_msg_seo_3": {
         "name": "{name}",
-        "text": "*The memory of Seoyeon's warm breath brushing my forearm comes back to me. Reading down to the last line and turning off the screen leaves a pleasant warmth behind.*"
+        "text": "*The memory of Seoyeon's warm breath brushing my forearm comes back to me. I read down to the last line and turn off the screen, a pleasant warmth lingering.*"
     },
     "night3_faithful_msg_yuna_1": {
         "name": "Yuna",
@@ -62,7 +62,7 @@
     },
     "night3_dream_2_b": {
         "name": "{name}",
-        "text": "*I set the phone down by my pillow. Choosing the first thing I'll say when we face each other tomorrow morning, my heart beats slow.*"
+        "text": "*I set the phone down by my pillow. Going over the first thing I'll say when we meet tomorrow morning, sleep refuses to come.*"
     },
     "night3_faithful_reflect_1": {
         "name": "{name}",
@@ -90,7 +90,7 @@
     },
     "night3_faithful_reflect_4": {
         "name": "{name}",
-        "text": "*Inside the new folder, one photo settles quietly into place.*"
+        "text": "*Inside the new folder, one photo settles into place.*"
     },
     "night3_faithful_reflect_4_b": {},
     "night3_faithful_reflect_4_c": {},
@@ -169,11 +169,11 @@
     },
     "night3_nightmare_4": {
         "name": "{name}",
-        "text": "*\"Don't avoid my eyes. Promise me just that.\" Beyond the short message bubble, Yuna's piercing crimson eyes rise vividly in the dark.*"
+        "text": "*\"Don't avoid my eyes. Promise me just that.\" Beyond the short message bubble, Yuna's piercing crimson gaze lingers clearly in the dark.*"
     },
     "night3_nightmare_4_b": {
         "name": "{name}",
-        "text": "*At the very bottom, in Dain's chatroom, only one lonely line sits after the light laugh 'haha' she tacked on.*"
+        "text": "*At the very bottom, in Dain's chatroom, only one short line sits alone after the casual 'haha' she tacked on.*"
     },
     "night3_nightmare_5": {
         "name": "{name}",
@@ -218,7 +218,7 @@
     },
     "night3_cheat_reflect_3_c": {
         "name": "{name}",
-        "text": "*I scroll slowly down the message list. Beside each name left in the wake of my overlapping plans sits a different wound.*"
+        "text": "*I scroll down the message list. Beside each name left in the wake of my overlapping plans sits a different wound.*"
     },
     "night3_cheat_reflect_3_d": {
         "name": "Minsu",
@@ -238,11 +238,11 @@
     },
     "night3_end": {
         "name": "{name}",
-        "text": "*Beyond the dark outside the window, Friday night slowly draws to a close. Setting my phone face down beside my pillow, I close my eyes toward the coming weekend morning.*"
+        "text": "*Beyond the dark outside the window, Friday night draws to a close. Setting my phone face-down beside my pillow, I close my eyes on the cusp of the weekend.*"
     },
     "forced_violation_day3_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*After a cold silence, Seoyeon speaks in an ice-cold voice.* Don't think you can call what you just did a mistake and wave it off like it never happened. For a while, don't come near me, and don't contact me.",
+        "text": "*After a cold silence, Seoyeon speaks in an ice-cold voice.* Don't think you can pass off what you just did as a mistake and act like it never happened. For a while, don't come near me, and don't contact me.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -250,7 +250,7 @@
     },
     "forced_violation_day3_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*Her face doesn't ease at all.* I heard the apology. That doesn't erase the fact that you crossed the line. Like I said earlier, don't contact me for a while."
+        "text": "*Her face doesn't ease at all.* I heard your apology. That doesn't erase the fact that you crossed the line. Like I said earlier, don't contact me for a while."
     },
     "forced_violation_day3_seoyeon_excuse": {
         "name": "Seoyeon",
@@ -258,7 +258,7 @@
     },
     "forced_violation_day3_after_yuna": {
         "name": "Yuna",
-        "text": "*She takes a step back and drags in a rough breath.* I said I didn't want it, and you ignored me all the way to the end. I don't even want to look at your face right now, so don't contact me anymore.",
+        "text": "*She takes a step back and drags in a rough breath.* I said I didn't want it, and you completely ignored me. I don't even want to look at your face right now, so don't contact me anymore.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -266,7 +266,7 @@
     },
     "forced_violation_day3_yuna_apologize": {
         "name": "Yuna",
-        "text": "*After a brief silence, she answers low.* One apology doesn't make what just happened disappear. Go back now."
+        "text": "*After a brief silence, she answers coldly.* One apology doesn't make what just happened disappear. Go back now."
     },
     "forced_violation_day3_yuna_excuse": {
         "name": "Yuna",
@@ -274,7 +274,7 @@
     },
     "forced_violation_day3_after_dain": {
         "name": "Dain",
-        "text": "*The smile leaves her face completely. Her stiff voice drops low.* This isn't something you can laugh off as a joke. You kept pushing even after I said no—I am never letting that slide lightly.",
+        "text": "*The smile leaves her face completely. Her stiff voice drops low.* This isn't something you can laugh off as a joke. You kept pushing even after I said no—I'm never letting that slide.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -298,7 +298,7 @@
     },
     "forced_violation_day3_teacher_apologize": {
         "name": "Homeroom Teacher",
-        "text": "*She takes a short breath.* I heard the apology. Even so, this has to be handled by school procedure, so stop talking and leave."
+        "text": "*She takes a short breath.* I heard your apology. Even so, this has to be handled by school procedure, so stop talking and leave."
     },
     "forced_violation_day3_teacher_excuse": {
         "name": "Homeroom Teacher",
@@ -330,7 +330,7 @@
     },
     "forced_violation_day3_nurse_apologize": {
         "name": "School Nurse",
-        "text": "*She closes the chart and answers firmly.* I'll hear the apology. Even so, the official record and report will go through by procedure. Today's session ends here."
+        "text": "*She closes the chart and answers firmly.* I heard your apology. Even so, the official record and report will go through by procedure. Today's session ends here."
     },
     "forced_violation_day3_nurse_excuse": {
         "name": "School Nurse",

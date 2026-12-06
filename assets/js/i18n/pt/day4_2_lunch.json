@@ -13,7 +13,7 @@
     },
     "date_seo_1": {
         "name": "{name}",
-        "text": "Esperou muito? Sem o uniforme e a prancheta, eu fico parecendo outra pessoa. *Em frente à fonte, Seoyeon está vestindo um cardigã de tricô bege e uma saia clara, segurando a alça de sua bolsa transversal.*"
+        "text": "Esperou muito? Sem o uniforme e a prancheta, você até parece outra pessoa. *Em frente à fonte, Seoyeon está vestindo um cardigã de tricô bege e uma saia leve, segurando a alça da bolsa transversal.*"
     },
     "date_seo_compliment_choice": {
         "name": "{name}",
@@ -46,7 +46,7 @@
     },
     "date_seo_pretty_high_4": {
         "name": "Seoyeon",
-        "text": "Eu ouvi tudo o que você acabou de dizer. Não tire isso de volta só porque eu não consegui responder imediatamente. *Vermelho até as orelhas, ela passa o cabelo atrás de uma orelha. Seu pulso pálido roça meu braço.*"
+        "text": "Eu ouvi tudo o que você disse agora, então não vai voltar atrás só porque eu não consegui responder na hora. *Vermelha até as orelhas, ela passa o cabelo atrás de uma orelha. Seu pulso claro roça meu braço.*"
     },
     "date_seo_pretty_low": {
         "name": "Seoyeon",
@@ -86,7 +86,7 @@
     },
     "date_seo_succulent_2": {
         "name": "Seoyeon",
-        "text": "A suculenta cresce firme sozinha mesmo sem água toda hora, desde que pegue sol direito. Na janela do seu quarto, pra primeira planta, serve bem."
+        "text": "A suculenta cresce firme sozinha mesmo sem água toda hora, desde que pegue sol direito. Na janela do seu quarto, para primeira planta, vai ficar perfeita."
     },
     "date_seo_succulent_2_b": {
         "name": "{name}",
@@ -102,7 +102,7 @@
     },
     "date_seo_end_b": {
         "name": "{name}",
-        "text": "*Saímos da floricultura e caminhamos lado a lado pela rua arborizada do lado de fora do parque. O vaso está em uma mão. O dorso da minha outra mão balança perto das costas de Seoyeon, quase tocando.*"
+        "text": "*Saímos da floricultura e caminhamos lado a lado pela rua arborizada do lado de fora do parque. Seguro o vaso em uma mão, enquanto a outra balança perto da mão da Seoyeon, quase encostando.*"
     },
     "date_seo_end_c": {
         "name": "Seoyeon",
@@ -127,7 +127,7 @@
     },
     "date_yuna_pretty_high": {
         "name": "Yuna",
-        "text": "Dizer isso do nada e eu não consigo pensar em mais nada. *Yuna baixa o olhar para a borda da xícara. Cabelos prateados envolve sua bochecha corada.*"
+        "text": "Se você fala assim do nada, eu não consigo pensar em mais nada. *Yuna baixa o olhar para a borda da xícara. Fios prateados envolvem a bochecha corada dela.*"
     },
     "date_yuna_pretty_high_2": {
         "name": "Yuna",
@@ -183,7 +183,7 @@
     },
     "date_yuna_earphone_2": {
         "name": "Yuna",
-        "text": "Quieto. Escuta."
+        "text": "Fica quietinho e escuta."
     },
     "date_yuna_earphone_2_b": {
         "name": "{name}",
@@ -231,7 +231,7 @@
     },
     "date_dain_1": {
         "name": "{name}",
-        "text": "*Em frente ao ginásio. Dain, com uma jaqueta cropped e um boné aba virada para baixo, acena à distância. A tala preta ao redor do joelho direito chama a atenção.*"
+        "text": "*Em frente ao ginásio. Dain, de jaqueta cropped esportiva e boné de aba puxada, acena de longe. A joelheira preta ao redor do joelho direito chama atenção.*"
     },
     "date_dain_2": {
         "name": "Dain",
@@ -269,7 +269,7 @@
     },
     "date_dain_pretty_high_4": {
         "name": "Dain",
-        "text": "Se você diz isso olhando bem para mim, eu fico tão envergonhado que não consigo me mover! *Até o lóbulo da orelha, visível sob a aba, está vermelho vivo. As pontas dos dedos de Dain tocam leve e depois soltam minha manga.*"
+        "text": "Se você diz isso olhando bem para mim, eu fico tão envergonhada que não consigo me mover! *Até o lóbulo da orelha, visível sob a aba, está vermelho vivo. Os dedos da Dain tocam de leve e depois soltam minha manga.*"
     },
     "date_dain_pretty_low": {
         "name": "Dain",
@@ -285,7 +285,7 @@
     },
     "date_dain_to_arcade": {
         "name": "{name}",
-        "text": "*Ombro a ombro com Dain, a gente foi para o fliperama da rua movimentada.*"
+        "text": "*Caminhando lado a lado com a Dain, entramos no fliperama da rua movimentada.*"
     },
     "date_dain_arcade": {
         "name": "{name}",
@@ -301,11 +301,11 @@
     },
     "date_dain_arcade_3": {
         "name": "Dain",
-        "text": "Claro. Qual a graça sem uma aposta? Fique atenta!"
+        "text": "Claro, que graça tem sem uma aposta? Fica atento!"
     },
     "date_dain_arcade_3_b": {
         "name": "Dain",
-        "text": "Não perca o ritmo no destaque! *Em frente a uma máquina de fliperama, Dain pressiona seu braço contra o meu e bate nas notas. A combinação continua até a última nota.*"
+        "text": "Não perde o ritmo na parte principal! *Diante da máquina de botões, Dain cola o braço ao meu e acerta as notas. O combo segue até a última batida.*"
     },
     "date_dain_arcade_3_c": {
         "name": "Dain",
@@ -345,7 +345,7 @@
     },
     "date_dain_shop_3": {
         "name": "Dain",
-        "text": "*Dain enfia as duas mãos fundo nos bolsos da jaqueta de treino e anda na frente de propósito, a passos largos.* Ei, por que fica olhando assim pra cara da pessoa. Não olha."
+        "text": "*Dain enfia as duas mãos fundo nos bolsos da jaqueta e anda na frente de propósito, a passos largos.* Ei, por que fica me encarando desse jeito? Para de olhar."
     },
     "date_dain_shop_3_b": {
         "name": "Dain",
@@ -415,7 +415,7 @@
     },
     "date_yuna_tentative_1": {
         "name": "Yuna",
-        "text": "Hoje, sem outros assuntos pessoais. Só um pouco de livro, e a gente vai."
+        "text": "Hoje, sem assunto pessoal. Vamos conversar só um pouco sobre livros e ir embora."
     },
     "date_yuna_tentative_2": {
         "name": "{name}",
@@ -472,7 +472,7 @@
     },
     "day4_harem_fallout_3": {
         "name": "{name}",
-        "text": "*Logo Yuna escreve «Me fala de novo, com clareza, o horário do meu compromisso também», e a Dain acrescenta embaixo: «Se os horários baterem, fala com sinceridade agora mesmo». Com a tela do calendário aberta, escrevo a resposta com a ponta dos dedos tremendo.*"
+        "text": "*Logo Yuna escreve “Me fala de novo, com clareza, o horário do meu compromisso também”, e a Dain acrescenta embaixo: “Se os horários baterem, fala com sinceridade agora mesmo”. Com a tela do calendário aberta, escrevo a resposta com a ponta dos dedos tremendo.*"
     },
     "day4_harem_fallout_4": {
         "name": "{name}",
@@ -491,6 +491,6 @@
     },
     "date_dain_neg": {
         "name": "Dain",
-        "text": "*Na frente da porta de enrolar do ginásio, fechada por completo, Dain ajeita a bolsa da bola no ombro com o rosto frio e duro.* Hoje não quero estar com você. Só volta."
+        "text": "*Diante da porta de aço fechada do ginásio, Dain ajeita a bolsa da bola no ombro com o rosto frio e duro.* Hoje não quero ficar com você. Vai embora."
     }
 }

@@ -5,11 +5,11 @@
     },
     "lunch3_start_2_b": {
         "name": "Dain",
-        "text": "I can try this rolled omelet first, right? Just a taste! *Dain's chopsticks reach it half a beat before Yuna's. Before picking up her own chopsticks, Seoyeon quietly watches Dain across the desks.*"
+        "text": "I can try this rolled omelet first, right? Just a taste! *Dain's chopsticks reach it half a beat before Yuna's. Before picking up her own chopsticks, Seoyeon watches Dain across the desks.*"
     },
     "lunch3_meal_1": {
         "name": "Dain",
-        "text": "Oh, the seasoning's just right! Dig in, Madam President. Getting the seat next to him first doesn't mean you can hog all the side dishes too."
+        "text": "Oh, the seasoning's just right! Dig in, Madam President. Grabbing the seat next to our transfer student first doesn't mean you get to hog all the side dishes too."
     },
     "lunch3_meal_2": {
         "name": "{name}",
@@ -21,23 +21,23 @@
     },
     "lunch3_meal_4": {
         "name": "{name}",
-        "text": "Don't coldly score someone else's lunch sides."
+        "text": "Don't grade someone else's lunch sides like a critic."
     },
     "lunch3_meal_5": {
         "name": "Seoyeon",
-        "text": "*The corner of Seoyeon's mouth curls, just enough to annoy me.* 6 out of 10 is a pretty generous score by my standards."
+        "text": "*The corner of Seoyeon's mouth curls, just enough to annoy me.* Six out of ten is a pretty generous score by my standards."
     },
     "lunch3_meal_6": {
         "name": "{name}",
-        "text": "*Yuna, watching in silence, reaches out with her chopsticks and picks up the most tempting Vienna sausage from the middle of the lunchbox.*"
+        "text": "*Yuna, watching in silence, reaches out with her chopsticks and picks up a Vienna sausage from the middle of the lunchbox.*"
     },
     "lunch3_meal_7": {
         "name": "{name}",
-        "text": "Yuna, that scored sausage was the one I was saving."
+        "text": "Yuna, that scored sausage was the one I was saving for last."
     },
     "lunch3_meal_7_b": {
         "name": "Yuna",
-        "text": "*Yuna slowly bites into a sausage while looking at Dain across the desks.* Reaching for it first doesn't make it yours."
+        "text": "*Yuna takes a slow bite of the sausage while looking at Dain across the desks.* Reaching for it first doesn't make it yours."
     },
     "lunch3_meal_10": {
         "name": "{name}",
@@ -83,7 +83,7 @@
     },
     "lunch3_seo_skin_3": {
         "name": "Seoyeon",
-        "text": "Ah, my chopsticks. I'll pick them up, so stay still. *As she picks up the fallen chopsticks, Seoyeon hides her reddened ear behind her hair.*"
+        "text": "Ah, my chopsticks. I'll pick them up, so stay still. *As she picks up the fallen chopsticks, Seoyeon hides her flushed ear behind her hair.*"
     },
     "lunch3_give_seo_2": {
         "name": "Dain",
@@ -95,7 +95,7 @@
     },
     "lunch3_seo_witness_choice": {
         "name": "{name}",
-        "text": "*The heels of Dain's sneakers, always so loud, disappear without a sound around the hall corner.*",
+        "text": "*The heels of Dain's sneakers, always so loud, disappear without a sound down the hall.*",
         "choices": [
             "Dain!",
             "Focus on Seoyeon",
@@ -138,11 +138,11 @@
     "lunch3_dain_skin_check": {},
     "lunch3_dain_skin_1": {
         "name": "Dain",
-        "text": "You let me have something so tasty. Can I give you a hug? *Dain gets up from her seat and burrows into me by pulling me in by the neck before she even hears my answer.*"
+        "text": "You let me have something so tasty. Can I give you a hug? *Dain gets up from her seat and throws her arms around my neck before she even hears my answer.*"
     },
     "lunch3_dain_skin_3": {
         "name": "Dain",
-        "text": "*Through her athletic clothes, Dain's heat and her heartbeat come through. She pulls back and scratches her cheek.* Now that I hugged you first, this is way more embarrassing than I thought."
+        "text": "*Through her tracksuit, I can feel Dain's warmth and her racing heartbeat. She pulls back and scratches her cheek.* Now that I hugged you first, this is way more embarrassing than I thought."
     },
     "lunch3_give_dain_2": {
         "name": "Seoyeon",
@@ -150,7 +150,7 @@
     },
     "lunch3_dain_witness_1": {
         "name": "{name}",
-        "text": "*Yuna looks back and forth between Dain and my face. Then, without a word, she shifts the book she was reading past the lunchbox and blocks her view.*"
+        "text": "*Yuna looks back and forth between Dain and my face. Then, without a word, she lifts the book she was reading up past the lunchbox, blocking her view.*"
     },
     "lunch3_dain_witness_2b": {},
     "lunch3_give_dain_3": {
@@ -168,15 +168,15 @@
     "lunch3_yuna_skin_check": {},
     "lunch3_yuna_skin_1": {
         "name": "Yuna",
-        "text": "A thank-you. Take this. *Under the desk, the moment Yuna hands me the note, her cold fingers wrap around my palm.*"
+        "text": "A thank-you. Take this. *Under the desk, the moment Yuna hands me the note, her cool fingers close around my palm.*"
     },
     "lunch3_yuna_skin_2": {
         "name": "Yuna",
-        "text": "*Yuna doesn't pull her hand away. She quietly squeezes my finger joints.* When I said thanks earlier, that wasn't just being polite."
+        "text": "*Yuna doesn't pull her hand away. She gives my fingers a gentle squeeze.* When I said thanks earlier, that wasn't just being polite."
     },
     "lunch3_yuna_skin_3": {
         "name": "{name}",
-        "text": "*Yuna lingers long enough to leave her warmth at my fingertips before slowly drawing her hand back. I fold the note left in my palm and slip it into my pocket.*"
+        "text": "*Yuna lingers long enough to leave her warmth at my fingertips before drawing her hand back. I fold the note left in my palm and slip it into my pocket.*"
     },
     "lunch3_give_yuna_2": {
         "name": "Seoyeon",
@@ -213,7 +213,7 @@
     },
     "lunch3_expose_3_seo": {
         "name": "{name}",
-        "text": "Huh? Seoyeon, let's talk about that separately later. *I freeze my chopsticks, glancing nervously at Yuna beside me.*"
+        "text": "Huh? Seoyeon, let's talk about that one-on-one later. *I freeze my chopsticks, glancing nervously at Yuna beside me.*"
     },
     "lunch3_expose_4": {
         "name": "{name}",
@@ -221,7 +221,7 @@
     },
     "lunch3_expose_4_seo": {
         "name": "{name}",
-        "text": "*Yuna quietly folds the bread wrapper she was eating from, sets it down, and looks back and forth between Seoyeon and me.*"
+        "text": "*Yuna folds the bread wrapper she was eating from, sets it down, and looks back and forth between Seoyeon and me.*"
     },
     "lunch3_expose_5": {},
     "lunch3_expose_6": {
@@ -242,11 +242,11 @@
     },
     "lunch3_expose_7_b": {
         "name": "Dain",
-        "text": "*The smile slowly fades from her face.* What? Wait, you made plans to meet the president this weekend too? When you clearly told me we were going to the arcade?"
+        "text": "*The smile fades from her face.* What? Wait, you made plans to meet the president this weekend too? When you clearly told me we were going to the arcade?"
     },
     "lunch3_expose_7_dy": {
         "name": "Dain",
-        "text": "*Her smile vanishes in an instant.* Wait... hold on, you asked Yuna to meet this weekend too? Hey, are you two-timing the two of us right now?"
+        "text": "*Her smile vanishes in an instant.* Wait... hold on, you asked Yuna to meet this weekend too? Hey, are you seriously two-timing us right now?"
     },
     "lunch3_expose_7_sy": {
         "name": "Seoyeon",
@@ -266,7 +266,7 @@
     },
     "lunch3_expose_10_dy": {
         "name": "Seoyeon",
-        "text": "*Setting her chopsticks down, she speaks coldly.* Running around between desks all morning, and in the end you gave both of them the exact same answer."
+        "text": "*Setting her chopsticks down, she speaks coldly.* Running around between desks all morning, and in the end you gave them both the exact same answer."
     },
     "lunch3_expose_10_sy": {
         "name": "Dain",
@@ -290,7 +290,7 @@
     },
     "lunch3_expose_12": {
         "name": "Minsu",
-        "text": "*From the next row, Minsu, who'd been watching the room, covers his mouth with his palm and waves me over in a hurry. As I step half a pace back behind my seat, he whispers low.* Hey, hold on."
+        "text": "*From the next row, Minsu, who'd been watching the room, covers his mouth with his palm and waves me over in a hurry. As I step half a pace back behind my seat, he whispers.* Hey, hold on."
     },
     "lunch3_expose_14": {
         "name": "Minsu",
@@ -298,7 +298,7 @@
     },
     "lunch3_expose_choice": {
         "name": "{name}",
-        "text": "*Looking back from Minsu toward our desks, three cold stares stay fixed right on me. What am I supposed to say right now?*",
+        "text": "*Looking back from Minsu toward our desks, three ice-cold stares stay locked right on me. What am I supposed to say right now?*",
         "choices": [
             "I'm sorry. I like all of you, and I couldn't say no.",
             "The times are different, so wouldn't it be okay?",
@@ -332,7 +332,7 @@
     },
     "lunch3_expose_honest_7": {
         "name": "Yuna",
-        "text": "*Left behind, Yuna rolls the mouth of her bread bag all the way shut and speaks low.* Seoyeon's right. Not wanting to be hated by anyone ends up being the most irresponsible excuse of all."
+        "text": "*Left behind, Yuna rolls the mouth of her bread bag all the way shut and says quietly.* Seoyeon's right. Not wanting to be hated by anyone ends up being the most irresponsible excuse of all."
     },
     "lunch3_expose_honest_8": {
         "name": "{name}",
@@ -344,7 +344,7 @@
     },
     "lunch3_expose_excuse_2": {
         "name": "Seoyeon",
-        "text": "*Her gaze hardens cold.* Do you really not understand that overlapping hours aren't the issue right now?"
+        "text": "*Her eyes turn ice-cold.* Do you really not understand that overlapping hours aren't the issue right now?"
     },
     "lunch3_expose_excuse_2_b": {
         "name": "{name}",
@@ -360,7 +360,7 @@
     },
     "lunch3_expose_excuse_5": {
         "name": "Yuna",
-        "text": "*Gathering her bag and standing up, she lets out quietly.* Thinking splitting up the hours would make it fine... I don't need to hear any more."
+        "text": "*Gathering her bag and standing up, she mutters.* Thinking splitting up the hours would make it fine... I don't need to hear any more."
     },
     "lunch3_expose_run_1": {
         "name": "{name}",
@@ -368,7 +368,7 @@
     },
     "lunch3_expose_run_2": {
         "name": "{name}",
-        "text": "*From the classroom I only hear chairs dragging. No one follows me out. All through afternoon class, under the desk I keep turning my phone screen on and off.*"
+        "text": "*From the classroom I only hear chairs dragging. No one follows me out. All through afternoon class, I keep flicking my phone screen on and off under the desk.*"
     },
     "lunch3_share_1": {
         "name": "{name}",
@@ -384,7 +384,7 @@
     },
     "lunch3_share_solo": {
         "name": "{name}",
-        "text": "*Even after they share the last piece without a fuss, the three of them don't get up easily.*"
+        "text": "*Even after they share the last piece peacefully, the three of them don't get up easily.*"
     },
     "lunch3_harem_1": {
         "name": "{name}",
@@ -408,7 +408,7 @@
     "lunch3_give_seo_yuna_affinity": {},
     "lunch3_give_seo_yuna_mid": {
         "name": "Yuna",
-        "text": "*Yuna quietly looks at the side handed to Seoyeon, then folds the bread bag.* Next time, save a little for me too."
+        "text": "*Yuna watches the side dish go to Seoyeon, then folds the bread bag.* Next time, save a little for me too."
     },
     "lunch3_give_seo_yuna_low": {
         "name": "{name}",

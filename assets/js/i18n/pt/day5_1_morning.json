@@ -9,7 +9,7 @@
     },
     "morning5_start": {
         "name": "{name}",
-        "text": "*Quinto dia, domingo de manhã. Pelo lado de dentro do portão da escola, a faixa do festival tremula na brisa matinal. Estende-se diante dos meus olhos a reta final da semana intensa desde a minha transferência.*"
+        "text": "*Quinto dia, domingo de manhã. Dentro do portão da escola, a faixa do festival tremula na brisa matinal. Diante de mim se abre a reta final da semana intensa desde a transferência.*"
     },
     "morning5_start_branch": {},
     "morning5_temptation_discovery_branch": {},
@@ -55,7 +55,7 @@
     "morning5_caught_by_dain_route": {},
     "morning5_caught_seoyeon_by_dain": {
         "name": "Seoyeon",
-        "text": "*Na sala de manhã, no instante em que pouso o celular na mesa diante da Seoyeon, a tela acende. Sob o nome da Dain aparece nítida a frase: «Obrigada por ter ficado comigo ontem no ginásio». Os cílios da Seoyeon tremem e congelam sobre a tela.* ...Ontem você nem foi ao parque e ficou no ginásio?",
+        "text": "*Na sala de manhã, no instante em que pouso o celular na mesa diante da Seoyeon, a tela acende. Sob o nome da Dain aparece nítida a frase: “Obrigada por ter ficado comigo ontem no ginásio”. Os cílios da Seoyeon tremem e congelam sobre a tela.* ...Ontem você nem foi ao parque e ficou no ginásio?",
         "choices": [
             "Contar exatamente o que aconteceu ontem à noite",
             "Dizer que não foi nada importante",
@@ -65,7 +65,7 @@
     },
     "morning5_caught_seoyeon_by_yuna": {
         "name": "Seoyeon",
-        "text": "*Na mesa em que estou sentado diante da Seoyeon, a tela do celular acende com uma vibração curta. Uma notificação da Yuna: «Obrigada por ter ficado ontem no anexo». Só depois de ler aquela linha inteira é que a Seoyeon engole em seco e ergue a cabeça devagar.* ...Ontem não respondeu uma linha sequer enquanto eu esperava no banco do parque e, tarde da noite, estava no anexo?",
+        "text": "*Na mesa em que estou sentado diante da Seoyeon, a tela do celular acende com uma vibração curta. Uma notificação da Yuna: “Obrigada por ter ficado ontem no anexo”. Só depois de ler aquela linha inteira é que a Seoyeon engole em seco e ergue a cabeça devagar.* ...Ontem não respondeu uma linha sequer enquanto eu esperava no banco do parque e, tarde da noite, estava no anexo?",
         "choices": [
             "Contar exatamente o que aconteceu ontem à noite",
             "Dizer que não foi nada importante",
@@ -75,17 +75,17 @@
     },
     "morning5_caught_dain_by_seoyeon": {
         "name": "Dain",
-        "text": "*No instante em que a Dain chega bem perto da minha mesa, a tela do celular toca e mostra o aviso da Seoyeon. «Ainda lembro da mão que segurei ontem à noite no terraço.» O sorriso que estava no canto da boca da Dain some de uma vez.* ...Enquanto eu esperava no ginásio, você estava no terraço?",
+        "text": "*No instante em que a Dain chega bem perto da minha mesa, a tela do celular toca e mostra o aviso da Seoyeon. “Ainda lembro da mão que segurei ontem à noite no terraço.” O sorriso que estava no canto da boca da Dain some de uma vez.* ...Enquanto eu esperava no ginásio, você estava no terraço?",
         "choices": [
-            "Contar o que aconteceu na noite passada",
-            "Desconversar, dizendo que não foi nada importante",
-            "Contar só a parte fácil",
-            "Tranquilizá-la por enquanto e deixar os detalhes para depois."
+            "Contar exatamente o que aconteceu ontem à noite",
+            "Dizer que não foi nada importante",
+            "Contar só o que convém",
+            "Tranquilizá-la por enquanto e deixar os detalhes para depois"
         ]
     },
     "morning5_caught_dain_by_yuna": {
         "name": "Dain",
-        "text": "*No instante em que a Dain puxa a cadeira da frente para se sentar, aparece no celular sobre a mesa uma notificação da Yuna: «Obrigada por ter ficado ontem no anexo.» As costas da mão da Dain fechada no encosto da cadeira ficam brancas de tanta força.* ...Você deixou de lado o meu recado dizendo que estava esperando na porta dos fundos do ginásio e foi para o anexo?",
+        "text": "*No instante em que a Dain puxa a cadeira da frente para se sentar, aparece no celular sobre a mesa uma notificação da Yuna: “Obrigada por ter ficado ontem no anexo.” As costas da mão da Dain fechada no encosto da cadeira ficam brancas de tanta força.* ...Você deixou de lado o meu recado dizendo que estava esperando na porta dos fundos do ginásio e foi para o anexo?",
         "choices": [
             "Contar exatamente o que aconteceu ontem à noite",
             "Dizer que não foi nada importante",
@@ -95,17 +95,17 @@
     },
     "morning5_caught_yuna_by_seoyeon": {
         "name": "Yuna",
-        "text": "*Na mesa onde estou sentado de frente para a Yuna, o celular vibra baixo. Junto com o nome da Seoyeon, a frase: «Ainda lembro da mão que segurei ontem à noite no terraço». A Yuna lê aquelas letras em silêncio até o fim e só então levanta os olhos, frios e fundos.* ...Deixou as minhas mensagens sem abrir e subiu no terraço.",
+        "text": "*Na mesa onde estou sentado de frente para a Yuna, o celular vibra baixo. Junto com o nome da Seoyeon, a frase: “Ainda lembro da mão que segurei ontem à noite no terraço”. A Yuna lê aquelas letras em silêncio até o fim e só então levanta os olhos, frios e fundos.* ...Deixou as minhas mensagens sem abrir e subiu no terraço.",
         "choices": [
-            "Contar o que aconteceu na noite passada",
-            "Desconversar, dizendo que não foi nada importante",
-            "Contar só a parte fácil",
-            "Tranquilizá-la por enquanto e deixar os detalhes para depois."
+            "Contar exatamente o que aconteceu ontem à noite",
+            "Dizer que não foi nada importante",
+            "Contar só o que convém",
+            "Tranquilizá-la por enquanto e deixar os detalhes para depois"
         ]
     },
     "morning5_caught_yuna_by_dain": {
         "name": "Yuna",
-        "text": "*No momento em que a Yuna ia abrir o livro no colo, sobrepõe-se à minha tela, onde a conversa com ela estava aberta, uma notificação da Dain: «Obrigada por ter ficado comigo ontem no ginásio.» A ponta dos dedos pálidos da Yuna pousada na capa do livro congela ali mesmo.* ...Deixou o meu nome aberto na tela e, à noite, ficou no ginásio.",
+        "text": "*No momento em que a Yuna ia abrir o livro no colo, sobrepõe-se à minha tela, onde a conversa com ela estava aberta, uma notificação da Dain: “Obrigada por ter ficado comigo ontem no ginásio.” A ponta dos dedos pálidos da Yuna pousada na capa do livro congela ali mesmo.* ...Deixou o meu nome aberto na tela e, à noite, ficou no ginásio.",
         "choices": [
             "Contar exatamente o que aconteceu ontem à noite",
             "Dizer que não foi nada importante",
@@ -139,7 +139,7 @@
     },
     "morning5_counteroffer_group_talk": {
         "name": "As duas",
-        "text": "*No meio da sala bagunçada, antes do aviso do festival, fico de frente, num silêncio sufocante, com as duas pessoas que se enrolaram na escolha de ontem à noite. Enquanto a gente vai apontando, um a um, o tempo em que o contato parou e as palavras que deixamos uns aos outros, ninguém tira o pé primeiro.* «...Então, o que você pretende fazer agora?»",
+        "text": "*No meio da sala bagunçada, antes do aviso do festival, fico de frente, num silêncio sufocante, com as duas pessoas que se enrolaram na escolha de ontem à noite. Enquanto a gente vai apontando, um a um, o tempo em que o contato parou e as palavras que deixamos uns aos outros, ninguém tira o pé primeiro.* “...Então, o que você pretende fazer agora?”",
         "context": "Manhã do dia 5, numa sala aberta. O protagonista ficou após outro convite e não avisou a quem havia prometido primeiro. Continue a explicação sincera ou a evasiva anterior. Se ambas forem alunas, discutem compromissos românticos sobrepostos. Uma professora ou enfermeira pergunta pela confirmação de chegada como funcionária da escola, nunca como namorada. A aluna explica seu convite e sentimentos. Orientação e cuidados não dependem da escolha amorosa. Entre alunas, peça uma explicação direta das intenções e dos compromissos do protagonista.",
         "personality": "Quando ambas as participantes são alunas: Cada uma mantém sua voz e sua própria mágoa. A pessoa traída fala primeiro, e quem o seduziu responde depois de ouvi-la. O confronto gira em torno da explicação do protagonista: as duas fazem perguntas diretamente a ele e apontam qualquer lacuna no que disser. A pessoa traída pergunta, do jeito dela, por que ele aceitou outra pessoa enquanto mantinha a relação, se estava levando as duas desde o começo ou se apenas brincou com ela. Quem o seduziu assume que tomou a iniciativa e sente culpa por ter machucado a outra, mas não esconde o desejo de ficar com o protagonista e ser escolhida. A culpa não basta para fazê-la recuar ou ceder. Elas podem responder ou contestar uma à outra, mas não excluem o protagonista nem decidem a relação entre si. Não repetem uma pergunta já respondida: insistem no fato que falta, no significado da relação ou no que ele escolherá agora.\nSe houver pessoal escolar, substitua o conflito romântico acima pelo aviso de chegada não cumprido e pela responsabilidade de comunicar. O adulto não é rival amoroso e fala no papel oficial de apoio. A aluna explica o convite e os sentimentos com respeito. Não repita penalidades já aplicadas.",
         "buttonText": "Responder"
@@ -181,11 +181,11 @@
     },
     "morning5_seo_note_1_c": {
         "name": "{name}",
-        "text": "*Várias páginas de um conto estão afixadas no mural do clube de literatura. O título é 'Para a Pessoa que Encontrei na Biblioteca.' A tinta lavanda familiar e uma pequena migalha de pão em um canto dobrado chamam minha atenção.*"
+        "text": "*Várias páginas de um conto estão afixadas no mural do clube de literatura. O título é \"Para quem encontrei na biblioteca\". A tinta lavanda familiar e uma pequena migalha de pão num canto dobrado chamam minha atenção.*"
     },
     "morning5_yuna_story_1": {
         "name": "{name}",
-        "text": "*O narrador do manuscrito se aproxima de alguém dormindo em uma mesa da biblioteca e o cobre com um cardigã. Cada frase sobre ficar ao lado dela, mal respirando, me faz lembrar do olhar de Yuna.*"
+        "text": "*Quem narra o conto se aproxima de alguém dormindo debruçado na mesa da biblioteca e o cobre com um cardigã. Em cada frase sobre velar ali ao lado quase sem respirar, o olhar de Yuna se sobrepõe ao texto.*"
     },
     "morning5_yuna_story_2": {
         "name": "{name}",
@@ -232,7 +232,7 @@
     "hidden_homeroom_d5_check": {},
     "hidden_homeroom_d5_1": {
         "name": "{name}",
-        "text": "A senhora ainda está aqui. O que é esse envelope que a senhora está segurando? *A professora de turma está sentada encostada na frente da mesa dos professores, mexendo em um envelope de documento marrom grosso.*"
+        "text": "A senhora ainda está aqui. O que é esse envelope que a senhora está segurando? *A professora está sentada encostada na frente da mesa, mexendo num envelope pardo bem grosso.*"
     },
     "hidden_homeroom_d5_1_b": {
         "name": "Professora",
@@ -273,7 +273,7 @@
             "Depois de sete anos deve estar quase pronto, nem precisa marcar nada",
             "Vou ler primeiro. Posso fazer marcações?",
             "As partes difíceis devem ser propositais, então deixo como estão.",
-            "Como é seu texto, vou anotar só os elogios"
+            "Como é texto da senhora, vou anotar só os elogios"
         ]
     },
     "hidden_homeroom_d5_praise_trap_1": {
@@ -294,7 +294,7 @@
     },
     "hidden_homeroom_d5_praise_trap_5": {
         "name": "Professora",
-        "text": "Eu guardarei esta cópia. Sou grato por você estar tentando não magoar meus sentimentos. Mas você ainda não leu uma única linha. *A professora pega o manuscrito e o coloca de volta no envelope marrom.*"
+        "text": "Eu fico com esta cópia. Agradeço por você estar tentando poupar meus sentimentos, mas ainda não leu nenhuma linha. *A professora pega o manuscrito de volta e o guarda no envelope pardo.*"
     },
     "hidden_homeroom_d5_praise_trap_6": {
         "name": "Professora",
@@ -322,11 +322,11 @@
     },
     "hidden_homeroom_d5_praise_trap_12": {
         "name": "{name}",
-        "text": "*Fecho em silêncio a porta da sala vazia e saio para o corredor. O envelope pardo deixado sozinho na mesa da professora, e a marca da etiqueta de devolução rasgada do tamanho de uma unha, ficam por muito tempo atrás das pálpebras.*"
+        "text": "*Fecho em silêncio a porta da sala vazia e saio para o corredor. O envelope pardo deixado sozinho sobre a mesa da professora e a marca da etiqueta de devolução arrancada, do tamanho de uma unha, não me saem da cabeça.*"
     },
     "hidden_homeroom_d5_correct_1": {
         "name": "{name}",
-        "text": "Professora, posso ler aqui mesmo agora? Quero ver direto em que trecho a senhora travou. *Ela entreabre um pouco o envelope que segurava nos braços e pergunta enquanto puxa metade do manuscrito.*"
+        "text": "Professora, posso ler aqui mesmo agora? Quero ver direto em que trecho a senhora travou. *Abro um pouco a boca do envelope que estava nos meus braços e pergunto enquanto puxo o manuscrito até a metade.*"
     },
     "hidden_homeroom_d5_correct_2": {
         "name": "Professora",
@@ -342,7 +342,7 @@
     },
     "hidden_homeroom_d5_correct_5": {
         "name": "{name}",
-        "text": "*A sala vazia onde só se ouve o virar das folhas. Ao conferir as passagens que comentamos da última vez e virar para trás, mais da metade da última página está em branco. Uma frase termina interrompida bem na quebra de linha, sem chegar ao fim.*"
+        "text": "*A sala vazia onde só se ouve o virar das folhas. Ao conferir as passagens que comentamos da última vez e virar para as últimas páginas, mais da metade da folha final está em branco. Uma frase termina interrompida bem na quebra de linha, sem chegar ao fim.*"
     },
     "hidden_homeroom_d5_correct_6": {
         "name": "Professora",
@@ -358,7 +358,7 @@
     },
     "hidden_homeroom_d5_correct_9": {
         "name": "{name}",
-        "text": "Nesta última página, posso marcar na margem por que o passo parou, o que eu acho?"
+        "text": "Nesta última página, posso anotar na margem o que eu acho que travou o texto?"
     },
     "hidden_homeroom_d5_correct_10": {
         "name": "Professora",
@@ -370,7 +370,7 @@
     },
     "hidden_homeroom_d5_correct_12": {
         "name": "Professora",
-        "text": "...É exatamente o tipo de leitura que eu precisava. Quando leio sozinho, não consigo ver onde me perdi. *A professora abaixa o bloco de notas que segurava e me entrega a caneta vermelha.*"
+        "text": "...É exatamente o tipo de leitura de que eu precisava. Quando leio sozinha, não consigo ver onde me perdi. *A professora abaixa a prancheta que segurava e me entrega a caneta vermelha.*"
     },
     "hidden_homeroom_d5_correct_13": {
         "name": "Professora",
@@ -459,7 +459,7 @@
     },
     "hidden_homeroom_d5_8": {
         "name": "Professora",
-        "text": "*Recolhendo os papéis sobre o púlpito, a professora confere mais uma vez a lista das barracas do festival.*"
+        "text": "*Recolhendo os papéis sobre a mesa da sala, a professora confere mais uma vez a lista das barracas do festival.*"
     },
     "hidden_homeroom_d5_freetalk": {
         "name": "Professora",
@@ -498,7 +498,7 @@
     },
     "hidden_nurse_d5_3_b": {
         "name": "{name}",
-        "text": "Eu vim no horário combinado, mas não estou apenas acrescentando ao seu trabalho, não é? Achei que você estaria ocupada com o evento. *A professora escreve a data e a hora nos espaços em branco da confirmação.*"
+        "text": "Eu vim no horário combinado, mas não estou só dando mais trabalho para a senhora, né? Achei que estivesse ocupada com o evento. *A enfermeira escreve a data e a hora nos espaços em branco do comprovante.*"
     },
     "hidden_nurse_d5_3_c": {
         "name": "Enfermeira",
@@ -515,7 +515,7 @@
     "hidden_nurse_d5_3_i": {},
     "hidden_nurse_d5_4": {
         "name": "Enfermeira",
-        "text": "Deixei o kit de emergência do festival junto à entrada principal do ginásio. Se vir alguém cair, você também não vá tentar carregar sem jeito; chame logo a professora responsável. Se você se machucar junto, só aumenta o meu trabalho."
+        "text": "Deixei o kit de emergência do festival junto à entrada principal do ginásio. Se vir alguém cair, você também não vá tentar carregar sem jeito; chame logo o professor responsável. Se você se machucar junto, só aumenta o meu trabalho."
     },
     "hidden_nurse_d5_4_b": {
         "name": "{name}",
@@ -523,7 +523,7 @@
     },
     "hidden_nurse_d5_4_c": {
         "name": "{name}",
-        "text": "*No quadrado de baixo do comprovante, um carimbo de tinta azul fica nítido: «Consulta encerrada, reagendar se necessário».*"
+        "text": "*No quadrado de baixo do comprovante, um carimbo de tinta azul fica nítido: “Consulta encerrada, reagendar se necessário”.*"
     },
     "hidden_nurse_d5_4_d": {
         "name": "Enfermeira",
@@ -585,7 +585,7 @@
     "hidden_nurse_d5_6_b": {},
     "hidden_nurse_d5_6_c": {
         "name": "{name}",
-        "text": "*Na última linha do cartão, uma frase em letras miúdas e retas me salta aos olhos. «Estender a mão primeiro, antes que a ferida se aprofunde.»*"
+        "text": "*Na última linha do cartão, uma frase em letras miúdas e retas me salta aos olhos. “Estender a mão primeiro, antes que a ferida se aprofunde.”*"
     },
     "hidden_nurse_d5_flag_check": {},
     "hidden_nurse_d5_7": {},
@@ -601,7 +601,7 @@
     },
     "morning5_committed_end": {
         "name": "{name}",
-        "text": "*Depois de arrumar a mesa, eu fixo outra vez nos olhos o cronograma do festival, no trajeto da pessoa para quem o meu coração já está virado.*"
+        "text": "*Depois de arrumar a mesa, gravo mais uma vez na cabeça o cronograma do festival, pensando no trajeto da pessoa por quem meu coração já se decidiu.*"
     },
     "hidden_nurse_d5_choice_trap": {
         "name": "Enfermeira",
@@ -615,7 +615,7 @@
     },
     "morning5_sojeong_1": {
         "name": "{name}",
-        "text": "*Encostado perto da janela tranquila, abro o bloco de notas do celular. Os trinta e oito rascunhos interrompidos na primeira linha depois das duas da madrugada, quando tentei mandar recado para a antiga professora, ainda estão intactos ali. Em vez daquele bloco onde só escrevia desculpas, abro pela primeira vez a conversa com a Sojeong.*"
+        "text": "*Encostado perto da janela tranquila, abro o bloco de notas do celular. Os trinta e oito rascunhos interrompidos na primeira linha depois das duas da madrugada, quando tentei mandar recado para a minha antiga professora, ainda estão intactos ali. Em vez daquele bloco onde só escrevia desculpas, abro pela primeira vez a conversa com a Sojeong.*"
     },
     "morning5_sojeong_2": {
         "name": "{name}",
@@ -647,7 +647,7 @@
     },
     "morning5_harem_fallout_1": {
         "name": "{name}",
-        "text": "*Na conversa do grupo só entram, secas, as notas do evento horário por horário. Os três chats privados, acesos durante os quatro dias, estão todos em silêncio, como se fosse mentira.*"
+        "text": "*Na conversa do grupo só entram, secas, as notas do evento horário por horário. Os três chats privados, acesos durante os quatro dias, estão todos completamente silenciosos.*"
     },
     "morning5_harem_fallout_2": {
         "name": "Dain",

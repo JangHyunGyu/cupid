@@ -49,7 +49,7 @@
     },
     "confess_fail_3": {
         "name": "{name}",
-        "text": "Obrigado por ter sido sincera naquele dia. *Aperto o botão de enviar e coloco o celular silenciosamente sobre a escrivaninha.*"
+        "text": "Obrigado por ter sido sincera naquele dia. *Aperto o botão de enviar e deito o celular com a tela para baixo sobre a escrivaninha.*"
     },
     "confess_fail_4": {
         "name": "{name}",
@@ -69,7 +69,7 @@
     },
     "friend_2": {
         "name": "{name}",
-        "text": "*Lembro-me das palavras que adiei e engoli inúmeras vezes antes de enviar o pedido de desculpas tardio para Sojeong. Desta vez, quero deixá-las registradas com a minha voz enquanto ainda posso.*"
+        "text": "*Lembro das palavras que adiei e engoli várias vezes antes de enviar o pedido de desculpas tardio para a Sojeong. Desta vez, quero dizê-las na hora certa, sem adiar.*"
     },
     "friend_3": {
         "name": "{name}",
@@ -97,7 +97,7 @@
     },
     "friend_5": {
         "name": "{name}",
-        "text": "*Envio uma resposta curta: 'Sim, a gente se vê amanhã', e desligo a tela com os dedos sentindo-se mais leves.*"
+        "text": "*Envio uma resposta curta: \"Sim, a gente se vê amanhã\", e desligo a tela com os dedos mais leves.*"
     },
     "friend_7": {
         "name": "{name}",
@@ -129,7 +129,7 @@
     },
     "mayhem_2": {
         "name": "Yuna",
-        "text": "*O lugar de Yuna está vazio; apenas um bilhete dobrado em formato de quadrado repousa no canto da mesa. O final da frase, sem espaços, terminava com um ponto final decidido.* ...Foi divertido enquanto durou."
+        "text": "*No canto da mesa vazia da Yuna há um bilhete dobrado em quadrado.* ...Foi divertido enquanto durou."
     },
     "mayhem_3": {
         "name": "Dain",
@@ -242,7 +242,7 @@
     },
     "hidden_perfect_homeroom_3e": {
         "name": "Professora",
-        "text": "Sim, eu ainda vou para a mesma escola. E como você pode ver... acabei publicando um livro em meu próprio nome. — Enfim, que tipo de trabalho você está fazendo ultimamente?"
+        "text": "Sim, eu ainda dou aula lá. E como você pode ver... acabei publicando um livro no meu próprio nome. Aliás, como você anda ultimamente?"
     },
     "hidden_perfect_homeroom_3f": {
         "name": "Professora",
@@ -294,7 +294,7 @@
     },
     "hidden_perfect_homeroom_ep3": {
         "name": "{name}",
-        "text": "*No outono do ano seguinte, saiu seu segundo romance. Na dedicatória da primeira página havia uma frase que outros não entenderiam, mas nós dois reconheceríamos na hora: «Para o primeiro leitor, que tirou da gaveta as frases enterradas e me ajudou a pôr um ponto final.»*"
+        "text": "*No outono do ano seguinte, saiu seu segundo romance. Na dedicatória da primeira página havia uma frase que outros não entenderiam, mas nós dois reconheceríamos na hora: “Para o primeiro leitor, que tirou da gaveta as frases enterradas e me ajudou a pôr um ponto final.”*"
     },
     "hidden_perfect_homeroom_ep4": {
         "name": "{name}",
@@ -386,11 +386,11 @@
     },
     "hidden_true_homeroom_7_c": {
         "name": "Professora",
-        "text": "A partir de hoje, não vamos tentar apagar à força os antigos tratamentos. Em vez disso, vamos aprender nossos nomes verdadeiros um passo de cada vez."
+        "text": "A partir de hoje, não vamos tentar apagar à força o jeito antigo de nos chamar. Em vez disso, vamos aprender nossos nomes verdadeiros um passo de cada vez."
     },
     "hidden_true_homeroom_7_d": {
         "name": "{name}",
-        "text": "*Por cima da mesa com aroma de café, chamamos baixinho o nome um do outro uma vez. Do outro lado também, deixando o antigo título, ela chama o meu nome: «{name}».*"
+        "text": "*Por cima da mesa com aroma de café, chamamos baixinho o nome um do outro uma vez. Do outro lado também, deixando o antigo título, ela chama o meu nome: “{name}”.*"
     },
     "hidden_true_homeroom_8": {
         "name": "Professora",
@@ -414,7 +414,7 @@
     },
     "hidden_good_homeroom_4": {
         "name": "{name}",
-        "text": "*Faço uma reverência profunda para a professora, que continua acenando da janela ensolarada da sala de aula, e cruzo com passos leves o querido portão da escola.*"
+        "text": "*Cumprimento com respeito a professora, que continua acenando da janela ensolarada da sala de aula, e cruzo com passos leves o portão da escola.*"
     },
     "hidden_good_homeroom_ending_title": {
         "name": "",
@@ -422,7 +422,7 @@
     },
     "hidden_bitter_homeroom_1": {
         "name": "Professora",
-        "text": "*A sala de aula vazia e silenciosa após a cerimônia de formatura. A professora termina de ler a carta que lhe entreguei, fecha o envelope e o coloca cuidadosamente sobre a mesa do professor.* ...Sinto muito, mas não posso aceitar esta carta."
+        "text": "*A sala de aula vazia e silenciosa após a cerimônia de formatura. A professora termina de ler a carta que lhe entreguei, fecha o envelope e o coloca cuidadosamente sobre a mesa da professora.* ...Sinto muito, mas não posso aceitar esta carta."
     },
     "hidden_bitter_homeroom_2": {
         "name": "{name}",
@@ -430,7 +430,7 @@
     },
     "hidden_bitter_homeroom_3": {
         "name": "Professora",
-        "text": "É verdade que eu acreditei no seu talento para a escrita e que me importava com você, sinceramente, como minha aluna. Mas uma professora não deve responder a esses sentimentos da maneira que você deseja."
+        "text": "É verdade que eu acreditei no seu olhar para a escrita e que me importava com você, sinceramente, como meu aluno. Mas uma professora não deve responder a esses sentimentos da maneira que você deseja."
     },
     "hidden_bitter_homeroom_4": {
         "name": "{name}",
@@ -499,7 +499,7 @@
     },
     "hidden_perfect_nurse_ep4": {
         "name": "{name}",
-        "text": "*Na última folha do antigo caderno verde-claro na gaveta há uma linha acrescentada com a letra da Juwon: «Dei uma volta longa até aqui, mas agora fico ao seu lado no mesmo lugar.»*"
+        "text": "*Na última folha do antigo caderno verde-claro na gaveta há uma linha acrescentada com a letra da Juwon: “Dei uma volta longa até aqui, mas agora fico ao seu lado no mesmo lugar.”*"
     },
     "hidden_true_nurse_1": {
         "name": "{name}",
@@ -587,7 +587,7 @@
     },
     "hidden_true_nurse_8_c": {
         "name": "{name}",
-        "text": "Há tantos filmes que quero ver que é difícil escolher. Por qual começamos? *Sentamo ombro a ombro no sofá da sala, apenas a luz indireta acesa. Lá fora, pela janela, está escuro com o som da chuva, e o vapor sobe dos dois cafés.*"
+        "text": "Há tantos filmes que quero ver que é difícil escolher. Por qual começamos? *Sentamos ombro a ombro no sofá da sala, apenas a luz indireta acesa. Lá fora, pela janela, está escuro com o som da chuva, e o vapor sobe dos dois cafés.*"
     },
     "hidden_true_nurse_8_d": {
         "name": "{name}",
@@ -619,7 +619,7 @@
     },
     "hidden_good_nurse_2": {
         "name": "Enfermeira",
-        "text": "Se veio se despedir da formatura, venha aqui e sente-se um pouco. Seu tratamento na enfermaria termina completamente a partir de hoje."
+        "text": "Se veio se despedir pela formatura, vem cá e senta um pouco. O seu atendimento na enfermaria termina de vez a partir de hoje."
     },
     "hidden_good_nurse_2_b": {
         "name": "{name}",
@@ -631,11 +631,11 @@
     },
     "hidden_good_nurse_2_d": {
         "name": "{name}",
-        "text": "*Ela tira da gaveta da mesa um caderno verde-claro gasto pelo uso e abre na última página*"
+        "text": "*Ela tira da gaveta da mesa um caderno verde-claro gasto pelo uso e abre na última página.*"
     },
     "hidden_good_nurse_3": {
         "name": "{name}",
-        "text": "*Ao lado da data de hoje, ela escreve com letra caprichada «Formatura, sem alterações» e fecha o caderno. Desta vez, não entrega nem curativo nem contato pessoal.*"
+        "text": "*Ao lado da data de hoje, ela escreve com letra caprichada “Formatura, sem alterações” e fecha o caderno. Desta vez, não entrega nem curativo nem contato pessoal.*"
     },
     "hidden_good_nurse_3_b": {
         "name": "Enfermeira",
@@ -663,11 +663,11 @@
     },
     "hidden_bitter_nurse_4": {
         "name": "Enfermeira",
-        "text": "Você nunca foi um incômodo. É exatamente por isso que não posso deixar você se formar com seus sentimentos ainda misturados. Eu cuidei de você porque você era minha aluna e precisava de cuidados."
+        "text": "Você nunca foi um incômodo. É exatamente por isso que não posso deixar você se formar com seus sentimentos ainda misturados. Eu cuidei de você porque você era meu aluno e precisava de cuidados."
     },
     "hidden_bitter_nurse_5": {
         "name": "{name}",
-        "text": "*Na última linha da ficha verde-clara, ela escreve com firmeza «Formatura, atendimento encerrado». O bilhete que eu tinha entregado fica pousado em cima da ficha.*"
+        "text": "*Na última linha da ficha verde-clara, ela escreve com firmeza “Formatura, atendimento encerrado”. O bilhete que eu tinha entregado fica pousado em cima da ficha.*"
     },
     "hidden_bitter_nurse_6": {
         "name": "Enfermeira",
@@ -747,7 +747,7 @@
     },
     "bitter_seo_2_b": {
         "name": "{name}",
-        "text": "*Seoyeon alinha por hábito a borda do porta-copos. O café nas xícaras que vai esfriando não diminuiu nem metade.*"
+        "text": "*Seoyeon alinha por hábito a borda do porta-copos. O café na xícara que vai esfriando não diminuiu nem metade.*"
     },
     "bitter_seo_3": {
         "name": "{name}",
@@ -763,7 +763,7 @@
     },
     "true_seo_3": {
         "name": "Seoyeon",
-        "text": "*Seoyeon, que já havia tirado e pendurado o paletó do uniforme, convida-me a sentar com a voz levemente tensa.* Senta aí. A cadeira está ali na frente da mesa."
+        "text": "*Seoyeon, que já havia tirado e pendurado o paletó do uniforme, me convida a sentar com a voz levemente tensa.* Senta aí. A cadeira está ali na frente da mesa."
     },
     "true_seo_4": {
         "name": "{name}",
@@ -771,7 +771,7 @@
     },
     "true_seo_5": {
         "name": "Seoyeon",
-        "text": "*Seoyeon senta-se na beira da cama e solta um pequeno suspiro.* ...Na minha casa, se as desculpas ou explicações ficam longas demais, todos acabam cansados."
+        "text": "*Seoyeon se senta na beira da cama e solta um pequeno suspiro.* ...Na minha casa, se as desculpas ou explicações ficam longas demais, todos acabam cansados."
     },
     "true_seo_6": {
         "name": "{name}",
@@ -839,7 +839,7 @@
     },
     "perfect_epilogue_2_yuna": {
         "name": "{name}",
-        "text": "*Um ano depois, o primeiro romance da Yuna foi publicado. Na dedicatória da primeira página está impressa apenas uma linha: «Para a única pessoa que ouviu comigo até o fim a minha terceira faixa.»*"
+        "text": "*Um ano depois, o primeiro romance da Yuna foi publicado. Na dedicatória da primeira página está impressa apenas uma linha: “Para a única pessoa que ouviu comigo até o fim a minha terceira faixa.”*"
     },
     "perfect_epilogue_3_yuna": {
         "name": "Yuna",
@@ -851,7 +851,7 @@
     },
     "bitter_yuna_1": {
         "name": "{name}",
-        "text": "*Diante da minha confissão, Yuna assentiu, mas seus dedos não pararam de esfregar a ponta do marcador. Cerca de um mês depois, havia um bilhete curto no meu armário: «Vamos conversar.»*"
+        "text": "*Diante da minha confissão, Yuna assentiu, mas seus dedos não pararam de esfregar a ponta do marcador. Cerca de um mês depois, havia um bilhete curto no meu armário: “Vamos conversar.”*"
     },
     "bitter_yuna_2": {},
     "bitter_yuna_2_library": {
@@ -880,11 +880,11 @@
     },
     "true_yuna_2_c": {
         "name": "{name}",
-        "text": "Uau, dá direto num pequeno terraço no telhado do anexo! Não sabia que tinha uma passagem secreta dessas aqui."
+        "text": "Uau, dá direto num pequeno terraço na cobertura do anexo! Não sabia que tinha uma passagem secreta dessas aqui."
     },
     "true_yuna_2_d": {
         "name": "Yuna",
-        "text": "Você veio até aqui comigo, então fique ao meu lado um pouco. Ainda há algo que eu quero te mostrar. *Yuna está de costas para o corrimão baixo do telhado.*"
+        "text": "Você veio até aqui comigo, então fica ao meu lado um pouco. Ainda tem algo que eu quero te mostrar. *Yuna está de costas para o corrimão baixo do terraço.*"
     },
     "true_yuna_3": {
         "name": "{name}",
@@ -1011,7 +1011,7 @@
     },
     "true_dain_2b": {
         "name": "{name}",
-        "text": "*A frase nítida na tela: «Segunda-feira, 16h30, consulta de reabilitação esportiva confirmada.»*"
+        "text": "*A frase nítida na tela: “Segunda-feira, 16h30, consulta de reabilitação esportiva confirmada.”*"
     },
     "true_dain_3": {
         "name": "Dain",
@@ -1035,11 +1035,11 @@
     },
     "true_dain_8": {
         "name": "Dain",
-        "text": "*Os olhos de Dain brilham como estrelas.* Ei, nada de mudar o que disse depois! Mesmo que eu fique nervosa, gagueje ou seja chata, você tem que ficar e assistir até o fim!"
+        "text": "*Os olhos de Dain brilham como estrelas.* Ei, nada de mudar o que disse depois! Mesmo que eu fique nervosa e gagueje, você tem que ficar e assistir até o fim!"
     },
     "true_dain_8b": {
         "name": "Dain",
-        "text": "Se isso for só palavras vazias para combinar com o meu humor, eu acreditarei em tudo como um idiota. Então espero que não tenha sido algo que você disse de passagem. *Dain estende o dedo mínimo da mão direita na minha frente.*"
+        "text": "Se isso for só conversa fiada para me agradar, eu vou acreditar em tudo igual uma boba. Então espero que não tenha sido algo que você disse da boca para fora. *Dain estende o dedo mindinho da mão direita na minha frente.*"
     },
     "true_dain_bridge": {
         "name": "Dain",
@@ -1128,7 +1128,7 @@
     },
     "good_epilogue_2": {
         "name": "{name}",
-        "text": "*Na foto do livro de registro de acesso ao terraço que ela mandou junto, nossos nomes estão escritos lado a lado no horário do meio-dia. Na margem ao lado, em letra pequena e caprichada da Seoyeon: «Não atrase nem um minuto.»*"
+        "text": "*Na foto do livro de registro de acesso ao terraço que ela mandou junto, nossos nomes estão escritos lado a lado no horário do meio-dia. Na margem ao lado, em letra pequena e caprichada da Seoyeon: “Não atrase nem um minuto.”*"
     },
     "good_epilogue_3": {
         "name": "{name}",
@@ -1274,7 +1274,7 @@
     },
     "day5_seo_ending_freetalk_late_good": {
         "name": "Seoyeon",
-        "text": "*No caminho do parque ao pôr do sol, Seoyeon diminui o passo para acompanhar o meu.* Já que você acabou falando com suas próprias palavras. Daqui para frente, mesmo que tenha algo a dizer, não adie tanto assim.",
+        "text": "*No caminho do parque ao pôr do sol, Seoyeon diminui o passo para acompanhar o meu.* Pelo menos no fim você falou com as próprias palavras. Daqui para frente, mesmo que tenha algo a dizer, não adie tanto assim.",
         "context": "Conversa bônus após o GOOD END obtido ao se declarar tarde para Seoyeon na última oportunidade do dia 5. O protagonista esperou no dia 4, e a confissão do último dia foi aceita, por isso a relação acaba de começar. Não mude a confissão para o dia 4 nem aja como se estivessem juntos há muito tempo. Continue a próxima conversa dos dois que começaram tarde.",
         "personality": "Seoyeon não trata a confissão tardia com leviandade, mas responde com responsabilidade à escolha que aceitou. Confere com calma as palavras que ambos deixaram passar e demonstra a expectativa cautelosa e o pequeno alívio próprios de uma relação que acabou de começar."
     },
@@ -1297,7 +1297,7 @@
     },
     "day5_yuna_ending_freetalk_good": {
         "name": "Yuna",
-        "text": "*Ela escreve uma nova frase no verso do bilhete dobrado com a caneta tinteiro e a inclina levemente para que eu veja.* Da próxima vez, fale você primeiro. Ou... pode começar a falar agora mesmo.",
+        "text": "*Ela escreve uma nova frase no verso do bilhete dobrado com a caneta-tinteiro e a inclina levemente para que eu veja.* Da próxima vez, fale você primeiro. Ou... pode começar a falar agora mesmo.",
         "context": "Após o GOOD END de Yuna. Resta timidez depois da declaração do dia 4, mas vão ler juntos e se ver amanhã. Só mencione os empréstimos dos volumes um e dois se essas memórias existirem. Preserve o começo, sem transformá-lo em separação ou namoro antigo.",
         "personality": "Yuna mantém a relação com frases curtas e pequenos gestos e, quando necessário, reúne coragem para pedir que a outra pessoa fale primeiro. Sem se apressar, deixa claramente aberta para ela a página seguinte."
     },
@@ -1320,7 +1320,7 @@
     },
     "day5_dain_ending_freetalk_perfect": {
         "name": "Dain",
-        "text": "*Abre o roteiro da primeira transmissão cheio de marcas de marca-texto junto com o prontuário de reabilitação do joelho e sorri aberta.* Você assistiu à minha primeira narração até o fim como prometeu, né? Agora vamos ouvir ao vivo as impressões sinceras do primeiro espectador!",
+        "text": "*Abre o roteiro da primeira transmissão cheio de marcas de marca-texto junto com o prontuário de reabilitação do joelho e sorri aberta.* Você assistiu à minha primeira narração até o fim como prometeu, né? Agora vamos ouvir ao vivo as impressões sinceras do primeiro ouvinte!",
         "context": "Um ano após o PERFECT END de Dain. Ela continua a reabilitação e já fez a primeira transmissão universitária; a mãe assistiu à reprise. O protagonista viu até o fim. Agora conversam na cabine e preparam o próximo roteiro. Preserve a lesão, a carreira e o relacionamento estável.",
         "personality": "Dain é alegre e direta e, em uma relação estável, não esconde suas brincadeiras nem seu afeto. Ela própria decide o estado e o ritmo do corpo, não trata o apoio do protagonista como obrigação e recorda com alegria os compromissos que construíram juntos."
     },
@@ -1332,7 +1332,7 @@
     },
     "day5_dain_ending_freetalk_good": {
         "name": "Dain",
-        "text": "*Bate de leve com o dedo na frase «Eu defino o ritmo», anotada na margem do guia de caminhada de reabilitação.* Como ainda não está tudo cem por cento resolvido entre a gente, hoje também vamos conversar acompanhando o passo.",
+        "text": "*Bate de leve com o dedo na frase “Eu defino o ritmo”, anotada na margem do guia de caminhada de reabilitação.* Como ainda não está tudo cem por cento resolvido entre a gente, hoje também vamos conversar acompanhando o passo.",
         "context": "Conversa bônus após o GOOD END de Dain. A confissão foi aceita, mas os problemas entre os dois ainda não foram todos resolvidos. Dain marcou uma reavaliação no hospital nesta semana e a próxima caminhada de reabilitação, e o protagonista concordou em acompanhar o ritmo dela. Não elimine o conflito nem salte para uma relação já consolidada.",
         "personality": "Dain não encobre o desconforto fingindo alegria: ela diz diretamente como está. Decide o próprio ritmo tanto na relação quanto na reabilitação e oferece expectativas e incentivo sinceros a quem se dispôs a caminhar com ela."
     },
@@ -1448,7 +1448,7 @@
     },
     "day5_nurse_ending_freetalk_good": {
         "name": "Enfermeira",
-        "text": "*Escreve «Formatura, sem alterações» na última linha do caderno verde-claro de atendimentos e fecha a capa.* Pronto, a partir de hoje os atendimentos na enfermaria terminaram de verdade. Vou ouvir sua despedida de formatura e te acompanhar até a saída.",
+        "text": "*Escreve “Formatura, sem alterações” na última linha do caderno verde-claro de atendimentos e fecha a capa.* Pronto, a partir de hoje os atendimentos na enfermaria terminaram de verdade. Vou ouvir sua despedida de formatura e te acompanhar até a saída.",
         "context": "Conversa bônus logo após a formatura do GOOD END da enfermeira. Juwon encerrou oficialmente a última visita à enfermaria e se despediu como educadora do estudante formado, sem entregar contato pessoal nem curativos. Não houve reencontro na vida adulta nem romance. Também não crie aqui um romance entre uma enfermeira escolar e um estudante menor de idade.",
         "personality": "Como enfermeira escolar prática e carinhosa, Juwon ouve a despedida final mantendo limites profissionais claros. Cuida da saúde e da vida futura do estudante, mas não cria dependência nem uma relação secreta e incentiva sua independência após a formatura."
     },
@@ -1483,7 +1483,7 @@
     },
     "date_perfect_seo_roof_2": {
         "name": "Seoyeon",
-        "text": "Escolhe onde vamos sentar hoje. Eu já decidi que vou ficar bem ao teu lado."
+        "text": "Escolha onde vamos sentar hoje. Eu já decidi que vou ficar bem ao seu lado."
     },
     "date_perfect_seo_roof_3": {
         "name": "{name}",
@@ -1495,7 +1495,7 @@
     },
     "date_perfect_seo_cafe_2": {
         "name": "Seoyeon",
-        "text": "Vamos nos encontrar neste mesmo lugar na próxima semana. Escolhe a hora que for mais conveniente para ti."
+        "text": "Vamos nos encontrar neste mesmo lugar na semana que vem. Escolha o horário que ficar melhor para você."
     },
     "date_perfect_seo_cafe_3": {
         "name": "{name}",
@@ -1551,11 +1551,11 @@
     },
     "date_perfect_dain_gym_2": {
         "name": "Dain",
-        "text": "*Dain encosta a cabeça no meu ombro e fecha os olhos.* Ei, vou fechar os olhos por apenas 5 minutos. Sério, só 5. ...Se passarem mais de 10, não me acordes."
+        "text": "*Dain encosta a cabeça no meu ombro e fecha os olhos.* Ei, vou fechar os olhos por apenas 5 minutos. Sério, só 5. ...Se passar de 10, não me acorda."
     },
     "date_perfect_dain_gym_3": {
         "name": "{name}",
-        "text": "*Dain estende confortavelmente o joelho direito, que estivera lesionado, para baixo do banco e apoia todo o peso do corpo no meu ombro, à esquerda.*"
+        "text": "*Dain estica confortavelmente o joelho direito, que estivera lesionado, para baixo do banco e apoia todo o peso do corpo no meu ombro.*"
     },
     "date_perfect_dain_booth_1": {
         "name": "{name}",
@@ -1615,7 +1615,7 @@
     },
     "date_perfect_nurse_home_2": {
         "name": "Enfermeira",
-        "text": "Hoje não vou olhar nem para prontuários nem para o relógio. Venha aqui e sente-se confortavelmente ao meu lado."
+        "text": "Hoje não vou olhar nem para prontuários nem para o relógio. Vem sentar aqui do meu lado, fica à vontade."
     },
     "date_perfect_nurse_home_3": {
         "name": "{name}",
@@ -1675,7 +1675,7 @@
     },
     "date_true_yuna_roof_1": {
         "name": "Yuna",
-        "text": "*Ela sussurra enquanto coloca um dos fones de ouvido no meu ouvido.* Não precisas de te esforçar para falar. É uma música muito curta."
+        "text": "*Ela sussurra enquanto coloca um dos fones de ouvido no meu ouvido.* Não precisa se esforçar para falar. É uma música bem curta."
     },
     "date_true_yuna_roof_2": {
         "name": "{name}",
@@ -1836,7 +1836,7 @@
     },
     "forced_violation_day5_after_yuna": {
         "name": "Yuna",
-        "text": "*Yuna recua um passo, em guarda, recuperando a respiração* Você ignorou o fato de que eu disse que não queria e forçou a situação. Agora eu não quero nem olhar para o seu rosto. Não entre mais em contato.",
+        "text": "*Yuna recua um passo, em guarda, recuperando a respiração.* Você ignorou o fato de que eu disse que não queria e forçou a situação. Agora eu não quero nem olhar para o seu rosto. Não entre mais em contato.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -1844,15 +1844,15 @@
     },
     "forced_violation_day5_yuna_apologize": {
         "name": "Yuna",
-        "text": "*Após um longo silêncio, Yuna responde em voz baixa* Pedir desculpas com palavras não faz o que aconteceu desaparecer. Por favor, vá embora agora."
+        "text": "*Após um longo silêncio, Yuna responde em voz baixa.* Pedir desculpas com palavras não faz o que aconteceu desaparecer. Por favor, vá embora agora."
     },
     "forced_violation_day5_yuna_excuse": {
         "name": "Yuna",
-        "text": "*Yuna vira o rosto sem ouvir minha explicação até o fim* Eu disse claramente que não queria. Isso não é algo que se resolva com explicações bem elaboradas."
+        "text": "*Yuna vira o rosto sem ouvir minha explicação até o fim.* Eu disse claramente que não queria. Isso não é algo que se resolva com explicações bem elaboradas."
     },
     "forced_violation_day5_after_dain": {
         "name": "Dain",
-        "text": "*Dain não ri nem deixa passar com a naturalidade de sempre. Após um silêncio pesado, sua voz surge baixa e rígida* Isso não pode ser tratado como brincadeira. Você me forçou mesmo eu dizendo que não queria, e eu não vou deixar isso passar",
+        "text": "*Dain não ri nem deixa passar com a naturalidade de sempre. Após um silêncio pesado, sua voz surge baixa e rígida.* Isso não pode ser tratado como brincadeira. Você me forçou mesmo eu dizendo que não queria, e eu não vou deixar isso passar.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -1860,15 +1860,15 @@
     },
     "forced_violation_day5_dain_apologize": {
         "name": "Dain",
-        "text": "*Dain responde apenas depois de um longo tempo, de forma curta e fria* Sim, eu ouvi o pedido de desculpas. Por hoje é só. Eu decido se vou falar com você de novo ou não"
+        "text": "*Dain responde apenas depois de um longo tempo, de forma curta e fria.* Sim, eu ouvi o pedido de desculpas. Por hoje é só. Eu decido se vou falar com você de novo ou não."
     },
     "forced_violation_day5_dain_excuse": {
         "name": "Dain",
-        "text": "*A voz de Dain torna-se áspera e cortante* Não, não tente dar desculpas covardemente. Foi você quem não parou, mesmo eu dizendo que não queria"
+        "text": "*A voz de Dain fica áspera e cortante.* Não, não tente dar desculpas covardemente. Foi você quem não parou, mesmo eu dizendo que não queria."
     },
     "forced_violation_day5_after_teacher": {
         "name": "Professora",
-        "text": "*A professora se afasta com firmeza, estabelecendo um limite* Sua atitude agora há pouco ultrapassou claramente os limites de um aluno. Não chegue mais perto. Vou tratar este assunto com rigor, seguindo as normas e os procedimentos da escola",
+        "text": "*A professora se afasta com firmeza, estabelecendo um limite.* Sua atitude agora há pouco ultrapassou claramente os limites de um aluno. Não chegue mais perto. Vou tratar este assunto com rigor, seguindo as normas e os procedimentos da escola.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -1876,15 +1876,15 @@
     },
     "forced_violation_day5_teacher_apologize": {
         "name": "Professora",
-        "text": "*A professora respira fundo e fala calmamente* Eu ouvi seu pedido de desculpas. Mesmo assim, os procedimentos oficiais de orientação seguirão normalmente. Não diga mais nada e volte para o seu lugar."
+        "text": "*A professora respira fundo e fala calmamente.* Eu ouvi seu pedido de desculpas. Mesmo assim, os procedimentos oficiais de orientação seguirão normalmente. Não diga mais nada e volte para o seu lugar."
     },
     "forced_violation_day5_teacher_excuse": {
         "name": "Professora",
-        "text": "*A professora corta a explicação abruptamente* Esta não é uma situação que se resolva com explicações superficiais. Pare de falar e mantenha distância imediatamente."
+        "text": "*A professora corta a explicação abruptamente.* Esta não é uma situação que se resolva com explicações superficiais. Pare de falar e mantenha distância imediatamente."
     },
     "forced_violation_day5_after_nurse": {
         "name": "Enfermeira",
-        "text": "*A tranquilidade e o sorriso habituais desaparecem completamente do rosto da enfermeira* A partir deste momento, mantenha o limite. Vou registrar o que acabou de acontecer no diário oficial e avisar o departamento responsável agora mesmo.",
+        "text": "*A tranquilidade e o sorriso habituais desaparecem completamente do rosto da enfermeira.* A partir deste momento, mantenha o limite. Vou registrar o que acabou de acontecer no diário oficial e avisar o departamento responsável agora mesmo.",
         "choices": [
             "Pedir desculpas sem dar desculpas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
@@ -1892,11 +1892,11 @@
     },
     "forced_violation_day5_nurse_apologize": {
         "name": "Enfermeira",
-        "text": "*A enfermeira responde com firmeza após um momento* Vou aceitar suas desculpas. Ainda assim, o registro oficial e os procedimentos de relatório seguirão normalmente. Nossa conversa termina aqui por hoje."
+        "text": "*A enfermeira responde com firmeza após um momento.* Vou aceitar suas desculpas. Ainda assim, o registro oficial e os procedimentos de relatório seguirão normalmente. Nossa conversa termina aqui por hoje."
     },
     "forced_violation_day5_nurse_excuse": {
         "name": "Enfermeira",
-        "text": "*A voz da enfermeira torna-se friamente calma* Acha que dizer que foi um mal-entendido muda o que você acabou de fazer? Você ignorou claramente uma recusa."
+        "text": "*A voz da enfermeira fica fria e calma.* Acha que dizer que foi um mal-entendido muda o que você acabou de fazer? Você ignorou claramente uma recusa."
     },
     "perfect_seo_coda_1": {
         "name": "{name}",
@@ -1912,7 +1912,7 @@
     },
     "perfect_yuna_coda_1": {
         "name": "{name}",
-        "text": "*No site da livraria sobe o anúncio da sessão de autógrafos da autora estreante. As três sílabas «Seol Yuna», que antes apareciam miúdas só num cantinho da capa do caderno, agora vêm gravadas com nitidez abaixo do título do livro.*"
+        "text": "*No site da livraria sobe o anúncio da sessão de autógrafos da autora estreante. As três sílabas “Seol Yuna”, que antes apareciam miúdas só num cantinho da capa do caderno, agora vêm gravadas com nitidez abaixo do título do livro.*"
     },
     "perfect_yuna_coda_2": {
         "name": "Yuna",
@@ -1928,7 +1928,7 @@
     },
     "perfect_dain_coda_2": {
         "name": "{name}",
-        "text": "*Na primeira linha do próximo roteiro de narração preparado pela Dain está escrita com firmeza, de marcador permanente grosso, a frase «Se o joelho doer, pare imediatamente». É uma letra forte e decidida, sem nenhuma marca de rasura.*"
+        "text": "*Na primeira linha do próximo roteiro de narração preparado pela Dain está escrita com firmeza, de marcador permanente grosso, a frase “Se o joelho doer, pare imediatamente”. É uma letra forte e decidida, sem nenhuma marca de rasura.*"
     },
     "perfect_dain_coda_3": {
         "name": "Dain",
@@ -1936,7 +1936,7 @@
     },
     "ending_counteroffer_choice_lead": {
         "name": "{name}",
-        "text": "*Depois de dar voltas, escolhi a pessoa com quem eu tinha prometido originalmente, mas um pedido de desculpas tardio não conseguiu apagar a hesitação da noite anterior.*"
+        "text": "*Depois de dar voltas, escolhi a pessoa com quem eu tinha combinado primeiro, mas um pedido de desculpas tardio não conseguiu apagar a hesitação da noite anterior.*"
     },
     "ending_counteroffer_choice_tempter": {
         "name": "{name}",

@@ -1,7 +1,7 @@
 {
     "after3_start": {
         "name": "{name}",
-        "text": "*Depois das aulas, paro na bifurcação do corredor iluminado pelo pôr do sol. Olho as placas da sala do conselho estudantil, do anexo da biblioteca e do ginásio pelas quais passo há três dias, e ajeito a alça da mochila no ombro.*"
+        "text": "*Depois das aulas, paro na bifurcação do corredor iluminado pelo pôr do sol. Olho as placas da sala do grêmio estudantil, do anexo da biblioteca e do ginásio pelas quais passo há três dias, e ajeito a alça da mochila no ombro.*"
     },
     "after3_route_check": {
         "name": "{name}",
@@ -45,7 +45,7 @@
     },
     "after3_reject_for_seo_2": {
         "name": "Dain",
-        "text": "*A Dain olha de relance a escada da sala do conselho estudantil, para onde o meu olhar foi.* Hoje, depois da aula, você não vem ao ginásio, né?"
+        "text": "*A Dain olha de relance a escada da sala do grêmio estudantil, para onde o meu olhar foi.* Hoje, depois da aula, você não vem ao ginásio, né?"
     },
     "after3_reject_for_seo_3": {
         "name": "{name}",
@@ -95,7 +95,7 @@
     },
     "after3_seo_9": {
         "name": "Seoyeon",
-        "text": "Deixa só eu recuperar o fôlego um instante. *Mordendo firme o lábio, ela se abaixa para pegar a prancheta que tinha empurrado no chão, senta-se na cadeira e a apoia no colo com as mãos trêmulas.*"
+        "text": "Deixa só eu recuperar o fôlego um instante. *Mordendo firme o lábio, ela se abaixa para pegar a prancheta que tinha empurrado no chão, se senta na cadeira e a apoia no colo com as mãos trêmulas.*"
     },
     "after3_seo_choice": {
         "name": "Seoyeon",
@@ -133,7 +133,7 @@
     },
     "after3_seo_pity_trap_7": {
         "name": "Seoyeon",
-        "text": "Você sai? Ainda preciso fechar as contas do conselho estudantil."
+        "text": "Pode sair? Ainda preciso fechar as contas do grêmio estudantil."
     },
     "after3_seo_pity_trap_8": {
         "name": "{name}",
@@ -141,7 +141,7 @@
     },
     "after3_seo_pity_trap_9": {
         "name": "Seoyeon",
-        "text": "*Seoyeon corta minha fala com o olhar gélido.* Dentro da escola, me chame de **presidente**."
+        "text": "*Seoyeon corta minha fala com o olhar gélido.* Dentro da escola, me chama de **presidente**."
     },
     "after3_seo_pity_trap_10": {
         "name": "{name}",
@@ -153,11 +153,11 @@
     },
     "after3_seo_correct_2": {
         "name": "{name}",
-        "text": "*Abaixo-me e estendo a mão por baixo da mesa. Para dar tempo de Seoyeon recompor o olhar, mantenho a vista no chão procurando uma caneta perdida.*"
+        "text": "*Me abaixo e estendo a mão por baixo da mesa. Para dar tempo de a Seoyeon se recompor, mantenho a vista no chão procurando uma caneta perdida.*"
     },
     "after3_seo_correct_3": {
         "name": "{name}",
-        "text": "Ah, tinha rolado até aqui. A sala do conselho estudantil, com a presidente aqui, é assim mesmo? Um lugar onde as canetas evaporam o tempo todo?"
+        "text": "Ah, tinha rolado até aqui. A sala do grêmio estudantil, com a presidente aqui, é assim mesmo? Um lugar onde as canetas evaporam o tempo todo?"
     },
     "after3_seo_correct_4": {
         "name": "{name}",
@@ -165,19 +165,19 @@
     },
     "after3_seo_correct_5": {
         "name": "Seoyeon",
-        "text": "*A Seoyeon toma um fôlego curto e acompanha a minha deixa, ajeitando a voz.* Caneta sumir da sala do conselho estudantil é mistério de verdade. Em 1 ano, umas 30 somem sem deixar rastro."
+        "text": "*A Seoyeon toma um fôlego curto e acompanha a minha deixa, ajeitando a voz.* Caneta sumir da sala do grêmio estudantil é mistério de verdade. Em 1 ano, umas 30 somem sem deixar rastro."
     },
     "after3_seo_correct_6": {
         "name": "{name}",
-        "text": "E a grande presidente do conselho ainda não pegou nem esse culpado?"
+        "text": "E a grande presidente do grêmio ainda não pegou nem esse culpado?"
     },
     "after3_seo_correct_7": {
         "name": "Seoyeon",
-        "text": "*Um riso baixo escapa dos lábios dela.* Se eu for investigar caneta por caneta, os outros ficam com medo demais do conselho. Todo mundo acha natural que eu seja perfeita o tempo todo, mas com você eu consigo respirar um pouco."
+        "text": "*Um riso baixo escapa dos lábios dela.* Se eu for investigar caneta por caneta, os outros ficam com medo demais do grêmio. Todo mundo acha natural que eu seja perfeita o tempo todo, mas com você eu consigo respirar um pouco."
     },
     "after3_seo_correct_8": {
         "name": "{name}",
-        "text": "E esse tanto de caneta, afinal, se esconde onde? *Eu continuo com as piadas bobas, sento-me no canto da mesa e fico ao lado dela até que sua respiração se acalme.*"
+        "text": "E esse tanto de caneta, afinal, se esconde onde? *Eu continuo com as piadas bobas, me sento no canto da mesa e fico ao lado dela até que sua respiração se acalme.*"
     },
     "after3_seo_correct_9": {
         "name": "Seoyeon",
@@ -189,7 +189,7 @@
     },
     "after3_seo_correct_11": {
         "name": "Seoyeon",
-        "text": "*Ela encosta de leve a testa no meu antebraço e sussurra baixo. Sob os cílios abaixados, sua respiração trêmula toca meu pulso.* Da próxima vez que perder uma caneta, venha procurar aqui primeiro, sem falta."
+        "text": "*Ela encosta de leve a testa no meu antebraço e sussurra baixo. Sob os cílios abaixados, sua respiração trêmula toca meu pulso.* Da próxima vez que perder uma caneta, vem procurar aqui primeiro, sem falta."
     },
     "after3_seo_correct_12": {
         "name": "{name}",
@@ -198,7 +198,7 @@
     "after3_seo_freetalk": {
         "name": "Seoyeon",
         "text": "*A Seoyeon afasta a prancheta para um canto da mesa e puxa para bem perto a cadeira ao lado dela.* Se não tiver pressa, fica mais um pouco do meu lado. É que agora eu não quero ficar sozinha.",
-        "context": "Na terceira tarde, os dois estão sentados na sala do conselho estudantil. O protagonista não interrogou Seoyeon sobre suas lágrimas: fingiu procurar uma caneta e brincou como de costume. Ela desabafou rápido que sufocava carregar sozinha o papel de presidente impecável e entregou o horário da semana seguinte em agradecimento. Esta cena aprofundou a confiança. Só abordar outros conflitos de encontros se estiverem confirmados por flags ou memórias.",
+        "context": "Na terceira tarde, os dois estão sentados na sala do grêmio estudantil. O protagonista não interrogou Seoyeon sobre suas lágrimas: fingiu procurar uma caneta e brincou como de costume. Ela desabafou rápido que sufocava carregar sozinha o papel de presidente impecável e entregou o horário da semana seguinte em agradecimento. Esta cena aprofundou a confiança. Só abordar outros conflitos de encontros se estiverem confirmados por flags ou memórias.",
         "personality": "Seoyeon está aliviada por terem respeitado sua dignidade. Seu humor seco e breve volta, e ela abre espaço para o protagonista. Não despeja tudo de uma vez, mas responde com sinceridade diante da vulnerabilidade que acabou de mostrar."
     },
     "after3_seo_end": {},
@@ -208,7 +208,7 @@
     },
     "after3_reject_for_yuna_2": {
         "name": "Seoyeon",
-        "text": "Ainda me resta o fechamento do conselho. Não espera. Hoje vai na frente."
+        "text": "Ainda me resta o fechamento do grêmio. Não espera. Hoje vai na frente."
     },
     "after3_reject_for_yuna_3": {
         "name": "{name}",
@@ -236,11 +236,11 @@
     },
     "after3_yuna_4": {
         "name": "{name}",
-        "text": "*Sem querer, meus olhos pousam na primeira página. «Um dia chegou um aluno transferido. Alguém que veio até o canto da biblioteca e se sentou ao meu lado sem dizer nada. Eu não desgostei daquele calor.»*"
+        "text": "*Sem querer, meus olhos pousam na primeira página. \"Um dia chegou um aluno transferido. Alguém que veio até o canto da biblioteca e se sentou ao meu lado sem dizer nada. Eu não desgostei daquele calor.\"*"
     },
     "after3_yuna_5_b": {
         "name": "{name}",
-        "text": "*Logo abaixo da frase, o trecho «olhares cruzados na janela da sala» tem duas linhas por baixo, em tinta lilás.*"
+        "text": "*Logo abaixo da frase, o trecho \"olhares cruzados na janela da sala\" tem duas linhas por baixo, em tinta lilás.*"
     },
     "after3_yuna_6": {
         "name": "Yuna",
@@ -266,10 +266,10 @@
         "name": "{name}",
         "text": "*Segurando meu pulso, a ponta dos dedos de Yuna treme de leve. Bem diante de mim, seus olhos carmesins vacilam.*",
         "choices": [
-            "Desculpe. Mas esta história é sobre mim, não é?",
-            "Desculpe. Só vi a primeira página que estava aberta. Não vou ler mais. Mas esta autora escreve muito bem.",
-            "Não se preocupe. Vou guardar este caderno para você.",
-            "Daqui para a frente, mostre esse tipo de texto só para mim."
+            "Desculpa. Mas esta história é sobre mim, não é?",
+            "Desculpa. Só vi a primeira página que estava aberta. Não vou ler mais. Mas essa autora escreve muito bem.",
+            "Não precisa se preocupar. Vou guardar este caderno para você.",
+            "Daqui para a frente, mostra esse tipo de texto só para mim."
         ]
     },
     "after3_yuna_decode_trap_1": {
@@ -354,7 +354,7 @@
     },
     "after3_yuna_correct_10": {
         "name": "Yuna",
-        "text": "*Um instante de hesitação passa pelos dedos dela segurando o caderno.* Dá muito mais nervoso do que falar em voz alta. Nunca mostre isso a mais ninguém. *Ao estender o caderno, ela pousa sua palma fria sobre as costas da minha mão.*"
+        "text": "*Um instante de hesitação passa pelos dedos dela segurando o caderno.* Dá muito mais nervoso do que falar em voz alta. Não mostra isso pra mais ninguém. *Ao estender o caderno, ela pousa sua palma fria sobre as costas da minha mão.*"
     },
     "after3_yuna_correct_11": {
         "name": "{name}",
@@ -381,7 +381,7 @@
     },
     "after3_reject_for_dain_2": {
         "name": "Seoyeon",
-        "text": "Hoje a reunião do conselho deve se estender. Não se preocupa. Vai na frente."
+        "text": "Hoje a reunião do grêmio deve se estender. Não se preocupa. Vai na frente."
     },
     "after3_reject_for_dain_3": {
         "name": "{name}",
@@ -397,7 +397,7 @@
     },
     "after3_dain_4": {
         "name": "Dain",
-        "text": "*Por reflexo, ela desfaz a careta, levanta-se de um salto e vai sentar na ponta do banco no canto da quadra, tentando parecer tranquila.* Ai, que susto! Quando você entrou? Eu estou ótima, só enrosquei um pouco o passo e torci."
+        "text": "*Por reflexo, ela desfaz a careta, se levanta de um salto e vai sentar na ponta do banco no canto da quadra, tentando parecer tranquila.* Ai, que susto! Quando você entrou? Eu estou ótima, só enrosquei um pouco o passo e torci."
     },
     "after3_dain_5": {
         "name": "{name}",
@@ -487,7 +487,7 @@
     },
     "after3_dain_correct_7": {
         "name": "Dain",
-        "text": "Se você ficar parado aí, eu tenho que ficar olhando para cima de você. Venha aqui e sente-se. *Dain se move para o lado no banco para abrir espaço e rola a bola de vôlei aos seus pés para fora da quadra.*"
+        "text": "Se você ficar parado aí, eu tenho que ficar olhando para cima de você. Vem aqui e senta. *Dain se move para o lado no banco para abrir espaço e rola a bola de vôlei aos seus pés para fora da quadra.*"
     },
     "after3_dain_correct_8": {
         "name": "Dain",
@@ -586,7 +586,7 @@
     },
     "after3_dain_choice1_react3": {
         "name": "Dain",
-        "text": "*Os dedos quentes de Dain cobrem de leve as costas da minha mão sobre o banco.* Quando eu descer pra enfermaria… fica comigo, pelo menos até a porta."
+        "text": "*Os dedos quentes de Dain cobrem de leve as costas da minha mão sobre o banco.* Quando eu descer pra enfermaria... fica comigo, pelo menos até a porta."
     },
     "after3_dain_freetalk": {
         "name": "Dain",
@@ -654,7 +654,7 @@
     },
     "after3_confront_choice": {
         "name": "Seoyeon",
-        "text": "Dessa vez não desconverse; fale direito com as suas próprias palavras. Nós não podemos resolver isso no seu lugar. *No silêncio pesado, Seoyeon recua meio passo e crava os olhos nos meus.*",
+        "text": "Dessa vez não desconversa; fala direito com as suas próprias palavras. Nós não podemos resolver isso no seu lugar. *No silêncio pesado, Seoyeon recua meio passo e crava os olhos nos meus.*",
         "choices": [
             "Admitir com sinceridade",
             "Os horários eram diferentes, achei que ia dar",
@@ -687,7 +687,7 @@
     },
     "after3_confront_admit_5": {
         "name": "Seoyeon",
-        "text": "Agora não tenho condições de continuar conversando cara a cara com você. Não venha atrás de mim."
+        "text": "Agora não tenho condições de continuar conversando cara a cara com você. Não vem atrás de mim."
     },
     "after3_confront_admit_6": {},
     "after3_confront_excuse": {
@@ -705,7 +705,7 @@
     },
     "after3_confront_lie_b": {
         "name": "Seoyeon",
-        "text": "{name}, não desvia o olhar. Olha nos meus olhos e fala. *A Seoyeon abaixa a prancheta que cobria o peito.*"
+        "text": "{name}, não desvia o olhar. Olha nos meus olhos e fala. *Seoyeon abaixa a prancheta que cobria o peito.*"
     },
     "after3_confront_lie": {
         "name": "Dain",
@@ -722,7 +722,7 @@
     "after3_confront_lie_2_b": {},
     "after3_confront_end": {
         "name": "{name}",
-        "text": "*A Seoyeon se afasta até o fim do corredor vazio, enquanto o pôr do sol esfria. Para além das costas eretas, só o punho, tremendo miúdo, não sai da vista.*"
+        "text": "*Seoyeon se afasta até o fim do corredor que escurece. Abaixo dos ombros eretos, os dois punhos cerrados tremem de leve.*"
     },
     "after3_confront_sy_1": {
         "name": "{name}",
@@ -810,7 +810,7 @@
     },
     "minsu_d3_1": {
         "name": "{name}",
-        "text": "*Na saída da escola, o Minsu está parado na frente de um pilar do portão, com o lusco-fusco em cima e a bolsa nas costas.*"
+        "text": "*Na saída da escola, Minsu está parado na frente de um pilar do portão, na penumbra, com a mochila nas costas.*"
     },
     "minsu_d3_2": {
         "name": "Minsu",
@@ -859,7 +859,7 @@
     },
     "haeun_warn_1_b": {
         "name": "{name}",
-        "text": "*Uma caloura do primeiro ano está encostada na janela mexendo na pulseira do grêmio no pulso. É um rosto que só cruzei algumas vezes no corredor do grêmio desde a cerimônia de abertura, mas assim que me vê vem direto na minha direção.*"
+        "text": "*Uma caloura do primeiro ano está encostada na janela mexendo na pulseira do grêmio no pulso. É um rosto que só cruzei algumas vezes no corredor do grêmio desde o início das aulas, mas assim que me vê vem direto na minha direção.*"
     },
     "haeun_warn_2": {
         "name": "Haeun",
@@ -871,7 +871,7 @@
     },
     "haeun_warn_3": {
         "name": "Haeun",
-        "text": "Você, por acaso, acabou de ver a Seoyeon na sala do grêmio?"
+        "text": "Por acaso você acabou de ver a Seoyeon na sala do grêmio?"
     },
     "haeun_warn_3_b": {
         "name": "Haeun",
@@ -930,7 +930,7 @@
     },
     "haeun_cheer_up": {
         "name": "Haeun",
-        "text": "*Só então a tensão sai dos ombros duros da Haeun.* Que alívio. Então, o de hoje, eu confio em você e observo em silêncio."
+        "text": "*Só então a tensão sai dos ombros duros da Haeun.* Que alívio. Então, por hoje, vou confiar em você e acompanhar em silêncio."
     },
     "haeun_cheer_down": {
         "name": "Haeun",
@@ -1063,7 +1063,7 @@
     },
     "after3_dain_partial_2": {
         "name": "Dain",
-        "text": "Sentando um pouquinho para descansar já melhora logo. Hoje não se preocupe comigo e pode ir na frente. Bom fim de semana, e a gente se vê depois de amanhã no evento da escola."
+        "text": "Sentando um pouquinho para descansar já melhora logo. Hoje não esquenta comigo e pode ir na frente. Bom fim de semana, e a gente se vê depois de amanhã no evento da escola."
     },
     "after3_dain_low_1": {
         "name": "Dain",
@@ -1084,7 +1084,7 @@
     },
     "after3_yuna_control_react": {
         "name": "Yuna",
-        "text": "*Yuna esconde o caderno mais fundo, contra o peito.* São as minhas frases e o meu caderno. Quem eu mostro e quem guarda, decido eu. Não você."
+        "text": "*Yuna esconde o caderno mais fundo, contra o peito.* São as minhas frases e o meu caderno. O que fazer com isso quem decide sou eu. Não você."
     },
     "after3_dain_control_react": {
         "name": "Dain",
@@ -1096,7 +1096,7 @@
     },
     "after3_rival_seo_neg": {
         "name": "{name}",
-        "text": "*Com só a lista de presença presa firme ao braço, ela entra na sala do grêmio. No fim, não chama o meu nome.*"
+        "text": "*Com só a lista de presença presa firme ao braço, Seoyeon entra na sala do grêmio. No fim, não chama o meu nome.*"
     },
     "after3_rival_dain_cool": {
         "name": "Dain",

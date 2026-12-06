@@ -49,11 +49,11 @@
     },
     "night_msg_dain_3": {
         "name": "Dain",
-        "text": "Ah, je mehr ich an das Geld fürs Soboro-Brötchen denke, das mir heute abgeknöpft wurde, desto mehr ärgert's mich, echt!"
+        "text": "Ah, je mehr ich an das Geld fürs Streuselbrötchen denke, das mir heute abgeknöpft wurde, desto mehr ärgert's mich, echt!"
     },
     "night_msg_dain_4": {
         "name": "{name}",
-        "text": "haha *Bei den drei Nachrichten, die ohne Pause nacheinander hereinprasseln, lache ich leise auf und tippe gleich eine Antwort.*"
+        "text": "Haha *Bei den drei Nachrichten, die ohne Pause nacheinander hereinprasseln, lache ich leise auf und tippe gleich eine Antwort.*"
     },
     "night_hidden_check": {},
     "night_hidden_homeroom_1": {
@@ -87,7 +87,7 @@
     },
     "night_seo_late_3": {
         "name": "{name}",
-        "text": "Morgen komme ich nicht zu spät *Ich schicke die kurze Antwort ab und sehe auf dem Sperrbildschirm oben meine Weckzeit für morgen früh.*"
+        "text": "Morgen komme ich nicht zu spät. *Ich schicke die kurze Antwort ab und sehe auf dem Sperrbildschirm oben meine Weckzeit für morgen früh.*"
     },
     "night_yuna_late_1": {
         "name": "{name}",
@@ -95,11 +95,11 @@
     },
     "night_yuna_late_2": {
         "name": "Yuna",
-        "text": "Ah, hab mich vertippt *Nach einigem Blinken bricht die Tipp-Anzeige ab, bis schließlich doch noch eine kurze Zeile erscheint.*"
+        "text": "Ah, hab mich vertippt. *Nach einigem Blinken bricht die Tipp-Anzeige ab, bis schließlich doch noch eine kurze Zeile erscheint.*"
     },
     "night_yuna_late_3": {
         "name": "{name}",
-        "text": "Wenn nichts passiert ist, bin ich beruhigt. Schlaf gut *Ich zögere kurz, was ich schreiben soll, und schicke dann einen kurzen Gruß.*"
+        "text": "Wenn nichts passiert ist, bin ich beruhigt. Schlaf gut. *Ich zögere kurz, was ich schreiben soll, und schicke dann einen kurzen Gruß.*"
     },
     "night_yuna_late_4": {
         "name": "{name}",
@@ -111,7 +111,7 @@
     },
     "night_dain_late_2": {
         "name": "Dain",
-        "text": "Verschlaf morgen früh bloß nicht und komm zeitig ins Klassenzimmer, wer zuerst kommt, mahlt zuerst"
+        "text": "Verschlaf morgen früh bloß nicht und komm zeitig ins Klassenzimmer – wer zuerst kommt, mahlt zuerst."
     },
     "night_dain_late_3": {
         "name": "Dain",
@@ -119,7 +119,7 @@
     },
     "night_dain_late_4": {
         "name": "{name}",
-        "text": "Abgemacht *Ich lache leise auf und tippe meine Antwort ins Eingabefeld.*"
+        "text": "Abgemacht. *Ich lache leise auf und tippe meine Antwort ins Eingabefeld.*"
     },
     "night_dain_late_4_b": {
         "name": "{name}",
@@ -183,7 +183,7 @@
     },
     "forced_violation_day1_after_teacher": {
         "name": "Klassenlehrerin",
-        "text": "*Ihr Gesicht wird eiskalt und sie zieht entschieden eine Grenze.* Dein Verhalten gerade hat als Schüler eine Grenze überschritten. Komm nicht näher. Das wird nach den Schulregeln behandelt.",
+        "text": "*Ihr Gesicht wird eiskalt und sie zieht entschieden eine Grenze.* Du hast gerade eindeutig eine Grenze überschritten. Komm nicht näher. Das wird nach den Schulregeln behandelt.",
         "choices": [
             "Sich ohne Ausreden entschuldigen und das Gespräch beenden.",
             "Versuchen, es als Missverständnis zu erklären."

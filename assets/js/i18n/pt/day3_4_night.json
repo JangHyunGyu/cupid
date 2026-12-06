@@ -74,7 +74,7 @@
     },
     "night3_faithful_reflect_2_c": {
         "name": "{name}",
-        "text": "*O grafite cobrindo a mesa de Sojeong atravessa minha mente, junto com as manhãs em que eu me virei.*"
+        "text": "*Os rabiscos cobrindo a carteira de Sojeong atravessam minha mente, junto com as manhãs em que eu virei o rosto.*"
     },
     "night3_faithful_reflect_2_d": {
         "name": "{name}",
@@ -90,7 +90,7 @@
     },
     "night3_faithful_reflect_4": {
         "name": "{name}",
-        "text": "*Dentro da nova pasta, uma foto se acomoda silenciosamente.*"
+        "text": "*Dentro da nova pasta, uma foto se acomoda em silêncio.*"
     },
     "night3_faithful_reflect_4_b": {},
     "night3_faithful_reflect_4_c": {},
@@ -125,7 +125,7 @@
     },
     "night3_cheat_msg_3_b": {
         "name": "Seoyeon",
-        "text": "*No chat da Seoyeon, o aviso de «digitando» pisca por um bom tempo antes de parar numa linha curta.* Desculpa. Esquece o que acabei de mandar."
+        "text": "*No chat da Seoyeon, o aviso de \"digitando\" pisca por um bom tempo antes de parar numa linha curta.* Desculpa. Esquece o que acabei de mandar."
     },
     "night3_cheat_msg_4": {
         "name": "Yuna",
@@ -157,7 +157,7 @@
     },
     "night3_nightmare_2_b": {
         "name": "{name}",
-        "text": "*Com o polegar trêmulo, abro outra vez o chat da Seoyeon. Sobre a frase em que ela largou todo o orgulho — «Por favor, tô te pedindo.» — sobrepõe-se o olhar úmido dela quando surge uma nova notificação.*"
+        "text": "*Com o polegar trêmulo, abro outra vez o chat da Seoyeon. Sobre a frase em que ela largou todo o orgulho — \"Por favor, tô te pedindo.\" — se sobrepõe o olhar úmido dela quando surge uma nova notificação.*"
     },
     "night3_nightmare_3": {
         "name": "Seoyeon",
@@ -165,11 +165,11 @@
     },
     "night3_nightmare_3_b": {
         "name": "{name}",
-        "text": "*Fecho a conversa e abro o chat da Yuna, onde a marca de «lido» que deixei continua fria na tela.*"
+        "text": "*Fecho a conversa e abro o chat da Yuna, onde a marca de \"lido\" que deixei continua fria na tela.*"
     },
     "night3_nightmare_4": {
         "name": "{name}",
-        "text": "*«Não desvia o olhar. Promete só isso.» Para além do balão curto de mensagem, os olhos carmesins penetrantes de Yuna surgem nítidos na escuridão.*"
+        "text": "*\"Não desvia o olhar. Promete só isso.\" Para além do balão curto de mensagem, os olhos carmesins penetrantes de Yuna surgem nítidos na escuridão.*"
     },
     "night3_nightmare_4_b": {
         "name": "{name}",
@@ -177,7 +177,7 @@
     },
     "night3_nightmare_5": {
         "name": "{name}",
-        "text": "*«Queria que fosse só uma piada pra me zoar.» Depois que o sol se pôs, não chega mais nenhuma mensagem da Dain.*"
+        "text": "*\"Queria que fosse só uma piada pra me zoar.\" Depois que o sol se pôs, não chega mais nenhuma mensagem da Dain.*"
     },
     "night3_nightmare_6": {
         "name": "{name}",
@@ -194,11 +194,11 @@
     },
     "night3_nightmare_seo": {
         "name": "{name}",
-        "text": "*No campo da Seoyeon, escrevo «Desculpa. Amanhã de manhã eu te vejo primeiro e falo.» e pouso o polegar tremendo sobre enviar.*"
+        "text": "*No campo da Seoyeon, escrevo \"Desculpa. Amanhã de manhã eu te vejo primeiro e falo.\" e pouso o polegar tremendo sobre enviar.*"
     },
     "night3_nightmare_yuna": {
         "name": "{name}",
-        "text": "*Ao digitar no campo da Yuna «Amanhã não vou te evitar de jeito nenhum; vou até você primeiro.», o cursor pisca rápido depois da última letra.*"
+        "text": "*Ao digitar no campo da Yuna \"Amanhã não vou te evitar de jeito nenhum; vou até você primeiro.\", o cursor pisca rápido depois da última letra.*"
     },
     "night3_nightmare_dain": {
         "name": "{name}",
@@ -234,7 +234,7 @@
     },
     "night3_nightmare_end_4": {
         "name": "{name}",
-        "text": "*Troco o nome do alarme da madrugada para «Não fuja e responda».*"
+        "text": "*Troco o nome do alarme da madrugada para \"Não fuja e responda\".*"
     },
     "night3_end": {
         "name": "{name}",
@@ -242,9 +242,9 @@
     },
     "forced_violation_day3_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*No fim de um silêncio frio, Seoyeon fala com voz de placa de gelo.* Não pense em tratar o que você acabou de fazer como um erro e deixar passar, como se não tivesse acontecido. Por enquanto, não chegue perto de mim e não entre em contato.",
+        "text": "*No fim de um silêncio frio, Seoyeon fala em voz baixa e gelada.* Nem pense em tratar o que você acabou de fazer como um erro e deixar passar, como se não tivesse acontecido. Por enquanto, não chegue perto de mim e não entre em contato.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -260,7 +260,7 @@
         "name": "Yuna",
         "text": "*Ela recua um passo e puxa o ar pesado.* Eu disse que não queria, e você ignorou até o fim. Agora não quero nem olhar para a sua cara, então não entre mais em contato.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -276,7 +276,7 @@
         "name": "Dain",
         "text": "*O resto de sorriso some por completo do rosto dela. A voz dura sai baixa.* Isso não é algo para relevar como brincadeira. Você insistiu até o fim mesmo eu dizendo que não queria; não vou deixar isso passar leve de jeito nenhum.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -292,7 +292,7 @@
         "name": "Professora",
         "text": "*A professora recua do lugar com o rosto firme.* O que você acabou de dizer e fazer passou claramente do limite. Não chegue mais perto. Vou tratar este caso pelo regulamento e pelos procedimentos da escola.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },
@@ -302,7 +302,7 @@
     },
     "forced_violation_day3_teacher_excuse": {
         "name": "Professora",
-        "text": "*A professora corta a explicação, fria.* Isto não se abafa com uma desculpa malfeita. Afaste-se agora e volte para a sala de aula."
+        "text": "*A professora corta a explicação, fria.* Isto não se abafa com uma desculpa malfeita. Vai agora mesmo para a sala de aula."
     },
     "forced_violation_day3_after_haeun": {
         "name": "Haeun",
@@ -324,7 +324,7 @@
         "name": "Enfermeira",
         "text": "*O sorriso tranquilo some por completo do rosto da enfermeira.* De agora em diante, mantenha distância de verdade. Vou anotar o que você acabou de fazer no registro do atendimento e avisar oficialmente o setor responsável.",
         "choices": [
-            "Pedir desculpas sem dar desculpas e encerrar a conversa.",
+            "Pedir desculpas sem dar justificativas e encerrar a conversa.",
             "Tentar explicar que foi um mal-entendido."
         ]
     },

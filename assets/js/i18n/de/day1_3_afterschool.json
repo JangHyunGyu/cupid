@@ -5,11 +5,11 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*'Hey, ich habe gehört, Sojeong macht es gut in ihrer neuen Schule.' 'Das ist eine Erleichterung, haha.' Vertraute Namen aus den Tagen, die wir zusammen verbracht haben, erscheinen auf dem Bildschirm.*"
+        "text": "*‚Hey, ich habe gehört, Sojeong kommt an ihrer neuen Schule gut zurecht.‘ ‚Puh, wie gut, haha.‘ Auf dem Bildschirm erscheinen wieder die vertrauten Namen aus meiner alten Klasse.*"
     },
     "after_kakao_3": {
         "name": "{name}",
-        "text": "*‚Gut zu hören haha‘ – mein Blick bleibt an dieser kurzen Zeile hängen. Ich tippe mehrmals ins Eingabefeld, bringe hinter dem blinkenden Cursor aber kein einziges Wort heraus.*"
+        "text": "*‚Puh, wie gut, haha‘ – mein Blick bleibt an dieser kurzen Zeile hängen. Ich tippe mehrmals ins Eingabefeld, bringe hinter dem blinkenden Cursor aber kein einziges Wort heraus.*"
     },
     "after_kakao_5": {},
     "after_kakao_end": {
@@ -26,7 +26,7 @@
     },
     "after1_jealousy_seo_3": {
         "name": "Dain",
-        "text": "Vorhin an der Treppe ist neben der Schulsprecherin jemand hochgegangen, der dir von hinten ziemlich ähnlich sah. Wart ihr zwei etwa zusammen auf dem Dach?"
+        "text": "Vorhin an der Treppe ist neben der Schülersprecherin jemand hochgegangen, der dir von hinten ziemlich ähnlich sah. Wart ihr zwei etwa zusammen auf dem Dach?"
     },
     "after1_jealousy_seo_choice": {
         "name": "{name}",
@@ -34,13 +34,13 @@
         "choices": [
             "Ich habe mit der Schülersprecherin auf dem Dach gegessen.",
             "Ich bin einfach allein herumgelaufen.",
-            "Hätte ich gewusst, dass du mich suchst, hätte ich dich dazugebeten.",
+            "Hätte ich gewusst, dass du mich suchst, hätte ich dich gefragt, ob du mitkommst.",
             "Hätte ich gewusst, dass du eifersüchtig wirst, hätte ich es dir vorher gesagt."
         ]
     },
     "after1_jealousy_seo_honest": {
         "name": "{name}",
-        "text": "Ja, die Schulsprecherin hat mich zum Mittagessen aufs Dach eingeladen. Sie hatte auch reichlich Essen dabei."
+        "text": "Ja, die Schülersprecherin hat mich zum Mittagessen aufs Dach eingeladen. Sie hatte auch reichlich Essen dabei."
     },
     "after1_jealousy_seo_honest_2": {
         "name": "Dain",
@@ -56,7 +56,7 @@
     },
     "after1_jealousy_seo_tease": {
         "name": "Dain",
-        "text": "Wer soll hier eifersüchtig sein? Mach keine unnötigen Witze und sag nächstes Mal wenigstens Bescheid, wenn du vorher gehst. *Mit aufgeblasenen Backen stapft sie Richtung Turnhalle davon.*"
+        "text": "Wer soll hier eifersüchtig sein? Red keinen Quatsch und sag nächstes Mal wenigstens Bescheid, wenn du vorher gehst. *Mit aufgeblasenen Backen stapft sie Richtung Turnhalle davon.*"
     },
     "after1_jealousy_seo_yuna": {
         "name": "Yuna",
@@ -68,7 +68,7 @@
     },
     "after1_jealousy_dain_2": {
         "name": "Seoyeon",
-        "text": "*Sie rückt das Klemmbrett in ihren Armen zurecht.* Morgen Mittag halte ich dir auch wieder Platz auf dem Dach frei, also komm nicht zu spät hoch. Ich habe noch zu tun und gehe schon vor."
+        "text": "*Sie rückt das Klemmbrett in ihren Armen zurecht.* Morgen Mittag halte ich dir wieder einen Platz auf dem Dach frei, also komm nicht zu spät hoch. Ich habe noch zu tun und gehe schon vor."
     },
     "after1_jealousy_yuna_1": {
         "name": "Dain",
@@ -97,7 +97,7 @@
     },
     "after_miss_dain_4": {
         "name": "Dain",
-        "text": "Deine Reflexe waren gerade gar nicht schlecht! Für das Annahmetraining, von dem ich heute Morgen erzählt habe, hast du bestimmt echtes Talent!"
+        "text": "Deine Reflexe waren gerade gar nicht schlecht! Für das Annahmetraining, von dem ich heute Morgen erzählt habe, hättest du bestimmt das richtige Gespür!"
     },
     "after_miss_dain_5": {
         "name": "{name}",
@@ -118,7 +118,7 @@
     "after_yuna_skip": {},
     "after_miss_yuna_1": {
         "name": "{name}",
-        "text": "*Als ich aus dem Hauptgebäude trete und am Flur vor dem Nebengebäude vorbeigehe, begegne ich Yuna, die mit einem dicken Buch herauskommt. Unter dem hochgekrempelten Ärmel ist ihr Unterarm-Tattoo zu sehen, und ein Blatt Papier flattert zwischen den Seiten zu Boden.*"
+        "text": "*Als ich aus dem Hauptgebäude trete und am Flur vor dem Nebengebäude vorbeigehe, begegne ich Yuna, die mit einem dicken Buch herauskommt. Unter dem hochgekrempelten Ärmel ist ein Tattoo auf ihrem Unterarm zu sehen, und ein Blatt Papier flattert zwischen den Seiten zu Boden.*"
     },
     "after_miss_yuna_1_b": {
         "name": "{name}",
@@ -126,7 +126,7 @@
     },
     "after_miss_yuna_1_c": {
         "name": "{name}",
-        "text": "*Ich nehme das alte Lesezeichen, das auf den Boden gefallen ist, und gebe es ihr. Yuna schiebt das Buch und nimmt das Lesezeichen von meinen Fingerspitzen.*"
+        "text": "*Ich hebe das alte Lesezeichen auf, das auf den Boden gefallen ist, und gebe es ihr. Yuna klemmt sich das Buch besser unter den Arm und nimmt das Lesezeichen aus meinen Fingern.*"
     },
     "after_miss_yuna_2": {
         "name": "Yuna",
@@ -163,7 +163,7 @@
     },
     "after_miss_seoyeon_6": {
         "name": "Seoyeon",
-        "text": "Wer soll denn gewartet haben. Ich war schon bei meinem Bento. Wenn du nächstes Mal nicht kommen kannst, sag wenigstens vorher Bescheid."
+        "text": "Als ob ich gewartet hätte. Ich war schon längst bei meiner Lunchbox. Wenn du nächstes Mal nicht kommen kannst, sag wenigstens vorher Bescheid."
     },
     "after_miss_seoyeon_7": {
         "name": "{name}",
@@ -188,11 +188,11 @@
     },
     "after_hidden_homeroom_cool": {
         "name": "Klassenlehrerin",
-        "text": "*Ihre Unterlagen bleiben aufgeschlagen, sie hebt nur den Kopf zur Tür.* Tut mir leid, ich schließe gerade noch Verwaltungsarbeit ab. Wenn es nichts Dringendes ist, reden wir morgen im Klassenzimmer."
+        "text": "*Ohne von den Unterlagen aufzusehen, hebt sie nur kurz den Kopf zur Tür.* Tut mir leid, ich schließe gerade noch Verwaltungsarbeit ab. Wenn es nichts Dringendes ist, reden wir morgen im Klassenzimmer."
     },
     "after_hidden_homeroom_neg": {
         "name": "Klassenlehrerin",
-        "text": "*Sie zieht das Klemmbrett an die Brust und setzt eine Grenze.* Der Schulschluss ist schon vorbei. Für heute ist Schluss, geh nach Hause. Bis morgen."
+        "text": "*Sie zieht das Klemmbrett an die Brust und setzt eine Grenze.* Unterrichtsschluss ist schon längst vorbei. Für heute reicht's, geh nach Hause. Bis morgen."
     },
     "after_hidden_homeroom_2": {
         "name": "Klassenlehrerin",
@@ -245,7 +245,7 @@
     },
     "after_homeroom_ok_5": {
         "name": "Klassenlehrerin",
-        "text": "Wenn du versuchst, von Tag eins an perfekt zu sein, wirst du dich schnell erschöpfen. Es ist in Ordnung, es langsam anzugehen. Gut, geh jetzt nach Hause."
+        "text": "Wenn du versuchst, von Tag eins an perfekt zu sein, wirst du dich schnell erschöpfen. Es ist völlig okay, es langsam anzugehen. Gut, geh jetzt nach Hause."
     },
     "after_homeroom_ok_6": {
         "name": "Klassenlehrerin",
@@ -253,7 +253,7 @@
     },
     "after_homeroom_honest_1": {
         "name": "Klassenlehrerin",
-        "text": "Na klar, dass dir der Kopf schwirrt. In einem fremden Klassenzimmer vom ersten Tag an völlig entspannt, das wäre ja noch seltsamer."
+        "text": "Klar schwirrt dir der Kopf. Vom ersten Tag an in einer fremden Klasse völlig entspannt zu sein, wäre ja noch seltsamer."
     },
     "after_homeroom_honest_2": {
         "name": "{name}",
@@ -261,7 +261,7 @@
     },
     "after_homeroom_honest_3": {
         "name": "Klassenlehrerin",
-        "text": "Nicht ganz wie ein Schulwechsel. Aber ich bin schon einmal, ohne jemanden zu kennen, allein an einem fremden Ort gelandet."
+        "text": "Ein richtiger Schulwechsel war es nicht. Aber ich bin schon einmal allein an einem fremden Ort gelandet, ohne jemanden zu kennen."
     },
     "after_homeroom_honest_3_b": {
         "name": "{name}",
@@ -311,7 +311,7 @@
     },
     "after_homeroom_honest_choice2c": {
         "name": "Klassenlehrerin",
-        "text": "*Mit ruhigem Blick, aus dem jedes Scherzen gewichen ist, sieht sie mich direkt an.* Überschreite keine Grenze. Ich bin deine Klassenlehrerin und du bist Schüler in meiner Klasse. Mich um jeden Schüler gleichermaßen zu kümmern, wenn es nötig ist, gehört zu meiner Arbeit."
+        "text": "*Mit ruhigem Blick, aus dem jedes Scherzen gewichen ist, sieht sie mich direkt an.* Überschreite keine Grenzen. Ich bin deine Klassenlehrerin und du bist Schüler in meiner Klasse. Mich um jeden Schüler gleichermaßen zu kümmern, wenn es nötig ist, gehört zu meiner Arbeit."
     },
     "after_homeroom_honest_7": {
         "name": "Klassenlehrerin",
@@ -323,7 +323,7 @@
     },
     "after_homeroom_honest_9": {
         "name": "Klassenlehrerin",
-        "text": "Wenn du allein außen vor bleibst oder so aussiehst, als würdest du dich nicht einleben, hole ich dich selbst. Also sieh zu, dass du klarkommst."
+        "text": "Wenn du allein außen vor bleibst oder so wirkst, als würdest du nicht richtig ankommen, hole ich dich selbst. Also sieh zu, dass du gut klarkommst."
     },
     "after_homeroom_honest_9_b": {
         "name": "{name}",
@@ -341,7 +341,7 @@
     },
     "after_hidden_nurse_intro": {
         "name": "{name}",
-        "text": "*Eine plötzliche, kreisende Schwindelattacken hält mich an, meine Hand an die Flurbelag gelehnt. Das Schild der Krankenstation an der Tür direkt neben mir wird sichtbar.*"
+        "text": "*Ein plötzlicher Schwindel lässt mich innehalten, und ich stütze mich an der Flurwand ab. Direkt neben mir fällt mein Blick auf das Schild des Krankenzimmers an der Tür.*"
     },
     "after_hidden_nurse_choice": {
         "name": "{name}",
@@ -387,7 +387,7 @@
     },
     "after_nurse_enter_4": {
         "name": "Schulkrankenschwester",
-        "text": "Du bist der Neuzugang von heute, oder? Wenn du schon am ersten Tag in die Krankenstation kommst, war der Tag wohl ziemlich schwer. Komm mal näher."
+        "text": "Du bist der Neuzugang von heute, oder? Wenn du schon am ersten Tag ins Krankenzimmer kommst, war der Tag wohl ziemlich anstrengend. Komm mal näher."
     },
     "after_nurse_enter_4_b": {
         "name": "{name}",
@@ -395,7 +395,7 @@
     },
     "after_nurse_enter_4_c": {
         "name": "Schulkrankenschwester",
-        "text": "Erstens bist du ein neues Gesicht, und die frischen Falten sind noch genau so in deinen Uniformärmeln. Gut geraten, oder?"
+        "text": "Erstens bist du ein neues Gesicht, und die frischen Bügelfalten sind noch genauso in deinen Uniformärmeln. Gut geraten, oder?"
     },
     "after_nurse_enter_4_d": {
         "name": "{name}",
@@ -448,7 +448,7 @@
     },
     "after_nurse_enter_8": {
         "name": "Schulkrankenschwester",
-        "text": "Du musst nicht krampfhaft lange weiterreden. Wenn dir schwindlig ist, machst du Atem und Antwort jeweils einen halben Schlag langsamer."
+        "text": "Du musst nicht krampfhaft viel reden. Wenn dir schwindlig ist, lass dir beim Atmen und Antworten einfach etwas mehr Zeit."
     },
     "after_nurse_enter_8_b": {
         "name": "{name}",
@@ -460,7 +460,7 @@
     },
     "after_nurse_enter_8_d": {
         "name": "{name}",
-        "text": "*Ich halte einen Schluck Wasser im Mund und blicke mich in der Krankenstation um. Ein handgroßer Topf steht in der Ecke neben dem vom Sonnenuntergang beleuchteten Fenster.*"
+        "text": "*Ich behalte einen Schluck Wasser im Mund und blicke mich im Krankenzimmer um. Ein handgroßer Blumentopf steht in der Ecke neben dem vom Sonnenuntergang beleuchteten Fenster.*"
     },
     "after_nurse_enter_9_b": {
         "name": "{name}",
@@ -480,7 +480,7 @@
     },
     "after_nurse_enter_10": {
         "name": "Schulkrankenschwester",
-        "text": "Das ist alles in der Vergangenheit. Ich mag diese Schule viel besser. Hier reicht es, dass die Glocke läutet, und selbst die Kinder, die krank waren, gehen wieder in den Unterricht, als wären sie fit."
+        "text": "Das liegt alles lange zurück. Hier an der Schule gefällt es mir viel besser. Sobald hier die Pausenglocke läutet, gehen selbst die Schüler, die eben noch krank waren, wieder munter in den Unterricht zurück."
     },
     "after_nurse_enter_10_b": {
         "name": "Schulkrankenschwester",
@@ -492,7 +492,7 @@
     },
     "after_nurse_enter_11": {
         "name": "Schulkrankenschwester",
-        "text": "Das ist eine Erleichterung. Wenn dir schwindelig wird, komm jederzeit vorbei. Aber wisse, dass ich dich tadeln werde, wenn du stur alleine durchhältst und zu spät kommst."
+        "text": "Das beruhigt mich. Wenn dir schwindelig wird, komm jederzeit vorbei. Aber ich sag dir gleich: Wenn du wieder stur die Zähne zusammenbeißt und erst viel zu spät kommst, gibt es Ärger."
     },
     "after_nurse_enter_11_b": {
         "name": "{name}",
@@ -500,7 +500,7 @@
     },
     "after_nurse_enter_11_c": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie rollt den Stift auf das Blatt und verengt die Augen.* Wenn du versteckst, wie krank du bist und weitermachst, bis du zusammenbrichst, wirst du natürlich eine Ermahnung bekommen. Es ist mein Job, dich davon abzuhalten, es durchzustehen."
+        "text": "*Sie rollt den Stift über das Blatt und kneift die Augen leicht zusammen.* Wenn du Schmerzen versteckst und weitermachst, bis du umkippst, gibt es natürlich eine Standpauke. Es ist schließlich mein Job, dich davor zu bewahren, alles still auszuhalten."
     },
     "after_nurse_enter_11_d": {
         "name": "{name}",
@@ -512,7 +512,7 @@
     },
     "after_nurse_enter_11_f": {
         "name": "Schulkrankenschwester",
-        "text": "Oh, richtig. Du hast vorhin gesagt, ich sah müde aus, nicht wahr? Ich sollte heute auch früher gehen. Danke, dass du dir Sorgen um mich machst."
+        "text": "Oh, richtig. Du hast vorhin gesagt, dass ich müde aussehe, nicht wahr? Ich sollte heute auch früher gehen. Danke, dass du dir Sorgen um mich machst."
     },
     "after_nurse_enter_11_g": {
         "name": "{name}",
@@ -520,7 +520,7 @@
     },
     "after_nurse_enter_11_h": {
         "name": "Schulkrankenschwester",
-        "text": "Wenn der Lärm im Klassenzimmer zu viel wird, sag deinem Klassenlehrer Bescheid und komm hierher, um dich auszuruhen."
+        "text": "Wenn der Lärm im Klassenzimmer zu viel wird, sag deiner Klassenlehrerin Bescheid und komm hierher, um dich auszuruhen."
     },
     "after_nurse_enter_11_i": {
         "name": "{name}",

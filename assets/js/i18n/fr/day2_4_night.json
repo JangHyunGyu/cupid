@@ -6,7 +6,7 @@
     "night2_msg_1": {},
     "night2_msg_dain_specific": {
         "name": "Dain",
-        "text": "Hé, le tteokbokki qu'on a mangé après les cours, il était vraiment bon !"
+        "text": "Hé, les tteokbokki qu'on a mangés après les cours, ils étaient vraiment bons !"
     },
     "night2_msg_dain_specific_2": {
         "name": "Dain",
@@ -34,7 +34,7 @@
     },
     "night2_msg_dain_general": {
         "name": "Dain",
-        "text": "Hé, demain midi, on va au kiosque ensemble, sans discussion !"
+        "text": "Hé, demain midi, on va à la supérette ensemble, sans discussion !"
     },
     "night2_msg_dain_general_merge": {
         "name": "Seoyeon",
@@ -46,7 +46,7 @@
     },
     "night2_msg_yuna_general": {
         "name": "Yuna",
-        "text": "...demain aussi, tu viendras du côté de l'annexe de la bibliothèque ?"
+        "text": "Demain aussi, tu passeras du côté de l'annexe de la bibliothèque ?"
     },
     "night2_msg_generic": {
         "name": "Dain",
@@ -74,7 +74,7 @@
     "night2_reply_dain_2": {},
     "night2_reply_dain_2_established": {
         "name": "Dain",
-        "text": "Sérieux ? Tout à l'heure quand je cherchais de l'eau tu faisais semblant d'aller bien, alors que ça te piquait à toi aussi ?!"
+        "text": "Sérieux ? Tout à l'heure, quand je cherchais de l'eau, tu jouais les durs alors que ça te brûlait autant qu'à moi ?!"
     },
     "night2_reply_dain_2_first": {
         "name": "Dain",
@@ -114,7 +114,7 @@
     },
     "night2_reply_seo_4": {
         "name": "Seoyeon",
-        "text": "Demain midi aussi, je laisserai la porte du toit ouverte. Viens sans être en retard."
+        "text": "Alors demain midi, pas question de te défiler. Je t'attendrai sur le toit"
     },
     "night2_reply_seo_5": {
         "name": "{name}",
@@ -160,7 +160,7 @@
     },
     "night2_reply_yuna_react_high": {
         "name": "Yuna",
-        "text": "Si tu l'as écouté jusqu'au bout, dis-moi demain ce que t'en as pensé. Tu viens à l'annexe ?"
+        "text": "Si tu l'as écouté jusqu'au bout, dis-moi demain ce que tu en as pensé. Tu viens à l'annexe ?"
     },
     "night2_reply_yuna_react_default": {
         "name": "Yuna",
@@ -169,33 +169,33 @@
     "night2_dain_freetalk": {
         "name": "Dain",
         "text": "Attends, juste avant de vraiment dormir. C'était quoi, le plus amusant aujourd'hui ?",
-        "context": "[Mode : messages sur téléphone] Le deuxième soir après le transfert, Dain et l’élève parlent de leur journée. Ne rappeler des lieux ou activités partagés que si les événements enregistrés les confirment. Poursuivre les messages échangés ; ils ne sont pas encore en couple.",
+        "context": "[Mode : messages sur téléphone] Le deuxième soir après le transfert, Dain et l'élève parlent de leur journée. Ne rappeler des lieux ou activités partagés que si les événements enregistrés les confirment. Poursuivre les messages échangés ; ils ne sont pas encore en couple.",
         "personality": "Dain est une volleyeuse franche et très réactive. Son énergie se ressent aussi dans ses messages, mais elle ne presse pas l'autre de répondre. Quand quelqu'un l'intéresse, elle le montre naturellement par des taquineries et des questions directes."
     },
     "night2_seo_freetalk": {
         "name": "Seoyeon",
         "text": "Ah, attends. Tu ne dors pas encore, si ?",
-        "context": "Nous sommes au soir du deuxième jour de transfert. Seoyeon et le protagoniste poursuivent un peu leur conversation par messagerie. Ce qui s'est passé aujourd'hui au lycée et les messages qu'ils viennent d'échanger sont des faits acquis. Ils ne sortent pas encore ensemble et apprennent toujours à se connaître. Comme ils communiquent par téléphone, n'invente ni contact physique ni action dans un même lieu.",
+        "context": "Nous sommes au soir du deuxième jour. Seoyeon et le protagoniste poursuivent un peu leur conversation par messagerie. Ce qui s'est passé aujourd'hui au lycée et les messages qu'ils viennent d'échanger sont des faits acquis. Ils ne sortent pas encore ensemble et apprennent toujours à se connaître. Comme ils communiquent par téléphone, n'invente ni contact physique ni action dans un même lieu.",
         "personality": "Seoyeon est une présidente du conseil des élèves posée, aux principes bien définis. Même lorsqu'elle est intéressée, elle n'en fait pas trop : sa curiosité transparaît entre de brèves plaisanteries et des questions franches. Elle ne cherche pas à contrôler l'autre et ne se comporte pas comme si leur relation était déjà établie."
     },
     "night2_yuna_freetalk": {
         "name": "Yuna",
         "text": "Attends. Si tu es encore réveillé... tu veux qu'on parle encore un peu ?",
-        "context": "[Mode : messages sur téléphone] Le deuxième soir après le transfert, une conversation tranquille se poursuit avec Yuna. Ne rappeler les prêts de livres, visites à l’annexe et morceaux partagés que dans la mesure où les événements enregistrés et les messages récents les confirment. Ils ne sont pas encore en couple et se trouvent dans des lieux différents.",
+        "context": "[Mode : messages sur téléphone] Le deuxième soir après le transfert, une conversation tranquille se poursuit avec Yuna. Ne rappeler les prêts de livres, visites à l'annexe et morceaux partagés que dans la mesure où les événements enregistrés et les messages récents les confirment. Ils ne sont pas encore en couple et se trouvent dans des lieux différents.",
         "personality": "Yuna est une lectrice prudente et observatrice. Elle choisit ses mots avant d'envoyer un message et, à mesure qu'elle se sent à l'aise, partage d'elle-même ses goûts et ses interrogations. Elle ne prend pas le silence pour de l'anxiété et respecte le rythme de l'autre."
     },
     "night2_hidden_check": {},
     "night2_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*Au moment de fermer la messagerie, une nouvelle alerte du système de suivi scolaire apparaît dans la barre de notifications en haut : « Entretien initial d'adaptation pour l'élève transféré terminé. Pour tout suivi supplémentaire, utiliser les créneaux de la professeure principale ou réserver au bureau d'écoute. »*"
+        "text": "*Au moment de fermer la messagerie, une nouvelle alerte du système de suivi scolaire apparaît dans la barre de notifications en haut : « Entretien initial d'adaptation du nouvel élève terminé. Pour tout suivi supplémentaire, utiliser les créneaux de la professeure principale ou réserver au bureau d'écoute. »*"
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Sous le nom de l'enseignant de classe, on lit les heures après les cours où le bureau du personnel est libre.*"
+        "text": "*Sous le nom de ma professeure principale sont indiqués les créneaux où elle est disponible à la salle des professeurs après les cours.*"
     },
     "night2_hidden_homeroom_3": {
         "name": "{name}",
-        "text": "*Je vérifie l'emplacement du bouton de réservation du conseil et je ferme la notification.*"
+        "text": "*Je vérifie l'emplacement du bouton de prise de rendez-vous et je ferme la notification.*"
     },
     "night2_hidden_nurse_1": {
         "name": "{name}",
@@ -203,7 +203,7 @@
     },
     "night2_hidden_nurse_2": {
         "name": "{name}",
-        "text": "*Je plie mon coude. Le pansement que l'infirmière de l'école m'a mis est bien serré et ne s'est pas décollé.*"
+        "text": "*Je plie mon coude. Le pansement que l'infirmière m'a posé tient bien et ne s'est pas décollé.*"
     },
     "night2_end_1": {
         "name": "{name}",
@@ -215,7 +215,7 @@
     },
     "night2_flashback_2": {
         "name": "{name}",
-        "text": "*En faisant défiler machinalement ma galerie jusqu’au bout apparaît une photo de la sortie de printemps de l’an dernier. Sojeong sourit à côté de moi, mais dès la semaine suivante, son bureau est repoussé au fond et le dessus couvert de gribouillis est recadré hors champ.*"
+        "text": "*En faisant défiler machinalement ma galerie jusqu'au bout, je tombe sur une photo de la sortie de printemps de l'an dernier. Sojeong sourit à côté de moi, mais dès la semaine suivante, son bureau est repoussé au fond et le dessus couvert de gribouillis est recadré hors champ.*"
     },
     "night2_flashback_3": {
         "name": "{name}",
@@ -223,7 +223,7 @@
     },
     "night2_flashback_5": {
         "name": "{name}",
-        "text": "*Le 38e brouillon enregistré est le dernier. La place de Sojeong est restée vide jusqu'à la dernière période de cours du lendemain, lorsque notre professeur a seulement brièvement dit qu'elle était partie.*"
+        "text": "*Le 38e brouillon enregistré est le dernier. La place de Sojeong est restée vide jusqu'à l'appel du soir du lendemain, et le professeur principal a seulement dit brièvement qu'elle avait changé d'école.*"
     },
     "night2_flashback_7": {
         "name": "{name}",
@@ -248,7 +248,7 @@
     "night2_end_2_b": {},
     "night2_end_3_b": {
         "name": "{name}",
-        "text": "*Même après avoir éteint la lumière, je ne peux pas lâcher le téléphone pendant longtemps.*"
+        "text": "*L'écran éteint, je reste un long moment incapable de lâcher mon téléphone.*"
     },
     "night2_end_4_b": {
         "name": "{name}",
@@ -256,7 +256,7 @@
     },
     "night2_end_4_c": {
         "name": "{name}",
-        "text": "*Avec des mains maladroites, je mets l'omelette roulée, les saucisses et le riz dans la boîte à lunch et je la mets au réfrigérateur.*"
+        "text": "*D'un geste maladroit, je range l'omelette roulée, les saucisses et le riz dans la boîte à bento et je la mets au réfrigérateur.*"
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",

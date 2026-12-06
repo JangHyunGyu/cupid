@@ -1,7 +1,7 @@
 {
     "night2_start": {
         "name": "{name}",
-        "text": "*After finishing a shower and lying down, my phone goes off one after another and new message notifications pop up.*"
+        "text": "*Right after I finish showering and lie down, my phone buzzes with a string of new message alerts.*"
     },
     "night2_msg_1": {},
     "night2_msg_dain_specific": {
@@ -26,7 +26,7 @@
     },
     "night2_msg_yuna_specific": {
         "name": "Yuna",
-        "text": "The piano piece we listened to together at the annex today. How was it?"
+        "text": "How was the piano piece we listened to together at the annex today?"
     },
     "night2_msg_yuna_specific_2": {
         "name": "Yuna",
@@ -34,7 +34,7 @@
     },
     "night2_msg_dain_general": {
         "name": "Dain",
-        "text": "Hey, lunch tomorrow we are going to the snack bar together, no matter what!"
+        "text": "Hey, lunch tomorrow we're going to the school store together, no matter what!"
     },
     "night2_msg_dain_general_merge": {
         "name": "Seoyeon",
@@ -42,7 +42,7 @@
     },
     "night2_msg_seo_general_alt": {
         "name": "Seoyeon",
-        "text": "I'll leave the rooftop door open tomorrow too. Come up if you can make the time"
+        "text": "I'll leave the rooftop door open tomorrow too. Come up if you have time"
     },
     "night2_msg_yuna_general": {
         "name": "Yuna",
@@ -90,11 +90,11 @@
     },
     "night2_reply_dain_5": {
         "name": "{name}",
-        "text": "*Tonight too, three bright bubbles pour in a row, very Dain.*"
+        "text": "*Tonight too, three upbeat bubbles fire in back-to-back, classic Dain.*"
     },
     "night2_reply_dain_react_high": {
         "name": "Dain",
-        "text": "Ugh, talking about tteokbokki at night is making me hungry again lol Make sure you come to the gym after school tomorrow too!"
+        "text": "Ugh, talking about tteokbokki at night is making me hungry again lol. Make sure you come to the gym after school tomorrow too!"
     },
     "night2_reply_dain_react_default": {
         "name": "Dain",
@@ -114,7 +114,7 @@
     },
     "night2_reply_seo_4": {
         "name": "Seoyeon",
-        "text": "I'll leave the rooftop door open at lunch tomorrow too, so don't be late"
+        "text": "Then no bailing at lunch tomorrow. I'll be waiting on the roof"
     },
     "night2_reply_seo_5": {
         "name": "{name}",
@@ -135,7 +135,7 @@
     },
     "night2_reply_yuna_3": {
         "name": "{name}",
-        "text": "*The input field stays quietly empty for a while. Then, carefully, one new bubble comes up.*"
+        "text": "*The typing box stays empty for a while. Then, carefully, one new bubble pops up.*"
     },
     "night2_reply_yuna_4": {},
     "night2_reply_yuna_5": {
@@ -148,7 +148,7 @@
     },
     "night2_reply_yuna_6_b": {
         "name": "{name}",
-        "text": "*I put earphones in and press play. Behind the low piano melody, a drum like a heartbeat layers in.*"
+        "text": "*I put earphones in and press play. Behind the low piano melody, a steady, heartbeat-like drumbeat kicks in.*"
     },
     "night2_reply_yuna_6_c": {
         "name": "{name}",
@@ -156,7 +156,7 @@
     },
     "night2_reply_yuna_7": {
         "name": "{name}",
-        "text": "*Right under the playlist title, a one-line note Yuna wrote catches my eye. “The third one is the least quiet.”*"
+        "text": "*Right under the playlist title, a one-line note Yuna wrote catches my eye. “Track three is the least quiet.”*"
     },
     "night2_reply_yuna_react_high": {
         "name": "Yuna",
@@ -191,7 +191,7 @@
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Under the Homeroom Teacher's name, the after-school hours when the faculty office is free are written.*"
+        "text": "*Under my homeroom teacher's name, the after-school hours when the faculty office is free are written.*"
     },
     "night2_hidden_homeroom_3": {
         "name": "{name}",
@@ -219,7 +219,7 @@
     },
     "night2_flashback_3": {
         "name": "{name}",
-        "text": "*Opening the notes app next, unsent lines sit stacked one after another. 'Homeroom Teacher, on Sojeong's desk—' 'Today too, the kids—' All break off at the first line, and the last edit is at 2:17 a.m.*"
+        "text": "*Opening the notes app next, unsent lines sit stacked one after another. 'Ma'am, on Sojeong's desk—' 'Today too, the kids—' All break off at the first line, and the last edit is at 2:17 a.m.*"
     },
     "night2_flashback_5": {
         "name": "{name}",
@@ -243,7 +243,7 @@
     },
     "night2_end_2": {
         "name": "{name}",
-        "text": "*Leaving the unanswered notification badges on the screen, I quietly press the power button and turn the display off.*"
+        "text": "*Leaving the unanswered notification badges on the screen, I press the power button and turn the display off.*"
     },
     "night2_end_2_b": {},
     "night2_end_3_b": {
@@ -256,11 +256,11 @@
     },
     "night2_end_4_c": {
         "name": "{name}",
-        "text": "*With clumsy hands, I put the rolled omelet, sausages, and rice into the lunchbox and put it in the refrigerator.*"
+        "text": "*Clumsily, I fry up a rolled omelet and sausages, pack them with rice into the lunchbox, and put it in the fridge.*"
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",
-        "text": "*After a long silence, a cold reply comes back.* Don't think you can brush off what you just said and did. Stay out of my sight for a while, and don't contact me.",
+        "text": "*After a long silence, a cold reply comes back.* Don't think I'll just brush off what you said and did. Stay out of my sight for a while, and don't contact me.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -276,7 +276,7 @@
     },
     "forced_violation_day2_after_yuna": {
         "name": "Yuna",
-        "text": "*After a long, frozen pause, a cold reply comes back.* You ignored me to the very end even after I told you to stop. Right now I don't want to exchange a single word with you. Don't contact me again.",
+        "text": "*After a long, frozen pause, a cold reply comes back.* You completely ignored me even after I told you to stop. Right now I don't want to exchange a single word with you. Don't contact me again.",
         "choices": [
             "Apologize without making excuses, then end the conversation.",
             "Try to explain that it was a misunderstanding."
@@ -316,7 +316,7 @@
     },
     "forced_violation_day2_teacher_apologize": {
         "name": "Homeroom Teacher",
-        "text": "*Taking a short breath, she speaks.* I heard the apology. The necessary procedures will still follow the rules. Don't say any more."
+        "text": "*Taking a short breath, she speaks.* I heard your apology. The necessary procedures will still follow the rules. Don't say any more."
     },
     "forced_violation_day2_teacher_excuse": {
         "name": "Homeroom Teacher",
@@ -332,7 +332,7 @@
     },
     "forced_violation_day2_nurse_apologize": {
         "name": "School Nurse",
-        "text": "*A moment later, she answers firmly.* I'll hear the apology. The official record and the contacts will still go ahead. Today's conversation ends here."
+        "text": "*A moment later, she answers firmly.* I heard your apology. The official record and the contacts will still go ahead. Today's conversation ends here."
     },
     "forced_violation_day2_nurse_excuse": {
         "name": "School Nurse",
@@ -344,7 +344,7 @@
     },
     "night2_reply_dain_1_first": {
         "name": "{name}",
-        "text": "How about tteokbokki in front of school after class tomorrow too? Fair warning, I'm weak with spicy food lol"
+        "text": "How about tteokbokki outside school after class tomorrow too? Fair warning, I'm weak with spicy food lol"
     },
     "night2_reply_yuna_1_established": {
         "name": "{name}",
@@ -385,7 +385,7 @@
     },
     "night2_reply_yuna_react_neg": {
         "name": "Yuna",
-        "text": "...Sleep well. *After that short goodbye, the bubble stops there.*"
+        "text": "...Sleep well. *After that short goodbye, no more bubbles appear.*"
     },
     "night2_reply_dain_1_visit": {},
     "night2_reply_yuna_4_visit": {}

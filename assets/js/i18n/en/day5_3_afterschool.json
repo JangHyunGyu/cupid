@@ -30,7 +30,7 @@
     },
     "after5_farewell_seo_4": {
         "name": "Seoyeon",
-        "text": "I expected it, more or less. …But I hope it doesn't look like I was the one who got scared and gave up first."
+        "text": "I figured as much. ...Still, I hope it doesn't look like I was the one who got scared and gave up first."
     },
     "after5_farewell_seo_5": {
         "name": "{name}",
@@ -67,7 +67,7 @@
     },
     "after5_farewell_yuna_5": {
         "name": "Yuna",
-        "text": "*Where Yuna's presence has gone, I look down again at the line on the bookmark. Under the last character, the pale lavender ink has spread in a soft round blot.* ...It was really fun, you reading my story."
+        "text": "*Where Yuna's presence has gone, I look down again at the line on the bookmark. Under the last character, the pale lavender ink has spread in a soft round blot.* ...Having you read my story—it really made me happy."
     },
     "after5_farewell_yuna_5b": {
         "name": "{name}",
@@ -80,7 +80,7 @@
     },
     "after5_farewell_dain_2": {
         "name": "Dain",
-        "text": "*Dain stops in front of me and blows her bangs up with a deliberately loud breath.* Tch, that really stings! …But I'm not going to say I'm disappointed and walk away pretending I'm cool with it."
+        "text": "*Dain stops in front of me and blows her bangs up with a deliberately loud breath.* Man, that really stings! ...But I'm not going to say I'm disappointed and walk away pretending I'm cool with it."
     },
     "after5_farewell_dain_3": {
         "name": "{name}",
@@ -96,7 +96,7 @@
     },
     "after5_farewell_dain_4_c": {
         "name": "Dain",
-        "text": "Go and treat her right. If you mess around, I'll come take you back myself."
+        "text": "Go and treat her right. If you slack off, I'll come steal you right back."
     },
     "after5_farewell_dain_4_d": {
         "name": "Dain",
@@ -153,7 +153,7 @@
     },
     "after5_last_chance_2_e": {
         "name": "Seoyeon",
-        "text": "...You took long enough to call."
+        "text": "...Took you long enough to call my name."
     },
     "after5_last_chance_2_f": {
         "name": "{name}",
@@ -173,7 +173,7 @@
     },
     "after5_last_chance_2_j": {
         "name": "Seoyeon",
-        "text": "If you're still not going to take it, say so here, straight. Don't leave me waiting again, hoping on my own. *Seoyeon looks up at me without pulling back her trembling palm.*"
+        "text": "If you're still not going to take it, say so here, straight. Don't leave me getting my hopes up for nothing again. *Seoyeon looks up at me without pulling back her trembling palm.*"
     },
     "after5_last_chance_seo_low_1": {
         "name": "{name}",
@@ -282,7 +282,7 @@
     "after5_confess_aff_seo": {},
     "after5_confess_react_seo": {
         "name": "Seoyeon",
-        "text": "*When I clasp her outstretched right hand tight, she catches her breath for a moment with flushed cheeks.* ...You're really mean, saying it this late. Waiting until I reached out my hand first before answering me."
+        "text": "*When I clasp her outstretched right hand tight, she catches her breath for a moment with flushed cheeks.* ...You're really mean, saying it this late. Making me reach out first before you finally say it."
     },
     "after5_confess_react_seo_b": {
         "name": "{name}",
@@ -311,7 +311,7 @@
     },
     "after5_confess_react_dain_c": {
         "name": "Dain",
-        "text": "No taking it back now, seriously? *When she looks up, her eyes are slightly red around the rims yet curve into a bright crescent smile.* Starting today, even off the court, you're my number one without question!"
+        "text": "No taking it back now, seriously? *When she looks up, her eyes are slightly red around the rims yet crinkle into a bright crescent smile.* Starting today, even off the court, you're officially my number one!"
     },
     "after5_confess_react_dain_d": {
         "name": "{name}",
@@ -332,7 +332,7 @@
     },
     "after5_confess_react_yuna_b": {
         "name": "Yuna",
-        "text": "Hearing you say it out loud like this... I don't have to be scared anymore that I misread how you feel, all on my own. *Yuna carefully adjusts her grip on the corner of the book in her arms.*"
+        "text": "Hearing you say it out loud like this... I don't have to be scared anymore that I imagined how you felt. *Yuna carefully adjusts her grip on the corner of the book in her arms.*"
     },
     "after5_confess_react_yuna_c": {
         "name": "Yuna",
@@ -356,7 +356,7 @@
     },
     "after5_confess_react_yuna_h": {
         "name": "{name}",
-        "text": "*Walking side by side almost brushing hands, neither of us had to add a word and it still never felt awkward.*"
+        "text": "*We walk side by side, the backs of our hands nearly brushing—neither of us says much, and it doesn't feel awkward at all.*"
     },
     "after5_confess_react_yuna_i": {
         "name": "{name}",
@@ -400,7 +400,7 @@
     },
     "after5_harem_walk_2": {
         "name": "{name}",
-        "text": "*The old messages I never answered in time sit frozen on the lock screen. My heavy steps turned toward the entrance of the evening park.*"
+        "text": "*The old messages I never answered in time sit frozen on the lock screen. My heavy steps turn toward the entrance of the evening park.*"
     },
     "after5_defer_route_check": {},
     "after5_defer_seo": {
@@ -443,7 +443,7 @@
     },
     "after5_co_dain_2": {
         "name": "Dain",
-        "text": "Take care. Smiling at your face right now feels a little off."
+        "text": "Later. I'm really not in the mood to smile at you right now."
     },
     "after5_co_teacher_1": {
         "name": "Homeroom Teacher",
@@ -516,11 +516,11 @@
     "after5_hidden_teacher_affinity_check": {},
     "after5_hidden_teacher_high": {
         "name": "Homeroom Teacher",
-        "text": "*Neatly stacking the class event settlement sheets on the lectern, she offers a faint smile past my bag strap.* Sorry for handing you a critique manuscript first thing on a busy festival morning. Read it slowly before Monday's literature club meeting, and don't hold back on telling me which lines caught you up."
+        "text": "*Neatly stacking the class event settlement sheets on the lectern, she offers a faint smile past my bag strap.* Sorry for handing you a critique manuscript first thing on a busy festival morning. Read it slowly before Monday's literature club meeting, and don't hold back on telling me which lines tripped you up."
     },
     "after5_hidden_teacher_mid": {
         "name": "Homeroom Teacher",
-        "text": "*Sorting handouts on the lectern, she nods when she sees me walk in.* Good work wrapping up the event. For the manuscript I gave you this morning, just mark as far as you read without stressing and turn it in on Monday."
+        "text": "*Sorting handouts on the lectern, she nods when she sees me walk in.* Thanks for helping wrap up the event. For the manuscript I gave you this morning, just mark as far as you read without stressing and turn it in on Monday."
     },
     "after5_hidden_teacher_low": {
         "name": "Homeroom Teacher",
@@ -533,7 +533,7 @@
     },
     "after5_hidden_nurse_mid": {
         "name": "School Nurse",
-        "text": "*Stacking empty first-aid boxes to one side, she adjusts her glasses and smiles.* Hard work running around the festival grounds all day. If you start feeling run down, let me know right away through the school app or the infirmary extension, and get some good rest tonight."
+        "text": "*Stacking empty first-aid boxes to one side, she adjusts her glasses and smiles.* You must be exhausted from running all over the festival today. If you start feeling run down, let me know right away through the school app or the infirmary extension, and get some good rest tonight."
     },
     "after5_hidden_nurse_low": {
         "name": "School Nurse",
@@ -639,11 +639,11 @@
     },
     "day5_haeun_guilt_1": {
         "name": "Haeun",
-        "text": "*At the end of the hallway, Haeun stands gripping her bag strap.* When I said I was cheering you on, senior, I wasn't lying. But right now I simply can't look the person who was waiting for you straight in the eye."
+        "text": "*At the end of the hallway, Haeun stands gripping her bag strap.* When I said I was cheering you on, Senior, I wasn't lying. But right now I simply can't look her straight in the eye—not when she was waiting for you first."
     },
     "day5_haeun_guilt_choice": {
         "name": "Haeun",
-        "text": "*Haeun takes a small breath and carefully lifts her head.* I'm really sorry to that person, but I also still want to stay beside you, senior, and that upsets me more. ...Is it too selfish and strange of me?",
+        "text": "*Haeun takes a small breath and carefully lifts her head.* I feel awful toward her, yet I still can't stop wanting to stay beside you, Senior—and that upsets me even more. ...Is that too selfish and weird of me?",
         "choices": [
             "Ask what happened to cheering me on",
             "It's okay to feel sorry and want to be here.",
@@ -653,15 +653,15 @@
     },
     "day5_haeun_guilt_up": {
         "name": "Haeun",
-        "text": "*The redness around Haeun's eyes softens, little by little.* ...Thank you, senior. I'll carry being sorry as it is, and from now on I won't force myself to hide how I really feel."
+        "text": "*The redness around Haeun's eyes softens, little by little.* ...Thank you, Senior. I'll carry how sorry I feel as it is, and from now on I won't force myself to hide my real feelings."
     },
     "day5_haeun_guilt_down": {
         "name": "Haeun",
-        "text": "*Haeun clenches her bag strap until her knuckles whiten.* ...I know. Saying this after I promised to cheer you on sounds strange, doesn’t it? I’m sorry."
+        "text": "*Haeun clenches her bag strap until her knuckles whiten.* ...I know. Saying this after I promised to cheer you on sounds strange, doesn't it? I'm sorry."
     },
     "day5_haeun_private_1": {
         "name": "Haeun",
-        "text": "Then let's talk a little more while we walk. I want to hear how you see me right now, senior. I'll... try to tell you the feelings I kept hidden, slowly.",
+        "text": "Then let's talk a little more while we walk. I want to hear how you see me right now, Senior. I'll... try to tell you the feelings I kept hidden, slowly.",
         "context": "Day 5 after school, in the hallway. The protagonist has just said they want to spend time with Haeun. Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity.",
         "personality": "Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity. Haeun feels guilt mixed with the flutter of being chosen. She relies only on what was actually said earlier, and carefully shows her present feelings without denying the encouragement she gave the other person. They have not agreed to date yet."
     },
@@ -671,13 +671,13 @@
     },
     "day5_haeun_private_2": {
         "name": "Haeun",
-        "text": "When we meet again after the festival, I hope we can sit side by side like this and talk. ...What kind of relationship do you want with me, senior?",
+        "text": "When we meet again after the festival, I hope we can sit side by side like this and talk. ...What kind of relationship do you want with me, Senior?",
         "context": "Day 5 at dusk, on a park bench. Haeun is trying to decide whether to date. Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity.",
         "personality": "Talk privately with Haeun. Remember only actual prior exchanges. Keep her polite voice and natural senior address. Before the explicit route choice, do not establish romance; even after the choice she has not agreed to date yet. Respond to the current conversation and affinity. Haeun is trying to decide without erasing her guilt. She remembers only what was actually said earlier and answers according to how the other person receives her feelings. Until they agree, she does not treat them as a couple."
     },
     "day5_haeun_fallback": {
         "name": "Haeun",
-        "text": "Thank you for hearing me out today, senior. It's not that I don't have feelings for you, but that person's face keeps weighing on my mind. I still feel too guilty to agree to date you right now. *Shouldering her bag, she leaves a goodbye and turns toward the park exit.*"
+        "text": "Thank you for hearing me out today, Senior. It's not that I don't have feelings for you, but I can't stop thinking about how hurt she looked. I still feel too guilty to agree to date you right now. *Shouldering her bag, she leaves a goodbye and turns toward the park exit.*"
     },
     "day5_haeun_fallback_after": {},
     "day5_haeun_fallback_solo": {
@@ -690,19 +690,19 @@
     },
     "day5_ending_haeun": {
         "name": "Haeun",
-        "text": "*When I put my feelings into words first, her eyes flush red; she scoots a handspan closer and clasps both hands tight around mine.* I've been waiting only for you for days now too, senior. Tomorrow morning, without hiding behind a box of paperwork, can I walk right up and say I missed you?"
+        "text": "*When I put my feelings into words first, her eyes flush red; she scoots a handspan closer and clasps both hands tight around mine.* I've been waiting only for you for days now too, Senior. Tomorrow morning, without hiding behind a box of paperwork, can I walk right up and say I missed you?"
     },
     "day5_ending_haeun_apology_seoyeon": {
         "name": "Haeun",
-        "text": "*Glancing back once toward the school roof glowing in the dusk, Haeun speaks firmly.* Tomorrow after council cleanup, I'll go see Seoyeon sunbae myself. I'll sort out how sorry I am cleanly and stand beside you properly, senior."
+        "text": "*Glancing back once toward the school roof glowing in the dusk, Haeun speaks firmly.* Tomorrow after council cleanup, I'll go see Senior Seoyeon myself. I'll apologize properly and stand beside you with nothing to hide, Senior."
     },
     "day5_ending_haeun_apology_yuna": {
         "name": "Haeun",
-        "text": "*Haeun looks back toward the sunset-lit annex and steadies her breath.* Tomorrow I'll go over toward the library and talk to Yuna sunbae first. Sorry though I am, I won't hide how I feel anymore—I'll stay with you, senior."
+        "text": "*Haeun looks back toward the sunset-lit annex and steadies her breath.* Tomorrow I'll go over toward the library and talk to Senior Yuna first. Sorry as I am, I won't hide how I feel anymore—I'll stay with you, Senior."
     },
     "day5_ending_haeun_apology_dain": {
         "name": "Haeun",
-        "text": "*Gazing at the dusk beyond the gym roof, Haeun turns back.* Tomorrow I'll walk over to the gym and talk to Dain sunbae honestly. I won't duck the guilt—I'm staying beside you, senior."
+        "text": "*Gazing at the dusk beyond the gym roof, Haeun turns back.* Tomorrow I'll walk over to the gym and talk to Senior Dain honestly. I won't duck the guilt—I'm staying beside you, Senior."
     },
     "day5_ending_haeun_apology_teacher": {
         "name": "Haeun",
@@ -746,7 +746,7 @@
     },
     "day5_haeun_leave_teacher": {
         "name": "{name}",
-        "text": "*I let my homeroom teacher know I have something to tell her, and we meet by the hallway window. Haeun stops carefully beside me.* Teacher, I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving."
+        "text": "*I let my homeroom teacher know I have something to tell her, and we meet by the hallway window. Haeun stops carefully beside me.* Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving."
     },
     "day5_haeun_offer_nurse": {
         "name": "Haeun",
@@ -754,7 +754,7 @@
     },
     "day5_haeun_leave_nurse": {
         "name": "{name}",
-        "text": "*I send word to the school nurse that I have something to say, and we face each other by the hall window. Haeun stops carefully beside me.* Teacher, I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person."
+        "text": "*I send word to the school nurse that I have something to say, and we face each other by the hall window. Haeun stops carefully beside me.* Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person."
     },
     "day5_haeun_switch_seoyeon_response": {
         "name": "Seoyeon",
@@ -762,15 +762,15 @@
     },
     "day5_haeun_switch_seoyeon_haeun": {
         "name": "Haeun",
-        "text": "*Standing beside me, Haeun steadies her breath and looks toward Seoyeon.* I want to keep talking with you too, senior. I feel deeply sorry, but I won’t brush it off with a lie. I’ll hear everything Seoyeon sunbae has to say before leaving."
+        "text": "*Standing beside me, Haeun steadies her breath and looks toward Seoyeon.* I want to keep talking with you too, Senior. I feel deeply sorry, but I won't brush it off with a lie. I'll hear everything Senior Seoyeon has to say before leaving."
     },
     "day5_haeun_switch_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
         "text": "Tell me properly, so I can accept it. Did you suddenly waver today, or have you been thinking about this for a while?",
-        "context": "Day 5 after school. The protagonist, Seoyeon and Haeun face each other in the hallway. The protagonist just said: “Haeun is the person I want to get closer to. I’m leaving with her today. I wanted to tell you in person.” Haeun was explicitly chosen, but they have not agreed to date. Seoyeon had the highest affinity before this choice. Haeun +20 and Seoyeon -30 are already applied.",
+        "context": "Day 5 after school. The protagonist, Seoyeon and Haeun face each other in the hallway. The protagonist just said: \"Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.\" Haeun was explicitly chosen, but they have not agreed to date. Seoyeon had the highest affinity before this choice. Haeun +20 and Seoyeon -30 are already applied.",
         "personality": "The three discuss the declaration just made. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Haeun is the person I want to get closer to. I’m leaving with her today. I wanted to tell you in person."
+        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person."
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
@@ -778,15 +778,15 @@
     },
     "day5_haeun_switch_yuna_haeun": {
         "name": "Haeun",
-        "text": "*Haeun stands beside me and meets Yuna’s eyes steadily.* I want to talk more with you too, senior. I won’t claim I’m not sorry, yet I couldn’t keep hiding how I feel. I’ll hear Yuna sunbae out."
+        "text": "*Haeun stands beside me and meets Yuna's eyes steadily.* I want to talk more with you too, Senior. I won't claim I'm not sorry, yet I couldn't keep hiding how I feel. I'll hear Senior Yuna out."
     },
     "day5_haeun_switch_yuna_group_talk": {
         "name": "Yuna · Haeun",
         "text": "Don't turn your head away. Look me straight in the eye and tell me.",
-        "context": "Day 5 after school. The protagonist, Yuna and Haeun face each other in the hallway. The protagonist just said: “Haeun is the person I want to get closer to. I’m leaving with her today. I wanted to tell you in person.” Haeun was explicitly chosen, but they have not agreed to date. Yuna had the highest affinity before this choice. Haeun +20 and Yuna -30 are already applied.",
+        "context": "Day 5 after school. The protagonist, Yuna and Haeun face each other in the hallway. The protagonist just said: \"Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.\" Haeun was explicitly chosen, but they have not agreed to date. Yuna had the highest affinity before this choice. Haeun +20 and Yuna -30 are already applied.",
         "personality": "The three discuss the declaration just made. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Haeun is the person I want to get closer to. I’m leaving with her today. I wanted to tell you in person."
+        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person."
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
@@ -794,19 +794,19 @@
     },
     "day5_haeun_switch_dain_haeun": {
         "name": "Haeun",
-        "text": "*Haeun stands next to me looking toward Dain.* I felt I owed Dain sunbae the honest truth too. Knowing how sorry I am, please say everything you need to say."
+        "text": "*Haeun stands next to me looking toward Dain.* I felt I owed Senior Dain the honest truth too. I know how sorry I am, so please say everything you need to say."
     },
     "day5_haeun_switch_dain_group_talk": {
         "name": "Dain · Haeun",
         "text": "Fine, I'm standing right here listening, so tell me straight why you decided that—every bit of it.",
-        "context": "Day 5 after school. The protagonist, Dain and Haeun face each other in the hallway. The protagonist just said: “Haeun is the person I want to get closer to. I’m leaving with her today. I wanted to tell you in person.” Haeun was explicitly chosen, but they have not agreed to date. Dain had the highest affinity before this choice. Haeun +20 and Dain -30 are already applied.",
+        "context": "Day 5 after school. The protagonist, Dain and Haeun face each other in the hallway. The protagonist just said: \"Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.\" Haeun was explicitly chosen, but they have not agreed to date. Dain had the highest affinity before this choice. Haeun +20 and Dain -30 are already applied.",
         "personality": "The three discuss the declaration just made. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Haeun is the person I want to get closer to. I’m leaving with her today. I wanted to tell you in person."
+        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person."
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Homeroom Teacher",
-        "text": "*Lowering the folder in her hand, she asks calmly, yet with an edge.* I understand you're letting me know the two of you are heading home together. Still, that's hardly something you need to call me out separately to report—what brought the two of you here together?"
+        "text": "*She turns back from sorting the class roster, surprised.* I understand you're letting me know the two of you are heading home together. Still, you didn't need to pull me aside separately just to report that—what brought the two of you here together?"
     },
     "day5_haeun_switch_teacher_haeun": {
         "name": "Haeun",
@@ -815,10 +815,10 @@
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Homeroom Teacher · Haeun",
         "text": "I take it you aren't asking my permission for your friendships or heading home. Let's hear straight from you what you wanted to say badly enough to call me over.",
-        "context": "Day 5 after school. The protagonist, the homeroom teacher and Haeun face each other in the hallway. The protagonist just said: “Teacher, I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving.” Haeun was explicitly chosen, but they have not agreed to date. The homeroom teacher had the highest affinity before this choice. Haeun +20 and the homeroom teacher -30 are already applied.",
+        "context": "Day 5 after school. The protagonist, the homeroom teacher and Haeun face each other in the hallway. The protagonist just said: \"Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving.\" Haeun was explicitly chosen, but they have not agreed to date. The homeroom teacher had the highest affinity before this choice. Haeun +20 and the homeroom teacher -30 are already applied.",
         "personality": "The three confirm the intent of what was just said. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Teacher, I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving."
+        "groupChoiceState": "Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving."
     },
     "day5_haeun_switch_nurse_response": {
         "name": "School Nurse",
@@ -831,9 +831,9 @@
     "day5_haeun_switch_nurse_group_talk": {
         "name": "School Nurse · Haeun",
         "text": "Haeun's standing right here with us anyway, so explain it where both of us can hear you clearly.",
-        "context": "Day 5 after school. The protagonist, the school nurse and Haeun face each other in the hallway. The protagonist just said: “Teacher, I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person.” Haeun was explicitly chosen, but they have not agreed to date. The school nurse had the highest affinity before this choice. Haeun +20 and the school nurse -30 are already applied.",
+        "context": "Day 5 after school. The protagonist, the school nurse and Haeun face each other in the hallway. The protagonist just said: \"Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person.\" Haeun was explicitly chosen, but they have not agreed to date. The school nurse had the highest affinity before this choice. Haeun +20 and the school nurse -30 are already applied.",
         "personality": "The three confirm the intent of what was just said. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Teacher, I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person."
+        "groupChoiceState": "Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person."
     }
 }

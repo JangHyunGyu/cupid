@@ -6,7 +6,7 @@
     "night2_msg_1": {},
     "night2_msg_dain_specific": {
         "name": "Dain",
-        "text": "Hey, das Tteokbokki, das wir heute nach der Schule gegessen haben, war echt lecker, oder!"
+        "text": "Hey, die Tteokbokki, die wir heute nach der Schule gegessen haben, waren echt lecker, oder!"
     },
     "night2_msg_dain_specific_2": {
         "name": "Dain",
@@ -38,7 +38,7 @@
     },
     "night2_msg_dain_general_merge": {
         "name": "Seoyeon",
-        "text": "Heute ging es sicher auch wieder drunter und drüber, oder? Bleib nicht zu lange wach"
+        "text": "Heute ging es sicher auch wieder drunter und drüber, oder? Bleib nicht zu lange wach."
     },
     "night2_msg_seo_general_alt": {
         "name": "Seoyeon",
@@ -46,7 +46,7 @@
     },
     "night2_msg_yuna_general": {
         "name": "Yuna",
-        "text": "Kommst du morgen auch zum Bibliotheksanbau?"
+        "text": "Kommst du morgen auch ins Nebengebäude zur Bibliothek?"
     },
     "night2_msg_generic": {
         "name": "Dain",
@@ -82,7 +82,7 @@
     },
     "night2_reply_dain_3": {
         "name": "Dain",
-        "text": "Abgemacht, nächstes Mal bestellen wir die mildeste Stufe! Mir brennt bei Scharfem auch sofort der ganze Mund haha"
+        "text": "Abgemacht, nächstes Mal bestellen wir die mildeste Stufe! Mir brennt bei Scharfem auch sofort der ganze Mund, haha."
     },
     "night2_reply_dain_4": {
         "name": "Dain",
@@ -94,7 +94,7 @@
     },
     "night2_reply_dain_react_high": {
         "name": "Dain",
-        "text": "Boah, abends über Tteokbokki zu reden macht mich glatt wieder hungrig haha Komm morgen nach der Schule bloß wieder in die Halle!"
+        "text": "Boah, abends über Tteokbokki zu reden macht mich glatt wieder hungrig, haha. Komm morgen nach der Schule bloß wieder in die Halle!"
     },
     "night2_reply_dain_react_default": {
         "name": "Dain",
@@ -102,11 +102,11 @@
     },
     "night2_reply_seo_1": {
         "name": "{name}",
-        "text": "Wenn du mich rufst, komme ich jederzeit"
+        "text": "Wenn du mich rufst, komme ich jederzeit."
     },
     "night2_reply_seo_2": {
         "name": "Seoyeon",
-        "text": "Du sagst erstaunlich leicht Dinge, die du später bereuen könntest"
+        "text": "Du sagst erstaunlich leicht Dinge, die du später bereuen könntest."
     },
     "night2_reply_seo_3": {
         "name": "{name}",
@@ -122,7 +122,7 @@
     },
     "night2_reply_seo_react_high": {
         "name": "Seoyeon",
-        "text": "Dein Versprechen, jederzeit zu kommen, hab ich jetzt schwarz auf weiß — morgen Mittag gibt's also kein Rausreden."
+        "text": "Dein Versprechen, jederzeit zu kommen, hab ich jetzt schwarz auf weiß – morgen Mittag gibt's also kein Rausreden."
     },
     "night2_reply_seo_react_default": {
         "name": "Seoyeon",
@@ -144,11 +144,11 @@
     },
     "night2_reply_yuna_6": {
         "name": "Yuna",
-        "text": "Hör dir das Stück an, bis der allerletzte Ton verklingt"
+        "text": "Hör dir das Stück an, bis der allerletzte Ton verklingt."
     },
     "night2_reply_yuna_6_b": {
         "name": "{name}",
-        "text": "*Ich stecke Kopfhörer ein und drücke auf Play. Hinter der leisen Klavierweise schicht ein Trommeln wie ein Herzschlag ein.*"
+        "text": "*Ich stecke Kopfhörer ein und drücke auf Play. Hinter der leisen Klavierweise legt sich ein Trommeln wie ein Herzschlag darüber.*"
     },
     "night2_reply_yuna_6_c": {
         "name": "{name}",
@@ -164,7 +164,7 @@
     },
     "night2_reply_yuna_react_default": {
         "name": "Yuna",
-        "text": "Inzwischen bist du bestimmt durch. Es ist spät — schlaf gut."
+        "text": "Inzwischen bist du bestimmt durch. Es ist spät – schlaf gut."
     },
     "night2_dain_freetalk": {
         "name": "Dain",
@@ -191,7 +191,7 @@
     },
     "night2_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Unter dem Namen des Klassenlehrers sind die Nachmittagszeiten angegeben, in denen das Lehrerzimmer frei ist.*"
+        "text": "*Unter dem Namen der Klassenlehrerin sind die Nachmittagszeiten angegeben, in denen das Lehrerzimmer frei ist.*"
     },
     "night2_hidden_homeroom_3": {
         "name": "{name}",
@@ -219,11 +219,11 @@
     },
     "night2_flashback_3": {
         "name": "{name}",
-        "text": "*Als ich anschließend meine Notiz-App öffne, stehen dort lauter angefangene Sätze, die ich nie abgeschickt habe: „Frau Lehrerin, auf Sojeongs Schreibtisch—“ „Heute haben die anderen wieder—“ Alle brechen nach der ersten Zeile ab; zuletzt bearbeitet um 2:17 Uhr nachts.*"
+        "text": "*Als ich anschließend meine Notiz-App öffne, stehen dort lauter angefangene Sätze, die ich nie abgeschickt habe: „Frau Lehrerin, auf Sojeongs Schreibtisch –“ „Heute haben die anderen wieder –“ Alle brechen nach der ersten Zeile ab; zuletzt bearbeitet um 2:17 Uhr nachts.*"
     },
     "night2_flashback_5": {
         "name": "{name}",
-        "text": "*Der 38. gespeicherte Entwurf ist der letzte. Sojeongs Platz blieb bis zur letzten Stunde des nächsten Tages leer, als unser Lehrer nur kurz sagte, dass sie gewechselt sei.*"
+        "text": "*Der 38. gespeicherte Entwurf ist der letzte. Sojeongs Platz blieb bis zur letzten Stunde des nächsten Tages leer, als unsere Klassenlehrerin nur kurz sagte, dass sie gewechselt sei.*"
     },
     "night2_flashback_7": {
         "name": "{name}",
@@ -248,7 +248,7 @@
     "night2_end_2_b": {},
     "night2_end_3_b": {
         "name": "{name}",
-        "text": "*Selbst nachdem das Licht aus ist, kann ich das Telefon lange nicht loslassen.*"
+        "text": "*Selbst nachdem das Licht aus ist, kann ich das Handy lange nicht loslassen.*"
     },
     "night2_end_4_b": {
         "name": "{name}",
@@ -256,7 +256,7 @@
     },
     "night2_end_4_c": {
         "name": "{name}",
-        "text": "*Mit ungeschickten Händen lege ich das gerollte Omelett, die Würstchen und den Reis in die Brotdose und stelle sie in den Kühlschrank.*"
+        "text": "*Mit ungeschickten Händen lege ich das gerollte Omelett, die Würstchen und den Reis in die Lunchbox und stelle sie in den Kühlschrank.*"
     },
     "forced_violation_day2_after_seoyeon": {
         "name": "Seoyeon",
@@ -340,15 +340,15 @@
     },
     "night2_reply_dain_1_established": {
         "name": "{name}",
-        "text": "Ehrlich gesagt war mir das Tteokbokki heute auch ziemlich scharf haha"
+        "text": "Ehrlich gesagt waren mir die Tteokbokki heute auch ziemlich scharf, haha."
     },
     "night2_reply_dain_1_first": {
         "name": "{name}",
-        "text": "Wie wär's morgen nach der Schule auch mit Tteokbokki vorm Schultor? Ich vertrag allerdings nicht viel Schärfe haha"
+        "text": "Wie wär's morgen nach der Schule auch mit Tteokbokki vorm Schultor? Ich vertrag allerdings nicht viel Schärfe, haha."
     },
     "night2_reply_yuna_1_established": {
         "name": "{name}",
-        "text": "Das Buch, das du mir geliehen hast, hab ich schon zur Hälfte durch. Echt spannend"
+        "text": "Das Buch, das du mir geliehen hast, hab ich schon zur Hälfte durch. Echt spannend."
     },
     "night2_reply_yuna_1_first": {
         "name": "{name}",
@@ -357,11 +357,11 @@
     "night2_reply_yuna_1_music_check": {},
     "night2_reply_yuna_1_music": {
         "name": "{name}",
-        "text": "Übrigens, das Klavierstück, das wir vorhin im Nebengebäude zusammen gehört haben, hatte echt eine tolle Stimmung. Nächstes Mal zeige ich dir auch mal ein Lied nach meinem Geschmack"
+        "text": "Übrigens, das Klavierstück, das wir vorhin im Nebengebäude zusammen gehört haben, hatte echt eine tolle Stimmung. Nächstes Mal zeige ich dir auch mal ein Lied nach meinem Geschmack."
     },
     "night2_reply_yuna_4_established": {
         "name": "Yuna",
-        "text": "Ich hab dir gerade den Link zu der Playlist von vorhin geschickt. Hör dir unbedingt auch das dritte Stück an"
+        "text": "Ich hab dir gerade den Link zu der Playlist von vorhin geschickt. Hör dir unbedingt auch das dritte Stück an."
     },
     "night2_reply_yuna_4_first": {
         "name": "Yuna",
@@ -381,7 +381,7 @@
     },
     "night2_reply_seo_react_neg": {
         "name": "Seoyeon",
-        "text": "Bis morgen. *Sobald die Antwort gesendet ist, wird sie sofort als gelesen markiert und es kommt nur eine trockene Begrüßung zurück.*"
+        "text": "Bis morgen. *Sobald die Antwort gesendet ist, wird sie sofort als gelesen markiert und es kommt nur ein trockener Gruß zurück.*"
     },
     "night2_reply_yuna_react_neg": {
         "name": "Yuna",

@@ -1,21 +1,21 @@
 {
     "hidden_homeroom_d2_low": {
         "name": "Homeroom Teacher",
-        "text": "*As we meet at the staff-room door, she turns her file folder inward.* I'm busy today, so it'll be hard to talk separately. See you in class."
+        "text": "*As we meet at the staff-room door, she turns her file folder inward.* I'm busy today, so it'll be hard to find time to talk one-on-one. See you in class."
     },
     "hidden_homeroom_d2_neg": {
         "name": "Homeroom Teacher",
-        "text": "*She draws the file folder in against her chest and looks away.* Nothing to discuss today. Get back to the classroom."
+        "text": "*She draws the file folder in against her chest and looks away.* Nothing for us to discuss today. Head back to class."
     },
     "morning2_start": {
         "name": "{name}",
-        "text": "*My second morning after transferring. The creases in my uniform sleeves have faded since yesterday. Recalling the timetable I wrote down yesterday, I pause outside our classroom's front door.*"
+        "text": "*My second morning after transferring. The creases in my uniform sleeves have faded since yesterday. Running over the class schedule I jotted down yesterday, I pause outside our classroom's front door.*"
     },
     "morning2_start_2": {},
     "morning2_greet_seo_1": {},
     "morning2_greet_seo_1_roof": {
         "name": "Seoyeon",
-        "text": "About today's lunchtime that we talked about on the roof yesterday—you didn't forget and kept it open, right?"
+        "text": "You kept lunch open today like we talked about on the roof yesterday, right?"
     },
     "morning2_greet_seo_1_gate": {
         "name": "Seoyeon",
@@ -32,7 +32,7 @@
     "morning2_greet_dain_1": {},
     "morning2_greet_dain_2": {
         "name": "Dain",
-        "text": "Still half asleep? Why's your answer so slow! *Stepping right up beside me, she gives my shoulder a light tap.*"
+        "text": "Still half asleep? Why the slow response? *Stepping right up beside me, she gives my shoulder a light tap.*"
     },
     "morning2_greet_dain_others": {
         "name": "{name}",
@@ -53,7 +53,7 @@
     },
     "morning2_greet_yuna_others": {
         "name": "Seoyeon",
-        "text": "A secret letter, this early in the morning?"
+        "text": "A secret note first thing in the morning?"
     },
     "morning2_greet_yuna_others_seo": {
         "name": "Seoyeon",
@@ -81,7 +81,7 @@
     },
     "morning2_seo_1": {
         "name": "Seoyeon",
-        "text": "*Just as the classroom quiets down for a moment, she stops by the open front door and leans her head slightly inside the frame.* Did you sleep well last night without tossing and turning?"
+        "text": "*Just as the classroom quiets down for a moment, she stops by the open front door and pokes her head slightly inside the frame.* Sleep okay last night without tossing and turning?"
     },
     "morning2_seo_4": {
         "name": "{name}",
@@ -89,11 +89,11 @@
     },
     "morning2_seo_5": {
         "name": "Seoyeon",
-        "text": "I stopped for a second on my way to drop papers at the staff room. Just wanted to see if your face was still in one piece."
+        "text": "I stopped for a second on my way to drop papers at the staff room. Just wanted to check in and see how you're holding up."
     },
     "morning2_minsu_1": {
         "name": "Seoyeon",
-        "text": "I've seen you now, so I'll get going. It wouldn't look good if I came to see you and ended up late. *As she turns, the corner of her clipboard taps against the doorframe.*"
+        "text": "I've seen you now, so I'll get going. Wouldn't look great if I came to see you and ended up late myself. *As she turns, the corner of her clipboard taps against the doorframe.*"
     },
     "morning2_minsu_1b": {
         "name": "{name}",
@@ -105,7 +105,7 @@
     },
     "morning2_dain_claim_1": {
         "name": "{name}",
-        "text": "Isn't that just you not being popular?"
+        "text": "Maybe you're just not that popular."
     },
     "morning2_dain_claim_2": {
         "name": "Minsu",
@@ -125,11 +125,11 @@
     },
     "morning2_dain_claim_6": {
         "name": "Dain",
-        "text": "Obviously. Same class, and I'm the partner in the seat right next to you! I can claim at least that much ownership."
+        "text": "Obviously. Same class, and I'm the desk partner right next to you! I can at least call dibs on that much."
     },
     "morning2_break_transition": {
         "name": "{name}",
-        "text": "*Period 1 ends, and I step out to the hall window to cool off the noisy heat of the classroom.*"
+        "text": "*First period ends, and I step out to the hall window to cool off from the noisy heat of the classroom.*"
     },
     "morning2_break_transition_b": {
         "name": "{name}",
@@ -153,7 +153,7 @@
     },
     "hidden_homeroom_d2_2_b": {
         "name": "{name}",
-        "text": "*As I approach the homeroom teacher's desk, a stack of manuscript paper is visible through the half-open drawer.* Teacher, is it all right if I sit in this chair?"
+        "text": "*As I approach the homeroom teacher's desk, a stack of manuscript paper is visible through the half-open drawer.* Ma'am, is it all right if I sit here?"
     },
     "hidden_homeroom_d2_3": {
         "name": "Homeroom Teacher",
@@ -194,11 +194,11 @@
     },
     "hidden_homeroom_d2_choice1_a": {
         "name": "Homeroom Teacher",
-        "text": "I read mystery novels a lot. Less about who the culprit is, more about following someone's heart all the way, to why they made that choice."
+        "text": "I read mystery novels a lot. Less about who did it, more about following someone's mind all the way to why they made that choice."
     },
     "hidden_homeroom_d2_choice1_b": {
         "name": "Homeroom Teacher",
-        "text": "*She taps the corner of a file folder on the desk with the tip of her pen.* Really? Being able to look quietly into someone else's story is a good hobby."
+        "text": "*She taps the corner of a file folder on the desk with the tip of her pen.* Really? Knowing how to take your time looking into someone else's story is a good habit."
     },
     "hidden_homeroom_d2_5": {
         "name": "Homeroom Teacher",
@@ -218,11 +218,11 @@
     },
     "hidden_homeroom_d2_8": {
         "name": "Homeroom Teacher",
-        "text": "Dain next to you is very noisy, right? But a kid who stirs up trouble and a kid with overflowing energy are completely different."
+        "text": "Dain sitting next to you can be pretty loud, right? Still, there's a big difference between a kid who stirs up trouble and one who's just bursting with energy."
     },
     "hidden_homeroom_d2_8_b": {
         "name": "{name}",
-        "text": "Hearing you put it that way, Teacher, Dain must be pretty well-known in the staff room too."
+        "text": "Hearing you put it like that, Dain must be pretty well-known in the staff room too."
     },
     "hidden_homeroom_d2_8_c": {
         "name": "Homeroom Teacher",
@@ -230,7 +230,7 @@
     },
     "hidden_homeroom_d2_8_d": {
         "name": "{name}",
-        "text": "*In the open attendance book, beside the two characters “Dain,” the pen tip in the homeroom teacher's hand pauses.*"
+        "text": "*In the open attendance book, beside the name “Dain,” the pen tip in the homeroom teacher's hand pauses.*"
     },
     "hidden_homeroom_d2_8_e": {
         "name": "Homeroom Teacher",
@@ -247,7 +247,7 @@
     },
     "hidden_homeroom_d2_choice2": {
         "name": "{name}",
-        "text": "*The homeroom teacher's fingertips slowly trace the corner of the cork coaster.*",
+        "text": "*The homeroom teacher's fingertips trace the corner of the cork coaster.*",
         "choices": [
             "For 'just work,' you look pretty happy about it.",
             "Thanks for looking out for me.",
@@ -256,7 +256,7 @@
     },
     "hidden_homeroom_d2_choice2_trap": {
         "name": "Homeroom Teacher",
-        "text": "*The fingers resting on the coaster freeze dead.* If you read a teacher's consideration that way, that's a problem."
+        "text": "*Her fingers stop cold on the coaster.* If you read a teacher's concern that way, we have a problem."
     },
     "hidden_homeroom_d2_choice2_a": {
         "name": "Homeroom Teacher",
@@ -277,7 +277,7 @@
     "hidden_homeroom_d2_12": {},
     "morning2_seo_dust_1": {
         "name": "Seoyeon",
-        "text": "What were you even doing during period 1? *Stopping in the hallway, she looks at my shoulder.*"
+        "text": "What were you even doing during first period? *Stopping in the hallway, she looks at my shoulder.*"
     },
     "morning2_seo_dust_2": {
         "name": "Seoyeon",
@@ -317,7 +317,7 @@
     },
     "morning2_dain_react_6": {
         "name": "{name}",
-        "text": "She really just brushed off some dust, I swear. Why are you squinting at me like that? *I quietly slip the hand from my shoulder into my pocket.*"
+        "text": "She really just brushed off some dust, I swear. Why are you squinting at me like that? *I casually slip my hand off my shoulder and into my pocket.*"
     },
     "hidden_homeroom_d2_freetalk": {
         "name": "Homeroom Teacher",
@@ -331,7 +331,7 @@
     },
     "morning2_greet_none_1": {
         "name": "{name}",
-        "text": "*I open the classroom door and step in, and no one comes over. Only the sound of my bag set down at my seat rings out, heavy.*"
+        "text": "*I open the classroom door and step in, and no one comes over. Only the thud of my bag landing on my desk hangs heavy in the room.*"
     },
     "morning2_greet_none_2": {
         "name": "{name}",
@@ -340,7 +340,7 @@
     "morning2_greet_none_tone": {},
     "morning2_greet_none_neg_1": {
         "name": "{name}",
-        "text": "*I open the classroom's front door, and the looks that had flicked over scatter, cold, as if they'd agreed. The sound of my bag set down echoes far too loud.*"
+        "text": "*I open the classroom's front door, and the few eyes that flick over quickly look away, cold. The sound of my bag hitting the desk echoes far too loud.*"
     },
     "morning2_greet_none_neg_2": {
         "name": "{name}",
@@ -352,7 +352,7 @@
     },
     "morning2_greet_dain_1_plain": {
         "name": "Dain",
-        "text": "*Just as I'm about to step into the hallway, a bright voice rings out behind me.* Oh, transfer student! Start today off packed with energy too!"
+        "text": "*Just as I'm about to step into the hallway, a bright voice rings out behind me.* Oh, transfer student! Better bring plenty of energy today too!"
     },
     "morning2_greet_yuna_1_thanks": {
         "name": "Yuna",

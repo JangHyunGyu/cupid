@@ -46,7 +46,7 @@
     },
     "lunch_seo_2": {
         "name": "{name}",
-        "text": "Die Blumentöpfe in der Dachecke, pflegst du die alle? *Zwei Klappstühle stehen im Schatten neben dem Topf.*"
+        "text": "Die Blumentöpfe in der Dachecke, pflegst du die alle? *Zwei Klappstühle stehen im Schatten neben den Töpfen.*"
     },
     "lunch_seo_3": {
         "name": "Seoyeon",
@@ -62,7 +62,7 @@
     },
     "lunch_seo_6": {
         "name": "{name}",
-        "text": "Sonderbehandlung schon am ersten Tag nach dem Wechsel? Was soll ich später dafür machen?"
+        "text": "Sonderbehandlung schon am ersten Tag nach dem Wechsel? Was muss ich dafür später tun?"
     },
     "lunch_seo_6_b": {
         "name": "Seoyeon",
@@ -74,11 +74,11 @@
     },
     "lunch_seo_9": {
         "name": "{name}",
-        "text": "Moment, das sind doch eindeutig 2 Portionen."
+        "text": "Moment, das sind doch eindeutig zwei Portionen."
     },
     "lunch_seo_10": {
         "name": "Seoyeon",
-        "text": "Heute Morgen sind es beim Kochen ein paar Beilagen mehr geworden, die nicht in eine Box gepasst haben. Allein hätte ich das sowieso nicht geschafft, also passt es gut."
+        "text": "Heute Morgen sind es beim Kochen ein paar Beilagen mehr geworden, die nicht in eine Box gepasst haben. Allein hätte ich das sowieso nicht geschafft, also trifft sich das gut."
     },
     "lunch_seo_11": {
         "name": "{name}",
@@ -90,19 +90,19 @@
     },
     "lunch_seo_14": {
         "name": "Seoyeon",
-        "text": "Wenn die Schülersprecherin nicht mal ihre eigene Lunchbox packen kann, steht sie schlecht da."
+        "text": "Wenn die Schülersprecherin nicht mal ihre eigene Lunchbox packen kann, wäre das ziemlich peinlich."
     },
     "lunch_seo_15": {
         "name": "{name}",
-        "text": "Lass das mit dem Ansehen. Ich hab gefragt, ob du meinen Anteil extra eingepackt hast."
+        "text": "Vergiss mal dein Image. Ich hab gefragt, ob du meine Portion extra mitgemacht hast."
     },
     "lunch_seo_16": {
         "name": "Seoyeon",
-        "text": "*Anstatt zu antworten, drückt sie mir Essstäbchen in die Hand und wendet sich ab.* Hör auf zu neugierig zu sein und iss. Es schmeckt nicht gut, wenn es kalt wird."
+        "text": "*Anstatt zu antworten, drückt sie mir Essstäbchen in die Hand und wendet den Blick ab.* Hör auf, mich auszufragen, und iss. Kalt schmeckt es nicht."
     },
     "lunch_seo_17": {
         "name": "{name}",
-        "text": "Dann greife ich gern zu. *Hinter dem Geländer liegen der sonnenüberflutete Schulhof und das Dach der Nebengebäude-Bibliothek frei im Blick.*"
+        "text": "Dann greife ich gern zu. *Hinter dem Geländer liegen der sonnenüberflutete Schulhof und das Dach der Bibliothek im Nebengebäude frei im Blick.*"
     },
     "lunch_seo_19": {
         "name": "Seoyeon",
@@ -118,7 +118,7 @@
     },
     "lunch_seo_22": {
         "name": "{name}",
-        "text": "*Mit einem schelmischen Glitzern in den Augen greift Seoyeon das am ordentlichsten gerollte Stück Eierrolle heraus und hält es mir hin.*"
+        "text": "*Mit einem schelmischen Glitzern in den Augen greift Seoyeon das am ordentlichsten gerollte Stück Omelett heraus und hält es mir hin.*"
     },
     "lunch_seo_23": {
         "name": "Seoyeon",
@@ -126,9 +126,9 @@
     },
     "lunch_seo_choice": {
         "name": "{name}",
-        "text": "*Die gelbe Eierrolle an der Stäbchenspitze hält eine Handbreit vor mir inne.*",
+        "text": "*Das gelbe Stück Omelett an der Stäbchenspitze schwebt eine Handbreit vor mir.*",
         "choices": [
-            "Die Eierrolle essen",
+            "Das gerollte Omelett essen",
             "Selbst gegessen schmeckt sie bestimmt besser",
             "Wenn du dir schon so viel Mühe gemacht hast, probiere ich einen Bissen",
             "So gut, wie das ist, kann ich dich ab jetzt wohl öfter um eine Lunchbox bitten"
@@ -144,7 +144,7 @@
     },
     "lunch_seo_c1_2_b": {
         "name": "Seoyeon",
-        "text": "Schluck es nicht hastig herunter, sondern kaue langsam. *Während sie leicht den Kopf wegdreht, laufen ihre Ohren rot an.*"
+        "text": "Schling es nicht runter, sondern kau ordentlich. *Während sie leicht den Kopf wegdreht, laufen ihre Ohren rot an.*"
     },
     "lunch_seo_c1_3": {
         "name": "Seoyeon",
@@ -164,7 +164,7 @@
     },
     "lunch_seo_c2_3": {
         "name": "Seoyeon",
-        "text": "Essen wir weiter, bevor alles kalt wird. *Den Blick auf die Lunchbox gesenkt, greift sie die Stäbchen neu und dreht am Verschluss ihrer Wasserflasche.*"
+        "text": "Essen wir weiter, bevor alles kalt wird. *Den Blick auf die Lunchbox gesenkt, greift sie die Stäbchen neu und schraubt ihre Wasserflasche auf.*"
     },
     "lunch_seo_c3_1": {
         "name": "Seoyeon",
@@ -176,11 +176,11 @@
     },
     "lunch_seo_after": {
         "name": "{name}",
-        "text": "*Mit dem Wind steigen vom Sportplatz das Geräusch eines getretenen Balls und das Lachen der Kinder leise herauf.*"
+        "text": "*Mit dem Wind steigen vom Sportplatz das dumpfe Schlagen eines Balls und das Lachen der Schüler leise herauf.*"
     },
     "lunch_seo_after_2": {
         "name": "Seoyeon",
-        "text": "*Als die Zeit fürs Vorklingeln näher rückt, packt sie die Lunchboxen ordentlich zusammen.* Machen wir uns langsam auf den Weg nach unten. Zur 5. Stunde dürfen wir nicht zu spät kommen."
+        "text": "*Als es bald wieder klingelt, packt sie die Lunchboxen ordentlich zusammen.* Machen wir uns langsam auf den Weg nach unten. Zur 5. Stunde dürfen wir nicht zu spät kommen."
     },
     "lunch_seo_after_3": {
         "name": "{name}",
@@ -198,7 +198,7 @@
     "lunch_seo_freetalk": {
         "name": "Seoyeon",
         "text": "*Sie packt die leeren Lunchboxen in ihre Tasche und zieht ihren Klappstuhl eine halbe Handbreit näher zu mir.* Der Wind hier oben ist ziemlich frisch – dir ist nicht kalt, oder?",
-        "context": "Mittagessen am ersten Tag. Kurz nachdem sie Seoyeons Bento auf dem Dach geteilt hatten. Sie sind noch unbeholfen, aber beginnen, sich gegenseitig neugierig zu sein.",
+        "context": "Mittagessen am ersten Tag. Kurz nachdem sie Seoyeons Lunchbox auf dem Dach geteilt hatten. Sie sind noch etwas unsicher miteinander, werden aber langsam neugierig aufeinander.",
         "personality": "Seoyeon ist eine gefasste Schülersprecherin mit ihrem eigenen bedachten Tempo. Sie beobachtet, bevor sie Interesse zeigt, und ist in Worten wie Handlungen ehrlich."
     },
     "lunch_dain_1": {
@@ -211,7 +211,7 @@
     },
     "lunch_dain_2": {
         "name": "Dain",
-        "text": "Knuspriges Soboro-Brötchen und kalte Erdbeermilch! Die Kombi lässt einen nie im Stich, egal wann."
+        "text": "Knuspriges Streuselbrötchen und kalte Erdbeermilch! Die Kombi lässt einen nie im Stich, egal wann."
     },
     "lunch_dain_3": {
         "name": "{name}",
@@ -275,11 +275,11 @@
     },
     "lunch_dain_18": {
         "name": "Dain",
-        "text": "Von wegen Angst! Wenn du ab jetzt an meiner Seite bleiben willst, schau ich erst, ob deine Grundkondition überhaupt besteht."
+        "text": "Von wegen Angst! Wenn du ab jetzt an meiner Seite bleiben willst, schau ich erst mal, ob deine Grundkondition überhaupt reicht."
     },
     "lunch_dain_19": {
         "name": "{name}",
-        "text": "Ich dachte, du schiebst da ganz nebenbei Eigenlob ein."
+        "text": "Klang fast so, als würdest du dich da ganz nebenbei selbst loben."
     },
     "lunch_dain_20": {
         "name": "Dain",
@@ -332,7 +332,7 @@
     },
     "lunch_dain_after_4": {
         "name": "Dain",
-        "text": "Ich bin die erste Freundin, mit der du nach dem Wechsel an diese Schule gegessen hast, oder? Das ist ein historischer Tag."
+        "text": "Ich bin die Erste an dieser Schule, mit der du zusammen gegessen hast, oder? Das ist ein historischer Tag."
     },
     "lunch_dain_after_5": {
         "name": "{name}",
@@ -346,11 +346,11 @@
     },
     "lunch_yuna_1": {
         "name": "{name}",
-        "text": "*Ich gehe die Treppe hinauf, wo der Flurlärm abklingt, und folge Yuna bis vor die Tür der Nebengebäude-Bibliothek.*"
+        "text": "*Ich gehe die Treppe hinauf, wo der Flurlärm abklingt, und folge Yuna bis vor die Tür der Bibliothek im Nebengebäude.*"
     },
     "lunch_yuna_1_aff_default": {
         "name": "{name}",
-        "text": "*Als ich die Tür zur Nebengebäude-Bibliothek öffne, liegt ruhiger Papierduft in der Luft. Yuna setzt sich zuerst an einen sonnigen Fensterplatz im Lesesaal und schlägt ihr Buch auf.*"
+        "text": "*Als ich die Tür zur Bibliothek im Nebengebäude öffne, liegt ruhiger Papierduft in der Luft. Yuna setzt sich zuerst an einen sonnigen Fensterplatz im Lesesaal und schlägt ihr Buch auf.*"
     },
     "lunch_yuna_2": {
         "name": "Yuna",
@@ -378,7 +378,7 @@
     },
     "lunch_yuna_10": {
         "name": "{name}",
-        "text": "*Über dem Tisch, an dem wir nebeneinandersitzen, legen sich nur das Ticken des Sekundenzeigers der Wanduhr und das Streifen von Papier leise übereinander.*"
+        "text": "*Über dem Tisch, an dem wir nebeneinandersitzen, mischen sich nur das leise Ticken der Wanduhr und das Rascheln von Papier.*"
     },
     "lunch_yuna_10_b": {
         "name": "{name}",
@@ -386,7 +386,7 @@
     },
     "lunch_yuna_12": {
         "name": "Yuna",
-        "text": "*Über dem Buch heben sich langsam Augen mit einem rötlichen Schimmer.* Was du gerade rausgeholt hast, ist Band 3."
+        "text": "*Über dem Buch heben sich langsam ihre rötlich schimmernden Augen.* Was du gerade rausgeholt hast, ist Band 3."
     },
     "lunch_yuna_13": {
         "name": "{name}",
@@ -452,7 +452,7 @@
     },
     "lunch_yuna_c1_2": {
         "name": "Yuna",
-        "text": "Wenn du bis zum letzten Kapitel durch bist, sag es mir. Ich bin neugierig, wie du es gelesen hast."
+        "text": "Wenn du bis zum letzten Kapitel durch bist, sag es mir. Ich bin gespannt, wie es auf dich gewirkt hat."
     },
     "lunch_yuna_c2_1": {
         "name": "Yuna",
@@ -478,7 +478,7 @@
     },
     "lunch_dain_trap_1": {
         "name": "Dain",
-        "text": "Hey, wenn es dich nicht interessiert, sag es einfach ehrlich. Mir nur etwas vorzuspielen, finde ich am schlimmsten."
+        "text": "Hey, wenn es dich nicht interessiert, sag es einfach ehrlich. Mir nur etwas vorzuspielen finde ich am schlimmsten."
     },
     "lunch_dain_trap_2": {
         "name": "Dain",
@@ -494,7 +494,7 @@
     },
     "lunch_dain_1_aff_neg": {
         "name": "Dain",
-        "text": "*Sie hält in der Kassenschlange einen Schritt Abstand zu mir und sieht nur nach vorn.* Heute ist mir nicht nach einer Brotwette. Kauf nur deins, schnell, und geh."
+        "text": "*Sie hält in der Kassenschlange einen Schritt Abstand zu mir und sieht nur nach vorn.* Heute ist mir nicht nach einer Brotwette. Hol dir schnell deins und geh."
     },
     "lunch_dain_neg_leave": {
         "name": "{name}",

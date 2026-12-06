@@ -25,7 +25,7 @@
     },
     "after2_nurse_transition": {
         "name": "{name}",
-        "text": "*Le coin du bandage du coude après le sport de la 5ème période continue de se décoller. Même si je l'appuie avec le bout de mes doigts, il se soulève immédiatement.*"
+        "text": "*Le coin du pansement posé au coude après le cours d'EPS de la 5e heure n'arrête pas de s'accrocher. J'ai beau appuyer dessus du bout des doigts, il se soulève aussitôt.*"
     },
     "hidden_nurse_d2_1": {
         "name": "{name}",
@@ -33,7 +33,7 @@
     },
     "hidden_nurse_d2_2": {
         "name": "Infirmière",
-        "text": "Oh. Ça ne fait même pas une demi-journée, et le pansement demande déjà un échange. Viens t'asseoir par ici."
+        "text": "Tiens. Ça ne fait même pas une demi-journée, et il se décolle déjà. Viens t'asseoir par ici."
     },
     "hidden_nurse_d2_3": {
         "name": "{name}",
@@ -45,7 +45,7 @@
     },
     "hidden_nurse_d2_5": {
         "name": "Infirmière",
-        "text": "*L'infirmière de l'école retire le pansement lâche, nettoie la plaie avec du coton antiseptique et en prend un neuf.* Cette fois encore, ça va piquer un peu."
+        "text": "*L'infirmière retire le pansement décollé, nettoie le contour de la plaie avec du coton antiseptique et en prend un neuf.* Cette fois encore, ça va piquer un peu."
     },
     "hidden_nurse_d2_choice1": {
         "name": "{name}",
@@ -53,8 +53,8 @@
         "choices": [
             "On apprend aussi ce genre de chose à l'hôpital ?",
             "Vous êtes minutieuse, même pour un simple pansement.",
-            "Il n’y a qu’avec moi que vous êtes aussi attentionnée, pas vrai ?",
-            "Si c’est vous qui me soignez, se blesser n’a pas l’air si terrible."
+            "Il n'y a qu'avec moi que vous êtes aussi attentionnée, pas vrai ?",
+            "Si c'est vous qui me soignez, se blesser n'a pas l'air si terrible."
         ]
     },
     "after2_nurse_nope_transition": {
@@ -107,7 +107,7 @@
     },
     "hidden_nurse_d2_6": {
         "name": "{name}",
-        "text": "*Elle jette le nouveau pansement dans la poubelle. Le tiroir de bureau qu'elle avait hâtivement fermé plus tôt est toujours verrouillé.*"
+        "text": "*Elle jette l'emballage du nouveau pansement dans la poubelle. Le tiroir du bureau qu'elle avait fermé à la hâte reste clos.*"
     },
     "hidden_nurse_d2_7": {
         "name": "Infirmière",
@@ -119,7 +119,7 @@
         "choices": [
             "Vous avez beaucoup de secrets. Vous pouvez m'en dire un seul ?",
             "Oui, j'ai rien vu",
-            "Si c’est votre secret, je vous promets de le garder.",
+            "Si c'est votre secret, je vous promets de le garder.",
             "Vous pouvez tout me dire."
         ]
     },
@@ -138,7 +138,7 @@
     },
     "hidden_nurse_d2_choice2_b": {
         "name": "Infirmière",
-        "text": "*Elle lâche la poignée du tiroir et pose calmement une limite.* Ce n’est pas une histoire à confier à un élève. Tu n’as pas à porter ça sur tes épaules."
+        "text": "*Elle lâche la poignée du tiroir et pose calmement une limite.* Ce n'est pas une histoire à confier à un élève. Tu n'as pas à porter ça sur tes épaules."
     },
     "hidden_nurse_d2_8": {
         "name": "Infirmière",
@@ -192,19 +192,19 @@
     },
     "after2_dain_9_b": {
         "name": "Dain",
-        "text": "*Elle attrape le ballon rebondissant des deux mains, les yeux écarquillés.* Hein ? Je t'avais classée comme débutante et j'allais faire attention. Ça est presque devenu sérieux."
+        "text": "*Elle attrape le ballon au rebond des deux mains, les yeux écarquillés.* Hein ? Je te prenais pour un débutant et j'allais te ménager, mais j'ai bien failli me faire avoir !"
     },
     "after2_dain_9_c": {
         "name": "Dain",
-        "text": "Ça aurait pu être juste un coup de chance. On va devoir jouer pour voir si tu as vraiment les compétences ! *Elle baisse sa posture et serre le ballon de volley dans ses mains.*"
+        "text": "C'était peut-être juste un coup de chance. On va devoir jouer pour voir si tu as vraiment du niveau ! *Elle fléchit les appuis et serre le ballon de volley entre ses mains.*"
     },
     "after2_dain_9_d": {
         "name": "Dain",
-        "text": "Bien. L'exercice de service, tout léger, s'arrête là ! Maintenant, c'est un rallye continu : le premier qui prend trois points gagne !"
+        "text": "Bien. L'exercice de service tranquille s'arrête là ! Maintenant, c'est un échange continu : le premier à marquer trois points gagne !"
     },
     "after2_dain_9_e": {
         "name": "{name}",
-        "text": "*Pendant le rally, je regarde. Chaque fois que Dain atterrit, son pied gauche touche le sol en premier, et elle pose son pied droit une demi-seconde plus tard.*"
+        "text": "*Pendant l'échange, j'observe. Chaque fois que Dain retombe, son pied gauche touche le sol en premier, et elle pose le droit une demi-seconde plus tard.*"
     },
     "after2_dain_9_f": {
         "name": "Dain",
@@ -220,7 +220,7 @@
     },
     "after2_dain_14": {
         "name": "Dain",
-        "text": "*La main sur la sangle de son sac de sport à l'épaule, elle s'arrête net dans la rue et écarquille les yeux.* Quoi, donc je me suis fait avoir toute seule ?"
+        "text": "*La main sur la sangle de son sac de sport à l'épaule, elle s'arrête net en chemin et écarquille les yeux.* Quoi, je me suis fait avoir toute seule ?"
     },
     "after2_dain_15": {
         "name": "{name}",
@@ -228,7 +228,7 @@
     },
     "after2_dain_16": {
         "name": "Dain",
-        "text": "*Elle lève le poing, puis pousse un court rire et le serre contre son flanc.* Petite fraude rusée. Ça fait une éternité que je n'ai pas eu de plaisir qui me fasse vraiment transpirer !"
+        "text": "*Elle lève le poing, puis laisse échapper un court rire et baisse le bras.* Ah, quel petit malin tu fais ! Ça faisait longtemps que je n'avais pas transpiré autant en m'amusant !"
     },
     "after2_dain_skinship_1": {
         "name": "Dain",
@@ -249,11 +249,11 @@
     "after2_dain_end": {},
     "after2_dain_end_b": {
         "name": "{name}",
-        "text": "*Au snack devant le lycée, une odeur de pâte de piment, presque sucrée, se répand. Dain prend un morceau de riz gluant bien rouge, pince les lèvres et souffle dessus.*"
+        "text": "*Au snack devant le lycée, une odeur de pâte de piment presque sucrée flotte dans l'air. Dain attrape un tteok bien rouge, pince les lèvres et souffle dessus pour le refroidir.*"
     },
     "after2_dain_end_2": {
         "name": "Dain",
-        "text": "Hé, tu ne m'as rien lâché en chemin non plus : tu t'es entraîné à quel point sérieusement avant, au juste ?"
+        "text": "Hé, tu n'as rien voulu lâcher en chemin non plus : jusqu'à quel point tu t'es entraîné sérieusement avant ?"
     },
     "after2_dain_end_2b": {
         "name": "{name}",
@@ -273,11 +273,11 @@
     },
     "after2_dain_end_3b": {
         "name": "Dain",
-        "text": "Évidemment. À la base, on m'avait sélectionnée en volley, et j'étais entrée ici."
+        "text": "Évidemment. À la base, j'avais été recrutée en section sportive volley pour entrer dans ce lycée."
     },
     "after2_dain_end_3c": {
         "name": "{name}",
-        "text": "*À peine le mot « avant » échappé, Dain repose son gobelet de tteokbokki et tend la main vers le verre d'eau vide avant de s'immobiliser.*"
+        "text": "*À peine ce « j'avais » échappé, Dain repose son gobelet de tteokbokki et tend la main vers le verre d'eau vide avant de s'immobiliser.*"
     },
     "after2_dain_end_3d": {
         "name": "Dain",
@@ -362,7 +362,7 @@
     },
     "after2_seo_8b": {
         "name": "{name}",
-        "text": "Je travaille dur pour t'aider. Ne pourrais-tu pas me donner un peu de compliments ? *Les doigts de Seoyeon s'arrêtent sur les documents. Derrière ses lunettes, son regard se tourne vers moi.*"
+        "text": "Je travaille dur pour t'aider, tu ne pourrais pas me faire au moins un petit compliment ? *Les doigts de Seoyeon s'arrêtent sur les documents. Derrière ses lunettes, son regard se tourne vers moi.*"
     },
     "after2_seo_8b2": {
         "name": "Seoyeon",
@@ -374,7 +374,7 @@
     },
     "after2_seo_8b4": {
         "name": "Seoyeon",
-        "text": "Oui. Compliment de première classe. Accepte-le, et sois-en reconnaissant."
+        "text": "Oui, c'est un compliment rare. Prends-le avec gratitude."
     },
     "after2_seo_8b4_b": {
         "name": "{name}",
@@ -387,12 +387,12 @@
             "C'est un beau coucher de soleil. Je parle de la vue.",
             "Si tu fais ça tous les jours, tu dois avoir l'habitude.",
             "Ne te démène pas toute seule. Tu veux que je termine à ta place ?",
-            "Ça suffit pour aujourd’hui. Tu feras le reste demain."
+            "Ça suffit pour aujourd'hui. Tu feras le reste demain."
         ]
     },
     "after2_seo_sunset_joke": {
         "name": "{name}",
-        "text": "*Voyant Seoyeon se figer à peine quand je dis « le coucher du soleil est beau », j'ajoute vite « je parle de dehors ».* Heureusement que j'ai précisé à temps, on aurait frôlé le malentendu. *Le bout de ses oreilles rougit, et la pointe de son stylo dérape hors de la case de date.*"
+        "text": "*Voyant Seoyeon se figer une fraction de seconde quand je lance « c'est un beau coucher de soleil », j'ajoute vite « je parle de la vue ».* Heureusement que j'ai précisé à temps, on aurait frôlé le malentendu. *Le bout de ses oreilles rougit, et la pointe de son stylo dérape hors de la case de date.*"
     },
     "after2_seo_sunset_joke_b": {},
     "after2_seo_sunset_react": {
@@ -442,7 +442,7 @@
     },
     "after2_seo_neck_high_2": {
         "name": "Seoyeon",
-        "text": "C'est plus confortable que je ne le pensais. Pour aujourd'hui seulement, j'admets ton idée."
+        "text": "C'est plus confortable que je ne le pensais. Pour aujourd'hui seulement, j'approuve ton idée."
     },
     "after2_seo_neck_high_2_b": {
         "name": "Seoyeon",
@@ -472,7 +472,7 @@
         "name": "{name}",
         "text": "*En refermant le dernier classeur, je regarde la salle du conseil, où la lumière du couchant s'est épaissie.*",
         "choices": [
-            "Je reste encore un peu ? Il semble en rester",
+            "Je reste encore un peu ? Il en reste encore, non ?",
             "Si c'est fini, j'y vais",
             "Tu peux bien finir ça toute seule, non ?"
         ]
@@ -491,7 +491,7 @@
     },
     "after2_seo_stay_3": {
         "name": "{name}",
-        "text": "Même la présidente en personne, elle a des moments où elle ne travaille pas et où elle reste dans le vague ?"
+        "text": "Même notre illustre présidente, ça lui arrive de ne rien faire et de rêvasser dans le vide ?"
     },
     "after2_seo_stay_3b": {
         "name": "Seoyeon",
@@ -548,7 +548,7 @@
     },
     "after2_yuna_1_b": {
         "name": "{name}",
-        "text": "*Le couloir de l’annexe baigné par le couchant est silencieux. La porte de la petite pièce tout au bout est légèrement entrouverte.*"
+        "text": "*Le couloir de l'annexe baigné par le couchant est silencieux. La porte de la petite pièce tout au bout est légèrement entrouverte.*"
     },
     "after2_yuna_2": {
         "name": "{name}",
@@ -604,7 +604,7 @@
     },
     "after2_yuna_choice_pre3": {
         "name": "Yuna",
-        "text": "Personne du tout depuis le départ de l’ancien qui partageait cet endroit avec moi."
+        "text": "Personne du tout depuis que l'élève plus âgé qui partageait cet endroit avec moi est parti."
     },
     "after2_yuna_choice_pre3_b": {
         "name": "{name}",
@@ -616,7 +616,7 @@
         "choices": [
             "Je devrais venir tous les jours ?",
             "C'est agréable parce que c'est calme",
-            "J’aime qu’il y ait si peu de monde. Je serais à l’aise avec n’importe qui ici."
+            "J'aime qu'il y ait si peu de monde. Je serais à l'aise avec n'importe qui ici."
         ]
     },
     "after2_yuna_everyday": {
@@ -649,7 +649,7 @@
     },
     "after2_yuna_skinship_1": {
         "name": "{name}",
-        "text": "*Je tends la main pour ranger le livre sur la table, et ma paume se pose telle quelle sur le dos froid et blanc de la main de Yuna.*"
+        "text": "*Je tends la main pour ranger le livre sur la table, et ma main vient recouvrir directement le dos frais de celle de Yuna.*"
     },
     "after2_yuna_skinship_2": {
         "name": "Yuna",
@@ -694,7 +694,7 @@
         "companionTexts": {
             "Dain": "*S'engouffrant hors d'haleine par la porte entrouverte, Dain s'essuie le front du revers de la main et lance aussitôt une moue désolée en parlant de son texto.* Hé, je t'ai même envoyé un message pour venir au gymnase ! Il faut ranger le chariot de ballons et le filet avant la fermeture et tout le monde est déjà rentré. J'ai couru jusqu'ici pour te trouver, tu ne vas quand même pas me laisser tomber ? Aide-moi d'abord, s'il te plaît ?",
             "Yuna": "*Debout en silence sur le pas de la porte ouverte, Yuna serre quelques livres fins contre elle et me regarde. Après avoir légèrement pincé les lèvres, elle finit par parler.* Il faut encore ranger les documents d'aujourd'hui à l'annexe avant la fermeture. J'ai juste pensé qu'avec toi ça irait vite, alors je suis montée jusqu'ici. Tu descends un moment avec moi ?",
-            "Teacher": "*Marquant un arrêt sur le seuil, la professeure fait tourner une fois son stylo entre ses doigts avec un fin sourire ; la fatigue pointe sous le paquet d'ébauches d'anthologie qu'elle porte.* Décidément, la présidente ne chôme pas aujourd'hui. Désolée, mais trier les manuscrits du recueil scolaire finit aujourd'hui aussi et il me faut quelqu'un de soigneux. Tu passes en salle des profs m'aider un moment ?",
+            "Teacher": "*Marquant un arrêt sur le seuil, la professeure fait tourner une fois son stylo entre ses doigts avec un fin sourire ; la fatigue pointe sous le paquet d'ébauches d'anthologie qu'elle porte.* Décidément, la présidente ne chôme pas aujourd'hui. Désolée, mais le tri des manuscrits du recueil scolaire se termine aujourd'hui aussi et il me faut quelqu'un de soigneux. Tu passes en salle des profs m'aider un moment ?",
             "Nurse": "*Blouse flottant à peine en s'arrêtant à la porte, l'infirmière jette un coup d'œil au pansement qu'elle m'a posé tout à l'heure au coude et sourit doucement.* Le pansement tient toujours bien, à ce que je vois. Sans plaisanter cette fois, plein de cartons lourds sont arrivés à l'infirmerie et je n'y arriverai pas seule. Tu ne voudrais pas me sauver pour aujourd'hui ? On finira notre discussion en descendant."
         }
     },
@@ -735,7 +735,7 @@
     "minsu_warn_gate": {},
     "minsu_warn_1": {
         "name": "{name}",
-        "text": "*Le chemin du retour, le soleil se couche. Je viens de sortir du port de l'école quand Minsu s'approche par derrière et me rejoint.*"
+        "text": "*Le chemin du retour, au soleil couchant. Je viens de franchir le portail du lycée quand Minsu me rattrape à grandes enjambées par derrière.*"
     },
     "minsu_warn_1_b": {
         "name": "{name}",
@@ -769,7 +769,7 @@
     },
     "minsu_warn_6": {
         "name": "Minsu",
-        "text": "Une à midi, une autre après les cours. Toi, tu dois bien t'amuser. — Enfin, de côté, c'est juste ce que ça donne. *Il hausse légèrement les épaules, une fois, et dès que le feu change, il part devant.*"
+        "text": "Une fille à midi, une autre après les cours. Tu dois bien t'amuser, dis donc. Enfin, vu de l'extérieur, c'est juste l'impression que ça donne. *Il hausse une fois les épaules et, dès que le feu passe au vert, il traverse devant.*"
     },
     "after2_yuna_trap": {
         "name": "Yuna",
@@ -788,7 +788,7 @@
     },
     "after2_seo_neg_1": {
         "name": "Seoyeon",
-        "text": "*Elle ne vérifie que la liste de présence, puis pose le stylo.* Remplis juste les cases nécessaires, puis va-t'en. Les affaires personnelles, on en parle demain."
+        "text": "*Elle ne vérifie que la liste de présence, puis pose le stylo.* Remplis juste les cases qu'il faut et tu peux y aller. Pour le reste, on verra demain."
     },
     "after2_dain_cool_1": {
         "name": "Dain",

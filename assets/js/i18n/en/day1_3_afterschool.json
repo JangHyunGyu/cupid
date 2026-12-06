@@ -9,7 +9,7 @@
     },
     "after_kakao_3": {
         "name": "{name}",
-        "text": "*'Good to hear lol'—my eyes stop on that short line. I tap the input bar several times, yet I can't type a single word past the blinking cursor.*"
+        "text": "*'That's a relief, haha.' My gaze stops on that short line. I tap the input bar a few times, yet I can't type a single word past the blinking cursor.*"
     },
     "after_kakao_5": {},
     "after_kakao_end": {
@@ -26,11 +26,11 @@
     },
     "after1_jealousy_seo_3": {
         "name": "Dain",
-        "text": "Earlier by the stairs, I saw someone who looked like you from behind heading up beside the student council president. Did the two of you go up to the rooftop?"
+        "text": "Earlier by the stairs, I saw someone from behind who looked like you heading up with the student council president. Did the two of you go up to the rooftop?"
     },
     "after1_jealousy_seo_choice": {
         "name": "{name}",
-        "text": "*With Dain narrowing her eyes at me in the middle of the hallway, I adjust my grip on my bag strap.*",
+        "text": "*With Dain narrowing her eyes at me in the middle of the hallway, I tighten my grip on my bag strap.*",
         "choices": [
             "I ate on the rooftop with the president.",
             "I just walked around on my own.",
@@ -40,7 +40,7 @@
     },
     "after1_jealousy_seo_honest": {
         "name": "{name}",
-        "text": "Yeah, the student council president invited me up to the rooftop for lunch. She had packed plenty of food, too."
+        "text": "Yeah, the student council president invited me up to the rooftop for lunch. She'd packed plenty of food, too."
     },
     "after1_jealousy_seo_honest_2": {
         "name": "Dain",
@@ -60,7 +60,7 @@
     },
     "after1_jealousy_seo_yuna": {
         "name": "Yuna",
-        "text": "*After Dain leaves, I unfold the note I grabbed from my classroom desk drawer. Someone must have slipped it inside right before fifth period—Yuna's neat lavender ink catches my eye.* I saw you coming down from the rooftop at lunch. You looked pretty close with the student council president."
+        "text": "*After Dain heads off, I pull out the note I grabbed from my desk drawer and unfold it. Someone must have slipped it inside right before fifth period—Yuna's neat lavender ink catches my eye.* I saw you coming down from the rooftop at lunch. You looked pretty close with the student council president."
     },
     "after1_jealousy_dain_1": {
         "name": "Seoyeon",
@@ -113,7 +113,7 @@
     },
     "after_miss_dain_7": {
         "name": "Dain",
-        "text": "Let's talk again during break tomorrow! *At the far corner of the hall, she brushes back her sweat-damp bangs and waves.*"
+        "text": "Let's talk again during break tomorrow! *From down the hall, she brushes back her sweat-damp bangs and waves.*"
     },
     "after_yuna_skip": {},
     "after_miss_yuna_1": {
@@ -163,7 +163,7 @@
     },
     "after_miss_seoyeon_6": {
         "name": "Seoyeon",
-        "text": "Who was waiting? I was already eating my lunch. Anyway, next time, if you can't come, say so ahead."
+        "text": "Who was waiting? I was already eating my lunch. Anyway, next time, let me know ahead of time if you can't make it."
     },
     "after_miss_seoyeon_7": {
         "name": "{name}",
@@ -175,7 +175,7 @@
     },
     "after_end": {
         "name": "{name}",
-        "text": "*As the dismissal announcement ends, the bustling hallway slowly empties out. Adjusting my bag on my shoulder, I pause for a moment.*",
+        "text": "*As the dismissal announcement ends, the bustling hallway begins to empty out. Adjusting my bag on my shoulder, I pause for a moment.*",
         "choices": [
             "Stop by the faculty office",
             "Head to the nurse's office",
@@ -184,15 +184,15 @@
     },
     "after_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*I stand at the half-open staff room door and knock carefully.* Teacher, do you have a moment right now?"
+        "text": "*I stand at the half-open staff room door and knock carefully.* Excuse me, ma'am—do you have a moment right now?"
     },
     "after_hidden_homeroom_cool": {
         "name": "Homeroom Teacher",
-        "text": "*With papers spread out before her, she only lifts her head toward the door.* Sorry, but I'm wrapping up administrative deadlines right now. If it's not urgent, let's talk in the classroom tomorrow."
+        "text": "*With papers spread out before her, she only lifts her head toward the door.* Sorry, but I'm wrapping up some paperwork deadlines right now. If it's not urgent, let's talk in the classroom tomorrow."
     },
     "after_hidden_homeroom_neg": {
         "name": "Homeroom Teacher",
-        "text": "*She pulls the clipboard in against her chest and draws a line.* Dismissal's already passed. Head home for today. See you tomorrow."
+        "text": "*She pulls the clipboard in against her chest, her tone clipped and distant.* Dismissal's already passed. Head home for today. See you tomorrow."
     },
     "after_hidden_homeroom_2": {
         "name": "Homeroom Teacher",
@@ -204,7 +204,7 @@
     },
     "after_hidden_homeroom_3_b": {
         "name": "{name}",
-        "text": "There are things I should know for school from here on, so I came to ask for a minute."
+        "text": "Since it's my first day, I had a few questions about how things work around here."
     },
     "after_hidden_homeroom_3_c": {
         "name": "Homeroom Teacher",
@@ -216,7 +216,7 @@
     },
     "after_hidden_homeroom_choice": {
         "name": "{name}",
-        "text": "*Setting down the clipboard she was holding, the homeroom teacher rests her chin lightly on her hand and quietly studies my face.*",
+        "text": "*Setting down the clipboard she was holding, the homeroom teacher rests her chin lightly on her hand and studies my face.*",
         "choices": [
             "I'm okay. It still feels unfamiliar, though.",
             "Honestly? It's a lot.",
@@ -265,7 +265,7 @@
     },
     "after_homeroom_honest_3_b": {
         "name": "{name}",
-        "text": "*The homeroom teacher rests her hand by the paper cup, smiles briefly, and picks up calmly.*"
+        "text": "*The homeroom teacher rests her hand by the paper cup, gives a brief smile, and goes on calmly.*"
     },
     "after_homeroom_honest_4": {
         "name": "Homeroom Teacher",
@@ -273,7 +273,7 @@
     },
     "after_homeroom_honest_5": {
         "name": "{name}",
-        "text": "If I come to the staff room, you'll buy me a drink yourself?"
+        "text": "Wait—if I drop by the staff room, you supply the drinks yourself?"
     },
     "after_homeroom_honest_6": {
         "name": "Homeroom Teacher",
@@ -299,7 +299,7 @@
     },
     "after_homeroom_honest_choice2a_b": {
         "name": "{name}",
-        "text": "*The homeroom teacher clears her throat for no reason and lines the memo pad up neatly on her desk.*"
+        "text": "*The homeroom teacher gives a self-conscious little cough and squares the notepad on her desk.*"
     },
     "after_homeroom_honest_choice2b": {
         "name": "Homeroom Teacher",
@@ -319,11 +319,11 @@
     },
     "after_homeroom_honest_8": {
         "name": "{name}",
-        "text": "Yes, Teacher?"
+        "text": "Yes, ma'am?"
     },
     "after_homeroom_honest_9": {
         "name": "Homeroom Teacher",
-        "text": "If you look like you're drifting on your own or not settling in, I'll come get you myself. So handle it."
+        "text": "If you look like you're drifting on your own or struggling to settle in, I'll come track you down myself. So stay on top of things."
     },
     "after_homeroom_honest_9_b": {
         "name": "{name}",
@@ -331,7 +331,7 @@
     },
     "after_homeroom_honest_10": {
         "name": "Homeroom Teacher",
-        "text": "You're heading out—want to finish talking as we walk down the hall? *Pulling her cardigan closed, she hugs the attendance book to her chest and steps out the door.*"
+        "text": "I'm heading out anyway—want to finish talking on the way down the hall? *Pulling her cardigan closed, she hugs the attendance book to her chest and steps out the door.*"
     },
     "after_homeroom_freetalk": {
         "name": "Homeroom Teacher",
@@ -355,7 +355,7 @@
     },
     "after_nurse_d1_excuse": {
         "name": "{name}",
-        "text": "*Cracking the infirmary door open, I step inside and speak up awkwardly, admitting nothing actually hurts.*"
+        "text": "*Cracking the infirmary door open, I step inside and sheepishly admit nothing actually hurts.*"
     },
     "after_hidden_nurse_intro_b": {
         "name": "{name}",
@@ -371,7 +371,7 @@
     },
     "after_nurse_enter_1": {
         "name": "{name}",
-        "text": "*As I open the door, a faint scent of soap drifts over the smell of antiseptic. A teacher in a white coat looks at me from behind her glasses.* Excuse me."
+        "text": "*As I open the door, a faint scent of soap drifts over the smell of antiseptic. A woman in a white coat looks at me from behind her glasses.* Excuse me."
     },
     "after_nurse_enter_2": {
         "name": "School Nurse",
@@ -448,7 +448,7 @@
     },
     "after_nurse_enter_8": {
         "name": "School Nurse",
-        "text": "No need to force a long sentence out. When you're dizzy, you slow both your breath and your answers by half a beat."
+        "text": "No need to force yourself to talk. When you're dizzy, just breathe steady and rest."
     },
     "after_nurse_enter_8_b": {
         "name": "{name}",
@@ -460,19 +460,19 @@
     },
     "after_nurse_enter_8_d": {
         "name": "{name}",
-        "text": "*I hold a sip of water in my mouth and look around the nurse's office. A palm-sized plant pot sits in the corner by the sunset-lit window.*"
+        "text": "*I take a small sip of water and look around the nurse's office. A palm-sized plant pot sits by the sunset-lit window.*"
     },
     "after_nurse_enter_9_b": {
         "name": "{name}",
-        "text": "That green pot by the window — do you grow that yourself too?"
+        "text": "That green plant by the window—do you take care of that yourself too?"
     },
     "after_nurse_enter_9_c": {
         "name": "School Nurse",
-        "text": "Yeah, rosemary. I've been bringing that one with me ever since I worked at a university hospital."
+        "text": "Yeah, rosemary. I've kept it with me since back when I worked at a university hospital."
     },
     "after_nurse_enter_9_d": {
         "name": "{name}",
-        "text": "Before you came to the school, were you at a big hospital?"
+        "text": "You worked at a big hospital before coming here?"
     },
     "after_nurse_enter_9_e": {
         "name": "{name}",
@@ -488,19 +488,19 @@
     },
     "after_nurse_enter_10_c": {
         "name": "{name}",
-        "text": "It's settled a lot, thanks to you. Thank you."
+        "text": "My stomach feels a lot better now. Thank you."
     },
     "after_nurse_enter_11": {
         "name": "School Nurse",
-        "text": "That's a relief. If you get dizzy, come by anytime. Just know that if you stubbornly tough it out alone and show up late, I'll scold you."
+        "text": "That's a relief. If you get dizzy, come by anytime. Just know that if you stubbornly tough it out alone and show up late, you're getting an earful from me."
     },
     "after_nurse_enter_11_b": {
         "name": "{name}",
-        "text": "Do you scold patients, too?"
+        "text": "Wait, you actually lecture your patients?"
     },
     "after_nurse_enter_11_c": {
         "name": "School Nurse",
-        "text": "*She rolls the pen on the chart and narrows her eyes.* If you hide how sick you are and keep going until you collapse, of course you'll get a scolding. It's my job to stop you from toughing it out."
+        "text": "*She rolls the pen on the chart and narrows her eyes.* If you hide how sick you are and keep pushing until you collapse, of course you're getting a lecture. It's my job to stop you from toughing it out."
     },
     "after_nurse_enter_11_d": {
         "name": "{name}",
@@ -555,10 +555,10 @@
     },
     "after_nurse_skip": {
         "name": "{name}",
-        "text": "*I take a deep breath and walk slowly toward the school gate, where the sunset has settled.*"
+        "text": "*I take a deep breath and make my way toward the school gate, where the sunset has settled.*"
     },
     "after_nurse_enter_trap": {
         "name": "School Nurse",
-        "text": "When there are no students here, I still have records to update and medicine to restock. A quiet room doesn't mean I'm taking a break."
+        "text": "When there are no students here, I still have records to update and medicine to restock. Just because it's quiet in here doesn't mean I'm slacking off."
     }
 }

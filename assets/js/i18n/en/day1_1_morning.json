@@ -9,7 +9,7 @@
     },
     "start_3": {
         "name": "{name}",
-        "text": "*The phone in my pocket buzzes once. I look down at the familiar names in the old school group chat and quietly turn the screen off.*"
+        "text": "*The phone in my pocket buzzes once. I glance down at the familiar names in the old school group chat and lock the screen.*"
     },
     "name_input_scene": {
         "name": "System",
@@ -17,11 +17,11 @@
     },
     "gate_1": {
         "name": "{name}",
-        "text": "*In the shade of the school gate, a girl with long wavy hair pushes up her glasses and checks her wristwatch. At my footsteps, her gaze lifts slowly behind the lenses.*"
+        "text": "*In the shade of the school gate, a girl with long wavy hair pushes up her glasses and checks her wristwatch. Hearing my footsteps, she looks up at me.*"
     },
     "seoyeon_meet_1": {
         "name": "Seoyeon",
-        "text": "You the transfer student who came today? {name}, right?"
+        "text": "You the new transfer student? {name}, right?"
     },
     "seoyeon_meet_2": {
         "name": "{name}",
@@ -33,7 +33,7 @@
     },
     "seoyeon_meet_4": {
         "name": "Seoyeon",
-        "text": "Who else would be lingering by the gate in a brand-new uniform? Besides, I received the transfer roster and guide map ahead of time."
+        "text": "Who else would be lingering by the gate in a brand-new uniform? Besides, I got the transfer roster and campus map ahead of time."
     },
     "seoyeon_meet_5": {
         "name": "Seoyeon",
@@ -41,7 +41,7 @@
     },
     "seoyeon_meet_6": {
         "name": "{name}",
-        "text": "A personal tour from the student council president on day one? That's pretty generous treatment."
+        "text": "A personal tour from the student council president on day one? Pretty VIP treatment."
     },
     "seoyeon_meet_7": {
         "name": "Seoyeon",
@@ -66,7 +66,7 @@
     },
     "choice_dismiss_2": {
         "name": "Seoyeon",
-        "text": "If that's what you want, I won't force you along. Class 3-2 is at the far right end of the 3rd-floor hall in the main building. If anything comes up that you don't know, drop by the student council room on the 2nd floor."
+        "text": "If that's what you want, I won't force you along. Class 3-2 is at the far right end of the third-floor hall in the main building. If you need anything, drop by the student council room on the second floor."
     },
     "choice_dismiss_3": {
         "name": "{name}",
@@ -74,7 +74,7 @@
     },
     "choice_flirt_1": {
         "name": "{name}",
-        "text": "*Stopping to turn back, Seoyeon lets the corners of her eyes curve into a slight smile behind her glasses.*"
+        "text": "*Seoyeon stops and turns back, a faint smile reaching her eyes behind her glasses.*"
     },
     "choice_flirt_2": {
         "name": "Seoyeon",
@@ -86,7 +86,7 @@
     },
     "choice_flirt_4": {
         "name": "Seoyeon",
-        "text": "Well, you can't even have a read on the school's atmosphere yet, and you're already this bold."
+        "text": "You barely know the vibe around here yet, and you're already this bold."
     },
     "choice_flirt_5": {
         "name": "{name}",
@@ -158,7 +158,7 @@
     },
     "hallway_12": {
         "name": "Seoyeon",
-        "text": "As long as council work doesn't pile up, we'll at least run into each other in the hall. Do your best getting through morning classes."
+        "text": "As long as council work doesn't pile up, we'll at least run into each other in the hall. Good luck getting through morning classes."
     },
     "hallway_13": {
         "name": "Seoyeon",
@@ -170,11 +170,11 @@
     },
     "classroom_1": {
         "name": "{name}",
-        "text": "*Rattle—as I slide the front door open, the noisy classroom falls quiet and every gaze inside turns toward me.* Hello."
+        "text": "*The front door slides open with a rattle. The chatter dies down at once, and every eye in the room turns on me.* Morning."
     },
     "classroom_2_b": {
         "name": "{name}",
-        "text": "*At the lectern stands our homeroom teacher, looking to be in her late 20s. Wearing a beige cardigan with the attendance book in hand, she gives me a brief nod.*"
+        "text": "*Our homeroom teacher—late twenties, beige cardigan, attendance book in hand—stands at the lectern and gives me a brief nod.*"
     },
     "classroom_3": {
         "name": "Homeroom Teacher",
@@ -186,7 +186,7 @@
     },
     "classroom_5_b": {
         "name": "Homeroom Teacher",
-        "text": "That'll do, {name}. Ask your desk neighbor if you're unsure about anything, and take your time getting used to things."
+        "text": "All right, {name}. Ask whoever's next to you if you have questions, and take your time settling in."
     },
     "classroom_5_c": {
         "name": "{name}",
@@ -210,7 +210,7 @@
     },
     "classroom_dain_5": {
         "name": "Dain",
-        "text": "The seat next to me is open—over here! *Through the classmates' laughter, she stretches a lively arm even higher and waves me over.*"
+        "text": "The seat next to me is open—over here! *Over the class's laughter, she throws an arm up even higher and waves me over.*"
     },
     "classroom_dain_5_b": {
         "name": "Homeroom Teacher",
@@ -218,7 +218,7 @@
     },
     "classroom_dain_5_c": {
         "name": "Homeroom Teacher",
-        "text": "What if you burn all that energy now? The period 1 bell hasn't even rung."
+        "text": "Don't burn through all that energy yet. The first-period bell hasn't even rung."
     },
     "classroom_dain_5_d": {
         "name": "{name}",
@@ -226,7 +226,7 @@
     },
     "classroom_yuna_1": {
         "name": "{name}",
-        "text": "*Apart from the noisy classroom, in the last seat by the window, only the girl with silver-white hair quietly turns a page.*"
+        "text": "*Tucked into the back window seat, detached from the noisy room, a girl with silver-white hair turns a page in silence.*"
     },
     "classroom_yuna_2": {},
     "classroom_yuna_4": {
@@ -239,15 +239,15 @@
     },
     "classroom_seat_2": {
         "name": "Dain",
-        "text": "Nice, you really are right next to me! Don't just stand there—come sit! *She pulls her chair in and turns her upper body toward me.*"
+        "text": "Nice, you really are right next to me! Don't just stand there—grab a seat! *She scoots her chair in and twists around to face me.*"
     },
     "classroom_minsu_1": {
         "name": "{name}",
-        "text": "*I set my bag down and start to pull the chair out when the boy in front grabs the backrest and whips around.*"
+        "text": "*I set my bag down and start to pull out my chair when the guy in front of me grabs the back of his and whips around.*"
     },
     "classroom_minsu_2": {
         "name": "Minsu",
-        "text": "Hey, I'm Minsu in the front seat. Man, out of all desks, you landed right next to her? Better brace yourself starting today."
+        "text": "Hey, I'm Minsu—right in front of you. Man, of all the desks in the room, you got stuck next to her? Better brace yourself."
     },
     "classroom_minsu_3": {
         "name": "{name}",
@@ -263,7 +263,7 @@
     },
     "classroom_dain_talk_2": {
         "name": "Dain",
-        "text": "Don't mind what that guy said! Anyway, can I ask you something? *She leans in so far her upper body crosses the edge of my desk.*"
+        "text": "Ignore him! Anyway, can I ask you something? *She leans halfway across my desk toward me.*"
     },
     "classroom_dain_talk_3": {
         "name": "Dain",
@@ -275,7 +275,7 @@
     },
     "classroom_dain_talk_5": {
         "name": "Dain",
-        "text": "Well, lately I've been wanting extra receive practice after school, and it's tough finding someone to toss me balls."
+        "text": "Well, I've been wanting to get some extra receive practice in after school, and it's tough finding someone to toss me balls."
     },
     "classroom_dain_talk_6": {
         "name": "{name}",
@@ -291,7 +291,7 @@
     },
     "classroom_yuna_note_1": {
         "name": "{name}",
-        "text": "*A folded note slides from the seat behind me onto the corner of my desk. I turn around, but the silver-haired girl just stares out the window as if she knows nothing about it.*"
+        "text": "*A folded note slides onto my desk from behind. I glance back, but the silver-haired girl just stares out the window, playing dumb.*"
     },
     "classroom_yuna_note_3": {
         "name": "Yuna",

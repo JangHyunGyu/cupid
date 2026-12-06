@@ -18,7 +18,7 @@
     },
     "confess_seo_3": {
         "name": "{name}",
-        "text": "*Je suis Seoyeon jusqu'au toit de l'école. Sous la rambarde, le coucher de soleil s'estompe, et les lumières du terrain s'allument une par une.*"
+        "text": "*Je suis Seoyeon jusqu'au toit du lycée. Sous le garde-corps, le coucher de soleil s'estompe, et les lumières du terrain s'allument une par une.*"
     },
     "confess_seo_3b": {
         "name": "{name}",
@@ -96,7 +96,7 @@
     },
     "confess_seo_yes_12": {
         "name": "Seoyeon",
-        "text": "Heureusement que ma fierté m'a empêchée de parler la première, finalement. L'entendre de ta bouche me brûle jusqu'au bout des doigts. *Au seuil de l'escalier, ses oreilles rougissent plus fort encore que le soleil couchant.*"
+        "text": "Heureusement que ma fierté m'a empêchée de parler la première, finalement. T'entendre le dire directement me brûle jusqu'au bout des doigts. *Au seuil de l'escalier, ses oreilles rougissent plus fort encore que le soleil couchant.*"
     },
     "confess_seo_no_1": {
         "name": "{name}",
@@ -281,19 +281,19 @@
     },
     "confess_dain_yes_5": {
         "name": "{name}",
-        "text": "Si c'est trop mêlé pour toi, tu n'as pas besoin de répondre tout de suite."
+        "text": "Si tu es encore un peu perdue, tu n'as pas besoin de répondre tout de suite."
     },
     "confess_dain_yes_6": {
         "name": "{name}",
-        "text": "Je voulais juste te faire passer, d'abord, à quel point c'est sincère."
+        "text": "Je voulais juste te montrer d'abord à quel point c'est sincère."
     },
     "confess_dain_yes_7": {
         "name": "{name}",
-        "text": "*Sous les lampes orange du gymnase silencieux, le souffle court de Dain et la chaleur de son corps arrivent jusqu'à mon menton.*"
+        "text": "*Sous la lueur orangée du gymnase silencieux, je sens la présence toute proche de Dain et la chaleur de son souffle.*"
     },
     "confess_dain_yes_8": {
         "name": "Dain",
-        "text": "Ah, qu'est-ce que je fais. Je veux te donner une bonne réponse, mais ne regarde pas mon visage en ce moment ! *Dain se tient sur la ligne blanche du terrain et couvre son visage rouge vif de ses deux paumes.*"
+        "text": "Ah, qu'est-ce que je fais. Je veux te donner une belle réponse, mais ne me regarde pas maintenant ! *Dain se tient sur la ligne blanche du terrain et couvre son visage rouge vif de ses deux paumes.*"
     },
     "confess_dain_yes_8_b": {
         "name": "{name}",
@@ -321,7 +321,7 @@
     },
     "confess_dain_no_2": {
         "name": "{name}",
-        "text": "*Je m'assois à côté de Dain, sur le banc au coin du court. La confession remontée jusqu'à ma gorge ne sort pas de mes lèvres.*"
+        "text": "*Je m'assois à côté de Dain, sur le banc au coin du court. La déclaration qui m'était remontée jusqu'à la gorge ne sort finalement pas de mes lèvres.*"
     },
     "confess_dain_no_3": {
         "name": "{name}",
@@ -337,7 +337,7 @@
     },
     "confess_seo_yes_mid_1": {
         "name": "Seoyeon",
-        "text": "*Elle reprend son souffle un instant en s'appuyant sur la rambarde du toit.* Je ne m'attendais pas à ce que tu me le dises comme ça, j'ai eu un blanc. ...Ça ne me déplaît pas du tout non plus."
+        "text": "*Elle reprend son souffle un instant en s'appuyant sur la rambarde du toit.* Je ne m'attendais pas à ce que tu me le dises comme ça, mon esprit s'est vidé d'un coup. ...Ça ne me déplaît pas du tout non plus."
     },
     "confess_seo_yes_low_1": {
         "name": "Seoyeon",
@@ -353,15 +353,15 @@
     },
     "confess_dain_yes_mid_1": {
         "name": "Dain",
-        "text": "*Déconcertée, elle se couvre le visage avant de relâcher ses mains.* Attends, comment tu veux que je réagisse si tu débarques comme ça sans me laisser le temps de faire le point ! ...C'est bon, moi aussi je t'aime bien. Mais promis, tu ne t'enfuiras jamais devant moi ?"
+        "text": "*Déconcertée, elle se couvre le visage avant de relâcher ses mains.* Attends, comment tu veux que je réagisse si tu débarques comme ça sans me laisser le temps de faire le point ! ...C'est bon, tu me plais aussi. Mais promis, tu ne t'enfuiras jamais devant moi ?"
     },
     "confess_dain_yes_low_1": {
         "name": "Dain",
-        "text": "*Le visage fermé, Dain rajuste la sangle de son sac à ballons.* Ces mots-là, je peux pas encore les prendre. Pour aujourd'hui, rentre."
+        "text": "*Le visage fermé, Dain donne un petit coup du bout de sa basket sur le sol.* Ces mots-là, je ne peux pas encore les accepter. Pour aujourd'hui, rentre."
     },
     "confess_seo_yes_neg": {
         "name": "Seoyeon",
-        "text": "*D'un regard froid, Seoyeon range la clé dans sa poche.* On n'en est pas là, toi et moi, pour s'échanger une confession comme ça."
+        "text": "*D'un regard froid, Seoyeon range la clé dans sa poche.* On n'en est pas là, toi et moi, pour s'échanger une déclaration pareille."
     },
     "confess_yuna_yes_neg": {
         "name": "Yuna",
@@ -369,6 +369,6 @@
     },
     "confess_dain_yes_neg": {
         "name": "Dain",
-        "text": "*Le visage devenu froid, Dain rajuste la sangle de son sac à ballons.* Désolée, mais ces mots-là, j'ai aucune envie de les entendre de toi, maintenant."
+        "text": "*Le visage glacé, Dain recule d'un pas.* Désolée, mais ces mots-là, j'ai aucune envie de les entendre de toi, maintenant."
     }
 }

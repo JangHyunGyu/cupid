@@ -31,7 +31,7 @@
     },
     "day4_teacher_yuna_counteroffer": {
         "name": "Yuna",
-        "text": "*Mon téléphone vibre brièvement quand je passe le coin sombre de l'annexe. Après une photo de deux chaises vides sous une lampe de bureau, un message de Yuna apparaît. L'indicateur de saisie reste longtemps avant qu'une dernière phrase arrive.* Si tu es encore à l'école, tu pourrais monter un instant ? J'aimerais que tu restes encore un peu près de moi ce soir. Je me suis dit que tu ne le saurais pas si je ne le disais pas.",
+        "text": "*Mon téléphone vibre brièvement quand je passe le coin sombre de l'annexe. Après une photo de deux chaises vides sous une lampe de bureau, un message de Yuna apparaît. L'indicateur de saisie reste longtemps avant qu'une dernière phrase arrive.* Si tu es encore au lycée, tu pourrais monter un instant ? J'aimerais que tu restes encore un peu près de moi ce soir. Je me suis dit que tu ne le saurais pas si je ne le disais pas.",
         "choices": [
             "Rentrer aussitôt et confirmer mon arrivée",
             "Aller à l’annexe et rester près de Yuna",
@@ -41,7 +41,7 @@
     },
     "day4_nurse_seoyeon_counteroffer": {
         "name": "Seoyeon",
-        "text": "*En direction du portail, mes pas s'arrêtent devant l'escalier du bâtiment principal. Seoyeon, qui attendait sous le réverbère, s'approche, retient ma manche et reprend son souffle.* Tu viens de finir ce que tu avais à faire à l'école et tu rentres chez toi ? Je ne pensais pas te demander ça un jour... Tu peux rester encore un peu avec moi ce soir ?",
+        "text": "*En direction du portail, mes pas s'arrêtent devant l'escalier du bâtiment principal. Seoyeon, qui attendait sous le réverbère, s'approche, retient ma manche et reprend son souffle.* Tu viens de finir ce que tu avais à faire au lycée et tu rentres chez toi ? Je ne pensais pas te demander ça un jour... Tu peux rester encore un peu avec moi ce soir ?",
         "choices": [
             "Rentrer aussitôt et confirmer mon arrivée",
             "Suivre Seoyeon sur le toit et lui prendre la main",
@@ -51,7 +51,7 @@
     },
     "day4_nurse_dain_counteroffer": {
         "name": "Dain",
-        "text": "*Sur le chemin du portail, Dain me fait signe devant les marches du gymnase éteint. La sueur perle sur son front tandis qu'elle reprend son souffle en touchant le bandage de son genou.* Oh, tu passais à l'école pour régler un truc avant de rentrer ? Moi ? Je me suis juste un peu échauffée avant de m'asseoir. Je ne forcerai pas davantage, alors tu peux juste t'asseoir près de moi et qu'on parle un peu aujourd'hui ? Je n'ai pas envie de te laisser partir.",
+        "text": "*Sur le chemin du portail, Dain me fait signe devant les marches du gymnase éteint. La sueur perle sur son front tandis qu'elle reprend son souffle en touchant le bandage de son genou.* Oh, tu passais au lycée pour régler un truc avant de rentrer ? Moi ? Je me suis juste un peu échauffée avant de m'asseoir. Je ne forcerai pas davantage, alors tu veux bien juste t'asseoir près de moi pour qu'on discute un peu ce soir ? Je n'ai pas envie de te laisser partir.",
         "choices": [
             "Rentrer aussitôt et confirmer mon arrivée",
             "Entrer dans le gymnase et accepter la demande de Dain",
@@ -109,7 +109,7 @@
     },
     "wall_seo_pre_low_1b": {
         "name": "{name}",
-        "text": "Seoyeon, si tu ne dors pas encore, je peux te déranger un instant ? *J'envoie un court message pour prendre de ses nouvelles. Environ une minute plus tard, le chiffre disparaît, et à la place d'une réponse le téléphone sonne tout de suite.*"
+        "text": "Seoyeon, si tu ne dors pas encore, je peux te déranger un instant ? *J'envoie un court message pour prendre de ses nouvelles. Environ une minute plus tard, la mention de message non lu disparaît, et à la place d'une réponse le téléphone sonne tout de suite.*"
     },
     "wall_seo_pre_low_2": {
         "name": "Seoyeon",
@@ -141,7 +141,7 @@
     },
     "wall_seo_7": {
         "name": "Seoyeon",
-        "text": "Tout à l'heure, le soir, à peine rentrée, j'ai eu un appel de maman."
+        "text": "Tout à l'heure, à peine rentrée à la maison, j'ai eu un appel de maman."
     },
     "wall_seo_7_b": {
         "name": "{name}",
@@ -157,7 +157,7 @@
     },
     "wall_seo_9_b": {
         "name": "Seoyeon",
-        "text": "Pour les élèves du lycée, chez nous, ça a l'air parfait, non ? Un appartement d'une belle surface, une belle voiture, et même une fille numéro 1 du lycée, présidente du conseil des élèves."
+        "text": "Pour les élèves du lycée, chez nous, ça a l'air parfait, non ? Un bel appartement spacieux, une belle voiture, et même une fille unique première de tout le lycée et présidente du conseil des élèves."
     },
     "wall_seo_9_c": {
         "name": "Seoyeon",
@@ -173,7 +173,7 @@
     },
     "wall_seo_11": {
         "name": "Seoyeon",
-        "text": "Avant, maman m'a pris les deux épaules et m'a dit : « Seoyeon, si même toi, notre fille unique, tu t'écroules, notre maison est vraiment finie. »"
+        "text": "Avant, maman m'a saisi les épaules et m'a dit : « Seoyeon, si même toi, notre fille unique, tu t'écroules, notre famille est vraiment finie. »"
     },
     "wall_seo_11_b": {
         "name": "{name}",
@@ -181,7 +181,7 @@
     },
     "wall_seo_12": {
         "name": "Seoyeon",
-        "text": "J'avais dix ans. À une gamine de dix ans à peine, les adultes ont laissé des mots comme ça."
+        "text": "J'avais dix ans. À une gamine de dix ans à peine, les adultes ont lancé une phrase pareille."
     },
     "wall_seo_13": {
         "name": "Seoyeon",
@@ -189,7 +189,7 @@
     },
     "wall_seo_14": {
         "name": "Seoyeon",
-        "text": "Chaque fois que les profs ou les élèves me complimentaient d’être parfaite, au lieu d’être contente, je comptais intérieurement combien de fois j’avais répété mon sourire devant le miroir le matin même."
+        "text": "Chaque fois que les profs ou les élèves me félicitaient d'être parfaite, au lieu d'être contente, je comptais intérieurement combien de fois j'avais répété mon sourire devant le miroir le matin même."
     },
     "wall_seo_14_b": {
         "name": "Seoyeon",
@@ -314,7 +314,7 @@
     },
     "wall_seo_skin60_2": {
         "name": "Seoyeon",
-        "text": "Ta chaleur est trop douce, je n'ai pas envie de me lever. Restons encore un peu appuyée contre toi."
+        "text": "Ta chaleur est trop douce, je n'ai pas envie de me lever. Laisse-moi rester encore un peu appuyée contre toi."
     },
     "wall_seo_rival_rank": {
         "name": "Système",
@@ -405,7 +405,7 @@
     },
     "wall_dain_8_b": {
         "name": "{name}",
-        "text": "Dain, attends ! Je n'ai même pas encore frappé le ballon ! *Avant que je ne puisse l'arrêter, le genou droit sur lequel elle pose le pied pour la course cède et elle tombe sur le parquet.*"
+        "text": "Dain, attends ! Je n'ai même pas encore lancé le ballon ! *Avant que je ne puisse l'arrêter, le genou droit sur lequel elle prend appui pour s'élancer cède, et elle s'effondre sur le parquet.*"
     },
     "wall_dain_9": {
         "name": "{name}",
@@ -413,7 +413,7 @@
     },
     "wall_dain_10": {
         "name": "Dain",
-        "text": "Ah, ne t'affole pas. Ça va. Je me suis juste un peu tordu le genou en posant le pas. C'est vraiment rien…"
+        "text": "Ah, ne t'affole pas. Ça va. Je me suis juste un peu tordu le genou en prenant appui. C'est vraiment rien..."
     },
     "wall_dain_11": {
         "name": "{name}",
@@ -457,7 +457,7 @@
     },
     "wall_dain_17": {
         "name": "Dain",
-        "text": "Dans la salle d'examen, le médecin a tracé une ligne sur le papier avec un stylo. Ils ont dit que la 'vie quotidienne' était possible jusqu'ici, mais que le 'joueur de volley' était au-delà de cette ligne, donc si je saute encore, mon genou sera ruiné pour de bon. Je ne me souviens pas de ce qu'ils ont dit après. Mes oreilles sont devenues sourdes."
+        "text": "Dans la salle de consultation, le médecin a tracé une ligne au stylo sur la feuille. Il m'a dit que la « vie quotidienne » restait possible jusque-là, mais que « joueuse de volley », c'était au-delà de cette ligne, et que si je sautais encore, mon genou serait fichu pour de bon. J'avais les oreilles qui bourdonnaient tellement que je n'ai même pas retenu la suite."
     },
     "wall_dain_18": {
         "name": "Dain",
@@ -493,7 +493,7 @@
     },
     "wall_dain_21": {
         "name": "Dain",
-        "text": "Cet après-midi aussi. Marcher à côté de toi pendant le rendez-vous me faisait mal, mais je ne voulais pas te montrer que j'étais faible, même si je devais en mourir. Alors j'ai continué à sourire, comme si tout allait bien."
+        "text": "Cet après-midi aussi. Marcher à côté de toi pendant le rendez-vous me faisait mal, mais je refusais à tout prix de te montrer de la faiblesse. Alors j'ai continué à sourire, comme si tout allait bien."
     },
     "wall_dain_22": {
         "name": "Dain",
@@ -501,7 +501,7 @@
     },
     "wall_dain_22_b": {
         "name": "{name}",
-        "text": "*Je me déplace à côté de Dain, assise sur le sol du terrain, et je m'enlace autour de ses épaules froides. Le ballon de volley roulant s'arrête aux pointes de nos baskets.*"
+        "text": "*Je me glisse à côté de Dain, assise sur le sol du terrain, et passe mes bras autour de ses épaules froides. Le ballon de volley qui roulait s'arrête au bout de nos baskets.*"
     },
     "wall_dain_choice": {
         "name": "{name}",
@@ -530,7 +530,7 @@
     },
     "wall_dain_newdream_5": {
         "name": "Dain",
-        "text": "Tu as attendu comme ça, alors je peux respirer maintenant. Je ne pense toujours pas pouvoir le dire clairement. *Dain ouvre les doigts serrés sur son genou et les pose sur le dos de ma main.*"
+        "text": "Maintenant que tu as attendu comme ça, je respire enfin. Je ne pense toujours pas pouvoir tout formuler clairement. *Dain desserre les doigts crispés sur son genou et les pose sur le dos de ma main.*"
     },
     "wall_dain_newdream_6": {
         "name": "Dain",
@@ -542,7 +542,7 @@
     },
     "wall_dain_newdream_8": {
         "name": "{name}",
-        "text": "*Quand j'acquiesce en serrant fort sa main, Dain allume son téléphone de l'autre main pour chercher les horaires de consultation d'une clinique de rééducation. Le ballon repose tranquillement hors des lignes du terrain.*"
+        "text": "*Quand j'acquiesce en serrant fort sa main, Dain allume son téléphone de l'autre main pour chercher les horaires de consultation d'une clinique de rééducation. Le ballon reste posé tranquillement hors des lignes du terrain.*"
     },
     "wall_dain_cry_1": {
         "name": "{name}",
@@ -691,7 +691,7 @@
     },
     "wall_dain_seo_tempt_accept": {
         "name": "Seoyeon",
-        "text": "*Alors que la porte du toit se ferme, Seoyeon débout les boutons de sa blouse et tire mon poignet vers elle. Au moment où ma paume touche sa poitrine chaude, le message de Dain, « La porte de derrière du gymnase est ouverte », s'allume sur l'écran de ma poche.* Tu sens mon cœur battre ?"
+        "text": "*Alors que la porte du toit se ferme, Seoyeon déboutonne son chemisier et tire mon poignet vers elle. Au moment où ma paume touche sa poitrine chaude, le message de Dain, « La porte de derrière du gymnase est ouverte », s'allume sur l'écran dans ma poche.* Tu sens mon cœur battre ?"
     },
     "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
@@ -714,7 +714,7 @@
     },
     "wall_yuna_4": {
         "name": "Yuna",
-        "text": "C'est la salle d'archives, au fond de l'annexe. *Dans le dernier compartiment de l'étagère étroite et sombre, Yuna sort avec précaution une vieille enveloppe marquée par les doigts.*"
+        "text": "C'est la salle d'archives, au fond de l'annexe. *Dans le dernier compartiment de l'étagère étroite et sombre, Yuna sort avec précaution une vieille enveloppe patinée par les doigts.*"
     },
     "wall_yuna_6": {
         "name": "Yuna",
@@ -730,7 +730,7 @@
     },
     "wall_yuna_9": {
         "name": "Yuna",
-        "text": "Un aîné du club littéraire. Jusqu'à il y a un an, on venait tous les deux dans cette salle d'archives. La seule personne de l'école qui s'asseyait à côté de moi."
+        "text": "Un aîné du club littéraire. Jusqu'à il y a un an, on venait tous les deux dans cette salle d'archives. La seule personne du lycée qui s'asseyait à côté de moi."
     },
     "wall_yuna_9_b": {
         "name": "{name}",
@@ -746,11 +746,11 @@
     },
     "wall_yuna_12": {
         "name": "{name}",
-        "text": "*Le bout des doigts de Yuna appuie fermement sur le papier à lettres au bord du bureau. Sa voix finement tremblante ne s'arrête pas et enchaîne avec la phrase suivante.*"
+        "text": "*Le bout des doigts de Yuna appuie fermement sur le papier à lettres au bord du bureau. Sa voix, à peine tremblante, ne s'arrête pas et poursuit.*"
     },
     "wall_yuna_13": {
         "name": "Yuna",
-        "text": "Et puis un matin, en arrivant au lycée, j’ai appris son transfert sans le moindre bruit. Pas un mot d’adieu, juste cette lettre glissée entre deux pages."
+        "text": "Et puis un matin, en arrivant au lycée, j’ai appris qu'il avait changé d'établissement sans le moindre bruit. Pas un mot d’adieu, juste cette lettre glissée en guise de marque-page."
     },
     "wall_yuna_14": {
         "name": "Yuna",
@@ -766,7 +766,7 @@
     },
     "wall_yuna_14_d": {
         "name": "{name}",
-        "text": "*Yuna lève ses yeux qui rougissent et se mouillent, et dans le noir elle me regarde droit, d'en bas.*"
+        "text": "*Yuna lève vers moi ses yeux rouges brillants de larmes, soutenant mon regard dans la pénombre.*"
     },
     "wall_yuna_14_e": {
         "name": "Yuna",
@@ -794,11 +794,11 @@
     },
     "wall_yuna_16_b": {
         "name": "Yuna",
-        "text": "Même le temps que j'ai passé à attendre, à me demander si tu viendrais, m'a fait peur. Honnêtement, chaque nuit j'espérais entendre tes pas. *Yuna mord son bas de lèvres et lâche prise.*"
+        "text": "Même le temps que j'ai passé à attendre, à me demander si tu viendrais, m'a fait peur. Honnêtement, chaque nuit j'espérais entendre tes pas. *Yuna se mordille la lèvre inférieure puis la relâche.*"
     },
     "wall_yuna_choice": {
         "name": "Yuna",
-        "text": "Maintenant que tu as entendu tout ça, qu'est-ce que tu en penses. *Dans la main pâle de Yuna, le coin de la vieille enveloppe se froisse, sans force.*",
+        "text": "Maintenant que tu as entendu tout ça, qu'est-ce que tu en penses ? *Dans la main pâle de Yuna, le coin de la vieille enveloppe se froisse, sans force.*",
         "choices": [
             "Je ne peux pas le remplacer. Mais je suis là, maintenant.",
             "Là, je t'écoute.",
@@ -840,7 +840,7 @@
     },
     "wall_yuna_skin70_3": {
         "name": "{name}",
-        "text": "*Entre les étagères sombres, la chaleur et un pouls se font sentir à travers la paume lacée de Yuna. Nous nous rapprochons de la chaleur de l'autre.*"
+        "text": "*Entre les étagères sombres, je sens la chaleur et le pouls battre contre les doigts entrelacés de Yuna. Nous nous serrons plus étroitement contre la chaleur de l'autre.*"
     },
     "wall_yuna_skin60_1": {
         "name": "{name}",
@@ -860,7 +860,7 @@
     },
     "wall_yuna_reject_1": {
         "name": "Yuna",
-        "text": "La confession que j'ai sortie en prenant mon courage, toi, tu n'as entendu que ça ?"
+        "text": "L'aveu que j'ai eu le courage de te faire... tu n'y as entendu que ça ?"
     },
     "wall_yuna_reject_1_b": {
         "name": "{name}",
@@ -898,7 +898,7 @@
     },
     "wall_yuna_glimpse_4": {
         "name": "Seoyeon",
-        "text": "*Alors que la porte du toit se ferme, Seoyeon débout les boutons de sa blouse et tire mon poignet vers elle. Au moment où ma paume touche sa poitrine chaude, un autre message de Yuna retentit dans ma poche.* Tu sens mon cœur battre ?"
+        "text": "*Alors que la porte du toit se ferme, Seoyeon déboutonne son chemisier et tire mon poignet vers elle. Au moment où ma paume touche sa poitrine chaude, un autre message de Yuna vibre dans ma poche.* Tu sens mon cœur battre ?"
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
@@ -928,7 +928,7 @@
     },
     "day4_night_regret_msg_seo": {
         "name": "Seoyeon",
-        "text": "J'ai attendu un bon moment sur le banc du parc. Le vent est froid, alors aujourd'hui je rentre d'abord."
+        "text": "J'ai attendu un bon moment sur le banc du parc. Le vent est froid, alors pour aujourd'hui, je rentre chez moi."
     },
     "day4_night_regret_msg_dain": {
         "name": "Dain",
@@ -936,7 +936,7 @@
     },
     "day4_night_regret_msg_yuna": {
         "name": "Yuna",
-        "text": "Ce soir, je croyais vraiment que tu viendrais. Je pars d'abord."
+        "text": "Ce soir, je croyais vraiment que tu viendrais. Je vais rentrer."
     },
     "day4_night_regret_msg": {
         "name": "{name}",
@@ -956,11 +956,11 @@
     },
     "night_homeroom_msg_1": {
         "name": "Professeure principale",
-        "text": "*Notification d'annonce sur le portail d'apprentissage du lycée* J'ai mis sur le forum le fichier du manuscrit révisé pour la séance de critique du club littéraire. Les membres qui veulent le lire sur papier, venez demain matin à la salle des professeurs pour récupérer l'exemplaire imprimé."
+        "text": "*Notification d'annonce sur le portail scolaire.* J'ai mis sur le forum le fichier du manuscrit révisé pour la séance de critique du club littéraire. Les membres qui veulent le lire sur papier, venez demain matin à la salle des professeurs pour récupérer votre exemplaire imprimé."
     },
     "night_homeroom_msg_2": {
         "name": "Professeure principale",
-        "text": "*Notification d'annonce sur le portail d'apprentissage du lycée* Ceux qui veulent laisser une impression en plus, dites-le-moi librement à la prochaine séance du club littéraire. Il est tard, vous n'êtes pas obligés de répondre individuellement."
+        "text": "*Notification d'annonce sur le portail scolaire.* Ceux qui veulent laisser un avis en plus, dites-le-moi librement à la prochaine séance du club littéraire. Il est tard, vous n'êtes pas obligés de répondre individuellement."
     },
     "night_homeroom_msg_3": {
         "name": "{name}",
@@ -972,7 +972,7 @@
     },
     "night_nurse_msg_1": {
         "name": "Infirmière",
-        "text": "*Notification de l'application santé du lycée* Après l'entretien du week-end, merci de vérifier votre condition actuelle."
+        "text": "*Notification de l'application santé du lycée.* Après l'entretien du week-end, merci d'indiquer comment vous vous sentez actuellement."
     },
     "night_nurse_msg_2": {
         "name": "{name}",
@@ -980,7 +980,7 @@
     },
     "night_nurse_msg_3": {
         "name": "Infirmière",
-        "text": "*Message de l'infirmerie* Les élèves qui ont besoin d'un entretien supplémentaire, réservez un créneau à l'avance, demain, avant le début de l'événement au lycée. Vous pouvez aussi choisir la professeure principale ou la salle de consultation du service d'écoute."
+        "text": "*Message de l'infirmerie.* Les élèves qui ont besoin d'un entretien supplémentaire, réservez un créneau à l'avance, demain, avant le début de la fête du lycée. Vous pouvez aussi choisir la professeure principale ou la salle de consultation du service d'écoute."
     },
     "wall_seo_freetalk": {
         "name": "Seoyeon",
@@ -996,13 +996,13 @@
     },
     "wall_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Revenue à côté du bureau après avoir posé la lanière de son sac, Yuna soutient mon regard sans fuir la première cette fois.* Il reste encore des choses que je veux entendre de ta bouche.",
+        "text": "*Revenue à côté du bureau après avoir posé la lanière de son sac, Yuna soutient mon regard sans fuir la première cette fois.* Il reste encore des choses que je veux t'entendre dire.",
         "context": "Nuit du quatrième jour dans l’annexe. Après la lettre de Lee Junho, Yuna craint de retenir le protagoniste pour remplacer l’aîné parti. Préserver leurs choix et l’acceptation ou le report de la déclaration. Ne pas inverser ce doute en faisant de Yuna une remplaçante. La lettre est pliée dans le livre et ils sont encore ensemble.",
         "personality": "Yuna est calme et réfléchie, mais n'évite plus les questions essentielles. Elle ne se cache pas derrière les métaphores quand la franchise est nécessaire et écoute sans déformer la réponse pour l'adapter à ses craintes."
     },
     "night_nurse_msg_4": {
         "name": "Infirmière",
-        "text": "*Message de l'infirmerie* Tard dans la nuit, inutile d'envoyer une réponse individuelle. Si la situation est urgente et que vous avez besoin d'aide tout de suite, contactez d'abord un responsable ou un adulte proche."
+        "text": "*Message de l'infirmerie.* Tard dans la nuit, inutile d'envoyer une réponse individuelle. Si la situation est urgente et que vous avez besoin d'aide tout de suite, contactez d'abord un responsable ou un adulte proche."
     },
     "day4_night_sleep": {
         "name": "{name}",
@@ -1128,7 +1128,7 @@
     },
     "day4_temptation_dain_freetalk": {
         "name": "Dain",
-        "text": "*Tenant l’ourlet humide de son maillot, elle sourit tout près de moi.* Pourquoi tu figes ? C’est toi qui as ouvert la porte.",
+        "text": "*Tenant l’ourlet humide de son maillot, elle sourit tout près de moi.* Pourquoi tu te figes comme ça ? C’est toi qui as ouvert la porte.",
         "precedingHistory": "*Le ballon de volley lui glisse des mains et roule sur le sol. Dain reprend son souffle, saisit le devant de son maillot et le tire vers le bas. Elle se penche si près que son souffle chaud me touche le visage.* Glisse ta main dans le maillot. La sueur entre mes seins, tu ne veux pas la sentir avec tes doigts ?",
         "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Dain. Ils sont seuls dans le gymnase. À l’instant, Dain a tiré le devant de son maillot vers le bas, s’est penchée tout près et a dit de glisser une main dans le maillot pour sentir la sueur entre ses seins. Cette distance n’a pas changé. Dans cette scène, Dain glisse la main dans le maillot comme une plaisanterie franche et, s’ils répondent, va plus loin. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
         "personality": "Glisse la main dans le maillot comme une plaisanterie franche et, s’ils répondent, va plus loin. N’ignore pas un genou qui fait mal. Ne nie pas ce contact."

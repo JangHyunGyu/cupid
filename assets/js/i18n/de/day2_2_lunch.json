@@ -7,7 +7,7 @@
         "name": "{name}",
         "text": "*Mittagspause am zweiten Tag. Zu wem gehe ich?*",
         "choices": [
-            "Yunas Zettel zum Bibliotheksanbau folgen",
+            "Yunas Zettel ins Nebengebäude folgen",
             "Mit Seoyeon aufs Dach",
             "Mit Dain zum Kiosk"
         ]
@@ -56,7 +56,7 @@
     },
     "lunch2_seo_5b_yuna": {
         "name": "{name}",
-        "text": "Ich dachte, statt Bibliothek tut es heute mal gut, in der Brise auf dem Dach zu Mittag zu essen."
+        "text": "Ich dachte, statt in der Bibliothek tut es heute mal gut, in der Brise auf dem Dach zu Mittag zu essen."
     },
     "lunch2_seo_6b_yuna": {
         "name": "Seoyeon",
@@ -105,11 +105,11 @@
     },
     "lunch2_seo_13": {
         "name": "Dain",
-        "text": "Hey, gestern hast du mit mir gegessen, und schon wechselst du zur Brotdose der Präsidentin?"
+        "text": "Hey, gestern hast du mit mir gegessen, und schon wechselst du zur Lunchbox der Schülersprecherin?"
     },
     "lunch2_seo_13b": {
         "name": "Dain",
-        "text": "Hallo, Frau Präsidentin! Aber der Platz daneben ist noch frei, oder?"
+        "text": "Hallo, Frau Schülersprecherin! Aber der Platz daneben ist noch frei, oder?"
     },
     "lunch2_seo_13b_b": {
         "name": "Seoyeon",
@@ -203,7 +203,7 @@
     },
     "lunch2_dain_1b_seo": {
         "name": "{name}",
-        "text": "*Der Schulkiosk, in den ich mit Dain komme. Gestern war es die stille Lunchbox auf dem Dach, heute legt sich zuerst der süße, nussige Brotduft auf die Nase.*"
+        "text": "*Der Schulkiosk, in den ich mit Dain komme. Gestern war es die stille Lunchbox auf dem Dach, heute steigt mir zuerst der süße, buttrige Brotduft in die Nase.*"
     },
     "lunch2_dain_2b_seo": {
         "name": "Dain",
@@ -211,11 +211,11 @@
     },
     "lunch2_dain_3b_seo": {
         "name": "{name}",
-        "text": "Gestern hatte mich die Präsidentin zuerst zum Mittagessen gerufen, also wollte ich heute mal das Kioskbrot probieren, von dem du erzählt hast."
+        "text": "Gestern hatte mich die Schülersprecherin zuerst zum Mittagessen gerufen, also wollte ich heute mal das Kioskbrot probieren, von dem du erzählt hast."
     },
     "lunch2_dain_4b_seo": {
         "name": "Dain",
-        "text": "Gut, das nimmst du nicht zurück! Los, eine Runde, Einsatz ein Soboro-Brötchen!"
+        "text": "Gut, das nimmst du nicht zurück! Los, eine Runde, Einsatz ein Streuselbrötchen!"
     },
     "lunch2_dain_1b_yuna": {
         "name": "{name}",
@@ -231,7 +231,7 @@
     },
     "lunch2_dain_4b_yuna": {
         "name": "Dain",
-        "text": "Oh, das goldene Gespür für Ausgleich lobe ich ausdrücklich! Dann ohne Zögern eine Wette!"
+        "text": "Oh, das nenne ich mal ein gutes Gleichgewicht! Dann ohne Zögern direkt eine Wette!"
     },
     "lunch2_dain_1": {
         "name": "{name}",
@@ -271,11 +271,11 @@
     },
     "lunch2_dain_7": {
         "name": "{name}",
-        "text": "Wie soll man eine einzelne Runde Schere, Stein, Papier manipulieren."
+        "text": "Wie soll man bei einer einzigen Runde Schere, Stein, Papier denn mogeln?"
     },
     "lunch2_dain_8": {
         "name": "Dain",
-        "text": "Uäh, ja, ja! Ich geb mich geschlagen! Entschuldigung, zwei Soboro-Brötchen bitte!"
+        "text": "Uäh, ja, ja! Ich geb mich geschlagen! Entschuldigung, zwei Streuselbrötchen bitte!"
     },
     "lunch2_dain_9": {
         "name": "{name}",
@@ -304,11 +304,11 @@
     },
     "lunch2_dain_c1_1": {
         "name": "Dain",
-        "text": "...Oh. Also habt ihr euch gestern auch alleine unterhalten. Dann gibt es viel zwischen euch, das ich nicht weiß. *Mit Brot im Mund, spielt sie mit den Enden der leeren Verpackung.*"
+        "text": "...Oh. Also habt ihr euch gestern auch alleine unterhalten. Dann gibt es viel zwischen euch, das ich nicht weiß. *Mit vollem Mund spielt sie mit den Enden der leeren Verpackung.*"
     },
     "lunch2_dain_c2_1": {
         "name": "Dain",
-        "text": "Nur eine Tour durch die Schule... In Ordnung. Ich nehme es an. *Sie beißt in das Soboro, wirft aber einen Blick auf die schwache Spur von Seoyeon an der Glastür.*"
+        "text": "Nur eine Führung durch die Schule... Na gut. Ich lass es gelten. *Sie beißt in das Streuselbrötchen, wirft aber einen Blick auf die schwache Spur von Seoyeon an der Glastür.*"
     },
     "lunch2_dain_c3_1": {
         "name": "Dain",
@@ -389,7 +389,7 @@
     "lunch2_dain_end_q": {},
     "lunch2_dain_end_r": {
         "name": "{name}",
-        "text": "*Als sie die Schublade öffnet, um die Schere wegzuräumen, erhasche ich ein halb aufgeschlagenes, verblasstes hellgrünes Notizbuch. Im selben Moment, als ich oben auf der ersten Seite „An dich von jenem Tag—“ lese, schließt sich die Schublade.*"
+        "text": "*Als sie die Schublade öffnet, um die Schere wegzuräumen, erhasche ich ein halb aufgeschlagenes, verblasstes hellgrünes Notizbuch. Im selben Moment, als ich oben auf der ersten Seite „An dich von jenem Tag –“ lese, schließt sich die Schublade.*"
     },
     "lunch2_dain_end_s": {
         "name": "Schulkrankenschwester",
@@ -401,7 +401,7 @@
     },
     "lunch2_dain_end_u": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie lockert ihren Griff am Griff und steckt ihre Hand in die Tasche ihres Mantels.* Das reicht von einem Erwachsenenleben. Der Verband an deinem Ellbogen ist nicht unbequem, oder?"
+        "text": "*Sie lockert ihren Griff am Griff und steckt die Hand in ihre Kitteltasche.* Genug von den privaten Geschichten einer Erwachsenen. Der Verband an deinem Ellbogen drückt doch nicht, oder?"
     },
     "lunch2_dain_end_v": {},
     "lunch2_dain_end_w": {
@@ -430,7 +430,7 @@
     },
     "lunch2_yuna_1": {
         "name": "{name}",
-        "text": "*Das menschenleere alte Bibliotheks-Nebengebäude. Im schräg einfallenden Nachmittagslicht am Flurfenster lehnt Yuna und liest allein.*"
+        "text": "*Das menschenleere alte Nebengebäude der Bibliothek. Im schräg einfallenden Nachmittagslicht am Flurfenster lehnt Yuna und liest allein.*"
     },
     "lunch2_yuna_intro_check": {},
     "lunch2_yuna_3": {},
@@ -520,7 +520,7 @@
     },
     "lunch2_yuna_14": {
         "name": "Yuna",
-        "text": "Dass es in einer Ecke des Anbaus so ein Zimmer gibt, weiß in der Schule fast niemand."
+        "text": "Dass es in einer Ecke des Nebengebäudes so ein Zimmer gibt, weiß in der Schule fast niemand."
     },
     "lunch2_yuna_15": {
         "name": "Yuna",
@@ -550,7 +550,7 @@
     },
     "lunch2_yuna_c1_1": {
         "name": "Yuna",
-        "text": "Sie hat die Schule verlassen. Vor genau 1 Jahr ist sie auf eine andere gewechselt."
+        "text": "Sie hat die Schule verlassen. Vor genau einem Jahr hat sie auf eine andere gewechselt."
     },
     "lunch2_yuna_c1_2": {
         "name": "{name}",
@@ -574,15 +574,15 @@
     },
     "lunch2_yuna_c1_7": {
         "name": "{name}",
-        "text": "Wenn derjenige ohne ein Wort gegangen ist, muss das ziemlich plötzlich gewesen sein. *Yuna hebt den Umschlag ihres aufgeschlagenen Buchs bis vor ihre Nasenspitze.*"
+        "text": "Wenn sie ohne ein Wort gegangen ist, muss das ziemlich plötzlich gewesen sein. *Yuna hebt den Umschlag ihres aufgeschlagenen Buchs bis vor ihre Nasenspitze.*"
     },
     "lunch2_yuna_c1_9": {
         "name": "{name}",
-        "text": "Vielleicht musste die Person auch plötzlich gehen? Wenn einem der Kopf nicht frei ist, trennt man sich manchmal, ohne noch ein Wort zu hinterlassen."
+        "text": "Vielleicht musste sie auch plötzlich gehen? Wenn einem der Kopf nicht frei ist, trennt man sich manchmal, ohne noch ein Wort zu hinterlassen."
     },
     "lunch2_yuna_c1_9_b": {
         "name": "Yuna",
-        "text": "Ich weiß, dass das in meinem Kopf möglich ist. Aber du weißt nichts, also mach keine Ausreden für diese Person. *Sie schlägt das Buch zu.*"
+        "text": "Vom Verstand her weiß ich, dass so etwas möglich ist. Aber du weißt gar nichts, also nimm sie nicht in Schutz. *Mit einem Klaps schlägt sie das Buch zu.*"
     },
     "lunch2_yuna_c1_10": {
         "name": "Yuna",
@@ -618,7 +618,7 @@
     },
     "lunch2_yuna_c2_8": {
         "name": "Yuna",
-        "text": "Weil es still ist, als wäre es von der Welt abgeschnitten. — Heute aber, weil ich nicht allein bin."
+        "text": "Weil es still ist, als wäre es von der Welt abgeschnitten – heute aber, weil ich nicht allein bin."
     },
     "lunch2_yuna_c2_9": {
         "name": "{name}",
@@ -667,7 +667,7 @@
     },
     "lunch2_dain_2_neg": {
         "name": "Dain",
-        "text": "*In der Kassenschlange hält sie einen Schritt Abstand und sieht nur nach vorn.* Heute ist mir nicht nach einer Wette. Kauf nur deins, schnell, und geh."
+        "text": "*In der Kassenschlange hält sie einen Schritt Abstand und sieht nur nach vorn.* Heute ist mir nicht nach einer Wette. Hol dir schnell deins und geh."
     },
     "lunch2_yuna_3_warm": {
         "name": "Yuna",
@@ -691,7 +691,7 @@
     },
     "lunch2_yuna_neg_leave": {
         "name": "{name}",
-        "text": "*Ich schließe die Tür des Anbaus und gehe mit gedämpften Schritten die Treppe hinunter.*"
+        "text": "*Ich schließe die Tür des Nebengebäudes und gehe mit gedämpften Schritten die Treppe hinunter.*"
     },
     "lunch2_seo_cool_cont": {
         "name": "{name}",
@@ -699,7 +699,7 @@
     },
     "lunch2_dain_cool_cont": {
         "name": "{name}",
-        "text": "*Ich nehme zwei Soboro-Brötchen und bezahle. Dain nimmt wortlos nur ihren Anteil.*"
+        "text": "*Ich nehme zwei Streuselbrötchen und bezahle. Dain nimmt wortlos nur ihren Anteil.*"
     },
     "lunch2_dain_cool_leave": {
         "name": "{name}",

@@ -36,7 +36,7 @@
     },
     "morning2_greet_dain_others": {
         "name": "{name}",
-        "text": "Dain, bis der Morgenappell anfängt, bin ich schon völlig erledigt. Allein bei deiner Stimme fühlt es sich an, als wäre ich zehn Runden über den Sportplatz gelaufen. *Am Flurfenster geht Seoyeon vorbei und blättert in ihrem Ordner.*"
+        "text": "Dain, bis die Morgenstunde anfängt, bin ich schon völlig erledigt. Allein von deiner Stimme fühlt es sich an, als wäre ich zehn Runden über den Sportplatz gelaufen. *Am Flurfenster geht Seoyeon vorbei und blättert in ihrem Ordner.*"
     },
     "morning2_greet_dain_others_seo": {
         "name": "Seoyeon",
@@ -49,7 +49,7 @@
     "morning2_greet_yuna_1": {},
     "morning2_greet_yuna_2": {
         "name": "{name}",
-        "text": "*Als ich mich setzen will, fällt mir ein Zettel auf dem Tisch ins Auge. Ich falte ihn auf; in blasser Lavendeltinte steht dort: „Mittags in das Bibliotheks-Nebengebäude.“*"
+        "text": "*Als ich mich setzen will, fällt mir ein Zettel auf dem Tisch ins Auge. Ich falte ihn auf; in blasser Lavendeltinte steht dort: „Mittags in die Bibliothek im Nebengebäude.“*"
     },
     "morning2_greet_yuna_others": {
         "name": "Seoyeon",
@@ -77,7 +77,7 @@
     },
     "morning2_note_2": {
         "name": "{name}",
-        "text": "*'Komm mittags zum Bibliotheksanbau. — Yuna'*"
+        "text": "*‚Komm mittags in die Bibliothek im Nebengebäude. – Yuna‘*"
     },
     "morning2_seo_1": {
         "name": "Seoyeon",
@@ -85,11 +85,11 @@
     },
     "morning2_seo_4": {
         "name": "{name}",
-        "text": "Für eine vielbeschäftigte Schülerratspräsidentin schaust du morgens aber ziemlich oft an einer fremden Klassenzimmertür vorbei, was?"
+        "text": "Für eine vielbeschäftigte Schülersprecherin schaust du morgens aber ziemlich oft an einer fremden Klassenzimmertür vorbei, was?"
     },
     "morning2_seo_5": {
         "name": "Seoyeon",
-        "text": "Ich halte nur kurz auf dem Weg, Unterlagen ins Lehrerzimmer zu bringen. Wollte bloß sehen, ob's deinem Gesicht gut geht, und weiter."
+        "text": "Ich bringe nur schnell Unterlagen ins Lehrerzimmer und habe kurz angehalten. Wollte bloß kurz sehen, wie es dir geht, und weiter."
     },
     "morning2_minsu_1": {
         "name": "Seoyeon",
@@ -101,7 +101,7 @@
     },
     "morning2_minsu_3": {
         "name": "Minsu",
-        "text": "Hey, du bist erst seit zwei Tagen hier, und der Schülersprecher kommt schon an die Tür, um Hallo zu sagen? Ich bin ein ganzes Jahr hier und kann sie kaum im Flur ansehen."
+        "text": "Hey, du bist erst zwei Tage hier, und die Schülersprecherin kommt schon bis vor die Tür, um Hallo zu sagen? Ich bin seit einem ganzen Jahr hier und bekomme sie auf dem Flur kaum zu Gesicht."
     },
     "morning2_dain_claim_1": {
         "name": "{name}",
@@ -109,7 +109,7 @@
     },
     "morning2_dain_claim_2": {
         "name": "Minsu",
-        "text": "Das sitzt zu hart. Stimmt schon, aber darum geht's gerade nicht!"
+        "text": "Das sitzt. Stimmt ja, aber darum geht's gerade nicht!"
     },
     "morning2_dain_claim_3": {
         "name": "{name}",
@@ -153,7 +153,7 @@
     },
     "hidden_homeroom_d2_2_b": {
         "name": "{name}",
-        "text": "*Als ich zum Schreibtisch der Klassenlehrer ging, war ein Stapel Manuskripte durch die halb geöffnete Schublade sichtbar.* Frau Lehrerin, darf ich mich auf diesen Stuhl setzen?"
+        "text": "*Als ich an den Schreibtisch der Klassenlehrerin trete, ist durch die halb geöffnete Schublade ein Stapel Manuskriptpapier zu sehen.* Frau Lehrerin, darf ich mich auf diesen Stuhl setzen?"
     },
     "hidden_homeroom_d2_3": {
         "name": "Klassenlehrerin",
@@ -161,7 +161,7 @@
     },
     "hidden_homeroom_d2_3_b": {
         "name": "{name}",
-        "text": "Im Unterricht finde ich es einfach weniger langweilig, die Textpassagen zu lesen."
+        "text": "Im Unterricht ist das Lesen der Textauszüge einfach weniger langweilig."
     },
     "hidden_homeroom_d2_3_c": {
         "name": "{name}",
@@ -181,7 +181,7 @@
     },
     "hidden_homeroom_d2_3_g": {
         "name": "Klassenlehrerin",
-        "text": "Nanu, die Schubladenschiene klemmt schon wieder. Jedenfalls – liest du abseits der Schulbücher sonst auch gern? *Als sie die klemmende Schublade mit dem Knie zuschiebt, trifft ihr Blick meinen.*"
+        "text": "Nanu, die Schubladenschiene klemmt schon wieder. Jedenfalls – liest du abseits der Schulbücher sonst auch gern? *Als sie die klemmende Schublade mit dem Knie zuschiebt, begegnet ihr Blick meinem.*"
     },
     "hidden_homeroom_d2_choice1": {
         "name": "{name}",
@@ -194,7 +194,7 @@
     },
     "hidden_homeroom_d2_choice1_a": {
         "name": "Klassenlehrerin",
-        "text": "Ich lese oft Krimis. Mir geht es nicht darum, den Täter zu erraten, sondern darum, bis zum Schluss mitzugehen, warum ein Mensch so gewählt hat."
+        "text": "Ich lese oft Krimis. Mir geht es nicht darum, den Täter zu erraten, sondern darum, bis zum Schluss zu verfolgen, warum ein Mensch diese Entscheidung getroffen hat."
     },
     "hidden_homeroom_d2_choice1_b": {
         "name": "Klassenlehrerin",
@@ -218,7 +218,7 @@
     },
     "hidden_homeroom_d2_8": {
         "name": "Klassenlehrerin",
-        "text": "Du bist neben Dain sehr laut, nicht wahr? Aber ein Kind, das Ärger macht, und ein Kind mit überschüssiger Energie sind völlig unterschiedlich."
+        "text": "Neben dir mit Dain ist es bestimmt sehr laut, oder? Aber jemand, der Ärger macht, und jemand mit überschüssiger Energie sind völlig unterschiedlich."
     },
     "hidden_homeroom_d2_8_b": {
         "name": "{name}",
@@ -297,7 +297,7 @@
     },
     "morning2_seo_dust_6": {
         "name": "Seoyeon",
-        "text": "Wieso so erschrecken? Ich hab doch nur den Staub abgeklopft."
+        "text": "Wieso erschrickst du so? Ich hab doch nur den Staub abgeklopft."
     },
     "morning2_dain_react_1": {
         "name": "{name}",
@@ -309,7 +309,7 @@
     },
     "morning2_dain_react_4": {
         "name": "{name}",
-        "text": "Sie hat nicht angefasst, nur den Staub von der Schulter abgeklopft."
+        "text": "Sie hat mich nicht angefasst, nur Staub von meiner Schulter abgeklopft."
     },
     "morning2_dain_react_5": {
         "name": "Dain",
@@ -331,7 +331,7 @@
     },
     "morning2_greet_none_1": {
         "name": "{name}",
-        "text": "*Ich öffne die Klassenzimmertür und trete ein, und niemand kommt auf mich zu. Nur das Geräusch, mit dem ich die Tasche an meinen Platz stelle, hallt schwer.*"
+        "text": "*Ich öffne die Klassenzimmertür und trete ein, doch niemand kommt auf mich zu. Nur das dumpfe Geräusch, als ich meine Tasche am Platz abstelle, hallt schwer nach.*"
     },
     "morning2_greet_none_2": {
         "name": "{name}",
@@ -352,7 +352,7 @@
     },
     "morning2_greet_dain_1_plain": {
         "name": "Dain",
-        "text": "*Kaum bin ich auf dem Flur, fliegt mir von hinten eine muntere Stimme entgegen.* Oh, Neuer! Halt dir für heute die Energie von morgens an voll!"
+        "text": "*Kaum bin ich auf dem Flur, schallt mir von hinten eine muntere Stimme entgegen.* Oh, Neuer! Tank für heute von morgens an ordentlich Energie!"
     },
     "morning2_greet_yuna_1_thanks": {
         "name": "Yuna",

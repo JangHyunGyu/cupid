@@ -105,6 +105,43 @@ test('conversation expressions preserve authored outfits across every expression
     const centerScene = { characters: { center: { src: 'assets/images/characters/seyoun_date_normal.webp' } } };
     assert.match(GalleryData.resolveOutfitExpression(centerScene, 'assets/images/characters/seyoun_climax_04.png'), /seyoun_date_[a-z0-9_]+\.webp$/);
     assert.equal(GalleryData.resolveOutfitExpression({}, 'assets/images/characters/dain_sad.png'), 'assets/images/characters/dain_sad.png');
+
+    // Canonical production build paths and /api/media?asset=... URLs preserve both outfit and requested expression.
+    assert.equal(
+        GalleryData.resolveOutfitExpression(
+            { character: 'assets/characters/seoyeon/outfits/date/expressions/cry/01/sprite.webp' },
+            'assets/characters/seoyeon/expressions/shy/01/sprite.png'
+        ),
+        'assets/images/characters/seyoun_date_shy.webp'
+    );
+    assert.equal(
+        GalleryData.resolveOutfitExpression(
+            { character: '/api/media?asset=assets%2Fcharacters%2Fyuna%2Foutfits%2Fdate%2Fexpressions%2Fsmile%2F01%2Fsprite.webp&v=1' },
+            'assets/characters/yuna/expressions/laugh/01/sprite.png'
+        ),
+        'assets/images/characters/yuna_date_laugh.webp'
+    );
+    assert.equal(
+        GalleryData.resolveOutfitExpression(
+            { character: 'assets/characters/dain/outfits/date/expressions/laugh/01/sprite.webp' },
+            'assets/characters/dain/expressions/flushed/02/sprite.png'
+        ),
+        'assets/images/characters/dain_date_flushed.webp'
+    );
+    assert.equal(
+        GalleryData.resolveOutfitExpression(
+            { character: 'assets/characters/nurse/outfits/home/expressions/smile/01/sprite.webp' },
+            'assets/characters/nurse/expressions/exhausted/01/sprite.png'
+        ),
+        'assets/images/characters/nurse_home_exhausted.webp'
+    );
+    assert.equal(
+        GalleryData.resolveOutfitExpression(
+            { character: 'assets/characters/seoyeon/expressions/normal/01/sprite.png' },
+            'assets/characters/seoyeon/expressions/shy/01/sprite.png'
+        ),
+        'assets/characters/seoyeon/expressions/shy/01/sprite.png'
+    );
     for (const [id, outfits] of Object.entries(GalleryData.OUTFIT_EXPRESSIONS)) {
         for (const [outfit, expressions] of Object.entries(outfits)) {
             const outfitScene = { character: `assets/images/characters/${id}_${outfit}_normal.webp` };

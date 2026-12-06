@@ -1817,14 +1817,14 @@ test('day 2 through 5 rivalry copy stays synchronized across every supported loc
     // Reviewed dialogue-balance copy in all eight languages; see docs/qa/dialogue-balance-2026-10-04.json, docs/qa/scene-upgrade-20261015.json, and docs/qa/scenario-copy-polish-20261015.json.
     const expectedDigests = {
         "ko": "bb780d48dbfca677f54345a7a303003876d2c5bd11e8e965c6f3c446fc9ee383",
-        "en": "dbcca3e385a18ff221bd76b34cc1bae31dc672a6681f532036f5c30a6b50e6ba",
-        "ja": "3841d2a8ec899cacec5ff28ad820ffa9d79c16f042d6fce7cca8e15344a48298",
-        "es": "9c7f65ccaa949aa7a94a96c5993739f0d65da225723fc4d2496a785bc9e49259",
-        "fr": "56b3e2883df98be8e89e54789145c5c7d8fdd1a9969c16f51aa1b0beb7eeebd2",
-        "de": "ab64294500f80903b9c1d5d7b31c1334366864e5ff27f534b65459669fbc6ea3",
-        "pt": "bed809571abc77d14ad816d4b1dd4a3c487c3c45416f33a051cdb4ea4e86db74",
-        "zh": "5bd351d871cef987885587bd182d0da9f61feef954e1020e1a08420af32953d1",
-        "zh-tw": "dd51fc92b6f69b09047c80b46891ec712a9ac1dfa735b3573ab3a7981ea219ed"
+        "en": "3c818bb81956e52642cbb35d806718e874ba9d5146018ffe71e3c0792820bab5",
+        "ja": "a0dacba09fb97dc125131d8fefdcce237a9267feb4b6b6b1e3592cb585b8cc3e",
+        "es": "c30355770ca316bad6d8206cdbd0816b39806f4d7e860ea01c6a31affacb981b",
+        "fr": "7577b8ea9f7285e1a2eee795380082b9526086cf52bbfc2053d61b140f2ac7b7",
+        "de": "613bb57d1e5dd94d6e99741fbed2b3a75ef452a9e246eaf9752dca7092bfd00a",
+        "pt": "e4970e18c2545c69844ea2ee4f7b6ebee122d21e0ce0ffc521046e4b402a99b6",
+        "zh": "c77f79510689dc1989ccae572c753eb54c480b50dc45543b71e13a9ffdef3106",
+        "zh-tw": "b80cb0f7bdfdb51358adb4a7d91e9ea5fc2461816eb708055d1c68d37024110d"
     };
 
     for (const [locale, expectedDigest] of Object.entries(expectedDigests)) {

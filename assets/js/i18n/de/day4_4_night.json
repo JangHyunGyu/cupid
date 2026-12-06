@@ -75,7 +75,7 @@
     },
     "day4_adult_counteroffer_accept_dain": {
         "name": "Dain",
-        "text": "*Der Volleyball rutscht aus ihrer Hand und rollt über den dunklen Holzboden. Dain schnappt nach Luft, greift nach dem Vorderteil ihres schweißdurchtränkten Uniform und beugt ihren Oberkörper zu meinem Gesicht. Selbst als das Telefon in meiner Tasche klingelt, weicht Dain nicht von meinem Blick ab.* Schau mich nicht woanders an, steck deine Hand in meine Uniform. Der Schweiß zwischen meinen Brüsten – willst du ihn nicht direkt spüren?"
+        "text": "*Der Volleyball rutscht ihr aus der Hand und rollt über den dunklen Holzboden. Dain schnappt nach Luft, greift nach dem Vorderteil ihres schweißdurchtränkten Trikots und beugt den Oberkörper dicht vor mein Gesicht. Selbst als das Handy in meiner Tasche vibriert, weicht sie meinem Blick nicht aus.* Schau nicht woanders hin, schieb deine Hand unter mein Trikot. Den Schweiß zwischen meinen Brüsten – willst du ihn nicht direkt spüren?"
     },
     "day4_adult_counteroffer_accept_yuna": {
         "name": "Yuna",
@@ -84,11 +84,11 @@
     "day4_adult_night_regret_target_branch": {},
     "day4_adult_night_regret_teacher": {
         "name": "Klassenlehrerin",
-        "text": "*Spät nach Hause zurückgekehrt, schalte ich das Handy ein. Unter der Heimkehr-Erinnerung des Schul-Lernportals steht eine zusätzliche Nachricht der Klassenlehrerin. Mein Finger zögert über dem Bestätigen-Button.* Deine Heimkehr-Bestätigung ist noch nicht eingegangen. Trag bitte ein, ob du sicher zu Hause angekommen bist."
+        "text": "*Spät nach Hause zurückgekehrt, schalte ich das Handy ein. Unter der Heimkehr-Erinnerung des Schul-Lernportals steht eine zusätzliche Nachricht der Klassenlehrerin. Mein Finger zögert über dem „Bestätigen“-Feld.* Deine Heimkehr-Bestätigung ist noch nicht eingegangen. Trag bitte ein, ob du sicher zu Hause angekommen bist."
     },
     "day4_adult_night_regret_nurse": {
         "name": "Schulkrankenschwester",
-        "text": "*Spät nach Hause zurückgekehrt, schalte ich das Handy ein. Als Erstes fällt mir die Heimkehr-Meldung der Schul-Gesundheits-App ins Auge. Mein Finger, der gerade alles als in Ordnung abhaken will, stockt vor dem Bildschirm.* Ihre abendliche Heimkehr-Bestätigung steht noch aus. Bitte bestätigen Sie in der App, sobald Sie sicher zu Hause angekommen sind."
+        "text": "*Spät nach Hause zurückgekehrt, schalte ich das Handy ein. Als Erstes fällt mir die Heimkehr-Meldung der schulischen Gesundheits-App ins Auge. Mein Finger, der gerade alles als erledigt abhaken will, stockt vor dem Bildschirm.* Deine abendliche Heimkehr-Meldung steht noch aus. Bitte bestätige in der App, sobald du sicher zu Hause angekommen bist."
     },
     "day4_student_night_branch": {
         "text": "*Wieder zu Hause stelle ich meine Tasche neben dem Bett ab. Im dunklen Zimmer stecke ich das Ladekabel ins Handy und hole erst einmal Luft.*",
@@ -105,7 +105,7 @@
     },
     "wall_seo_pre_low_1": {
         "name": "{name}",
-        "text": "*Im Chat mit Seoyeon ist seit der letzten Nachricht vom Tag keine neue Benachrichtigung.*"
+        "text": "*Im Chat mit Seoyeon ist seit der letzten Nachricht vom Tag keine neue Benachrichtigung aufgetaucht.*"
     },
     "wall_seo_pre_low_1b": {
         "name": "{name}",
@@ -169,11 +169,11 @@
     },
     "wall_seo_10": {
         "name": "Seoyeon",
-        "text": "Ja. Deshalb habe ich zu Hause und in der Schule immer nur das perfekte Lächeln gezeigt. So zu tun war einfach das Leichteste, um atmen zu können."
+        "text": "Ja. Deshalb habe ich zu Hause und in der Schule immer nur das perfekte Lächeln aufgesetzt. So zu schauspielern war einfach die leichteste Art, überhaupt Luft zu bekommen."
     },
     "wall_seo_11": {
         "name": "Seoyeon",
-        "text": "Früher hat Mama mich an beiden Schultern gepackt und gesagt: „Seoyeon, wenn sogar du, unsere einzige Tochter, zusammenbrichst, ist unser Haus wirklich am Ende.“"
+        "text": "Früher hat Mama mich an beiden Schultern gepackt und gesagt: „Seoyeon, wenn sogar du, unsere einzige Tochter, zusammenbrichst, ist unsere Familie wirklich am Ende.“"
     },
     "wall_seo_11_b": {
         "name": "{name}",
@@ -209,7 +209,7 @@
         "choices": [
             "Sie in den Arm nehmen",
             "Ihr die Hand hinhalten",
-            "Du darfst weinen. Ich bringe alles in Ordnung.",
+            "Du darfst weinen. Ich regle das alles für dich.",
             "Ab jetzt sorge ich dafür, dass dir nichts mehr wehtut."
         ]
     },
@@ -219,7 +219,7 @@
     },
     "wall_seo_hug_2_b": {
         "name": "Seoyeon",
-        "text": "So mit dem ganzen Körper in jemandes Armen zu weinen, das ist wirklich lange her."
+        "text": "Mich so an jemanden anzulehnen und zu weinen, das ist wirklich lange her."
     },
     "wall_seo_hug_2_c": {
         "name": "Seoyeon",
@@ -239,7 +239,7 @@
     },
     "wall_seo_pinky_3": {
         "name": "Seoyeon",
-        "text": "Auch mitten in der Nacht ist das wirklich okay? Du meinst, ich muss es nicht aushalten und darf mich zuerst an dich hängen? *Mit feuchten Augen sieht sie auf meinen ausgestreckten Finger hinab.*"
+        "text": "Auch mitten in der Nacht – meinst du das wirklich ernst? Du meinst, ich muss es nicht aushalten und darf mich zuerst an dich klammern? *Mit feuchten Augen sieht sie auf meinen ausgestreckten Finger hinab.*"
     },
     "wall_seo_pinky_4": {
         "name": "Seoyeon",
@@ -247,7 +247,7 @@
     },
     "wall_seo_pinky_5": {
         "name": "Seoyeon",
-        "text": "Dein Versprechen vergesse ich kein einziges Zeichen lang. Daran klammere ich mich mein ganzes Leben."
+        "text": "Von deinem Versprechen vergesse ich kein einziges Wort. Daran halte ich mich mein ganzes Leben fest."
     },
     "wall_seo_pinky_5_b": {
         "name": "{name}",
@@ -326,7 +326,7 @@
     },
     "wall_seo_glimpse_2": {
         "name": "Dain",
-        "text": "Keine Sorge, ab jetzt übertreibe ich es nicht mehr beim Laufen. *Sie nimmt die Hand vom Knie, setzt zu einem Lächeln an und presst dann die Lippen zusammen, ohne die erhobene Hand senken zu können.* Kannst du mich heute Nacht nicht einfach kurz in den Arm nehmen? Allein so zu tun, als wäre alles okay, halte ich kaum noch aus. Ich hasse es, als würde ich dich festhalten, aber dich einfach weitergehen zu lassen ist noch schlimmer.",
+        "text": "Keine Sorge, ab jetzt übertreibe ich es nicht mehr beim Laufen. *Sie nimmt die Hand vom Knie, setzt zu einem Lächeln an und presst dann die Lippen zusammen, ohne die erhobene Hand senken zu können.* Kannst du mich heute Nacht nicht einfach kurz in den Arm nehmen? Allein so zu tun, als wäre alles bestens, halte ich kaum noch aus. Ich hasse es, als würde ich dich festhalten, aber dich einfach weitergehen zu lassen ist noch schlimmer.",
         "choices": [
             "Das Versprechen halten und zu Seoyeon in den Park gehen",
             "In die Turnhalle gehen und bei Dain bleiben",
@@ -336,7 +336,7 @@
     },
     "wall_seo_glimpse_4": {
         "name": "Dain",
-        "text": "*Der Volleyball rutscht aus ihrer Hand und rollt über den Holzboden. Dain atmet schwer und greift nach dem Vorderteil ihrer Uniform, während sie sich direkt zu mir lehnt. Das Telefon in meiner Tasche klingelt immer wieder mit Nachrichten von Seoyeon.* Hör auf, an andere Dinge zu denken, und steck deine Hand in meine Uniform. Der Schweiß zwischen meinen Brüsten... willst du ihn nicht direkt spüren?"
+        "text": "*Der Volleyball rutscht ihr aus der Hand und rollt über den Holzboden. Dain atmet schwer und greift nach dem Vorderteil ihres Trikots, während sie sich dicht vor mich beugt. Das Handy in meiner Tasche vibriert ununterbrochen mit Nachrichten von Seoyeon.* Hör auf, an andere Dinge zu denken, und schieb deine Hand unter mein Trikot. Den Schweiß zwischen meinen Brüsten… willst du ihn nicht direkt spüren?"
     },
     "wall_seo_yuna_tempt_1": {
         "name": "Yuna",
@@ -413,7 +413,7 @@
     },
     "wall_dain_10": {
         "name": "Dain",
-        "text": "Ah, erschreck nicht. Ist okay. Beim Schritt bin ich nur kurz umgeknickt. Wirklich nichts…"
+        "text": "Ah, erschrick nicht. Schon gut. Beim Schritt bin ich nur kurz weggeknickt. Wirklich nichts…"
     },
     "wall_dain_11": {
         "name": "{name}",
@@ -437,7 +437,7 @@
     },
     "wall_dain_14": {
         "name": "Dain",
-        "text": "Riss des vorderen Kreuzbands im rechten Knie, haben sie gesagt."
+        "text": "Vorderer Kreuzbandriss im rechten Knie, hieß es."
     },
     "wall_dain_14_b": {
         "name": "{name}",
@@ -457,7 +457,7 @@
     },
     "wall_dain_17": {
         "name": "Dain",
-        "text": "Im Prüfungsraum zog der Arzt eine Linie auf das Papier mit einem Stift. Sie sagten, dass 'Alltag' bis hierhin möglich sei, aber 'Volleyballspielerin' ist über dieser Linie, also ist mein Knie, wenn ich noch einmal springe, für immer ruiniert. Ich erinnere mich nicht mehr, was sie danach gesagt haben. Meine Ohren wurden taub."
+        "text": "Im Behandlungszimmer zog der Arzt mit dem Kugelschreiber eine Linie auf das Blatt. „Alltag“ sei bis hierhin möglich, aber „Volleyballspielerin“ liege jenseits dieser Linie – wenn ich noch einmal springe, sei mein Knie für immer hinüber. Was er danach noch sagte, weiß ich nicht mehr; mir dröhnten nur noch die Ohren."
     },
     "wall_dain_18": {
         "name": "Dain",
@@ -477,7 +477,7 @@
     },
     "wall_dain_19": {
         "name": "Dain",
-        "text": "Deshalb habe ich vor allen so getan, als wäre die Reha komplett vorbei. Dass das Knie wieder anschwoll und wehtat, habe ich niemandem gesagt. Nicht mal Mama und Papa. Ich hatte solche Angst, dass Mama wieder zusammenbricht, wie sie damals im Krankenhausflur geweint hat. Und jedes Mal, wenn die anderen lachend meinten: ‚Unsere Dain ist doch nur richtig Dain, wenn sie auf dem Feld steht!‘, habe ich erst recht kein Wort herausgebracht."
+        "text": "Deshalb habe ich vor allen so getan, als wäre die Reha komplett vorbei. Dass das Knie wieder anschwoll und wehtat, habe ich niemandem gesagt. Nicht mal Mama und Papa. Ich hatte solche Angst, dass Mama wieder zusammenbricht, wie sie damals im Krankenhausflur geweint hat. Und jedes Mal, wenn die anderen lachend meinten: „Unsere Dain ist doch nur richtig Dain, wenn sie auf dem Feld steht!“, habe ich erst recht kein Wort herausgebracht."
     },
     "wall_dain_19_b": {
         "name": "{name}",
@@ -493,7 +493,7 @@
     },
     "wall_dain_21": {
         "name": "Dain",
-        "text": "Heute tagsüber war es genauso. Beim Date hat schon das Nebeneinandergehen wehgetan, aber vor dir wollte ich auf keinen Fall schwach aussehen. Also habe ich weiter gelächelt und so getan, als wäre alles in Ordnung."
+        "text": "Heute tagsüber war es genauso. Beim Date hat schon das Nebeneinandergehen wehgetan, aber vor dir wollte ich auf keinen Fall schwach aussehen. Also habe ich weiter gelächelt und so getan, als wäre nichts."
     },
     "wall_dain_22": {
         "name": "Dain",
@@ -618,11 +618,11 @@
     },
     "wall_dain_mention_2": {
         "name": "Dain",
-        "text": "Hätte sie mich direkt gefragt, ob alles okay ist, hätte ich es einfach laut weggelacht – aber dieses wortlose Augenaufschlagen hat sich angefühlt, als hätte sie alles durchschaut."
+        "text": "Hätte sie mich direkt gefragt, ob alles gut ist, hätte ich es einfach laut weggelacht – aber dieses wortlose Anschauen fühlte sich an, als hätte sie mich komplett durchschaut."
     },
     "wall_dain_mention_3": {
         "name": "Dain",
-        "text": "Mann, heute Nacht erzähle ich echt alles Mögliche. Ist es okay, wenn wir meinem Knie zuliebe noch ein bisschen langsamer gehen? *Nachdem Dain kurz langsamer geworden ist, rückt sie dicht an meine Seite und passt ihren Schritt meinem an.*"
+        "text": "Mann, heute Nacht erzähle ich echt alles Mögliche. Können wir meinem Knie zuliebe noch ein bisschen langsamer gehen? *Nachdem Dain kurz langsamer geworden ist, rückt sie dicht an meine Seite und passt ihren Schritt meinem an.*"
     },
     "wall_dain_skin_check": {},
     "wall_dain_skin70_1": {
@@ -635,7 +635,7 @@
     },
     "wall_dain_skin70_3": {
         "name": "{name}",
-        "text": "*Sobald ich meine Arme um Dains Taille und Rücken schlinge, vergräbt sie ihr Gesicht in meinem Hals. Heiße Tränen und ein Herzschlag erreichen mich durch mein Hemd, und unsere Umarmung löst sich nicht lange.*"
+        "text": "*Sobald ich meine Arme um Dains Taille und Rücken schlinge, vergräbt sie ihr Gesicht an meinem Hals. Heiße Tränen und ein Herzschlag erreichen mich durch mein Hemd, und unsere Umarmung löst sich eine ganze Weile nicht.*"
     },
     "wall_dain_skin60_1": {
         "name": "{name}",
@@ -681,7 +681,7 @@
     },
     "wall_dain_seo_tempt_2": {
         "name": "Seoyeon",
-        "text": "Selbst wenn ich nach Hause gehe, erwartet mich dort nur Erdrückendes, das halte ich allein nicht aus. Lass mich nur heute Nacht nicht die perfekte Schulsprecherin sein, sondern vor dir einfach durchatmen. Wenn du mit mir aufs Dach kommst, lasse ich deine Hand heute Nacht nicht mehr los.",
+        "text": "Selbst wenn ich nach Hause gehe, erwartet mich dort nur Erdrückendes, das halte ich allein nicht aus. Lass mich nur heute Nacht nicht die perfekte Schülersprecherin sein, sondern vor dir einfach durchatmen. Wenn du mit mir aufs Dach kommst, lasse ich deine Hand heute Nacht nicht mehr los.",
         "choices": [
             "Dain antworten und weiter zur Turnhalle gehen",
             "Mit Seoyeon aufs Dach gehen und ihre Hand nehmen",
@@ -691,7 +691,7 @@
     },
     "wall_dain_seo_tempt_accept": {
         "name": "Seoyeon",
-        "text": "*Als die Dachterrassen-Tür sich schließt, löst Seoyeon die Knöpfe ihres Bluses und zieht mein Handgelenk zu sich. In dem Moment, als meine Handfläche ihre heiße Brust berührt, leuchtet die Nachricht von Dain, „Die Hintertür der Sporthalle ist offen“, auf dem Bildschirm in meiner Tasche auf.* Spürst du, wie mein Herz schlägt?"
+        "text": "*Als die Dachtür sich schließt, öffnet Seoyeon die Knöpfe ihrer Bluse und zieht mein Handgelenk zu sich. In dem Moment, in dem meine Handfläche ihre heiße Brust berührt, leuchtet Dains Nachricht auf dem Display in meiner Tasche auf: „Die Hintertür der Turnhalle ist offen.“* Spürst du, wie mein Herz schlägt?"
     },
     "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
@@ -836,11 +836,11 @@
     },
     "wall_yuna_skin70_2": {
         "name": "{name}",
-        "text": "*Sobald ich nicke, lehnt Yuna Schulter und Wange tief an meine Brust und flicht ihre heißen Finger zwischen meine.*"
+        "text": "*Sobald ich nicke, lehnt Yuna ihre Wange tief an meine Brust und flicht ihre Finger zwischen meine.*"
     },
     "wall_yuna_skin70_3": {
         "name": "{name}",
-        "text": "*Zwischen den dunklen Regalen spüre ich Wärme und einen Puls durch Yunas geflochtenen Hand. Wir ziehen die Wärme des anderen näher zu uns.*"
+        "text": "*Zwischen den dunklen Regalen spüre ich Wärme und einen Puls in Yunas verschränkter Hand. Wir ziehen die Nähe des anderen noch tiefer an uns.*"
     },
     "wall_yuna_skin60_1": {
         "name": "{name}",
@@ -888,7 +888,7 @@
     },
     "wall_yuna_glimpse_3_b": {
         "name": "Seoyeon",
-        "text": "Selbst wenn ich nach Hause gehe, erwartet mich dort nur Erdrückendes, das halte ich allein nicht aus. Lass mich nur heute Nacht vor dir einfach Seoyeon sein statt der Schulsprecherin. Wenn du mit mir aufs Dach kommst, lasse ich deine Hand nicht mehr los.",
+        "text": "Selbst wenn ich nach Hause gehe, erwartet mich dort nur Erdrückendes, das halte ich allein nicht aus. Lass mich nur heute Nacht vor dir einfach Seoyeon sein statt der Schülersprecherin. Wenn du mit mir aufs Dach kommst, lasse ich deine Hand nicht mehr los.",
         "choices": [
             "Yuna antworten und weiter zum Hintertor gehen",
             "Mit Seoyeon aufs Dach gehen und ihre Hand nehmen",
@@ -898,7 +898,7 @@
     },
     "wall_yuna_glimpse_4": {
         "name": "Seoyeon",
-        "text": "*Als die Dachterrassen-Tür sich schließt, löst Seoyeon die Knöpfe ihres Bluses und zieht mein Handgelenk zu sich. In dem Moment, als meine Handfläche ihre heiße Brust berührt, ertönt eine weitere Nachricht von Yuna in meiner Tasche.* Spürst du, wie mein Herz schlägt?"
+        "text": "*Als die Dachtür sich schließt, öffnet Seoyeon die Knöpfe ihrer Bluse und zieht mein Handgelenk zu sich. In dem Moment, in dem meine Handfläche ihre heiße Brust berührt, ertönt eine weitere Nachricht von Yuna in meiner Tasche.* Spürst du, wie mein Herz schlägt?"
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
@@ -906,7 +906,7 @@
     },
     "wall_yuna_dain_tempt_2": {
         "name": "Dain",
-        "text": "Keine Sorge, ab jetzt übertreibe ich es nicht mehr beim Laufen. Komm einfach kurz her und nimm mich in den Arm. Heute Nacht schaffe ich es kaum, allein so zu tun, als wäre alles gut.",
+        "text": "Keine Sorge, ab jetzt übertreibe ich es nicht mehr beim Laufen. Komm einfach kurz her und nimm mich in den Arm. Heute Nacht schaffe ich es kaum, allein so zu tun, als wäre nichts.",
         "choices": [
             "Yuna antworten und weiter zum Hintertor gehen",
             "In die Turnhalle gehen und bei Dain bleiben",
@@ -916,7 +916,7 @@
     },
     "wall_yuna_dain_tempt_accept": {
         "name": "Dain",
-        "text": "*Der Ball rutscht ihr aus der Hand und rollt über den Holzboden. Dain beruhigt ihren keuchenden Atem, zieht den Vorderteil ihrer Uniform und lehnt sich zu mir. Yunas Name erscheint immer wieder auf dem Handy-Bildschirm.* Schau nirgendwo anders hin. Leg deine Hand in meine Uniform. Willst du nicht den Schweiß zwischen meinen Brüsten spüren?"
+        "text": "*Der Ball rutscht ihr aus der Hand und rollt über den Holzboden. Dain holt keuchend Luft, zieht den Saum ihres Trikots herunter und beugt sich dicht vor mich. Yunas Name leuchtet immer wieder auf dem Handydisplay auf.* Schau nirgendwo anders hin. Schieb deine Hand unter mein Trikot. Willst du nicht den Schweiß zwischen meinen Brüsten spüren?"
     },
     "day4_night_regret": {
         "name": "{name}",
@@ -980,7 +980,7 @@
     },
     "night_nurse_msg_3": {
         "name": "Schulkrankenschwester",
-        "text": "*Hinweis des Krankenzimmers* Wenn du ein weiteres Gespräch brauchst, reserviere die Zeit bitte morgen vor Beginn der Schulveranstaltung. Dazu kannst du die Klassenlehrerin oder die Wee-Class-Beratung wählen."
+        "text": "*Hinweis des Krankenzimmers* Wenn du ein weiteres Gespräch brauchst, reserviere dir die Zeit bitte morgen vor Beginn der Schulveranstaltung. Dazu kannst du die Klassenlehrerin oder die schulische Beratungsstelle wählen."
     },
     "wall_seo_freetalk": {
         "name": "Seoyeon",
@@ -1115,7 +1115,7 @@
     "day4_temptation_seoyeon_freetalk": {
         "name": "Seoyeon",
         "text": "*Ohne meine Hand von ihrer nackten Brust zu lassen, atmet sie heiß aus.* Zieh die Hand nicht weg. Du hast dich doch gerade entschieden.",
-        "precedingHistory": "*Die Dachluke fällt zu. Seoyeon öffnet lautlos die Bluse, nimmt mein Handgelenk und zieht es zu sich. In dem Moment, in dem die Handfläche durch den offenen Kragen ihre nackte Brust berührt, legt sie ihre Hand darüber.* Spürst du, wie mein Herz schlägt?",
+        "precedingHistory": "*Die Dachtür fällt zu. Seoyeon öffnet lautlos die Bluse, nimmt mein Handgelenk und zieht es zu sich. In dem Moment, in dem die Handfläche durch den offenen Kragen ihre nackte Brust berührt, legt sie ihre Hand darüber.* Spürst du, wie mein Herz schlägt?",
         "context": "Am vierten Abend hat der Protagonist Seoyeons Einladung angenommen. Die beiden sind allein auf dem Dach. Gerade hat Seoyeon das Handgelenk des Protagonisten genommen, die Hand auf ihre nackte Brust gelegt, sie mit der eigenen bedeckt und gefragt, ob er ihr Herz schlagen spürt. Diese Hand liegt noch dort. In dieser Szene prüft Seoyeon mit leiser Stimme die Hand auf ihrer Brust und führt sie weiter, wenn sie nicht weggezogen wird. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
         "personality": "Bewahre die ruhige Stimme über der Hand auf ihrer Brust. Wird sie nicht weggezogen, führe sie weiter. Schreie keine Forderungen und werde nicht jemand anders. Leugne diesen Kontakt nicht."
     },
@@ -1194,7 +1194,7 @@
     },
     "forced_violation_day4_after_haeun": {
         "name": "Haeun",
-        "text": "*Kreidebleich weicht Haeun einen Schritt zurück und umklammert ihr Schülerratsarmband.* Kommen Sie mir nicht näher. Ich rufe sofort eine Lehrkraft.",
+        "text": "*Kreidebleich weicht Haeun einen Schritt zurück und umklammert ihr Schülerratsarmband.* Komm mir nicht näher. Ich rufe sofort eine Lehrkraft.",
         "choices": [
             "Mein Fehlverhalten eingestehen und Abstand halten.",
             "Behaupten, es sei ein Missverständnis gewesen."

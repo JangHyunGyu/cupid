@@ -1,7 +1,7 @@
 {
     "night_start": {
         "name": "{name}",
-        "text": "*De retour à la maison, je suspends sur un cintre mon nouvel uniforme encore peu familier et m’allonge sur le matelas.*"
+        "text": "*De retour à la maison, je suspends sur un cintre mon nouvel uniforme auquel je ne suis pas encore habitué et je m'allonge sur le lit.*"
     },
     "night_start_3": {
         "name": "{name}",
@@ -13,7 +13,7 @@
     },
     "night_msg_seo_2": {
         "name": "{name}",
-        "text": "La brise était fraîche et le bento délicieux. *J’écris une courte réponse et l’envoie.*"
+        "text": "La brise était fraîche et le bento délicieux. *J'écris une courte réponse et l'envoie.*"
     },
     "night_msg_seo_3": {
         "name": "Seoyeon",
@@ -21,7 +21,7 @@
     },
     "night_msg_seo_4": {
         "name": "Seoyeon",
-        "text": "C'est le service spécial pour l'élève transféré."
+        "text": "C'est le service spécial pour le nouveau."
     },
     "night_msg_seo_5": {
         "name": "{name}",
@@ -45,11 +45,11 @@
     },
     "night_msg_dain_2": {
         "name": "Dain",
-        "text": "Demain midi, c'est la revanche, sans discussion. Prépare-toi haha"
+        "text": "Demain midi, c'est la revanche d'office. Prépare-toi haha"
     },
     "night_msg_dain_3": {
         "name": "Dain",
-        "text": "Ah, plus je pense à ce que m'a coûté le pain soboro aujourd'hui, plus ça me fait mal. Sérieux !"
+        "text": "Ah, plus je repense à ce que m'a coûté le pain soboro aujourd'hui, plus ça me reste en travers de la gorge, sérieux !"
     },
     "night_msg_dain_4": {
         "name": "{name}",
@@ -58,7 +58,7 @@
     "night_hidden_check": {},
     "night_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*Au moment de fermer la messagerie, une notification de l'application du lycée s'affiche. Sous l'annonce de classe figure une note de la professeure principale : « Pensez à apporter le manuel de maths demain en 1re heure. Quant au nouvel élève arrivé aujourd'hui, inutile de forcer, prends ton temps pour t'adapter. »*"
+        "text": "*Au moment de fermer la messagerie, une notification de l'application du lycée s'affiche. Sous l'annonce de classe figure une note de la professeure principale : « Pensez à apporter le manuel de maths demain en 1re heure. Quant au nouvel élève arrivé aujourd'hui, ne te mets pas la pression et prends le temps de t'adapter. »*"
     },
     "night_hidden_homeroom_2": {
         "name": "{name}",
@@ -70,7 +70,7 @@
     },
     "night_hidden_nurse_2": {
         "name": "{name}",
-        "text": "*En repensant aux conseils de l’infirmière cet après-midi, je me lève servir un verre d’eau que je pose près de mon lit.*"
+        "text": "*En repensant aux conseils de l'infirmière cet après-midi, je me lève me servir un verre d'eau que je pose près de mon lit.*"
     },
     "night_late_transition": {},
     "night_late_branch": {
@@ -111,7 +111,7 @@
     },
     "night_dain_late_2": {
         "name": "Dain",
-        "text": "Ne fais pas la grasse mat’ demain matin et arrive tôt en classe, premier arrivé premier servi"
+        "text": "Ne fais pas la grasse mat' demain matin et arrive tôt en classe, je prends le premier arrivé, premier servi"
     },
     "night_dain_late_3": {
         "name": "Dain",
@@ -127,7 +127,7 @@
     },
     "night_end_1": {
         "name": "{name}",
-        "text": "*Repensant tour à tour aux visages croisés en ce premier jour, je pose mon téléphone verrouillé près de l’oreiller.*"
+        "text": "*Repensant tour à tour aux visages croisés en ce premier jour, je pose mon téléphone verrouillé près de l'oreiller.*"
     },
     "night_end_3": {
         "name": "{name}",
@@ -183,7 +183,7 @@
     },
     "forced_violation_day1_after_teacher": {
         "name": "Professeure principale",
-        "text": "*Son expression se durcit froidement tandis qu'elle pose une limite nette.* Ton comportement vient de dépasser les bornes pour un élève. N'approche plus. Cette affaire sera traitée selon le règlement de l'école.",
+        "text": "*Son expression se durcit froidement tandis qu'elle pose une limite nette.* Ton comportement vient de dépasser les bornes pour un élève. N'approche plus. Cette affaire sera traitée selon le règlement du lycée.",
         "choices": [
             "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
             "Essayer d'expliquer qu'il s'agissait d'un malentendu."
@@ -191,7 +191,7 @@
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Professeure principale",
-        "text": "*Elle reprend brièvement son souffle et parle d'un ton ferme.* J'ai pris note de tes excuses. Cela dit, les démarches nécessaires suivront la règle. Rentre pour aujourd'hui."
+        "text": "*Elle reprend brièvement son souffle et parle d'un ton ferme.* J'ai pris note de tes excuses. Cela dit, les démarches nécessaires suivront la procédure réglementaire. Rentre pour aujourd'hui."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Professeure principale",

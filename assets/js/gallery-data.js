@@ -2998,21 +2998,68 @@ GalleryData.getExpressionRequirement = function (charId, expression) { var __oc8
     if (index < 0) return 100;
     return baseExpressions.length <= 1 ? 0 : Math.round(index / (baseExpressions.length - 1) * 100);
 };
-GalleryData.resolveOutfitExpression = function (scene, rawPath) { var __oc10, __oc11, __oc12, __oc13;
-    const scenePortrait = String(((scene === null || scene === void 0 ? void 0 : scene.character)) || (((__oc11 = (__oc10 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc10 === void 0 ? void 0 : __oc10.center) === null || __oc11 === void 0 ? void 0 : __oc11.src)) || (((__oc12 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc12 === void 0 ? void 0 : __oc12.center)) || '');
-    const outfit = scenePortrait.match(/(?:^|\/)(seyoun|yuna|dain|nurse)_(date|home)_[^/?]+\.(?:png|webp)(?:\?.*)?$/i);
-    if (!outfit) return rawPath;
-    const charId = outfit[1].toLowerCase();
-    const outfitKey = outfit[2].toLowerCase();
-    const available = (((__oc13 = this.OUTFIT_EXPRESSIONS[charId]) === null || __oc13 === void 0 ? void 0 : __oc13[outfitKey]));
-    if (!available || !available.length) return rawPath;
-    const rawFile = String(rawPath || '').split('?')[0].split('/').pop() || '';
-    const expression = rawFile
+GalleryData._unwrapMediaAssetPath = function (rawPath) {
+    let text = String(rawPath || '').trim();
+    if (!text) return '';
+    if (text.includes('/api/media?')) {
+        const match = text.match(/[?&]asset=([^&#]+)/i);
+        if (!match) return '';
+        try {
+            text = decodeURIComponent(match[1].replace(/\+/g, ' '));
+        } catch (_) {
+            text = match[1];
+        }
+    }
+    return text.split('?')[0].split('#')[0].replace(/\\/g, '/').replace(/^\/+/, '');
+};
+GalleryData.parseOutfitAsset = function (rawPath) {
+    const clean = this._unwrapMediaAssetPath(rawPath);
+    if (!clean) return null;
+    const canonical = clean.match(/^assets\/characters\/(seoyeon|seyoun|yuna|dain|nurse)\/outfits\/(date|home)\/expressions\/([a-z0-9_]+)\/(\d{2})\/sprite\.(?:png|webp)$/i);
+    if (canonical) {
+        const rawChar = canonical[1].toLowerCase();
+        return {
+            charId: rawChar === 'seoyeon' ? 'seyoun' : rawChar,
+            outfitKey: canonical[2].toLowerCase(),
+            expression: canonical[3].toLowerCase()
+        };
+    }
+    const legacy = clean.match(/(?:^|\/)(seoyeon|seyoun|yuna|dain|nurse)_(date|home)_([a-z0-9_]+?)(?:_(\d{2}))?\.(?:png|webp)$/i);
+    if (!legacy) return null;
+    const rawChar = legacy[1].toLowerCase();
+    return {
+        charId: rawChar === 'seoyeon' ? 'seyoun' : rawChar,
+        outfitKey: legacy[2].toLowerCase(),
+        expression: legacy[3].toLowerCase()
+    };
+};
+GalleryData.isCasualOutfitAsset = function (rawPath) {
+    return Boolean(this.parseOutfitAsset(rawPath));
+};
+GalleryData.extractExpressionFromPath = function (rawPath) {
+    const clean = this._unwrapMediaAssetPath(rawPath);
+    if (!clean) return 'normal';
+    const canonical = clean.match(/^assets\/characters\/[a-z0-9_]+\/(?:(?:outfits\/[a-z0-9_]+\/)?expressions\/([a-z0-9_]+)|(?:poses|special)\/([a-z0-9_]+))\/\d{2}\/sprite\.(?:png|webp)$/i);
+    if (canonical) {
+        return (canonical[1] || canonical[2] || 'normal').toLowerCase();
+    }
+    const rawFile = clean.split('/').pop() || '';
+    return rawFile
         .replace(/^[^_]+_/, '')
         .replace(/^(?:date|home)_/i, '')
         .replace(/\.(?:png|webp)$/i, '')
         .replace(/_[0-9]{2}$/, '')
-        .toLowerCase();
+        .toLowerCase() || 'normal';
+};
+GalleryData.resolveOutfitExpression = function (scene, rawPath) { var __oc10, __oc11, __oc12, __oc13;
+    const scenePortrait = String(((scene === null || scene === void 0 ? void 0 : scene.character)) || (((__oc11 = (__oc10 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc10 === void 0 ? void 0 : __oc10.center) === null || __oc11 === void 0 ? void 0 : __oc11.src)) || (((__oc12 = scene === null || scene === void 0 ? void 0 : scene.characters) === null || __oc12 === void 0 ? void 0 : __oc12.center)) || '');
+    const outfit = this.parseOutfitAsset(scenePortrait);
+    if (!outfit) return rawPath;
+    const charId = outfit.charId;
+    const outfitKey = outfit.outfitKey;
+    const available = (((__oc13 = this.OUTFIT_EXPRESSIONS[charId]) === null || __oc13 === void 0 ? void 0 : __oc13[outfitKey]));
+    if (!available || !available.length) return rawPath;
+    const expression = this.extractExpressionFromPath(rawPath);
     const alternatives = {
         angry: available.includes('worried') ? 'worried' : 'bored',
         pout: 'sad',

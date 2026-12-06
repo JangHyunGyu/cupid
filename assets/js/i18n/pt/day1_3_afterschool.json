@@ -89,7 +89,7 @@
     },
     "after_miss_dain_2": {
         "name": "Dain",
-        "text": "Ei, transferido! Olha para a frente!"
+        "text": "Ei, novato! Olha pra frente!"
     },
     "after_miss_dain_3": {
         "name": "Dain",
@@ -225,7 +225,7 @@
     },
     "after_homeroom_choice_trap": {
         "name": "Professora",
-        "text": "*Ela pega o bloco de anotações e o levanta.* Isso não é tratamento especial. É uma verificação normal, como sua professora regente. Se você não se sentir confortável, podemos parar por hoje."
+        "text": "*Ela pega a prancheta e a levanta.* Isso não é tratamento especial. É uma verificação normal, como sua professora da turma. Se você não se sentir confortável, podemos parar por hoje."
     },
     "after_homeroom_ok": {
         "name": "Professora",
@@ -285,7 +285,7 @@
     },
     "after_homeroom_honest_choice2": {
         "name": "{name}",
-        "text": "*Depois de empurrar a lata de suco para mim, a professora puxa um pouco a cadeira e cruza o olhar com o meu.*",
+        "text": "*Depois de empurrar a lata de suco para mim, a professora puxa um pouco a cadeira e olha nos meus olhos.*",
         "choices": [
             "Se é preocupação, basta dizer que é preocupação",
             "Então, da próxima vez também vou querer suco, professora.",
@@ -303,7 +303,7 @@
     },
     "after_homeroom_honest_choice2b": {
         "name": "Professora",
-        "text": "*Ela aponta com a ponta da caneta-tinteiro para a porta do corredor.* Não cria muita expectativa, é só suco de latinha da máquina ali fora da porta."
+        "text": "*Ela aponta com a caneta-tinteiro para a porta do corredor.* Não cria muita expectativa, é só suco de latinha da máquina ali fora da porta."
     },
     "after_homeroom_honest_choice2b_b": {
         "name": "{name}",
@@ -341,7 +341,7 @@
     },
     "after_hidden_nurse_intro": {
         "name": "{name}",
-        "text": "*Uma tontura repentina me faz parar, com a mão apoiada na parede do corredor. A placa do consultório da enfermeira na porta ao meu lado aparece.*"
+        "text": "*Uma tontura repentina me faz parar, com a mão apoiada na parede do corredor. Bem ao lado, aparece a placa da enfermaria em cima da porta.*"
     },
     "after_hidden_nurse_choice": {
         "name": "{name}",
@@ -371,7 +371,7 @@
     },
     "after_nurse_enter_1": {
         "name": "{name}",
-        "text": "*Ao abrir a porta, um leve aroma de sabonete se mistura ao cheiro de antisséptico. Uma professora de jaleco branco me olha por trás dos óculos.* Com licença."
+        "text": "*Ao abrir a porta, um leve aroma de sabonete se mistura ao cheiro de antisséptico. Uma mulher de jaleco branco me olha por trás dos óculos.* Com licença."
     },
     "after_nurse_enter_2": {
         "name": "Enfermeira",
@@ -427,11 +427,11 @@
     },
     "after_nurse_enter_7_d": {
         "name": "{name}",
-        "text": "Um copo de água morna já basta."
+        "text": "Um copo de água natural já tá bom."
     },
     "after_nurse_enter_choice": {
         "name": "{name}",
-        "text": "*Por trás da cortina branca meio fechada, vê-se a silhueta da enfermeira virando a ficha, tirando os óculos e pressionando de leve os olhos.*",
+        "text": "*Por trás da cortina branca meio fechada, dá pra ver a silhueta da enfermeira virando a ficha, tirando os óculos e pressionando de leve os olhos.*",
         "choices": [
             "A senhora parece mais cansada do que eu",
             "A enfermaria é bem silenciosa.",
@@ -448,7 +448,7 @@
     },
     "after_nurse_enter_8": {
         "name": "Enfermeira",
-        "text": "Não force pra continuar falando. Na tontura, respiração e resposta vão meio tempo mais devagar."
+        "text": "Não precisa se esforçar pra falar muito. Quando der tontura, só respira devagar e descansa."
     },
     "after_nurse_enter_8_b": {
         "name": "{name}",
@@ -460,7 +460,7 @@
     },
     "after_nurse_enter_8_d": {
         "name": "{name}",
-        "text": "*Eu seguro um gole de água na boca e olho ao redor do consultório da enfermeira. Um vaso de planta do tamanho da palma da mão fica no canto, perto da janela iluminada pelo pôr do sol.*"
+        "text": "*Tomo um gole de água e olho ao redor da enfermaria. Um vaso de planta do tamanho da palma da mão fica no canto, perto da janela iluminada pelo pôr do sol.*"
     },
     "after_nurse_enter_9_b": {
         "name": "{name}",
@@ -476,7 +476,7 @@
     },
     "after_nurse_enter_9_e": {
         "name": "{name}",
-        "text": "*Os dedos finos da enfermeira tocam o puxador da gaveta entreaberta da mesa e o soltam sem chegar a fechá-la.*"
+        "text": "*Os dedos finos da enfermeira tocam o puxador da gaveta entreaberta da mesa e o soltam sem fechar.*"
     },
     "after_nurse_enter_10": {
         "name": "Enfermeira",
@@ -492,7 +492,7 @@
     },
     "after_nurse_enter_11": {
         "name": "Enfermeira",
-        "text": "Que alívio. Se você ficar tonto, passe aqui a qualquer hora. Só saiba que se você aguentar sozinho te bravamente e chegar atrasado, eu vou te repreender."
+        "text": "Que alívio. Se você ficar tonto, passe aqui a qualquer hora. Só não vai bancar o teimoso, aguentar sozinho e aparecer tarde demais — aí vai levar bronca."
     },
     "after_nurse_enter_11_b": {
         "name": "{name}",
@@ -504,7 +504,7 @@
     },
     "after_nurse_enter_11_d": {
         "name": "{name}",
-        "text": "*Levanto-me da beira da cama e entrego o copo de papel vazio; a enfermeira pega e pousa sobre a mesa.*"
+        "text": "*Me levanto da beira da cama e entrego o copo de papel vazio; a enfermeira pega e pousa sobre a mesa.*"
     },
     "after_nurse_enter_11_e": {
         "name": "{name}",
@@ -520,7 +520,7 @@
     },
     "after_nurse_enter_11_h": {
         "name": "Enfermeira",
-        "text": "Quando o barulho da sala ficar demais, avise seu professor regente e venha descansar aqui."
+        "text": "Quando o barulho da sala ficar demais, avise sua professora e venha descansar aqui."
     },
     "after_nurse_enter_11_i": {
         "name": "{name}",
@@ -529,7 +529,7 @@
     "after_nurse_enter_11_j": {},
     "after_nurse_enter_11_k": {
         "name": "Enfermeira",
-        "text": "Ah, verdade, o transferido."
+        "text": "Ah, é mesmo, novato."
     },
     "after_nurse_enter_11_l": {
         "name": "Enfermeira",
@@ -559,6 +559,6 @@
     },
     "after_nurse_enter_trap": {
         "name": "Enfermeira",
-        "text": "Quando não tem alunos, ainda preciso preencher registros e conferir o estoque de remédios. A sala estar quieta não quer dizer que eu esteja descansando."
+        "text": "Quando não tem alunos, ainda preciso preencher registros e conferir o estoque de remédios. Só porque a sala tá quieta não quer dizer que eu esteja à toa."
     }
 }

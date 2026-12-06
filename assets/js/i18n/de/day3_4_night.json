@@ -74,7 +74,7 @@
     },
     "night3_faithful_reflect_2_c": {
         "name": "{name}",
-        "text": "*Die Graffiti, die Sojeongs Schreibtisch bedeckten, flackern in meinem Kopf auf, zusammen mit den Morgen, an denen ich abgewandt habe.*"
+        "text": "*Die Schmierereien auf Sojeongs Schreibtisch flackern in meinem Kopf auf, zusammen mit den Morgen, an denen ich weggeschaut habe.*"
     },
     "night3_faithful_reflect_2_d": {
         "name": "{name}",
@@ -86,7 +86,7 @@
     },
     "night3_faithful_reflect_3_b": {
         "name": "{name}",
-        "text": "*Der einzige Weg, die Entschuldigung für die ich Sojeong nie ausgesprochen habe, wiedergutzumachen, ist, ehrlich zu der Person neben mir zu sein.*"
+        "text": "*Die Entschuldigung, die ich Sojeong schuldig geblieben bin, kann ich ihr nicht mehr aussprechen. Stattdessen will ich dem Menschen, der jetzt neben mir ist, nichts verheimlichen.*"
     },
     "night3_faithful_reflect_4": {
         "name": "{name}",
@@ -145,7 +145,7 @@
     },
     "night3_cheat_msg_dain_1": {
         "name": "Dain",
-        "text": "haha, das von heute Mittag. Ich wünschte, das wäre nur ein Witz gewesen, um mich zu necken."
+        "text": "Haha, das von heute Mittag. Ich wünschte, das wäre nur ein Witz gewesen, um mich zu necken."
     },
     "night3_cheat_msg_7": {
         "name": "Yuna",
@@ -210,7 +210,7 @@
     },
     "night3_nightmare_end_3": {
         "name": "{name}",
-        "text": "*Noch wach nach drei Uhr morgens, schließe ich die Messaging-App und lege meinen Daumen auf Sojeongs Foto in der Galerie.*"
+        "text": "*Es ist schon nach drei Uhr morgens, und ich bin immer noch wach. Ich schließe den Messenger und lege meinen Daumen auf Sojeongs Foto in der Galerie.*"
     },
     "night3_cheat_reflect_2": {
         "name": "{name}",
@@ -306,7 +306,7 @@
     },
     "forced_violation_day3_after_haeun": {
         "name": "Haeun",
-        "text": "*Mit blassem Gesicht weicht sie zurück und umklammert ihr Schülerratsarmband.* Kommen Sie bitte nicht näher. Ich gehe jetzt sofort ins Lehrerzimmer und rufe eine Lehrkraft.",
+        "text": "*Mit blassem Gesicht weicht sie zurück und umklammert ihr Schülerratsarmband.* Komm bitte nicht näher. Ich gehe jetzt sofort ins Lehrerzimmer und rufe eine Lehrkraft.",
         "choices": [
             "Mein Fehlverhalten eingestehen und Abstand halten.",
             "Behaupten, es sei ein Missverständnis gewesen."
@@ -314,11 +314,11 @@
     },
     "forced_violation_day3_haeun_apologize": {
         "name": "Haeun",
-        "text": "*Statt zu antworten weicht sie rückwärts Richtung Lehrerzimmer zurück.* Kommen Sie nicht näher."
+        "text": "*Statt zu antworten weicht sie rückwärts Richtung Lehrerzimmer zurück.* Komm nicht näher."
     },
     "forced_violation_day3_haeun_excuse": {
         "name": "Haeun",
-        "text": "Das ist kein Missverständnis. Folgen Sie mir auf keinen Fall. *Sie hält Abstand, öffnet hastig die Tür zum Lehrerzimmer und geht hinein.*"
+        "text": "Das ist kein Missverständnis. Folg mir auf keinen Fall. *Sie hält Abstand, öffnet hastig die Tür zum Lehrerzimmer und geht hinein.*"
     },
     "forced_violation_day3_after_nurse": {
         "name": "Schulkrankenschwester",

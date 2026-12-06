@@ -5,7 +5,7 @@
     },
     "lunch3_start_2_b": {
         "name": "Dain",
-        "text": "Posso provar este omelete enrolado primeiro, né? Só uma provinha! *Os hashis de Dain chegam um instante antes dos de Yuna. Antes de pegar os seus, Seoyeon observa Dain em silêncio do outro lado.*"
+        "text": "Posso provar esta omelete enrolada primeiro, né? Só uma provinha! *Os hashis de Dain chegam um instante antes dos de Yuna. Antes de pegar os seus, Seoyeon observa Dain em silêncio do outro lado.*"
     },
     "lunch3_meal_1": {
         "name": "Dain",
@@ -21,7 +21,7 @@
     },
     "lunch3_meal_4": {
         "name": "{name}",
-        "text": "Não fica dando nota fria no acompanhamento do almoço dos outros."
+        "text": "*Seoyeon pega um pedaço de omelete enrolada da minha marmita e prova.* Não pretendo monopolizar o almoço de ninguém. O tempero está bom, mas o formato desmanchou um pouco. Seis pontos."
     },
     "lunch3_meal_5": {
         "name": "Seoyeon",
@@ -57,7 +57,7 @@
             "Dar pra Seoyeon",
             "Dar pra Dain",
             "Dar pra Yuna",
-            "Dividir entre todas"
+            "Dividir entre todo mundo"
         ]
     },
     "lunch3_give_seo_1": {
@@ -75,15 +75,15 @@
     "lunch3_seo_skin_check": {},
     "lunch3_seo_skin_1": {
         "name": "Seoyeon",
-        "text": "Espere, tem algo perto da sua boca. Não se mexa. *Seoyeon se inclina, pega meu queixo e remove o grão de arroz ao lado dos meus lábios.*"
+        "text": "Espera, tem um negócio perto da sua boca. Não se mexe. *Seoyeon se inclina, pega meu queixo e remove o grão de arroz ao lado dos meus lábios.*"
     },
     "lunch3_seo_skin_2": {
         "name": "Seoyeon",
-        "text": "*O dedo de Seoyeon fica demorando no canto dos meus lábios.* Tenha um pouco mais de cuidado na frente dos outros. Eu não consigo limpar seu rosto toda vez."
+        "text": "*O dedo de Seoyeon fica demorando no canto dos meus lábios.* Toma um pouco mais de cuidado na frente dos outros. Eu não consigo limpar seu rosto toda vez."
     },
     "lunch3_seo_skin_3": {
         "name": "Seoyeon",
-        "text": "Ah, meus hashis. Eu vou pegar, então fique parado. *Enquanto ela pega os hashis caídos, Seoyeon esconde a orelha avermelhada atrás do cabelo.*"
+        "text": "Ah, meus hashis. Eu vou pegar, então fica parado. *Enquanto ela pega os hashis caídos, Seoyeon esconde a orelha avermelhada atrás do cabelo.*"
     },
     "lunch3_give_seo_2": {
         "name": "Dain",
@@ -138,11 +138,11 @@
     "lunch3_dain_skin_check": {},
     "lunch3_dain_skin_1": {
         "name": "Dain",
-        "text": "Você me deu algo tão gostoso. Posso te dar um abraço? *Dain se levanta de seu assento e se encolhe em mim, me puxando pelo pescoço antes mesmo de ouvir minha resposta.*"
+        "text": "Você me deu algo tão gostoso. Posso te dar um abraço? *Dain se levanta da cadeira e se joga em cima de mim, me abraçando pelo pescoço antes mesmo de ouvir minha resposta.*"
     },
     "lunch3_dain_skin_3": {
         "name": "Dain",
-        "text": "*Através das roupas esportivas dela, o calor e o batimento cardíaco de Dain passam para mim. Ela se afasta e coça a bochecha.* Agora que eu te abrace primeiro, isso é muito mais embaraçoso do que eu pensei."
+        "text": "*Através das roupas esportivas dela, o calor e o batimento cardíaco de Dain passam para mim. Ela se afasta e coça a bochecha.* Agora que eu mesma abracei primeiro, fiquei com muito mais vergonha do que achei!"
     },
     "lunch3_give_dain_2": {
         "name": "Seoyeon",
@@ -168,7 +168,7 @@
     "lunch3_yuna_skin_check": {},
     "lunch3_yuna_skin_1": {
         "name": "Yuna",
-        "text": "É um agradecimento. Pega. *Debaixo da mesa, no momento em que Yuna me entrega o bilhete, seus dedos frios envolve minha palma.*"
+        "text": "É um agradecimento. Pega. *Debaixo da mesa, no momento em que Yuna me entrega o bilhete, os dedos frios dela envolvem a minha palma.*"
     },
     "lunch3_yuna_skin_2": {
         "name": "Yuna",
@@ -258,11 +258,11 @@
     },
     "lunch3_expose_9_witness": {
         "name": "Yuna",
-        "text": "Já tinha achado estranho você assentir para as duas desde de manhã. Então deixou as duas presas."
+        "text": "Já tinha achado estranho você assentir para as duas desde manhã. Então deixou as duas presas."
     },
     "lunch3_expose_10": {
         "name": "{name}",
-        "text": "*Um hashi de metal, de alguém, bate na tampa da marmita e solta um som metálico e frio. Ninguém pega esse hashi.*"
+        "text": "*Um dos hashis de metal cai na tampa da marmita com um tilintar seco. Ninguém pega.*"
     },
     "lunch3_expose_10_dy": {
         "name": "Seoyeon",
@@ -368,7 +368,7 @@
     },
     "lunch3_expose_run_2": {
         "name": "{name}",
-        "text": "*Da sala de aula eu só ouço cadeiras arrastando. Ninguém me segue para fora. Durante toda a aula da tarde, debaixo da mesa eu continuo ligando e desligando a tela do meu celular.*"
+        "text": "*Da sala de aula eu só ouço cadeiras arrastando. Ninguém me segue para fora. Durante toda a aula da tarde, debaixo da carteira, passo o tempo acendendo e apagando a tela do celular.*"
     },
     "lunch3_share_1": {
         "name": "{name}",
@@ -454,7 +454,7 @@
     },
     "lunch3_give_seo_dain_neg": {
         "name": "{name}",
-        "text": "*Dain leva só a garrafa e sai pro corredor. Não solta nem um tchau.*"
+        "text": "*Dain leva só a garrafa e sai pro corredor. Não diz nem um tchau.*"
     },
     "lunch3_give_seo_yuna_neg": {
         "name": "{name}",
@@ -462,7 +462,7 @@
     },
     "lunch3_give_dain_seo_neg": {
         "name": "{name}",
-        "text": "*Seoyeon fecha a tampa da marmita e sai da sala, com só o livro de chamada abraçado no braço.*"
+        "text": "*Seoyeon fecha a tampa da marmita e sai da sala, com só o diário de classe abraçado no braço.*"
     },
     "lunch3_give_dain_yuna_neg": {
         "name": "{name}",

@@ -5,11 +5,11 @@
     },
     "start_again": {
         "name": "{name}",
-        "text": "*Talvez por ter dormido mal e saído sem café da manhã, tudo gira um pouco diante dos meus olhos. Apoio-me no pilar do portão e espero o embrulho no estômago passar.*"
+        "text": "*Talvez por ter dormido mal e saído sem café da manhã, tudo gira um pouco diante dos meus olhos. Me apoio no pilar do portão e espero o embrulho no estômago passar.*"
     },
     "start_3": {
         "name": "{name}",
-        "text": "*O telefone no meu bolso vibra uma vez. Eu olho para os nomes familiares no antigo grupo de bate-papo da escola e desligo a tela silenciosamente.*"
+        "text": "*O celular no meu bolso vibra rápido. Olho para os nomes conhecidos no grupo da minha antiga escola e apago a tela em silêncio.*"
     },
     "name_input_scene": {
         "name": "Sistema",
@@ -41,11 +41,11 @@
     },
     "seoyeon_meet_6": {
         "name": "{name}",
-        "text": "Um tour particular com a presidente do grêmio logo no primeiro dia? Que recepção generosa."
+        "text": "Ter a presidente do grêmio me guiando logo no primeiro dia... Que tratamento VIP, hein."
     },
     "seoyeon_meet_7": {
         "name": "Seoyeon",
-        "text": "Não se ache tanto. Se você se perder e chegar atrasado na chamada, só vai sobrar mais trabalho pra mim."
+        "text": "Não vai se achando. Se você se perder e chegar atrasado na chamada, só vai sobrar mais trabalho pra mim."
     },
     "seoyeon_meet_8": {
         "name": "Seoyeon",
@@ -62,7 +62,7 @@
     },
     "choice_dismiss_1": {
         "name": "Seoyeon",
-        "text": "É o primeiro dia. Você realmente acha a sala sozinho, {name}? *Ela para e vira a cabeça pela metade para me olhar.*"
+        "text": "É o primeiro dia. Você consegue mesmo achar a sala sozinho, {name}? *Ela para e se vira para me olhar.*"
     },
     "choice_dismiss_2": {
         "name": "Seoyeon",
@@ -74,7 +74,7 @@
     },
     "choice_flirt_1": {
         "name": "{name}",
-        "text": "*Seoyeon para, vira-se para trás e abre um sorriso leve nos olhos por trás dos óculos.*"
+        "text": "*Seoyeon para, se vira e abre um sorriso leve nos olhos por trás dos óculos.*"
     },
     "choice_flirt_2": {
         "name": "Seoyeon",
@@ -86,7 +86,7 @@
     },
     "choice_flirt_4": {
         "name": "Seoyeon",
-        "text": "Bom, pelo visto você ainda nem pegou o clima da escola e já está bem confiante."
+        "text": "Olha só, nem pegou o ritmo da escola ainda e já tá cheio de confiança."
     },
     "choice_flirt_5": {
         "name": "{name}",
@@ -94,7 +94,7 @@
     },
     "choice_flirt_6": {
         "name": "Seoyeon",
-        "text": "Quero ver se daqui a uma semana você ainda vai falar com toda essa folga."
+        "text": "Quero ver se daqui a uma semana você ainda vai estar com essa marra toda."
     },
     "choice_flirt_7": {
         "name": "Seoyeon",
@@ -102,7 +102,7 @@
     },
     "choice_joke_1": {
         "name": "Seoyeon",
-        "text": "O guia de hoje sai de graça. Especial. Só que depois, quando faltar gente no grêmio, eu cobro com juros."
+        "text": "O guia de hoje sai de graça, por minha conta. Só que depois, quando faltar gente no grêmio, eu cobro com juros."
     },
     "choice_joke_2": {
         "name": "{name}",
@@ -134,7 +134,7 @@
     },
     "hallway_6_b": {
         "name": "Seoyeon",
-        "text": "*O tilintar claro do chaveiro para de repente na mão dela.* Você percebe as coisas bem mais rápido do que eu pensava."
+        "text": "*O tilintar claro do chaveiro para de repente na mão dela.* Você saca as coisas bem mais rápido do que eu pensava."
     },
     "hallway_6_c": {
         "name": "{name}",
@@ -146,7 +146,7 @@
     },
     "hallway_8": {
         "name": "{name}",
-        "text": "*Seoyeon para e aponta com a ponta do dedo para a placa da sala onde está escrito 3-2.*"
+        "text": "*Seoyeon para e aponta com o dedo para a placa da sala onde está escrito 3-2.*"
     },
     "hallway_10": {
         "name": "Seoyeon",
@@ -182,7 +182,7 @@
     },
     "classroom_3_b": {
         "name": "{name}",
-        "text": "Sou o {name}, transferido hoje. Conto com vocês. *Assim que termino, a professora assente uma vez e faz uma marca rápida ao lado do meu nome no diário.*"
+        "text": "Oi, sou o {name}, transferido hoje. Conto com vocês. *Assim que termino, a professora assente uma vez e faz uma marca rápida ao lado do meu nome no diário.*"
     },
     "classroom_5_b": {
         "name": "Professora",
@@ -194,7 +194,7 @@
     },
     "classroom_dain_1": {
         "name": "Dain",
-        "text": "Ô, transferido! Finalmente entrou uma cara nova na nossa turma!"
+        "text": "Ô, novato! Finalmente entrou uma cara nova na nossa turma!"
     },
     "classroom_dain_2": {
         "name": "Dain",
@@ -206,7 +206,7 @@
     },
     "classroom_dain_4": {
         "name": "Dain",
-        "text": "Ai, professora, qual é. Tô falando que essa roupa é a mais confortável! Enfim, transferido, muito bom te ver!"
+        "text": "Ai, professora, qual é! Tô falando que essa roupa é a mais confortável! Enfim, novato, prazer em te conhecer!"
     },
     "classroom_dain_5": {
         "name": "Dain",
@@ -226,7 +226,7 @@
     },
     "classroom_yuna_1": {
         "name": "{name}",
-        "text": "*Exceto pela sala barulhenta, na última carteira perto da janela, apenas a garota de cabelos prateados vira uma página silenciosamente.*"
+        "text": "*Apartada do barulho da sala, na última carteira perto da janela, apenas a garota de cabelo prateado vira as páginas em silêncio.*"
     },
     "classroom_yuna_2": {},
     "classroom_yuna_4": {
@@ -235,7 +235,7 @@
     },
     "classroom_seat_1": {
         "name": "{name}",
-        "text": "*Fechando o diário de classe, a professora aponta uma carteira vazia mais ao fundo na fileira da janela.*"
+        "text": "*Fechando o diário de classe, a professora aponta para uma carteira vazia lá no fundo, na fileira da janela.*"
     },
     "classroom_seat_2": {
         "name": "Dain",
@@ -255,7 +255,7 @@
     },
     "classroom_minsu_2_b": {
         "name": "Minsu",
-        "text": "*Ele aponta o queixo pra Dain ao meu lado e abre um sorriso.* Se quiser acompanhar esse pique todo, é melhor economizar fôlego desde já."
+        "text": "*Ele aponta o queixo pra Dain ao meu lado e abre um sorriso maroto.* Se quiser acompanhar esse pique todo, é melhor economizar fôlego desde já."
     },
     "classroom_dain_talk_1": {
         "name": "{name}",
@@ -263,7 +263,7 @@
     },
     "classroom_dain_talk_2": {
         "name": "Dain",
-        "text": "Não dê importância ao que aquele cara disse! Enfim, posso te perguntar uma coisa? *Ela se inclina tanto que seu tronco cruza a borda da minha mesa.*"
+        "text": "Liga pro que aquele cara falou não! Ei, posso te perguntar uma coisa? *Ela se inclina tanto que passa bem do limite da minha mesa.*"
     },
     "classroom_dain_talk_3": {
         "name": "Dain",
@@ -275,11 +275,11 @@
     },
     "classroom_dain_talk_5": {
         "name": "Dain",
-        "text": "É que ultimamente tenho querido treinar mais recepção depois da aula, mas tá difícil achar alguém pra lançar bola pra mim."
+        "text": "Tô querendo treinar mais recepção depois da aula, só que não tem ninguém pra jogar a bola pra mim."
     },
     "classroom_dain_talk_6": {
         "name": "{name}",
-        "text": "Já no primeiro dia quer usar o transferido de máquina de bola humana?"
+        "text": "Já quer usar o novato de máquina de bola humana logo no primeiro dia?"
     },
     "classroom_dain_talk_7": {
         "name": "Dain",
@@ -291,7 +291,7 @@
     },
     "classroom_yuna_note_1": {
         "name": "{name}",
-        "text": "*Um bilhete dobrado desliza da cadeira atrás de mim para o canto da minha mesa. Eu me viro, mas a garota de cabelos prateados apenas olha pela janela como se não soubesse de nada.*"
+        "text": "*Um bilhete dobrado desliza da carteira atrás de mim para a borda da minha mesa. Eu me viro, mas a garota de cabelo prateado apenas olha pela janela como se não soubesse de nada.*"
     },
     "classroom_yuna_note_3": {
         "name": "Yuna",
