@@ -103,3 +103,56 @@ test('gallery modal renders full 8-locale Harem parity with attendance check-in,
  assert.equal(ko.api.wallet.balance,1100);
  assert.equal(ko.api.wallet.attendanceClaimed,true);
 });
+
+test('gallery-credits triggers 5-turn guest login nudge across all 9 locales without Hangul leaks and restores account cloud state',async()=>{
+ const source=fs.readFileSync(path.join(__dirname,'../assets/js/gallery-credits.js'),'utf8');
+ const flatten=el=>[el?.textContent||'',...(el?.children||[]).map(flatten)].join(' ').trim();
+ const createEnv=(lang,signedIn=false)=>{
+  const storage=new Map();
+  const CupidStorage={getItem:k=>storage.has(k)?storage.get(k):null,setItem:(k,v)=>storage.set(String(k),String(v)),removeItem:k=>storage.delete(k)};
+  const nodes=[];let cloudPosted=[];let remoteCloud={exists:false,app:'cupid',scope:'shared',updatedAt:0,state:null};
+  const createElement=tag=>{
+   const el={tag,children:[],className:'',textContent:'',attrs:{},dataset:{},removed:false,
+    setAttribute(k,v){this.attrs[String(k)]=String(v);},getAttribute(k){return this.attrs[String(k)]??null;},
+    append(...items){this.children.push(...items);},
+    remove(){this.removed=true;const i=document.body.children.indexOf(this);if(i>=0)document.body.children.splice(i,1);},
+    showModal(){this.open=true;},close(){this.open=false;},focus(){}};
+   nodes.push(el);return el;
+  };
+  const document={documentElement:{lang},referrer:'',createElement,head:createElement('head'),body:createElement('body'),querySelectorAll:()=>[],querySelector:()=>null,addEventListener(){}};
+  const listeners={};
+  const root={GAME_LANG:lang,CupidStorage,archerlabAccount:{ready:Promise.resolve(),user:signedIn?{id:'cupid_u1'}:null,loginUrl:r=>'https://account.archerlab.dev/?return='+encodeURIComponent(r||'')},addEventListener:(n,fn)=>{listeners[n]=fn;},location:{href:'https://cupid.archerlab.dev/gallery.html',assign(){}}};
+  const fetch=async(url,init={})=>{
+   const u=new URL(url);
+   if(u.pathname==='/api/session'){const body=JSON.parse(init.body||'{}');return Response.json({user_id:body.guest?'gu:browser':'al:cupid_u1',token:body.guest?'gtok':'mtok',expires_at:Date.now()+3600000});}
+   if(u.pathname==='/api/status')return Response.json({user:root.archerlabAccount.user,csrf:'csrf'});
+   if(u.pathname==='/api/session/start')return Response.json({request:'r',state:'s'});
+   if(u.pathname==='/api/sso')return Response.json({code:'c'});
+   if(u.pathname==='/api/credits')return Response.json({owner:root.archerlabAccount.user?'al:cupid_u1':'gu:browser',kind:root.archerlabAccount.user?'account':'guest',balance:root.archerlabAccount.user?1000:300,price:10,movePrice:10,dailyEarned:0,dailyLimit:300,dailyRemaining:300,roomFreeLimit:30,roomFreeRemaining:30,resetAt:'2026-12-08T00:00:00+09:00',attendanceClaimed:false,attendanceAmount:100});
+   if(u.pathname==='/api/me/cloud-state'){
+    if((init.method||'GET').toUpperCase()==='POST'){const payload=JSON.parse(init.body||'{}');cloudPosted.push(payload);remoteCloud={exists:true,app:'cupid',scope:'shared',updatedAt:Date.now(),state:payload.state};return Response.json({ok:true});}
+    return Response.json(remoteCloud);
+   }
+   throw new Error(url);
+  };
+  vm.runInNewContext(source,{window:root,document,fetch,Headers,Response,Request,ReadableStream,AbortController,AbortSignal,DOMException,Intl,Date,TextEncoder,setTimeout,clearTimeout,console});
+  return {api:root.CupidGalleryCredits,root,document,storage,cloudPosted,setRemoteCloud:st=>{remoteCloud={exists:true,app:'cupid',scope:'shared',updatedAt:Date.now(),state:st};}};
+ };
+ for(const lang of ['ko','en','ja','es','fr','de','pt','zh','zh-tw']){
+  const f=createEnv(lang,false);await f.api.refresh();
+  for(let i=0;i<4;i++)assert.equal(f.api.noteGuestTurn(),false);
+  assert.equal(f.api.noteGuestTurn(),true);
+  const nudge=f.document.body.children.find(n=>String(n.className).includes('cupid-login-nudge'));
+  assert.ok(nudge,`${lang}: cupid gallery nudge shows at 5 turns`);
+  const txt=flatten(nudge);
+  assert.ok(txt.includes('700'),`${lang}: mentions +700`);
+  if(lang!=='ko')assert.ok(!/[\uAC00-\uD7AF]/.test(txt),`${lang}: no Hangul leaked into ${txt}`);
+ }
+ const fMem=createEnv('ko',true);
+ const sealedGallery=JSON.stringify({version:3,affinitySeal:'deadbeef',affinitySealVersion:2,characters:{Seoyeon:{unlocked:true,maxAffinity:100}},cg:{cg1:{unlocked:true}},endings:{},bgm:{}});
+ fMem.setRemoteCloud({v:1,updatedAt:Date.now(),memory:{Seoyeon:[{role:'user',content:'서연아',timestamp:100},{role:'assistant',content:'왜 불러.',timestamp:200}]},galleryRaw:sealedGallery});
+ await fMem.api.refresh();
+ await new Promise(r=>setTimeout(r,20));
+ assert.equal(JSON.parse(fMem.storage.get('cupid_freetalk_memory')).Seoyeon.length,2);
+ assert.equal(fMem.storage.get('cupid_gallery'),sealedGallery);
+});
