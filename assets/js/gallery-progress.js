@@ -265,7 +265,8 @@ class GalleryProgress {
         // 초기화가 필요한 경우 기본값 생성
         if (needsReset) {
             this.data = this._createDefaultData();
-            this.save();
+            this._skipCloudSave = true;
+            try { this.save(); } finally { this._skipCloudSave = false; }
         }
 
         return this.data;
@@ -439,6 +440,9 @@ class GalleryProgress {
     save() { var __oc27;
         try {
             window.CupidGalleryStore.commit(this.data);
+            if (!this._skipCloudSave && window.CupidGalleryCredits && typeof window.CupidGalleryCredits.scheduleCloudSave === 'function') {
+                window.CupidGalleryCredits.scheduleCloudSave();
+            }
         } catch (e) {
             (((__oc27 = window.reportCupidCaughtError) === null || __oc27 === void 0 ? void 0 : __oc27.call(window, e, {
         source: 'cupid-gallery-progress',

@@ -537,6 +537,8 @@
   }
   return merged;
  }
+ function timeoutSignal(ms){return typeof AbortSignal!=='undefined'&&typeof AbortSignal.timeout==='function'?AbortSignal.timeout(ms):undefined;}
+ function hasMeaningfulGalleryProgress(raw){const parsed=safeJsonParse(raw,null);return Boolean(parsed&&typeof parsed==='object'&&galleryProgressScore(parsed)>5);}
  function mergeCupidCloudState(remoteState){
   if(!remoteState||typeof remoteState!=='object')return {restored:false,galleryRestored:false,memoryRestoredChars:[],localNeedsUpload:false};
   let restored=false,galleryRestored=false,localNeedsUpload=false;
@@ -589,7 +591,7 @@
      if(mergedRaw!==remoteGalleryRaw)localNeedsUpload=true;
     }
    }
-  }else if(localGalleryRaw){localNeedsUpload=true;}
+  }else if(hasMeaningfulGalleryProgress(localGalleryRaw)){localNeedsUpload=true;}
   const localSaveRaw=readStore('cupid_save')||'';
   const remoteSaveRaw=typeof remoteState.saveRaw==='string'?remoteState.saveRaw:'';
   if(remoteSaveRaw&&!localSaveRaw){writeStore('cupid_save',remoteSaveRaw);restored=true;}
@@ -598,13 +600,20 @@
  }
  function refreshCupidUiAfterRestore(merged){
   try{
-   if(merged.galleryRestored&&root.galleryApp){
-    if(root.galleryApp.progress&&typeof root.galleryApp.progress.load==='function')root.galleryApp.progress.load();
-    if(root.galleryApp.ui){
-     if(typeof root.galleryApp.ui.renderCharacters==='function')root.galleryApp.ui.renderCharacters();
-     if(typeof root.galleryApp.ui.renderCG==='function')root.galleryApp.ui.renderCG();
-     if(typeof root.galleryApp.ui.renderEndings==='function')root.galleryApp.ui.renderEndings();
-     if(typeof root.galleryApp.ui.renderMusic==='function')root.galleryApp.ui.renderMusic();
+   const g=root.gallery||root.galleryApp;
+   if(merged.galleryRestored&&g){
+    if(g.progress&&typeof g.progress.load==='function'){
+     g.progress.load();
+     if(root.CupidMedia){
+      if(typeof root.CupidMedia.syncFromProgressObject==='function'&&g.progress.data)root.CupidMedia.syncFromProgressObject(g.progress.data);
+      if(typeof root.CupidMedia.migrateFromLocalGallery==='function')root.CupidMedia.migrateFromLocalGallery();
+     }
+    }
+    if(g.ui){
+     if(typeof g.ui.renderCharacters==='function')g.ui.renderCharacters();
+     if(typeof g.ui.renderCG==='function')g.ui.renderCG();
+     if(typeof g.ui.renderEndings==='function')g.ui.renderEndings();
+     if(typeof g.ui.renderMusic==='function')g.ui.renderMusic();
     }
    }
    const ft=root.galleryFreeTalk;
@@ -622,7 +631,7 @@
  async function saveCloudStateNow(options={}){
   if(!account()||(wallet&&wallet.kind!=='account'&&!String(wallet.owner||'').startsWith('al:')))return false;
   const state=buildCupidCloudSnapshot();
-  const hasData=Object.keys(state.memory).length>0||Boolean(state.galleryRaw)||Boolean(state.saveRaw);
+  const hasData=Object.keys(state.memory).length>0||hasMeaningfulGalleryProgress(state.galleryRaw)||Boolean(state.saveRaw);
   if(!hasData)return false;
   const digest=cupidSnapshotDigest(state);
   if(!options.force&&digest===lastSavedDigest)return true;
@@ -634,7 +643,7 @@
     headers:{'Content-Type':'application/json'},
     body,
     ...(keepalive?{keepalive:true}:{}),
-    signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(10000):undefined
+    signal:timeoutSignal(10000)
    });
    if(res&&res.ok){
     lastSavedDigest=digest;
@@ -658,14 +667,14 @@
   cloudSyncPending=(async()=>{
    try{
     const res=await authorized('/api/me/cloud-state?app=cupid&scope=shared',{
-     signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(10000):undefined
+     signal:timeoutSignal(10000)
     });
     if(!res||!res.ok||version!==epoch||account()!==acc)return null;
     const payload=await res.json().catch(()=>null);
     if(!payload||version!==epoch)return null;
     lastSyncedKey=syncKey;
     const localSnap=buildCupidCloudSnapshot();
-    const hasLocal=Object.keys(localSnap.memory).length>0||Boolean(localSnap.galleryRaw)||Boolean(localSnap.saveRaw);
+    const hasLocal=Object.keys(localSnap.memory).length>0||hasMeaningfulGalleryProgress(localSnap.galleryRaw)||Boolean(localSnap.saveRaw);
     if(payload.exists&&payload.state){
      const merged=mergeCupidCloudState(payload.state);
      if(merged.restored){
@@ -703,7 +712,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
  async function post(url,body){ var __oc2, __oc3;
   const fp=await (((__oc3 = (__oc2 = root.AiBrowserProof) === null || __oc2 === void 0 ? void 0 : __oc2.fingerprint) === null || __oc3 === void 0 ? void 0 : __oc3.call(__oc2)));
   const headers={'Content-Type':'application/json'};if(fp&&url.startsWith(base))headers['X-Device-Fp']=fp;
-  const response=await fetch(url,{method:'POST',credentials:'include',cache:'no-store',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
+  const response=await fetch(url,{method:'POST',credentials:'include',cache:'no-store',headers,body:JSON.stringify(body),signal:timeoutSignal(15000)});
   if(!response.ok)throw new Error('IDENTITY_UNAVAILABLE');return response.json();
  }
  async function credentials(){ var __oc4;
@@ -752,7 +761,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   refreshPending=(async()=>{
    try{
     lastRefreshError=null;
-    const auth=await credentials();const response=await authorized('/api/credits',{signal:AbortSignal.timeout(15000)},auth);
+    const auth=await credentials();const response=await authorized('/api/credits',{signal:timeoutSignal(15000)},auth);
     if(!response.ok){const err=new Error('CREDITS_UNAVAILABLE');err.status=response.status;throw err;}
     const value=await response.json();
     if(version!==epoch||value.owner!==auth.user_id)throw new Error('IDENTITY_CHANGED');
@@ -811,7 +820,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
    if(epochAtOpen!==epoch){finish();return;}
    const version=epoch;confirm.disabled=true;
    try{
-    const response=await authorized('/api/credits/attendance',{method:'POST',signal:AbortSignal.timeout(10000)});
+    const response=await authorized('/api/credits/attendance',{method:'POST',signal:timeoutSignal(10000)});
     if(!response.ok){const body=await response.json().catch(()=>({})),error=new Error('ATTENDANCE_UNAVAILABLE');error.code=body.error;error.status=response.status;throw error;}
     const result=await response.json();
     if(version===epoch&&result.wallet){wallet=result.wallet;render();if(dialog)show(dialog._lastReason||'');if(result.amount>0)toast(t('attendanceDone',{amount:money(result.amount)}));}
@@ -932,12 +941,26 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
    return new Response(new ReadableStream({async pull(out){try{const part=await reader.read();if(part.done){reader.releaseLock();if(response.ok&&response.status!==402){if(account())scheduleCloudSave();else noteGuestTurn();}cleanup();out.close();}else out.enqueue(part.value);}catch(error){cleanup();out.error(error);}},async cancel(reason){cancel();try{await reader.cancel(reason);}finally{cleanup();}}}),response);
   }catch(error){if(controller.signal.aborted)cancel();cleanup();throw error;}
  }
- root.addEventListener('archerlab:session',()=>{const next=account();if(next===accountId)return;accountId=next;epoch++;for(const controller of active)controller.abort();wallet=null;session=null;pending=null;refreshPending=null;if(cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;}lastSyncedKey='';lastSavedDigest='';pendingSignInCloudNotice=Boolean(next);if(next)removeLoginNudge();close();const att=typeof document.querySelector==='function'?document.querySelector('.harem-attendance-dialog'):null;if(att){if(typeof att.close==='function')att.close();if(typeof att.remove==='function')att.remove();}render();if(document.querySelector('.cupid-gallery-balance'))void refresh().catch(()=>{});});
- root.addEventListener('focus',()=>{if(document.querySelector('.cupid-gallery-balance'))void refresh().catch(()=>{});});
- root.addEventListener('pagehide',()=>{if(cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;}void saveCloudStateNow({keepalive:true});});
+ function onSessionChange(){const next=account();if(next===accountId)return;accountId=next;epoch++;for(const controller of active)controller.abort();wallet=null;session=null;pending=null;refreshPending=null;if(cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;}lastSyncedKey='';lastSavedDigest='';pendingSignInCloudNotice=Boolean(next);if(next)removeLoginNudge();close();const att=typeof document.querySelector==='function'?document.querySelector('.harem-attendance-dialog'):null;if(att){if(typeof att.close==='function')att.close();if(typeof att.remove==='function')att.remove();}render();if(document.querySelector('.cupid-gallery-balance'))void refresh().catch(()=>{});else if(next)void syncCloudState({justSignedIn:true}).catch(()=>{});}
+ function onWindowFocus(){if(document.querySelector('.cupid-gallery-balance'))void refresh().catch(()=>{});}
+ function onPageHide(){if(cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;}void saveCloudStateNow({keepalive:true});}
+ function onVisibilityChange(){if(document.visibilityState==='hidden'&&cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;void saveCloudStateNow({keepalive:true});}}
+ function onDocumentKeyDown(e){if(e&&e.key==='Escape'&&nudgeEl&&!nudgeEl.removed){if(nudgeLaterBtn&&typeof nudgeLaterBtn.onclick==='function')nudgeLaterBtn.onclick();else removeLoginNudge();}}
+ root.addEventListener('archerlab:session',onSessionChange);
+ root.addEventListener('focus',onWindowFocus);
+ root.addEventListener('pagehide',onPageHide);
  if(typeof document!=='undefined'&&typeof document.addEventListener==='function'){
-  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;void saveCloudStateNow({keepalive:true});}});
-  document.addEventListener('keydown',e=>{if(e&&e.key==='Escape'&&nudgeEl&&!nudgeEl.removed){if(nudgeLaterBtn&&typeof nudgeLaterBtn.onclick==='function')nudgeLaterBtn.onclick();else removeLoginNudge();}});
+  document.addEventListener('visibilitychange',onVisibilityChange);
+  document.addEventListener('keydown',onDocumentKeyDown);
+ }
+ if(root.archerlabAccount&&root.archerlabAccount.ready&&typeof root.archerlabAccount.ready.then==='function'){
+  void root.archerlabAccount.ready.then(()=>{
+   if(!account())return;
+   if(root.CupidGalleryReady&&typeof root.CupidGalleryReady.then==='function'){
+    return root.CupidGalleryReady.then(()=>{if(account()&&!document.querySelector('.cupid-gallery-balance'))return syncCloudState();}).catch(()=>{});
+   }
+   if(!document.querySelector('.cupid-gallery-balance'))return syncCloudState();
+  }).catch(()=>{});
  }
  const style=node('style');style.textContent=`
 .cupid-gallery-balance{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));z-index:6;max-width:calc(100% - 24px);min-height:44px;padding:9px 14px;border:1px solid #d7ae6388;border-radius:18px;background:#30212ee8;color:#ffe9b5;font-family:inherit;font-size:13px;font-weight:700;line-height:1.4;cursor:pointer;white-space:normal}
@@ -979,5 +1002,5 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
 @media(max-width:600px){.cupid-login-nudge{padding:12px 14px}.cupid-login-nudge__actions{justify-content:stretch}.cupid-login-nudge__btn{flex:1 1 auto}}
 `;document.head.append(style);
  root.HaremLogIdentity=Object.freeze({capture:subject,proofFor,resolveProofFor:proofFor,prepare:()=>{void proofFor().catch(()=>{});}});
- root.CupidGalleryCredits=Object.freeze({mount,beforeSend,chatFetch,refresh,open:show,close,capture:()=>epoch,captureSubject:subject,proofFor,noteGuestTurn,syncCloudState,get wallet(){return wallet;}});
+ root.CupidGalleryCredits=Object.freeze({mount,beforeSend,chatFetch,refresh,open:show,close,capture:()=>epoch,captureSubject:subject,proofFor,noteGuestTurn,syncCloudState,scheduleCloudSave,get wallet(){return wallet;}});
 })(window);

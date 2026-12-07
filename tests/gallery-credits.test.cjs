@@ -155,4 +155,31 @@ test('gallery-credits triggers 5-turn guest login nudge across all 9 locales wit
  await new Promise(r=>setTimeout(r,20));
  assert.equal(JSON.parse(fMem.storage.get('cupid_freetalk_memory')).Seoyeon.length,2);
  assert.equal(fMem.storage.get('cupid_gallery'),sealedGallery);
+
+ // Regression: window.gallery UI reload, CupidMedia.syncFromProgressObject, empty bgm.intro default not uploading, and missing AbortSignal.timeout
+ const emptyDefaultGallery=JSON.stringify({version:3,characters:{},cg:{},endings:{},bgm:{intro:{unlocked:true}}});
+ const fGallery=createEnv('ko',true);
+ delete fGallery.root.AbortSignal;
+ let progressLoaded=0,mediaSynced=0,migrated=0,rendered=0;
+ fGallery.storage.set('cupid_gallery',emptyDefaultGallery);
+ const remoteData={version:3,characters:{Seoyeon:{unlocked:true,maxAffinity:60}},cg:{},endings:{},bgm:{intro:{unlocked:true}}};
+ fGallery.root.gallery={
+  progress:{data:remoteData,load(){progressLoaded++;}},
+  ui:{renderCharacters(){rendered++;},renderCG(){rendered++;},renderEndings(){rendered++;},renderMusic(){rendered++;}}
+ };
+ fGallery.root.CupidMedia={syncFromProgressObject(){mediaSynced++;},migrateFromLocalGallery(){migrated++;}};
+ fGallery.setRemoteCloud({v:1,updatedAt:Date.now(),memory:{},galleryRaw:JSON.stringify(remoteData)});
+ await fGallery.api.syncCloudState({force:true});
+ await new Promise(r=>setTimeout(r,20));
+ assert.equal(progressLoaded,1);
+ assert.equal(mediaSynced,1);
+ assert.equal(migrated,1);
+ assert.equal(rendered,4);
+ assert.equal(typeof fGallery.api.scheduleCloudSave,'function');
+
+ // Empty bgm.intro default with empty remote does not POST spurious cloud upload
+ const fEmptyUpload=createEnv('ko',true);
+ fEmptyUpload.storage.set('cupid_gallery',emptyDefaultGallery);
+ await fEmptyUpload.api.syncCloudState({force:true});
+ assert.equal(fEmptyUpload.cloudPosted.length,0);
 });

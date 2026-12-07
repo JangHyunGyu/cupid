@@ -2977,6 +2977,9 @@ ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
             all[charId] = chatOnly.slice(-20);
 
             window.CupidStorage.setItem(this.MEMORY_KEY, JSON.stringify(all));
+            if (window.CupidGalleryCredits && typeof window.CupidGalleryCredits.scheduleCloudSave === 'function') {
+                window.CupidGalleryCredits.scheduleCloudSave();
+            }
         } catch (e) {
             console.error('[GalleryFreeTalk] 메모리 저장 실패:', e);
             (((__oc118 = window.reportCupidCaughtError) === null || __oc118 === void 0 ? void 0 : __oc118.call(window, e, {
