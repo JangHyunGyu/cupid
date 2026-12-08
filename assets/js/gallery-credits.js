@@ -594,12 +594,28 @@
   }else if(hasMeaningfulGalleryProgress(localGalleryRaw)){localNeedsUpload=true;}
   const localSaveRaw=readStore('cupid_save')||'';
   const remoteSaveRaw=typeof remoteState.saveRaw==='string'?remoteState.saveRaw:'';
-  if(remoteSaveRaw&&!localSaveRaw){writeStore('cupid_save',remoteSaveRaw);restored=true;}
-  else if(localSaveRaw&&localSaveRaw!==remoteSaveRaw)localNeedsUpload=true;
-  return {restored,galleryRestored,memoryRestoredChars,localNeedsUpload};
+  let saveRestored=false;
+  if(remoteSaveRaw){
+   const localSaveObj=safeJsonParse(localSaveRaw,null);
+   const remoteSaveObj=safeJsonParse(remoteSaveRaw,null);
+   const localSavedAt=Number(localSaveObj&&localSaveObj.savedAt)||0;
+   const remoteSavedAt=Number(remoteSaveObj&&remoteSaveObj.savedAt)||0;
+   if(!localSaveRaw||!localSaveObj||(remoteSavedAt>localSavedAt)){
+    writeStore('cupid_save',remoteSaveRaw);restored=true;saveRestored=true;
+   }else if(localSaveRaw!==remoteSaveRaw){localNeedsUpload=true;}
+  }else if(localSaveRaw){localNeedsUpload=true;}
+  return {restored,galleryRestored,saveRestored,memoryRestoredChars,localNeedsUpload};
  }
  function refreshCupidUiAfterRestore(merged){
   try{
+   if(merged.saveRestored&&typeof document!=='undefined'&&typeof document.querySelector==='function'){
+    const continueBtn=document.querySelector('#continue-btn');
+    if(continueBtn&&readStore('cupid_save')){
+     continueBtn.disabled=false;
+     continueBtn.style.opacity='1';
+     continueBtn.style.cursor='pointer';
+    }
+   }
    const g=root.gallery||root.galleryApp;
    if(merged.galleryRestored&&g){
     if(g.progress&&typeof g.progress.load==='function'){
@@ -914,6 +930,8 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   const auth=await credentials();
   if(expectedEpoch!==epoch)throw new DOMException('Account changed','AbortError');
   const version=epoch,body=JSON.parse(init.body||'{}'),controller=new AbortController();
+  const reqType=String((init&&init.headers?new Headers(init.headers).get('x-request-type'):'')||'').trim().toLowerCase();
+  const isFreeHelper=reqType==='first-greeting'||reqType==='summary';
   if(!body.turnId)throw new Error('MISSING_TURN_ID');
   const abort=()=>controller.abort();(((__oc7 = init.signal) === null || __oc7 === void 0 ? void 0 : __oc7.addEventListener('abort', abort, { once: true })));if((((__oc8 = init.signal) === null || __oc8 === void 0 ? void 0 : __oc8.aborted)))abort();
   active.add(controller);let finished=false,cancelSent=false;
@@ -933,12 +951,12 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
    if(response.status===402){const data=await response.clone().json().catch(()=>({}));if((((__oc10 = data.wallet) === null || __oc10 === void 0 ? void 0 : __oc10.owner))===auth.user_id){wallet=data.wallet;render();}show('insufficient');}
    if(!response.body){
     if(response.ok&&response.status!==402){
-     if(account())scheduleCloudSave();else noteGuestTurn();
+     if(account())scheduleCloudSave();else if(!isFreeHelper)noteGuestTurn();
     }
     cleanup();return response;
    }
    const reader=response.body.getReader();
-   return new Response(new ReadableStream({async pull(out){try{const part=await reader.read();if(part.done){reader.releaseLock();if(response.ok&&response.status!==402){if(account())scheduleCloudSave();else noteGuestTurn();}cleanup();out.close();}else out.enqueue(part.value);}catch(error){cleanup();out.error(error);}},async cancel(reason){cancel();try{await reader.cancel(reason);}finally{cleanup();}}}),response);
+   return new Response(new ReadableStream({async pull(out){try{const part=await reader.read();if(part.done){reader.releaseLock();if(response.ok&&response.status!==402){if(account())scheduleCloudSave();else if(!isFreeHelper)noteGuestTurn();}cleanup();out.close();}else out.enqueue(part.value);}catch(error){cleanup();out.error(error);}},async cancel(reason){cancel();try{await reader.cancel(reason);}finally{cleanup();}}}),response);
   }catch(error){if(controller.signal.aborted)cancel();cleanup();throw error;}
  }
  function onSessionChange(){const next=account();if(next===accountId)return;accountId=next;epoch++;for(const controller of active)controller.abort();wallet=null;session=null;pending=null;refreshPending=null;if(cloudSaveTimer){clearTimeout(cloudSaveTimer);cloudSaveTimer=null;}lastSyncedKey='';lastSavedDigest='';pendingSignInCloudNotice=Boolean(next);if(next)removeLoginNudge();close();const att=typeof document.querySelector==='function'?document.querySelector('.harem-attendance-dialog'):null;if(att){if(typeof att.close==='function')att.close();if(typeof att.remove==='function')att.remove();}render();if(document.querySelector('.cupid-gallery-balance'))void refresh().catch(()=>{});else if(next)void syncCloudState({justSignedIn:true}).catch(()=>{});}

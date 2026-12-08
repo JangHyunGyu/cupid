@@ -265,6 +265,7 @@
         'media-gate.js',             // encrypted media unlock gate
         'gallery-data.js',           // 갤러리 데이터 정의
         'gallery-progress.js',       // 진행도 관리 (localStorage)
+        'gallery-credits.js',        // 로그인 클라우드 동기화·크레딧 브릿지
 
         // 게임 엔진 모듈 (의존성 순서대로 로드)
         'modules/config.js',         // 전역 상수 + getAssetUrl()
@@ -355,6 +356,7 @@
         if (src === 'modules/GameEngine.js' || src === 'progression-integrity.js' || src === 'modules/SaveManager.js') query += '&history=20261009-rebalance';
         if (src === 'loaders/i18n-loader.js') query += '&history=20261014-i18n';
         if (src === 'affinity-corrections.js' || src === 'progression-integrity.js' || src === 'modules/StateManager.js' || src === 'modules/RouteTelemetry.js' || src === 'modules/SceneRenderer.js' || src === 'modules/GameEngine.js' || src === 'modules/FreeTalkSystem.js' || src === 'modules/GalleryManager.js' || src === 'gallery-progress.js' || src === 'media-gate.js') query += '&guard=20260926-gallery-slot';
+        if (src === 'gallery-credits.js' || src === 'modules/config.js' || src === 'modules/SaveManager.js' || src === 'modules/GameEngine.js') query += '&sync=20261208';
         if (attempt > 0) {
             query += '&retry=' + Date.now();
         }
@@ -767,6 +769,15 @@
                 window.__cupidLogRuntimeError('AnalyticsLoadError', error && error.message, error && error.stack, 'game-loader');
             }
         });
+        function ensureSignedInCloudSyncScript() {
+            var acc = window.archerlabAccount;
+            if (!acc || !acc.user) return;
+            loadScript('gallery-credits.js').catch(function() {});
+        }
+        if (window.archerlabAccount && window.archerlabAccount.ready && typeof window.archerlabAccount.ready.then === 'function') {
+            window.archerlabAccount.ready.then(ensureSignedInCloudSyncScript).catch(function() {});
+        }
+        window.addEventListener('archerlab:session', ensureSignedInCloudSyncScript);
     } else {
         window.loadCupidGameRuntime().catch(function() {});
     }

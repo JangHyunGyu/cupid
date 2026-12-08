@@ -2183,7 +2183,7 @@ String((((__oc50 = (__oc49 = root.archerlabAccount) === null || __oc49 === void 
             const fp = await (((__oc53 = (__oc52 = root.AiBrowserProof) === null || __oc52 === void 0 ? void 0 : __oc52.fingerprint) === null || __oc53 === void 0 ? void 0 : __oc53.call(__oc52)));
             const headers = { 'Content-Type': 'application/json' };
             if (fp && url.startsWith(base)) headers['X-Device-Fp'] = fp;
-            const response = await fetch(url, { method: 'POST', credentials: 'include', cache: 'no-store', headers, body: JSON.stringify(body), signal: AbortSignal.timeout(15000) });
+            const response = await fetch(url, { method: 'POST', credentials: 'include', cache: 'no-store', headers, body: JSON.stringify(body), signal: typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function' ? AbortSignal.timeout(15000) : undefined });
             if (!response.ok) throw new Error('IDENTITY_UNAVAILABLE');
             return response.json();
         }
@@ -2208,7 +2208,7 @@ String((((__oc50 = (__oc49 = root.archerlabAccount) === null || __oc49 === void 
                 const fp = await (((__oc56 = (__oc55 = root.AiBrowserProof) === null || __oc55 === void 0 ? void 0 : __oc55.fingerprint) === null || __oc56 === void 0 ? void 0 : __oc56.call(__oc55)));
                 const headers = { Authorization: 'Bearer ' + value.token };
                 if (fp) headers['X-Device-Fp'] = fp;
-                await fetch(base + '/api/credits', { headers, credentials: 'include', cache: 'no-store', signal: AbortSignal.timeout(15000) }).catch(() => {});
+                await fetch(base + '/api/credits', { headers, credentials: 'include', cache: 'no-store', signal: typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function' ? AbortSignal.timeout(15000) : undefined }).catch(() => {});
                 return session;
             })().then(
                 value => { if (version === epoch) pending = null; return value; },

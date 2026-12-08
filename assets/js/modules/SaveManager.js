@@ -60,6 +60,9 @@ class SaveManager {
         // JSON 문자열로 변환해서 저장
         try {
             window.CupidStorage.setItem(this.storageKey, JSON.stringify(saveData));
+            if (window.CupidGalleryCredits && typeof window.CupidGalleryCredits.scheduleCloudSave === 'function') {
+                window.CupidGalleryCredits.scheduleCloudSave();
+            }
             console.log('[SaveManager] 저장 완료:', sceneId);
         } catch (e) {
             console.error('[SaveManager] 저장 실패:', e);

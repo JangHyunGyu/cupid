@@ -1794,6 +1794,9 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                             gallery.characters[id].perfectEndingCleared = true;
                             gallery.playerName = this.stateManager.playerName;
                             window.CupidStorage.setItem('cupid_gallery', JSON.stringify(gallery));
+                            if (window.CupidGalleryCredits && typeof window.CupidGalleryCredits.scheduleCloudSave === 'function') {
+                                window.CupidGalleryCredits.scheduleCloudSave();
+                            }
                             console.log(`[GameEngine] 갤러리 프리토킹 해금: ${key}`);
                         } catch (e) {
                             console.error('[GameEngine] 갤러리 프리토킹 해금 실패:', e);

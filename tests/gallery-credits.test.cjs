@@ -182,4 +182,29 @@ test('gallery-credits triggers 5-turn guest login nudge across all 9 locales wit
  fEmptyUpload.storage.set('cupid_gallery',emptyDefaultGallery);
  await fEmptyUpload.api.syncCloudState({force:true});
  assert.equal(fEmptyUpload.cloudPosted.length,0);
+
+ // Regression: newer remote cupid_save replaces older local cupid_save and enables #continue-btn on title screen
+ const fSave=createEnv('ko',true);
+ const continueBtn={disabled:true,style:{opacity:'0.5',cursor:'default'}};
+ fSave.document.querySelector=(sel)=>sel==='#continue-btn'?continueBtn:null;
+ fSave.storage.set('cupid_save',JSON.stringify({currentSceneId:'day1_1',savedAt:1000,gameState:{}}));
+ const newerSave=JSON.stringify({currentSceneId:'day3_2',savedAt:9000,gameState:{}});
+ fSave.setRemoteCloud({v:1,updatedAt:Date.now(),memory:{},saveRaw:newerSave});
+ await fSave.api.syncCloudState({force:true});
+ assert.equal(fSave.storage.get('cupid_save'),newerSave);
+ assert.equal(continueBtn.disabled,false);
+ assert.equal(continueBtn.style.opacity,'1');
+
+ // Regression: first-greeting & summary helper requests do not increment guest login nudge
+ const fHelperChat=fixture();await fHelperChat.api.refresh();
+ for(let i=0;i<6;i++){
+  await (await fHelperChat.api.chatFetch('ignored',{method:'POST',headers:{'x-request-type':i%2===0?'first-greeting':'summary'},body:JSON.stringify({turnId:'fh_'+i})})).text();
+ }
+ assert.equal(fHelperChat.nodes.some(n=>String(n.className).includes('cupid-login-nudge')),false);
+
+ // Regression: modules/config.js guards AbortSignal.timeout for Safari 15 compatibility
+ const cfgSrc=fs.readFileSync(path.join(__dirname,'../assets/js/modules/config.js'),'utf8');
+ const rawTimeouts=cfgSrc.match(/AbortSignal\.timeout\(/g)||[];
+ const guardedTimeouts=cfgSrc.match(/typeof AbortSignal\.timeout\s*===\s*'function'\s*\?\s*AbortSignal\.timeout\(/g)||[];
+ assert.equal(rawTimeouts.length,guardedTimeouts.length,'all AbortSignal.timeout calls in modules/config.js must be runtime-guarded');
 });
