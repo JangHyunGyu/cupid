@@ -4,6 +4,7 @@ import { MEDIA_MANIFEST } from '../_lib/media-manifest.js';
 import { readMediaSession, sameOriginRequest } from '../_lib/media-session.js';
 import { readMediaGrant } from '../_lib/media-grant.js';
 import { mediaCacheKey, readMediaObject } from '../_lib/media-storage.js';
+import { getHiddenImages, hiddenShaOf } from '../_lib/hidden-images.js';
 
 export async function onRequestGet(context) {
   const { request, env } = context;
@@ -38,6 +39,15 @@ export async function onRequestGet(context) {
     if (!unlocked) return jsonResponse({ error: 'forbidden' }, 403);
   }
   timings.push(`authorize;dur=${(performance.now() - started).toFixed(2)}`);
+
+  // 백업 뷰어에서 숨긴 이미지는 권한·캐시 확인보다 먼저 막는다(엣지·브라우저에 남은 사본도 서버 응답은 더 나오지 않는다).
+  // 같은 id 의 파일 중 하나라도 숨겼다면 id 전체를 숨긴 것으로 본다.
+  {
+    const { shas } = await getHiddenImages();
+    if (entry.files.some(item => shas.has(hiddenShaOf(item)))) {
+      return jsonResponse({ error: 'hidden_asset' }, 404);
+    }
+  }
 
   // Only manifest-listed objects can be read; never accept a caller-supplied R2 key.
   const requestedExt = asset.match(/\.(webp|png|jpe?g)$/i)?.[0].toLowerCase();

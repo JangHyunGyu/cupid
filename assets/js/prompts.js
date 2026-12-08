@@ -1099,6 +1099,73 @@ window.CHARACTER_EXPRESSION_VARIANTS = Object.freeze({
     '민수': CHARACTER_EXPRESSION_VARIANT_PATHS.Minsu
 });
 
+// ===== 백업 뷰어에서 숨긴 이미지 =====
+// harem 백업 뷰어의 "숨기기" 체크 목록(공유 D1)을 /api/hidden-assets 로 받아, 숨긴 표정은 선택지에서 뺀다.
+// 숨긴 표정은 AI 표정 목록과 화면 선택에서 모두 빠지고(다른 표정으로 건너뜀), 서버도 같은 파일을 404 로 막는다.
+const _hiddenAssetPaths = new Set();
+const _hiddenAssetStorageKey = 'cupid-hidden-assets:v1';
+const _allCharacterExpressions = window.CHARACTER_EXPRESSIONS;
+const _hiddenAssetKey = path => String(path || '').split(/[?#]/)[0].replace(/^\/+/, '').replace(/\.(?:png|webp|jpe?g)$/i, '');
+
+function isCupidAssetHidden(path) {
+    return _hiddenAssetPaths.size > 0 && _hiddenAssetPaths.has(_hiddenAssetKey(path));
+}
+
+function applyCupidHiddenAssets(paths) {
+    _hiddenAssetPaths.clear();
+    (Array.isArray(paths) ? paths : []).forEach(path => { const key = _hiddenAssetKey(path); if (key) _hiddenAssetPaths.add(key); });
+    const next = {};
+    const rebuilt = new Map();
+    for (const [name, expressions] of Object.entries(_allCharacterExpressions)) {
+        if (!rebuilt.has(expressions)) {
+            const kept = {};
+            for (const [code, path] of Object.entries(expressions)) {
+                // normal 은 다른 표정이 모두 막혔을 때 돌아갈 자리라 목록에서 빼지 않는다.
+                if (code === 'normal' || typeof path !== 'string' || !isCupidAssetHidden(path)) kept[code] = path;
+            }
+            rebuilt.set(expressions, Object.freeze(kept));
+        }
+        next[name] = rebuilt.get(expressions);
+    }
+    window.CHARACTER_EXPRESSIONS = Object.freeze(next);
+}
+
+function isCupidHiddenAssetsNetworkFailure(error) {
+    const name = String((error && error.name) || '');
+    return (typeof navigator !== 'undefined' && navigator.onLine === false)
+        || name === 'AbortError' || name === 'TimeoutError'
+        || (name === 'TypeError' && /Failed to fetch|Load failed|NetworkError|network ?error|network connection was lost|offline|timed? ?out/i.test(String((error && error.message) || '')));
+}
+
+async function refreshCupidHiddenAssets(fetchImpl = window.fetch) {
+    if (typeof fetchImpl !== 'function') return false;
+    try {
+        const res = await fetchImpl('/api/hidden-assets', { cache: 'no-store', credentials: 'omit' });
+        if (!res || !res.ok) return false;
+        const data = await res.json();
+        if (!data || data.ok !== true || !Array.isArray(data.paths)) return false;
+        applyCupidHiddenAssets(data.paths);
+        try { window.localStorage.setItem(_hiddenAssetStorageKey, JSON.stringify({ paths: data.paths })); } catch (_) { /* 용량 오류는 무시한다. */ }
+        return true;
+    } catch (error) {
+        // 실제 네트워크 끊김만 조용히 넘기고, 그 밖의 오류는 코드 오류로 전역 오류 보고에 올린다.
+        if (isCupidHiddenAssetsNetworkFailure(error)) return false;
+        setTimeout(() => { throw error; }, 0);
+        return false;
+    }
+}
+window.applyCupidHiddenAssets = applyCupidHiddenAssets;
+window.refreshCupidHiddenAssets = refreshCupidHiddenAssets;
+window.isCupidAssetHidden = isCupidAssetHidden;
+
+if (typeof location !== 'undefined' && /^https?:$/.test(location.protocol) && typeof document !== 'undefined') {
+    try {
+        const saved = JSON.parse(window.localStorage.getItem(_hiddenAssetStorageKey) || 'null');
+        if (saved && Array.isArray(saved.paths)) applyCupidHiddenAssets(saved.paths);
+    } catch (_) { /* 저장된 목록을 못 읽으면 서버 응답만 쓴다. */ }
+    refreshCupidHiddenAssets();
+}
+
 const _expressionVariantSelections = new Map();
 const _expressionVariantTurns = new Map();
 let _expressionVariantStorageLoaded = false;
@@ -1109,7 +1176,16 @@ function pickCharacterExpressionVariant(charKey, expression, fallbackPath = '', 
     const variantMap = (((__oc0 = window.CHARACTER_EXPRESSION_VARIANTS) === null || __oc0 === void 0 ? void 0 : __oc0[normalizedKey]))
         || (((__oc1 = window.CHARACTER_EXPRESSION_VARIANTS) === null || __oc1 === void 0 ? void 0 : __oc1[charKey])) || null;
     const exprKey = String(expression || '').trim().toLowerCase();
-    const variants = ((variantMap === null || variantMap === void 0 ? void 0 : variantMap[exprKey]));
+    let variants = ((variantMap === null || variantMap === void 0 ? void 0 : variantMap[exprKey]));
+    if (Array.isArray(variants) && _hiddenAssetPaths.size > 0) {
+        // 숨긴 변형은 고르지 않고 같은 표정의 다른 변형으로 건너뛴다.
+        const visible = variants.filter(path => !isCupidAssetHidden(path));
+        if (visible.length !== variants.length) {
+            if (!visible.length) return fallbackPath || '';
+            variants = visible;
+            if (isCupidAssetHidden(fallbackPath)) fallbackPath = visible[0];
+        }
+    }
     if (!Array.isArray(variants) || variants.length <= 1) return fallbackPath || ((variants === null || variants === void 0 ? void 0 : variants[0])) || '';
     let storage;
     try { storage = window.CupidStorage || window.localStorage; } catch (_) { /* Memory-only when storage is denied. */ }

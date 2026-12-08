@@ -1,6 +1,7 @@
 // Images stay on their historical same-origin URLs. Only manifest-listed public
 // objects are accessible; the backup and Cupid protected buckets are not bound.
-export async function serveImage(context, manifest, edgeCache = caches.default) {
+// hidden: 선택 인자. { getHiddenImages(), hiddenShaOf(item) } 를 넘기면 백업 뷰어에서 숨긴 이미지는 404 로 막는다.
+export async function serveImage(context, manifest, edgeCache = caches.default, hidden = null) {
   const { request, env, waitUntil } = context;
   const url = new URL(request.url);
   let pathname;
@@ -13,6 +14,13 @@ export async function serveImage(context, manifest, edgeCache = caches.default) 
   }
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
   const item = manifest.objects[id];
+  if (hidden) {
+    // 숨김 확인은 304·엣지 캐시 확인보다 먼저 한다. 한번 캐시된 이미지도 숨기면 바로 막힌다.
+    const { shas } = await hidden.getHiddenImages();
+    if (shas.has(hidden.hiddenShaOf(item))) {
+      return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'X-Image-Hidden': '1' } });
+    }
+  }
   const etag = '"' + item.sha256 + '"';
   const headers = new Headers({
     'Content-Type': item.contentType,
