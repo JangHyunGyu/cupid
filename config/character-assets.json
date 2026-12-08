@@ -17055,8 +17055,8 @@
             "assets/images/characters/yuna_bored.png",
             "assets/characters/yuna/expressions/bored/01/sprite.png"
           ],
-          "sha256": "aec2cbda46bf366223b5c59c5634c32e3c173345759cc1f93c7c41f2e656437a",
-          "bytes": 1521448
+          "sha256": "e5678892634d9bda974d0f043ea99cd9ed8ee49befb19e00820c7ca251b67b0d",
+          "bytes": 1549982
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/bored/01/sprite.webp",
@@ -17064,8 +17064,8 @@
             "assets/images/characters/yuna_bored.webp",
             "assets/characters/yuna/expressions/bored/01/sprite.webp"
           ],
-          "sha256": "df085c994ab14fd69831518e680b2d9d18b7e380408a298d080620d4c363760d",
-          "bytes": 197057
+          "sha256": "f22ab1c8a28d0dd9a08cbae1c78545902bfdda7a333e2979fa00f8bf14135319",
+          "bytes": 210807
         }
       }
     },
@@ -18648,8 +18648,8 @@
             "assets/images/characters/yuna_smile.png",
             "assets/characters/yuna/expressions/smile/01/sprite.png"
           ],
-          "sha256": "0722cb19c187705b7c126a99724ae91a4326144a6b997b7469c7cc548ff1917c",
-          "bytes": 1530990
+          "sha256": "2b00a206f459f79cabb3f6446b6c49004be84b1d7fa51fe304478295842fa5b1",
+          "bytes": 1551647
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/smile/01/sprite.webp",
@@ -18657,8 +18657,8 @@
             "assets/images/characters/yuna_smile.webp",
             "assets/characters/yuna/expressions/smile/01/sprite.webp"
           ],
-          "sha256": "6ab9f2df8b72c9fa91f69f9cb3eee57fa240e9fae7ca44227c2b5662ba523565",
-          "bytes": 198075
+          "sha256": "434d00b7196fd7f8def3e8a6dcb4a44bb93e1b002575ae299c5b21bc22e468fc",
+          "bytes": 212315
         }
       }
     },

@@ -12439,21 +12439,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/yuna_bored": {
-    "version": "8c5bd686adaadd508b8af41e",
+    "version": "b7940fdb16a5903037469b46",
     "files": [
       {
         "path": "assets/images/characters/yuna_bored.png",
-        "key": "images/0dae20026777fd70d0ed00841cd75ff11ffee82af517c75409e7b047f10414a3.png",
-        "sha256": "0dae20026777fd70d0ed00841cd75ff11ffee82af517c75409e7b047f10414a3",
-        "etag": "796810d5ed76cd93609c65e8db162b60",
-        "size": 1521411
+        "key": "images/4789c2dff1d463a47c8774968fa6ed76aa83a90bc8f025c9ff306d892c01c6b9.png",
+        "sha256": "4789c2dff1d463a47c8774968fa6ed76aa83a90bc8f025c9ff306d892c01c6b9",
+        "etag": "68047939d9608fb779af933d1ac5f23c",
+        "size": 1549945
       },
       {
         "path": "assets/images/characters/yuna_bored.webp",
-        "key": "images/58de551eaf1649faa25130a2d106c128ee52bce79ec51d002e430a9441b6509d.webp",
-        "sha256": "58de551eaf1649faa25130a2d106c128ee52bce79ec51d002e430a9441b6509d",
-        "etag": "5b553b664951b5c2299d175ca7af34f0",
-        "size": 197020
+        "key": "images/6e423f46f1e69ce0b7c9e9148f9909d84d0e7b13d50f6b76e37b7827a79b8ce3.webp",
+        "sha256": "6e423f46f1e69ce0b7c9e9148f9909d84d0e7b13d50f6b76e37b7827a79b8ce3",
+        "etag": "32ccdf5f60bdb2b98c993dd1ad601a32",
+        "size": 210770
       }
     ]
   },
@@ -14256,21 +14256,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/yuna_smile": {
-    "version": "a785ec57756208afe83dc13b",
+    "version": "15d3797b00a01a2bdbcc05b5",
     "files": [
       {
         "path": "assets/images/characters/yuna_smile.png",
-        "key": "images/0e4b3d8f111f101ab5e0cc0bb2f80e8e703a7fee234e5478a52d1d70df3faaeb.png",
-        "sha256": "0e4b3d8f111f101ab5e0cc0bb2f80e8e703a7fee234e5478a52d1d70df3faaeb",
-        "etag": "025188d519c03df37b26dc006207d00c",
-        "size": 1530953
+        "key": "images/4e70f53a60ccd29ad870d469678da2574d821d569f14775d4a614a2862807bb9.png",
+        "sha256": "4e70f53a60ccd29ad870d469678da2574d821d569f14775d4a614a2862807bb9",
+        "etag": "110836b1eab5bc14398ba32ffffeccf3",
+        "size": 1551610
       },
       {
         "path": "assets/images/characters/yuna_smile.webp",
-        "key": "images/33c58f02bb44b869d0567b99028d264aefacdcca6e9ed0e1a14edbab30eb1012.webp",
-        "sha256": "33c58f02bb44b869d0567b99028d264aefacdcca6e9ed0e1a14edbab30eb1012",
-        "etag": "18f106ec16c63585c0bd9e51d2cba05f",
-        "size": 198038
+        "key": "images/e223b54eff21da7f15bc2724bdb907af4796d2d8bf540d290dee4f84bf55e787.webp",
+        "sha256": "e223b54eff21da7f15bc2724bdb907af4796d2d8bf540d290dee4f84bf55e787",
+        "etag": "2b6bbd87b9dfdeb4b99e3fe871ee3e56",
+        "size": 212278
       }
     ]
   },
