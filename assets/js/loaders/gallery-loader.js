@@ -42,6 +42,8 @@
         if (profile === 'worker' && type === 'UnhandledRejection'
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
+        if (/^Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/i.test(msg)
+            && !appStack && !trace.replace(/^\s+|\s+$/g, '')) return 'external';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
         if (/ERROR FROM MAPLE INTERNALS/i.test(msg)
             && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
@@ -255,7 +257,7 @@ window.__cupidShowGalleryLoadError = function() {
     if (window.CupidRuntimeSupport && !window.CupidRuntimeSupport.supported) return;
     if (window.CupidGalleryLoaderReady) return;
     const basePath = 'assets/js/';
-    const version = '2.9.407';
+    const version = '2.9.408';
     const LOAD_RETRIES = 3;
     const recoveryKey = 'cupid-gallery-load-recovery:' + window.location.pathname;
 
@@ -301,10 +303,10 @@ window.__cupidShowGalleryLoadError = function() {
         const historyRevision = src === 'modules/config.js' || src === 'gallery-freetalk.js' ? '&history=20260924b'
             : (src === 'gallery-progress.js' || src === 'gallery-ui-cg.js' || src === 'media-gate.js' ? '&guard=20260926-gallery-slot'
             : (src === 'gallery-tips-data.js' || src === 'gallery-data.js' ? '&history=20261009-ko-voice' : ''));
-        const expressionRevision = src === 'prompts.js' || src === 'gallery-freetalk.js' ? '&expressions=20261026' : '';
+        const expressionRevision = src === 'prompts.js' || src === 'gallery-freetalk.js' ? '&expressions=20261209' : '';
         const portraitRevision = src === 'modules/config.js' || src === 'gallery-freetalk.js' ? '&portrait=20261030' : '';
         const identityRevision = src === 'modules/config.js' || src === 'gallery-credits.js' ? '&identity=20261208'
-            : (src === 'gallery-progress.js' || src === 'gallery-freetalk.js' ? '&sync=20261208' : '');
+            : (src === 'gallery-progress.js' || src === 'gallery-freetalk.js' ? '&sync=20261209' : '');
         return basePath + src + '?v=' + version + historyRevision + expressionRevision + portraitRevision + identityRevision + (src === 'gallery-freetalk.js' ? '&inputHistory=20261103' : '') + (attempt ? '&retry=' + Date.now() : '');
     }
 

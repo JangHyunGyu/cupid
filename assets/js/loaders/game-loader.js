@@ -42,6 +42,8 @@
         if (profile === 'worker' && type === 'UnhandledRejection'
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
+        if (/^Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/i.test(msg)
+            && !appStack && !trace.replace(/^\s+|\s+$/g, '')) return 'external';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
         if (/ERROR FROM MAPLE INTERNALS/i.test(msg)
             && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
@@ -131,7 +133,7 @@
      * 
      * 예: 2.2.0 → 2.2.1 또는 2.3.1
      */
-    const version = '2.9.407';
+    const version = '2.9.408';
     const LOAD_RETRIES = 3;
 
     // =========================================================================
@@ -347,7 +349,7 @@
     function buildScriptUrl(src, attempt) {
         var query = '?v=' + encodeURIComponent(version);
         if (src === 'modules/FreeTalkSystem.js') query += '&inputHistory=20261103';
-        if (src === 'prompts.js' || src === 'modules/FreeTalkSystem.js') query += '&expressions=20261026';
+        if (src === 'prompts.js' || src === 'modules/FreeTalkSystem.js') query += '&expressions=20261209';
         if (src === 'modules/config.js' || src === 'modules/FreeTalkSystem.js') query += '&history=20260924';
         if (src === 'modules/config.js' || src === 'modules/FreeTalkSystem.js') query += '&portrait=20261030';
         if (src === 'modules/config.js') query += '&identity=20261107';
@@ -356,7 +358,7 @@
         if (src === 'modules/GameEngine.js' || src === 'progression-integrity.js' || src === 'modules/SaveManager.js') query += '&history=20261009-rebalance';
         if (src === 'loaders/i18n-loader.js') query += '&history=20261014-i18n';
         if (src === 'affinity-corrections.js' || src === 'progression-integrity.js' || src === 'modules/StateManager.js' || src === 'modules/RouteTelemetry.js' || src === 'modules/SceneRenderer.js' || src === 'modules/GameEngine.js' || src === 'modules/FreeTalkSystem.js' || src === 'modules/GalleryManager.js' || src === 'gallery-progress.js' || src === 'media-gate.js') query += '&guard=20260926-gallery-slot';
-        if (src === 'gallery-credits.js' || src === 'modules/config.js' || src === 'modules/SaveManager.js' || src === 'modules/GameEngine.js') query += '&sync=20261208';
+        if (src === 'gallery-credits.js' || src === 'modules/config.js' || src === 'modules/SaveManager.js' || src === 'modules/GameEngine.js') query += '&sync=20261209';
         if (attempt > 0) {
             query += '&retry=' + Date.now();
         }

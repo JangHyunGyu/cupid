@@ -42,6 +42,8 @@
         if (profile === 'worker' && type === 'UnhandledRejection'
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
+        if (/^Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/i.test(msg)
+            && !appStack && !trace.replace(/^\s+|\s+$/g, '')) return 'external';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
         if (/ERROR FROM MAPLE INTERNALS/i.test(msg)
             && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
@@ -315,7 +317,7 @@
  * ============================================================================
  */
 
-const CACHE_VERSION = 'cupid-v3.3.324';
+const CACHE_VERSION = 'cupid-v3.3.325';
 const STATIC_CACHE = CACHE_VERSION + '-static';
 const MEDIA_CACHE = CACHE_VERSION + '-media';
 // Protected images carry their own content hash. App-only releases retain them.

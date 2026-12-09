@@ -26,7 +26,9 @@ const cases = [
     ['TypeError', "[app:TypeError] ERROR FROM MAPLE INTERNALS Cannot read properties of null (reading 'tagName')", 'at Object.apply (https://s3.amazonaws.com/rooklearn/46bb5b6851.js:18:10053)', 'https://s3.amazonaws.com/rooklearn/46bb5b6851.js:18:10053', 'external'],
     ['TypeError', "Uncaught TypeError: Cannot read properties of undefined (reading 'source')", 'at handler (https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fchallenges.cloudflare.com%2Fcdn-cgi%2Fchallenge-platform%2Fh%2Fg%2Fturnstile%2Ff%2Fav0%2Frch%2Furkom:2:4598)\n    at Object.apply (https://s3.amazonaws.com/rooklearn/46bb5b6851.js:18:27775)', 'https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fchallenges.cloudflare.com%2Fcdn-cgi%2Fchallenge-platform%2Fh%2Fg%2Fturnstile', 'external'],
     ['TypeError', "Uncaught TypeError: Failed to construct 'URL': Invalid URL", 'at l (https://s3.amazonaws.com/rooklearn/46bb5b6851.js:28:566)', 'https://s3.amazonaws.com/rooklearn/46bb5b6851.js', 'external'],
-    ['TypeError', "Cannot read properties of undefined (reading 'state')", 'at tick (https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fcupid.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FGameEngine.js:10:5)', 'https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fcupid.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FGameEngine.js', 'app']
+    ['TypeError', "Cannot read properties of undefined (reading 'state')", 'at tick (https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fcupid.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FGameEngine.js:10:5)', 'https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fcupid.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FGameEngine.js', 'app'],
+    ['UnhandledRejection', 'Invalid call to runtime.sendMessage(). Tab not found.', '', 'https://cupid.archerlab.dev/', 'external'],
+    ['UnhandledRejection', 'Invalid call to runtime.sendMessage(). Tab not found.', 'at /assets/js/modules/GameEngine.js:10', '/assets/js/modules/GameEngine.js', 'app']
 ];
 
 test('browser reporters and loader fallbacks classify the same corpus identically', () => {
