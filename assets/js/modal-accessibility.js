@@ -222,3 +222,67 @@
         initialize();
     }
 })();
+
+;(function setupCupidExpandableTopMenu() {
+  if (typeof document === 'undefined') return;
+  function init() {
+    var langSwitch = document.querySelector('#landing-container') ? document.querySelector('.lang-switch') : null;
+    if (!langSwitch || langSwitch.querySelector('.header-more-btn')) return;
+
+    var lang = (document.documentElement.lang || 'ko').toLowerCase();
+    var moreBtn = document.createElement('button');
+    moreBtn.type = 'button';
+    moreBtn.className = 'header-more-btn';
+    moreBtn.setAttribute('aria-expanded', 'false');
+    moreBtn.setAttribute('aria-controls', 'header-more-popover');
+    moreBtn.setAttribute('aria-label', lang.indexOf('ko') === 0 ? '메뉴 더보기' : 'Menu');
+    moreBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>';
+
+    var popover = document.createElement('div');
+    popover.className = 'header-more-popover';
+    popover.id = 'header-more-popover';
+
+    ['.archerlab-link', '#landing-settings-btn', '.lang-combo', '[data-archerlab-account-slot]'].forEach(function (sel) {
+      var el = langSwitch.querySelector(sel);
+      if (el) popover.appendChild(el);
+    });
+
+    langSwitch.appendChild(moreBtn);
+    langSwitch.appendChild(popover);
+
+    function close() {
+      popover.classList.remove('is-open');
+      moreBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    moreBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !popover.classList.contains('is-open');
+      popover.classList.toggle('is-open', open);
+      moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    popover.addEventListener('click', function (e) {
+      if (e.target.closest('.lang-combo-selected')) return;
+      if (e.target.closest('a, button')) close();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!popover.classList.contains('is-open')) return;
+      if (!langSwitch.contains(e.target)) close();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && popover.classList.contains('is-open')) {
+        close();
+        moreBtn.focus();
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+  } else {
+    init();
+  }
+})();

@@ -1716,16 +1716,16 @@ html[lang^="zh"] #message {
 
 /* 모달 컨텐츠 박스 */
 .modal-container {
-    background: var(--c-surface);
+    background: linear-gradient(160deg, rgba(28, 17, 25, 0.94), rgba(14, 9, 14, 0.96));
     padding: 32px 30px 26px;
-    border-radius: var(--r-soft);
+    border-radius: 14px;
     width: 90%;
     max-width: 420px;
     text-align: center;
-    border: 1px solid var(--c-border-soft);
-    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 224, 234, 0.24);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 235, 240, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
 }
 
 .modal-title {
@@ -1776,10 +1776,10 @@ html[lang^="zh"] #message {
 
 #settingsModal .modal-container {
     max-width: 480px;
-    border-radius: 8px;
+    border-radius: 14px;
     background:
-        linear-gradient(180deg, rgba(18, 14, 18, 0.96), rgba(11, 10, 13, 0.96));
-    border: 1px solid rgba(255, 255, 255, 0.18);
+        linear-gradient(160deg, rgba(28, 17, 25, 0.96), rgba(13, 9, 14, 0.97));
+    border: 1px solid rgba(255, 224, 234, 0.24);
 }
 
 #settingsModal .settings-options,
