@@ -1,6 +1,6 @@
 // 백업 뷰어(harem)에서 "숨기기"한 이미지 목록 조회. harem 과 cupid 가 같은 chatbot-api D1 테이블(hidden_images)을 읽는다.
 // 조회에 실패하면 마지막으로 받은 목록을 쓰고, 처음부터 실패하면 숨기지 않는 쪽(fail-open)으로 동작한다.
-export const HIDDEN_IMAGES_ENDPOINT = 'https://chatbot-api.yama5993.workers.dev/hidden-images';
+export const HIDDEN_IMAGES_ENDPOINT = 'https://chatbot-api.archerlab.dev/hidden-images';
 const HIDDEN_TTL_MS = 15000;
 const FETCH_TIMEOUT_MS = 2500;
 const SHA16_RE = /^[0-9a-f]{16}$/;

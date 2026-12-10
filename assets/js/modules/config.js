@@ -37,7 +37,7 @@ var __oc2, __oc3, __oc48;
  * 서비스 API 엔드포인트
  * - 이미지 업로드, 로그 저장 등 서비스성 요청에 사용합니다
  */
-const API_ENDPOINT = "https://chatbot-api.yama5993.workers.dev/";
+const API_ENDPOINT = "https://chatbot-api.archerlab.dev/";
 
 /**
  * AI 채팅 API 엔드포인트

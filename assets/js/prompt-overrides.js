@@ -2,7 +2,7 @@
   'use strict';
 
   var APP_NAME = 'cupid';
-  var ENDPOINT = 'https://chatbot-api.yama5993.workers.dev/prompt-overrides?app=' + encodeURIComponent(APP_NAME);
+  var ENDPOINT = 'https://chatbot-api.archerlab.dev/prompt-overrides?app=' + encodeURIComponent(APP_NAME);
   var STORAGE_KEY = 'archerlab_prompt_overrides_v1:' + APP_NAME;
   var TTL_MS = 30000;
   var TIMEOUT_MS = 1500;

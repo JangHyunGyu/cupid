@@ -91,7 +91,7 @@
 
 (function() {
     if (window.__cupidErrorReporterInstalled) return;
-    var ERROR_ENDPOINT = 'https://chatbot-api.yama5993.workers.dev/error-logs';
+    var ERROR_ENDPOINT = 'https://chatbot-api.archerlab.dev/error-logs';
     var p = window.location.pathname;
     var lang = p.includes('-es') ? 'es' : p.includes('-ja') ? 'ja'
              : p.includes('-fr') ? 'fr' : p.includes('-de') ? 'de'

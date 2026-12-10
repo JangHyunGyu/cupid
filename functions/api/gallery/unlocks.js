@@ -28,7 +28,7 @@ const PERFECT_CG_TO_CHAR = Object.freeze({
   'background/ending_perfect_haeun': 'Haeun'
 });
 const CUPID_DEVICE_ID_RE = /^cupid_[a-z0-9]{4,24}_[a-z0-9]{4,24}$/i;
-const DEFAULT_UNLOCK_VERIFY_URL = 'https://chatbot-api.yama5993.workers.dev/cupid-perfect-unlock-check';
+const DEFAULT_UNLOCK_VERIFY_URL = 'https://chatbot-api.archerlab.dev/cupid-perfect-unlock-check';
 
 function corsHeaders(request) {
   const origin = request.headers.get('Origin') || '';

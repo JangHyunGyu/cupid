@@ -284,7 +284,7 @@
     if (window.__cupidErrorReporterInstalled) return;
 
     var VERSION = '20261105-turnstile-stage';
-    var ERROR_ENDPOINT = 'https://chatbot-api.yama5993.workers.dev/error-logs';
+    var ERROR_ENDPOINT = 'https://chatbot-api.archerlab.dev/error-logs';
     var QUEUE_KEY = 'cupid-error-queue-v2';
     var SESSION_KEY = 'cupid-error-session-v2';
     var MAX_QUEUE_SIZE = 100;

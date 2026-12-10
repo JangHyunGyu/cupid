@@ -324,7 +324,7 @@ const MEDIA_CACHE = CACHE_VERSION + '-media';
 const PROTECTED_MEDIA_CACHE = 'cupid-protected-media-v2';
 const mediaInFlight = new Map();
 
-const ERROR_LOG_ENDPOINT = 'https://chatbot-api.yama5993.workers.dev/error-logs';
+const ERROR_LOG_ENDPOINT = 'https://chatbot-api.archerlab.dev/error-logs';
 const ERROR_DEDUPE_TTL_MS = 30000;
 const recentServiceWorkerErrors = new Map();
 const SERVICE_WORKER_REPORT_NONCE = (() => {
