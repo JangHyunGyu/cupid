@@ -6309,8 +6309,8 @@
             "assets/images/characters/minsu_dominant_aroused.png",
             "assets/characters/minsu/expressions/dominant_aroused/01/sprite.png"
           ],
-          "sha256": "cdea62fc51b87677c27a94212c58832605159c8a8e00159ae0658b1b88a62e93",
-          "bytes": 833979
+          "sha256": "3292cc86ef7af4df7de675f400917e9b753e2492f2aa1ae7b83699487789d711",
+          "bytes": 918708
         },
         "sprite.webp": {
           "source": "assets/characters/minsu/expressions/dominant_aroused/01/sprite.webp",
@@ -6318,8 +6318,8 @@
             "assets/images/characters/minsu_dominant_aroused.webp",
             "assets/characters/minsu/expressions/dominant_aroused/01/sprite.webp"
           ],
-          "sha256": "b9c2475054a44274ca0e81852e1a71f8b682f993c5f46b259d41a37ad0fc5b52",
-          "bytes": 90459
+          "sha256": "3b5ecfcd7001fb629568f5e8d92a77416d8f0ed187e58bcb1544d680946a898d",
+          "bytes": 111521
         }
       }
     },
@@ -12055,8 +12055,8 @@
             "assets/images/characters/seyoun_flushed.png",
             "assets/characters/seoyeon/expressions/flushed/01/sprite.png"
           ],
-          "sha256": "d8cc76cb5b69872d2f344b52a173559798895f1bd2f666e17dd4a33acb207117",
-          "bytes": 872359
+          "sha256": "c319f2d2fd1fd22c8cc21e3dfb42754219e80adca056f69f713f274a4aa79b75",
+          "bytes": 871613
         },
         "sprite.webp": {
           "source": "assets/characters/seoyeon/expressions/flushed/01/sprite.webp",
@@ -12064,8 +12064,8 @@
             "assets/images/characters/seyoun_flushed.webp",
             "assets/characters/seoyeon/expressions/flushed/01/sprite.webp"
           ],
-          "sha256": "45fa64235a9b57eda588a3f9ed7634b5fef583ea22c0ea495ab4689460d25320",
-          "bytes": 119859
+          "sha256": "465758a537f3b8f4304e23ec0f5998537ef26a7cc3226c5bcaeb868bd68328fa",
+          "bytes": 117625
         }
       }
     },
