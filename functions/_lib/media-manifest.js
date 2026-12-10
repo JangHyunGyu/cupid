@@ -3813,21 +3813,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_hungry_lust": {
-    "version": "239233888961ff1f338ce0aa",
+    "version": "3a6f8809de76311b74b8436b",
     "files": [
       {
         "path": "assets/images/characters/haeun_hungry_lust.png",
-        "key": "images/ce729b167acf885fa3d7afcfe895c1fb396cfccba1ab76729d966b410f1bcf96.png",
-        "sha256": "ce729b167acf885fa3d7afcfe895c1fb396cfccba1ab76729d966b410f1bcf96",
-        "etag": "3fab866f8e863f8f9116db9d64ad6444",
-        "size": 677627
+        "key": "images/b6554fbe68f3e48b7c07c0eee28340914648e830959a2810b0d0e7449e58d4b0.png",
+        "sha256": "b6554fbe68f3e48b7c07c0eee28340914648e830959a2810b0d0e7449e58d4b0",
+        "etag": "bb9485c2cb7e49adb460e241a6d06fa0",
+        "size": 775468
       },
       {
         "path": "assets/images/characters/haeun_hungry_lust.webp",
-        "key": "images/e6b4a35826cf04778e8d76023c61567a881ebb45d5060213e8957a55efad6e50.webp",
-        "sha256": "e6b4a35826cf04778e8d76023c61567a881ebb45d5060213e8957a55efad6e50",
-        "etag": "e7c36fbd35c82146de3d29a7e7671ad0",
-        "size": 94690
+        "key": "images/44d6be8bc3ead3a07ee2702a36da265a86bd3349762f13fb92460778ff8c29e9.webp",
+        "sha256": "44d6be8bc3ead3a07ee2702a36da265a86bd3349762f13fb92460778ff8c29e9",
+        "etag": "054243c77d338d4a7a79d6950cc6c28b",
+        "size": 494158
       }
     ]
   },
@@ -5110,21 +5110,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/minsu_entranced": {
-    "version": "70c28bb5800b220cf2d56eed",
+    "version": "6b7bbfee5a271511448325b8",
     "files": [
       {
         "path": "assets/images/characters/minsu_entranced.png",
-        "key": "images/b100991bf3b080f355cdc6837366181ca51093e36e95d483430668f4e02787ca.png",
-        "sha256": "b100991bf3b080f355cdc6837366181ca51093e36e95d483430668f4e02787ca",
-        "etag": "7cd5ee5672ffd3ab6c485ea5c58f8da2",
-        "size": 1280958
+        "key": "images/89caaa04c1f42818bbdd1d1f78bc3b9931e26338fb0761a75744a9e86e1a41a1.png",
+        "sha256": "89caaa04c1f42818bbdd1d1f78bc3b9931e26338fb0761a75744a9e86e1a41a1",
+        "etag": "62a2fb50fd3a5dd5364a511c151007a7",
+        "size": 1377509
       },
       {
         "path": "assets/images/characters/minsu_entranced.webp",
-        "key": "images/6311c30b48b2dbf5e50e092780ed4c1466d33c1d04d1dc7fa71d1b855fbe5645.webp",
-        "sha256": "6311c30b48b2dbf5e50e092780ed4c1466d33c1d04d1dc7fa71d1b855fbe5645",
-        "etag": "9710447049e8e3b17d4e3d0026265084",
-        "size": 97892
+        "key": "images/60f7255de612a7fb2f81664e89dc7747453117dba3e7e3f9ab533a8bcb991974.webp",
+        "sha256": "60f7255de612a7fb2f81664e89dc7747453117dba3e7e3f9ab533a8bcb991974",
+        "etag": "90714a398132d0bb69b51f023ca2d8b2",
+        "size": 870850
       }
     ]
   },
