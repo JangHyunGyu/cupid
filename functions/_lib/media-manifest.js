@@ -7027,40 +7027,40 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/nurse_forced_cry": {
-    "version": "732be9f943d098f0e1ee44bc",
+    "version": "7b8e8e8ae5dd5a1b88a9986b",
     "files": [
       {
         "path": "assets/images/characters/nurse_forced_cry.png",
-        "key": "images/b000f815f5c6741f10205d5ace5420b2cba044cacef06336ac3e9dd1ab09825a.png",
-        "sha256": "b000f815f5c6741f10205d5ace5420b2cba044cacef06336ac3e9dd1ab09825a",
-        "etag": "0f8752036b25566245832dcdb23588e2",
-        "size": 1117523
+        "key": "images/b5aa2a9b69fb1b0bd70aba4987ab5e24fd15a4e547579e3dad93c2f26406cd3a.png",
+        "sha256": "b5aa2a9b69fb1b0bd70aba4987ab5e24fd15a4e547579e3dad93c2f26406cd3a",
+        "etag": "6d84f0577cd594ee27eb00d7995de04f",
+        "size": 900990
       },
       {
         "path": "assets/images/characters/nurse_forced_cry.webp",
-        "key": "images/ac78df7b4fe288712113825b06138affd513a095f5acd4d4a78d359e57f631f7.webp",
-        "sha256": "ac78df7b4fe288712113825b06138affd513a095f5acd4d4a78d359e57f631f7",
-        "etag": "eaf6b39cc7fc5d26ea9308a24301e5be",
-        "size": 166948
+        "key": "images/a24b5bd96817587d93402eac30cb49c5ed572a19c19a491f3aafd7273f74dcac.webp",
+        "sha256": "a24b5bd96817587d93402eac30cb49c5ed572a19c19a491f3aafd7273f74dcac",
+        "etag": "dc43d966059526db5ffdf0be7dfd749a",
+        "size": 111692
       }
     ]
   },
   "characters/nurse_forced_resist": {
-    "version": "85586065c13c901a9a5da23b",
+    "version": "0a2e0e9e960208279a1402bd",
     "files": [
       {
         "path": "assets/images/characters/nurse_forced_resist.png",
-        "key": "images/4494a3aa22c42ffe62ff48de6b9445e274dcc9b1a07dc1bec8adef32cf4755c8.png",
-        "sha256": "4494a3aa22c42ffe62ff48de6b9445e274dcc9b1a07dc1bec8adef32cf4755c8",
-        "etag": "66adbc79f79fef9378382811955db35b",
-        "size": 1197566
+        "key": "images/365d02802c64f05c98f2a7c8bb4702e11bb976b92217852577f76840cf597ac3.png",
+        "sha256": "365d02802c64f05c98f2a7c8bb4702e11bb976b92217852577f76840cf597ac3",
+        "etag": "d8b7749800935e243a7f951aebf7e09a",
+        "size": 984223
       },
       {
         "path": "assets/images/characters/nurse_forced_resist.webp",
-        "key": "images/47c5c6796bc0b4e47f3d1f77cfd981fa0b5438753c09700609fbac4860d5e280.webp",
-        "sha256": "47c5c6796bc0b4e47f3d1f77cfd981fa0b5438753c09700609fbac4860d5e280",
-        "etag": "3803a08be0a970b49ac46fb24c467af6",
-        "size": 174332
+        "key": "images/8ee0e6eb3f2eb2b926abeb7a0863f71d9b67ae1e8a2b3aea40c9d970f3d5d0b4.webp",
+        "sha256": "8ee0e6eb3f2eb2b926abeb7a0863f71d9b67ae1e8a2b3aea40c9d970f3d5d0b4",
+        "etag": "2572c6f4c0b8153d2f1a7143aa8f277d",
+        "size": 127398
       }
     ]
   },

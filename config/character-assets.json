@@ -9147,8 +9147,8 @@
             "assets/images/characters/nurse_forced_cry.png",
             "assets/characters/nurse/expressions/forced_cry/01/sprite.png"
           ],
-          "sha256": "ad0ac5a94e5ee60c2321aeb6accf37b2d21cbd8b92b940aeeb9e968df187400c",
-          "bytes": 1117560
+          "sha256": "a664697dc1a4db5c09498714dcae35ce148c9b7ef217588e008e6ddd74a689e5",
+          "bytes": 901027
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/forced_cry/01/sprite.webp",
@@ -9156,8 +9156,8 @@
             "assets/images/characters/nurse_forced_cry.webp",
             "assets/characters/nurse/expressions/forced_cry/01/sprite.webp"
           ],
-          "sha256": "5155826e1506ba3579afe80d7f657b4539c0fcca80eb999341b287c92c80907f",
-          "bytes": 166985
+          "sha256": "eceb7a60b8ae441a41e3d88917d05becfddbb6ea18d17fe40222cfef72c311cc",
+          "bytes": 111729
         }
       }
     },
@@ -9174,8 +9174,8 @@
             "assets/images/characters/nurse_forced_resist.png",
             "assets/characters/nurse/expressions/forced_resist/01/sprite.png"
           ],
-          "sha256": "5a4fd658f694dcc1b648dc578766293bc60261aefe7ea461c4d808198330ed02",
-          "bytes": 1197603
+          "sha256": "49947f5bd8c775e4e2d67b1fd5d5c42f464aad12d65d2adc6ff934a9973707a2",
+          "bytes": 984260
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/forced_resist/01/sprite.webp",
@@ -9183,8 +9183,8 @@
             "assets/images/characters/nurse_forced_resist.webp",
             "assets/characters/nurse/expressions/forced_resist/01/sprite.webp"
           ],
-          "sha256": "a07f9bde5fa9a5ceb7b00d40eabd6a77936978d80aa9d962db02d943f39f6062",
-          "bytes": 174369
+          "sha256": "c2503edf2b7027c78f17852c0c6266df799cf8066d74a7d26f7b8b47e02276d6",
+          "bytes": 127435
         }
       }
     },
