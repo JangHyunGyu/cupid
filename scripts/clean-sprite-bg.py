@@ -515,9 +515,10 @@ def restore_crown_if_needed(rgba):
         return rgba, False
 
     if top_px > 0:
-        x_left, x_right = int(top_cols.min()), int(top_cols.max())
-        w_top = x_right - x_left + 1
-        cap_h = max(4, min(20, int(round(0.14 * w_top))))
+        top_splits = np.where(np.diff(top_cols) > 3)[0]
+        top_runs = np.split(top_cols, top_splits + 1)
+        max_run_w = max(int(r[-1] - r[0] + 1) for r in top_runs)
+        cap_h = max(4, min(16, int(round(0.14 * max_run_w))))
     else:
         cap_h = 0
 
@@ -544,37 +545,46 @@ def restore_crown_if_needed(rgba):
         y_base = int(round(ty))
         base_cols = np.where(out[min(h - 1, y_base + 1), :, 3] > 40)[0]
         if len(base_cols) >= 4:
-            xl, xr = int(base_cols.min()), int(base_cols.max())
-            xm = 0.5 * (xl + xr)
-            half_w = max(2.0, 0.5 * (xr - xl))
-            edge_rgb = out[min(h - 1, y_base + 2), xl, :3].astype(np.float32)
-            for x in range(xl, xr + 1):
-                u = (x - xm) / half_w
-                if abs(u) >= 1.0:
+            splits = np.where(np.diff(base_cols) > 3)[0]
+            runs = np.split(base_cols, splits + 1)
+            for run in runs:
+                if len(run) < 4:
                     continue
-                hx = cap_h * (1.0 - u * u)
-                if hx < 0.5:
-                    continue
-                y_start = max(2, int(np.floor(y_base - hx)))
-                base_a = float(out[min(h - 1, y_base + 1), x, 3])
-                for y in range(y_start, y_base + 1):
-                    dist_from_arc = (y - (y_base - hx))
-                    if dist_from_arc <= 0:
+                xl, xr = int(run[0]), int(run[-1])
+                w_run = xr - xl + 1
+                xm = 0.5 * (xl + xr)
+                half_w = max(2.0, 0.5 * (xr - xl))
+                run_cap_h = max(2, min(14, int(round(0.14 * w_run))))
+                edge_l = out[min(h - 1, y_base + 2), xl, :3].astype(np.float32)
+                edge_r = out[min(h - 1, y_base + 2), xr, :3].astype(np.float32)
+                edge_rgb = 0.5 * (edge_l + edge_r)
+                for x in range(xl, xr + 1):
+                    u = (x - xm) / half_w
+                    if abs(u) >= 1.0:
                         continue
-                    ramp = min(1.0, dist_from_arc / 2.0)
-                    new_alpha = int(round(base_a * ramp))
-                    if new_alpha <= out[y, x, 3]:
+                    hx = run_cap_h * (1.0 - u * u)
+                    if hx < 0.5:
                         continue
-                    src_y = min(h - 1, y_base + 2 + (y_base - y))
-                    sample_rgb = out[src_y, x, :3].astype(np.float32)
-                    if dist_from_arc < 2.2:
-                        t_line = max(0.0, min(1.0, (dist_from_arc - 0.5) / 1.7))
-                        outline_col = np.minimum(sample_rgb * 0.55, edge_rgb)
-                        pix_rgb = outline_col * (1.0 - t_line) + sample_rgb * t_line
-                    else:
-                        pix_rgb = sample_rgb
-                    out[y, x, :3] = np.clip(np.round(pix_rgb), 0, 255).astype(np.uint8)
-                    out[y, x, 3] = np.clip(new_alpha, 0, 255)
+                    y_start = max(2, int(np.floor(y_base - hx)))
+                    base_a = float(out[min(h - 1, y_base + 1), x, 3])
+                    for y in range(y_start, y_base + 1):
+                        dist_from_arc = (y - (y_base - hx))
+                        if dist_from_arc <= 0:
+                            continue
+                        ramp = min(1.0, dist_from_arc / 2.0)
+                        new_alpha = int(round(base_a * ramp))
+                        if new_alpha <= out[y, x, 3]:
+                            continue
+                        src_y = min(h - 1, y_base + 2 + (y_base - y))
+                        sample_rgb = out[src_y, x, :3].astype(np.float32)
+                        if dist_from_arc < 2.2:
+                            t_line = max(0.0, min(1.0, (dist_from_arc - 0.5) / 1.7))
+                            outline_col = np.minimum(sample_rgb * 0.62, edge_rgb)
+                            pix_rgb = outline_col * (1.0 - t_line) + sample_rgb * t_line
+                        else:
+                            pix_rgb = sample_rgb
+                        out[y, x, :3] = np.clip(np.round(pix_rgb), 0, 255).astype(np.uint8)
+                        out[y, x, 3] = np.clip(new_alpha, 0, 255)
 
     out[:3, :, :] = 0
     return out, True
