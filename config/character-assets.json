@@ -17811,8 +17811,8 @@
             "assets/images/characters/yuna_flushed.png",
             "assets/characters/yuna/expressions/flushed/01/sprite.png"
           ],
-          "sha256": "7da4def8e112c589cf7bbfdcebcd852b7d47d1cfe101524663d0ee280b834b55",
-          "bytes": 1068725
+          "sha256": "43ee0502f1d6fb7b25e2b4d60566051f434dfa4019594fc7d1a2c991368e797e",
+          "bytes": 1073442
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/flushed/01/sprite.webp",
@@ -17820,8 +17820,8 @@
             "assets/images/characters/yuna_flushed.webp",
             "assets/characters/yuna/expressions/flushed/01/sprite.webp"
           ],
-          "sha256": "1046dc121273a8115e3b975a0ab1beecfc5376fc4c0acb79d0521a377d5e96b7",
-          "bytes": 139877
+          "sha256": "b502e0a73e55815940e2856a2f61ec348a2d1d290f72aac63f2adff83c87101c",
+          "bytes": 146707
         }
       }
     },

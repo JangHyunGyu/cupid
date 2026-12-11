@@ -6473,14 +6473,14 @@
       "backupKey": "objects/sources/5016f6449eb5b0b8ecd7d806c2741e8ed54b4813c36b59bab606741faafff015.webp"
     },
     "assets/characters/yuna/expressions/flushed/01/sprite.png": {
-      "sha256": "7da4def8e112c589cf7bbfdcebcd852b7d47d1cfe101524663d0ee280b834b55",
-      "bytes": 1068725,
-      "backupKey": "objects/sources/7da4def8e112c589cf7bbfdcebcd852b7d47d1cfe101524663d0ee280b834b55.png"
+      "sha256": "43ee0502f1d6fb7b25e2b4d60566051f434dfa4019594fc7d1a2c991368e797e",
+      "bytes": 1073442,
+      "backupKey": "objects/sources/43ee0502f1d6fb7b25e2b4d60566051f434dfa4019594fc7d1a2c991368e797e.png"
     },
     "assets/characters/yuna/expressions/flushed/01/sprite.webp": {
-      "sha256": "1046dc121273a8115e3b975a0ab1beecfc5376fc4c0acb79d0521a377d5e96b7",
-      "bytes": 139877,
-      "backupKey": "objects/sources/1046dc121273a8115e3b975a0ab1beecfc5376fc4c0acb79d0521a377d5e96b7.webp"
+      "sha256": "b502e0a73e55815940e2856a2f61ec348a2d1d290f72aac63f2adff83c87101c",
+      "bytes": 146707,
+      "backupKey": "objects/sources/b502e0a73e55815940e2856a2f61ec348a2d1d290f72aac63f2adff83c87101c.webp"
     },
     "assets/characters/yuna/expressions/flushed/02/sprite.png": {
       "sha256": "b54011e028ca4c91648ba93ba7b549693b986438f3c2b346b4be08f99a219d76",
@@ -15812,14 +15812,14 @@
       "backupKey": "objects/sources/bfab4a445dee451b950a2f2fc160749f11e5bcfeef985e096717b254d6ad0a7b.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_flushed.png": {
-      "sha256": "d64f5c4b437ddd9f1edbf00c1b319e6727c2bd87287416a9e2c96a899093db67",
-      "bytes": 1068688,
-      "backupKey": "objects/sources/d64f5c4b437ddd9f1edbf00c1b319e6727c2bd87287416a9e2c96a899093db67.png"
+      "sha256": "a298f476a41f1607dcf093481bd53e3c9f340244b9fea76959ad9f625b7ef985",
+      "bytes": 1073405,
+      "backupKey": "objects/sources/a298f476a41f1607dcf093481bd53e3c9f340244b9fea76959ad9f625b7ef985.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_flushed.webp": {
-      "sha256": "95e63003b9b6177e12e4aa4ade99ab9e42fb4b049a50c13cae450fbdfc5fcaba",
-      "bytes": 139840,
-      "backupKey": "objects/sources/95e63003b9b6177e12e4aa4ade99ab9e42fb4b049a50c13cae450fbdfc5fcaba.webp"
+      "sha256": "dec6faf8425532f8c13927d6d36f3d9ca9c966fcb3ad6d062db1254358762fe7",
+      "bytes": 146670,
+      "backupKey": "objects/sources/dec6faf8425532f8c13927d6d36f3d9ca9c966fcb3ad6d062db1254358762fe7.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_flushed_02.png": {
       "sha256": "82323198c16606a851089f14a9671635bb9c9ca5205d3dd3805676366e802c61",
