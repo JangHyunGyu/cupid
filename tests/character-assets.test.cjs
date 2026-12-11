@@ -61,15 +61,15 @@ test('GalleryFreeTalk and Minsu expose complete base expressions matching CHARAC
  const promptExprs = runtime.window.CHARACTER_EXPRESSIONS;
  const gallery = new runtime.window.GalleryFreeTalk('ko', {});
  const excluded = new Set(['back', 'bikini']);
- const expectedBase = Object.keys(promptExprs.Nurse).filter(expr => !excluded.has(expr)).sort();
+ const expectedBase = Object.keys(promptExprs.Nurse).filter(expr => !excluded.has(expr) && !['sexual_refusal', 'forced_resist', 'forced_cry'].includes(expr)).sort();
 
  assert.equal(expectedBase.length, 71);
  const expectedApprovedByChar = {
-  Seoyeon: [...expectedBase, 'forced_cry'].sort(),
-  Yuna: [...expectedBase, 'forced_cry'].sort(),
+  Seoyeon: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
+  Yuna: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
   Dain: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
   Teacher: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
-  Nurse: expectedBase,
+  Nurse: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
   Haeun: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
  };
  for (const [galleryId, promptKey] of [['seyoun', 'Seoyeon'], ['yuna', 'Yuna'], ['dain', 'Dain'], ['teacher', 'Teacher'], ['nurse', 'Nurse'], ['haeun', 'Haeun']]) {

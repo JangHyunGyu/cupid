@@ -9135,6 +9135,60 @@
       }
     },
     {
+      "id": "nurse/expressions/forced_cry/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_forced_cry.png",
+            "assets/characters/nurse/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "ad0ac5a94e5ee60c2321aeb6accf37b2d21cbd8b92b940aeeb9e968df187400c",
+          "bytes": 1117560
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_forced_cry.webp",
+            "assets/characters/nurse/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "5155826e1506ba3579afe80d7f657b4539c0fcca80eb999341b287c92c80907f",
+          "bytes": 166985
+        }
+      }
+    },
+    {
+      "id": "nurse/expressions/forced_resist/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_forced_resist.png",
+            "assets/characters/nurse/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "5a4fd658f694dcc1b648dc578766293bc60261aefe7ea461c4d808198330ed02",
+          "bytes": 1197603
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_forced_resist.webp",
+            "assets/characters/nurse/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "a07f9bde5fa9a5ceb7b00d40eabd6a77936978d80aa9d962db02d943f39f6062",
+          "bytes": 174369
+        }
+      }
+    },
+    {
       "id": "nurse/expressions/furious/01",
       "characterId": "nurse",
       "role": "expression",
@@ -9714,8 +9768,8 @@
             "assets/images/characters/nurse_scream.png",
             "assets/characters/nurse/expressions/scream/01/sprite.png"
           ],
-          "sha256": "eee76a882d07b4449233090d2f4a2d9124b0391fcca89c64ca6fbed8b80cd474",
-          "bytes": 1088676
+          "sha256": "2f95553fad1d6991895f162bd5abdfc4a4cb170252be76ccbd889b6e6fdb231e",
+          "bytes": 983560
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/scream/01/sprite.webp",
@@ -9723,8 +9777,8 @@
             "assets/images/characters/nurse_scream.webp",
             "assets/characters/nurse/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "a672b07779b4e049d85c020211d27372ee138faa9c0fe1e3aeb6f8cfb0a61030",
-          "bytes": 150253
+          "sha256": "73229b9e1d968c3ccc88d626c2183b6e5a23d2cdc2522fbc32f44846b67ca3ea",
+          "bytes": 138349
         }
       }
     },
@@ -9806,6 +9860,33 @@
           ],
           "sha256": "c3501317d4d340584d98f728667f4cb323ca748795fd7b1bbbc3197d425dfebe",
           "bytes": 324595
+        }
+      }
+    },
+    {
+      "id": "nurse/expressions/sexual_refusal/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_sexual_refusal.png",
+            "assets/characters/nurse/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "d4335549cca6aed7aededa87893b13a55f3a2db82968a53f3d785f533da58894",
+          "bytes": 1109762
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_sexual_refusal.webp",
+            "assets/characters/nurse/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "d217cd8e1765fc2a14afad2bea0a781b7b6a0a55fce84cc2a08307b1f116199f",
+          "bytes": 163757
         }
       }
     },
@@ -10790,6 +10871,44 @@
       }
     },
     {
+      "id": "nurse/outfits/home/expressions/forced_cry/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "forced_cry",
+      "outfit": "home",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/nurse/outfits/home/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_home_forced_cry.webp",
+            "assets/characters/nurse/outfits/home/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "4da8fe5cc62fd39a8096b0e49327a10f3fc33d5c404f92ced4f13a8b684bc30a",
+          "bytes": 121771
+        }
+      }
+    },
+    {
+      "id": "nurse/outfits/home/expressions/forced_resist/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "forced_resist",
+      "outfit": "home",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/nurse/outfits/home/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_home_forced_resist.webp",
+            "assets/characters/nurse/outfits/home/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "bca3485f6e3e740cf467b927ceb700dff23303346ed5fa29f81f7bc028e032fc",
+          "bytes": 136561
+        }
+      }
+    },
+    {
       "id": "nurse/outfits/home/expressions/furious/01",
       "characterId": "nurse",
       "role": "expression",
@@ -11126,8 +11245,8 @@
             "assets/images/characters/nurse_home_scream.webp",
             "assets/characters/nurse/outfits/home/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "ba8178a8e3a8d86f2014f11980bb8fa2d007933f1e0e64f2c64607dff5758e83",
-          "bytes": 273511
+          "sha256": "d9e8821e1deee55dc64d2daf159ca952d13aa89bdae67ab8c704e490cc232e2b",
+          "bytes": 118773
         }
       }
     },
@@ -11147,6 +11266,25 @@
           ],
           "sha256": "e7539f402e8bfef8db838cf333107a19d75c9a7c0054a7f8a81eb71437529929",
           "bytes": 276543
+        }
+      }
+    },
+    {
+      "id": "nurse/outfits/home/expressions/sexual_refusal/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "outfit": "home",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/nurse/outfits/home/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_home_sexual_refusal.webp",
+            "assets/characters/nurse/outfits/home/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "9333333b660064fa13017aa3305ad61c8db99307da598ce0538a1e5096067cb3",
+          "bytes": 126277
         }
       }
     },
@@ -12532,6 +12670,33 @@
       }
     },
     {
+      "id": "seoyeon/expressions/forced_resist/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/seoyeon/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/seyoun_forced_resist.png",
+            "assets/characters/seoyeon/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "efdfc3f4557d610a4589209731d3ffb3fa57c7e65564ee2e4114eb3cadfb082b",
+          "bytes": 956868
+        },
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_forced_resist.webp",
+            "assets/characters/seoyeon/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "9271afff063ecea112c144a852bda5e637727c7727935042bf65bd778344988c",
+          "bytes": 150027
+        }
+      }
+    },
+    {
       "id": "seoyeon/expressions/furious/01",
       "characterId": "seoyeon",
       "role": "expression",
@@ -13203,6 +13368,33 @@
           ],
           "sha256": "f280f50d8f296c2515f146e37dfe2f53041e02d03875b69397ee19971841b181",
           "bytes": 113515
+        }
+      }
+    },
+    {
+      "id": "seoyeon/expressions/sexual_refusal/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/seoyeon/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/seyoun_sexual_refusal.png",
+            "assets/characters/seoyeon/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "90c92fb9562877f970ac3302b6c7a7b397212a74e180992a9fbc93c1397d027a",
+          "bytes": 853208
+        },
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_sexual_refusal.webp",
+            "assets/characters/seoyeon/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "6e02896f8902a1884a08c9ddbbc9839af5b07a3ec1d96c1b3a6d147344d4ebd7",
+          "bytes": 118233
         }
       }
     },
@@ -14175,6 +14367,44 @@
           ],
           "sha256": "64db1b9e1851da8f0cd3dd16a8917e7033da2506dcceecee5766d381572ddfd9",
           "bytes": 299269
+        }
+      }
+    },
+    {
+      "id": "seoyeon/outfits/date/expressions/forced_cry/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "forced_cry",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/outfits/date/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_date_forced_cry.webp",
+            "assets/characters/seoyeon/outfits/date/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "584ea8ed05c70482b6859de8d64d648e0eadfd1438a10fad315cf0ae6a4727dd",
+          "bytes": 135571
+        }
+      }
+    },
+    {
+      "id": "seoyeon/outfits/date/expressions/forced_resist/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "forced_resist",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/outfits/date/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_date_forced_resist.webp",
+            "assets/characters/seoyeon/outfits/date/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "e83b34b2811b7633d362c25400c5991e6bac1e1dba2d6f6ad3d1b642a23158d7",
+          "bytes": 126879
         }
       }
     },
@@ -18334,6 +18564,33 @@
       }
     },
     {
+      "id": "yuna/expressions/forced_resist/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/yuna/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/yuna_forced_resist.png",
+            "assets/characters/yuna/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "53efae38ce552e9e4527f5abf57e3236bd6c5bbd8f714c6bef95e51816466c65",
+          "bytes": 1002678
+        },
+        "sprite.webp": {
+          "source": "assets/characters/yuna/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_forced_resist.webp",
+            "assets/characters/yuna/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "69bb58be1ccb0a299573060ceb4fa1d9f4ee03916bc042141793087f3b861220",
+          "bytes": 153377
+        }
+      }
+    },
+    {
       "id": "yuna/expressions/furious/01",
       "characterId": "yuna",
       "role": "expression",
@@ -19032,6 +19289,33 @@
           ],
           "sha256": "2eb5f0881537621a5fa0798eea3647b869dc31f1bff0dde15ea9a8733b50087d",
           "bytes": 145739
+        }
+      }
+    },
+    {
+      "id": "yuna/expressions/sexual_refusal/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/yuna/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/yuna_sexual_refusal.png",
+            "assets/characters/yuna/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "139df69080fe2aa4cd168ef1380b9f8eec5260d7eeb246aaf775dc9429ab98b6",
+          "bytes": 949692
+        },
+        "sprite.webp": {
+          "source": "assets/characters/yuna/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_sexual_refusal.webp",
+            "assets/characters/yuna/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "a925efb84469c838ef27f4c523cbe3722c1da75f7a3a405f8839871338ce9043",
+          "bytes": 149649
         }
       }
     },

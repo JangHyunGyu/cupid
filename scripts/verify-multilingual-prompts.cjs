@@ -31,7 +31,7 @@ const languages = ['en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 const stablePromptBudgets = {
     en: { main: 9530, gallery: 8960 },
     es: { main: 9850, gallery: 9310 },
-    ja: { main: 7170, gallery: 6130 },
+    ja: { main: 7190, gallery: 6130 },
     fr: { main: 9950, gallery: 9590 },
     de: { main: 9910, gallery: 9470 },
     pt: { main: 9710, gallery: 9110 },
