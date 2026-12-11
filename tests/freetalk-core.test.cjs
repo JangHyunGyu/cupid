@@ -1671,6 +1671,215 @@ test('day-two student rivalry and day-three adult social groups use the highest-
     assert.equal(haeunOpening[0].content, '둘만의 자리야.');
 });
 
+test('all 26 group_free_talk scenes across all 9 locales produce distinct two-speaker openings matching speaker roles', () => {
+    const freeTalkWindow = { CupidFreeTalkCore: core, GAME_LANG: 'ko', FLAG_MEMORIES: [] };
+    const sandbox = {
+        window: freeTalkWindow,
+        document: { documentElement: { lang: 'ko' } },
+        navigator: { onLine: true },
+        console: { log() {}, info() {}, warn() {}, error() {} },
+        DEFAULT_MAX_FREE_TALK_TURNS: 3,
+        CHAR_NAME_MAP: {},
+        setTimeout, clearTimeout, URL, URLSearchParams, Math, Date, Object, Array, String, Number, Set, Map, Promise
+    };
+    vm.runInNewContext(read('assets/js/modules/FreeTalkSystem.js'), sandbox);
+    const system = new freeTalkWindow.FreeTalkSystem({ stats: {}, getAffinity: () => 0 }, {}, {}, {});
+
+    const langs = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
+    let totalGroupScenes = 0;
+    for (const [dayNum, base] of [
+        [2, 'day2_3_afterschool'],
+        [3, 'day3_3_afterschool'],
+        [4, 'day4_1_morning'],
+        [5, 'day5_1_morning'],
+        [5, 'day5_2_lunch'],
+        [5, 'day5_3_afterschool']
+    ]) {
+        const scenarioContext = { SCENARIO: {}, console };
+        vm.runInNewContext(read(`assets/js/scenario/${base}.js`), scenarioContext);
+        const scenario = scenarioContext.SCENARIO[dayNum];
+        const groupIds = Object.keys(scenario).filter(id => scenario[id]?.type === 'group_free_talk');
+        totalGroupScenes += groupIds.length;
+
+        for (const lang of langs) {
+            const i18n = JSON.parse(read(`assets/js/i18n/${lang}/${base}.json`));
+            for (const id of groupIds) {
+                const sceneDef = scenario[id];
+                const entry = i18n[id];
+                assert.ok(entry, `${lang}/${base}/${id}: missing i18n entry`);
+
+                const pairList = [];
+                if (sceneDef.groupParticipants === 'counteroffer_confrontation') {
+                    for (const lead of ['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse']) {
+                        for (const tempter of ['Seoyeon', 'Yuna', 'Dain']) {
+                            if (lead !== tempter) pairList.push([lead, tempter]);
+                        }
+                    }
+                } else if (Array.isArray(sceneDef.groupParticipants)) {
+                    pairList.push(sceneDef.groupParticipants.map(item => item.id));
+                } else if (sceneDef.groupParticipants?.strategy === 'focus_with_highest_other_affinity') {
+                    const focus = sceneDef.groupParticipants.focus;
+                    for (const comp of ['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse']) {
+                        if (comp !== focus) pairList.push([focus, comp]);
+                    }
+                }
+                assert.ok(pairList.length > 0, `${lang}/${id}: expected at least one participant pair`);
+
+                for (const [firstId, secondId] of pairList) {
+                    const opening = system._buildGroupOpeningDialogues(
+                        {
+                            text: entry.text,
+                            focusTexts: entry.focusTexts,
+                            companionTexts: entry.companionTexts
+                        },
+                        [
+                            { id: firstId, name: system._getLocalizedGroupCharacterName(firstId, lang) },
+                            { id: secondId, name: system._getLocalizedGroupCharacterName(secondId, lang) }
+                        ]
+                    );
+                    assert.equal(opening.length, 2, `${lang}/${id} [${firstId}, ${secondId}] must produce 2 opening lines`);
+                    assert.equal(opening[0].speakerId, firstId);
+                    assert.equal(opening[1].speakerId, secondId);
+                    assert.notEqual(opening[0].speakerId, opening[1].speakerId);
+                    assert.ok(opening[0].content.trim().length > 0);
+                    assert.ok(opening[1].content.trim().length > 0);
+                    if (id === 'morning5_counteroffer_group_talk') {
+                        assert.notEqual(opening[0].content, entry.text, `${lang}: morning5 lead should use role-specific focusTexts`);
+                    }
+                }
+            }
+        }
+    }
+
+    assert.equal(totalGroupScenes, 26, 'Cupid must audit all 26 group_free_talk scenes');
+
+    const koCounteroffer = JSON.parse(read('assets/js/i18n/ko/day5_1_morning.json')).morning5_counteroffer_group_talk;
+    assert.match(koCounteroffer.focusTexts.Teacher, /귀가 확인/);
+    assert.match(koCounteroffer.focusTexts.Nurse, /귀가 확인/);
+    assert.doesNotMatch(koCounteroffer.focusTexts.Teacher, /진심|둘 중|반말|야\b/);
+    assert.match(koCounteroffer.companionTexts['staff:Seoyeon'], /선생님/);
+    assert.match(koCounteroffer.companionTexts['staff:Yuna'], /선생님/);
+    assert.match(koCounteroffer.companionTexts['staff:Dain'], /선생님/);
+});
+
+test('startGroupFreeTalk locks and hides chat input until both opening lines finish, then logs and unlocks cleanly', async () => {
+    const logged = [];
+    const freeTalkWindow = {
+        CupidFreeTalkCore: core,
+        GAME_LANG: 'ko',
+        FLAG_MEMORIES: [],
+        recordCupidVisibleChat: entry => logged.push(entry)
+    };
+    const sandbox = {
+        window: freeTalkWindow,
+        document: {
+            documentElement: { lang: 'ko' },
+            getElementById: () => null,
+            querySelectorAll: () => []
+        },
+        navigator: { onLine: true },
+        console: { log() {}, info() {}, warn() {}, error() {} },
+        DEFAULT_MAX_FREE_TALK_TURNS: 3,
+        CHAR_NAME_MAP: {},
+        SEND_ICON: '<svg></svg>',
+        setTimeout, clearTimeout, URL, URLSearchParams, Math, Date, Object, Array, String, Number, Set, Map, Promise, Error
+    };
+    vm.runInNewContext(read('assets/js/modules/FreeTalkSystem.js'), sandbox);
+    const makeClassList = () => {
+        const classes = new Set();
+        return {
+            add: (...names) => names.forEach(n => classes.add(n)),
+            remove: (...names) => names.forEach(n => classes.delete(n)),
+            contains: name => classes.has(name)
+        };
+    };
+    let focused = 0;
+    const chatContainer = { style: { display: 'none' }, classList: makeClassList() };
+    const ui = {
+        chatContainer,
+        chatSendBtn: { style: {}, disabled: false },
+        chatInput: { value: '먼저 보낼 말', disabled: false, readOnly: false, focus() { focused += 1; } },
+        chatSkipBtn: { disabled: false },
+        dialogueBox: { style: {}, classList: makeClassList(), setAttribute() {}, removeAttribute() {} },
+        turnCountEl: { textContent: '' },
+        charSlots: {},
+        showNextIndicator() {},
+        updateNameTag() {}
+    };
+    const typed = [];
+    const dialogue = {
+        isCurrentlyTyping: () => false,
+        typeText: async (text, speakerName) => { typed.push({ speakerName, text }); }
+    };
+    const memory = {};
+    const system = new freeTalkWindow.FreeTalkSystem({
+        currentDay: 3,
+        stats: { Nurse: { affinity: 40 }, Dain: { affinity: 60 } },
+        getAffinity: id => (id === 'Dain' ? 60 : 40),
+        getChatMemory: key => memory[key],
+        setChatMemory: (key, value) => { memory[key] = value; }
+    }, {}, ui, dialogue);
+    system._resolveGroupParticipants = () => [
+        { id: 'Nurse', name: '보건선생님', role: 'focus', side: 'left', initialExpression: 'normal' },
+        { id: 'Dain', name: '다인', role: 'companion', side: 'right', initialExpression: 'normal' }
+    ];
+    system._buildCurrentGroupSystemPrompt = () => 'system===CACHE_BOUNDARY===tail';
+    system._setGroupStandingCharacters = () => {};
+    system._setGroupActiveSpeaker = () => {};
+    let sentWhileLocked = false;
+    system.sendGroupChatMessage = (() => {
+        const orig = system.sendGroupChatMessage.bind(system);
+        return async fn => {
+            const callsBefore = logged.length;
+            await orig(fn);
+            if (logged.length > callsBefore) sentWhileLocked = true;
+        };
+    })();
+
+    const nurseScene = JSON.parse(read('assets/js/i18n/ko/day3_3_afterschool.json')).after3_group_nurse_companion;
+    const scene = { type: 'group_free_talk', maxTurns: 3, text: nurseScene.text, companionTexts: nurseScene.companionTexts };
+    const startPromise = system.startGroupFreeTalk(scene, 'after3_group_nurse_companion');
+
+    for (let i = 0; i < 30 && !system._groupAdvanceResolver; i += 1) await new Promise(r => setImmediate(r));
+    assert.ok(system._groupAdvanceResolver, 'opening must wait after first speaker');
+    assert.equal(system._isPlayingGroupOpening, true);
+    assert.equal(chatContainer.classList.contains('group-opening-pending'), true);
+    assert.equal(chatContainer.style.display, 'none');
+    assert.equal(ui.chatInput.disabled, true);
+    assert.equal(ui.chatSendBtn.disabled, true);
+    assert.equal(ui.chatSkipBtn.disabled, true);
+    assert.equal(focused, 0);
+
+    await system.sendGroupChatMessage(() => scene);
+    assert.equal(sentWhileLocked, false, 'sendGroupChatMessage must block during pending group opening');
+    assert.equal(typed.length, 1, 'only first speaker must be typed before advance');
+
+    assert.equal(system.advanceGroupMessageQueue(), true);
+    await startPromise;
+
+    assert.equal(typed.length, 2, 'both opening speakers must finish typing');
+    assert.equal(typed[0].speakerName, '보건선생님');
+    assert.equal(typed[1].speakerName, '다인');
+    assert.equal(system._isPlayingGroupOpening, false);
+    assert.equal(chatContainer.classList.contains('group-opening-pending'), false);
+    assert.equal(chatContainer.style.display, 'block');
+    assert.equal(ui.chatInput.disabled, false);
+    assert.equal(ui.chatInput.readOnly, false);
+    assert.equal(ui.chatSendBtn.disabled, false);
+    assert.equal(ui.chatSkipBtn.disabled, false);
+    assert.equal(focused, 1);
+
+    const openingLogs = logged.filter(entry => entry.logSource === 'opening');
+    assert.equal(openingLogs.length, 2, 'both opening speakers must be recorded to D1 opening log');
+    assert.deepEqual(openingLogs.map(entry => entry.speakerId), ['Nurse', 'Dain']);
+
+    const assistants = system.freeTalkHistory.filter(entry => entry.role === 'assistant');
+    assert.equal(assistants.length, 1);
+    assert.match(assistants[0].content, /보건선생님:/);
+    assert.match(assistants[0].content, /다인:/);
+    assert.equal(assistants[0].speakerStates.length, 2);
+});
+
 test('group reply order, per-speaker affinity, and Dain expression assets follow the active speaker', async () => {
     const freeTalkWindow = {
         CupidFreeTalkCore: core,

@@ -86,16 +86,21 @@ for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
             e.freeTalkSystem.endFreeTalk();
             await e.renderScene(e._resolveNextScene(e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId)));
             const visited = [];
-            for (let step = 0; step < 80; step++) {
-                const id = e.sceneRenderer.currentSceneId;
-                visited.push(id);
-                if (id === 'morning5_counteroffer_group_talk') {
-                    await window.CupidRouteTelemetry.flush();
-                    return { visited, participants: e.freeTalkSystem.groupParticipants.map(participant => participant.id) };
+            const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+            try {
+                for (let step = 0; step < 80; step++) {
+                    const id = e.sceneRenderer.currentSceneId;
+                    visited.push(id);
+                    if (id === 'morning5_counteroffer_group_talk') {
+                        await window.CupidRouteTelemetry.flush();
+                        return { visited, participants: e.freeTalkSystem.groupParticipants.map(participant => participant.id) };
+                    }
+                    const scene = e.sceneRenderer.getScene(id);
+                    if (scene.choices) await e.executeChoice(scene.choices[0]);
+                    else await e.renderScene(e._resolveNextScene(scene));
                 }
-                const scene = e.sceneRenderer.getScene(id);
-                if (scene.choices) await e.executeChoice(scene.choices[0]);
-                else await e.renderScene(e._resolveNextScene(scene));
+            } finally {
+                window.clearInterval(adv);
             }
             throw new Error('The confrontation was not reached');
         });

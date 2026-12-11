@@ -274,6 +274,7 @@ class SceneRenderer {
             'groupLocation',
             'groupChoiceState',
             'groupAftermathCause',
+            'focusTexts',
             'companionTexts'
         ]) {
             if (i18n[key] !== undefined) result[key] = i18n[key];

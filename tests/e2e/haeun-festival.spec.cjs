@@ -71,7 +71,9 @@ for (const mode of ['high', 'low']) for (const [index, character] of ['Seoyeon',
         await page.evaluate(async () => {
             const e = window.gameEngine;
             e.dialogueSystem.typingSpeed = 0;
-            await e.renderScene(e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId).next);
+            const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+            try { await e.renderScene(e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId).next); }
+            finally { window.clearInterval(adv); }
         });
         const sessionId = `day${mode === 'low' ? 4 : 5}_haeun_${mode === 'low' ? 'concern_' : ''}${character.toLowerCase()}_group_talk`;
         expect(await page.evaluate(() => window.gameEngine.sceneRenderer.currentSceneId)).toBe(sessionId);
@@ -147,7 +149,9 @@ test('legacy Day 5 reputation saves keep their date, score and continuation', as
         e.stateManager.currentDay = 5;
         window.cupidTestSeedAffinities({ Yuna: 65 });
         e.stateManager.flags = { day5_haeun_rival: 'Yuna', day5_haeun_misunderstanding_started: true };
-        await e.renderScene('day5_haeun_concern_yuna_group_talk');
+        const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+        try { await e.renderScene('day5_haeun_concern_yuna_group_talk'); }
+        finally { window.clearInterval(adv); }
     });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await ready();

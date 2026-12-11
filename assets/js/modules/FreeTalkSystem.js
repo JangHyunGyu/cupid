@@ -207,6 +207,7 @@ class FreeTalkSystem {
         this.groupParticipants = [];
         this._groupAdvanceResolver = null;
         this._groupMessagesRemaining = 0;
+        this._isPlayingGroupOpening = false;
 
         /** 현재 씬의 통신 매체 (대면 vs 원격) — 캐시 키 분기용 */
         this._isRemote = false;
@@ -1265,10 +1266,14 @@ class FreeTalkSystem {
         (((__oc60 = (__oc59 = this.uiManager) === null || __oc59 === void 0 ? void 0 : __oc59.dialogueBox) === null || __oc60 === void 0 ? void 0 : __oc60.setAttribute('data-group-speaker-side', (participant === null || participant === void 0 ? void 0 : participant.side) || 'left')));
     }
 
-    _clearGroupPresentation() { var __oc61, __oc62, __oc63, __oc64, __oc65, __oc66, __oc67, __oc68;
+    _clearGroupPresentation() { var __oc61, __oc62, __oc63, __oc64, __oc65, __oc66, __oc67, __oc68, __oc68b;
+        this._isPlayingGroupOpening = false;
         (((__oc61 = document.getElementById('character-layer')) === null || __oc61 === void 0 ? void 0 : __oc61.classList.remove('group-freetalk-mode')));
         (((__oc63 = (__oc62 = this.uiManager) === null || __oc62 === void 0 ? void 0 : __oc62.dialogueBox) === null || __oc63 === void 0 ? void 0 : __oc63.classList.remove('group-freetalk-dialogue')));
-        (((__oc65 = (__oc64 = this.uiManager) === null || __oc64 === void 0 ? void 0 : __oc64.chatContainer) === null || __oc65 === void 0 ? void 0 : __oc65.classList.remove('group-freetalk-mode')));
+        if (this.uiManager && this.uiManager.chatContainer && this.uiManager.chatContainer.classList) {
+            this.uiManager.chatContainer.classList.remove('group-freetalk-mode');
+            this.uiManager.chatContainer.classList.remove('group-opening-pending');
+        }
         (((__oc67 = (__oc66 = this.uiManager) === null || __oc66 === void 0 ? void 0 : __oc66.dialogueBox) === null || __oc67 === void 0 ? void 0 : __oc67.removeAttribute('data-group-speaker-side')));
         for (const slot of Object.values((((__oc68 = this.uiManager) === null || __oc68 === void 0 ? void 0 : __oc68.charSlots)) || {})) {
             ((slot === null || slot === void 0 ? void 0 : slot.classList.remove('group-freetalk-participant', 'group-freetalk-active', 'group-freetalk-inactive')));
@@ -1333,27 +1338,73 @@ class FreeTalkSystem {
     }
 
 
+    _setGroupOpeningLock(locked, { showChat = !locked } = {}) {
+        this._isPlayingGroupOpening = Boolean(locked);
+        const ui = this.uiManager;
+        if (!ui) return;
+        const chatContainer = ui.chatContainer;
+        if (locked) {
+            if (chatContainer) {
+                if (chatContainer.classList) chatContainer.classList.add('group-opening-pending');
+                if (chatContainer.style) chatContainer.style.display = 'none';
+            }
+            if (ui.chatSkipBtn) ui.chatSkipBtn.disabled = true;
+            if (ui.chatInput) {
+                ui.chatInput.disabled = true;
+                ui.chatInput.readOnly = true;
+            }
+            if (ui.chatSendBtn) ui.chatSendBtn.disabled = true;
+            if (ui.dialogueBox && ui.dialogueBox.style) ui.dialogueBox.style.pointerEvents = 'auto';
+            return;
+        }
+        if (chatContainer) {
+            if (chatContainer.classList) chatContainer.classList.remove('group-opening-pending');
+            if (chatContainer.style) chatContainer.style.display = showChat ? 'block' : 'none';
+        }
+        if (showChat) {
+            if (ui.chatSkipBtn) ui.chatSkipBtn.disabled = false;
+            if (ui.chatInput) {
+                ui.chatInput.disabled = false;
+                ui.chatInput.readOnly = false;
+            }
+            if (ui.chatSendBtn) ui.chatSendBtn.disabled = false;
+        }
+    }
+
     _buildGroupOpeningDialogues(scene, participants = []) {
         const focus = participants[0];
         const companion = participants[1];
         const lines = [];
-        const focusText = String(((scene === null || scene === void 0 ? void 0 : scene.text)) || '').trim();
+        const focusMap = ((scene === null || scene === void 0 ? void 0 : scene.focusTexts));
+        const pairKey = (focus && companion) ? `${focus.id}:${companion.id}` : '';
+        const resolvedFocusText = focus && focusMap && typeof focusMap === 'object'
+            ? String((pairKey && focusMap[pairKey]) || focusMap[focus.id] || '').trim()
+            : '';
+        const focusText = resolvedFocusText || String(((scene === null || scene === void 0 ? void 0 : scene.text)) || '').trim();
         if (focus && focusText) {
             lines.push({
                 speakerId: focus.id,
                 speakerName: focus.name,
-                content: focusText
+                content: focusText,
+                expression: focus.initialExpression || 'normal'
             });
         }
         const companionMap = ((scene === null || scene === void 0 ? void 0 : scene.companionTexts));
+        const focusRole = (focus && (focus.id === 'Teacher' || focus.id === 'Nurse')) ? 'staff' : 'student';
         const companionText = companion && companionMap && typeof companionMap === 'object'
-            ? String(companionMap[companion.id] || '').trim()
+            ? String(
+                (pairKey && companionMap[pairKey])
+                || companionMap[`${focusRole}:${companion.id}`]
+                || companionMap[companion.id]
+                || ''
+            ).trim()
             : '';
         if (companion && companionText) {
             lines.push({
                 speakerId: companion.id,
                 speakerName: companion.name,
-                content: companionText
+                content: companionText,
+                expression: companion.initialExpression || 'normal'
             });
         }
         return lines;
@@ -1430,8 +1481,7 @@ class FreeTalkSystem {
 
         this._setGroupStandingCharacters(participants);
         this._setGroupActiveSpeaker(participants[0].id);
-        this.uiManager.chatContainer.style.display = 'block';
-        const chatGuideEl = document.getElementById('chat-guide');
+        const chatGuideEl = typeof document !== 'undefined' ? document.getElementById('chat-guide') : null;
         if (chatGuideEl) {
             const guides = {
                 ko: '<b>대면 대화:</b> 두 사람의 발언은 한 명씩 표시됩니다. 다음 사람의 말을 보려면 대화창을 누르세요.',
@@ -1453,10 +1503,6 @@ class FreeTalkSystem {
         this.uiManager.chatSendBtn.style.cssText = 'border-radius:50%;width:42px;padding:0;';
         this.uiManager.chatSendBtn.title = scene.buttonText || '';
         if (this.uiManager.turnCountEl) this.uiManager.turnCountEl.textContent = this.currentMaxTurns - this.freeTalkTurns;
-        if (this.uiManager.chatSkipBtn) this.uiManager.chatSkipBtn.disabled = false;
-        this.uiManager.chatInput.disabled = false;
-        this.uiManager.chatInput.readOnly = false;
-        this.uiManager.chatSendBtn.disabled = false;
         const openingName = scene.dynamicGroupName
             ? participants.map(participant => participant.name).join(' · ')
             : (scene.name || participants[0].name);
@@ -1466,10 +1512,12 @@ class FreeTalkSystem {
         this.uiManager.updateNameTag(((lastReply === null || lastReply === void 0 ? void 0 : lastReply.speakerName)) || participants[0].name);
         if (((lastReply === null || lastReply === void 0 ? void 0 : lastReply.speakerId))) this._setGroupActiveSpeaker(lastReply.speakerId);
         if (((lastReply === null || lastReply === void 0 ? void 0 : lastReply.content))) {
+            this._setGroupOpeningLock(false, { showChat: this.freeTalkTurns < this.currentMaxTurns });
             await this.dialogueSystem.typeText(lastReply.content, lastReply.speakerName || openingName, lastReply.segments || null);
             if (this._freeTalkEpoch !== openingEpoch || this.currentSceneId !== sceneId) return;
             this._commitFreeTalkCheckpoint(lastReply);
         } else if (openingDialogues.length) {
+            this._setGroupOpeningLock(true);
             for (let index = 0; index < openingDialogues.length; index += 1) {
                 const line = openingDialogues[index];
                 this._setGroupActiveSpeaker(line.speakerId);
@@ -1484,29 +1532,38 @@ class FreeTalkSystem {
             return ((((__oc284 = slot === null || slot === void 0 ? void 0 : slot.dataset) === null || __oc284 === void 0 ? void 0 : __oc284.groupCharId)) === line.speakerId);
         })) === null || __oc87 === void 0 ? void 0 : __oc87.querySelector('img'), line.speakerId)) || {}) })));
                 await this.dialogueSystem.typeText(line.content, line.speakerName, null);
-                if (this._freeTalkEpoch !== openingEpoch || this.currentSceneId !== sceneId) return;
-                this.freeTalkHistory.push({
-                    role: 'assistant',
-                    content: line.content,
-                    speakerId: line.speakerId,
-                    speakerName: line.speakerName, expression: line.expression || 'normal'
-                });
+                if (this._freeTalkEpoch !== openingEpoch || this.currentSceneId !== sceneId || !this.isFreeTalking) return;
                 const remaining = openingDialogues.length - index - 1;
                 if (remaining > 0) {
                     const advanced = await this._waitForGroupOpeningAdvance(openingEpoch, sceneId, remaining);
                     if (!advanced || this._freeTalkEpoch !== openingEpoch || this.currentSceneId !== sceneId || !this.isFreeTalking) return;
                 }
             }
+            const openingTranscript = openingDialogues
+                .map(item => `${item.speakerName}: ${item.content}`)
+                .join('\n\n');
+            this.freeTalkHistory.push({
+                role: 'assistant',
+                content: openingTranscript,
+                speakerStates: openingDialogues.map(item => ({
+                    speakerId: item.speakerId,
+                    speakerName: item.speakerName,
+                    content: item.content,
+                    expression: item.expression || 'normal'
+                }))
+            });
             this.stateManager.setChatMemory(this.currentCharKey, this.freeTalkHistory);
             this._commitFreeTalkCheckpoint(openingDialogues.at(-1));
+            this._setGroupOpeningLock(false, { showChat: this.freeTalkTurns < this.currentMaxTurns });
         } else {
+            this._setGroupOpeningLock(false, { showChat: this.freeTalkTurns < this.currentMaxTurns });
             this._commitFreeTalkCheckpoint({ content: '', speakerName: openingName });
         }
         if (this.freeTalkTurns >= this.currentMaxTurns) {
             this.endFreeTalk();
             return;
         }
-        if (!window.isCupidDesktopPointer || window.isCupidDesktopPointer()) this.uiManager.chatInput.focus();
+        if (this.uiManager.chatInput && (!window.isCupidDesktopPointer || window.isCupidDesktopPointer())) this.uiManager.chatInput.focus();
     }
 
     /** 프리토킹 스킵 */
@@ -1609,7 +1666,11 @@ class FreeTalkSystem {
     }
 
     /** 채팅 메시지 전송 */
-    _invalidateFreeTalkContext({ preserveRequestOwner = false } = {}) { var __oc94, __oc95;
+    _invalidateFreeTalkContext({ preserveRequestOwner = false } = {}) { var __oc94, __oc95, __oc95b;
+        this._isPlayingGroupOpening = false;
+        if ((((__oc95b = this.uiManager) === null || __oc95b === void 0 ? void 0 : __oc95b.chatContainer)) && __oc95b.chatContainer.classList) {
+            __oc95b.chatContainer.classList.remove('group-opening-pending');
+        }
         if (this._groupAdvanceResolver) {
             const resolve = this._groupAdvanceResolver;
             this._groupAdvanceResolver = null;
@@ -1647,6 +1708,7 @@ class FreeTalkSystem {
         this.isGroupMode = false;
         this.groupParticipants = [];
         this._groupMessagesRemaining = 0;
+        this._isPlayingGroupOpening = false;
         this._isRemote = false;
         this._activeChatTurnId = null;
         this._lastExpressionSelection = null;
@@ -2721,7 +2783,7 @@ window.saveCupidChatLog({
     }
 
     async sendGroupChatMessage(getSceneFn) { var __oc192, __oc193, __oc194, __oc195, __oc196, __oc197, __oc198, __oc201, __oc202, __oc203, __oc204, __oc205, __oc206, __oc207, __oc208, __oc211, __oc212, __oc213, __oc214, __oc217, __oc218, __oc219, __oc220, __oc221, __oc222, __oc223, __oc224;
-        if (this.isProcessingChat || !this.isGroupMode) return;
+        if (this.isProcessingChat || !this.isGroupMode || this._isPlayingGroupOpening || this._groupAdvanceResolver || this._groupMessagesRemaining > 0) return;
         if (!(((__oc192 = this.uiManager) === null || __oc192 === void 0 ? void 0 : __oc192.chatInput)) || !(((__oc193 = this.uiManager) === null || __oc193 === void 0 ? void 0 : __oc193.chatSendBtn)) || !(((__oc194 = this.uiManager) === null || __oc194 === void 0 ? void 0 : __oc194.dialogueBox))) return;
         const text = this.uiManager.chatInput.value.trim();
         const stagedImage = this.uiManager.stagedImage;

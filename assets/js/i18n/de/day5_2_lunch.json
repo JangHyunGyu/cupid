@@ -467,13 +467,16 @@
     },
     "day5_haeun_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
-        "text": "*Haeun weicht mit unbehaglichem Gesicht einen halben Schritt zurück, und Seoyeon wartet mit unbewegtem Blick auf meine Antwort.*",
+        "text": "*Seoyeon lässt mich nicht aus dem Blick und drängt auf eine Antwort.* Ein Blick in eure Gesichter reicht, um zu sehen, dass das kein harmloser Botengang war. Red nicht drum herum und sag, was passiert ist.",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun und der Protagonist trugen Unterlagen zum Rundfunkraum. Die andere Person sah Haeun sich vorbeugen, um ihren Armbandverschluss vom Ärmelknopf zu lösen. Haeun verteidigte ihn und sagte, sie könne ihn ungezwungen um Hilfe bitten. Das vertiefte das Missverständnis über ihre Beziehung. Die Zuneigung der anderen Person ist bereits um 15 gesunken, bei aufgeschobener Erklärung um 20. Zwischen Haeun und dem Protagonisten gab es weder Romantik noch sexuelle Handlungen.",
         "personality": "Die andere Person verlangt in ihrer eigenen Stimme und entsprechend ihrer aktuellen Zuneigung eine Erklärung. Der höchste Wert belegt weder eine Paarbeziehung noch frühere Versprechen. Haeun bleibt höflich und berichtet nur, was sie gesehen hat; sie spricht nicht für seine Gefühle. Lass dem Protagonisten Raum zur Erklärung. Seine tatsächlichen Antworten können das Missverständnis lösen oder bestehen lassen. Löse nicht alles sofort und mache aus einem Verdacht keinen erwiesenen Verrat. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung. Bewerte Haeuns Zuneigung genauso wie in einem persönlichen Gespräch: Eine aufrichtige Erklärung, die die Schuld nicht auf Haeun schiebt, bringt +2, und konkretes Eingehen auf Haeuns unangenehme Lage oder ihre Sorge, nachdem sie ihn verteidigt hat, bis zu +3.",
         "groupChoiceState": {
             "open": "Der Protagonist hat Haeun vorgestellt und den Transport der Unterlagen erklärt. Die Nähe und der Armbandvorfall beschäftigen die andere Person weiterhin.",
             "delay": "Der Protagonist bat um Geduld, wandte sich wieder Haeun zu und schob die Erklärung auf. Die andere Person empfand das als Ausweichen. Der anfängliche Abzug wurde bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun tritt verlegen einen halben Schritt zurück und winkt hastig ab.* Seoyeon, wirklich, mein Armbandverschluss hat sich nur an seinem Ärmelknopf verhakt! *Sie wirft mir einen Blick zu.* Bitte sag auch etwas, bevor das noch schlimmer missverstanden wird!"
         }
     },
     "day5_haeun_yuna_arrival": {
@@ -490,13 +493,16 @@
     },
     "day5_haeun_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Haeun tritt vorsichtig einen halben Schritt zurück, und Yuna wartet mit ruhigem Blick auf meine Antwort.*",
+        "text": "*Yuna sieht mich unbeirrt an und fragt leise.* Dass es nur ein Gefallen war, überzeugt mich nicht. Verheimlich nichts und sag mir, ob zwischen euch beiden wirklich nichts weiter ist.",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun und der Protagonist trugen Unterlagen zum Rundfunkraum. Die andere Person sah Haeun sich vorbeugen, um ihren Armbandverschluss vom Ärmelknopf zu lösen. Haeun verteidigte ihn und sagte, sie könne ihn ungezwungen um Hilfe bitten. Das vertiefte das Missverständnis über ihre Beziehung. Die Zuneigung der anderen Person ist bereits um 15 gesunken, bei aufgeschobener Erklärung um 20. Zwischen Haeun und dem Protagonisten gab es weder Romantik noch sexuelle Handlungen.",
         "personality": "Die andere Person verlangt in ihrer eigenen Stimme und entsprechend ihrer aktuellen Zuneigung eine Erklärung. Der höchste Wert belegt weder eine Paarbeziehung noch frühere Versprechen. Haeun bleibt höflich und berichtet nur, was sie gesehen hat; sie spricht nicht für seine Gefühle. Lass dem Protagonisten Raum zur Erklärung. Seine tatsächlichen Antworten können das Missverständnis lösen oder bestehen lassen. Löse nicht alles sofort und mache aus einem Verdacht keinen erwiesenen Verrat. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung. Bewerte Haeuns Zuneigung genauso wie in einem persönlichen Gespräch: Eine aufrichtige Erklärung, die die Schuld nicht auf Haeun schiebt, bringt +2, und konkretes Eingehen auf Haeuns unangenehme Lage oder ihre Sorge, nachdem sie ihn verteidigt hat, bis zu +3.",
         "groupChoiceState": {
             "open": "Der Protagonist hat Haeun vorgestellt und den Transport der Unterlagen erklärt. Die Nähe und der Armbandvorfall beschäftigen die andere Person weiterhin.",
             "delay": "Der Protagonist bat um Geduld, wandte sich wieder Haeun zu und schob die Erklärung auf. Die andere Person empfand das als Ausweichen. Der anfängliche Abzug wurde bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun weicht vorsichtig einen halben Schritt zurück und schüttelt den Kopf.* Yuna, ich habe ihn nur um Hilfe mit den Kisten gebeten und dabei ist mein Armband hängen geblieben. *Sie sieht mich unruhig an.* Es ist besser, wenn du es ihr direkt erklärst."
         }
     },
     "day5_haeun_dain_arrival": {
@@ -513,13 +519,16 @@
     },
     "day5_haeun_dain_group_talk": {
         "name": "Dain · Haeun",
-        "text": "*Haeun weicht wie verlegen einen halben Schritt zurück, und Dain wartet mit verschränkten Armen auf meine Antwort.*",
+        "text": "*Dain verschränkt die Arme und kneift die Augen zusammen.* Ich bin doch nicht blind—man merkt sofort, dass hier etwas komisch ist. Sag ehrlich, warum ihr beide so dicht zusammenstandet.",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun und der Protagonist trugen Unterlagen zum Rundfunkraum. Die andere Person sah Haeun sich vorbeugen, um ihren Armbandverschluss vom Ärmelknopf zu lösen. Haeun verteidigte ihn und sagte, sie könne ihn ungezwungen um Hilfe bitten. Das vertiefte das Missverständnis über ihre Beziehung. Die Zuneigung der anderen Person ist bereits um 15 gesunken, bei aufgeschobener Erklärung um 20. Zwischen Haeun und dem Protagonisten gab es weder Romantik noch sexuelle Handlungen.",
         "personality": "Die andere Person verlangt in ihrer eigenen Stimme und entsprechend ihrer aktuellen Zuneigung eine Erklärung. Der höchste Wert belegt weder eine Paarbeziehung noch frühere Versprechen. Haeun bleibt höflich und berichtet nur, was sie gesehen hat; sie spricht nicht für seine Gefühle. Lass dem Protagonisten Raum zur Erklärung. Seine tatsächlichen Antworten können das Missverständnis lösen oder bestehen lassen. Löse nicht alles sofort und mache aus einem Verdacht keinen erwiesenen Verrat. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung. Bewerte Haeuns Zuneigung genauso wie in einem persönlichen Gespräch: Eine aufrichtige Erklärung, die die Schuld nicht auf Haeun schiebt, bringt +2, und konkretes Eingehen auf Haeuns unangenehme Lage oder ihre Sorge, nachdem sie ihn verteidigt hat, bis zu +3.",
         "groupChoiceState": {
             "open": "Der Protagonist hat Haeun vorgestellt und den Transport der Unterlagen erklärt. Die Nähe und der Armbandvorfall beschäftigen die andere Person weiterhin.",
             "delay": "Der Protagonist bat um Geduld, wandte sich wieder Haeun zu und schob die Erklärung auf. Die andere Person empfand das als Ausweichen. Der anfängliche Abzug wurde bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Verwirrt zieht Haeun ihr Handgelenk zurück und schüttelt den Kopf.* Dain, es ist wirklich nicht so, wie es aussieht! Beim Kistentragen ist nur was hängen geblieben! *Sie schluckt leise.* Steh nicht nur da—erklär es ihr schnell!"
         }
     },
     "day5_haeun_teacher_arrival": {
@@ -536,13 +545,16 @@
     },
     "day5_haeun_teacher_group_talk": {
         "name": "Klassenlehrerin · Haeun",
-        "text": "*Haeun weicht vorsichtig einen halben Schritt zurück, und die Klassenlehrerin wartet mit ruhigem Blick auf meine Antwort.*",
+        "text": "*Die Klassenlehrerin sieht mich ruhig, aber bestimmt an.* Die Zeit beim Schulfest ist ohnehin knapp—wenn ihr mitten im Flur so verheddert steht, fällt das natürlich auf. Erklär mir von Anfang an, was los war.",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun und der Protagonist trugen Unterlagen zum Rundfunkraum. Die andere Person sah Haeun sich vorbeugen, um ihren Armbandverschluss vom Ärmelknopf zu lösen. Haeun verteidigte ihn und sagte, sie könne ihn ungezwungen um Hilfe bitten. Das vertiefte das Missverständnis über ihre Beziehung. Die Zuneigung der anderen Person ist bereits um 15 gesunken, bei aufgeschobener Erklärung um 20. Zwischen Haeun und dem Protagonisten gab es weder Romantik noch sexuelle Handlungen.",
         "personality": "Die andere Person verlangt in ihrer eigenen Stimme und entsprechend ihrer aktuellen Zuneigung eine Erklärung. Der höchste Wert belegt weder eine Paarbeziehung noch frühere Versprechen. Haeun bleibt höflich und berichtet nur, was sie gesehen hat; sie spricht nicht für seine Gefühle. Lass dem Protagonisten Raum zur Erklärung. Seine tatsächlichen Antworten können das Missverständnis lösen oder bestehen lassen. Löse nicht alles sofort und mache aus einem Verdacht keinen erwiesenen Verrat. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung. Bewerte Haeuns Zuneigung genauso wie in einem persönlichen Gespräch: Eine aufrichtige Erklärung, die die Schuld nicht auf Haeun schiebt, bringt +2, und konkretes Eingehen auf Haeuns unangenehme Lage oder ihre Sorge, nachdem sie ihn verteidigt hat, bis zu +3.",
         "groupChoiceState": {
             "open": "Der Protagonist hat Haeun vorgestellt und den Transport der Unterlagen erklärt. Die Nähe und der Armbandvorfall beschäftigen die andere Person weiterhin.",
             "delay": "Der Protagonist bat um Geduld, wandte sich wieder Haeun zu und schob die Erklärung auf. Die andere Person empfand das als Ausweichen. Der anfängliche Abzug wurde bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun tritt vorsichtig zurück und faltet die Hände.* Frau Lehrerin, mein Armband hing am Manschettenknopf fest und wir wollten es nur gemeinsam lösen. *Sie wendet sich mir zu.* Bitte erklären Sie es ihr auch in Ruhe."
         }
     },
     "day5_haeun_nurse_arrival": {
@@ -559,13 +571,16 @@
     },
     "day5_haeun_nurse_group_talk": {
         "name": "Schulkrankenschwester · Haeun",
-        "text": "*Haeun weicht einen halben Schritt nach hinten, und die Schulkrankenschwester wartet still auf meine Antwort.*",
+        "text": "*Die Schulkrankenschwester mustert uns beide besorgt.* Gut, dass sich niemand verletzt hat, aber ihr schaut beide viel zu verkrampft. Verheimlich nichts und sag mir, was los war.",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun und der Protagonist trugen Unterlagen zum Rundfunkraum. Die andere Person sah Haeun sich vorbeugen, um ihren Armbandverschluss vom Ärmelknopf zu lösen. Haeun verteidigte ihn und sagte, sie könne ihn ungezwungen um Hilfe bitten. Das vertiefte das Missverständnis über ihre Beziehung. Die Zuneigung der anderen Person ist bereits um 15 gesunken, bei aufgeschobener Erklärung um 20. Zwischen Haeun und dem Protagonisten gab es weder Romantik noch sexuelle Handlungen.",
         "personality": "Die andere Person verlangt in ihrer eigenen Stimme und entsprechend ihrer aktuellen Zuneigung eine Erklärung. Der höchste Wert belegt weder eine Paarbeziehung noch frühere Versprechen. Haeun bleibt höflich und berichtet nur, was sie gesehen hat; sie spricht nicht für seine Gefühle. Lass dem Protagonisten Raum zur Erklärung. Seine tatsächlichen Antworten können das Missverständnis lösen oder bestehen lassen. Löse nicht alles sofort und mache aus einem Verdacht keinen erwiesenen Verrat. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung. Bewerte Haeuns Zuneigung genauso wie in einem persönlichen Gespräch: Eine aufrichtige Erklärung, die die Schuld nicht auf Haeun schiebt, bringt +2, und konkretes Eingehen auf Haeuns unangenehme Lage oder ihre Sorge, nachdem sie ihn verteidigt hat, bis zu +3.",
         "groupChoiceState": {
             "open": "Der Protagonist hat Haeun vorgestellt und den Transport der Unterlagen erklärt. Die Nähe und der Armbandvorfall beschäftigen die andere Person weiterhin.",
             "delay": "Der Protagonist bat um Geduld, wandte sich wieder Haeun zu und schob die Erklärung auf. Die andere Person empfand das als Ausweichen. Der anfängliche Abzug wurde bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Etwas steif tritt Haeun einen halben Schritt zurück.* Es ist wirklich nichts Schlimmes passiert—mein Armband hat nur geklemmt! *Sie blickt mich verlegen an.* Sag ihr doch einfach genau, was passiert ist."
         }
     },
     "day5_haeun_concern_choice": {
@@ -613,6 +628,9 @@
         "groupChoiceState": {
             "open": "Der Protagonist fragte nach dem Bericht und bot an, sich vor Haeun zu erklären. Die eigentliche Erklärung hat noch nicht begonnen.",
             "delay": "Der Protagonist wollte jetzt nicht darüber reden und versuchte zu gehen. Die andere Person verstand dies als Ausweichen. Der anfängliche Abzug ist bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Neben Seoyeon beißt sich Haeun kurz auf die Lippe.* Ich wollte dich bei Seoyeon nicht schlechtmachen. Der Tag ging mir nur nicht aus dem Kopf, also will ich mein Missverständnis sofort ausräumen."
         }
     },
     "day5_haeun_concern_yuna_intro": {
@@ -633,13 +651,16 @@
     },
     "day5_haeun_concern_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Yuna steckt die Hände in die Taschen und sieht mich mit unerschütterlichem Blick an.* Was Haeun mir erzählt hat, passt so gar nicht zu dem, wie ich dich kenne. Sag es mir selbst: Worüber habt ihr gesprochen?",
+        "text": "*Yuna schiebt die Hände in die Taschen und sieht mich unbewegt an.* Was Haeun mir erzählt hat, passt nicht zu dem, wie ich dich kenne. Sag es mir selbst—worüber habt ihr gesprochen?",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun verlor im vorherigen freien Gespräch Vertrauen zum Protagonisten. Sie schilderte ihr Unbehagen der Person mit der höchsten Zuneigung, die ihm jetzt skeptischer begegnet. Alle drei stehen im Flur. Die andere Person hat bereits 15 Punkte verloren, bei aufgeschobener Erklärung 20. Haeuns Eindruck kann von der Absicht abweichen. Nur das frühere Transkript unten dient als Tatsachengrundlage. Erfinde keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur ihr Unbehagen und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt Gehörtes von ihrer Deutung. Bezeichnungen wie beängstigend oder seltsam brauchen Belege im früheren Gespräch. Die andere Person hört in ihrer eigenen Stimme bei aktueller Zuneigung zu und behandelt Haeuns Bericht nicht als bewiesene Tatsache. Lass Raum zur Erklärung; diese kann das Missverständnis klären oder Verantwortung aufzeigen. Wische tatsächliche Verletzungen nicht als Missverständnis weg und erzwinge keine Entschuldigung. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung.",
         "groupChoiceState": {
             "open": "Der Protagonist fragte nach dem Bericht und bot an, sich vor Haeun zu erklären. Die eigentliche Erklärung hat noch nicht begonnen.",
             "delay": "Der Protagonist wollte jetzt nicht darüber reden und versuchte zu gehen. Die andere Person verstand dies als Ausweichen. Der anfängliche Abzug ist bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Mit gesenktem Blick neben Yuna spricht Haeun vorsichtig.* Es tut mir leid, falls ich Yuna unnötig beunruhigt habe. Trotzdem wollte ich direkt hören, warum du das damals gesagt hast."
         }
     },
     "day5_haeun_concern_dain_intro": {
@@ -660,13 +681,16 @@
     },
     "day5_haeun_concern_dain_group_talk": {
         "name": "Dain · Haeun",
-        "text": "*Dain bleibt vor mir stehen.* Was hast du Haeun bloß gesagt? Ich hab geglaubt, du bist nicht jemand, der eine Jüngere so behandelt. Hören wir auch deine Seite.",
+        "text": "*Dain runzelt die Stirn und sieht mich direkt an.* Was hast du zu Haeun gesagt? Ich hätte nicht gedacht, dass du eine Jüngere von oben herab behandelst. Jetzt will ich auch deine Seite hören.",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun verlor im vorherigen freien Gespräch Vertrauen zum Protagonisten. Sie schilderte ihr Unbehagen der Person mit der höchsten Zuneigung, die ihm jetzt skeptischer begegnet. Alle drei stehen im Flur. Die andere Person hat bereits 15 Punkte verloren, bei aufgeschobener Erklärung 20. Haeuns Eindruck kann von der Absicht abweichen. Nur das frühere Transkript unten dient als Tatsachengrundlage. Erfinde keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur ihr Unbehagen und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt Gehörtes von ihrer Deutung. Bezeichnungen wie beängstigend oder seltsam brauchen Belege im früheren Gespräch. Die andere Person hört in ihrer eigenen Stimme bei aktueller Zuneigung zu und behandelt Haeuns Bericht nicht als bewiesene Tatsache. Lass Raum zur Erklärung; diese kann das Missverständnis klären oder Verantwortung aufzeigen. Wische tatsächliche Verletzungen nicht als Missverständnis weg und erzwinge keine Entschuldigung. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung.",
         "groupChoiceState": {
             "open": "Der Protagonist fragte nach dem Bericht und bot an, sich vor Haeun zu erklären. Die eigentliche Erklärung hat noch nicht begonnen.",
             "delay": "Der Protagonist wollte jetzt nicht darüber reden und versuchte zu gehen. Die andere Person verstand dies als Ausweichen. Der anfängliche Abzug ist bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Neben Dain drückt Haeun ihre Hände zusammen und sieht mich an.* Dain fragt nicht aus Wut, sie macht sich einfach Sorgen. Ich will hier auch hören, wie du es gemeint hast."
         }
     },
     "day5_haeun_concern_teacher_intro": {
@@ -694,6 +718,9 @@
         "groupChoiceState": {
             "open": "Der Protagonist fragte nach dem Bericht und bot an, sich vor Haeun zu erklären. Die eigentliche Erklärung hat noch nicht begonnen.",
             "delay": "Der Protagonist wollte jetzt nicht darüber reden und versuchte zu gehen. Die andere Person verstand dies als Ausweichen. Der anfängliche Abzug ist bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Neben der Lehrerin richtet sich Haeun auf und verneigt sich höflich.* Entschuldigen Sie die unnötige Sorge. Wenn du etwas anderes gemeint hast, wäre es schön, das hier sofort zu klären."
         }
     },
     "day5_haeun_concern_nurse_intro": {
@@ -714,13 +741,16 @@
     },
     "day5_haeun_concern_nurse_group_talk": {
         "name": "Schulkrankenschwester · Haeun",
-        "text": "*Die Schulkrankenschwester prüft zuerst, wie es Haeun geht, und dreht sich dann zu mir.* Ich hätte nicht erwartet, in einem solchen Zusammenhang von dir zu hören. Ich möchte auch von dir hören, warum es Haeun so sehr beschäftigt. Was hast du damals gesagt?",
+        "text": "*Die Schulkrankenschwester sieht zuerst Haeun ins Gesicht und dreht sich dann zu mir.* Ich hätte nicht erwartet, so etwas über dich zu hören. Ich will auch von dir wissen, warum es Haeun so beschäftigt—was hast du damals gesagt?",
         "groupLocation": "Flur vor dem Rundfunkraum während des Schulfests",
         "context": "Haeun verlor im vorherigen freien Gespräch Vertrauen zum Protagonisten. Sie schilderte ihr Unbehagen der Person mit der höchsten Zuneigung, die ihm jetzt skeptischer begegnet. Alle drei stehen im Flur. Die andere Person hat bereits 15 Punkte verloren, bei aufgeschobener Erklärung 20. Haeuns Eindruck kann von der Absicht abweichen. Nur das frühere Transkript unten dient als Tatsachengrundlage. Erfinde keine Beleidigungen, Drohungen oder gebrochenen Versprechen. Fehlt der Verlauf, behandle nur ihr Unbehagen und zitiere keine konkreten Aussagen.",
         "personality": "Haeun bleibt höflich und trennt Gehörtes von ihrer Deutung. Bezeichnungen wie beängstigend oder seltsam brauchen Belege im früheren Gespräch. Die andere Person hört in ihrer eigenen Stimme bei aktueller Zuneigung zu und behandelt Haeuns Bericht nicht als bewiesene Tatsache. Lass Raum zur Erklärung; diese kann das Missverständnis klären oder Verantwortung aufzeigen. Wische tatsächliche Verletzungen nicht als Missverständnis weg und erzwinge keine Entschuldigung. Wiederhole den anfänglichen Abzug nicht; bewerte nur die aktuelle Äußerung und Handlung.",
         "groupChoiceState": {
             "open": "Der Protagonist fragte nach dem Bericht und bot an, sich vor Haeun zu erklären. Die eigentliche Erklärung hat noch nicht begonnen.",
             "delay": "Der Protagonist wollte jetzt nicht darüber reden und versuchte zu gehen. Die andere Person verstand dies als Ausweichen. Der anfängliche Abzug ist bereits angewandt."
+        },
+        "companionTexts": {
+            "Haeun": "*Unter dem Blick der Krankenschwester atmet Haeun leise aus und sieht mich an.* Ich habe so lange allein gegrübelt, bis ich es ihr erzählt habe. Wenn du etwas anderes gemeint hast, sag es bitte ehrlich."
         }
     },
     "day5_haeun_trust_cg": {

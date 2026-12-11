@@ -11,9 +11,12 @@ for (const surface of ['single', 'group', 'gallery']) for (const lang of ['ko', 
         const placeholder = 'temporary placeholder must never enter conversation';
         await page.route('**/*', async route => {
             const request = route.request();
+            const url = new URL(request.url());
+            if (url.hostname !== '127.0.0.1' && url.hostname !== 'localhost') return route.continue();
             if (request.method() !== 'POST') return route.continue();
-            const body = request.postDataJSON() || {};
-            const pathname = new URL(request.url()).pathname;
+            let body = {};
+            try { body = request.postDataJSON() || {}; } catch (_) { body = {}; }
+            const pathname = url.pathname;
             if (body.requestType === 'character') {
                 requests.push(body);
                 if (requests.length === 1) {
@@ -66,7 +69,9 @@ for (const surface of ['single', 'group', 'gallery']) for (const lang of ['ko', 
                 e.uiManager.showModal = async message => { window.__cupidFailureModals.push(String(message || '')); };
                 window.cupidTestSeedAffinities({ Teacher: 50 });
                 window.cupidTestSeedAffinities({ Nurse: 60 });
-                await e.renderScene(surface === 'group' ? 'after3_group_teacher_companion' : 'after_nurse_freetalk');
+                const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+                try { await e.renderScene(surface === 'group' ? 'after3_group_teacher_companion' : 'after_nurse_freetalk'); }
+                finally { window.clearInterval(adv); }
             }, surface);
         }
         await page.waitForFunction(surface => surface === 'gallery'

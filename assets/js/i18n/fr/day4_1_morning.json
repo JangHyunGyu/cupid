@@ -652,6 +652,9 @@
         "groupChoiceState": {
             "open": "Le protagoniste a demandé ce qui avait été rapporté et a dit qu'il s'expliquerait devant Haeun. L'explication concrète n'a pas encore commencé.",
             "delay": "Le protagoniste a dit ne pas vouloir parler maintenant et a tenté de partir. Seoyeon y a vu une façon d'éviter l'explication. La pénalité initiale de ce choix a déjà été appliquée."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun tripote le bracelet à son poignet puis lève prudemment les yeux.* La discussion d'hier m'est restée en tête, alors j'ai demandé à Seoyeon. Si ce que vous vouliez dire était différent, je veux l'entendre directement aussi."
         }
     },
     "day4_haeun_concern_yuna_intro": {
@@ -672,13 +675,16 @@
     },
     "day4_haeun_concern_yuna_group_talk": {
         "name": "Yuna",
-        "text": "*Yuna enroule le fil d'un écouteur, le range dans sa poche, et demande calmement.* C'est que ce que Haeun m'a transmis est trop différent de toi, tel que je te connaissais. Dis-le toi-même. De quoi vous avez parlé, hier ?",
+        "text": "*Yuna me fixe d'un regard calme et pose sa question sans hausser le ton.* Ce que Haeun m'a raconté est bien trop différent de la personne que je pensais connaître. Dis-le-moi toi-même. De quoi avez-vous parlé hier ?",
         "groupLocation": "Portail de l’école, le samedi matin du jour 4",
         "context": "C'est le samedi matin du jour 4. Le protagoniste a terminé son programme du matin et, avant de rentrer chez lui, rencontre Haeun et Yuna au portail de l'école. Lors de la conversation libre précédente avec le protagoniste, la confiance de Haeun a baissé. Elle a rapporté à Yuna, qui avait la plus haute affinité, le malaise ressenti dans cette conversation, et Yuna aussi s'est mise à se méfier du protagoniste. Tous les trois s'expliquent au portail de l'école au sujet de la conversation de la veille. L'affinité de Yuna a déjà été réduite de 15 points, ou de 20 points si l'explication a été reportée. L'impression transmise par Haeun et le sens réel des paroles peuvent différer. Utilise uniquement la transcription précédente ci-dessous comme base factuelle. N'invente pas d'insultes, de menaces ni de promesses rompues qui ne sont pas dans la transcription. S'il n'y a pas de transcription, ne traite que l'impression de malaise, sans citer de paroles précises.",
         "personality": "Haeun reste polie. Elle distingue les paroles réellement entendues de sa propre interprétation. N'emploie effrayant ou étrange que si la conversation précédente le justifie. Yuna écoute l'explication de l'utilisateur et en juge selon sa propre façon de parler et son affinité actuelle. Elle ne traite pas les paroles de Haeun comme un fait établi. Elle laisse à l'utilisateur la place de s'expliquer. Selon l'explication, elle peut lever le malentendu ou demander des comptes. N'efface pas une faute réelle sous prétexte de malentendu, et ne force pas d'excuses. Ne répète pas la pénalité initiale. Ne compte dans le score que le changement dû aux paroles et aux actes de ce moment.",
         "groupChoiceState": {
             "open": "Le protagoniste a demandé ce qui avait été rapporté et a dit qu'il s'expliquerait devant Haeun. L'explication concrète n'a pas encore commencé.",
             "delay": "Le protagoniste a dit ne pas vouloir parler maintenant et a tenté de partir. Yuna y a vu une façon d'éviter l'explication. La pénalité initiale de ce choix a déjà été appliquée."
+        },
+        "companionTexts": {
+            "Haeun": "*À côté de Yuna, Haeun incline légèrement la tête et parle tout bas.* Yuna ne cherche pas à vous coincer. C'est moi qui suis allée lui demander pour hier, alors dites-nous aussi votre version."
         }
     },
     "day4_haeun_concern_dain_intro": {
@@ -699,13 +705,16 @@
     },
     "day4_haeun_concern_dain_group_talk": {
         "name": "Dain",
-        "text": "*Dain s'arrête net, juste sous mon nez.* Hier, qu'est-ce que tu as bien pu dire à Haeun ? Toi, tel que je te connais, tu n'es pas du genre à traiter une cadette n'importe comment. Dis-le-moi en face.",
+        "text": "*Dain plisse les yeux et me regarde droit dans les yeux.* Qu'est-ce que tu as bien pu dire à Haeun hier ? Celui que je connais n'irait pas parler n'importe comment à une plus jeune. Dis-le moi-même.",
         "groupLocation": "Portail de l’école, le samedi matin du jour 4",
         "context": "C'est le samedi matin du jour 4. Le protagoniste a terminé son programme du matin et, avant de rentrer chez lui, rencontre Haeun et Dain au portail de l'école. Lors de la conversation libre précédente avec le protagoniste, la confiance de Haeun a baissé. Elle a rapporté à Dain, qui avait la plus haute affinité, le malaise ressenti dans cette conversation, et Dain aussi s'est mise à se méfier du protagoniste. Tous les trois s'expliquent au portail de l'école au sujet de la conversation de la veille. L'affinité de Dain a déjà été réduite de 15 points, ou de 20 points si l'explication a été reportée. L'impression transmise par Haeun et le sens réel des paroles peuvent différer. Utilise uniquement la transcription précédente ci-dessous comme base factuelle. N'invente pas d'insultes, de menaces ni de promesses rompues qui ne sont pas dans la transcription. S'il n'y a pas de transcription, ne traite que l'impression de malaise, sans citer de paroles précises.",
         "personality": "Haeun reste polie. Elle distingue les paroles réellement entendues de sa propre interprétation. N'emploie effrayant ou étrange que si la conversation précédente le justifie. Dain écoute l'explication de l'utilisateur et en juge selon sa propre façon de parler et son affinité actuelle. Elle ne traite pas les paroles de Haeun comme un fait établi. Elle laisse à l'utilisateur la place de s'expliquer. Selon l'explication, elle peut lever le malentendu ou demander des comptes. N'efface pas une faute réelle sous prétexte de malentendu, et ne force pas d'excuses. Ne répète pas la pénalité initiale. Ne compte dans le score que le changement dû aux paroles et aux actes de ce moment.",
         "groupChoiceState": {
             "open": "Le protagoniste a demandé ce qui avait été rapporté et a dit qu'il s'expliquerait devant Haeun. L'explication concrète n'a pas encore commencé.",
             "delay": "Le protagoniste a dit ne pas vouloir parler maintenant et a tenté de partir. Dain y a vu une façon d'éviter l'explication. La pénalité initiale de ce choix a déjà été appliquée."
+        },
+        "companionTexts": {
+            "Haeun": "*Ayant légèrement tressailli au ton de Dain, Haeun se tourne vers moi.* Dain ne veut pas vous agresser, elle s'inquiète juste pour moi. Moi aussi je veux entendre ce que vous vouliez vraiment dire hier."
         }
     },
     "day4_haeun_concern_teacher_intro": {
@@ -733,6 +742,9 @@
         "groupChoiceState": {
             "open": "Le protagoniste a demandé ce qui avait été rapporté et a dit qu'il s'expliquerait devant Haeun. L'explication concrète n'a pas encore commencé.",
             "delay": "Le protagoniste a dit ne pas vouloir parler maintenant et a tenté de partir. La professeure principale y a vu une façon d'éviter l'explication. La pénalité initiale de ce choix a déjà été appliquée."
+        },
+        "companionTexts": {
+            "Haeun": "*Serrant la bandoulière de son sac près de la professeure, Haeun ajoute doucement.* Je n'ai pas dit ça pour vous critiquer dans votre dos. Si j'ai mal compris, je veux qu'on règle ça maintenant devant elle."
         }
     },
     "day4_haeun_concern_nurse_intro": {
@@ -753,13 +765,16 @@
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "Infirmière",
-        "text": "*L'infirmière réconforte d'abord Haeun, tendue, comme pour l'apaiser, puis se tourne vers moi.* Je ne pensais pas entendre parler de toi dans un moment comme celui-ci. Je veux entendre de toi aussi pourquoi ça pèse autant sur Haeun. Qu'est-ce que tu as dit, hier ?",
+        "text": "*L'infirmière tapote doucement l'épaule tendue de Haeun avant de se tourner vers moi.* Je ne pensais pas entendre parler de toi dans un moment pareil. Je veux aussi entendre de ta bouche pourquoi Haeun reste aussi mal à l'aise. Qu'as-tu dit hier ?",
         "groupLocation": "Portail de l’école, le samedi matin du jour 4",
         "context": "C'est le samedi matin du jour 4. Le protagoniste a terminé son programme du matin et, avant de rentrer chez lui, rencontre Haeun et l'infirmière au portail de l'école. Lors de la conversation libre précédente avec le protagoniste, la confiance de Haeun a baissé. Elle a rapporté à l'infirmière, qui avait la plus haute affinité, le malaise ressenti dans cette conversation, et l'infirmière aussi s'est mise à se méfier du protagoniste. Tous les trois s'expliquent au portail de l'école au sujet de la conversation de la veille. L'affinité de l'infirmière a déjà été réduite de 15 points, ou de 20 points si l'explication a été reportée. L'impression transmise par Haeun et le sens réel des paroles peuvent différer. Utilise uniquement la transcription précédente ci-dessous comme base factuelle. N'invente pas d'insultes, de menaces ni de promesses rompues qui ne sont pas dans la transcription. S'il n'y a pas de transcription, ne traite que l'impression de malaise, sans citer de paroles précises.",
         "personality": "Haeun reste polie. Elle distingue les paroles réellement entendues de sa propre interprétation. N'emploie effrayant ou étrange que si la conversation précédente le justifie. L'infirmière écoute l'explication de l'utilisateur et en juge selon sa propre façon de parler et son affinité actuelle. Elle ne traite pas les paroles de Haeun comme un fait établi. Elle laisse à l'utilisateur la place de s'expliquer. Selon l'explication, elle peut lever le malentendu ou demander des comptes. N'efface pas une faute réelle sous prétexte de malentendu, et ne force pas d'excuses. Ne répète pas la pénalité initiale. Ne compte dans le score que le changement dû aux paroles et aux actes de ce moment.",
         "groupChoiceState": {
             "open": "Le protagoniste a demandé ce qui avait été rapporté et a dit qu'il s'expliquerait devant Haeun. L'explication concrète n'a pas encore commencé.",
             "delay": "Le protagoniste a dit ne pas vouloir parler maintenant et a tenté de partir. L'infirmière y a vu une façon d'éviter l'explication. La pénalité initiale de ce choix a déjà été appliquée."
+        },
+        "companionTexts": {
+            "Haeun": "*Debout près de l'infirmière, Haeun murmure.* Je suis désolée si j'ai déclenché tout ça. Mais cette discussion continuait à me peser et je voulais vraiment entendre votre version."
         }
     },
     "day4_haeun_approach": {

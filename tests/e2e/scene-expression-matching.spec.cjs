@@ -22,7 +22,9 @@ for (const lang of ['ko', 'en']) for (const width of [390, 1440]) {
                 game.stateManager.currentDay = day;
                 game.stateManager.setFlag('route_seoyeon', true);
                 game.stateManager.setFlag('day4_took_dain_counteroffer', true);
-                await game.renderScene(id);
+                const adv = window.setInterval(() => game.freeTalkSystem.advanceGroupMessageQueue(), 20);
+                try { await game.renderScene(id); }
+                finally { window.clearInterval(adv); }
             }, { id, day });
             const portraits = page.locator('#character-layer img');
             await expect(portraits).toHaveCount(expected.length);

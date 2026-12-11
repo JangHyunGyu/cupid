@@ -55,19 +55,24 @@ for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
             e.freeTalkSystem.endFreeTalk();
             await e.renderScene(e._resolveNextScene(e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId)));
             const visited = [];
-            for (let i = 0; i < 45; i++) {
-                const id = e.sceneRenderer.currentSceneId;
-                visited.push(id);
-                if (id === 'morning5_counteroffer_group_talk') return {
-                    id, visited, maxTurns: e.freeTalkSystem.currentMaxTurns,
-                    participants: e.freeTalkSystem.groupParticipants.map(p => p.id),
-                    lied: e.stateManager.getFlag('day5_lied_about_counteroffer'),
-                    priorCaught: e.stateManager.getFlag('day3_caught_multiple_dates'),
-                    priorShared: e.stateManager.getFlag('harem_seed')
-                };
-                const scene = e.sceneRenderer.getScene(id);
-                if (scene.choices) await e.executeChoice(scene.choices[3] || scene.choices[0]);
-                else await e.renderScene(e._resolveNextScene(scene));
+            const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+            try {
+                for (let i = 0; i < 45; i++) {
+                    const id = e.sceneRenderer.currentSceneId;
+                    visited.push(id);
+                    if (id === 'morning5_counteroffer_group_talk') return {
+                        id, visited, maxTurns: e.freeTalkSystem.currentMaxTurns,
+                        participants: e.freeTalkSystem.groupParticipants.map(p => p.id),
+                        lied: e.stateManager.getFlag('day5_lied_about_counteroffer'),
+                        priorCaught: e.stateManager.getFlag('day3_caught_multiple_dates'),
+                        priorShared: e.stateManager.getFlag('harem_seed')
+                    };
+                    const scene = e.sceneRenderer.getScene(id);
+                    if (scene.choices) await e.executeChoice(scene.choices[3] || scene.choices[0]);
+                    else await e.renderScene(e._resolveNextScene(scene));
+                }
+            } finally {
+                window.clearInterval(adv);
             }
             return { id: e.sceneRenderer.currentSceneId, visited };
         });

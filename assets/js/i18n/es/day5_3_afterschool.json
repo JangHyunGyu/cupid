@@ -770,7 +770,10 @@
         "context": "Día 5, después de clases. El protagonista, Seoyeon y Haeun se reúnen en el pasillo. El protagonista acaba de decir: «Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona.». Eligió explícitamente a Haeun, pero aún no han acordado salir. Seoyeon tenía la afinidad más alta antes de la elección. Haeun +20 y Seoyeon -30 ya se aplicaron.",
         "personality": "Los tres hablan sobre la declaración que acaba de hacer el protagonista. Haeun se alegra de ser elegida, pero aún no ha aceptado salir con él. La otra persona expresa dolor y dudas con su propia voz. Las relaciones y promesas previas deben constar en los recuerdos reales. No presentes al personal escolar como expareja de un alumno. Haeun +20 y la otra persona -30 ya se aplicaron; evalúa solo la conducta nueva de este turno.",
         "groupLocation": "Ventana del pasillo",
-        "groupChoiceState": "Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona."
+        "groupChoiceState": "Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona.",
+        "companionTexts": {
+            "Haeun": "*Con los hombros tensos bajo la mirada incisiva de Seoyeon, Haeun mira mi manga y dice en voz baja.* No te cortes por mí, dile a Seoyeon lo que sientes de verdad. No quiero terminar esto huyendo."
+        }
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
@@ -786,7 +789,10 @@
         "context": "Día 5, después de clases. El protagonista, Yuna y Haeun se reúnen en el pasillo. El protagonista acaba de decir: «Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona.». Eligió explícitamente a Haeun, pero aún no han acordado salir. Yuna tenía la afinidad más alta antes de la elección. Haeun +20 y Yuna -30 ya se aplicaron.",
         "personality": "Los tres hablan sobre la declaración que acaba de hacer el protagonista. Haeun se alegra de ser elegida, pero aún no ha aceptado salir con él. La otra persona expresa dolor y dudas con su propia voz. Las relaciones y promesas previas deben constar en los recuerdos reales. No presentes al personal escolar como expareja de un alumno. Haeun +20 y la otra persona -30 ya se aplicaron; evalúa solo la conducta nueva de este turno.",
         "groupLocation": "Ventana del pasillo",
-        "groupChoiceState": "Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona."
+        "groupChoiceState": "Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona.",
+        "companionTexts": {
+            "Haeun": "*Sosteniendo la mirada fría de Yuna, Haeun respira hondo y se vuelve hacia mí.* No midas tus palabras por mi culpa. Explícale a Yuna con sinceridad por qué tomaste esta decisión."
+        }
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
@@ -802,7 +808,10 @@
         "context": "Día 5, después de clases. El protagonista, Dain y Haeun se reúnen en el pasillo. El protagonista acaba de decir: «Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona.». Eligió explícitamente a Haeun, pero aún no han acordado salir. Dain tenía la afinidad más alta antes de la elección. Haeun +20 y Dain -30 ya se aplicaron.",
         "personality": "Los tres hablan sobre la declaración que acaba de hacer el protagonista. Haeun se alegra de ser elegida, pero aún no ha aceptado salir con él. La otra persona expresa dolor y dudas con su propia voz. Las relaciones y promesas previas deben constar en los recuerdos reales. No presentes al personal escolar como expareja de un alumno. Haeun +20 y la otra persona -30 ya se aplicaron; evalúa solo la conducta nueva de este turno.",
         "groupLocation": "Ventana del pasillo",
-        "groupChoiceState": "Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona."
+        "groupChoiceState": "Quiero conocer más a Haeun. Hoy me voy con ella. Quería decírtelo en persona.",
+        "companionTexts": {
+            "Haeun": "*Tras apretar los labios ante la pregunta de Dain, Haeun alza la vista hacia mí.* Dain está aquí mismo esperando escucharte de frente y no podemos esquivarlo. Dile con claridad por qué lo decidiste así."
+        }
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Profesora",
@@ -814,11 +823,14 @@
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Profesora · Haeun",
-        "text": "Tampoco tienes que pedirme permiso para tus amistades ni para volver a casa. Ya que me llamaste expresamente, oigamos qué querías decirme.",
+        "text": "Parece que tenías una razón especial para venir a despedirte tan formalmente también de mí. Terminemos de escuchar lo que querías decir.",
         "context": "Día 5, después de clases. El protagonista, la profesora y Haeun se reúnen en el pasillo. El protagonista acaba de decir: «Profesora, pienso terminar primero lo que queda de hoy con Haeun e irnos juntos. Me parecía lo correcto avisarle antes de marcharme.». Eligió explícitamente a Haeun, pero aún no han acordado salir. La profesora tenía la afinidad más alta antes de la elección. Haeun +20 y la profesora -30 ya se aplicaron.",
         "personality": "Los tres confirman directamente el sentido de lo que se acaba de decir. Haeun se alegra de ser elegida, pero aún no ha aceptado salir con él. La otra persona expresa dolor y dudas con su propia voz. Las relaciones y promesas previas deben constar solo en los recuerdos reales. No presentes al personal escolar como expareja de un alumno. Haeun +20 y la otra persona -30 ya se aplicaron; evalúa solo la actitud nueva de este turno.",
         "groupLocation": "Ventana del pasillo",
-        "groupChoiceState": "Profesora, pienso terminar primero lo que queda de hoy con Haeun e irnos juntos. Me parecía lo correcto avisarle antes de marcharme."
+        "groupChoiceState": "Profesora, pienso terminar primero lo que queda de hoy con Haeun e irnos juntos. Me parecía lo correcto avisarle antes de marcharme.",
+        "companionTexts": {
+            "Haeun": "*Mirando a la profesora, Haeun junta las manos y añade con cuidado.* No podíamos irnos sin explicárselo bien primero. No dudes y dile con sinceridad lo que decidiste."
+        }
     },
     "day5_haeun_switch_nurse_response": {
         "name": "Enfermera",
@@ -830,10 +842,13 @@
     },
     "day5_haeun_switch_nurse_group_talk": {
         "name": "Enfermera · Haeun",
-        "text": "Ya que Haeun también está aquí de pie, explíquenlo para que las dos lo entendamos con claridad.",
+        "text": "Ya que Haeun vino contigo, cuéntame con calma qué pasa para que vengas con esa cara tan seria.",
         "context": "Día 5, después de clases. El protagonista, la enfermera y Haeun se reúnen en el pasillo. El protagonista acaba de decir: «Enfermera, pienso pasar el resto del día con Haeun antes de irme. Me sabía mal marcharme sin avisar, así que vine a despedirme en persona.». Eligió explícitamente a Haeun, pero aún no han acordado salir. La enfermera tenía la afinidad más alta antes de la elección. Haeun +20 y la enfermera -30 ya se aplicaron.",
         "personality": "Los tres confirman directamente el sentido de lo que se acaba de decir. Haeun se alegra de ser elegida, pero aún no ha aceptado salir con él. La otra persona expresa dolor y dudas con su propia voz. Las relaciones y promesas previas deben constar solo en los recuerdos reales. No presentes al personal escolar como expareja de un alumno. Haeun +20 y la otra persona -30 ya se aplicaron; evalúa solo la actitud nueva de este turno.",
         "groupLocation": "Ventana del pasillo",
-        "groupChoiceState": "Enfermera, pienso pasar el resto del día con Haeun antes de irme. Me sabía mal marcharme sin avisar, así que vine a despedirme en persona."
+        "groupChoiceState": "Enfermera, pienso pasar el resto del día con Haeun antes de irme. Me sabía mal marcharme sin avisar, así que vine a despedirme en persona.",
+        "companionTexts": {
+            "Haeun": "*Dando un paso atrás frente a la enfermera, Haeun me habla en tono sereno.* Tampoco podemos dejarla preocupada sin motivo. Explica con franqueza delante de ella por qué vinimos a hablar hoy."
+        }
     }
 }

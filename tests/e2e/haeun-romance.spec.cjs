@@ -39,10 +39,15 @@ for (const [suffix, score] of [['', 60], ['-en', 45]]) {
         await page.evaluate(async () => {
             const e=window.gameEngine;
             await e.executeChoice(e.sceneRenderer.getScene('day5_haeun_route_choice').choices[0]);
-            for(let step=0;step<4;step++){
-                const scene=e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId);
-                if(scene.type==='group_free_talk')break;
-                await e.renderScene(scene.next);
+            const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+            try {
+                for(let step=0;step<4;step++){
+                    const scene=e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId);
+                    if(scene.type==='group_free_talk')break;
+                    await e.renderScene(scene.next);
+                }
+            } finally {
+                window.clearInterval(adv);
             }
         });
         expect(await page.evaluate(() => window.gameEngine.stateManager.getAffinity('Yuna'))).toBe(50);

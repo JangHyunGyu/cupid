@@ -770,7 +770,10 @@
         "context": "Jour 5 après les cours. Le protagoniste, Seoyeon et Haeun se font face dans le couloir. Il vient de dire : « C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne. » Il a explicitement choisi Haeun, sans accord pour devenir un couple. Seoyeon avait l’affinité la plus élevée avant ce choix. Haeun +20 et Seoyeon -30 sont déjà appliqués.",
         "personality": "Tous trois discutent de la déclaration qui vient d’être faite. Haeun est heureuse d’être choisie, mais n’a pas encore accepté une relation. L’autre personne exprime sa peine et ses questions avec sa propre voix. Les relations et promesses passées doivent figurer dans les souvenirs réels. Ne présentez pas le personnel scolaire comme ayant fréquenté un élève. Les changements Haeun +20 et l’autre personne -30 sont déjà appliqués ; évaluez uniquement les nouveaux comportements.",
         "groupLocation": "Fenêtre du couloir",
-        "groupChoiceState": "C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne."
+        "groupChoiceState": "C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne.",
+        "companionTexts": {
+            "Haeun": "*Les épaules crispées sous le regard dur de Seoyeon, Haeun jette un œil à ma manche et parle doucement.* Ne vous retenez pas à cause de moi, dites franchement à Seoyeon ce que vous ressentez. Je ne veux pas qu'on finisse comme si on fuyait."
+        }
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
@@ -786,7 +789,10 @@
         "context": "Jour 5 après les cours. Le protagoniste, Yuna et Haeun se font face dans le couloir. Il vient de dire : « C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne. » Il a explicitement choisi Haeun, sans accord pour devenir un couple. Yuna avait l’affinité la plus élevée avant ce choix. Haeun +20 et Yuna -30 sont déjà appliqués.",
         "personality": "Tous trois discutent de la déclaration qui vient d’être faite. Haeun est heureuse d’être choisie, mais n’a pas encore accepté une relation. L’autre personne exprime sa peine et ses questions avec sa propre voix. Les relations et promesses passées doivent figurer dans les souvenirs réels. Ne présentez pas le personnel scolaire comme ayant fréquenté un élève. Les changements Haeun +20 et l’autre personne -30 sont déjà appliqués ; évaluez uniquement les nouveaux comportements.",
         "groupLocation": "Fenêtre du couloir",
-        "groupChoiceState": "C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne."
+        "groupChoiceState": "C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne.",
+        "companionTexts": {
+            "Haeun": "*Soutenue face au regard froid de Yuna, Haeun reprend son souffle et se tourne vers moi.* Ne ménagez pas vos mots pour moi. Expliquez honnêtement à Yuna pourquoi vous avez choisi ainsi."
+        }
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
@@ -802,7 +808,10 @@
         "context": "Jour 5 après les cours. Le protagoniste, Dain et Haeun se font face dans le couloir. Il vient de dire : « C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne. » Il a explicitement choisi Haeun, sans accord pour devenir un couple. Dain avait l’affinité la plus élevée avant ce choix. Haeun +20 et Dain -30 sont déjà appliqués.",
         "personality": "Tous trois discutent de la déclaration qui vient d’être faite. Haeun est heureuse d’être choisie, mais n’a pas encore accepté une relation. L’autre personne exprime sa peine et ses questions avec sa propre voix. Les relations et promesses passées doivent figurer dans les souvenirs réels. Ne présentez pas le personnel scolaire comme ayant fréquenté un élève. Les changements Haeun +20 et l’autre personne -30 sont déjà appliqués ; évaluez uniquement les nouveaux comportements.",
         "groupLocation": "Fenêtre du couloir",
-        "groupChoiceState": "C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne."
+        "groupChoiceState": "C’est Haeun que je veux mieux connaître. Aujourd’hui, je pars avec elle. Je voulais te le dire en personne.",
+        "companionTexts": {
+            "Haeun": "*Serrant les lèvres devant la question de Dain, Haeun lève les yeux vers moi.* Dain attend juste là d'entendre vos raisons, on ne peut pas éluder. Dites-lui clairement pourquoi vous avez pris cette décision."
+        }
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Professeure principale",
@@ -814,11 +823,14 @@
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Professeure principale · Haeun",
-        "text": "Je suppose que tu n'as pas besoin de ma permission pour tes fréquentations ni pour rentrer chez toi. Alors, écoutons directement ce que tu tenais à me dire en me faisant venir.",
+        "text": "Il faut croire que tu as une raison bien particulière pour venir me saluer aussi officiellement. Finissons d'entendre ce que tu voulais me dire.",
         "context": "Jour 5 après les cours. Le protagoniste, la professeure principale et Haeun se font face dans le couloir. Il vient de dire : « Madame, pour le reste du programme d'aujourd'hui, je vais d'abord ranger avec Haeun et partir avec elle. Il me semblait normal de vous saluer avant de partir. » Il a explicitement choisi Haeun, sans accord pour devenir un couple. La professeure principale avait l’affinité la plus élevée avant ce choix. Haeun +20 et la professeure principale -30 sont déjà appliqués.",
         "personality": "Tous trois vérifient directement le sens des paroles qui viennent d’être prononcées. Haeun est heureuse d’être choisie, mais n’a pas encore accepté une relation. L’autre personne exprime sa peine et ses questions avec sa propre voix. Les relations et promesses passées ne doivent être traitées que dans la mesure des souvenirs réels. Ne présentez pas le personnel scolaire comme ayant fréquenté un élève. Les changements Haeun +20 et l’autre personne -30 ne sont pas répétés ; évaluez le score selon l’attitude révélée dans cet échange.",
         "groupLocation": "Fenêtre du couloir",
-        "groupChoiceState": "Madame, pour le reste du programme d'aujourd'hui, je vais d'abord ranger avec Haeun et partir avec elle. Il me semblait normal de vous saluer avant de partir."
+        "groupChoiceState": "Madame, pour le reste du programme d'aujourd'hui, je vais d'abord ranger avec Haeun et partir avec elle. Il me semblait normal de vous saluer avant de partir.",
+        "companionTexts": {
+            "Haeun": "*Croisant le regard de la professeure, Haeun joint les mains et ajoute avec douceur.* On ne pouvait pas partir sans bien lui expliquer d'abord. N'hésitez pas et dites-lui franchement ce que vous avez choisi."
+        }
     },
     "day5_haeun_switch_nurse_response": {
         "name": "Infirmière",
@@ -830,10 +842,13 @@
     },
     "day5_haeun_switch_nurse_group_talk": {
         "name": "Infirmière · Haeun",
-        "text": "Haeun est là aussi, justement. Parle de façon à ce que toutes les deux comprennent clairement.",
+        "text": "Puisque Haeun est venue avec toi, explique-moi calmement ce qui vous rend si tendus tous les deux.",
         "context": "Jour 5 après les cours. Le protagoniste, l’infirmière scolaire et Haeun se font face dans le couloir. Il vient de dire : « Madame, pour le reste de la journée, je vais passer ce moment avec Haeun avant de rentrer. Je me serais senti mal de partir sans rien vous dire, alors je suis venu vous saluer directement. » Il a explicitement choisi Haeun, sans accord pour devenir un couple. L’infirmière scolaire avait l’affinité la plus élevée avant ce choix. Haeun +20 et l’infirmière scolaire -30 sont déjà appliqués.",
         "personality": "Tous trois vérifient directement le sens des paroles qui viennent d’être prononcées. Haeun est heureuse d’être choisie, mais n’a pas encore accepté une relation. L’autre personne exprime sa peine et ses questions avec sa propre voix. Les relations et promesses passées ne doivent être traitées que dans la mesure des souvenirs réels. Ne présentez pas le personnel scolaire comme ayant fréquenté un élève. Les changements Haeun +20 et l’autre personne -30 ne sont pas répétés ; évaluez le score selon l’attitude révélée dans cet échange.",
         "groupLocation": "Fenêtre du couloir",
-        "groupChoiceState": "Madame, pour le reste de la journée, je vais passer ce moment avec Haeun avant de rentrer. Je me serais senti mal de partir sans rien vous dire, alors je suis venu vous saluer directement."
+        "groupChoiceState": "Madame, pour le reste de la journée, je vais passer ce moment avec Haeun avant de rentrer. Je me serais senti mal de partir sans rien vous dire, alors je suis venu vous saluer directement.",
+        "companionTexts": {
+            "Haeun": "*Reculant d'un pas devant l'infirmière, Haeun me parle d'une voix posée.* Il ne faut pas non plus l'inquiéter pour rien. Expliquez sincèrement devant elle pourquoi nous sommes venus lui parler aujourd'hui."
+        }
     }
 }

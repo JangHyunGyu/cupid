@@ -652,6 +652,9 @@
         "groupChoiceState": {
             "open": "El protagonista preguntó qué se había contado y dijo que lo explicaría con Haeun presente. La explicación concreta aún no ha empezado.",
             "delay": "El protagonista dijo que ahora no quería hablar e intentó marcharse. Seoyeon lo tomó por evitar la explicación. La penalización inicial de esta elección ya se aplicó."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun juguetea con la pulsera de su muñeca y alza la vista con cautela.* Aquella charla de ayer me dejó pensando y por eso se lo pregunté a Seoyeon. Si no era lo que yo sentí, también quiero oírlo de tu boca."
         }
     },
     "day4_haeun_concern_yuna_intro": {
@@ -672,13 +675,16 @@
     },
     "day4_haeun_concern_yuna_group_talk": {
         "name": "Yuna",
-        "text": "*Yuna enrolla el cable de un auricular, lo mete en el bolsillo y pregunta con calma.* Es que lo que contó Haeun no se parece al que yo conocía. Dímelo tú. ¿De qué hablaste ayer?",
+        "text": "*Yuna me mira con ojos serenos y pregunta con calma.* Lo que me contó Haeun suena demasiado distinto a quien creía que eras. Dímelo tú. ¿De qué hablasteis ayer?",
         "groupLocation": "Entrada de la escuela, sábado por la mañana del día 4",
         "context": "Es sábado por la mañana, el día 4. El protagonista termina lo de la mañana y, antes de volver a casa, se encuentra en la entrada de la escuela con Haeun y Yuna. Haeun perdió confianza en la conversación libre anterior con el protagonista. Le contó a Yuna, la de mayor afinidad, la incomodidad que sintió en esa conversación, y Yuna también recela ahora del protagonista. Los tres aclaran en la entrada la conversación del día anterior. La afinidad de Yuna ya bajó 15 puntos, o 20 si se aplazó la explicación. La impresión que transmitió Haeun y el sentido de lo que se dijo de verdad pueden no coincidir. Usa solo la transcripción anterior como prueba. No inventes insultos, amenazas ni promesas rotas si no están en el registro. Si no hay registro, trata solo la impresión de incomodidad y no cites frases concretas.",
         "personality": "Haeun mantiene el respeto y distingue lo que oyó de verdad de su interpretación. Solo describe algo como aterrador o raro si hay base en la conversación anterior. Yuna escucha la explicación del usuario según su propia voz y su afinidad actual, y no da por hecho lo que dijo Haeun. Deja espacio para que se explique; según la explicación, deshace un malentendido o pide responsabilidades. No borra una falta real por llamarla malentendido ni fuerza una disculpa. No repite la penalización inicial; puntúa solo el cambio de estas palabras y de esta conducta.",
         "groupChoiceState": {
             "open": "El protagonista preguntó qué se había contado y dijo que lo explicaría con Haeun presente. La explicación concreta aún no ha empezado.",
             "delay": "El protagonista dijo que ahora no quería hablar e intentó marcharse. Yuna lo tomó por evitar la explicación. La penalización inicial de esta elección ya se aplicó."
+        },
+        "companionTexts": {
+            "Haeun": "*Junto a Yuna, Haeun inclina un poco la cabeza y habla en voz baja.* No es que quiera acorralarte ni mucho menos. Fui yo quien le preguntó primero para aclararlo, así que cuéntanos también tu versión."
         }
     },
     "day4_haeun_concern_dain_intro": {
@@ -699,13 +705,16 @@
     },
     "day4_haeun_concern_dain_group_talk": {
         "name": "Dain",
-        "text": "*Dain se detiene en seco justo delante de mí.* ¿Qué le dijiste ayer a Haeun? El que yo conozco no trata mal a las de curso menor. Dilo tú.",
+        "text": "*Dain entrecierra los ojos y me sostiene la mirada de frente.* ¿Qué demonios le dijiste ayer a Haeun? Que yo sepa no eres alguien que trate a una alumna menor sin cuidado. Dímelo tú mismo.",
         "groupLocation": "Entrada de la escuela, sábado por la mañana del día 4",
         "context": "Es sábado por la mañana, el día 4. El protagonista termina lo de la mañana y, antes de volver a casa, se encuentra en la entrada de la escuela con Haeun y Dain. Haeun perdió confianza en la conversación libre anterior con el protagonista. Le contó a Dain, la de mayor afinidad, la incomodidad que sintió en esa conversación, y Dain también recela ahora del protagonista. Los tres aclaran en la entrada la conversación del día anterior. La afinidad de Dain ya bajó 15 puntos, o 20 si se aplazó la explicación. La impresión que transmitió Haeun y el sentido de lo que se dijo de verdad pueden no coincidir. Usa solo la transcripción anterior como prueba. No inventes insultos, amenazas ni promesas rotas si no están en el registro. Si no hay registro, trata solo la impresión de incomodidad y no cites frases concretas.",
         "personality": "Haeun mantiene el respeto y distingue lo que oyó de verdad de su interpretación. Solo describe algo como aterrador o raro si hay base en la conversación anterior. Dain escucha la explicación del usuario según su propia voz y su afinidad actual, y no da por hecho lo que dijo Haeun. Deja espacio para que se explique; según la explicación, deshace un malentendido o pide responsabilidades. No borra una falta real por llamarla malentendido ni fuerza una disculpa. No repite la penalización inicial; puntúa solo el cambio de estas palabras y de esta conducta.",
         "groupChoiceState": {
             "open": "El protagonista preguntó qué se había contado y dijo que lo explicaría con Haeun presente. La explicación concreta aún no ha empezado.",
             "delay": "El protagonista dijo que ahora no quería hablar e intentó marcharse. Dain lo tomó por evitar la explicación. La penalización inicial de esta elección ya se aplicó."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun, que se había encogido un poco ante el tono de Dain, me mira.* Dain no quiere armar lío, solo se preocupa por mí. Yo también quiero escuchar qué quisiste decir ayer de verdad."
         }
     },
     "day4_haeun_concern_teacher_intro": {
@@ -733,6 +742,9 @@
         "groupChoiceState": {
             "open": "El protagonista preguntó qué se había contado y dijo que lo explicaría con Haeun presente. La explicación concreta aún no ha empezado.",
             "delay": "El protagonista dijo que ahora no quería hablar e intentó marcharse. La profesora lo tomó por evitar la explicación. La penalización inicial de esta elección ya se aplicó."
+        },
+        "companionTexts": {
+            "Haeun": "*Apretando la correa de su bolso junto a la profesora, Haeun añade con cuidado.* No se lo conté para hablar mal de ti a tus espaldas. Si fue un malentendido mío, quiero aclararlo ahora mismo delante de ella."
         }
     },
     "day4_haeun_concern_nurse_intro": {
@@ -753,13 +765,16 @@
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "Enfermera",
-        "text": "*La enfermera sostiene primero a Haeun, tensa, como para calmarla, y luego se vuelve hacia mí.* No pensaba oír hablar de ti en un momento así. Quiero oír de ti por qué a Haeun le pesa tanto. ¿Qué dijiste ayer?",
+        "text": "*La enfermera da unas palmaditas suaves en el hombro tenso de Haeun y se vuelve hacia mí.* No esperaba oír hablar de ti en un momento así. También quiero saber por ti por qué a Haeun le pesó tanto. ¿Qué le dijiste ayer?",
         "groupLocation": "Entrada de la escuela, sábado por la mañana del día 4",
         "context": "Es sábado por la mañana, el día 4. El protagonista termina lo de la mañana y, antes de volver a casa, se encuentra en la entrada de la escuela con Haeun y la enfermera. Haeun perdió confianza en la conversación libre anterior con el protagonista. Le contó a la enfermera, la de mayor afinidad, la incomodidad que sintió en esa conversación, y la enfermera también recela ahora del protagonista. Los tres aclaran en la entrada la conversación del día anterior. La afinidad de la enfermera ya bajó 15 puntos, o 20 si se aplazó la explicación. La impresión que transmitió Haeun y el sentido de lo que se dijo de verdad pueden no coincidir. Usa solo la transcripción anterior como prueba. No inventes insultos, amenazas ni promesas rotas si no están en el registro. Si no hay registro, trata solo la impresión de incomodidad y no cites frases concretas.",
         "personality": "Haeun mantiene el respeto y distingue lo que oyó de verdad de su interpretación. Solo describe algo como aterrador o raro si hay base en la conversación anterior. La enfermera escucha la explicación del usuario según su propia voz y su afinidad actual, y no da por hecho lo que dijo Haeun. Deja espacio para que se explique; según la explicación, deshace un malentendido o pide responsabilidades. No borra una falta real por llamarla malentendido ni fuerza una disculpa. No repite la penalización inicial; puntúa solo el cambio de estas palabras y de esta conducta.",
         "groupChoiceState": {
             "open": "El protagonista preguntó qué se había contado y dijo que lo explicaría con Haeun presente. La explicación concreta aún no ha empezado.",
             "delay": "El protagonista dijo que ahora no quería hablar e intentó marcharse. La enfermera lo tomó por evitar la explicación. La penalización inicial de esta elección ya se aplicó."
+        },
+        "companionTexts": {
+            "Haeun": "*De pie junto a la enfermera, Haeun añade en voz baja.* Siento que parezca que provoqué todo esto. Pero aquella conversación me dejó inquieta y quería escuchar tu explicación en persona."
         }
     },
     "day4_haeun_approach": {

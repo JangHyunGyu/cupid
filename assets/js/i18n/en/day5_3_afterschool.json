@@ -770,7 +770,10 @@
         "context": "Day 5 after school. The protagonist, Seoyeon and Haeun face each other in the hallway. The protagonist just said: \"Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.\" Haeun was explicitly chosen, but they have not agreed to date. Seoyeon had the highest affinity before this choice. Haeun +20 and Seoyeon -30 are already applied.",
         "personality": "The three discuss the declaration just made. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person."
+        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.",
+        "companionTexts": {
+            "Haeun": "*Her shoulders tense under Seoyeon's sharp gaze, Haeun glances at my sleeve and speaks softly.* Don't hold back on my account—tell Seoyeon how you truly feel. I don't want us to end this like we're running away."
+        }
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
@@ -786,7 +789,10 @@
         "context": "Day 5 after school. The protagonist, Yuna and Haeun face each other in the hallway. The protagonist just said: \"Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.\" Haeun was explicitly chosen, but they have not agreed to date. Yuna had the highest affinity before this choice. Haeun +20 and Yuna -30 are already applied.",
         "personality": "The three discuss the declaration just made. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person."
+        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.",
+        "companionTexts": {
+            "Haeun": "*Meeting Yuna's cold stare, Haeun steadies her breath and turns to me.* Don't spare words for my sake—please tell Yuna honestly why you made this choice."
+        }
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
@@ -802,7 +808,10 @@
         "context": "Day 5 after school. The protagonist, Dain and Haeun face each other in the hallway. The protagonist just said: \"Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.\" Haeun was explicitly chosen, but they have not agreed to date. Dain had the highest affinity before this choice. Haeun +20 and Dain -30 are already applied.",
         "personality": "The three discuss the declaration just made. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person."
+        "groupChoiceState": "Haeun is the person I want to get closer to. I'm leaving with her today. I wanted to tell you in person.",
+        "companionTexts": {
+            "Haeun": "*Pressing her lips tight at Dain's question, Haeun lifts her eyes to me.* Dain is waiting right here to hear it straight—we can't dodge this. Tell her clearly why you decided on this."
+        }
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Homeroom Teacher",
@@ -814,11 +823,14 @@
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Homeroom Teacher · Haeun",
-        "text": "I take it you aren't asking my permission for your friendships or heading home. Let's hear straight from you what you wanted to say badly enough to call me over.",
+        "text": "You must have quite a specific reason to come make a formal announcement to me too. Let's hear the rest of what you wanted to say.",
         "context": "Day 5 after school. The protagonist, the homeroom teacher and Haeun face each other in the hallway. The protagonist just said: \"Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving.\" Haeun was explicitly chosen, but they have not agreed to date. The homeroom teacher had the highest affinity before this choice. Haeun +20 and the homeroom teacher -30 are already applied.",
         "personality": "The three confirm the intent of what was just said. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving."
+        "groupChoiceState": "Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving.",
+        "companionTexts": {
+            "Haeun": "*Meeting the teacher's gaze, Haeun folds her hands together and adds gently.* We couldn't just leave without telling her properly. Please don't hesitate—tell her honestly what you've decided."
+        }
     },
     "day5_haeun_switch_nurse_response": {
         "name": "School Nurse",
@@ -830,10 +842,13 @@
     },
     "day5_haeun_switch_nurse_group_talk": {
         "name": "School Nurse · Haeun",
-        "text": "Haeun's standing right here with us anyway, so explain it where both of us can hear you clearly.",
+        "text": "Haeun came over with you anyway, so tell me calmly what has you looking so tense.",
         "context": "Day 5 after school. The protagonist, the school nurse and Haeun face each other in the hallway. The protagonist just said: \"Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person.\" Haeun was explicitly chosen, but they have not agreed to date. The school nurse had the highest affinity before this choice. Haeun +20 and the school nurse -30 are already applied.",
         "personality": "The three confirm the intent of what was just said. Haeun welcomes being chosen but has not agreed to date yet. The other character expresses hurt and questions in her own voice. Existing relationships and promises must come from actual memory. School staff are not portrayed as having dated a student. The entry changes, Haeun +20 and the other character -30, have already been applied; judge only new conduct this turn.",
         "groupLocation": "Hallway window",
-        "groupChoiceState": "Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person."
+        "groupChoiceState": "Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person.",
+        "companionTexts": {
+            "Haeun": "*Taking a step back before the nurse, Haeun speaks to me in a calm voice.* We shouldn't make the nurse worry over nothing either. Please explain honestly in front of her why we came to talk today."
+        }
     }
 }

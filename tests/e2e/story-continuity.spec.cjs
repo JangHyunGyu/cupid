@@ -152,7 +152,9 @@ test('group dialogue reload retains its speakers despite a changed affinity rank
         window.cupidTestSeedAffinities({ Dain: 50 });
         window.cupidTestSeedAffinities({ Yuna: 40 });
         window.cupidTestSeedAffinities({ Seoyeon: 30 });
-        await e.renderScene('after2_group_dain_companion');
+        const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+        try { await e.renderScene('after2_group_dain_companion'); }
+        finally { window.clearInterval(adv); }
         const t = e.freeTalkSystem;
         const ids = t.groupParticipants.map(p => p.id);
         t.freeTalkTurns = 1;
@@ -186,7 +188,9 @@ test('school staff confrontation uses the missed check-in, with distinct speaker
             day5_abandoned_teacher: true,
             day5_confessed_counteroffer: true
         };
-        await e.renderScene('morning5_counteroffer_group_talk');
+        const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+        try { await e.renderScene('morning5_counteroffer_group_talk'); }
+        finally { window.clearInterval(adv); }
         return {
             participants: e.freeTalkSystem.groupParticipants.map(p => p.id),
             prompt: e.freeTalkSystem._buildCurrentGroupSystemPrompt(

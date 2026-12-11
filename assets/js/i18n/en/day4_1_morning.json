@@ -652,6 +652,9 @@
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. Seoyeon took this as avoiding the explanation. The initial penalty for this choice has already been applied."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun fingers the bracelet on her wrist, then cautiously lifts her eyes.* Yesterday's conversation kept weighing on me, so I asked Seoyeon. If what you meant was different from how I took it, I want to hear it directly too."
         }
     },
     "day4_haeun_concern_yuna_intro": {
@@ -672,13 +675,16 @@
     },
     "day4_haeun_concern_yuna_group_talk": {
         "name": "Yuna",
-        "text": "*Yuna winds one earbud cord into her pocket and asks, calm.* What Haeun passed on is too different from the you I knew. Tell me yourself. What did you talk about yesterday?",
+        "text": "*Yuna looks at me with calm, steady eyes and asks.* What Haeun passed on is too different from the you I knew. Tell me yourself. What did you talk about yesterday?",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and Yuna at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told Yuna, who had the highest affinity, about the discomfort she felt in that conversation, and Yuna grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. Yuna's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. Yuna listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
         "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. Yuna took this as avoiding the explanation. The initial penalty for this choice has already been applied."
+        },
+        "companionTexts": {
+            "Haeun": "*Beside Yuna, Haeun bows her head slightly and speaks quietly.* She isn't trying to corner you on purpose. I asked her about yesterday first so we could sort it out, so please let us hear your side too."
         }
     },
     "day4_haeun_concern_dain_intro": {
@@ -699,13 +705,16 @@
     },
     "day4_haeun_concern_dain_group_talk": {
         "name": "Dain",
-        "text": "*Dain stops dead, right in front of my face.* What on earth did you say to Haeun yesterday? The you I know isn't someone who'd treat a junior carelessly. Say it yourself.",
+        "text": "*Dain narrows her eyes, looking straight at me.* What on earth did you say to Haeun yesterday? The you I know isn't someone who'd treat a junior carelessly. Say it yourself.",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and Dain at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told Dain, who had the highest affinity, about the discomfort she felt in that conversation, and Dain grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. Dain's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. Dain listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
         "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. Dain took this as avoiding the explanation. The initial penalty for this choice has already been applied."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun, having flinched slightly at Dain's tone, looks toward me.* Dain isn't trying to pick a fight—she's just worried about me. I also want to hear what you really meant yesterday."
         }
     },
     "day4_haeun_concern_teacher_intro": {
@@ -733,6 +742,9 @@
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. The homeroom teacher took this as avoiding the explanation. The initial penalty for this choice has already been applied."
+        },
+        "companionTexts": {
+            "Haeun": "*Beside the homeroom teacher, Haeun tightens her grip on her bag strap and adds gently.* I didn't bring this up to talk behind your back. If it was just a misunderstanding on my part, I want to clear it up right here in front of her."
         }
     },
     "day4_haeun_concern_nurse_intro": {
@@ -753,13 +765,16 @@
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "School Nurse",
-        "text": "*The school nurse steadies tense Haeun first, as if to soothe her, then turns toward me.* I didn't think I'd hear about you in a setting like this. I want to hear from you, too, why this weighs on Haeun so much. What did you say yesterday?",
+        "text": "*The school nurse lightly pats tense Haeun's shoulder, then turns toward me.* I didn't think I'd hear about you in a setting like this. I want to hear directly from you why Haeun felt so uncomfortable. What did you say yesterday?",
         "context": "It is Saturday morning, Day 4. The protagonist finished the morning schedule and, before going home, meets Haeun and the school nurse at the school gate. During an earlier free talk with the protagonist, Haeun's trust dropped. She told the school nurse, who had the highest affinity, about the discomfort she felt in that conversation, and the school nurse grew wary of the protagonist too. The three of them go over yesterday's conversation at the school gate. The school nurse's affinity has already been reduced by 15 points, or by 20 if the explanation was delayed. The impression Haeun conveyed and the meaning of what was actually said may differ. Use only the prior transcript below as factual evidence. Do not invent insults, threats, or broken promises that are not in the record. If there is no transcript, address only the impression that she felt uncomfortable, and do not quote specific remarks.",
         "personality": "Haeun keeps polite speech and separates words she actually heard from her own interpretation. Use descriptions such as frightening or strange only when the prior conversation supports them. The school nurse listens to the user's explanation and judges in her own voice, matched to her current affinity, and does not treat Haeun's account as established fact. Leave room for the user to explain. Depending on the explanation, a misunderstanding may be cleared or responsibility may be assigned. Do not erase actual harm by calling it a misunderstanding, and do not force an apology. Do not repeat the initial penalty. Score only the change from what is said and done now.",
         "groupLocation": "School gate on Saturday morning, Day 4",
         "groupChoiceState": {
             "open": "The protagonist asked what had been heard and said he would explain with Haeun present. A specific explanation has not started yet.",
             "delay": "The protagonist said he did not want to talk now and tried to leave. The school nurse took this as avoiding the explanation. The initial penalty for this choice has already been applied."
+        },
+        "companionTexts": {
+            "Haeun": "*Standing next to the school nurse, Haeun adds in a soft voice.* I'm sorry if it feels like I caused this whole scene. Still, yesterday's talk kept bothering me, and I really wanted to hear your side directly."
         }
     },
     "day4_haeun_approach": {

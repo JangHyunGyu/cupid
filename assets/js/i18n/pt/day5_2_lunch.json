@@ -467,13 +467,16 @@
     },
     "day5_haeun_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
-        "text": "*Haeun recua meio passo com o rosto constrangido, e Seoyeon espera a minha resposta sem desviar o olhar.*",
+        "text": "*Seoyeon apressa minha resposta sem suavizar o olhar firme.* Só pela cara de vocês já dá pra ver que não era um favor qualquer. Para de enrolar e explica o que aconteceu de verdade.",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun e o protagonista levaram documentos à sala de rádio. A outra pessoa viu Haeun se aproximar para soltar o fecho da pulseira do botão da manga dele. Haeun o defendeu dizendo que se sentia à vontade para pedir ajuda, agravando o mal-entendido sobre a relação. A afinidade da outra pessoa já caiu 15 pontos, ou 20 se a explicação foi adiada. Não houve romance nem atividade sexual entre Haeun e o protagonista.",
         "personality": "A outra pessoa pede explicações com sua própria voz e de acordo com a afinidade atual. Ter a maior afinidade não comprova namoro nem promessas anteriores. Haeun permanece educada e conta apenas o que presenciou, sem responder pelos sentimentos do protagonista. Deixe espaço para ele explicar; as respostas reais podem esclarecer ou manter o mal-entendido. Não resolva tudo de início nem transforme suspeitas em traição comprovada. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual. Pontue a afinidade de Haeun exatamente como em uma conversa pessoal: uma explicação sincera que não jogue a culpa em Haeun rende +2, e cuidar de forma concreta da posição delicada ou da preocupação de Haeun por tê-lo defendido rende até +3.",
         "groupChoiceState": {
             "open": "O protagonista apresentou Haeun e explicou que levavam documentos. A proximidade entre eles e o incidente com a pulseira ainda incomodam a outra pessoa.",
             "delay": "O protagonista pediu que esperasse, virou-se para Haeun e adiou a explicação. A outra pessoa interpretou isso como uma tentativa de evitá-la. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun recua meio passo constrangida e acena rápido com as mãos.* Seoyeon, é sério, o fecho da minha pulseira só prendeu no botão da manga dele! *Ela olha de relance para mim.* Fala alguma coisa também antes que o mal-entendido piore!"
         }
     },
     "day5_haeun_yuna_arrival": {
@@ -490,13 +493,16 @@
     },
     "day5_haeun_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Haeun recua meio passo e Yuna aguarda minha resposta com olhar tranquilo.*",
+        "text": "*Yuna me encara sem vacilar e pergunta baixo.* Dizer que foi só uma ajuda não basta pra me convencer. Não esconde nada e diz se realmente não tem mais nada entre vocês.",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun e o protagonista levaram documentos à sala de rádio. A outra pessoa viu Haeun se aproximar para soltar o fecho da pulseira do botão da manga dele. Haeun o defendeu dizendo que se sentia à vontade para pedir ajuda, agravando o mal-entendido sobre a relação. A afinidade da outra pessoa já caiu 15 pontos, ou 20 se a explicação foi adiada. Não houve romance nem atividade sexual entre Haeun e o protagonista.",
         "personality": "A outra pessoa pede explicações com sua própria voz e de acordo com a afinidade atual. Ter a maior afinidade não comprova namoro nem promessas anteriores. Haeun permanece educada e conta apenas o que presenciou, sem responder pelos sentimentos do protagonista. Deixe espaço para ele explicar; as respostas reais podem esclarecer ou manter o mal-entendido. Não resolva tudo de início nem transforme suspeitas em traição comprovada. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual. Pontue a afinidade de Haeun exatamente como em uma conversa pessoal: uma explicação sincera que não jogue a culpa em Haeun rende +2, e cuidar de forma concreta da posição delicada ou da preocupação de Haeun por tê-lo defendido rende até +3.",
         "groupChoiceState": {
             "open": "O protagonista apresentou Haeun e explicou que levavam documentos. A proximidade entre eles e o incidente com a pulseira ainda incomodam a outra pessoa.",
             "delay": "O protagonista pediu que esperasse, virou-se para Haeun e adiou a explicação. A outra pessoa interpretou isso como uma tentativa de evitá-la. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun recua meio passo com cuidado e balança a cabeça.* Yuna, eu só pedi ajuda com as caixas de papéis e minha pulseira engatou. *Ela me olha apreensiva.* Acho melhor você explicar direto para ela."
         }
     },
     "day5_haeun_dain_arrival": {
@@ -513,13 +519,16 @@
     },
     "day5_haeun_dain_group_talk": {
         "name": "Dain · Haeun",
-        "text": "*Haeun recua meio passo, sem jeito, e Dain espera a minha resposta de braços cruzados.*",
+        "text": "*Dain cruza os braços e franze o cenho.* Eu não sou desligada não, tá na cara que o clima tá esquisito. Fala logo a verdade—por que vocês estavam tão colados assim?",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun e o protagonista levaram documentos à sala de rádio. A outra pessoa viu Haeun se aproximar para soltar o fecho da pulseira do botão da manga dele. Haeun o defendeu dizendo que se sentia à vontade para pedir ajuda, agravando o mal-entendido sobre a relação. A afinidade da outra pessoa já caiu 15 pontos, ou 20 se a explicação foi adiada. Não houve romance nem atividade sexual entre Haeun e o protagonista.",
         "personality": "A outra pessoa pede explicações com sua própria voz e de acordo com a afinidade atual. Ter a maior afinidade não comprova namoro nem promessas anteriores. Haeun permanece educada e conta apenas o que presenciou, sem responder pelos sentimentos do protagonista. Deixe espaço para ele explicar; as respostas reais podem esclarecer ou manter o mal-entendido. Não resolva tudo de início nem transforme suspeitas em traição comprovada. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual. Pontue a afinidade de Haeun exatamente como em uma conversa pessoal: uma explicação sincera que não jogue a culpa em Haeun rende +2, e cuidar de forma concreta da posição delicada ou da preocupação de Haeun por tê-lo defendido rende até +3.",
         "groupChoiceState": {
             "open": "O protagonista apresentou Haeun e explicou que levavam documentos. A proximidade entre eles e o incidente com a pulseira ainda incomodam a outra pessoa.",
             "delay": "O protagonista pediu que esperasse, virou-se para Haeun e adiou a explicação. A outra pessoa interpretou isso como uma tentativa de evitá-la. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Sem jeito, Haeun esconde o pulso e nega rápido.* Dain, não somos o que você tá pensando! Só travou na hora de carregar as caixas! *Ela engole em seco.* Não fica parado, explica logo!"
         }
     },
     "day5_haeun_teacher_arrival": {
@@ -536,13 +545,16 @@
     },
     "day5_haeun_teacher_group_talk": {
         "name": "Professora · Haeun",
-        "text": "*Haeun recua meio passo com cuidado, e a professora espera a minha resposta com um olhar calmo.*",
+        "text": "*A professora me olha com expressão calma, porém firme.* Já estamos apertados com o horário do festival—ficar assim enroscados bem no meio do corredor chama atenção. Conta direito desde o começo o que houve.",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun e o protagonista levaram documentos à sala de rádio. A outra pessoa viu Haeun se aproximar para soltar o fecho da pulseira do botão da manga dele. Haeun o defendeu dizendo que se sentia à vontade para pedir ajuda, agravando o mal-entendido sobre a relação. A afinidade da outra pessoa já caiu 15 pontos, ou 20 se a explicação foi adiada. Não houve romance nem atividade sexual entre Haeun e o protagonista.",
         "personality": "A outra pessoa pede explicações com sua própria voz e de acordo com a afinidade atual. Ter a maior afinidade não comprova namoro nem promessas anteriores. Haeun permanece educada e conta apenas o que presenciou, sem responder pelos sentimentos do protagonista. Deixe espaço para ele explicar; as respostas reais podem esclarecer ou manter o mal-entendido. Não resolva tudo de início nem transforme suspeitas em traição comprovada. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual. Pontue a afinidade de Haeun exatamente como em uma conversa pessoal: uma explicação sincera que não jogue a culpa em Haeun rende +2, e cuidar de forma concreta da posição delicada ou da preocupação de Haeun por tê-lo defendido rende até +3.",
         "groupChoiceState": {
             "open": "O protagonista apresentou Haeun e explicou que levavam documentos. A proximidade entre eles e o incidente com a pulseira ainda incomodam a outra pessoa.",
             "delay": "O protagonista pediu que esperasse, virou-se para Haeun e adiou a explicação. A outra pessoa interpretou isso como uma tentativa de evitá-la. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Haeun recua devagar e junta as mãos.* Professora, minha pulseira enganchou no botão do punho e estávamos tentando soltar juntos. *Ela vira para mim.* Explica com calma pra ela também."
         }
     },
     "day5_haeun_nurse_arrival": {
@@ -559,13 +571,16 @@
     },
     "day5_haeun_nurse_group_talk": {
         "name": "Enfermeira · Haeun",
-        "text": "*Haeun recua meio passo, e a enfermeira espera a minha resposta em silêncio.*",
+        "text": "*A enfermeira observa nós dois com olhos preocupados.* Que bom que ninguém se machucou, mas os dois estão tensos demais. Não esconde e me conta o que estava acontecendo aqui.",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun e o protagonista levaram documentos à sala de rádio. A outra pessoa viu Haeun se aproximar para soltar o fecho da pulseira do botão da manga dele. Haeun o defendeu dizendo que se sentia à vontade para pedir ajuda, agravando o mal-entendido sobre a relação. A afinidade da outra pessoa já caiu 15 pontos, ou 20 se a explicação foi adiada. Não houve romance nem atividade sexual entre Haeun e o protagonista.",
         "personality": "A outra pessoa pede explicações com sua própria voz e de acordo com a afinidade atual. Ter a maior afinidade não comprova namoro nem promessas anteriores. Haeun permanece educada e conta apenas o que presenciou, sem responder pelos sentimentos do protagonista. Deixe espaço para ele explicar; as respostas reais podem esclarecer ou manter o mal-entendido. Não resolva tudo de início nem transforme suspeitas em traição comprovada. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual. Pontue a afinidade de Haeun exatamente como em uma conversa pessoal: uma explicação sincera que não jogue a culpa em Haeun rende +2, e cuidar de forma concreta da posição delicada ou da preocupação de Haeun por tê-lo defendido rende até +3.",
         "groupChoiceState": {
             "open": "O protagonista apresentou Haeun e explicou que levavam documentos. A proximidade entre eles e o incidente com a pulseira ainda incomodam a outra pessoa.",
             "delay": "O protagonista pediu que esperasse, virou-se para Haeun e adiou a explicação. A outra pessoa interpretou isso como uma tentativa de evitá-la. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Meio tensa, Haeun dá meio passo atrás.* Não aconteceu nada grave, meu fecho só engatou na manga! *Ela me olha sem graça.* Conta logo exatamente o que a gente tava fazendo."
         }
     },
     "day5_haeun_concern_choice": {
@@ -613,6 +628,9 @@
         "groupChoiceState": {
             "open": "O protagonista perguntou o que havia sido contado e se ofereceu para explicar com Haeun presente. A explicação concreta ainda não começou.",
             "delay": "O protagonista disse que não queria conversar agora e tentou sair. A outra pessoa entendeu isso como evasão. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Ao lado da Seoyeon, Haeun morde devagar o lábio antes de falar.* Não vim falar mal de você para a Seoyeon. Só fiquei pensando naquele dia, então se foi um mal-entendido meu quero esclarecer aqui mesmo."
         }
     },
     "day5_haeun_concern_yuna_intro": {
@@ -633,13 +651,16 @@
     },
     "day5_haeun_concern_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Com as mãos nos bolsos, Yuna me encara sem vacilar.* É que o que a Haeun me contou é muito diferente do que eu conhecia de você. Fala você mesmo. Sobre o que vocês conversaram?",
+        "text": "*Yuna enfia as mãos nos bolsos e me encara sem piscar.* O que a Haeun me contou é diferente demais de quem eu achava que você era. Me diz você—o que vocês conversaram?",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun perdeu confiança na conversa livre anterior com o protagonista. Contou seu desconforto à pessoa com maior afinidade, que agora o vê com mais cautela. Os três se encontram no corredor. A outra pessoa já perdeu 15 pontos, ou 20 se a explicação foi adiada. A impressão de Haeun pode diferir da intenção. Use somente a transcrição anterior abaixo como prova. Não invente insultos, ameaças ou promessas quebradas. Se não houver registro, trate apenas da impressão desconfortável, sem citar falas específicas.",
         "personality": "Haeun permanece educada e separa o que ouviu da sua interpretação. Descrições como assustador ou estranho exigem provas na conversa anterior. A outra pessoa ouve com sua própria voz e afinidade atual, sem tratar o relato como fato comprovado. Dê espaço para explicar; as respostas podem esclarecer um mal-entendido ou estabelecer responsabilidade. Não apague danos reais chamando-os de mal-entendido nem force desculpas. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual.",
         "groupChoiceState": {
             "open": "O protagonista perguntou o que havia sido contado e se ofereceu para explicar com Haeun presente. A explicação concreta ainda não começou.",
             "delay": "O protagonista disse que não queria conversar agora e tentou sair. A outra pessoa entendeu isso como evasão. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Com o olhar baixo ao lado da Yuna, Haeun fala devagar.* Desculpa se preocupei a Yuna à toa. Mesmo assim eu queria muito ouvir de você por que disse aquilo naquele dia."
         }
     },
     "day5_haeun_concern_dain_intro": {
@@ -660,13 +681,16 @@
     },
     "day5_haeun_concern_dain_group_talk": {
         "name": "Dain · Haeun",
-        "text": "*Dain para na minha frente.* O que foi que você disse à Haeun, afinal? Eu acreditava que você não era do tipo que trata quem é mais novo de qualquer jeito. Vamos ouvir o seu lado também.",
+        "text": "*Dain franze a testa e me olha direto.* O que foi que você disse pra Haeun? Eu confiava que você não ia tratar uma caloura mal. Vamos ouvir o seu lado também.",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun perdeu confiança na conversa livre anterior com o protagonista. Contou seu desconforto à pessoa com maior afinidade, que agora o vê com mais cautela. Os três se encontram no corredor. A outra pessoa já perdeu 15 pontos, ou 20 se a explicação foi adiada. A impressão de Haeun pode diferir da intenção. Use somente a transcrição anterior abaixo como prova. Não invente insultos, ameaças ou promessas quebradas. Se não houver registro, trate apenas da impressão desconfortável, sem citar falas específicas.",
         "personality": "Haeun permanece educada e separa o que ouviu da sua interpretação. Descrições como assustador ou estranho exigem provas na conversa anterior. A outra pessoa ouve com sua própria voz e afinidade atual, sem tratar o relato como fato comprovado. Dê espaço para explicar; as respostas podem esclarecer um mal-entendido ou estabelecer responsabilidade. Não apague danos reais chamando-os de mal-entendido nem force desculpas. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual.",
         "groupChoiceState": {
             "open": "O protagonista perguntou o que havia sido contado e se ofereceu para explicar com Haeun presente. A explicação concreta ainda não começou.",
             "delay": "O protagonista disse que não queria conversar agora e tentou sair. A outra pessoa entendeu isso como evasão. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Perto da Dain, Haeun aperta as mãos e me olha.* A Dain não está perguntando por raiva, ela só ficou preocupada. Eu também quero ouvir o que você quis dizer de verdade."
         }
     },
     "day5_haeun_concern_teacher_intro": {
@@ -694,6 +718,9 @@
         "groupChoiceState": {
             "open": "O protagonista perguntou o que havia sido contado e se ofereceu para explicar com Haeun presente. A explicação concreta ainda não começou.",
             "delay": "O protagonista disse que não queria conversar agora e tentou sair. A outra pessoa entendeu isso como evasão. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Endireitando a postura ao lado da professora, Haeun abaixa a cabeça com respeito.* Desculpa preocupar a senhora à toa. Se você teve outra intenção naquela conversa, queria muito ouvir aqui agora."
         }
     },
     "day5_haeun_concern_nurse_intro": {
@@ -714,13 +741,16 @@
     },
     "day5_haeun_concern_nurse_group_talk": {
         "name": "Enfermeira · Haeun",
-        "text": "*A enfermeira olha primeiro como Haeun está e se vira para mim.* Eu não esperava ouvir sobre você em um momento como este. Eu também quero ouvir de você por que isso está pesando em Haeun. O que você disse então?",
+        "text": "*A enfermeira observa primeiro a expressão da Haeun antes de voltar para mim.* Não esperava ouvir seu nome numa situação dessas. Quero ouvir de você também por que isso pesa tanto para ela—o que você falou?",
         "groupLocation": "Corredor diante da sala de rádio durante o festival escolar",
         "context": "Haeun perdeu confiança na conversa livre anterior com o protagonista. Contou seu desconforto à pessoa com maior afinidade, que agora o vê com mais cautela. Os três se encontram no corredor. A outra pessoa já perdeu 15 pontos, ou 20 se a explicação foi adiada. A impressão de Haeun pode diferir da intenção. Use somente a transcrição anterior abaixo como prova. Não invente insultos, ameaças ou promessas quebradas. Se não houver registro, trate apenas da impressão desconfortável, sem citar falas específicas.",
         "personality": "Haeun permanece educada e separa o que ouviu da sua interpretação. Descrições como assustador ou estranho exigem provas na conversa anterior. A outra pessoa ouve com sua própria voz e afinidade atual, sem tratar o relato como fato comprovado. Dê espaço para explicar; as respostas podem esclarecer um mal-entendido ou estabelecer responsabilidade. Não apague danos reais chamando-os de mal-entendido nem force desculpas. Não repita a penalidade inicial; pontue apenas o efeito da contribuição atual.",
         "groupChoiceState": {
             "open": "O protagonista perguntou o que havia sido contado e se ofereceu para explicar com Haeun presente. A explicação concreta ainda não começou.",
             "delay": "O protagonista disse que não queria conversar agora e tentou sair. A outra pessoa entendeu isso como evasão. A penalidade inicial já foi aplicada."
+        },
+        "companionTexts": {
+            "Haeun": "*Sob o olhar da enfermeira, Haeun solta um suspiro leve e olha para mim.* Fiquei guardando isso sozinha até que acabei desabafando com ela. Se você quis dizer outra coisa, me fala com sinceridade."
         }
     },
     "day5_haeun_trust_cg": {

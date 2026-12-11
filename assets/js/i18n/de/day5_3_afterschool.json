@@ -770,7 +770,10 @@
         "context": "Tag 5 nach Schulschluss. Der Protagonist, Seoyeon und Haeun stehen im Flur zusammen. Er hat gerade gesagt: „Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen.“ Er hat Haeun ausdrücklich gewählt, eine Beziehung wurde aber noch nicht vereinbart. Seoyeon hatte vor der Wahl die höchste Zuneigung. Haeun +20 und Seoyeon -30 wurden bereits angewandt.",
         "personality": "Die drei sprechen über die gerade ausgesprochene Entscheidung. Haeun freut sich darüber, hat einer Beziehung aber noch nicht zugestimmt. Die andere Figur zeigt ihre Verletzung und Fragen in ihrer eigenen Stimme. Frühere Beziehungen und Versprechen müssen aus tatsächlichen Erinnerungen stammen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Haeun +20 und die andere Figur -30 wurden bereits angewandt; bewerte nur das neue Verhalten dieses Zuges.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen."
+        "groupChoiceState": "Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen.",
+        "companionTexts": {
+            "Haeun": "*Unter Seoyeons scharfem Blick spannen sich Haeuns Schultern an; sie blickt auf meinen Ärmel und flüstert.* Nimm keine Rücksicht auf mich—sag Seoyeon ehrlich, was du fühlst. Ich will nicht wie auf der Flucht auseinandergehen."
+        }
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
@@ -786,7 +789,10 @@
         "context": "Tag 5 nach Schulschluss. Der Protagonist, Yuna und Haeun stehen im Flur zusammen. Er hat gerade gesagt: „Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen.“ Er hat Haeun ausdrücklich gewählt, eine Beziehung wurde aber noch nicht vereinbart. Yuna hatte vor der Wahl die höchste Zuneigung. Haeun +20 und Yuna -30 wurden bereits angewandt.",
         "personality": "Die drei sprechen über die gerade ausgesprochene Entscheidung. Haeun freut sich darüber, hat einer Beziehung aber noch nicht zugestimmt. Die andere Figur zeigt ihre Verletzung und Fragen in ihrer eigenen Stimme. Frühere Beziehungen und Versprechen müssen aus tatsächlichen Erinnerungen stammen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Haeun +20 und die andere Figur -30 wurden bereits angewandt; bewerte nur das neue Verhalten dieses Zuges.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen."
+        "groupChoiceState": "Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen.",
+        "companionTexts": {
+            "Haeun": "*Yunas kaltem Blick standhaltend atmet Haeun durch und dreht sich zu mir.* Halt dich meinetwegen nicht zurück—sag Yuna offen, warum du dich so entschieden hast."
+        }
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
@@ -802,7 +808,10 @@
         "context": "Tag 5 nach Schulschluss. Der Protagonist, Dain und Haeun stehen im Flur zusammen. Er hat gerade gesagt: „Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen.“ Er hat Haeun ausdrücklich gewählt, eine Beziehung wurde aber noch nicht vereinbart. Dain hatte vor der Wahl die höchste Zuneigung. Haeun +20 und Dain -30 wurden bereits angewandt.",
         "personality": "Die drei sprechen über die gerade ausgesprochene Entscheidung. Haeun freut sich darüber, hat einer Beziehung aber noch nicht zugestimmt. Die andere Figur zeigt ihre Verletzung und Fragen in ihrer eigenen Stimme. Frühere Beziehungen und Versprechen müssen aus tatsächlichen Erinnerungen stammen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Haeun +20 und die andere Figur -30 wurden bereits angewandt; bewerte nur das neue Verhalten dieses Zuges.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen."
+        "groupChoiceState": "Haeun ist die Person, der ich näherkommen möchte. Heute gehe ich mit ihr. Ich wollte es dir persönlich sagen.",
+        "companionTexts": {
+            "Haeun": "*Bei Dains Frage presst Haeun die Lippen aufeinander und hebt den Blick zu mir.* Dain wartet genau hier auf eine direkte Antwort, da können wir nicht ausweichen. Sag ihr klar, warum du so gewählt hast."
+        }
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Klassenlehrerin",
@@ -814,11 +823,14 @@
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Klassenlehrerin · Haeun",
-        "text": "Es geht wohl kaum darum, dass du für deine Freundschaften oder den Heimweg meine Erlaubnis bräuchtest. Lass mich direkt hören, was du mir eigentlich sagen wolltest, als du mich hergebeten hast.",
+        "text": "Es muss wohl einen besonderen Grund geben, wenn ihr euch extra auch bei mir so förmlich abmeldet. Dann lass mich den Rest hören, was du sagen wolltest.",
         "context": "Tag 5 nach Schulschluss. Im Flur stehen der Protagonist, die Klassenlehrerin und Haeun zusammen. Der Protagonist hat gerade gesagt: „Hätten Sie kurz Zeit? Ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen.“ Er hat Haeun gewählt, doch eine Beziehung wurde noch nicht vereinbart. Vor der Wahl hatte die Klassenlehrerin die höchste Zuneigung. Haeun +20 und Klassenlehrerin -30 wurden bereits angewandt.",
         "personality": "Die drei prüfen unmittelbar die Bedeutung der gerade gemachten Aussage. Haeun freut sich, gewählt worden zu sein, hat aber noch keiner Beziehung zugestimmt. Die andere Figur zeigt in ihrer eigenen Sprechweise Enttäuschung und Fragen. Frühere Beziehungen und Versprechen werden nur so weit behandelt, wie sie tatsächlich in den Erinnerungen vorkommen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Die bereits angewandten +20 bei Haeun und -30 bei der anderen Figur werden nicht wiederholt; bewertet wird nur die neue Haltung in diesem Zug.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Hätten Sie kurz Zeit? Ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen."
+        "groupChoiceState": "Hätten Sie kurz Zeit? Ich möchte die restlichen Aufgaben heute zuerst mit Haeun erledigen und dann gemeinsam mit ihr gehen. Ich dachte, es gehört sich, Ihnen vorher kurz Bescheid zu sagen.",
+        "companionTexts": {
+            "Haeun": "*Als Haeun den Blick der Lehrerin trifft, faltet sie die Hände und fügt sanft hinzu.* Wir konnten nicht einfach gehen, ohne es ihr richtig zu sagen. Zögere nicht und sag ehrlich, was du entschieden hast."
+        }
     },
     "day5_haeun_switch_nurse_response": {
         "name": "Schulkrankenschwester",
@@ -830,10 +842,13 @@
     },
     "day5_haeun_switch_nurse_group_talk": {
         "name": "Schulkrankenschwester · Haeun",
-        "text": "Da Haeun gerade auch hier steht, redet so, dass ihr beide euch klar und deutlich versteht.",
+        "text": "Da Haeun mitgekommen ist, erklär mir doch bitte ruhig, warum ihr beide so angespannt ausseht.",
         "context": "Tag 5 nach Schulschluss. Im Flur stehen der Protagonist, die Schulkrankenschwester und Haeun zusammen. Der Protagonist hat gerade gesagt: „Hätten Sie kurz Zeit? Ich wollte den Rest des Tages heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden.“ Er hat Haeun gewählt, doch eine Beziehung wurde noch nicht vereinbart. Vor der Wahl hatte die Schulkrankenschwester die höchste Zuneigung. Haeun +20 und Schulkrankenschwester -30 wurden bereits angewandt.",
         "personality": "Die drei prüfen unmittelbar die Bedeutung der gerade gemachten Aussage. Haeun freut sich, gewählt worden zu sein, hat aber noch keiner Beziehung zugestimmt. Die andere Figur zeigt in ihrer eigenen Sprechweise Enttäuschung und Fragen. Frühere Beziehungen und Versprechen werden nur so weit behandelt, wie sie tatsächlich in den Erinnerungen vorkommen. Schulpersonal wird nicht als frühere Partnerin eines Schülers dargestellt. Die bereits angewandten +20 bei Haeun und -30 bei der anderen Figur werden nicht wiederholt; bewertet wird nur die neue Haltung in diesem Zug.",
         "groupLocation": "Flurfenster",
-        "groupChoiceState": "Hätten Sie kurz Zeit? Ich wollte den Rest des Tages heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden."
+        "groupChoiceState": "Hätten Sie kurz Zeit? Ich wollte den Rest des Tages heute noch mit Haeun verbringen und dann mit ihr gehen. Einfach ohne ein Wort zu verschwinden wäre unhöflich gewesen, deshalb bin ich hergekommen, um mich persönlich abzumelden.",
+        "companionTexts": {
+            "Haeun": "*Vor der Schulkrankenschwester tritt Haeun einen Schritt zurück und spricht gefasst zu mir.* Wir dürfen ihr auch keine unnötigen Sorgen machen. Erklär bitte offen vor ihr, warum wir heute zum Reden hergekommen sind."
+        }
     }
 }

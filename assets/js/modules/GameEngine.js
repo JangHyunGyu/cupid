@@ -217,9 +217,15 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         this._resetAsyncControls();
     }
 
-    _resetAsyncControls() { var __oc4, __oc5, __oc6, __oc7;
+    _resetAsyncControls() { var __oc4, __oc5, __oc6, __oc7, __oc8;
         this._isRendering = false;
-        if (this.freeTalkSystem) this.freeTalkSystem.isProcessingChat = false;
+        if (this.freeTalkSystem) {
+            this.freeTalkSystem.isProcessingChat = false;
+            this.freeTalkSystem._isPlayingGroupOpening = false;
+        }
+        if ((((__oc8 = this.uiManager) === null || __oc8 === void 0 ? void 0 : __oc8.chatContainer)) && this.uiManager.chatContainer.classList) {
+            this.uiManager.chatContainer.classList.remove('group-opening-pending');
+        }
         if ((((__oc4 = this.uiManager) === null || __oc4 === void 0 ? void 0 : __oc4.chatSendBtn))) this.uiManager.chatSendBtn.disabled = false;
         if ((((__oc5 = this.uiManager) === null || __oc5 === void 0 ? void 0 : __oc5.chatSkipBtn))) this.uiManager.chatSkipBtn.disabled = false;
         if ((((__oc6 = this.uiManager) === null || __oc6 === void 0 ? void 0 : __oc6.chatInput))) this.uiManager.chatInput.disabled = false;

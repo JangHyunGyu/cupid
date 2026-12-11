@@ -107,7 +107,9 @@ test('Day 5 misunderstanding group grants +3 to Haeun only on turn 5 and persist
         e.stateManager.currentDay = 5;
         window.cupidTestSeedAffinities({ Seoyeon: 65, Haeun: 12 });
         e.stateManager.flags = { day5_haeun_rival: 'Seoyeon', day5_haeun_misunderstanding_started: true };
-        await e.renderScene('day5_haeun_seoyeon_group_talk');
+        const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+        try { await e.renderScene('day5_haeun_seoyeon_group_talk'); }
+        finally { window.clearInterval(adv); }
     });
 
     for (let turn = 0; turn < 4; turn++) {
@@ -171,10 +173,15 @@ for (const { label, extraTurnGain, expectedAffinity, expectedScene } of [
             await e.renderScene('after5_start');
             await e.renderScene('day5_haeun_route_choice');
             await e.executeChoice(e.sceneRenderer.getScene('day5_haeun_route_choice').choices[0]);
-            for (let step = 0; step < 4; step++) {
-                const scene = e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId);
-                if (scene.type === 'group_free_talk') break;
-                await e.renderScene(scene.next);
+            const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+            try {
+                for (let step = 0; step < 4; step++) {
+                    const scene = e.sceneRenderer.getScene(e.sceneRenderer.currentSceneId);
+                    if (scene.type === 'group_free_talk') break;
+                    await e.renderScene(scene.next);
+                }
+            } finally {
+                window.clearInterval(adv);
             }
         });
         expect(await page.evaluate(() => window.gameEngine.stateManager.getAffinity('Haeun'))).toBe(65);
@@ -285,7 +292,9 @@ test('skipping personal or group FreeTalk grants no completion bonus', async ({ 
         e.stateManager.currentDay = 5;
         window.cupidTestSeedAffinities({ Seoyeon: 65, Haeun: 12 });
         e.stateManager.flags = { day5_haeun_rival: 'Seoyeon', day5_haeun_misunderstanding_started: true };
-        await e.renderScene('day5_haeun_seoyeon_group_talk');
+        const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+        try { await e.renderScene('day5_haeun_seoyeon_group_talk'); }
+        finally { window.clearInterval(adv); }
         await e.freeTalkSystem.skipFreeTalk();
         return {
             haeun: e.stateManager.getAffinity('Haeun'),
@@ -399,7 +408,9 @@ test('non-romance contact guard exempts named other-heroine touches and idioms i
         e.stateManager.currentDay = 5;
         window.cupidTestSeedAffinities({ Seoyeon: 65, Haeun: 12 });
         e.stateManager.flags = { day5_haeun_rival: 'Seoyeon', day5_haeun_misunderstanding_started: true };
-        await e.renderScene('day5_haeun_seoyeon_group_talk');
+        const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+        try { await e.renderScene('day5_haeun_seoyeon_group_talk'); }
+        finally { window.clearInterval(adv); }
     });
 
     await sendGroupTurn(page, '*서연의 손을 잡으며* 오해야, 내 말 좀 들어 줘.');

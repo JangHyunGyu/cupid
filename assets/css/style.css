@@ -2805,6 +2805,11 @@ html[lang^="zh"] .choice-btn {
     }
 }
 
+#chat-container.group-opening-pending,
+#chat-container.group-freetalk-mode.group-opening-pending {
+    display: none !important;
+}
+
 /* ==========================================================================
    Night Messenger (밤 문자 장면 메신저 화면)
    1~4일차 밤 문자를 휴대폰 대화방 형태로 표시, 지문은 기존 대화창에 남김

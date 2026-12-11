@@ -770,7 +770,10 @@
         "context": "Dia 5, depois da aula. O protagonista, Seoyeon e Haeun estão frente a frente no corredor. Ele acabou de dizer: “É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente.” Escolheu Haeun explicitamente, mas ainda não combinaram namorar. Seoyeon tinha a maior afinidade antes da escolha. Haeun +20 e Seoyeon -30 já foram aplicados.",
         "personality": "Os três conversam sobre a declaração que acabou de ser feita. Haeun gosta de ser escolhida, mas ainda não aceitou namorar. A outra pessoa expressa mágoa e dúvidas com a própria voz. Relações e promessas anteriores precisam constar nas memórias reais. Não retrate funcionárias da escola como ex-namoradas de um aluno. Haeun +20 e a outra pessoa -30 já foram aplicados; avalie apenas a conduta nova deste turno.",
         "groupLocation": "Janela do corredor",
-        "groupChoiceState": "É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente."
+        "groupChoiceState": "É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente.",
+        "companionTexts": {
+            "Haeun": "*Com os ombros tensos sob o olhar sério da Seoyeon, Haeun olha para minha manga e fala baixo.* Não se segure por minha causa—diga à Seoyeon o que sente de verdade. Não quero terminar isso fugindo."
+        }
     },
     "day5_haeun_switch_yuna_response": {
         "name": "Yuna",
@@ -786,7 +789,10 @@
         "context": "Dia 5, depois da aula. O protagonista, Yuna e Haeun estão frente a frente no corredor. Ele acabou de dizer: “É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente.” Escolheu Haeun explicitamente, mas ainda não combinaram namorar. Yuna tinha a maior afinidade antes da escolha. Haeun +20 e Yuna -30 já foram aplicados.",
         "personality": "Os três conversam sobre a declaração que acabou de ser feita. Haeun gosta de ser escolhida, mas ainda não aceitou namorar. A outra pessoa expressa mágoa e dúvidas com a própria voz. Relações e promessas anteriores precisam constar nas memórias reais. Não retrate funcionárias da escola como ex-namoradas de um aluno. Haeun +20 e a outra pessoa -30 já foram aplicados; avalie apenas a conduta nova deste turno.",
         "groupLocation": "Janela do corredor",
-        "groupChoiceState": "É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente."
+        "groupChoiceState": "É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente.",
+        "companionTexts": {
+            "Haeun": "*Sustentando o olhar frio da Yuna, Haeun respira fundo e se vira para mim.* Não poupe palavras por minha causa—explica direito para a Yuna por que você tomou essa decisão."
+        }
     },
     "day5_haeun_switch_dain_response": {
         "name": "Dain",
@@ -802,7 +808,10 @@
         "context": "Dia 5, depois da aula. O protagonista, Dain e Haeun estão frente a frente no corredor. Ele acabou de dizer: “É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente.” Escolheu Haeun explicitamente, mas ainda não combinaram namorar. Dain tinha a maior afinidade antes da escolha. Haeun +20 e Dain -30 já foram aplicados.",
         "personality": "Os três conversam sobre a declaração que acabou de ser feita. Haeun gosta de ser escolhida, mas ainda não aceitou namorar. A outra pessoa expressa mágoa e dúvidas com a própria voz. Relações e promessas anteriores precisam constar nas memórias reais. Não retrate funcionárias da escola como ex-namoradas de um aluno. Haeun +20 e a outra pessoa -30 já foram aplicados; avalie apenas a conduta nova deste turno.",
         "groupLocation": "Janela do corredor",
-        "groupChoiceState": "É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente."
+        "groupChoiceState": "É da Haeun que eu quero me aproximar. Hoje vou embora com ela. Queria dizer isso pessoalmente.",
+        "companionTexts": {
+            "Haeun": "*Apertando os lábios diante da pergunta da Dain, Haeun ergue o olhar para mim.* A Dain está esperando bem aqui pra ouvir de você, não dá pra desconversar. Diz claro pra ela por que você escolheu isso."
+        }
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Professora",
@@ -814,11 +823,14 @@
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Professora · Haeun",
-        "text": "Imagino que não seja questão de pedir minha permissão para suas amizades ou para ir embora da escola. Vamos ouvir direto o que você queria me dizer ao me chamar aqui de propósito.",
+        "text": "Deve haver algum motivo bem específico para virem se despedir formalmente até de mim. Então vamos ouvir o resto do que você queria dizer.",
         "context": "Dia 5, depois da aula. O protagonista, a professora e Haeun estão frente a frente no corredor. Ele acabou de dizer: “Professora, hoje quero terminar de organizar o que resta com a Haeun e ir embora com ela. Achei certo passar aqui para me despedir antes.” Escolheu Haeun explicitamente, mas ainda não combinaram namorar. A professora tinha a maior afinidade antes da escolha. Haeun +20 e a professora -30 já foram aplicados.",
         "personality": "Os três conversam sobre o sentido do que acabou de ser dito. Haeun gosta de ser escolhida, mas ainda não aceitou namorar. A outra pessoa expressa mágoa e dúvidas com a própria voz. Relações e promessas anteriores precisam constar nas memórias reais. Não retrate funcionárias da escola como ex-namoradas de um aluno. Haeun +20 e a outra pessoa -30 já foram aplicados; avalie apenas a conduta nova deste turno.",
         "groupLocation": "Janela do corredor",
-        "groupChoiceState": "Professora, hoje quero terminar de organizar o que resta com a Haeun e ir embora com ela. Achei certo passar aqui para me despedir antes."
+        "groupChoiceState": "Professora, hoje quero terminar de organizar o que resta com a Haeun e ir embora com ela. Achei certo passar aqui para me despedir antes.",
+        "companionTexts": {
+            "Haeun": "*Olhando a professora nos olhos, Haeun junta as mãos e acrescenta suave.* Não podíamos sair sem explicar direito para ela antes. Não hesite e conte com franqueza o que decidiu."
+        }
     },
     "day5_haeun_switch_nurse_response": {
         "name": "Enfermeira",
@@ -830,10 +842,13 @@
     },
     "day5_haeun_switch_nurse_group_talk": {
         "name": "Enfermeira · Haeun",
-        "text": "Já que a Haeun também está aqui junto, fale de um jeito que vocês dois entendam com clareza.",
+        "text": "Já que a Haeun veio junto, me conta com calma o que deixou vocês dois tão tensos assim.",
         "context": "Dia 5, depois da aula. O protagonista, a enfermeira escolar e Haeun estão frente a frente no corredor. Ele acabou de dizer: “Enfermeira, hoje vou passar o resto do tempo com a Haeun e ir embora depois. Como seria falta de consideração sair sem dizer nada, vim me despedir pessoalmente.” Escolheu Haeun explicitamente, mas ainda não combinaram namorar. A enfermeira escolar tinha a maior afinidade antes da escolha. Haeun +20 e a enfermeira escolar -30 já foram aplicados.",
         "personality": "Os três conversam sobre o sentido do que acabou de ser dito. Haeun gosta de ser escolhida, mas ainda não aceitou namorar. A outra pessoa expressa mágoa e dúvidas com a própria voz. Relações e promessas anteriores precisam constar nas memórias reais. Não retrate funcionárias da escola como ex-namoradas de um aluno. Haeun +20 e a outra pessoa -30 já foram aplicados; avalie apenas a conduta nova deste turno.",
         "groupLocation": "Janela do corredor",
-        "groupChoiceState": "Enfermeira, hoje vou passar o resto do tempo com a Haeun e ir embora depois. Como seria falta de consideração sair sem dizer nada, vim me despedir pessoalmente."
+        "groupChoiceState": "Enfermeira, hoje vou passar o resto do tempo com a Haeun e ir embora depois. Como seria falta de consideração sair sem dizer nada, vim me despedir pessoalmente.",
+        "companionTexts": {
+            "Haeun": "*Dando um passo atrás diante da enfermeira, Haeun fala comigo com calma.* Também não podemos deixá-la preocupada à toa. Explica com sinceridade na frente dela por que viemos conversar hoje."
+        }
     }
 }

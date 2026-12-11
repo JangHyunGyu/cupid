@@ -9,8 +9,11 @@ for (const surface of ['single', 'group', 'gallery']) for (const fail of [false,
         const pending = new Promise(resolve => { release = resolve; });
         await page.route('**/*', async route => {
             const request = route.request();
+            const url = new URL(request.url());
+            if (url.hostname !== '127.0.0.1' && url.hostname !== 'localhost') return route.continue();
             if (request.method() !== 'POST') return route.continue();
-            const body = request.postDataJSON() || {};
+            let body = {};
+            try { body = request.postDataJSON() || {}; } catch (_) { body = {}; }
             if (body.requestType === 'character') {
                 requests.push(body);
                 await pending;
@@ -42,7 +45,9 @@ for (const surface of ['single', 'group', 'gallery']) for (const fail of [false,
                 e.dialogueSystem.typingSpeed = 0;
                 e.uiManager.showModal = async () => {};
                 window.cupidTestSeedAffinities({ Teacher: 50, Nurse: 60 });
-                await e.renderScene(surface === 'group' ? 'after3_group_teacher_companion' : 'after_nurse_freetalk');
+                const adv = window.setInterval(() => e.freeTalkSystem.advanceGroupMessageQueue(), 20);
+                try { await e.renderScene(surface === 'group' ? 'after3_group_teacher_companion' : 'after_nurse_freetalk'); }
+                finally { window.clearInterval(adv); }
             }, surface);
         }
         await page.waitForFunction(surface => surface === 'gallery' ? !window.galleryFreeTalk.isTyping
