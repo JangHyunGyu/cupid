@@ -575,6 +575,7 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         conflicted_pleasure: 'assets/images/characters/seyoun_conflicted_pleasure.png',
         overwhelmed_pleasure: 'assets/images/characters/seyoun_overwhelmed_pleasure.png',
         breathless_kiss: 'assets/images/characters/seyoun_breathless_kiss.png',
+        forced_cry: 'assets/images/characters/seyoun_forced_cry.png',
         exhausted: 'assets/images/characters/seyoun_exhausted.png'
     }),
     Yuna: Object.freeze({
@@ -648,6 +649,7 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         conflicted_pleasure: 'assets/images/characters/yuna_conflicted_pleasure.png',
         overwhelmed_pleasure: 'assets/images/characters/yuna_overwhelmed_pleasure.png',
         breathless_kiss: 'assets/images/characters/yuna_breathless_kiss.png',
+        forced_cry: 'assets/images/characters/yuna_forced_cry.png',
         exhausted: 'assets/images/characters/yuna_exhausted.png'
     }),
     Dain: Object.freeze({
@@ -721,6 +723,9 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         conflicted_pleasure: 'assets/images/characters/dain_conflicted_pleasure.png',
         overwhelmed_pleasure: 'assets/images/characters/dain_overwhelmed_pleasure.png',
         breathless_kiss: 'assets/images/characters/dain_breathless_kiss.png',
+        sexual_refusal: 'assets/images/characters/dain_sexual_refusal.png',
+        forced_resist: 'assets/images/characters/dain_forced_resist.png',
+        forced_cry: 'assets/images/characters/dain_forced_cry.png',
         exhausted: 'assets/images/characters/dain_exhausted.png'
     }),
     Teacher: Object.freeze({
@@ -794,6 +799,9 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         conflicted_pleasure: 'assets/images/characters/teacher_conflicted_pleasure.png',
         overwhelmed_pleasure: 'assets/images/characters/teacher_overwhelmed_pleasure.png',
         breathless_kiss: 'assets/images/characters/teacher_breathless_kiss.png',
+        sexual_refusal: 'assets/images/characters/teacher_sexual_refusal.png',
+        forced_resist: 'assets/images/characters/teacher_forced_resist.png',
+        forced_cry: 'assets/images/characters/teacher_forced_cry.png',
         exhausted: 'assets/images/characters/teacher_exhausted.png'
     }),
     Nurse: Object.freeze({
@@ -940,6 +948,9 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         conflicted_pleasure: 'assets/images/characters/haeun_conflicted_pleasure.png',
         overwhelmed_pleasure: 'assets/images/characters/haeun_overwhelmed_pleasure.png',
         breathless_kiss: 'assets/images/characters/haeun_breathless_kiss.png',
+        sexual_refusal: 'assets/images/characters/haeun_sexual_refusal.png',
+        forced_resist: 'assets/images/characters/haeun_forced_resist.png',
+        forced_cry: 'assets/images/characters/haeun_forced_cry.png',
         exhausted: 'assets/images/characters/haeun_exhausted.png'
     }),
     Minsu: Object.freeze({
@@ -1010,6 +1021,9 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         conflicted_pleasure: 'assets/images/characters/minsu_conflicted_pleasure.png',
         overwhelmed_pleasure: 'assets/images/characters/minsu_overwhelmed_pleasure.png',
         breathless_kiss: 'assets/images/characters/minsu_breathless_kiss.png',
+        sexual_refusal: 'assets/images/characters/minsu_sexual_refusal.png',
+        forced_resist: 'assets/images/characters/minsu_forced_resist.png',
+        forced_cry: 'assets/images/characters/minsu_forced_cry.png',
         cry: 'assets/images/characters/minsu_cry.png',
         pain: 'assets/images/characters/minsu_pain.png',
         climax: 'assets/images/characters/minsu_climax.png',

@@ -1528,6 +1528,30 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/dain_date_forced_cry": {
+    "version": "2350616835f806759d68fc21",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_date_forced_cry.webp",
+        "key": "images/d4ba470deb0aa9f7d24c064515ebf127cdb2cbb4212680a0772a33f17f460ebe.webp",
+        "sha256": "d4ba470deb0aa9f7d24c064515ebf127cdb2cbb4212680a0772a33f17f460ebe",
+        "etag": "d07bc4d5b33e0277e0351cb93163966c",
+        "size": 122780
+      }
+    ]
+  },
+  "characters/dain_date_forced_resist": {
+    "version": "ac1a8d18d13fb09daba62493",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_date_forced_resist.webp",
+        "key": "images/3c6baec133d659896b6aecba43de5370a20eb14e40a8c92aa4a4ad94fb4cfcbb.webp",
+        "sha256": "3c6baec133d659896b6aecba43de5370a20eb14e40a8c92aa4a4ad94fb4cfcbb",
+        "etag": "d50905449c5e68d03169a879ae8a42ce",
+        "size": 110800
+      }
+    ]
+  },
   "characters/dain_date_furious": {
     "version": "521e28d702485b57b7617837",
     "files": [
@@ -1733,14 +1757,14 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/dain_date_scream": {
-    "version": "4e5020a3c86364940a1dcb6d",
+    "version": "d75d2d991295e56b13b3c1f6",
     "files": [
       {
         "path": "assets/images/characters/dain_date_scream.webp",
-        "key": "images/3198cb65ca0e4440ef282df651e3910ad5d379e23c4eaf419856e09753b955f5.webp",
-        "sha256": "3198cb65ca0e4440ef282df651e3910ad5d379e23c4eaf419856e09753b955f5",
-        "etag": "a7cd386f66f5fc2884058ee031e1720f",
-        "size": 337850
+        "key": "images/3ecf9095da4c675074c1fb01060e5457ba3647c8b3a71caedeebde41fed376f6.webp",
+        "sha256": "3ecf9095da4c675074c1fb01060e5457ba3647c8b3a71caedeebde41fed376f6",
+        "etag": "98f57037ebcd0ebf2b82c02779f4115e",
+        "size": 117446
       }
     ]
   },
@@ -1753,6 +1777,18 @@ export const MEDIA_MANIFEST = {
         "sha256": "907c91e8cb020b8aa74148f3cf69cf6d67f804655733de2ab9c7f1da3e8edfd3",
         "etag": "c99ddfc6303220f47d5db85ed7297e9d",
         "size": 327158
+      }
+    ]
+  },
+  "characters/dain_date_sexual_refusal": {
+    "version": "c784ed0e154f3f37ca5fe073",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_date_sexual_refusal.webp",
+        "key": "images/f6e4f98bf5e10373bbefaed1ea3dc15199f8440131db2aeec48087d53682c7df.webp",
+        "sha256": "f6e4f98bf5e10373bbefaed1ea3dc15199f8440131db2aeec48087d53682c7df",
+        "etag": "79ffda48927f92806bf72e21d897f9c5",
+        "size": 110440
       }
     ]
   },
@@ -2178,6 +2214,44 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/dain_forced_cry": {
+    "version": "fb95572b115f50ae54c62e06",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_forced_cry.png",
+        "key": "images/6a5d3f3dc7a7cb1b8c3038cea08bce966cb5388ccfbd013af340438f06f2c01b.png",
+        "sha256": "6a5d3f3dc7a7cb1b8c3038cea08bce966cb5388ccfbd013af340438f06f2c01b",
+        "etag": "4aed71e36d13b380489c98485ad568bf",
+        "size": 692118
+      },
+      {
+        "path": "assets/images/characters/dain_forced_cry.webp",
+        "key": "images/06017539342b6471c9acfc4bd6a4317d0c8e9f0e7249c1659a64d8fd850c5cd2.webp",
+        "sha256": "06017539342b6471c9acfc4bd6a4317d0c8e9f0e7249c1659a64d8fd850c5cd2",
+        "etag": "93886c9f726f3c99b7854f9e3763d437",
+        "size": 101788
+      }
+    ]
+  },
+  "characters/dain_forced_resist": {
+    "version": "d8d7300238286b040c3cf9e2",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_forced_resist.png",
+        "key": "images/7ebe6c8107939bac1ceb80be598526819db48c2bedbfe62b2ceb503999fc17ce.png",
+        "sha256": "7ebe6c8107939bac1ceb80be598526819db48c2bedbfe62b2ceb503999fc17ce",
+        "etag": "e3a6093b99702f63f28d2563fb61ae38",
+        "size": 778388
+      },
+      {
+        "path": "assets/images/characters/dain_forced_resist.webp",
+        "key": "images/5122da87ed12afa8586526f71bdddb7d6e1cc97576332df6ba359f088068b8d3.webp",
+        "sha256": "5122da87ed12afa8586526f71bdddb7d6e1cc97576332df6ba359f088068b8d3",
+        "etag": "ac7762197dfcc6390c31fde649e71ea6",
+        "size": 129454
+      }
+    ]
+  },
   "characters/dain_furious": {
     "version": "2db804543000097f50ec242e",
     "files": [
@@ -2578,21 +2652,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/dain_scream": {
-    "version": "f6f6ce340e7c1deefd2bdd39",
+    "version": "494ca627c9ed12e11914ca96",
     "files": [
       {
         "path": "assets/images/characters/dain_scream.png",
-        "key": "images/38bc999dc37616efa367cc84ad642a193ad5d21ce4b775617bcca65f366e73cd.png",
-        "sha256": "38bc999dc37616efa367cc84ad642a193ad5d21ce4b775617bcca65f366e73cd",
-        "etag": "97e1e921c99838c6dde50249398cd2e2",
-        "size": 826853
+        "key": "images/df5d3da4832d4c03735c206dada5372ec0a1551ae632da18dcf6b923c28b6f1e.png",
+        "sha256": "df5d3da4832d4c03735c206dada5372ec0a1551ae632da18dcf6b923c28b6f1e",
+        "etag": "4602b726722cfdd545361385cbaaae4c",
+        "size": 732216
       },
       {
         "path": "assets/images/characters/dain_scream.webp",
-        "key": "images/cf4e7a8a693d83f746b2b82fdf2167c41382648713700ce516e3866beb95b7cf.webp",
-        "sha256": "cf4e7a8a693d83f746b2b82fdf2167c41382648713700ce516e3866beb95b7cf",
-        "etag": "af8f3d7aa240215f8ab5b6e0ee913ba1",
-        "size": 130778
+        "key": "images/8a277c3654b84d996cf820aed7621fc65fd567a1cf19df4065f3fa154f1b3ddd.webp",
+        "sha256": "8a277c3654b84d996cf820aed7621fc65fd567a1cf19df4065f3fa154f1b3ddd",
+        "etag": "043e25ea12e06822960393126adf835b",
+        "size": 108174
       }
     ]
   },
@@ -2650,6 +2724,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "964e1798a0893c452dab7592df19f21ddd1ae45a93ac879566b106b2e702b612",
         "etag": "6d9075db258405ba695945ef68bb1ad2",
         "size": 115186
+      }
+    ]
+  },
+  "characters/dain_sexual_refusal": {
+    "version": "5e7815c7add3a3fd1c1e56af",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_sexual_refusal.png",
+        "key": "images/dfc14198f3fd9e0060a774793b16c2149324d6af11b2e120049c5a8f2e80239e.png",
+        "sha256": "dfc14198f3fd9e0060a774793b16c2149324d6af11b2e120049c5a8f2e80239e",
+        "etag": "d426084e9593c59e62e0a18c3536519b",
+        "size": 780610
+      },
+      {
+        "path": "assets/images/characters/dain_sexual_refusal.webp",
+        "key": "images/ea5827ccadd5de288a1587254fdeedf0b965059a4304a5e364a1daa4e71aaa7b.webp",
+        "sha256": "ea5827ccadd5de288a1587254fdeedf0b965059a4304a5e364a1daa4e71aaa7b",
+        "etag": "56ec1dbdb0d61a0174b073ad17b84b3b",
+        "size": 124938
       }
     ]
   },
@@ -3755,6 +3848,44 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/haeun_forced_cry": {
+    "version": "4169955695b094bc5472e4c3",
+    "files": [
+      {
+        "path": "assets/images/characters/haeun_forced_cry.png",
+        "key": "images/ffbcb01d94d382a220ecadab2edf7e6d6f9612e69c34e57f036ba99750f1a1de.png",
+        "sha256": "ffbcb01d94d382a220ecadab2edf7e6d6f9612e69c34e57f036ba99750f1a1de",
+        "etag": "8cb82f89f2895799a423d0c3a8f808cc",
+        "size": 648636
+      },
+      {
+        "path": "assets/images/characters/haeun_forced_cry.webp",
+        "key": "images/1c7031b65743ce3a193c0dd7b60209d74868fda6fa94568f6fbfd6c97cb64050.webp",
+        "sha256": "1c7031b65743ce3a193c0dd7b60209d74868fda6fa94568f6fbfd6c97cb64050",
+        "etag": "50db0a4b5a641a88749cdaea4640fe5a",
+        "size": 89176
+      }
+    ]
+  },
+  "characters/haeun_forced_resist": {
+    "version": "cbc15f09c78a2d5d91e3c368",
+    "files": [
+      {
+        "path": "assets/images/characters/haeun_forced_resist.png",
+        "key": "images/958ff4bbdc3d98217b4f1101afeda8976010656dac4047e73ab42edf2255ce66.png",
+        "sha256": "958ff4bbdc3d98217b4f1101afeda8976010656dac4047e73ab42edf2255ce66",
+        "etag": "1a42fec695842dfcda29b36e53a799be",
+        "size": 685424
+      },
+      {
+        "path": "assets/images/characters/haeun_forced_resist.webp",
+        "key": "images/4d842e5603b513f2fbbfd8862dce08f9775b4fcc6847c0fbff508a9913390a6c.webp",
+        "sha256": "4d842e5603b513f2fbbfd8862dce08f9775b4fcc6847c0fbff508a9913390a6c",
+        "etag": "16267dfc3f98c3db3500cac72bc41376",
+        "size": 91410
+      }
+    ]
+  },
   "characters/haeun_furious": {
     "version": "617f7dd813b3aac32e939fcc",
     "files": [
@@ -4155,21 +4286,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_scream": {
-    "version": "4d2533556a4a7b07cfb8b3c1",
+    "version": "fa91dc5f335533f422f0d308",
     "files": [
       {
         "path": "assets/images/characters/haeun_scream.png",
-        "key": "images/27ace2c7b7a4c97deb78b51fc5b55f549979634da134e4103a35067d570ced43.png",
-        "sha256": "27ace2c7b7a4c97deb78b51fc5b55f549979634da134e4103a35067d570ced43",
-        "etag": "87dbecfb75951b9346673715a76b3d0b",
-        "size": 571416
+        "key": "images/3568daa15a92f17f4fc985759342bf05087dad8e71e24d499390b5dd6af45196.png",
+        "sha256": "3568daa15a92f17f4fc985759342bf05087dad8e71e24d499390b5dd6af45196",
+        "etag": "38039f39ac42d31cfbf70e4d90ef2de0",
+        "size": 630751
       },
       {
         "path": "assets/images/characters/haeun_scream.webp",
-        "key": "images/0b372557edcd11563ccff6e9cec833adc3ef1418f9f084202a4fe6438ad06d72.webp",
-        "sha256": "0b372557edcd11563ccff6e9cec833adc3ef1418f9f084202a4fe6438ad06d72",
-        "etag": "6ab4b760f6867e05f50645e10587d3a8",
-        "size": 73450
+        "key": "images/54b2f00b435562f962fab3e2275eab93e7ce6970821057cd10ad6ded06935ad5.webp",
+        "sha256": "54b2f00b435562f962fab3e2275eab93e7ce6970821057cd10ad6ded06935ad5",
+        "etag": "6757781aa8e4cfa3582abeaa03ca5e5c",
+        "size": 83688
       }
     ]
   },
@@ -4227,6 +4358,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "c7fac4cef0b3fb82dea32b5a6f3ecc01cbc24b3cd1dd524ec6b4498fac75d2b1",
         "etag": "c3b6ec3db19fd946b5cd6833822f9d17",
         "size": 85450
+      }
+    ]
+  },
+  "characters/haeun_sexual_refusal": {
+    "version": "d30e7b8059fa305604e4ddcb",
+    "files": [
+      {
+        "path": "assets/images/characters/haeun_sexual_refusal.png",
+        "key": "images/2d5855086d689e3a0e84831381b942e54cb134956e3b33df1796de4111a6f4d5.png",
+        "sha256": "2d5855086d689e3a0e84831381b942e54cb134956e3b33df1796de4111a6f4d5",
+        "etag": "097c5c6b071119a90b0f3da1549b6b81",
+        "size": 633650
+      },
+      {
+        "path": "assets/images/characters/haeun_sexual_refusal.webp",
+        "key": "images/e35ea309127599d6a7df3fd2cf1514b31a35599861ac75915168ad100f2f4fc6.webp",
+        "sha256": "e35ea309127599d6a7df3fd2cf1514b31a35599861ac75915168ad100f2f4fc6",
+        "etag": "60ee02967066b21739755bb26ecc7684",
+        "size": 84346
       }
     ]
   },
@@ -5242,6 +5392,44 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/minsu_forced_cry": {
+    "version": "21b4b591382be0a787f806b1",
+    "files": [
+      {
+        "path": "assets/images/characters/minsu_forced_cry.png",
+        "key": "images/60bd365be67f1f06665d4b9f20d48f68663c46449cced89155d2904b84ade90b.png",
+        "sha256": "60bd365be67f1f06665d4b9f20d48f68663c46449cced89155d2904b84ade90b",
+        "etag": "00720749395c867f0d0a1d6a1cc3d564",
+        "size": 696604
+      },
+      {
+        "path": "assets/images/characters/minsu_forced_cry.webp",
+        "key": "images/6c5cc973b158171a64c7de9286e0128e6ea2973ca0e963a06509c358f881eff1.webp",
+        "sha256": "6c5cc973b158171a64c7de9286e0128e6ea2973ca0e963a06509c358f881eff1",
+        "etag": "17cf11100b6fa22d801f55024b6aae71",
+        "size": 86448
+      }
+    ]
+  },
+  "characters/minsu_forced_resist": {
+    "version": "a53b82155fe2511953b65451",
+    "files": [
+      {
+        "path": "assets/images/characters/minsu_forced_resist.png",
+        "key": "images/27a2912e28ae8f03c2af85acabf9c1ad0a037e5d4e404269c846e4ee3ed81ad0.png",
+        "sha256": "27a2912e28ae8f03c2af85acabf9c1ad0a037e5d4e404269c846e4ee3ed81ad0",
+        "etag": "d09c0761738825398a733baab60cf5f9",
+        "size": 742719
+      },
+      {
+        "path": "assets/images/characters/minsu_forced_resist.webp",
+        "key": "images/17dc1584f4162e3d24db805b9860a2e69c1536e5fdb1a2cd3ddc20d6cbf29e7e.webp",
+        "sha256": "17dc1584f4162e3d24db805b9860a2e69c1536e5fdb1a2cd3ddc20d6cbf29e7e",
+        "etag": "5550f459cf4f60a71213339e9170405d",
+        "size": 89010
+      }
+    ]
+  },
   "characters/minsu_furious": {
     "version": "54feec4862df2ed63aef8101",
     "files": [
@@ -5642,21 +5830,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/minsu_scream": {
-    "version": "cffc492255ede4db2b97a85a",
+    "version": "38027f18a717892c18483085",
     "files": [
       {
         "path": "assets/images/characters/minsu_scream.png",
-        "key": "images/79d157753a8a0167aef52a1275c7df4578878476a73effe143a56b9ce5af6852.png",
-        "sha256": "79d157753a8a0167aef52a1275c7df4578878476a73effe143a56b9ce5af6852",
-        "etag": "85fb2a6ee52919ff9fd31f50cb50c317",
-        "size": 999831
+        "key": "images/9248207f1f479c97271337f589afd0e0d01cccad2ae9b1e1757ef931a02936e8.png",
+        "sha256": "9248207f1f479c97271337f589afd0e0d01cccad2ae9b1e1757ef931a02936e8",
+        "etag": "a3ad6f73286af133127f2785c5f48d0a",
+        "size": 727306
       },
       {
         "path": "assets/images/characters/minsu_scream.webp",
-        "key": "images/8e453bad1b88e4fe44996af8905dd6a320d1540878ae08b0651b369848c2f687.webp",
-        "sha256": "8e453bad1b88e4fe44996af8905dd6a320d1540878ae08b0651b369848c2f687",
-        "etag": "f36cf8684dd211b4777ef54e7e18d839",
-        "size": 113182
+        "key": "images/8d046910299137fb453bdd537b9c7ae68fe154ce09a3910449f416744b302654.webp",
+        "sha256": "8d046910299137fb453bdd537b9c7ae68fe154ce09a3910449f416744b302654",
+        "etag": "5e156cf99d35c368b3bbc86bf8a21e36",
+        "size": 84860
       }
     ]
   },
@@ -5714,6 +5902,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "d374f9800b74da8aa1d5574254ce3f084defb033c4930d7aa1b41f2b7f333e1d",
         "etag": "8acf56af59d13f3f09f073d1b67a9685",
         "size": 85830
+      }
+    ]
+  },
+  "characters/minsu_sexual_refusal": {
+    "version": "4e8b0c7c089f552ad8edec05",
+    "files": [
+      {
+        "path": "assets/images/characters/minsu_sexual_refusal.png",
+        "key": "images/6371913d8a6e571cbe7538428564b99295eb2a2e5ebf34e76aeb6ff18cb313a1.png",
+        "sha256": "6371913d8a6e571cbe7538428564b99295eb2a2e5ebf34e76aeb6ff18cb313a1",
+        "etag": "30e9aa6c078260dd6dc22508a8e3c996",
+        "size": 679830
+      },
+      {
+        "path": "assets/images/characters/minsu_sexual_refusal.webp",
+        "key": "images/d2e4978fa139f2a6f4616ec5dac37f01b432ea3eb8de0345385f1244cfccf71b.webp",
+        "sha256": "d2e4978fa139f2a6f4616ec5dac37f01b432ea3eb8de0345385f1244cfccf71b",
+        "etag": "a72f2034614455191f913728731580d6",
+        "size": 83686
       }
     ]
   },
@@ -9338,14 +9545,14 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/seyoun_date_scream": {
-    "version": "19b0be8e3a3e5625c2b7a8e8",
+    "version": "2e8381f8a194d7a4780b2d37",
     "files": [
       {
         "path": "assets/images/characters/seyoun_date_scream.webp",
-        "key": "images/ad68499a12eb75a2c36d54ea2d5ba5c44f9fc101b348f2b1a2e82d3ff8621ba8.webp",
-        "sha256": "ad68499a12eb75a2c36d54ea2d5ba5c44f9fc101b348f2b1a2e82d3ff8621ba8",
-        "etag": "e812c19132ce825778b205a855bc6ad7",
-        "size": 344004
+        "key": "images/e37c53c5b43c2ff60dac1c73d4b10824cf17868246faf57f2432e8139109ad69.webp",
+        "sha256": "e37c53c5b43c2ff60dac1c73d4b10824cf17868246faf57f2432e8139109ad69",
+        "etag": "ddc4a00690ec900319b3a5dfd2874a7f",
+        "size": 117306
       }
     ]
   },
@@ -9358,6 +9565,18 @@ export const MEDIA_MANIFEST = {
         "sha256": "24160a87b276d60644a65c431d9d4622c66134f569cdbe07dc096aff867773ce",
         "etag": "5263f49805acddae47dd531d2e0664d4",
         "size": 341160
+      }
+    ]
+  },
+  "characters/seyoun_date_sexual_refusal": {
+    "version": "15e12d35b4135bb6747301c4",
+    "files": [
+      {
+        "path": "assets/images/characters/seyoun_date_sexual_refusal.webp",
+        "key": "images/dd1a3a3a5f327e2b92926a33c33ca59e80edb27823f7db35902ef8c7cb433633.webp",
+        "sha256": "dd1a3a3a5f327e2b92926a33c33ca59e80edb27823f7db35902ef8c7cb433633",
+        "etag": "f9653202ef699f7cfb08bc431d06d7ce",
+        "size": 106868
       }
     ]
   },
@@ -9854,6 +10073,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/seyoun_forced_cry": {
+    "version": "ca4e674d796703fc687f11a6",
+    "files": [
+      {
+        "path": "assets/images/characters/seyoun_forced_cry.png",
+        "key": "images/8859101518dcb219ee6a1f3597af74792fb6b070cd03e463c01054bf7e2d0e96.png",
+        "sha256": "8859101518dcb219ee6a1f3597af74792fb6b070cd03e463c01054bf7e2d0e96",
+        "etag": "53224f21e0de27b076422ebba708d3fc",
+        "size": 808111
+      },
+      {
+        "path": "assets/images/characters/seyoun_forced_cry.webp",
+        "key": "images/6d2600b35453577ddf5262ad75d4581ed340b1e05bcf80c7be3cd10442d23160.webp",
+        "sha256": "6d2600b35453577ddf5262ad75d4581ed340b1e05bcf80c7be3cd10442d23160",
+        "etag": "8900f9568ccd517c509c83e9b527fe0e",
+        "size": 109930
+      }
+    ]
+  },
   "characters/seyoun_furious": {
     "version": "e3593fadb997f52a65d0f4cd",
     "files": [
@@ -10254,21 +10492,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/seyoun_scream": {
-    "version": "b809d474519c1fd43f742b64",
+    "version": "17c4b89763182002495ed638",
     "files": [
       {
         "path": "assets/images/characters/seyoun_scream.png",
-        "key": "images/9cfd451c3c60854de1d065cb0aa519d87baa473eb9d9530707fd7abaa520e59f.png",
-        "sha256": "9cfd451c3c60854de1d065cb0aa519d87baa473eb9d9530707fd7abaa520e59f",
-        "etag": "f8bd93bd6dab474099b82ebcdb972ed6",
-        "size": 926632
+        "key": "images/c5d37551e8d412e9327f8f0976dbd14888429dea8517940ecc86a24750ae38a4.png",
+        "sha256": "c5d37551e8d412e9327f8f0976dbd14888429dea8517940ecc86a24750ae38a4",
+        "etag": "d9fdefbc6f609e74848c3dc98a80ae5b",
+        "size": 805635
       },
       {
         "path": "assets/images/characters/seyoun_scream.webp",
-        "key": "images/d289c917383e094d7d16bc3a1de1f7125a0b8e2ba679055ee1739c0e742784ea.webp",
-        "sha256": "d289c917383e094d7d16bc3a1de1f7125a0b8e2ba679055ee1739c0e742784ea",
-        "etag": "1bfd3a5f893727e766a2599631a4c1da",
-        "size": 127300
+        "key": "images/b96c3d557fea3d0c55ae632dcf2a66d1e6aae51ada2d01bc796100cf1f2d1343.webp",
+        "sha256": "b96c3d557fea3d0c55ae632dcf2a66d1e6aae51ada2d01bc796100cf1f2d1343",
+        "etag": "c9f3008f1ec49a4c43ae3d0456dd7754",
+        "size": 107686
       }
     ]
   },
@@ -11450,6 +11688,44 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/teacher_forced_cry": {
+    "version": "a4c98930859e4bd268adaee2",
+    "files": [
+      {
+        "path": "assets/images/characters/teacher_forced_cry.png",
+        "key": "images/cc6c0bf8a242a4fc5766dc43fa2ba48968c8830b8fb776c351e2f054d6e764ef.png",
+        "sha256": "cc6c0bf8a242a4fc5766dc43fa2ba48968c8830b8fb776c351e2f054d6e764ef",
+        "etag": "6211bee91bfe5695a4c167bc2d4d8eb1",
+        "size": 871401
+      },
+      {
+        "path": "assets/images/characters/teacher_forced_cry.webp",
+        "key": "images/3de5d4220903af439baf58324ae803f87e8e34e140a55aa74745677ef719138b.webp",
+        "sha256": "3de5d4220903af439baf58324ae803f87e8e34e140a55aa74745677ef719138b",
+        "etag": "fd981cf131cfb69af4a1fb9d24b01b15",
+        "size": 117572
+      }
+    ]
+  },
+  "characters/teacher_forced_resist": {
+    "version": "7dc592a072d565f0763ad3b3",
+    "files": [
+      {
+        "path": "assets/images/characters/teacher_forced_resist.png",
+        "key": "images/0e1f70246e3ffbc4dd39fcb099ac1ce549df00f28afe1976da4f09325533f93f.png",
+        "sha256": "0e1f70246e3ffbc4dd39fcb099ac1ce549df00f28afe1976da4f09325533f93f",
+        "etag": "c8e841c74eb1cc2c1782587e0c123e84",
+        "size": 852614
+      },
+      {
+        "path": "assets/images/characters/teacher_forced_resist.webp",
+        "key": "images/98599326209470d75bf472d0fd10211efdb3bd614c137cd3a87c7358c124e9d9.webp",
+        "sha256": "98599326209470d75bf472d0fd10211efdb3bd614c137cd3a87c7358c124e9d9",
+        "etag": "8e3295bb17d6a414e32f3062d8371947",
+        "size": 113880
+      }
+    ]
+  },
   "characters/teacher_furious": {
     "version": "c17575ed5c38c3116a8abba7",
     "files": [
@@ -11850,21 +12126,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_scream": {
-    "version": "22700c5abbf48b8aa0214836",
+    "version": "ebeb9201dea04c26ddfd20fe",
     "files": [
       {
         "path": "assets/images/characters/teacher_scream.png",
-        "key": "images/09f348661aed9d5c00a305e8497fdba08b5c64b44013fda123aa31eef5d8944f.png",
-        "sha256": "09f348661aed9d5c00a305e8497fdba08b5c64b44013fda123aa31eef5d8944f",
-        "etag": "377d06e9103f82fbb056a282c8cfbff2",
-        "size": 922735
+        "key": "images/d0202f4b5ac48474fecffa55f3159207261ddb2c6570d414f51e498a2a7fb6c3.png",
+        "sha256": "d0202f4b5ac48474fecffa55f3159207261ddb2c6570d414f51e498a2a7fb6c3",
+        "etag": "1e366b782e14b5f0395330aa8df815a6",
+        "size": 779830
       },
       {
         "path": "assets/images/characters/teacher_scream.webp",
-        "key": "images/57e44de1568793df09b05e65b6e2511545ebcbf319ab8724d9aa6e8a7590eec9.webp",
-        "sha256": "57e44de1568793df09b05e65b6e2511545ebcbf319ab8724d9aa6e8a7590eec9",
-        "etag": "bfb84620ca5f2ded75d13f7eeb668c8f",
-        "size": 112816
+        "key": "images/6593d5bcb9f0ebc2faa215f677d6069430f26367db5316eb8b6a28eee9002ce7.webp",
+        "sha256": "6593d5bcb9f0ebc2faa215f677d6069430f26367db5316eb8b6a28eee9002ce7",
+        "etag": "24d5ac5c12b9c2ec88f9ef5d36c3df3e",
+        "size": 102016
       }
     ]
   },
@@ -11922,6 +12198,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "63958acb423368c13f98643eec051950e8b21ee1709ccf9733159ff6180e04d3",
         "etag": "c1d9f683931bd123e03b0e18dedd3c35",
         "size": 323864
+      }
+    ]
+  },
+  "characters/teacher_sexual_refusal": {
+    "version": "8126292bd937a451fb2643e7",
+    "files": [
+      {
+        "path": "assets/images/characters/teacher_sexual_refusal.png",
+        "key": "images/11dbc2bf94ada57940611bfd5dd4334d49e912b3896943f19abdc3c724af9c75.png",
+        "sha256": "11dbc2bf94ada57940611bfd5dd4334d49e912b3896943f19abdc3c724af9c75",
+        "etag": "7e21f9c282a5f2ffe20c9b86f8a341f8",
+        "size": 774133
+      },
+      {
+        "path": "assets/images/characters/teacher_sexual_refusal.webp",
+        "key": "images/0847c313f201ff387a8ba0c1dd78a13c87032ab595db1998ec453e8fa31df228.webp",
+        "sha256": "0847c313f201ff387a8ba0c1dd78a13c87032ab595db1998ec453e8fa31df228",
+        "etag": "f07b25a130748aee97b7870c2d47b182",
+        "size": 101804
       }
     ]
   },
@@ -13073,6 +13368,30 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/yuna_date_forced_cry": {
+    "version": "a50eb8d29a64c553fa7407bd",
+    "files": [
+      {
+        "path": "assets/images/characters/yuna_date_forced_cry.webp",
+        "key": "images/a3cc3c4bab97c10948b9de541f7e09dcefeefe2e588ec642a85bda0489bd17ca.webp",
+        "sha256": "a3cc3c4bab97c10948b9de541f7e09dcefeefe2e588ec642a85bda0489bd17ca",
+        "etag": "fa843feade8426e40bd0aa84fd617e66",
+        "size": 101784
+      }
+    ]
+  },
+  "characters/yuna_date_forced_resist": {
+    "version": "fe1d06ae0d206c4fa3e28002",
+    "files": [
+      {
+        "path": "assets/images/characters/yuna_date_forced_resist.webp",
+        "key": "images/ec7c9a6ce4899016d62f451eae53170fb46e68403209beb2f81b3ffd58f21e53.webp",
+        "sha256": "ec7c9a6ce4899016d62f451eae53170fb46e68403209beb2f81b3ffd58f21e53",
+        "etag": "97a83c81b0542e75f4f4e0eb34b334e0",
+        "size": 120236
+      }
+    ]
+  },
   "characters/yuna_date_furious": {
     "version": "03f9646f15f2001e95fda2b9",
     "files": [
@@ -13278,14 +13597,14 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/yuna_date_scream": {
-    "version": "57fdc71f03ec924605588a52",
+    "version": "e7bc94676ea24f8697448be7",
     "files": [
       {
         "path": "assets/images/characters/yuna_date_scream.webp",
-        "key": "images/27f3f0f1cbfde8e11056e0e5461664c7ba5843d8faaaddf8d3c7fc73753f0ae4.webp",
-        "sha256": "27f3f0f1cbfde8e11056e0e5461664c7ba5843d8faaaddf8d3c7fc73753f0ae4",
-        "etag": "4607ddd5b18a5eb4b7e77e2edfe03c7f",
-        "size": 335038
+        "key": "images/11d887d0302ac38738e84d8b1c5e097bc97af24c65325df7e9b13e2760101b70.webp",
+        "sha256": "11d887d0302ac38738e84d8b1c5e097bc97af24c65325df7e9b13e2760101b70",
+        "etag": "cbe7d27f26c0c7a087cda25ed618984a",
+        "size": 99138
       }
     ]
   },
@@ -13298,6 +13617,18 @@ export const MEDIA_MANIFEST = {
         "sha256": "dc2b6e09253646c4d0ed06bb5c7a14df303d09bd916fdfb396eed750e63a93ad",
         "etag": "8d532b9bc5ed3f05d433253ea4cd9e94",
         "size": 246930
+      }
+    ]
+  },
+  "characters/yuna_date_sexual_refusal": {
+    "version": "48a1f80038c63deef6d8ca3d",
+    "files": [
+      {
+        "path": "assets/images/characters/yuna_date_sexual_refusal.webp",
+        "key": "images/23cef6aadca8130184b59cfd144fc9ba5b62e0a7f9cdcdb40ccddae24a3d5231.webp",
+        "sha256": "23cef6aadca8130184b59cfd144fc9ba5b62e0a7f9cdcdb40ccddae24a3d5231",
+        "etag": "6cbdc340f1d9b30914757d0ce08a6374",
+        "size": 104714
       }
     ]
   },
@@ -13723,6 +14054,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/yuna_forced_cry": {
+    "version": "d54169686d523e086a51c50e",
+    "files": [
+      {
+        "path": "assets/images/characters/yuna_forced_cry.png",
+        "key": "images/048bd4a778896979a1dcb0ee0c9da7a52f89e30b056e7c7209eb3dd52ba242e7.png",
+        "sha256": "048bd4a778896979a1dcb0ee0c9da7a52f89e30b056e7c7209eb3dd52ba242e7",
+        "etag": "007fc8b721dad2f7af8dad4fc7a12b7e",
+        "size": 854375
+      },
+      {
+        "path": "assets/images/characters/yuna_forced_cry.webp",
+        "key": "images/955ea81fb0617ee2e0af19bdfcd86f9a44745be933c41b4ef1ff069e0e94b9c8.webp",
+        "sha256": "955ea81fb0617ee2e0af19bdfcd86f9a44745be933c41b4ef1ff069e0e94b9c8",
+        "etag": "f93c93fc39618b0cf7ab5a6a6d528549",
+        "size": 120546
+      }
+    ]
+  },
   "characters/yuna_furious": {
     "version": "877e7c5dfa9524ac058d169d",
     "files": [
@@ -14142,21 +14492,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/yuna_scream": {
-    "version": "3cdd2e2fe215b6e75b06be63",
+    "version": "a388bf33b2a675567f587376",
     "files": [
       {
         "path": "assets/images/characters/yuna_scream.png",
-        "key": "images/7b53773b9e4928cc239c3b0acaad941fe8119a2ba6fc6c7e2a62a334d45e97b7.png",
-        "sha256": "7b53773b9e4928cc239c3b0acaad941fe8119a2ba6fc6c7e2a62a334d45e97b7",
-        "etag": "fd181a581b15774db451f9d8f90a0240",
-        "size": 1008205
+        "key": "images/617c855470e1877101ec0e4d8bc3c3cad73256ef43dc65c9690871b4735f69aa.png",
+        "sha256": "617c855470e1877101ec0e4d8bc3c3cad73256ef43dc65c9690871b4735f69aa",
+        "etag": "30bb5415db03c5c254d8bd5e7a674a2b",
+        "size": 862056
       },
       {
         "path": "assets/images/characters/yuna_scream.webp",
-        "key": "images/099eb39b9a814c4fa0b7b5c9b386e76b98f2b7371036573e923a026facf68020.webp",
-        "sha256": "099eb39b9a814c4fa0b7b5c9b386e76b98f2b7371036573e923a026facf68020",
-        "etag": "aa901d1e2e4d2c0195e18fbc64231aa4",
-        "size": 148514
+        "key": "images/344b95d1b4b220f2ba195ff5d15499185e33a21b5ae1562f2be752b419a2efe7.webp",
+        "sha256": "344b95d1b4b220f2ba195ff5d15499185e33a21b5ae1562f2be752b419a2efe7",
+        "etag": "af0a2c5f11714982274303bffe75e5f7",
+        "size": 127934
       }
     ]
   },

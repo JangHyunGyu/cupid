@@ -61,15 +61,24 @@ test('GalleryFreeTalk and Minsu expose complete base expressions matching CHARAC
  const promptExprs = runtime.window.CHARACTER_EXPRESSIONS;
  const gallery = new runtime.window.GalleryFreeTalk('ko', {});
  const excluded = new Set(['back', 'bikini']);
- const expectedBase = Object.keys(promptExprs.Yuna).filter(expr => !excluded.has(expr)).sort();
+ const expectedBase = Object.keys(promptExprs.Nurse).filter(expr => !excluded.has(expr)).sort();
 
  assert.equal(expectedBase.length, 71);
+ const expectedApprovedByChar = {
+  Seoyeon: [...expectedBase, 'forced_cry'].sort(),
+  Yuna: [...expectedBase, 'forced_cry'].sort(),
+  Dain: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
+  Teacher: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
+  Nurse: expectedBase,
+  Haeun: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
+ };
  for (const [galleryId, promptKey] of [['seyoun', 'Seoyeon'], ['yuna', 'Yuna'], ['dain', 'Dain'], ['teacher', 'Teacher'], ['nurse', 'Nurse'], ['haeun', 'Haeun']]) {
   const actual = Array.from(gallery.CHAR_EXPRESSIONS[galleryId]).filter(expr => !excluded.has(expr)).sort();
-  assert.deepEqual(actual, Object.keys(promptExprs[promptKey]).filter(expr => !excluded.has(expr)).sort(), `${galleryId} gallery expressions`);
+  assert.deepEqual(actual, expectedApprovedByChar[promptKey], `${galleryId} gallery expressions`);
+  assert.deepEqual(Object.keys(promptExprs[promptKey]).filter(expr => !excluded.has(expr)).sort(), expectedApprovedByChar[promptKey], `${promptKey} prompt expressions`);
  }
  assert.ok(gallery.CHAR_EXPRESSIONS.nurse.includes('dry_smile'));
  assert.ok(gallery.CHAR_EXPRESSIONS.nurse.includes('tired'));
- assert.deepEqual(Object.keys(promptExprs.Minsu).sort(), expectedBase);
+ assert.deepEqual(Object.keys(promptExprs.Minsu).sort(), [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort());
  assert.equal(promptExprs.Minsu.ahegao, 'assets/images/characters/minsu_entranced.png');
 });

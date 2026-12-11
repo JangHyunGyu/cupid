@@ -1136,6 +1136,60 @@
       }
     },
     {
+      "id": "dain/expressions/forced_cry/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/dain/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/dain_forced_cry.png",
+            "assets/characters/dain/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "b448e9fbbdc8fa2a9f95b6c0fac50d86f19d03275aa76be452cfe4a529c42d13",
+          "bytes": 692155
+        },
+        "sprite.webp": {
+          "source": "assets/characters/dain/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_forced_cry.webp",
+            "assets/characters/dain/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "4e5e3c0f582835cfa0f811b8f58b2d11401470c6f72f5aba4cd2c00937599859",
+          "bytes": 101825
+        }
+      }
+    },
+    {
+      "id": "dain/expressions/forced_resist/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/dain/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/dain_forced_resist.png",
+            "assets/characters/dain/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "67fbe480b01e9ba7ceeaca92910248cc4163d0bca13e95f8b266c421b66d5e24",
+          "bytes": 778425
+        },
+        "sprite.webp": {
+          "source": "assets/characters/dain/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_forced_resist.webp",
+            "assets/characters/dain/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "2483b44d11dd68ffa1f10c6cb212aeef732fd088e49d9b6f2fd313cec52fc02a",
+          "bytes": 129491
+        }
+      }
+    },
+    {
       "id": "dain/expressions/furious/01",
       "characterId": "dain",
       "role": "expression",
@@ -1715,8 +1769,8 @@
             "assets/images/characters/dain_scream.png",
             "assets/characters/dain/expressions/scream/01/sprite.png"
           ],
-          "sha256": "71eb4d01b9c00f2e373bfc2124b7c186c7d9cc627e8ac9d9e64329638d04940f",
-          "bytes": 826890
+          "sha256": "8257557866d4870b306c489d1c31c8f77bcd9bc6e00e3bbcfcf2677d75ee1fc8",
+          "bytes": 732253
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/scream/01/sprite.webp",
@@ -1724,8 +1778,8 @@
             "assets/images/characters/dain_scream.webp",
             "assets/characters/dain/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "d3126bceba8b24b0842429ad38c47e00721c9232f4286dc55197a0284e7b56b6",
-          "bytes": 130815
+          "sha256": "407b22cf6d813b60543d14b88031e4aab5e3667578698eb23cb101f6c06efac8",
+          "bytes": 108211
         }
       }
     },
@@ -1807,6 +1861,33 @@
           ],
           "sha256": "6ab6d6f3be45421baafcdea21a841c86d819a4bd1a8321ce1035761f840ffb40",
           "bytes": 115223
+        }
+      }
+    },
+    {
+      "id": "dain/expressions/sexual_refusal/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/dain/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/dain_sexual_refusal.png",
+            "assets/characters/dain/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "e4ed6b404703092d2d7ff5d4ff56473e8cc89f445d5499fdb5f4bf6cd4e72e86",
+          "bytes": 780647
+        },
+        "sprite.webp": {
+          "source": "assets/characters/dain/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_sexual_refusal.webp",
+            "assets/characters/dain/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "e568ba8ff20151d5ee90922299484bfb6a5c7f788619a515629287c4fb43432d",
+          "bytes": 124975
         }
       }
     },
@@ -2845,6 +2926,44 @@
       }
     },
     {
+      "id": "dain/outfits/date/expressions/forced_cry/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "forced_cry",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/dain/outfits/date/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_date_forced_cry.webp",
+            "assets/characters/dain/outfits/date/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "1de53edad05dcb01b314a865a9af1bd23fbc5d92f469c0c37089c12d9cacd6e7",
+          "bytes": 122817
+        }
+      }
+    },
+    {
+      "id": "dain/outfits/date/expressions/forced_resist/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "forced_resist",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/dain/outfits/date/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_date_forced_resist.webp",
+            "assets/characters/dain/outfits/date/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "068e7237ac5d8621940fb0c05ee71ffa5e0cfff01b61323ef89d1016c5df2b29",
+          "bytes": 110837
+        }
+      }
+    },
+    {
       "id": "dain/outfits/date/expressions/furious/01",
       "characterId": "dain",
       "role": "expression",
@@ -3181,8 +3300,8 @@
             "assets/images/characters/dain_date_scream.webp",
             "assets/characters/dain/outfits/date/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "33302dbb5d7a53acdae8993b751d31fd036ebe12da9e8aaa84d53523cde03bbe",
-          "bytes": 337887
+          "sha256": "2ad8299e32dc768f0523df0fbdf356d3d567a9771c6542f87ec669a2e2c83ddb",
+          "bytes": 117483
         }
       }
     },
@@ -3202,6 +3321,25 @@
           ],
           "sha256": "42c19c9c6a03158c7b39d90866858d97478e60f810ce7bf7446ad80c2f8d8269",
           "bytes": 327195
+        }
+      }
+    },
+    {
+      "id": "dain/outfits/date/expressions/sexual_refusal/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/dain/outfits/date/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_date_sexual_refusal.webp",
+            "assets/characters/dain/outfits/date/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "655fd67e198dbcfc217dfb089bcf272d92ac3a550c3ac846aab4bd1eeb1d4b8a",
+          "bytes": 110477
         }
       }
     },
@@ -4479,6 +4617,60 @@
       }
     },
     {
+      "id": "haeun/expressions/forced_cry/01",
+      "characterId": "haeun",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/haeun/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/haeun_forced_cry.png",
+            "assets/characters/haeun/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "1295902519898ff21b70215039b2bd98fd5937c43af1430639399ffbc7bd0bf8",
+          "bytes": 648673
+        },
+        "sprite.webp": {
+          "source": "assets/characters/haeun/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/haeun_forced_cry.webp",
+            "assets/characters/haeun/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "d0450b03e749d71eecd1a85f95451021aad9c76814d5403461fdf7691fb0dd15",
+          "bytes": 89213
+        }
+      }
+    },
+    {
+      "id": "haeun/expressions/forced_resist/01",
+      "characterId": "haeun",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/haeun/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/haeun_forced_resist.png",
+            "assets/characters/haeun/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "9ac4ee1dd3f7a189e68cf5951010034ee3304febb7e2e06567f29d61d3eabbe2",
+          "bytes": 685461
+        },
+        "sprite.webp": {
+          "source": "assets/characters/haeun/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/haeun_forced_resist.webp",
+            "assets/characters/haeun/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "41c2ece518511a8bee5eaf6638da6e2136309e1ba57e660de7b941087153d2a0",
+          "bytes": 91447
+        }
+      }
+    },
+    {
       "id": "haeun/expressions/furious/01",
       "characterId": "haeun",
       "role": "expression",
@@ -5058,8 +5250,8 @@
             "assets/images/characters/haeun_scream.png",
             "assets/characters/haeun/expressions/scream/01/sprite.png"
           ],
-          "sha256": "4e62b96f09109008bab923dd76b8fe95515bd0bdca1198d4aa0d759d1940a109",
-          "bytes": 571453
+          "sha256": "0c83b7070cbb2a2e25913888c1673baccca737a88d9587913db7a20592948efd",
+          "bytes": 630788
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/scream/01/sprite.webp",
@@ -5067,8 +5259,8 @@
             "assets/images/characters/haeun_scream.webp",
             "assets/characters/haeun/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "7384b203ca06f133e1c883f2e802c7be12139594bbcbd048666b603856bbf524",
-          "bytes": 73487
+          "sha256": "672e2dfc1b21531ae0d10e0e2e3cdbdebb0dd3b53fe4e87bb9af5f7de5623447",
+          "bytes": 83725
         }
       }
     },
@@ -5150,6 +5342,33 @@
           ],
           "sha256": "8618399ec6eb36a6e85423fc2687f1d0be89132dfdad72eef7ad4e0a77d9c546",
           "bytes": 85487
+        }
+      }
+    },
+    {
+      "id": "haeun/expressions/sexual_refusal/01",
+      "characterId": "haeun",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/haeun/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/haeun_sexual_refusal.png",
+            "assets/characters/haeun/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "b41e84b0dd8cf51a5bd5dea1a03e2f7851e199d15fcbaa69793e2a30587dea3b",
+          "bytes": 633687
+        },
+        "sprite.webp": {
+          "source": "assets/characters/haeun/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/haeun_sexual_refusal.webp",
+            "assets/characters/haeun/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "84a053a9028aab643f179fb8744a80777a74fdddc5c8e61b4a7183bb6225d489",
+          "bytes": 84383
         }
       }
     },
@@ -6594,6 +6813,60 @@
       }
     },
     {
+      "id": "minsu/expressions/forced_cry/01",
+      "characterId": "minsu",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/minsu/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/minsu_forced_cry.png",
+            "assets/characters/minsu/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "96153035bb39f962b526342a50ab1615221098932a6d21f877f6c26b1866ee5d",
+          "bytes": 696641
+        },
+        "sprite.webp": {
+          "source": "assets/characters/minsu/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/minsu_forced_cry.webp",
+            "assets/characters/minsu/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "7c6d84a46813e613e1c292dc99d219c9464871dbf7fbdb1e764a918cdb7ced73",
+          "bytes": 86485
+        }
+      }
+    },
+    {
+      "id": "minsu/expressions/forced_resist/01",
+      "characterId": "minsu",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/minsu/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/minsu_forced_resist.png",
+            "assets/characters/minsu/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "9d135cb1e9c5ffbad0b6afdd606f82c1201b8cd550e18cf0ebda9faa00f685c0",
+          "bytes": 742756
+        },
+        "sprite.webp": {
+          "source": "assets/characters/minsu/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/minsu_forced_resist.webp",
+            "assets/characters/minsu/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "ec42310e31edc3847555ca874f29afca9a618078239a01142686d0f75af41af4",
+          "bytes": 89047
+        }
+      }
+    },
+    {
       "id": "minsu/expressions/furious/01",
       "characterId": "minsu",
       "role": "expression",
@@ -7173,8 +7446,8 @@
             "assets/images/characters/minsu_scream.png",
             "assets/characters/minsu/expressions/scream/01/sprite.png"
           ],
-          "sha256": "350527390dca1ee773ea4c1b1c2104cb055cb6dcb9f6aee644cd93ae44c9c634",
-          "bytes": 999868
+          "sha256": "3af8e3c062c49a5fbb1ef04cabdc467fb0950482f5b85c6c7e83373281561c14",
+          "bytes": 727343
         },
         "sprite.webp": {
           "source": "assets/characters/minsu/expressions/scream/01/sprite.webp",
@@ -7182,8 +7455,8 @@
             "assets/images/characters/minsu_scream.webp",
             "assets/characters/minsu/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "b3f7cae7d6f41a57d8e0928c33aa4633c49e5a0434ffd4db376aff10ca720fbb",
-          "bytes": 113219
+          "sha256": "48ac9d7857934664ec155810e75ad04d3106e8e70e4e93a864ea5b78b01b9474",
+          "bytes": 84897
         }
       }
     },
@@ -7265,6 +7538,33 @@
           ],
           "sha256": "25a90e54512c5f5a20acfc1d0418139e2620c7286e6efd918d5376a696569539",
           "bytes": 85867
+        }
+      }
+    },
+    {
+      "id": "minsu/expressions/sexual_refusal/01",
+      "characterId": "minsu",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/minsu/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/minsu_sexual_refusal.png",
+            "assets/characters/minsu/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "224fa3530bd26bffb5097dba84f05024bc1bf0ba813d923424f766565c2689c1",
+          "bytes": 679867
+        },
+        "sprite.webp": {
+          "source": "assets/characters/minsu/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/minsu_sexual_refusal.webp",
+            "assets/characters/minsu/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "8ee1c99c7904ffd4b5ec008e13b4488b0ab9bc3cfb72b8804f959a4d411b4b93",
+          "bytes": 83723
         }
       }
     },
@@ -12205,6 +12505,33 @@
       }
     },
     {
+      "id": "seoyeon/expressions/forced_cry/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/seoyeon/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/seyoun_forced_cry.png",
+            "assets/characters/seoyeon/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "9ffb3f74ecd0eb9df6133ade7fa9aed98c9a45c691dbcf63659f0ca0f496d66b",
+          "bytes": 808148
+        },
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_forced_cry.webp",
+            "assets/characters/seoyeon/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "e0f87d99c0305b9665f239fb1df2cb3379daa203b0912d7ed4dc41764967e8d6",
+          "bytes": 109967
+        }
+      }
+    },
+    {
       "id": "seoyeon/expressions/furious/01",
       "characterId": "seoyeon",
       "role": "expression",
@@ -12784,8 +13111,8 @@
             "assets/images/characters/seyoun_scream.png",
             "assets/characters/seoyeon/expressions/scream/01/sprite.png"
           ],
-          "sha256": "ab6c436c1fdacb34635ae5878ee1228a1995095340f0a29207f408536313b734",
-          "bytes": 926669
+          "sha256": "14064594c190b575916281966baca6ca5da0aef56126b775155bf62e7edea9e9",
+          "bytes": 805672
         },
         "sprite.webp": {
           "source": "assets/characters/seoyeon/expressions/scream/01/sprite.webp",
@@ -12793,8 +13120,8 @@
             "assets/images/characters/seyoun_scream.webp",
             "assets/characters/seoyeon/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "2abb6f3977b5f7dfd2a1f4a85fedd44e8bc9d3f7787bf8f82ded87281daf0ca9",
-          "bytes": 127337
+          "sha256": "3d0685a7660687dbf376009b569efa107d393c8a65749aaaa2700e8c467f471e",
+          "bytes": 107723
         }
       }
     },
@@ -14215,8 +14542,8 @@
             "assets/images/characters/seyoun_date_scream.webp",
             "assets/characters/seoyeon/outfits/date/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "bfffec47e0f84a9149528eed5305c264570d0b599426b392e84c6b0371fcf6a5",
-          "bytes": 344041
+          "sha256": "c9ed6d626b36f886edeb4e3b8e3e1ceba0f00de1908f7cb54272225b8f15811c",
+          "bytes": 117343
         }
       }
     },
@@ -14236,6 +14563,25 @@
           ],
           "sha256": "5e9cda43a1f463531e22784c4fe7de0ce4fc1d1992272191dc2bd7761d3903c4",
           "bytes": 341197
+        }
+      }
+    },
+    {
+      "id": "seoyeon/outfits/date/expressions/sexual_refusal/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/outfits/date/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_date_sexual_refusal.webp",
+            "assets/characters/seoyeon/outfits/date/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "1541540fcbaa0037446b77c73ed1024f0446a9eb3fcfc40bf0cf4252152a9c78",
+          "bytes": 106905
         }
       }
     },
@@ -15639,6 +15985,60 @@
       }
     },
     {
+      "id": "teacher/expressions/forced_cry/01",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_forced_cry.png",
+            "assets/characters/teacher/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "c13db20961feeb69d0d2fddb55a5e5c9e167da33af6f100f084313b99ea1ec04",
+          "bytes": 871438
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_forced_cry.webp",
+            "assets/characters/teacher/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "747eaddee703da3cba13a748286c727a1cb67a8a674563994516c73d096856b7",
+          "bytes": 117609
+        }
+      }
+    },
+    {
+      "id": "teacher/expressions/forced_resist/01",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "forced_resist",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/forced_resist/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_forced_resist.png",
+            "assets/characters/teacher/expressions/forced_resist/01/sprite.png"
+          ],
+          "sha256": "ff4b9bb884c86dda041dba8e93529c9f83d879402a65bf9e5eda69a2562124c7",
+          "bytes": 852651
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_forced_resist.webp",
+            "assets/characters/teacher/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "abcb69067b59f7b8816f0cb55a1ba455f7aafd9745d661f9fe3943bfe3b0a123",
+          "bytes": 113917
+        }
+      }
+    },
+    {
       "id": "teacher/expressions/furious/01",
       "characterId": "teacher",
       "role": "expression",
@@ -16218,8 +16618,8 @@
             "assets/images/characters/teacher_scream.png",
             "assets/characters/teacher/expressions/scream/01/sprite.png"
           ],
-          "sha256": "c71fc94356ad221fe984ff3093ef6b665de421ea1bf7f84cf2e23643824b48ec",
-          "bytes": 922772
+          "sha256": "d4cea5704430d073c3f7198afac114bf5229f9dd88466dac888e01797d35b241",
+          "bytes": 779867
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/scream/01/sprite.webp",
@@ -16227,8 +16627,8 @@
             "assets/images/characters/teacher_scream.webp",
             "assets/characters/teacher/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "73a0107d1b91c57e56db5f9615045ce78bc03b9225d9106fa4ede51531c7980b",
-          "bytes": 112853
+          "sha256": "216beaf1959362856418b6d3dbc2b7685ee0ff0adf44bffb256b1eeda5376cf1",
+          "bytes": 102053
         }
       }
     },
@@ -16310,6 +16710,33 @@
           ],
           "sha256": "023aa6e37ff07e91f7c3637965c30658e8651181dc25b5865d0064bd96848f30",
           "bytes": 323901
+        }
+      }
+    },
+    {
+      "id": "teacher/expressions/sexual_refusal/01",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/sexual_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_sexual_refusal.png",
+            "assets/characters/teacher/expressions/sexual_refusal/01/sprite.png"
+          ],
+          "sha256": "112ea073dcbe93b6846ae7279dbeffae1c6aff2d4cb6e469b51a125ba0302fe3",
+          "bytes": 774170
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_sexual_refusal.webp",
+            "assets/characters/teacher/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "3e1ee7c8534192595f0061fa4e995feb6c2b2473a6d0892275e0f3d7912b2f81",
+          "bytes": 101841
         }
       }
     },
@@ -17880,6 +18307,33 @@
       }
     },
     {
+      "id": "yuna/expressions/forced_cry/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "forced_cry",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/yuna/expressions/forced_cry/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/yuna_forced_cry.png",
+            "assets/characters/yuna/expressions/forced_cry/01/sprite.png"
+          ],
+          "sha256": "ce26a06e2ab92bbef2e02066e8d578a8922c974b0fe7482fd34e213c6830dbc2",
+          "bytes": 854412
+        },
+        "sprite.webp": {
+          "source": "assets/characters/yuna/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_forced_cry.webp",
+            "assets/characters/yuna/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "aeb3d0237d70708a464579f965661901eea3ccecd5ecf6a2ea495b8e7c794059",
+          "bytes": 120583
+        }
+      }
+    },
+    {
       "id": "yuna/expressions/furious/01",
       "characterId": "yuna",
       "role": "expression",
@@ -18486,8 +18940,8 @@
             "assets/images/characters/yuna_scream.png",
             "assets/characters/yuna/expressions/scream/01/sprite.png"
           ],
-          "sha256": "216e5413e13ba71fd9ddaea61f37d07ad541158c5ac966214e768b1bb6230f97",
-          "bytes": 1008242
+          "sha256": "ebcabbd09da2c14a79a7a5b8971c23b39f0951ae2443534721a05857b777ddf4",
+          "bytes": 862093
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/scream/01/sprite.webp",
@@ -18495,8 +18949,8 @@
             "assets/images/characters/yuna_scream.webp",
             "assets/characters/yuna/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "49bb5c6b115bb849b8732e08bb23ad4dbac086dd1965d1f128c1b1837b43b8ba",
-          "bytes": 148551
+          "sha256": "dfae8548c7c6628379ad15d50226d7e1f6b1d6f7c632bfddcf49c49bcccb957a",
+          "bytes": 127971
         }
       }
     },
@@ -19535,6 +19989,44 @@
       }
     },
     {
+      "id": "yuna/outfits/date/expressions/forced_cry/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "forced_cry",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/yuna/outfits/date/expressions/forced_cry/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_date_forced_cry.webp",
+            "assets/characters/yuna/outfits/date/expressions/forced_cry/01/sprite.webp"
+          ],
+          "sha256": "fa6b4dd6b12ebba21d78b6a09552f58b419e81bca8ed188adc9b543e95a32055",
+          "bytes": 101821
+        }
+      }
+    },
+    {
+      "id": "yuna/outfits/date/expressions/forced_resist/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "forced_resist",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/yuna/outfits/date/expressions/forced_resist/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_date_forced_resist.webp",
+            "assets/characters/yuna/outfits/date/expressions/forced_resist/01/sprite.webp"
+          ],
+          "sha256": "877da4dcd1fe68a62cbf7360a659efd7dc8e0eba2c23e228684a5ed2ebd4f5b2",
+          "bytes": 120273
+        }
+      }
+    },
+    {
       "id": "yuna/outfits/date/expressions/furious/01",
       "characterId": "yuna",
       "role": "expression",
@@ -19871,8 +20363,8 @@
             "assets/images/characters/yuna_date_scream.webp",
             "assets/characters/yuna/outfits/date/expressions/scream/01/sprite.webp"
           ],
-          "sha256": "7ffcf4e41903cbbda7cd4fab2d6e5b295ab158080e79b955435c9c1779ffd20d",
-          "bytes": 335075
+          "sha256": "e21d0f803aec7eaa2fb25beb7351927f25a3e83b5847a491f73788644a03ba09",
+          "bytes": 99175
         }
       }
     },
@@ -19892,6 +20384,25 @@
           ],
           "sha256": "b25b137dde3f838ebbf173262b7615dca4ca10d2b82d994bdb7406f540a3c080",
           "bytes": 246967
+        }
+      }
+    },
+    {
+      "id": "yuna/outfits/date/expressions/sexual_refusal/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "sexual_refusal",
+      "outfit": "date",
+      "variant": "01",
+      "files": {
+        "sprite.webp": {
+          "source": "assets/characters/yuna/outfits/date/expressions/sexual_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_date_sexual_refusal.webp",
+            "assets/characters/yuna/outfits/date/expressions/sexual_refusal/01/sprite.webp"
+          ],
+          "sha256": "4f846565b085194f2b72b9d50f66dcd7abad81f69c91b86b47b29369064239ea",
+          "bytes": 104751
         }
       }
     },

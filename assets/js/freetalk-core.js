@@ -484,9 +484,9 @@
     function buildExpressionAffinityGuidance(lang = 'ko') {
         const isKo = String(lang || 'ko').toLowerCase().startsWith('ko');
         if (isKo) {
-            return 'expression은 겉표정, affinity는 관계 변화. 기계적으로 같은 방향에 맞추지 마세요. 화자 코드만 먼저 적고, 성행위 중엔 flushed, climax, exhausted, shy, pain, cry 가운데 고르되 climax·ahegao는 실제 절정에만 씁니다(포옹·키스·옷 위 접촉은 flushed·shy). ' + buildExhaustionExpressionGuidance(lang);
+            return 'expression은 겉표정, affinity는 관계 변화. 기계적으로 같은 방향에 맞추지 마세요. 화자 코드만 먼저 적고, 성행위 중엔 flushed, climax, exhausted, shy, pain, cry 가운데 고르되 climax·ahegao는 실제 절정에만 씁니다(포옹·키스·옷 위 접촉은 flushed·shy). sexual_refusal·forced_resist·forced_cry는 원치 않거나 강압적인 성접촉에만 쓰고 일상엔 금지. ' + buildExhaustionExpressionGuidance(lang);
         }
-        return 'expression=face; affinity=relationship. Do not mechanically force them in the same direction. Use speaker codes first. During sex, pick among "flushed", "climax", "exhausted", "shy", "pain", and "cry" ("climax"/"ahegao"=orgasm only, never hugs/kisses/clothed touch). ' + buildExhaustionExpressionGuidance(lang);
+        return 'expression=face; affinity=relationship. Do not mechanically force them in the same direction. Use speaker codes first. During sex, pick among "flushed", "climax", "exhausted", "shy", "pain", and "cry" ("climax"/"ahegao"=orgasm only, never hugs/kisses/clothed touch). Use "sexual_refusal", "forced_resist", and "forced_cry" only during coerced/unwanted sex (never everyday talk). ' + buildExhaustionExpressionGuidance(lang);
     }
 
     const NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS = Object.freeze(['bikini']);
