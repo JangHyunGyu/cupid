@@ -20,40 +20,40 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/dain_hurt_event1": {
-    "version": "03c309e91448e74d0f6524af",
+    "version": "50bb006bc03242b0f256105c",
     "files": [
       {
         "path": "assets/images/background/dain_hurt_event1.png",
-        "key": "images/3f4e56fd1c13e3cb7b20d9c8337dfdb4f2f4039791a87e20a0c1e6fef8f00e0a.png",
-        "sha256": "3f4e56fd1c13e3cb7b20d9c8337dfdb4f2f4039791a87e20a0c1e6fef8f00e0a",
-        "etag": "5547261b5d149711c8a30dfe1436ecda",
-        "size": 2951084
+        "key": "images/cd3a2736fdcc39fd8a9c6eaadd70dd73d29efb9a9fdc6497b29f3a69975d5387.png",
+        "sha256": "cd3a2736fdcc39fd8a9c6eaadd70dd73d29efb9a9fdc6497b29f3a69975d5387",
+        "etag": "586642b7d952f97903c7d526acfbdacc",
+        "size": 8482120
       },
       {
         "path": "assets/images/background/dain_hurt_event1.webp",
-        "key": "images/180ea2383fbb6454ea9c6cba5fadd7eeb256861cdfc725d23c0cdd84d02a6e30.webp",
-        "sha256": "180ea2383fbb6454ea9c6cba5fadd7eeb256861cdfc725d23c0cdd84d02a6e30",
-        "etag": "048f9f36663862f25d3b59a87fb045ef",
-        "size": 254734
+        "key": "images/593e9b038b1bc36e24a6555d8454dd1e383e5741271a8121921ade051c98b4d8.webp",
+        "sha256": "593e9b038b1bc36e24a6555d8454dd1e383e5741271a8121921ade051c98b4d8",
+        "etag": "1d4f5e5da8822964b05d22b355348e24",
+        "size": 1124202
       }
     ]
   },
   "background/ending_alone": {
-    "version": "be11653d9adf4a7b306b9f91",
+    "version": "f58b0267e8ed7fde9ee21db0",
     "files": [
       {
         "path": "assets/images/background/ending_alone.png",
-        "key": "images/7c082ecf0e771faf94588341f1f193a8eaf491cfa4ec0747934394047ac6ebff.png",
-        "sha256": "7c082ecf0e771faf94588341f1f193a8eaf491cfa4ec0747934394047ac6ebff",
-        "etag": "012edbab83786ed372a5d0544f120e86",
-        "size": 2986015
+        "key": "images/cba2f52709381b1b4168a20d651795ec7ed73875a74a8bc3886f74eada96240a.png",
+        "sha256": "cba2f52709381b1b4168a20d651795ec7ed73875a74a8bc3886f74eada96240a",
+        "etag": "e78caf5661ccf5a5e5c89f63a6fcc64a",
+        "size": 7254858
       },
       {
         "path": "assets/images/background/ending_alone.webp",
-        "key": "images/f56550829bfc3b1e34e04cea8cba39c33ff4bbda1b7cae3af9c3b5e87fbfdd1b.webp",
-        "sha256": "f56550829bfc3b1e34e04cea8cba39c33ff4bbda1b7cae3af9c3b5e87fbfdd1b",
-        "etag": "f70a0682110c0425461d8a489e86446d",
-        "size": 159282
+        "key": "images/13ae186e8f5c236138f3b9aec86be875a38761bfb61f8b99bab6f78a2f16eb2e.webp",
+        "sha256": "13ae186e8f5c236138f3b9aec86be875a38761bfb61f8b99bab6f78a2f16eb2e",
+        "etag": "f70e7c78577cfacf711da7ad043879d0",
+        "size": 695776
       }
     ]
   },
@@ -96,21 +96,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/ending_bittersweet_teacher": {
-    "version": "39233a3911500d9e632dc38b",
+    "version": "7d236d9b875c9ae3fa5f0b49",
     "files": [
       {
         "path": "assets/images/background/ending_bittersweet_teacher.png",
-        "key": "images/260d8adeb14c5ea12798b2d0e1bd68a17cfa95fa309e95b147b91a7459e3e3cd.png",
-        "sha256": "260d8adeb14c5ea12798b2d0e1bd68a17cfa95fa309e95b147b91a7459e3e3cd",
-        "etag": "b685aab29774907eb985e0db59ff288f",
-        "size": 3116898
+        "key": "images/ff1531f7c6565606e501070f33729d4da88bcbfeaebf67f6c18d145948c451b8.png",
+        "sha256": "ff1531f7c6565606e501070f33729d4da88bcbfeaebf67f6c18d145948c451b8",
+        "etag": "075e51ffd49c96873e546cdfe4970e4a",
+        "size": 8658819
       },
       {
         "path": "assets/images/background/ending_bittersweet_teacher.webp",
-        "key": "images/31b331aaec0e8111c43f2c123d868cb0b8319ee16ce5e969c46fb65ac07398b3.webp",
-        "sha256": "31b331aaec0e8111c43f2c123d868cb0b8319ee16ce5e969c46fb65ac07398b3",
-        "etag": "f1b120cdae43ecef40246ea4a7a41d46",
-        "size": 190392
+        "key": "images/7007e6460b1bcdd8bf170482e2a77b59b9279c7ff70cd2302a7817cc2f4eea0b.webp",
+        "sha256": "7007e6460b1bcdd8bf170482e2a77b59b9279c7ff70cd2302a7817cc2f4eea0b",
+        "etag": "5ac8b8e7e0f3909c98141c409d8675f6",
+        "size": 1104216
       }
     ]
   },
@@ -172,21 +172,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/ending_friend": {
-    "version": "3d8c2f3494301d31d369e80a",
+    "version": "9047d278f444d99e56a07e8f",
     "files": [
       {
         "path": "assets/images/background/ending_friend.png",
-        "key": "images/ae2490a1eed13d1f1b95f7ef7860359bb1640ca15500c132eb18f794f6882003.png",
-        "sha256": "ae2490a1eed13d1f1b95f7ef7860359bb1640ca15500c132eb18f794f6882003",
-        "etag": "cb903d08a8225dd52991bddac48b7b0c",
-        "size": 2359382
+        "key": "images/a65b9d827d132687f646189733b37a13975aee404f48375d324344ea7b25ec1f.png",
+        "sha256": "a65b9d827d132687f646189733b37a13975aee404f48375d324344ea7b25ec1f",
+        "etag": "41f8d47499c68a9215718f2fa2b777fc",
+        "size": 10647402
       },
       {
         "path": "assets/images/background/ending_friend.webp",
-        "key": "images/fd190f0bf047a1ff1d1a852740ca08d43bec3c13737904a05ef13f741b5ae1a8.webp",
-        "sha256": "fd190f0bf047a1ff1d1a852740ca08d43bec3c13737904a05ef13f741b5ae1a8",
-        "etag": "48ddd8f98a8d92966ae9e300cbe00e45",
-        "size": 275290
+        "key": "images/376de3be34fd0e0e4002ab45c08100a9c16061e4bfb359a358379ae390cea7d8.webp",
+        "sha256": "376de3be34fd0e0e4002ab45c08100a9c16061e4bfb359a358379ae390cea7d8",
+        "etag": "875df68782721841bf02381732e636d4",
+        "size": 1691362
       }
     ]
   },
@@ -324,21 +324,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/ending_perfect_dain": {
-    "version": "3a4646c20dc915ce36862331",
+    "version": "14443d7bdc200d3622692187",
     "files": [
       {
         "path": "assets/images/background/ending_perfect_dain.png",
-        "key": "images/bcb2943012fda61f406f33439d23b97da1117f1ff27121ec581f3ba91042ceff.png",
-        "sha256": "bcb2943012fda61f406f33439d23b97da1117f1ff27121ec581f3ba91042ceff",
-        "etag": "b8ccba44cbd0d5380e9507da8b16846f",
-        "size": 5049425
+        "key": "images/50f37873c3cb972493107f629836e3546660836a48d5a76384a54964db9839b3.png",
+        "sha256": "50f37873c3cb972493107f629836e3546660836a48d5a76384a54964db9839b3",
+        "etag": "a71e0355b0ed0b708eafd8923df06267",
+        "size": 10380944
       },
       {
         "path": "assets/images/background/ending_perfect_dain.webp",
-        "key": "images/69c5495e75c645da5bca7e825c854c3f4f40bc4d60d52e2f7227aa0eeb12a82d.webp",
-        "sha256": "69c5495e75c645da5bca7e825c854c3f4f40bc4d60d52e2f7227aa0eeb12a82d",
-        "etag": "ceca1f892302cf28876d758d7618c064",
-        "size": 2752122
+        "key": "images/92ddb1cd4cb8a0c2d75ef59bb5a121e7c79126a7d02a68d4b5b5224dacd0caa5.webp",
+        "sha256": "92ddb1cd4cb8a0c2d75ef59bb5a121e7c79126a7d02a68d4b5b5224dacd0caa5",
+        "etag": "fb56981ffabf6c860759d8d484445313",
+        "size": 1627178
       }
     ]
   },
@@ -552,21 +552,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/event_haeun_trust": {
-    "version": "080f10ba1c95792d44d0de72",
+    "version": "eebf907945d7b497f8441174",
     "files": [
       {
         "path": "assets/images/background/event_haeun_trust.png",
-        "key": "images/00da3143ae9899c807829263bf34d074db1e12ee19ea5a6b1601dc98ae22fc8c.png",
-        "sha256": "00da3143ae9899c807829263bf34d074db1e12ee19ea5a6b1601dc98ae22fc8c",
-        "etag": "121c6100f6b5ca8fcd52b15fde2bde9d",
-        "size": 5247081
+        "key": "images/fdfaaf235da8df01185d60f69f4eab18e92ae1899660af5624db43022a6ba96f.png",
+        "sha256": "fdfaaf235da8df01185d60f69f4eab18e92ae1899660af5624db43022a6ba96f",
+        "etag": "417d50b16b139bfaaaa7b8e4417501fc",
+        "size": 5639606
       },
       {
         "path": "assets/images/background/event_haeun_trust.webp",
-        "key": "images/cbafc2e35458c9c4acdf7799bbf7589fbb764c3824947882e58aaceca76bbd39.webp",
-        "sha256": "cbafc2e35458c9c4acdf7799bbf7589fbb764c3824947882e58aaceca76bbd39",
-        "etag": "8c8011f71cbc80f49fd55add9b773c3d",
-        "size": 3797024
+        "key": "images/291379b89ac8ea7441a38fa75e71303a40a6ec83217573c0d9866fff3375c420.webp",
+        "sha256": "291379b89ac8ea7441a38fa75e71303a40a6ec83217573c0d9866fff3375c420",
+        "etag": "aded9acf1440135febe804518d7381f5",
+        "size": 4045760
       }
     ]
   },
@@ -590,21 +590,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/event_temptation_dain": {
-    "version": "ea1f573b313ef7004b352a28",
+    "version": "48f2cd86779aa07a38355bc4",
     "files": [
       {
         "path": "assets/images/background/event_temptation_dain.png",
-        "key": "images/4e544304edc07363d0bcf2864ab2fb6496e74a4f82be5ef7d8136e6e370cdf52.png",
-        "sha256": "4e544304edc07363d0bcf2864ab2fb6496e74a4f82be5ef7d8136e6e370cdf52",
-        "etag": "746d3872d9d0d297e9ecdc7916e1d6cf",
-        "size": 3330348
+        "key": "images/1c82def641a6f0126d4a232b7507033d12865ad62a509fc75817b0f99bc0c27e.png",
+        "sha256": "1c82def641a6f0126d4a232b7507033d12865ad62a509fc75817b0f99bc0c27e",
+        "etag": "b9f1c3d815e92a30442369cbaea01781",
+        "size": 8174089
       },
       {
         "path": "assets/images/background/event_temptation_dain.webp",
-        "key": "images/c1801c3b40bb93e861d98762798b05df68033631f87dcfcb9c5f5a11ab83d1ec.webp",
-        "sha256": "c1801c3b40bb93e861d98762798b05df68033631f87dcfcb9c5f5a11ab83d1ec",
-        "etag": "b075f632d2c9d16ae521745d5d07fc15",
-        "size": 189466
+        "key": "images/10589e42595bc04c7c3e63aad6620a4f09f9f95c4fdb76df6b253d9b79e3933d.webp",
+        "sha256": "10589e42595bc04c7c3e63aad6620a4f09f9f95c4fdb76df6b253d9b79e3933d",
+        "etag": "a6a717fc57cd2d8226e099bd1dafade6",
+        "size": 960538
       }
     ]
   },
@@ -628,21 +628,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/event_temptation_yuna": {
-    "version": "a3c33707fefd16c91df8d4cf",
+    "version": "319607d54147e074097780e7",
     "files": [
       {
         "path": "assets/images/background/event_temptation_yuna.png",
-        "key": "images/ef2524befebbd06c848a222ee8acd2dcb404ef064c54cfa8152247edcedc3970.png",
-        "sha256": "ef2524befebbd06c848a222ee8acd2dcb404ef064c54cfa8152247edcedc3970",
-        "etag": "9281fcaba1abe55f831de8510376ef9c",
-        "size": 3773201
+        "key": "images/cc401df057fb1f2c92e5417353461a84578c15fcfc9f45801adb1381e3e649ae.png",
+        "sha256": "cc401df057fb1f2c92e5417353461a84578c15fcfc9f45801adb1381e3e649ae",
+        "etag": "0b4b71ab376c54a183c63f8d6e903922",
+        "size": 9973802
       },
       {
         "path": "assets/images/background/event_temptation_yuna.webp",
-        "key": "images/9a1a0b7acc77c2aaf999be313f3c3d283f634a3d991dc4c9c35d484f1be629b0.webp",
-        "sha256": "9a1a0b7acc77c2aaf999be313f3c3d283f634a3d991dc4c9c35d484f1be629b0",
-        "etag": "da44545a56a0f9e12c5f7c9e5b367287",
-        "size": 270836
+        "key": "images/c26497b10fdacfb035bfbfc8e807aaa988b8c741c13c3e1e19aa4262ccecaf69.webp",
+        "sha256": "c26497b10fdacfb035bfbfc8e807aaa988b8c741c13c3e1e19aa4262ccecaf69",
+        "etag": "5782cfc1f7689f10b0bb4d386399ddac",
+        "size": 1438622
       }
     ]
   },
@@ -10805,21 +10805,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_bikini": {
-    "version": "e28249e4880d2192538f472a",
+    "version": "37d06335b2b5ac44a95cf628",
     "files": [
       {
         "path": "assets/images/characters/teacher_bikini.png",
-        "key": "images/f372657f798c43193beb8775215b90fd13c5d06cc98f0866cbf8211623bf2da8.png",
-        "sha256": "f372657f798c43193beb8775215b90fd13c5d06cc98f0866cbf8211623bf2da8",
-        "etag": "a87f0c3ab45102d6d100ded41bd2751e",
-        "size": 3037305
+        "key": "images/21a430748ef76daf319b4cf55bda735f36149393a784edd27d66879ed1c0edb9.png",
+        "sha256": "21a430748ef76daf319b4cf55bda735f36149393a784edd27d66879ed1c0edb9",
+        "etag": "00cfc5555a2ae8cf6ab412906d79a3d1",
+        "size": 8895442
       },
       {
         "path": "assets/images/characters/teacher_bikini.webp",
-        "key": "images/1871b70f5daa0eef09e00b8d5c36d3cc73af013b27b3d341126e1b95c2817f56.webp",
-        "sha256": "1871b70f5daa0eef09e00b8d5c36d3cc73af013b27b3d341126e1b95c2817f56",
-        "etag": "8ccd03c683156a69263bb64de3f9774e",
-        "size": 267712
+        "key": "images/e183ccb4db934a9f20257c5a0a65ce432e02f3f0dc7c0d66e5b6c8ffab4eab68.webp",
+        "sha256": "e183ccb4db934a9f20257c5a0a65ce432e02f3f0dc7c0d66e5b6c8ffab4eab68",
+        "etag": "ed81e14bd1e7a3114ef252ae8a50f288",
+        "size": 1377814
       }
     ]
   },

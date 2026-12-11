@@ -14733,8 +14733,8 @@
             "assets/images/characters/teacher_bikini.png",
             "assets/characters/teacher/expressions/bikini/01/sprite.png"
           ],
-          "sha256": "bed9eb96dce1b457b728a91a0ba4d6cf76f0cafbbc4cd66dd123ce1ef8fe5ce1",
-          "bytes": 3037342
+          "sha256": "7c62d3403e73595f150f45ed9f9c9dc32770257e87aed4befeb73ea7250f34b8",
+          "bytes": 8895479
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/bikini/01/sprite.webp",
@@ -14742,8 +14742,8 @@
             "assets/images/characters/teacher_bikini.webp",
             "assets/characters/teacher/expressions/bikini/01/sprite.webp"
           ],
-          "sha256": "9a25b2601c7b11baff21401c9fcd94ce1fd2a9cd08e1c98b98f533a446189233",
-          "bytes": 267749
+          "sha256": "183f318430b28cf2e17457755a764464fa071b70eaf62cd5948436e295a6e091",
+          "bytes": 1377851
         }
       }
     },
