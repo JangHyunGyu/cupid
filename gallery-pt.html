@@ -50,6 +50,12 @@
         <div class="header-actions">
             <span data-archerlab-account-slot></span>
             <a href="/index-pt" class="back-btn" onclick="try{if(window.opener&&!window.opener.closed){window.close();if(window.closed)return false;}}catch(e){}">← Voltar ao título</a>
+            <script>
+                function toggleLangCombo() {
+                    var combo = document.getElementById('langCombo');
+                    if (combo) combo.classList.toggle('open');
+                }
+            </script>
             <div class="lang-combo" id="langCombo">
                 <div class="lang-combo-selected" onclick="toggleLangCombo()">
                     <span class="lang-flag">🇧🇷</span> Português
@@ -194,9 +200,7 @@
     <!-- Gallery Scripts (Dynamic Loader) -->
 <script data-cupid-entry-script="true" src="assets/js/loaders/gallery-loader.js?v=2.9.408&inputHistory=20261103&history=20261009-ko-voice&expressions=20261026"></script>
     <script>
-        function toggleLangCombo() {
-            document.getElementById('langCombo').classList.toggle('open');
-        }
+        // Language combo box (toggleLangCombo is defined before #langCombo)
         document.addEventListener('click', function(e) {
             const combo = document.getElementById('langCombo');
             if (combo && !combo.contains(e.target)) {

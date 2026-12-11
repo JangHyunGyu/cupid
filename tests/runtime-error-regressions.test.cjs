@@ -520,3 +520,18 @@ test('SceneRenderer exit ignores nested crossfade clones and safely removes repa
     await pendingExit;
     assert.equal(slots.left.contains(oldImg), false);
 });
+
+test('gallery and index pages define toggleLangCombo before onclick without duplicates', () => {
+    const langs = ['', '-en', '-es', '-ja', '-fr', '-de', '-pt', '-zh', '-zh-tw'];
+    for (const prefix of ['gallery', 'index']) {
+        for (const suffix of langs) {
+            const rel = `${prefix}${suffix}.html`;
+            const html = read(rel);
+            const defMatches = html.match(/function\s+toggleLangCombo\s*\(/g) || [];
+            assert.equal(defMatches.length, 1, `${rel}: expected exactly 1 toggleLangCombo definition`);
+            const defIdx = html.search(/function\s+toggleLangCombo\s*\(/);
+            const clickIdx = html.indexOf('onclick="toggleLangCombo()"');
+            assert.ok(defIdx >= 0 && clickIdx >= 0 && defIdx < clickIdx, `${rel}: toggleLangCombo must be defined before onclick`);
+        }
+    }
+});
