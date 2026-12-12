@@ -15,9 +15,10 @@ test('visible emotion continues through disclosures, player replies and recovery
         assert.match(scene(id).character, /dain_cry\.png$/);
     }
     assert.match(scene('wall_dain_freetalk').character, /dain_relieved\.png$/);
-    for (const id of ['wall_yuna_14_c', 'wall_yuna_14_d', 'wall_yuna_14_e', 'wall_yuna_14_h']) {
-        assert.match(scene(id).character, /yuna_sad\.png$/);
+    for (const id of ['wall_yuna_14_c', 'wall_yuna_14_e', 'wall_yuna_14_h']) {
+        assert.match(scene(id).character, /yuna_date_sad\.webp$/);
     }
+    assert.match(scene('wall_yuna_14_d').character, /yuna_date_cry\.webp$/);
     assert.match(scene('after5_farewell_dain_5').character, /dain_sad\.png$/);
     assert.match(scene('date_dain_low').character, /dain_date_sad\.webp$/);
     assert.match(scene('date_dain_shop_2_b').character, /dain_date_shy\.webp$/);

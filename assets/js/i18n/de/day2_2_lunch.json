@@ -1,7 +1,7 @@
 {
     "lunch2_start": {
         "name": "{name}",
-        "text": "*Ich halte Yunas Zettel von heute Morgen in der Hand und bleibe im Flur stehen, wo sich die Wege zu Dachtreppe, Kiosk und Nebengebäude trennen.*"
+        "text": "*Als es zur Pause nach der vierten Stunde klingelt, fliegen die den ganzen Vormittag geschlossenen Klassenzimmertüren auf einmal auf. Der Flur füllt sich sofort mit Lärm.*"
     },
     "lunch2_choice": {
         "name": "{name}",
@@ -32,12 +32,9 @@
     },
     "lunch2_seo_4b_dain": {
         "name": "Seoyeon",
-        "text": "Mitgeschleppt werden und selbst herkommen, das ist wirklich nicht dasselbe."
+        "text": "Mitgezerrt zu werden und von sich aus herzukommen sind zwei völlig verschiedene Dinge. Gestern gab es nur Brötchen vom Kiosk, also iss heute mal richtig."
     },
-    "lunch2_seo_5b_dain": {
-        "name": "{name}",
-        "text": "Gestern habe ich mich mit einem Brötchen vom Kiosk begnügt, da wollte ich heute in Ruhe auf dem Dach zu Mittag essen."
-    },
+    "lunch2_seo_5b_dain": {},
     "lunch2_seo_6b_dain": {
         "name": "Seoyeon",
         "text": "Du redest nicht drumherum. Das gefällt mir."
@@ -52,12 +49,9 @@
     },
     "lunch2_seo_4b_yuna": {
         "name": "Seoyeon",
-        "text": "Die Seite, wo ich bin?"
+        "text": "Die Seite, auf der ich bin, soso? An der frischen Luft zu Mittag zu essen ist auch gar nicht übel."
     },
-    "lunch2_seo_5b_yuna": {
-        "name": "{name}",
-        "text": "Ich dachte, statt in der Bibliothek tut es heute mal gut, in der Brise auf dem Dach zu Mittag zu essen."
-    },
+    "lunch2_seo_5b_yuna": {},
     "lunch2_seo_6b_yuna": {
         "name": "Seoyeon",
         "text": "*Sie tippt mit der Spitze eines Holzstäbchens an die Ecke des Lunchboxdeckels und lächelt.* Die Ausrede ist seltsam überzeugend."
@@ -85,7 +79,7 @@
     },
     "lunch2_seo_7": {
         "name": "{name}",
-        "text": "*In dem Moment wird die nur angelehnte Eisentür zum Dach weit aufgestoßen, und Dain platzt außer Atem herein.*"
+        "text": "*Gerade als ich die Lunchbox öffne und zu den Stäbchen greife, wird die angelehnte Eisentür des Dachs aufgestoßen und Dain platzt außer Atem herein.*"
     },
     "lunch2_seo_9": {
         "name": "Dain",
@@ -93,7 +87,7 @@
     },
     "lunch2_seo_10": {
         "name": "Seoyeon",
-        "text": "Für den Zugang zum Dach braucht man die Erlaubnis des Schülerrats. Außerdem habe ich mir diese Mittagspause zuerst gesichert."
+        "text": "Der Zugang zum Dach erfordert eigentlich eine Genehmigung des Schülerrats. Außerdem war ich zuerst hier."
     },
     "lunch2_seo_11": {
         "name": "Dain",
@@ -109,7 +103,7 @@
     },
     "lunch2_seo_13b": {
         "name": "Dain",
-        "text": "Hallo, Frau Schülersprecherin! Aber der Platz daneben ist noch frei, oder?"
+        "text": "Ich hab den Stuhl doch schon aufgeklappt, da kann ich mich doch einfach danebenquetschen, oder?"
     },
     "lunch2_seo_13b_b": {
         "name": "Seoyeon",
@@ -117,7 +111,7 @@
     },
     "lunch2_seo_14": {
         "name": "Seoyeon",
-        "text": "Wenn es da zu eng ist, rücke ich noch etwas herüber. *Als sie ihren Stuhl dicht an meinen zieht, berühren sich unsere Arme durch die dünnen Hemdsärmel.*"
+        "text": "Wenn es dir da drüben zu eng ist, rücke ich einfach noch ein Stück näher heran. *Seoyeon zieht ihren Stuhl dicht an meinen. Unsere Arme sind so nah, dass sich unsere Ärmel streifen.*"
     },
     "lunch2_seo_15": {
         "name": "{name}",
@@ -129,7 +123,7 @@
     },
     "lunch2_seo_17": {
         "name": "Dain",
-        "text": "Ach, so läuft das? Dann gebe ich auch nicht nach! Hey, komm in der nächsten Pause zur Sporthalle."
+        "text": "Oh, wenn du so anfängst, gebe ich auch nicht nach! Hey, heute nach der Schule kommst du auf jeden Fall runter in die Turnhalle."
     },
     "lunch2_seo_19": {
         "name": "Seoyeon",
@@ -150,31 +144,22 @@
     },
     "lunch2_seo_c1_1": {
         "name": "Seoyeon",
-        "text": "Genau, stillhalten sollst du. *Ihre Fingerspitzen streifen meinen Mundwinkel, nehmen das Reiskorn ab, und dann faltet sie das Feuchttuch ordentlich zusammen.*"
+        "text": "Ja, ich sagte doch, halt still. *Seoyeons Fingerspitzen streifen meinen Mundwinkel, nehmen das Reiskorn ab, und sie faltet das Feuchttuch ordentlich zusammen.*"
     },
-    "lunch2_seo_c1_2": {
-        "name": "Seoyeon",
-        "text": "So, fertig."
-    },
+    "lunch2_seo_c1_2": {},
     "lunch2_seo_c1_2_b": {
         "name": "Dain",
         "text": "Moment mal, ich wollte doch nur eine Wurst nehmen… Es ist immer noch okay, wenn ich hier sitze, oder? *Mit erstarrten Stäbchen blickt Dain zwischen uns beiden hin und her.*"
     },
-    "lunch2_seo_c1_3": {
-        "name": "Dain",
-        "text": "Moment, du nimmst ihm das Reiskorn am Mund selbst ab?"
-    },
+    "lunch2_seo_c1_3": {},
     "lunch2_seo_c1_3_b": {
         "name": "Seoyeon",
         "text": "*Sie faltet das Feuchttuch noch einmal zu einem kleinen Quadrat.* Es klebte nur ein Reiskorn, das ins Auge fiel."
     },
-    "lunch2_seo_c1_4": {
-        "name": "Seoyeon",
-        "text": "Dahinter steckt nichts weiter."
-    },
+    "lunch2_seo_c1_4": {},
     "lunch2_seo_c1_5": {
         "name": "Seoyeon",
-        "text": "Jedenfalls, redet weiter. *Sie nimmt die Wasserflasche, als wäre nichts, bekommt den Deckel aber nicht auf.*"
+        "text": "Mehr steckt da nicht dahinter. Wie auch immer, erzähl weiter. *Seoyeon nimmt ihre Wasserflasche in die Hand, dreht den Deckel aber doch nicht auf.*"
     },
     "lunch2_seo_end_c1": {
         "name": "Dain",
@@ -191,7 +176,7 @@
     "lunch2_seo_c2_3": {},
     "lunch2_seo_end_c2": {
         "name": "{name}",
-        "text": "*Als sich ihre Hand zurückzieht, streicht ein kühler Wind zwischen uns hindurch. Während Dain verlegen ein Räuspern unterdrückt, bindet Seoyeon wortlos das Tuch ihrer Lunchbox auf und wieder zu.*"
+        "text": "*Als ich mir mit dem gereichten Feuchttuch den Mund abwische, unterdrückt Dain ein Räuspern. Seoyeon nickt leicht und legt mir wieder Beilagen aus der Lunchbox auf.*"
     },
     "lunch2_dain_1_check": {
         "name": "{name}",
@@ -205,10 +190,7 @@
         "name": "{name}",
         "text": "*Der Schulkiosk, in den ich mit Dain komme. Gestern war es die stille Lunchbox auf dem Dach, heute steigt mir zuerst der süße, buttrige Brotduft in die Nase.*"
     },
-    "lunch2_dain_2b_seo": {
-        "name": "Dain",
-        "text": "Oh, gestern bist du wegen der Lunchbox der Schülersprecherin los, und heute kommst du zu mir?"
-    },
+    "lunch2_dain_2b_seo": {},
     "lunch2_dain_3b_seo": {
         "name": "{name}",
         "text": "Gestern hatte mich die Schülersprecherin zuerst zum Mittagessen gerufen, also wollte ich heute mal das Kioskbrot probieren, von dem du erzählt hast."
@@ -235,11 +217,11 @@
     },
     "lunch2_dain_1": {
         "name": "{name}",
-        "text": "*Wieder mit Dain vor dem Schulkiosk. Die Revanche bei Schere, Stein, Papier beginnt, um die Niederlage von gestern wettzumachen.*"
+        "text": "*Wieder vor dem Schulkiosk mit Dain. Entschlossen, ihre gestrige Niederlage wettzumachen, erzwingt sie ein Rückmatch in Schere, Stein, Papier.*"
     },
     "lunch2_dain_2": {
         "name": "Dain",
-        "text": "Ich hab die ganze Nacht im Kopf trainiert. Heute verlierst du, keine Frage, also mach den Geldbeutel auf!"
+        "text": "Das heutige Schere-Stein-Papier-Duell! Diesmal bist garantiert du mit Zahlen dran, also mach schon mal deinen Geldbeutel auf!"
     },
     "lunch2_dain_3": {
         "name": "{name}",
@@ -263,11 +245,11 @@
     },
     "lunch2_dain_5b": {
         "name": "{name}",
-        "text": "*Schere, Stein, Papier, ganz selbstsicher gerufen. Das Ergebnis ist Dains totale Niederlage.*"
+        "text": "*Selbst mit Kampfgeschrei verliert Dain beim Schere-Stein-Papier schon wieder sang- und klanglos.*"
     },
     "lunch2_dain_6": {
         "name": "Dain",
-        "text": "Moment, ist das etwa Betrug oder abgesprochen? Du liest an meinen Augen ab, welche Hand ich mache!"
+        "text": "Hey, ist das nicht geschummelt?! Du hast auf meine Hand geschaut und zu spät geworfen, gib's zu!"
     },
     "lunch2_dain_7": {
         "name": "{name}",
@@ -275,7 +257,7 @@
     },
     "lunch2_dain_8": {
         "name": "Dain",
-        "text": "Uäh, ja, ja! Ich geb mich geschlagen! Entschuldigung, zwei Streuselbrötchen bitte!"
+        "text": "Uff, schon gut, schon gut! Ich gebe auf! Zwei Soboro-Brötchen und Erdbeermilch, bitte!"
     },
     "lunch2_dain_9": {
         "name": "{name}",
@@ -291,7 +273,7 @@
     },
     "lunch2_dain_13": {
         "name": "Dain",
-        "text": "Hm, verdächtig. Bist du hinter meinem Rücken etwa auch total eng mit der Schülersprecherin geworden?"
+        "text": "Hmm, verdächtig. Bist du der Präsidentin außer beim Mittagessen etwa heimlich richtig nahegekommen?"
     },
     "lunch2_dain_choice": {
         "name": "Dain",
@@ -304,7 +286,7 @@
     },
     "lunch2_dain_c1_1": {
         "name": "Dain",
-        "text": "...Oh. Also habt ihr euch gestern auch alleine unterhalten. Dann gibt es viel zwischen euch, das ich nicht weiß. *Mit vollem Mund spielt sie mit den Enden der leeren Verpackung.*"
+        "text": "...Ach, ihr habt also auch außerhalb der Mittagspause ziemlich viel geredet. Dann gibt es wohl vieles, wovon ich nichts weiß. *Mit dem Brötchen im Mund fummelt sie nur am Ende der leeren Verpackung herum.*"
     },
     "lunch2_dain_c2_1": {
         "name": "Dain",
@@ -312,11 +294,11 @@
     },
     "lunch2_dain_c3_1": {
         "name": "Dain",
-        "text": "W-was?! So was ist es überhaupt nicht! *Sie bricht ihr eigenes Streuselbrötchen mitten durch und drückt mir die größere Hälfte vor die Brust.* Red keinen Unsinn und iss einfach!"
+        "text": "W-was?! So ist das überhaupt nicht! *Sie steckt einen Strohhalm in ihre eigene Erdbeermilch und hält sie mir direkt vor die Brust.* Red keinen Unsinn und trink das!"
     },
     "lunch2_dain_c3_2": {
         "name": "Dain",
-        "text": "Du hast doch vorhin gesagt, dass du Hunger hast! Jetzt nimm schon! *Als wolle sie ihre roten Wangen verstecken, knüllt sie die leere Brötchentüte zusammen.*"
+        "text": "Du hast doch gesagt, vom Brötchen wird dir der Hals trocken! Nimm schon! *Als wollte sie ihre roten Wangen verbergen, zerknüllt sie fest die leere Brötchentüte.*"
     },
     "lunch2_dain_end": {
         "name": "{name}",
@@ -324,7 +306,7 @@
     },
     "lunch2_dain_end_b": {
         "name": "{name}",
-        "text": "*Nachmittags, in der 5. Stunde Sport, pralle ich hart mit einem Schüler der Nebenklasse zusammen, der dem Ball nachjagt. Ich stürze, der Ellbogen schürft auf, und rote Blutstropfen treten hervor.*"
+        "text": "*In der fünften Stunde im Sportunterricht stoße ich heftig mit jemandem aus der Parallelklasse zusammen, der dem Ball nachjagt, und stürze. An meinem aufgeschürften Ellbogen perlt Blut hervor.*"
     },
     "lunch2_dain_end_c": {
         "name": "Sportlehrer",
@@ -332,7 +314,7 @@
     },
     "lunch2_dain_end_d": {
         "name": "{name}",
-        "text": "*Vorsichtig öffne ich die Tür zum Krankenzimmer und trete ein. Hinter dem scharfen Desinfektionsgeruch von gestern streift wieder ein zarter Hauch Parfüm meine Nase.*"
+        "text": "*Als ich die Tür öffne, mischt sich ein dezenter Seifenduft in den Geruch nach Desinfektionsmittel von gestern.*"
     },
     "lunch2_dain_end_e": {
         "name": "Schulkrankenschwester",
@@ -374,30 +356,21 @@
         "name": "{name}",
         "text": "Es ist direkt auf dem Gelenk. Wird der Verband nicht abreißen, wenn ich meinen Arm beuge? *Sie umschließt mein Handgelenk und signalisiert mir, meinen Ellbogen zu beugen.*"
     },
-    "lunch2_dain_end_n": {
-        "name": "Schulkrankenschwester",
-        "text": "Beug ihn jetzt einmal langsam. Zieht die Haut, oder brennt es?"
-    },
-    "lunch2_dain_end_o": {
-        "name": "{name}",
-        "text": "*Ich beuge den Arm tief und strecke ihn wieder, so wie sie ihn hält, aber keine Ecke des Pflasters hebt sich.*"
-    },
+    "lunch2_dain_end_n": {},
+    "lunch2_dain_end_o": {},
     "lunch2_dain_end_p": {
         "name": "Schulkrankenschwester",
-        "text": "Ein kleiner Kniff, den ich früher im Krankenhaus gelernt habe. Bei Gelenken, die sich viel bewegen, muss man entlang der Falte kleben, dann hält es bis zum Schluss."
+        "text": "*Ich beuge und strecke den Arm, und erstaunlicherweise löst sich keine einzige Ecke des Pflasters.* Ein Trick, den ich früher im Krankenhaus gelernt habe. Bei viel bewegten Gelenken muss man entlang der Linie kleben, damit es bis zum Schluss hält."
     },
     "lunch2_dain_end_q": {},
-    "lunch2_dain_end_r": {
-        "name": "{name}",
-        "text": "*Als sie die Schublade öffnet, um die Schere wegzuräumen, erhasche ich ein halb aufgeschlagenes, verblasstes hellgrünes Notizbuch. Im selben Moment, als ich oben auf der ersten Seite „An dich von jenem Tag –“ lese, schließt sich die Schublade.*"
-    },
+    "lunch2_dain_end_r": {},
     "lunch2_dain_end_s": {
         "name": "Schulkrankenschwester",
         "text": "*Sie blickt auf die geschlossene Schublade herab und trifft meinen Blick.* Tu so, als hättest du das nicht gesehen. Ich verrate dir stattdessen ein anderes Geheimnis. Ich mag Kakao viel lieber als Kaffee."
     },
     "lunch2_dain_end_t": {
         "name": "{name}",
-        "text": "*Trotz ihres spielerischen Kommentars über Kakao drückt sie mit ihren blassen Fingern weiterhin fest auf den Griff der Schublade.*"
+        "text": "*Obwohl sie scherzhaft vom Kakao spricht, löst sich die Hand der Schulkrankenschwester nicht vom Griff der Schublade.*"
     },
     "lunch2_dain_end_u": {
         "name": "Schulkrankenschwester",
@@ -414,23 +387,17 @@
     },
     "lunch2_dain_end_y": {
         "name": "Schulkrankenschwester",
-        "text": "Du musst ihn nicht jeden Tag wechseln. Wir können es nach der Untersuchung der Wunde morgen früh entscheiden. *Sie blickt zu mir auf, während sie den leeren Verbandbehälter zusammenlegt.*"
+        "text": "Du musst es nicht jeden Tag wechseln. Schau morgen früh nach: Wenn es sich löst, komm zu mir; wenn es fest sitzt, lass es dran. Und beim nächsten Mal schau auf deine Umgebung, statt nur dem Ball nachzurennen."
     },
-    "lunch2_dain_end_z": {
-        "name": "Schulkrankenschwester",
-        "text": "Wenn eine Ecke hochsteht oder es nässt, komm sofort zu mir. Wenn alles in Ordnung ist, kannst du es einfach dranlassen."
-    },
+    "lunch2_dain_end_z": {},
     "lunch2_dain_end_c2": {
         "name": "Schulkrankenschwester",
         "text": "Wenn die Wunde im restlichen Sportunterricht brennt, halt es nicht aus, sondern sag dem Lehrer Bescheid. Sonst komm in der Pause vorbei."
     },
-    "lunch2_dain_end_nurse_short1": {
-        "name": "Schulkrankenschwester",
-        "text": "Lauf nächstes Mal nicht nur mit Blick auf den Ball los, sondern achte zuerst auf die Leute um dich herum."
-    },
+    "lunch2_dain_end_nurse_short1": {},
     "lunch2_yuna_1": {
         "name": "{name}",
-        "text": "*Das menschenleere alte Nebengebäude der Bibliothek. Im schräg einfallenden Nachmittagslicht am Flurfenster lehnt Yuna und liest allein.*"
+        "text": "*Der menschenleere alte Bibliotheksanbau. Ans Flurfenster gelehnt, durch das die Mittagssonne fällt, liest Yuna allein ein Buch.*"
     },
     "lunch2_yuna_intro_check": {},
     "lunch2_yuna_3": {},
@@ -468,16 +435,10 @@
     },
     "lunch2_yuna_6_seo": {
         "name": "{name}",
-        "text": "Heute hast du mich doch extra hergerufen."
+        "text": "Gestern ging es nicht anders. Heute hast du extra nach mir gerufen, da wollte ich erst recht vorbeikommen."
     },
-    "lunch2_yuna_7_seo": {
-        "name": "Yuna",
-        "text": "Ein bisschen unerwartet."
-    },
-    "lunch2_yuna_8_seo": {
-        "name": "{name}",
-        "text": "Es war ein Ort, an den du mich gerufen hast, deshalb wollte ich umso mehr herkommen."
-    },
+    "lunch2_yuna_7_seo": {},
+    "lunch2_yuna_8_seo": {},
     "lunch2_yuna_3_yuna": {
         "name": "Yuna",
         "text": "Du bist heute auch gekommen."
@@ -524,19 +485,16 @@
     },
     "lunch2_yuna_15": {
         "name": "Yuna",
-        "text": "Wenn du nur so dastehst, lenkt mich das beim Lesen ab. Setz dich. *Sie lehnt sich auf dem großen, abgenutzten Sofa zurück und macht neben sich Platz.*"
+        "text": "*Sie lehnt sich auf dem großen, abgenutzten Sofa zurück und macht den Platz neben sich frei.*"
     },
     "lunch2_yuna_16": {
         "name": "Yuna",
         "text": "Früher war da außer mir noch eine Person, die dieses Zimmer kannte."
     },
-    "lunch2_yuna_17": {
-        "name": "{name}",
-        "text": "Früher war da noch eine?"
-    },
+    "lunch2_yuna_17": {},
     "lunch2_yuna_17_b": {
         "name": "{name}",
-        "text": "*Yuna hat das aufgeschlagene Buch auf dem Schoß liegen und drückt mit der Fingerspitze fest auf die Ecke der Seite, ohne umzublättern.*"
+        "text": "Es gab noch jemanden? *Mit dem aufgeschlagenen Buch auf dem Schoß drückt Yuna nur mit der Fingerspitze fest auf die Seitenecke.*"
     },
     "lunch2_yuna_choice": {
         "name": "{name}",
@@ -552,13 +510,10 @@
         "name": "Yuna",
         "text": "Sie hat die Schule verlassen. Vor genau einem Jahr hat sie auf eine andere gewechselt."
     },
-    "lunch2_yuna_c1_2": {
-        "name": "{name}",
-        "text": "*Yunas Fingerspitzen erstarren auf dem weißen Rand der Seite, bis sie ganz blass werden.*"
-    },
+    "lunch2_yuna_c1_2": {},
     "lunch2_yuna_c1_3": {
         "name": "Yuna",
-        "text": "Ohne mir auch nur eine Nachricht zu hinterlassen."
+        "text": "*Yunas Fingerspitzen verkrampfen sich auf dem Papierrand.* Sie hat die Schule gewechselt. Ohne ein Wort, einfach eines Tages ganz plötzlich."
     },
     "lunch2_yuna_c1_4": {
         "name": "{name}",
@@ -578,7 +533,7 @@
     },
     "lunch2_yuna_c1_9": {
         "name": "{name}",
-        "text": "Vielleicht musste sie auch plötzlich gehen? Wenn einem der Kopf nicht frei ist, trennt man sich manchmal, ohne noch ein Wort zu hinterlassen."
+        "text": "Vielleicht musste die Person ja auch ganz plötzlich weg? Wenn alles drunter und drüber geht, schafft man es manchmal nicht, sich zu melden."
     },
     "lunch2_yuna_c1_9_b": {
         "name": "Yuna",
@@ -612,13 +567,10 @@
         "name": "Yuna",
         "text": "Der Grund, warum ich dieses kleine Zimmer mag."
     },
-    "lunch2_yuna_c2_7": {
-        "name": "{name}",
-        "text": "Hm?"
-    },
+    "lunch2_yuna_c2_7": {},
     "lunch2_yuna_c2_8": {
         "name": "Yuna",
-        "text": "Weil es still ist, als wäre es von der Welt abgeschnitten – heute aber, weil ich nicht allein bin."
+        "text": "Ursprünglich lag es daran, dass man hier draußen gar nichts hört. Aber heute bin ich nicht allein, da fühlt es sich noch wohler an."
     },
     "lunch2_yuna_c2_9": {
         "name": "{name}",
@@ -654,7 +606,7 @@
     },
     "lunch2_seo_2b_warm": {
         "name": "Seoyeon",
-        "text": "Heute bist du selbst bis hier hochgekommen. An Nerv fehlt's dir nicht, das geb ich zu."
+        "text": "Heute bist du ganz allein bis hier hochgekommen. Du zeigst ja richtig Eigeninitiative."
     },
     "lunch2_seo_2b_cool": {
         "name": "Seoyeon",
@@ -687,7 +639,7 @@
     },
     "lunch2_dain_neg_leave": {
         "name": "{name}",
-        "text": "*Ich trete aus der lauten Schlange am Kiosk und bleibe einsam im Flur stehen.*"
+        "text": "*Ich trete aus der lauten Schlange am Kiosk und stehe allein im Flur.*"
     },
     "lunch2_yuna_neg_leave": {
         "name": "{name}",
@@ -712,5 +664,33 @@
     "lunch2_yuna_cool_cont": {
         "name": "{name}",
         "text": "*Im Schatten am Fenster ist nur ab und zu das Umblättern einer Seite zu hören. Yuna nimmt den Ohrhörer bis zum Schluss nicht heraus.*"
+    },
+    "lunch2_seo_end_c3": {
+        "name": "{name}",
+        "text": "*Während kurz eine unangenehme Brise zwischen uns weht, schließt Seoyeon wortlos den Deckel ihrer Lunchbox und legt das Einwickeltuch ordentlich zusammen.*"
+    },
+    "lunch2_dain_2b_seo_honest": {
+        "name": "Dain",
+        "text": "Oho, gestern bist du zum Essen mit der Präsidentin gegangen, und heute kommst du zu mir?"
+    },
+    "lunch2_dain_2b_seo_lied": {
+        "name": "Dain",
+        "text": "Gestern hast du noch gesagt, du wärst allein rumgelaufen, und heute kommst du zu mir?"
+    },
+    "lunch2_dain_3b_seo_lied": {
+        "name": "{name}",
+        "text": "Gestern war ich damit beschäftigt, mir die Schule anzusehen. Heute wollte ich das Kiosk-Brötchen probieren, von dem du erzählt hast."
+    },
+    "lunch2_yuna_trap_bridge": {
+        "name": "{name}",
+        "text": "*Abgewandt blättert Yuna den Rest der Mittagspause über nur schweigend die Seiten um. Da ich kein weiteres Gespräch beginnen kann, starre ich bloß auf den Tisch gegenüber.*"
+    },
+    "lunch2_dain_end_r_first": {
+        "name": "{name}",
+        "text": "*In der zum Weglegen der Schere geöffneten Schublade erblicke ich ein verblasstes, halb aufgeschlagenes hellgrünes Notizbuch. In dem Moment, als oben auf der ersten Seite die Worte ‚An dich von jenem Tag—‘ in meinen Blick fallen, schließt sich die Schublade.*"
+    },
+    "lunch2_dain_end_r_known": {
+        "name": "{name}",
+        "text": "*Das hellgrüne Notizbuch, das ich gestern kurz gesehen habe, fällt mir in der geöffneten Schublade erneut ins Auge. Kaum streift mein Blick oben auf der ersten Seite die Worte ‚An dich von jenem Tag—‘, da schließt sich die Schublade.*"
     }
 }

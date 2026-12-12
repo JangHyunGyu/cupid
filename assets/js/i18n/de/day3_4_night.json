@@ -1,12 +1,9 @@
 {
     "night3_start": {
         "name": "{name}",
-        "text": "*Freitagabend. Erschöpft komme ich nach Hause und hänge meine Tasche an die Lehne des Stuhls.*"
+        "text": "*Zuhause hänge ich meine Tasche auf und setze mich an die Bettkante. Mit der Fingerspitze tippe ich das umgedrehte Handy an, bis der Bildschirm aufleuchtet.*"
     },
-    "night3_start_2": {
-        "name": "{name}",
-        "text": "*Im nur von der Schreibtischlampe erhellten Zimmer drehe ich das umgedrehte Handy um und schalte das Display ein.*"
-    },
+    "night3_start_2": {},
     "night3_cheat_start_check": {},
     "night3_faithful_check": {
         "name": "{name}",
@@ -46,7 +43,7 @@
     },
     "night3_faithful_msg_dain_1": {
         "name": "Dain",
-        "text": "Hey, wenn du fragen willst, ob mein Knie okay ist, tu das nicht per Nachricht ab. Komm morgen früh selbst und frag, haha."
+        "text": "Hey, falls du fragen willst, ob mein Knie okay ist, speis mich nicht per Nachricht ab, sondern frag mich morgen persönlich, haha"
     },
     "night3_faithful_msg_dain_2": {
         "name": "Dain",
@@ -58,24 +55,18 @@
     },
     "night3_dream_1": {
         "name": "{name}",
-        "text": "*Auf dem Bett liegend greife ich noch einmal zum Handy. Die Nähe nach dem Unterricht, als wir Seite an Seite ruhig atmeten, ist mir noch ganz gegenwärtig.*"
+        "text": "*Im Bett liegend blicke ich zur Decke. Die Gesichter und die Wärme, die mir heute so nah waren, klingen noch lange nach.*"
     },
-    "night3_dream_2_b": {
-        "name": "{name}",
-        "text": "*Ich lege das Handy ans Kopfkissen. Mein Herz schlägt langsam, während ich die ersten Worte suche, die ich morgen früh von Angesicht zu Angesicht sagen will.*"
-    },
+    "night3_dream_2_b": {},
     "night3_faithful_reflect_1": {
         "name": "{name}",
         "text": "*Bevor ich schlafe, tief in der Galerie, finde ich ein Foto von Sojeong aus meiner alten Schule und halte es lange gedrückt.*"
     },
     "night3_faithful_reflect_2_b": {
         "name": "{name}",
-        "text": "*Es erscheint eine Bestätigung: „Dieses Foto löschen?“ Mein Daumen hält über der Löschen-Schaltfläche.*"
+        "text": "*Die Abfrage »Dieses Foto löschen?« erscheint und mein Daumen hält inne. Die Schmierereien auf Sojeongs Schreibtisch und all die Morgen, an denen ich weggesehen habe, ziehen an mir vorbei.*"
     },
-    "night3_faithful_reflect_2_c": {
-        "name": "{name}",
-        "text": "*Die Schmierereien auf Sojeongs Schreibtisch flackern in meinem Kopf auf, zusammen mit den Morgen, an denen ich weggeschaut habe.*"
-    },
+    "night3_faithful_reflect_2_c": {},
     "night3_faithful_reflect_2_d": {
         "name": "{name}",
         "text": "*Ich tippe auf Abbrechen in der Bestätigung. Das Löschen eines Fotos wird nicht die Tatsache auslöschen, dass ich damals weggelaufen bin.*"
@@ -88,10 +79,7 @@
         "name": "{name}",
         "text": "*Die Entschuldigung, die ich Sojeong schuldig geblieben bin, kann ich ihr nicht mehr aussprechen. Stattdessen will ich dem Menschen, der jetzt neben mir ist, nichts verheimlichen.*"
     },
-    "night3_faithful_reflect_4": {
-        "name": "{name}",
-        "text": "*In dem neuen Ordner setzt sich ein Foto leise an seinen Platz.*"
-    },
+    "night3_faithful_reflect_4": {},
     "night3_faithful_reflect_4_b": {},
     "night3_faithful_reflect_4_c": {},
     "night3_reflect_end_check": {},
@@ -105,7 +93,7 @@
     },
     "night3_dream_seo_bonus": {
         "name": "{name}",
-        "text": "*Kaum schließe ich die Augen, steigen das Abendlicht im Schülerratszimmer, Seoyeons heiße Stirn an meinem Arm und ihr leicht verrutschter Hemdkragen wieder auf.*"
+        "text": "*Als ich die Augen schließe, tauchen zuerst Seoyeons Stirn an meinem Arm im abendroten Schülerratsraum und ihr zerknitterter Hemdkragen vor mir auf.*"
     },
     "night3_dream_yuna_bonus": {
         "name": "{name}",
@@ -117,7 +105,7 @@
     },
     "night3_cheat_msg_2": {
         "name": "Seoyeon",
-        "text": "Kannst du nicht nur mich so anlächeln, nicht Dain und nicht Yuna?"
+        "text": "Kannst du nicht nur für mich so lächeln und nicht für die anderen?"
     },
     "night3_cheat_msg_3": {
         "name": "Seoyeon",
@@ -133,11 +121,11 @@
     },
     "night3_cheat_msg_4_b": {
         "name": "Yuna",
-        "text": "Ich halte das nicht aus, und die anderen auch nicht, nebeneinander nur eine deiner Optionen zu sein."
+        "text": "Weder ich noch die anderen ertragen es, nebeneinander auf deiner Waagschale zu liegen."
     },
     "night3_cheat_msg_5": {
         "name": "Yuna",
-        "text": "Entscheide klar, zu wem allein du morgen gehst, und komm dann."
+        "text": "Entscheide klar, zu wem genau du morgen gehst, und sag es uns"
     },
     "night3_cheat_msg_6": {
         "name": "Yuna",
@@ -149,15 +137,15 @@
     },
     "night3_cheat_msg_7": {
         "name": "Yuna",
-        "text": "Ich weiß genau, dass du es liest und nicht antwortest. Morgen früh erwische ich dich als Erste. *Ich kann den Blick nicht von Yunas Nachricht lösen, die das dunkle Zimmer erhellt.*"
+        "text": "Ich weiß genau, dass du es liest und nicht antwortest. Morgen früh hole ich mir als Allererstes deine Antwort. *Ich kann den Blick nicht von Yunas Nachricht lösen, die das dunkle Zimmer erhellt.*"
     },
     "night3_nightmare_1": {
         "name": "{name}",
-        "text": "*Ich lege mich im dunklen Zimmer aufs Bett, doch mein Herz schlägt so heftig, dass ich kein Auge zubekomme. Nur das kühle Displaylicht fällt auf meine Handfläche.*"
+        "text": "*Im dunklen Zimmer liege ich im Bett, doch der Schlaf will nicht kommen. Nur das Licht des eingeschalteten Handybildschirms breitet sich auf meiner Handfläche aus.*"
     },
     "night3_nightmare_2_b": {
         "name": "{name}",
-        "text": "*Mit zitterndem Daumen öffne ich noch einmal Seoyeons Chat. Über die Zeile ohne jeden Stolz – „Bitte. Ich flehe dich an.“ – legt sich ihr feuchter Blick, als eine neue Nachricht aufleuchtet.*"
+        "text": "*Ich öffne Seoyeons Chat erneut. Während ich auf den kurzen Satz »Bitte, ich flehe dich an« hinabstarre, erscheint unten auf dem Bildschirm eine neue Nachricht.*"
     },
     "night3_nightmare_3": {
         "name": "Seoyeon",
@@ -169,7 +157,7 @@
     },
     "night3_nightmare_4": {
         "name": "{name}",
-        "text": "*„Weich meinen Augen nicht aus. Versprich nur das.“ Hinter der kurzen Sprechblase tauchen Yunas durchdringende karminrote Augen deutlich im Dunkeln auf.*"
+        "text": "*»Weich meinem Blick nicht aus. Versprich mir nur das.« Als ich den kurzen Satz lese, fällt mir Yunas Blick ein, mit dem sie mich tagsüber direkt ansah, und ich schalte den Bildschirm aus.*"
     },
     "night3_nightmare_4_b": {
         "name": "{name}",
@@ -192,45 +180,30 @@
             "Zuerst mit Dain reden"
         ]
     },
-    "night3_nightmare_seo": {
-        "name": "{name}",
-        "text": "*In Seoyeons Eingabefeld tippe ich „Tut mir leid. Morgen früh sage ich es dir als Erstes ins Gesicht.“ und lege den zitternden Daumen auf Senden.*"
-    },
-    "night3_nightmare_yuna": {
-        "name": "{name}",
-        "text": "*Als ich in Yunas Eingabefeld „Morgen weiche ich dir nicht aus – ich komme zuerst zu dir.“ tippe, blinkt der Cursor hektisch hinter dem letzten Zeichen.*"
-    },
-    "night3_nightmare_dain": {
-        "name": "{name}",
-        "text": "*In Dains Eingabefeld tippe ich: „Tut mir leid, dass ich dich damit allein gelassen hab. Morgen früh sag ich dir gleich Bescheid.“ Mein Daumen stoppt über Senden.*"
-    },
+    "night3_nightmare_seo": {},
+    "night3_nightmare_yuna": {},
+    "night3_nightmare_dain": {},
     "night3_nightmare_end": {
         "name": "{name}",
         "text": "*Der eine letzte Satz im Eingabefeld ist am Ende immer noch nicht abgeschickt.*"
     },
-    "night3_nightmare_end_3": {
-        "name": "{name}",
-        "text": "*Es ist schon nach drei Uhr morgens, und ich bin immer noch wach. Ich schließe den Messenger und lege meinen Daumen auf Sojeongs Foto in der Galerie.*"
-    },
+    "night3_nightmare_end_3": {},
     "night3_cheat_reflect_2": {
         "name": "{name}",
         "text": "*Auf dem Foto vom Schulausflug letzten Frühling blickt Sojeong strahlend direkt in die Kamera, während nur ich daneben verlegen zur Seite schaue.*"
     },
     "night3_cheat_reflect_3_c": {
         "name": "{name}",
-        "text": "*Ich scrolle langsam durch die Nachrichtenliste. Neben jedem Namen, den meine doppelten Zusagen zurückgelassen haben, sitzt eine andere Wunde.*"
+        "text": "*Langsam gehe ich die Nachrichtenliste durch. In jedem Chat, in dem nur noch die Lesebestätigung steht, stehen unverändert die Worte, die ich heute hinterlassen habe.*"
     },
     "night3_cheat_reflect_3_d": {
         "name": "Minsu",
         "text": "*Da erscheint oben auf dem Bildschirm eine kurze Nachricht von Minsu.* Wenn du es aus Angst aufschiebst, verschwindet es nicht von allein."
     },
-    "night3_cheat_reflect_3_e": {
-        "name": "{name}",
-        "text": "*Ruhig lese ich die offenen Chats noch einmal von der ersten Zeile an. Diesmal schließe ich kein einziges Fenster überstürzt.*"
-    },
+    "night3_cheat_reflect_3_e": {},
     "night3_cheat_reflect_5": {
         "name": "{name}",
-        "text": "*Ich lasse das noch ungesendete Antwortfeld leer und lege das Handy mit dem Display nach unten ab. Statt mich mit ein paar kurzen Zeilen herauszureden, will ich mich morgen bei Tageslicht persönlich stellen.*"
+        "text": "*Ich lasse die ungesendete Antwort stehen und lege das Handy mit dem Display nach unten hin. Statt mich mit ein paar getippten Zeilen herauszureden, werde ich mich ihnen bei Tagesanbruch direkt stellen.*"
     },
     "night3_nightmare_end_4": {
         "name": "{name}",
@@ -238,7 +211,7 @@
     },
     "night3_end": {
         "name": "{name}",
-        "text": "*Draußen vor dem dunklen Fenster neigt sich die Freitagnacht langsam dem Ende zu. Ich lege das Handy neben mein Kopfkissen und schließe die Augen dem Wochenende entgegen.*"
+        "text": "*Draußen vor dem Fenster ist es völlig dunkel geworden. Ich lege das Handy neben das Kopfkissen und schließe in Erwartung des Morgens die Augen.*"
     },
     "forced_violation_day3_after_seoyeon": {
         "name": "Seoyeon",
@@ -335,5 +308,30 @@
     "forced_violation_day3_nurse_excuse": {
         "name": "Schulkrankenschwester",
         "text": "*Ihre Stimme sinkt eiskalt ab.* Glaubst du, es ändert irgendetwas, wenn du dich herausredest? Du warst es, der es ignoriert hat, obwohl ich klar Nein gesagt habe."
+    },
+    "night3_cheat_insufficient_dates": {},
+    "night3_nightmare_seo_promised": {
+        "name": "{name}",
+        "text": "*Nachdem ich in Seoyeons Eingabefeld »Tut mir leid, morgen früh rede ich als Erstes persönlich mit dir« getippt habe, lege ich den zitternden Daumen auf den Sendebutton.*"
+    },
+    "night3_nightmare_seo_unpromised": {
+        "name": "{name}",
+        "text": "*Auch wenn wir keine Wochenendpläne gemacht hatten, geht mir Seoyeons verletztes Gesicht von heute Nachmittag nicht aus dem Kopf. Morgen nehme ich mir vor, mir ihre Geschichte erst richtig anzuhören.*"
+    },
+    "night3_nightmare_yuna_promised": {
+        "name": "{name}",
+        "text": "*Kaum tippe ich in Yunas Eingabefeld »Morgen weiche ich nicht aus und komme als Erstes zu dir«, blinkt der Cursor hektisch hinter dem letzten Buchstaben.*"
+    },
+    "night3_nightmare_yuna_unpromised": {
+        "name": "{name}",
+        "text": "*Auch wenn ich Yuna fürs Wochenende gar keine Zusage gegeben hatte, lässt mir nicht los, wie sie mir tagsüber still ausgewichen ist. Morgen muss ich auch das verhedderte Band mit ihr lösen.*"
+    },
+    "night3_nightmare_dain_promised": {
+        "name": "{name}",
+        "text": "*In Dains Eingabefeld schreibe ich: »Tut mir leid, dass du allein grübeln musstest. Morgen früh sage ich es dir sofort.« Mein Daumen bleibt über dem Sendebutton stehen.*"
+    },
+    "night3_nightmare_dain_unpromised": {
+        "name": "{name}",
+        "text": "*Auch wenn ich mit Dain nichts fürs Wochenende ausgemacht hatte, geht mir ihr verhärteter Gesichtsausdruck von heute Nachmittag nicht aus dem Sinn. Morgen nehme ich mir vor, mich zuerst richtig bei ihr zu entschuldigen.*"
     }
 }

@@ -317,6 +317,10 @@ class StateManager {
         return (((__oc10 = this.flags[flagName]) !== null && __oc10 !== void 0 ? __oc10 : false));
     }
 
+    hasFlag(flagName) {
+        return Boolean(this.getFlag(flagName));
+    }
+
     /** 현재 캐릭터 설정 */
     setCurrentCharacter(charKey) {
         this.currentCharacter = charKey;
@@ -473,6 +477,7 @@ String(((value === null || value === void 0 ? void 0 : value.id)) || value || ''
             progressionRevision: this.progressionRevision,
             playerName: this.playerName,
             currentDay: this.currentDay,
+            currentCharacter: this.currentCharacter,
             affinityRebalanceVersion: this.affinityRebalanceVersion,
             appliedAffinityCorrections: (((__oc13 = window.CupidAffinityCorrections) === null || __oc13 === void 0 ? void 0 : __oc13.ids())) || [],
             stats: JSON.parse(JSON.stringify(this.stats)),
@@ -504,6 +509,7 @@ String(((value === null || value === void 0 ? void 0 : value.id)) || value || ''
         const savedAffinityRebalanceVersion = Number(data.affinityRebalanceVersion) || 0;
         if (data.playerName) this.playerName = data.playerName;
         if (data.currentDay !== undefined) this.currentDay = data.currentDay;
+        if (Object.prototype.hasOwnProperty.call(data, 'currentCharacter')) this.currentCharacter = data.currentCharacter || null;
         this._withAffinityWrite(() => { var __oc16, __oc17;
             if (data.stats) for (const key of Object.keys(this.stats)) {
                 const value = Number((((__oc16 = data.stats[key]) === null || __oc16 === void 0 ? void 0 : __oc16.affinity)));

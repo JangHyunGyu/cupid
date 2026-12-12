@@ -477,8 +477,9 @@ test('audited trap copy follows the selected intent into a matching reaction', (
 
     assert.equal(scenes.lunch2_yuna_choice.choices[2].next, 'lunch2_yuna_trap_compare');
     assert.equal(scenes.lunch2_yuna_choice.choices[3].next, 'lunch2_yuna_trap_exclusive');
-    assert.equal(scenes.lunch2_yuna_trap_compare.next, 'lunch2_yuna_c2_1');
-    assert.equal(scenes.lunch2_yuna_trap_exclusive.next, 'lunch2_yuna_c2_1');
+    assert.equal(scenes.lunch2_yuna_trap_compare.next, 'lunch2_yuna_trap_bridge');
+    assert.equal(scenes.lunch2_yuna_trap_exclusive.next, 'lunch2_yuna_trap_bridge');
+    assert.equal(scenes.lunch2_yuna_trap_bridge.next, 'lunch2_yuna_end');
     assert.match(korean.lunch2_yuna_trap_compare.text, /가볍게 비교할 대상이 아니야/);
     assert.match(korean.lunch2_yuna_trap_exclusive.text, /내가 직접 정해/);
 
@@ -490,7 +491,7 @@ test('audited trap copy follows the selected intent into a matching reaction', (
         for (const [index, penalty] of [[2, -4], [3, -5]]) {
             const choice = scenes[sceneId].choices[index];
             assert.equal(choice.stats[character].affinity, penalty);
-            assert.equal(choice.next, `${sceneId.replace('_choice', '')}_no_2`);
+            assert.equal(choice.next, `${sceneId.replace('_choice', '')}_no_evade`);
             assert.ok(choice.setFlags.includes(flag));
         }
     }
@@ -619,7 +620,7 @@ test('day 4 rival temptations grant +8 while retaining relationship costs and lo
             heldGain: 5,
             heldFlag: 'day4_held_route_dain',
             temptedFlag: 'day4_took_yuna_counteroffer',
-            choices: ['다인에게 답장하고 체육관으로 간다', '학교 후문으로 돌아가 유나 곁에 남는다']
+            choices: ['다인에게 답장하고 체육관으로 간다', '별관으로 돌아가 유나 곁에 남는다']
         },
         {
             sceneId: 'wall_yuna_glimpse_3_b',
@@ -859,7 +860,7 @@ test('authored optimal-route choice budgets stay fixed after added group turns',
     const optimalRouteEffects = {
         Seoyeon: [
             ['seoyeon_choice', 0], ['lunch_seo_3'], ['lunch_seo_choice', 0],
-            ['lunch2_seo_2b'], ['lunch2_seo_choice', 0], ['after2_seo_1'],
+            ['lunch2_seo_2b_warm'], ['lunch2_seo_choice', 0], ['after2_seo_1'],
             ['after2_seo_choice1', 0], ['after2_seo_choice2', 0], ['night2_reply_seo_1'],
             ['night2_reply_seo_react_high'], ['morning3_date_seo_choice', 0],
             ['lunch3_give_seo_1'], ['after3_seo_choice', 1], ['night3_dream_seo_bonus'],
@@ -1272,7 +1273,7 @@ test('live affinity guards enforce relationship thresholds and provide localized
         ['night2_msg_generic_3', 'Yuna', -19, 'night2_msg_7'],
         ['night2_msg_seo_general', 'Seoyeon', -19, 'night2_msg_yuna_general'],
         ['night2_msg_yuna_general', 'Yuna', -19, 'night2_msg_7'],
-        ['night2_msg_dain_general', 'Dain', -19, 'night2_msg_dain_general_merge'],
+        ['night2_msg_dain_general', 'Dain', -19, 'night2_msg_seo_general_route'],
         ['night2_msg_seo_general_alt', 'Seoyeon', -19, 'night2_msg_seo_general_alt_gate'],
         ['morning4_seo_msg_1', 'Seoyeon', 30, 'morning4_hidden_check'],
         ['morning4_yuna_msg_1', 'Yuna', 30, 'morning4_hidden_check'],
@@ -1375,7 +1376,8 @@ test('a weekend without a date skips messages that assume a date was arranged', 
 });
 
 test('rival affinity is checked before the wall scene and free talk exits cleanly', () => {
-    assert.equal(scenes.hidden_nurse_d3_freetalk.next, 'morning3_date_seo_1');
+    assert.equal(scenes.hidden_nurse_d3_freetalk.next, 'morning3_date_intro_b');
+    assert.equal(scenes.morning3_date_intro_b.next, 'morning3_date_seo_1');
     assert.equal(scenes.morning3_date_seo_1.affinityGuard.minAffinity, 20);
 
     const studentRoutes = [
@@ -1816,15 +1818,15 @@ test('day 2 through 5 rivalry copy stays synchronized across every supported loc
     ];
     // Reviewed dialogue-balance copy in all eight languages; see docs/qa/dialogue-balance-2026-10-04.json, docs/qa/scene-upgrade-20261015.json, and docs/qa/scenario-copy-polish-20261015.json.
     const expectedDigests = {
-        "ko": "bb780d48dbfca677f54345a7a303003876d2c5bd11e8e965c6f3c446fc9ee383",
-        "en": "3c818bb81956e52642cbb35d806718e874ba9d5146018ffe71e3c0792820bab5",
-        "ja": "a0dacba09fb97dc125131d8fefdcce237a9267feb4b6b6b1e3592cb585b8cc3e",
-        "es": "c30355770ca316bad6d8206cdbd0816b39806f4d7e860ea01c6a31affacb981b",
-        "fr": "7577b8ea9f7285e1a2eee795380082b9526086cf52bbfc2053d61b140f2ac7b7",
-        "de": "613bb57d1e5dd94d6e99741fbed2b3a75ef452a9e246eaf9752dca7092bfd00a",
-        "pt": "e4970e18c2545c69844ea2ee4f7b6ebee122d21e0ce0ffc521046e4b402a99b6",
-        "zh": "c77f79510689dc1989ccae572c753eb54c480b50dc45543b71e13a9ffdef3106",
-        "zh-tw": "b80cb0f7bdfdb51358adb4a7d91e9ea5fc2461816eb708055d1c68d37024110d"
+        "ko": "da4d682ea0138029cbc00ec9aadcdded380b61957f70424fee326070507cd28a",
+        "en": "1a375015302c7848a7e0d28a771eb8ca7c2fa8b97ad442bbb412d19d2af39b84",
+        "ja": "5d283b559abef87a4cd83e089c07c5c1bb9704f9280dd0fce7857e4905334d40",
+        "es": "b246b459156b4f03b89ae0c80313ea4b9897efa9c3a2b067534768b65ed9dc8b",
+        "fr": "3e6c422e6d6637ed1498da843c71012dd6d3270276c5bfda275bdd3587bd6eda",
+        "de": "141e5adace8a55d6acc49b6291ba50aa5be46c15712189204d41d7b1c19a049e",
+        "pt": "88a2a7675da7af3d00ad72f8418a265bbe8f1fdaa351ed29d5eb68692e9dc3bb",
+        "zh": "8000fe2812a1fb2944c9a9ee548d1ae9d2c645f4fb1cc53836cbdaf9b70d3bfd",
+        "zh-tw": "c24d8a49d676d300ee406f005f21a161f8be0b2a72a8f776d58b1dc8ac88a379"
     };
 
     for (const [locale, expectedDigest] of Object.entries(expectedDigests)) {
@@ -1851,9 +1853,9 @@ test('ranked temptation outcomes stay affinity-driven without a forced breakup f
 
 test('character-specific trap choices retain their understated Korean wording and penalties', () => {
     const traps = [
-        ['lunch_seo_choice', 1, { Seoyeon: -2 }, '직접 먹는 게 더 맛있을걸'],
+        ['lunch_seo_choice', 1, { Seoyeon: -2 }, '제일 잘 말린 건 네가 먹어'],
         ['lunch_dain_choice', 2, { Dain: -3 }, '그냥 분위기 맞춰 본 거야.'],
-        ['lunch_yuna_choice', 1, { Yuna: -2 }, '조용히 책만 읽는 거 좋아하나 봐.'],
+        ['lunch_yuna_choice', 1, { Yuna: -2 }, '매일 혼자 책만 보면 좀 답답하지 않아?'],
         ['after_homeroom_honest_choice2', 1, { Teacher: -2 }, '그럼 다음에도 주스로 부탁드릴게요, 선생님.'],
         ['after_nurse_enter_choice', 2, { Nurse: -3 }, '여긴 선생님 혼자 계셔서 편하시겠어요.'],
         ['hidden_homeroom_d2_choice1', 2, { Teacher: -3 }, '선생님은 어려운 책만 읽으시죠?'],
@@ -1910,11 +1912,11 @@ test('character-specific trap choices retain their understated Korean wording an
     }
 
     const authoredReactionAvatars = {
-        lunch_dain_trap_1: 'dain_normal.png',
-        after2_yuna_trap: 'yuna_normal.png',
-        after2_yuna_trap_react: 'yuna_normal.png',
-        date_seo_role_trap: 'seyoun_date_normal.webp',
-        date_yuna_trap: 'yuna_date_normal.webp'
+        lunch_dain_trap_1: 'dain_angry.png',
+        after2_yuna_trap: 'yuna_sad.png',
+        after2_yuna_trap_react: 'yuna_cold.png',
+        date_seo_role_trap: 'seyoun_date_pout.webp',
+        date_yuna_trap: 'yuna_date_cold.webp'
     };
     for (const [sceneId, filename] of Object.entries(authoredReactionAvatars)) {
         assert.ok(

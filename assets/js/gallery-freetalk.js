@@ -130,7 +130,7 @@ class GalleryFreeTalk {
 
         this.MEMORY_KEY = 'cupid_freetalk_memory';
         this.PROMPT_EPOCH_MEMORY_KEY = 'cupid_freetalk_prompt_epochs_v1';
-        this.HISTORY_WINDOW = 9;
+        this.HISTORY_WINDOW = 18;
 
         // 캐릭터 ID → 키 매핑
         this.CHAR_ID_TO_KEY = {
@@ -2789,40 +2789,40 @@ window.saveCupidChatLog({
         const livingInitiativeRule = window.buildCupidLivingInitiativeRule(this.lang);
         const thirdPersonAdultCameraRule = buildGalleryThirdPersonAdultCameraRule(this.lang);
         if (isEn) {
-            return `${langPrefix}${languageQualityGuard}${nativeStylePolishGuard}${nativeAntiTranslationGuard}Cupid gallery: ${charName} and their post-graduation adult partner; not a school scene.
+            return `${langPrefix}${languageQualityGuard}${nativeAntiTranslationGuard}${livingInitiativeRule}
+${thirdPersonAdultCameraRule}
+${affinityRelationshipGuard}
+Stay in character; keep others offstage except reactions to mentions.
+Scene facts: Respect user state and established events.
+Perspective: Preserve user choices, consent, and refusal.
+${nativeStylePolishGuard}Cupid gallery: ${charName} and their post-graduation adult partner; not a school scene.
 [Character Core]
 Character: ${personality}
 ${adultIntimacyProfile}
-Stay in character; keep others offstage except reactions to mentions.
 ${characterOutfitGuard}
 ${characterCanonGuard}
 ${sharedCastKnowledge}
-Scene facts: Respect user state and established events.
-Perspective: Preserve user choices, consent, and refusal.
-${livingInitiativeRule}
-${thirdPersonAdultCameraRule}
 ${compactGalleryGuidance}
-${affinityRelationshipGuard}
 ${jsonOutputContract}
 ===CACHE_BOUNDARY===
 ${compactGalleryState}
 ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
         }
-        return `${languageQualityGuard}${nativeStylePolishGuard}${nativeAntiTranslationGuard}한국어로만 답하세요. 졸업 후 독립한 성인 연인 두 사람의 대화입니다. 당신은 ${charName}입니다. 학교 장면이 아닙니다.
+        return `${languageQualityGuard}${nativeAntiTranslationGuard}${livingInitiativeRule}
+${thirdPersonAdultCameraRule}
+${affinityRelationshipGuard}
+다른 인물은 언급 반응으로만 남깁니다.
+장면 사실: 성립한 사건을 잇습니다.
+시점: 사용자 상태·선택을 지킵니다.
+${nativeStylePolishGuard}한국어로만 답하세요. 졸업 후 독립한 성인 연인 두 사람의 대화입니다. 당신은 ${charName}입니다. 학교 장면이 아닙니다.
 ${koreanBanmalRule}
 [캐릭터 핵심]
 캐릭터: ${personality}
 ${adultIntimacyProfile}
-다른 인물은 언급 반응으로만 남깁니다.
 ${characterOutfitGuard}
 ${characterCanonGuard}
 ${sharedCastKnowledge}
-장면 사실: 성립한 사건을 잇습니다.
-시점: 사용자 상태·선택을 지킵니다.
-${livingInitiativeRule}
-${thirdPersonAdultCameraRule}
 ${compactGalleryGuidance}
-${affinityRelationshipGuard}
 ${jsonOutputContract}
 ===CACHE_BOUNDARY===
 ${compactGalleryState}
@@ -2915,7 +2915,7 @@ ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
         const result = window.buildCupidPromptEpoch(cleanHistory, {
             state: this._loadPromptEpochState(charId),
             maxMessages: this.HISTORY_WINDOW,
-            retainMessages: 3,
+            retainMessages: 6,
             carryoverChars: 2400
         });
         this._savePromptEpochState(charId, result.state);

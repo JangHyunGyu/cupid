@@ -1,11 +1,11 @@
 {
     "hidden_homeroom_d2_low": {
         "name": "Profesora",
-        "text": "*Al cruzarnos frente a la puerta de la sala de profesores, gira la carpeta hacia adentro.* Hoy estoy ocupada, así que será difícil hablar aparte. Nos vemos en clase."
+        "text": "*Acomodándose la carpeta de documentos mientras pasa de largo, dice:* Hoy estoy ocupada, así que será difícil hablar aparte. Nos vemos en clase."
     },
     "hidden_homeroom_d2_neg": {
         "name": "Profesora",
-        "text": "*Se abraza la carpeta contra el pecho y aparta la mirada.* Hoy no hay nada que tratar aparte. Vuelve ya al aula."
+        "text": "*Apretando la carpeta contra su pecho, aparta la mirada.* Ahora mismo no hay nada de qué hablar. Vuelve rápido al aula."
     },
     "morning2_start": {
         "name": "{name}",
@@ -27,7 +27,7 @@
     },
     "morning2_greet_seo_others_2": {
         "name": "{name}",
-        "text": "*Seoyeon se acomoda apenas los lentes y me dedica una sonrisa en los ojos solo para mí.*"
+        "text": "*Seoyeon se acomoda las gafas, me dedica un breve saludo con la mirada y se vuelve hacia el pasillo de la sala de profesores.*"
     },
     "morning2_greet_dain_1": {},
     "morning2_greet_dain_2": {
@@ -36,7 +36,7 @@
     },
     "morning2_greet_dain_others": {
         "name": "{name}",
-        "text": "Dain, me vas a agotar antes de que pasen lista. Con solo tu voz siento que ya corrí diez vueltas al patio. *Seoyeon pasa junto a la ventana del pasillo hojeando una carpeta.*"
+        "text": "Voy a quedarme sin fuerzas antes de que empiece la reunión de la mañana. ¿Por qué hablas tan alto a primera hora? *Más allá de la ventana del pasillo, Seoyeon pasa hojeando una carpeta de documentos.*"
     },
     "morning2_greet_dain_others_seo": {
         "name": "Seoyeon",
@@ -49,15 +49,12 @@
     "morning2_greet_yuna_1": {},
     "morning2_greet_yuna_2": {
         "name": "{name}",
-        "text": "*Cuando voy a sentarme, veo una nota sobre el pupitre. Al desdoblarla, en tinta lavanda dice: «Al anexo de la biblioteca en el almuerzo».*"
+        "text": "*Al ir a sentarme, veo una nota doblada sobre el pupitre. Al desdoblarla, leo en tinta lila: 'Al anexo de la biblioteca en el almuerzo. — Yuna'.*"
     },
-    "morning2_greet_yuna_others": {
-        "name": "Seoyeon",
-        "text": "¿Una carta secreta ya por la mañana?"
-    },
+    "morning2_greet_yuna_others": {},
     "morning2_greet_yuna_others_seo": {
         "name": "Seoyeon",
-        "text": "Esa nota que tienes en la mano, ¿no me la puedes enseñar? *Echa un vistazo rápido a la esquina del papel que sujeto.*"
+        "text": "¿Una carta secreta tan temprano? ¿Es algo que no puedo ver? *Mira de reojo la esquina del papel que tengo en la mano.*"
     },
     "morning2_greet_yuna_others_dain": {
         "name": "Dain",
@@ -73,16 +70,13 @@
     },
     "morning2_note_1": {
         "name": "{name}",
-        "text": "*Sin añadir explicación, Yuna vuelve la cabeza hacia la ventana. Me trago la extrañeza, voy a colgar la mochila en mi sitio y veo una nota doblada con pulcritud justo en el centro del pupitre.*"
+        "text": "*Con esas palabras, Yuna vuelve la vista hacia la ventana. Desconcertado, voy a sentarme y encuentro una nota cuidadosamente doblada justo en el centro de mi pupitre.*"
     },
     "morning2_note_2": {
         "name": "{name}",
         "text": "*«En el almuerzo, al anexo de la biblioteca. — Yuna»*"
     },
-    "morning2_seo_1": {
-        "name": "Seoyeon",
-        "text": "*Cuando el salón se calma un instante, se detiene en la puerta delantera abierta y asoma un poco la cabeza.* ¿Anoche dormiste bien, sin dar vueltas?"
-    },
+    "morning2_seo_1": {},
     "morning2_seo_4": {
         "name": "{name}",
         "text": "Para ser una presidenta del consejo estudiantil tan ocupada, te pasas bastante por la puerta de otro salón desde temprano, ¿no?"
@@ -97,7 +91,7 @@
     },
     "morning2_minsu_1b": {
         "name": "{name}",
-        "text": "*Miro el pasillo por donde desapareció el cabello largo de Seoyeon cuando Minsu, desde el pupitre de adelante, se vuelve de golpe como si no lo pudiera creer.*"
+        "text": "*Mientras veo a Seoyeon desaparecer tras la esquina, Minsu, sentado delante de mí, se gira de golpe con cara de incredulidad.*"
     },
     "morning2_minsu_3": {
         "name": "Minsu",
@@ -105,11 +99,11 @@
     },
     "morning2_dain_claim_1": {
         "name": "{name}",
-        "text": "Eso es simplemente porque no eres popular."
+        "text": "Será porque te pasas el día armando jaleo en el pasillo."
     },
     "morning2_dain_claim_2": {
         "name": "Minsu",
-        "text": "No me des tan de lleno. Es verdad, pero ahora no es esa la cuestión."
+        "text": "¡Oye, aunque sea verdad, hace falta soltarlo así de directo?! ¡Eso no es lo que importa ahora!"
     },
     "morning2_dain_claim_3": {
         "name": "{name}",
@@ -117,7 +111,7 @@
     },
     "morning2_dain_claim_4": {
         "name": "Dain",
-        "text": "Vaya, hasta la presidenta, tan altiva, parece bastante interesada en nuestro chico nuevo. Eres más popular de lo que creía."
+        "text": "Vaya, parece que esa presidenta tan estricta está bastante pendiente del chico nuevo. ¡Tienes más tirón de lo que pensaba!"
     },
     "morning2_dain_claim_5": {
         "name": "{name}",
@@ -133,7 +127,7 @@
     },
     "morning2_break_transition_b": {
         "name": "{name}",
-        "text": "*Frente a la ventana me cruzo de lleno la mirada con la profesora, que pasa por el pasillo con la lista de asistencia contra el pecho.*"
+        "text": "*Frente a la ventana, cruzo la mirada con mi profesora, que pasa por el pasillo con el libro de asistencia bajo el brazo.*"
     },
     "hidden_homeroom_d2_1": {
         "name": "Profesora",
@@ -149,7 +143,7 @@
     },
     "hidden_homeroom_d2_2": {
         "name": "{name}",
-        "text": "*Entre la lista de asistencia que la profesora lleva en los brazos asoma un poco la esquina de los papeles del traslado, con mi nombre escrito.*"
+        "text": "*Entre las hojas del libro de asistencia que lleva la profesora asoma ligeramente la esquina de los papeles de traslado con mi nombre.*"
     },
     "hidden_homeroom_d2_2_b": {
         "name": "{name}",
@@ -165,19 +159,16 @@
     },
     "hidden_homeroom_d2_3_c": {
         "name": "{name}",
-        "text": "También tiene bastantes libros de literatura aquí en su mesa. *La profesora coloca la lista de asistencia que llevaba bajo el brazo delante del cajón del escritorio para taparlo de la vista.*"
+        "text": "También tiene bastantes libros de literatura en su escritorio de la sala de profesores. *La profesora desliza el libro de asistencia que llevaba bajo el brazo por el borde de la mesa, tapándome la vista del cajón abierto.*"
     },
     "hidden_homeroom_d2_3_d": {
         "name": "Profesora",
-        "text": "Deformación profesional, supongo. ¿Y tú nunca has probado a escribir algo por tu cuenta?"
+        "text": "Ah, sí. Al ir ordenando se acaban acumulando por todas partes. *Echa un vistazo discreto al cajón entreabierto antes de volver la mirada hacia mí.* ¿A ti también te gusta leer?"
     },
-    "hidden_homeroom_d2_3_e": {
-        "name": "{name}",
-        "text": "*La mirada de la profesora roza el cajón entreabierto y vuelve enseguida hacia mí.*"
-    },
+    "hidden_homeroom_d2_3_e": {},
     "hidden_homeroom_d2_3_f": {
         "name": "{name}",
-        "text": "Escribir yo mismo aún no sabría decirle si es lo mío."
+        "text": "Leer me gusta, aunque todavía no me atrevo a escribir nada por mi cuenta."
     },
     "hidden_homeroom_d2_3_g": {
         "name": "Profesora",
@@ -198,15 +189,12 @@
     },
     "hidden_homeroom_d2_choice1_b": {
         "name": "Profesora",
-        "text": "*Da unos toques con la punta del bolígrafo en la esquina del archivador.* ¿Ah, sí? Saber asomarse en silencio a la historia de otros es una buena afición."
+        "text": "*Da un ligero toque con la punta del bolígrafo en la esquina de una carpeta.* ¿En serio? Saber leer con calma la historia de otra persona es una buena costumbre."
     },
-    "hidden_homeroom_d2_5": {
-        "name": "Profesora",
-        "text": "Bueno, no lo preguntaba con ninguna intención especial. Simple curiosidad."
-    },
+    "hidden_homeroom_d2_5": {},
     "hidden_homeroom_d2_6": {
         "name": "Profesora",
-        "text": "Tengo la mesa un poco revuelta, ¿verdad? A principio de curso se acumula mucho papeleo. *Alinea con cuidado el fajo de impresos en la esquina del escritorio.*"
+        "text": "Bueno, solo se me ocurrió y pregunté. Está un poco desordenado el escritorio, ¿verdad? Al principio del semestre hay muchos papeles que organizar. *Alinea con cuidado el fajo de folletos de la esquina.*"
     },
     "hidden_homeroom_d2_7": {
         "name": "Profesora",
@@ -226,7 +214,7 @@
     },
     "hidden_homeroom_d2_8_c": {
         "name": "Profesora",
-        "text": "Más que famosa, es que como tutora no dejo de estar pendiente. *Desvía la vista hacia la ventana y luego baja los ojos a la lista de asistencia abierta sobre el escritorio.*"
+        "text": "Más que porque sea conocida, como su profesora me cuesta no preocuparme por ella. *Desvía la mirada hacia la ventana y luego baja los ojos al libro de asistencia sobre la mesa.*"
     },
     "hidden_homeroom_d2_8_d": {
         "name": "{name}",
@@ -268,7 +256,7 @@
     },
     "hidden_homeroom_d2_11": {
         "name": "Profesora",
-        "text": "Otros de la clase también se pasan cuando algo les agobia. Tú ven cuando quieras, sin ceremonia."
+        "text": "Como están en último año y todos están sensibles, suelen pasarse por la sala de profesores cuando algo los agobia. Ven a buscarme tú también si te preocupa algo."
     },
     "hidden_homeroom_d2_11_b": {
         "name": "Profesora",
@@ -277,7 +265,7 @@
     "hidden_homeroom_d2_12": {},
     "morning2_seo_dust_1": {
         "name": "Seoyeon",
-        "text": "¿Qué estuviste haciendo durante la primera hora? *Detiene el paso en el pasillo y mira hacia mi hombro.*"
+        "text": "¿Qué llevas pegado en el hombro? *Se detiene en el pasillo y mira hacia mi hombro.*"
     },
     "morning2_seo_dust_2": {
         "name": "Seoyeon",
@@ -297,11 +285,11 @@
     },
     "morning2_seo_dust_6": {
         "name": "Seoyeon",
-        "text": "¿Por qué te asustas tanto? Si solo te quité el polvo."
+        "text": "¿Por qué te sobresaltas tanto? Solo te lo sacudí un momento."
     },
     "morning2_dain_react_1": {
         "name": "{name}",
-        "text": "*Incluso después de que Seoyeon se aleja por el pasillo, me sigue cosquilleando el punto del hombro donde rozaron sus dedos y me paso disimuladamente la palma.*"
+        "text": "*Después de que Seoyeon desaparezca al final del pasillo, paso suavemente la mano por el hombro que acaba de tocar.*"
     },
     "morning2_dain_react_3": {
         "name": "Dain",
@@ -309,15 +297,15 @@
     },
     "morning2_dain_react_4": {
         "name": "{name}",
-        "text": "No es que me tocara así. Solo me quitó el polvo del hombro."
+        "text": "No me estaba tocando, tenía algo en el hombro y me lo sacudió."
     },
     "morning2_dain_react_5": {
         "name": "Dain",
-        "text": "Qué raro. ¿De verdad había polvo pegado ahí?"
+        "text": "Qué sospechoso. ¿De verdad tenías algo ahí?"
     },
     "morning2_dain_react_6": {
         "name": "{name}",
-        "text": "De verdad que solo me quitó un poco de polvo. ¿Por qué me miras con esos ojos? *Meto con disimulo en el bolsillo la mano que tenía en el hombro.*"
+        "text": "Que era polvo de tiza. ¿Por qué me miras con esos ojos? *Meto disimuladamente en el bolsillo la mano que tenía en el hombro.*"
     },
     "hidden_homeroom_d2_freetalk": {
         "name": "Profesora",
@@ -348,14 +336,26 @@
     },
     "morning2_greet_dain_1_fun": {
         "name": "Dain",
-        "text": "*Unos pasos rápidos me alcanzan por detrás.* ¡Oye, ayer estuvo genial de verdad! ¡Hoy también hagamos algo divertido juntos!"
+        "text": "*Unos pasos rápidos me alcanzan por detrás.* Oye, lo de ayer estuvo genial, ¿a que sí? ¡Hoy pásalo conmigo otra vez!"
     },
     "morning2_greet_dain_1_plain": {
         "name": "Dain",
-        "text": "*Justo al entrar al pasillo, una voz animada me llega por la espalda.* ¡Oh, el chico nuevo! ¡Hoy también empieza la mañana con toda la energía!"
+        "text": "*Justo cuando voy a cruzar el umbral del aula, una voz alegre suena a mi espalda.* ¡Oh, el estudiante trasladado! ¡Hoy también trae las pilas cargadas desde la mañana!"
     },
     "morning2_greet_yuna_1_thanks": {
         "name": "Yuna",
         "text": "*Al cruzarse nuestras miradas desde el sitio junto a la ventana, habla en voz baja.* Gracias por quedarte ayer a mi lado."
+    },
+    "morning2_seo_1_fresh": {
+        "name": "Seoyeon",
+        "text": "*Cuando el aula se calma un momento, se detiene junto a la puerta delantera abierta y asoma un poco la cabeza por el marco.* ¿Dormiste bien anoche sin dar muchas vueltas?"
+    },
+    "morning2_seo_1_again": {
+        "name": "Seoyeon",
+        "text": "*Justo antes de la tutoría de la mañana, cuando el aula se calma un poco, Seoyeon vuelve a asomar la cabeza por la puerta abierta.* Ah, antes no te lo pregunté: ¿dormiste bien anoche?"
+    },
+    "hidden_homeroom_d2_11_cool": {
+        "name": "Profesora",
+        "text": "*Toma aire brevemente y cierra la carpeta.* Si necesitas orientación, solicítala en el horario oficial de tutorías. No des pie a malentendidos innecesarios."
     }
 }

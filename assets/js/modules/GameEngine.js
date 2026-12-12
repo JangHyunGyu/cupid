@@ -1144,6 +1144,11 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                     //     다인과 대화 중 → "Dain"으로 변환
                     //     유나와 대화 중 → "Yuna"로 변환
                     charKey = this.stateManager.getCurrentCharacter();
+                    if (!charKey && typeof this.stateManager.getFlag === 'function') {
+                        if (this.stateManager.getFlag('route_seoyeon')) charKey = 'Seoyeon';
+                        else if (this.stateManager.getFlag('route_yuna')) charKey = 'Yuna';
+                        else if (this.stateManager.getFlag('route_dain')) charKey = 'Dain';
+                    }
 
                     // 현재 대화중인 캐릭터가 없으면 스킵 (안전장치)
                     // 예: 내레이션 씬, 주인공 독백 등
@@ -1426,7 +1431,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         // 예전 세이브가 정리로 지운 장면을 가리키면 대체 장면 ID로 바꾼 뒤 진행
         sceneId = (((__oc39 = (__oc38 = (__oc37 = this.sceneRenderer).resolveSceneAlias) === null || __oc38 === void 0 ? void 0 : __oc38.call(__oc37, sceneId)) !== null && __oc39 !== void 0 ? __oc39 : sceneId));
         if ((sceneId === 'nurse_perfect_pills_2' || /^nurse_perfect_pills_black_/.test(sceneId))
-            && ((this.stateManager && typeof this.stateManager.hasFlag === 'function' && this.stateManager.hasFlag('crossed_to_nevergrad'))
+            && ((this.stateManager && typeof this.stateManager.getFlag === 'function' && this.stateManager.getFlag('crossed_to_nevergrad'))
                 || (window.CrossWorld && typeof window.CrossWorld.hasRecentDeparture === 'function' && window.CrossWorld.hasRecentDeparture('nevergrad')))) {
             sceneId = 'hidden_perfect_nurse_ending_title';
         }
@@ -1497,6 +1502,14 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
 
         // 현재 씬 ID 저장 (다른 곳에서 참조용)
         this.sceneRenderer.currentSceneId = sceneId;
+        if (typeof SCENARIO !== 'undefined' && this.stateManager && typeof this.stateManager.setDay === 'function') {
+            for (const dayNum of [1, 2, 3, 4, 5]) {
+                if (SCENARIO[dayNum] && SCENARIO[dayNum][sceneId]) {
+                    if (this.stateManager.currentDay !== dayNum) this.stateManager.setDay(dayNum);
+                    break;
+                }
+            }
+        }
         this._prefetchNextScenarioDay(scene);
         (((__oc42 = (__oc41 = this.galleryManager).recordEndingScene) === null || __oc42 === void 0 ? void 0 : __oc42.call(__oc41, sceneId, this.stateManager)));
 

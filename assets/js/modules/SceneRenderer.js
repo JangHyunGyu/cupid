@@ -633,10 +633,10 @@ class SceneRenderer {
             && !scene.hasOwnProperty('character')
             && !(
                 scene.background
-                && typeof REGISTERED_CG_IDS !== 'undefined'
-                && REGISTERED_CG_IDS.has(
-                    scene.background.split('/').pop().replace(/\.(png|jpg|jpeg|webp)$/i, '')
-                )
+                && (function () {
+                    const bgStem = scene.background.split('/').pop().replace(/\.(png|jpg|jpeg|webp)$/i, '');
+                    return bgStem.startsWith('ending_') || (typeof REGISTERED_CG_IDS !== 'undefined' && REGISTERED_CG_IDS.has(bgStem));
+                })()
             )
         ) {
             this.syncPresentation(scene);

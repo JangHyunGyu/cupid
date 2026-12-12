@@ -72,12 +72,12 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_high_intro": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_normal.png",
+        "character": "assets/images/characters/haeun_smile.png",
         "next": "day5_haeun_high_clasp"
     },
     "day5_haeun_high_clasp": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_normal.png",
+        "character": "assets/images/characters/haeun_surprised.png",
         "next": "day5_haeun_arrival_router"
     },
     "day5_haeun_arrival_router": {
@@ -167,7 +167,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_finish": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_normal.png",
+        "character": "assets/images/characters/haeun_smile.png",
         "next": "day5_haeun_resume",
         "setFlags": [
             "day5_haeun_event_done"
@@ -240,7 +240,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_low_thanks": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_normal.png",
+        "character": "assets/images/characters/haeun_soft_smile.png",
         "next": "day5_haeun_resume",
         "stats": {
             "Haeun": {
@@ -331,7 +331,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_finish",
         "type": "group_free_talk",
-        "groupMode": "haeun_misunderstanding", "isRemote": false,
+        "groupMode": "haeun_misunderstanding",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -397,7 +398,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_finish",
         "type": "group_free_talk",
-        "groupMode": "haeun_misunderstanding", "isRemote": false,
+        "groupMode": "haeun_misunderstanding",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -463,7 +465,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_finish",
         "type": "group_free_talk",
-        "groupMode": "haeun_misunderstanding", "isRemote": false,
+        "groupMode": "haeun_misunderstanding",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -529,7 +532,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_finish",
         "type": "group_free_talk",
-        "groupMode": "haeun_misunderstanding", "isRemote": false,
+        "groupMode": "haeun_misunderstanding",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -595,7 +599,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_finish",
         "type": "group_free_talk",
-        "groupMode": "haeun_misunderstanding", "isRemote": false,
+        "groupMode": "haeun_misunderstanding",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -736,7 +741,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_concern_seoyeon_escalation_delay": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/seyoun_pout.png",
+        "character": "assets/images/characters/seyoun_firm.png",
         "next": "day5_haeun_concern_seoyeon_group_talk",
         "stats": {
             "Seoyeon": {
@@ -752,7 +757,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_low_intro",
         "type": "group_free_talk",
-        "groupMode": "haeun_reputation", "isRemote": false,
+        "groupMode": "haeun_reputation",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -823,7 +829,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_low_intro",
         "type": "group_free_talk",
-        "groupMode": "haeun_reputation", "isRemote": false,
+        "groupMode": "haeun_reputation",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -894,7 +901,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_low_intro",
         "type": "group_free_talk",
-        "groupMode": "haeun_reputation", "isRemote": false,
+        "groupMode": "haeun_reputation",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -965,7 +973,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_low_intro",
         "type": "group_free_talk",
-        "groupMode": "haeun_reputation", "isRemote": false,
+        "groupMode": "haeun_reputation",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -1036,7 +1045,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "next": "day5_haeun_low_intro",
         "type": "group_free_talk",
-        "groupMode": "haeun_reputation", "isRemote": false,
+        "groupMode": "haeun_reputation",
+        "isRemote": false,
         "maxTurns": 5,
         "groupParticipants": [
             {
@@ -1059,22 +1069,39 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "routeBeforeRender": true,
         "branches": [
-            { "condition": "day4_counteroffer_target_teacher", "next": "tour_co_event_1" },
-            { "condition": "day4_counteroffer_target_nurse", "next": "tour_co_event_1" },
-            { "condition": "route_seoyeon", "next": "tour_co_seo_1" },
-            { "condition": "route_yuna", "next": "tour_co_yuna_1" },
-            { "condition": "route_dain", "next": "tour_co_dain_1" },
-            { "next": "tour_co_event_1" }
+            {
+                "condition": "day4_counteroffer_target_teacher",
+                "next": "tour_co_event_1"
+            },
+            {
+                "condition": "day4_counteroffer_target_nurse",
+                "next": "tour_co_event_1"
+            },
+            {
+                "condition": "route_seoyeon",
+                "next": "tour_co_seo_1"
+            },
+            {
+                "condition": "route_yuna",
+                "next": "tour_co_yuna_1"
+            },
+            {
+                "condition": "route_dain",
+                "next": "tour_co_dain_1"
+            },
+            {
+                "next": "tour_co_event_1"
+            }
         ]
     },
     "tour_co_event_1": {
-        "background": "assets/images/background/school_hallway.png",
+        "background": "assets/images/background/school_festival.webp",
         "character": null,
         "bgm": "sunset1.mp3",
         "next": "tour_co_event_2"
     },
     "tour_co_event_2": {
-        "background": "assets/images/background/school_hallway.png",
+        "background": "assets/images/background/school_festival.webp",
         "character": null,
         "next": "after5_start"
     },
@@ -1130,7 +1157,11 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "background": "assets/images/background/school_festival.webp",
         "character": "assets/images/characters/seyoun_normal.png",
         "bgm": "sunset1.mp3",
-        "affinityGuard": {"character":"Seoyeon","minAffinity":40,"fallback":"tour_seo_skip"},
+        "affinityGuard": {
+            "character": "Seoyeon",
+            "minAffinity": 40,
+            "fallback": "tour_seo_skip"
+        },
         "next": "tour_seo_affinity_check"
     },
     "tour_seo_affinity_check": {
@@ -1173,7 +1204,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_seo_event_3": {
         "background": "assets/images/background/school_festival.webp",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_soft_smile.png",
         "next": "tour_seo_event_4"
     },
     "tour_seo_event_4": {
@@ -1184,7 +1215,9 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "tour_seo_event_5": {
         "background": "assets/images/background/school_festival.webp",
         "character": "assets/images/characters/seyoun_worried.png",
-        "setFlags": ["day5_seoyeon_delegated"],
+        "setFlags": [
+            "day5_seoyeon_delegated"
+        ],
         "next": "tour_seo_2"
     },
     "tour_seo_2": {
@@ -1219,13 +1252,12 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_seo_8": {
         "background": "assets/images/background/school_festival.webp",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_soft_smile.png",
         "next": "tour_seo_9"
     },
     "tour_seo_9": {
-        "background": "assets/images/background/school_festival.webp",
-        "character": "assets/images/characters/seyoun_normal.png",
-        "next": "tour_seo_10"
+        "next": "tour_seo_10",
+        "routeBeforeRender": true
     },
     "tour_seo_10": {
         "background": "assets/images/background/school_festival.webp",
@@ -1250,12 +1282,16 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "tour_seo_14": {
         "background": "assets/images/background/school_festival.webp",
         "character": "assets/images/characters/seyoun_shy.png",
-        "stats": {"Seoyeon":{"affinity":1}},
+        "stats": {
+            "Seoyeon": {
+                "affinity": 1
+            }
+        },
         "next": "tour_seo_freetalk"
     },
     "tour_seo_freetalk": {
         "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_soft_smile.png",
         "next": "tour_seo_end"
     },
     "tour_seo_end": {
@@ -1350,7 +1386,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_yuna_event_3": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
-        "character": "assets/images/characters/yuna_normal.png",
+        "character": "assets/images/characters/yuna_firm.png",
         "next": "tour_yuna_event_4"
     },
     "tour_yuna_event_4": {
@@ -1360,13 +1396,15 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_yuna_event_5": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
-        "character": "assets/images/characters/yuna_normal.png",
-        "setFlags": ["day5_yuna_signed_story"],
+        "character": "assets/images/characters/yuna_soft_smile.png",
+        "setFlags": [
+            "day5_yuna_signed_story"
+        ],
         "next": "tour_yuna_2"
     },
     "tour_yuna_2": {
         "background": "assets/images/background/yuna_hideout_day.webp",
-        "character": "assets/images/characters/yuna_normal.png",
+        "character": "assets/images/characters/yuna_soft_smile.png",
         "next": "tour_yuna_3"
     },
     "tour_yuna_3": {
@@ -1391,7 +1429,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_yuna_7": {
         "background": "assets/images/background/yuna_hideout_day.webp",
-        "character": "assets/images/characters/yuna_normal.png",
+        "character": "assets/images/characters/yuna_relieved.png",
         "next": "tour_yuna_8"
     },
     "tour_yuna_8": {
@@ -1401,7 +1439,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_yuna_9": {
         "background": "assets/images/background/yuna_hideout_day.webp",
-        "character": "assets/images/characters/yuna_normal.png",
+        "character": "assets/images/characters/yuna_worried.png",
         "next": "tour_yuna_10"
     },
     "tour_yuna_10": {
@@ -1421,7 +1459,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_yuna_freetalk": {
         "background": "assets/images/background/yuna_hideout_day.webp",
-        "character": "assets/images/characters/yuna_normal.png",
+        "character": "assets/images/characters/yuna_shy.png",
         "next": "tour_yuna_end"
     },
     "tour_yuna_end": {
@@ -1430,18 +1468,26 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "next": "tour_yuna_end_2"
     },
     "tour_yuna_end_2": {
-        "background": "assets/images/background/yuna_hideout_day.webp",
-        "character": "assets/images/characters/yuna_shy.png",
-        "next": "after5_start"
+        "next": "after5_start",
+        "routeBeforeRender": true
     },
     "tour_dain_1_check": {
         "background": "assets/images/background/gym.png",
         "character": null,
         "bgm": "sunset1.mp3",
-        "affinityGuard": {"character":"Dain","minAffinity":40,"fallback":"tour_dain_skip"},
+        "affinityGuard": {
+            "character": "Dain",
+            "minAffinity": 40,
+            "fallback": "tour_dain_skip"
+        },
         "branches": [
-            { "condition": "chose_dain_lunch", "next": "tour_dain_1" },
-            { "next": "tour_dain_1b" }
+            {
+                "condition": "chose_dain_lunch",
+                "next": "tour_dain_1"
+            },
+            {
+                "next": "tour_dain_1b"
+            }
         ]
     },
     "tour_dain_1": {
@@ -1489,7 +1535,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_dain_event_2": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": "assets/images/characters/dain_firm.png",
         "next": "tour_dain_event_3"
     },
     "tour_dain_event_3": {
@@ -1504,13 +1550,15 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_dain_event_5": {
         "background": "assets/images/background/dain_broadcast_booth.png",
-        "character": "assets/images/characters/dain_normal.png",
-        "setFlags": ["day5_dain_chose_commentary"],
+        "character": "assets/images/characters/dain_smile.png",
+        "setFlags": [
+            "day5_dain_chose_commentary"
+        ],
         "next": "tour_dain_2"
     },
     "tour_dain_2": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": "assets/images/characters/dain_smile.png",
         "next": "tour_dain_3"
     },
     "tour_dain_3": {
@@ -1530,7 +1578,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_dain_6": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": "assets/images/characters/dain_surprised.png",
         "next": "tour_dain_7"
     },
     "tour_dain_7": {
@@ -1555,7 +1603,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_dain_11_b": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": "assets/images/characters/dain_soft_smile.png",
         "next": "tour_dain_12"
     },
     "tour_dain_12": {
@@ -1571,12 +1619,16 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "tour_dain_end": {
         "background": "assets/images/background/gym.png",
         "character": "assets/images/characters/dain_smile.png",
-        "stats": {"Dain":{"affinity":3}},
+        "stats": {
+            "Dain": {
+                "affinity": 3
+            }
+        },
         "next": "tour_dain_freetalk"
     },
     "tour_dain_freetalk": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": "assets/images/characters/dain_smile.png",
         "next": "tour_dain_end_2"
     },
     "tour_dain_end_2": {
@@ -1586,7 +1638,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "tour_seo_low": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/seyoun_normal.png",
+        "character": "assets/images/characters/seyoun_cold.png",
         "next": "after5_start"
     },
     "tour_yuna_low": {
@@ -1595,21 +1647,34 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "next": "after5_start",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_sad.png",
                 "opacity": 0.35
             }
         }
     },
     "tour_dain_low": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": "assets/images/characters/dain_awkward.png",
         "next": "after5_start"
     },
     "tour_seo_skip": {
         "background": "assets/images/background/school_festival.webp",
         "character": null,
         "affinityChar": "Seoyeon",
-        "affinityBranches": [{"minAffinity":0,"next":"tour_seo_low"},{"minAffinity":-19,"next":"tour_seo_low"},{"minAffinity":-100,"next":"tour_seo_neg"}],
+        "affinityBranches": [
+            {
+                "minAffinity": 0,
+                "next": "tour_seo_low"
+            },
+            {
+                "minAffinity": -19,
+                "next": "tour_seo_low"
+            },
+            {
+                "minAffinity": -100,
+                "next": "tour_seo_neg"
+            }
+        ],
         "next": "tour_seo_neg",
         "routeBeforeRender": true
     },
@@ -1638,13 +1703,26 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "background": "assets/images/background/gym.png",
         "character": null,
         "affinityChar": "Dain",
-        "affinityBranches": [{"minAffinity":0,"next":"tour_dain_low"},{"minAffinity":-19,"next":"tour_dain_low"},{"minAffinity":-100,"next":"tour_dain_neg"}],
+        "affinityBranches": [
+            {
+                "minAffinity": 0,
+                "next": "tour_dain_low"
+            },
+            {
+                "minAffinity": -19,
+                "next": "tour_dain_low"
+            },
+            {
+                "minAffinity": -100,
+                "next": "tour_dain_neg"
+            }
+        ],
         "next": "tour_dain_neg",
         "routeBeforeRender": true
     },
     "tour_seo_neg": {
         "background": "assets/images/background/school_festival.webp",
-        "character": "assets/images/characters/seyoun_pout.png",
+        "character": "assets/images/characters/seyoun_cold.png",
         "next": "after5_start"
     },
     "tour_yuna_neg": {
@@ -1657,7 +1735,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": "assets/images/characters/dain_angry.png",
         "next": "after5_start"
     }
-    };
+};
     Object.assign(scenes, {
     "day5_haeun_wave_gate": {
         "routeBeforeRender": true,
@@ -1680,10 +1758,38 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/haeun_worried.png",
         "choices": [
-            { "next": "day5_haeun_waver_down", "stats": { "Haeun": { "affinity": -1 } } },
-            { "next": "day5_haeun_waver_up", "stats": { "Haeun": { "affinity": 2 } } },
-            { "next": "day5_haeun_waver_down", "stats": { "Haeun": { "affinity": -2 } } },
-            { "next": "day5_haeun_waver_up", "stats": { "Haeun": { "affinity": 1 } } }
+            {
+                "next": "day5_haeun_waver_down",
+                "stats": {
+                    "Haeun": {
+                        "affinity": -1
+                    }
+                }
+            },
+            {
+                "next": "day5_haeun_waver_up",
+                "stats": {
+                    "Haeun": {
+                        "affinity": 2
+                    }
+                }
+            },
+            {
+                "next": "day5_haeun_waver_down",
+                "stats": {
+                    "Haeun": {
+                        "affinity": -2
+                    }
+                }
+            },
+            {
+                "next": "day5_haeun_waver_up",
+                "stats": {
+                    "Haeun": {
+                        "affinity": 1
+                    }
+                }
+            }
         ]
     },
     "day5_haeun_waver_up": {

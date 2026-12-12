@@ -1,11 +1,11 @@
 {
     "lunch3_start": {
         "name": "Yuna",
-        "text": "Nimm auch die Hälfte von meinem Brot. *Beim Mittagessen am dritten Tag schieben wir im Klassenzimmer die Tische zusammen. Seoyeon sitzt neben mir, Dain gegenüber, und Yuna zieht einen Stuhl an meine andere Seite.*"
+        "text": "*Mittagspause am dritten Tag: Im Klassenzimmer schieben wir Tische zusammen. Seoyeon sitzt neben mir, Dain gegenüber, und Yuna zieht einen Stuhl an die andere Seite heran und schiebt mir eine Brottüte zu.* Iss auch die Hälfte von meinem Brot."
     },
     "lunch3_start_2_b": {
         "name": "Dain",
-        "text": "Ich darf zuerst vom gerollten Omelett probieren, oder? Nur mal kosten! *Dains Stäbchen greifen einen halben Moment vor Yunas zu. Bevor Seoyeon ihre eigenen hebt, betrachtet sie still Dain gegenüber.*"
+        "text": "Dieses gerollte Omelett darf ich doch zuerst probieren, oder? Erstmal abschmecken! *Als Dain flink die Stäbchen ausstreckt und sich ein Stück schnappt, hält Seoyeon gegenüber mitten in der Bewegung zu ihren Stäbchen inne und starrt Dain unverwandt an.*"
     },
     "lunch3_meal_1": {
         "name": "Dain",
@@ -27,13 +27,10 @@
         "name": "Seoyeon",
         "text": "*Seoyeons Mundwinkel ziehen sich leicht verärgert hoch.* Sechs von zehn ist nach meinen Maßstäben schon ziemlich großzügig, oder?"
     },
-    "lunch3_meal_6": {
-        "name": "{name}",
-        "text": "*Yuna, die schweigend zugesehen hat, streckt die Stäbchen aus und nimmt sich das appetitlichste kleine Würstchen aus der Mitte der Lunchbox.*"
-    },
+    "lunch3_meal_6": {},
     "lunch3_meal_7": {
         "name": "{name}",
-        "text": "Yuna, die eingeschnittene Wurst habe ich mir extra bis zuletzt aufgehoben."
+        "text": "*Yuna, die still zugesehen hat, streckt ihre Stäbchen aus und schnappt sich das Würstchen aus der Mitte der Lunchbox.* Yuna, genau das eingeschnittene Würstchen wollte ich mir eigentlich bis zuletzt aufheben."
     },
     "lunch3_meal_7_b": {
         "name": "Yuna",
@@ -41,11 +38,11 @@
     },
     "lunch3_meal_10": {
         "name": "{name}",
-        "text": "Äh, Moment mal! Davon ist nur noch genau ein Stück da. *Bei meinen Worten richten sich die Blicke aller drei gleichzeitig auf die Mitte der Lunchbox.*"
+        "text": "*Währenddessen schnellen drei Paar Stäbchen gleichzeitig auf das letzte einzelne Stück gerolltes Omelett in dem sich leerenden Fach zu.* Äh, wartet mal! Das ist das allerletzte Stück, das übrig ist."
     },
     "lunch3_meal_10_b": {
         "name": "{name}",
-        "text": "*Im sonst geleerten Fach liegt nur noch ein einziges goldbraunes Stück gerolltes Omelett, über dem nun drei Paar Stäbchen angespannt in der Luft verharren.*"
+        "text": "*Im leeren Beilagenfach liegt nur noch ein einziges Stück gerolltes Omelett. Drei Paar Stäbchen bleiben gleichzeitig genau darüber stehen.*"
     },
     "lunch3_meal_10_c": {},
     "lunch3_meal_10_d": {},
@@ -95,12 +92,12 @@
     },
     "lunch3_seo_witness_choice": {
         "name": "{name}",
-        "text": "*Die Absätze von Dains Turnschuhen, sonst immer laut, verschwinden lautlos hinter der Flurecke.*",
+        "text": "*Die Absätze von Dains Turnschuhen, die sonst immer so laut sind, verschwinden lautlos hinter der Flurecke.*",
         "choices": [
             "Dain!",
-            "Mich auf Seoyeon konzentrieren",
-            "Zu dritt wäre es noch lustiger, wenn wir Dain dazuholen",
-            "Ich mag Dain nicht allein lassen, ich rufe sie her"
+            "Sich auf Seoyeon konzentrieren",
+            "Wäre es nicht besser, Dain auch zum gemeinsamen Essen dazuzuholen?",
+            "Ich habe ein schlechtes Gewissen, Dain allein zu lassen. Ich hole sie zurück"
         ]
     },
     "lunch3_seo_chase_dain_1": {
@@ -113,7 +110,7 @@
     },
     "lunch3_seo_chase_dain_2b": {
         "name": "Dain",
-        "text": "*Nachdem sie mir auf dem Flur zugehört hat, füllt Dain ihre Wasserflasche und wendet ihre Schritte wieder ins Klassenzimmer.* …Na gut, da habe ich wohl überreagiert. Aber nächstes Mal lässt du mir auch sicher eine Beilage übrig, okay?"
+        "text": "*Als ich mich entschuldige und sie beruhige, füllt Dain ihre Wasserflasche auf und wendet sich wieder Richtung Klassenzimmer.* ...Schon gut, ich war unnötig empfindlich. Dafür musst du mir nächstes Mal aber auch was von der Beilage aufheben, klar?"
     },
     "lunch3_seo_focus_2": {
         "name": "Seoyeon",
@@ -217,7 +214,7 @@
     },
     "lunch3_expose_4": {
         "name": "{name}",
-        "text": "*Bei meinen Worten gefriert augenblicklich die Luft rund um die zusammengeschobenen Tische. Seoyeons Fingerknöchel treten weiß hervor, und auch Yuna hält mit der Brötchentüte inne.*"
+        "text": "*Kaum sind mir diese Worte entfahren, bricht das Lachen rund um die Tische schlagartig ab. Die Blicke von gegenüber und von beiden Seiten bohren sich gleichzeitig in mein Gesicht.*"
     },
     "lunch3_expose_4_seo": {
         "name": "{name}",
@@ -226,11 +223,11 @@
     "lunch3_expose_5": {},
     "lunch3_expose_6": {
         "name": "{name}",
-        "text": "*Das Klappern eines Lunchbox-Deckels, den jemand schließt, hallt so laut durch den Raum, als wäre das Klassenzimmer völlig leer.*"
+        "text": "*Jemand drückt den Deckel einer Lunchbox mit einem lauten Klacken zu. Bei dem ungewöhnlich hallenden Geräusch bringt niemand ein Wort heraus.*"
     },
     "lunch3_expose_6_yuna": {
         "name": "Yuna",
-        "text": "Moment mal. Du hast gerade gesagt, ihr geht in die Spielhalle? Und was war dann das „Ich komme“, das du vorhin auf die Rückseite meines Zettels geschrieben hast?"
+        "text": "Moment mal. Hast du gerade gesagt, du gehst in die Spielhalle? Was sollte dann das ‚Ich komme‘, das du vorhin auf meinen Zettel geschrieben hast?"
     },
     "lunch3_expose_6_sy": {
         "name": "Yuna",
@@ -258,7 +255,7 @@
     },
     "lunch3_expose_9_witness": {
         "name": "Yuna",
-        "text": "Mir kam es heute Morgen schon komisch vor, dass du beiden abwechselnd zugenickt hast. Du hast einfach beide hingehalten."
+        "text": "Ich habe heute Morgen im Klassenzimmer gehört, wie du Dain geantwortet hast."
     },
     "lunch3_expose_10": {
         "name": "{name}",
@@ -278,7 +275,7 @@
     },
     "lunch3_expose_11_witness": {
         "name": "Yuna",
-        "text": "Dass du Dain heute Morgen zugesagt hast, war im ganzen Klassenzimmer zu hören. Und mit Seoyeon warst du auch noch verabredet? So etwas vor aller Augen zu machen ist wirklich geschmacklos."
+        "text": "Und mit Seoyeon warst du am Wochenende auch verabredet? Das vor aller Augen abzuziehen, ist wirklich zu viel."
     },
     "lunch3_expose_11_dy": {
         "name": "Yuna",
@@ -307,7 +304,7 @@
     },
     "lunch3_expose_honest_1": {
         "name": "{name}",
-        "text": "Tut mir wirklich leid. Ich mochte euch alle und wollte niemanden ablehnen, deshalb konnte ich nichts sagen."
+        "text": "Es tut mir wirklich leid. Weil ich euch alle mag, habe ich es einfach nicht über mich gebracht, einer von euch abzusagen."
     },
     "lunch3_expose_honest_2": {
         "name": "Seoyeon",
@@ -317,14 +314,11 @@
         "name": "Seoyeon",
         "text": "Ein halbherziges Lächeln, nur um nicht unbeliebt zu sein, weckt bei dem Menschen, der wartet, die Illusion, etwas Besonderes zu sein."
     },
-    "lunch3_expose_honest_4": {
-        "name": "{name}",
-        "text": "*Seoyeon klappt den Deckel ihrer halb vollen Lunchbox mit einem harten Klick zu.*"
-    },
+    "lunch3_expose_honest_4": {},
     "lunch3_expose_honest_4_b": {},
     "lunch3_expose_honest_5": {
         "name": "Seoyeon",
-        "text": "Einen unklaren Platz als eine von mehreren mache ich nicht. Dann gehe ich lieber zuerst."
+        "text": "*Seoyeon lässt den Deckel ihrer Lunchbox mit einem deutlichen Klicken einschnappen.* Ich gebe mich nicht als eine unter vielen mit so einer schwammigen Rolle zufrieden. Dann steige ich lieber als Erste aus."
     },
     "lunch3_expose_honest_6": {
         "name": "{name}",
@@ -336,7 +330,7 @@
     },
     "lunch3_expose_honest_8": {
         "name": "{name}",
-        "text": "*Dain nickt nur knapp und wendet den Blick ab. Um ihren fest geschlossenen Mund liegt keine Spur ihrer sonstigen Unbekümmertheit mehr.*"
+        "text": "*Dain nickt nur knapp und wendet den Blick ab. Um ihre fest zusammengepressten Lippen ist von ihrer sonstigen Verspieltheit nichts mehr zu sehen.*"
     },
     "lunch3_expose_excuse_1": {
         "name": "{name}",
@@ -368,7 +362,7 @@
     },
     "lunch3_expose_run_2": {
         "name": "{name}",
-        "text": "*Aus dem Klassenzimmer höre ich nur das Quietschen von Stühlen. Niemand folgt mir hinaus. Den ganzen Nachmittagsunterricht über schalte ich nur unter dem Tisch immer wieder mein Handy ein und aus.*"
+        "text": "*Aus dem Klassenzimmer dringt nur das Scharren der Stühle; niemand kommt mir nach. Ohne den Mut, wieder hineinzugehen, stehe ich am Fenster des leeren Flurs und schalte mein Handydisplay ein und wieder aus.*"
     },
     "lunch3_share_1": {
         "name": "{name}",
@@ -462,7 +456,7 @@
     },
     "lunch3_give_dain_seo_neg": {
         "name": "{name}",
-        "text": "*Seoyeon schließt den Deckel ihrer Lunchbox, klemmt nur das Klassenbuch unter den Arm und verlässt das Klassenzimmer.*"
+        "text": "*Seoyeon schließt den Deckel ihrer Lunchbox, nimmt nur ihr Klemmbrett an sich und geht aus dem Klassenzimmer.*"
     },
     "lunch3_give_dain_yuna_neg": {
         "name": "{name}",
@@ -474,6 +468,26 @@
     },
     "lunch3_give_yuna_dain_neg": {
         "name": "{name}",
-        "text": "*Dain klemmt sich einen Volleyball unter den Arm und geht Richtung Turnhalle, ohne sich ein einziges Mal umzudrehen.*"
+        "text": "*Dain klemmt sich einen Volleyball unter den Arm und geht durch die hintere Tür hinaus. Sie blickt sich kein einziges Mal um.*"
+    },
+    "lunch3_give_yuna_cool": {
+        "name": "Yuna",
+        "text": "*Sie nimmt die gereichte Beilage wortlos entgegen und legt sie auf den Deckel ihrer Lunchbox.* Danke, lass ich mir schmecken."
+    },
+    "lunch3_expose_honest_dy_2": {
+        "name": "Dain",
+        "text": "*Dain krallt sich grob an den Riemen ihrer Tasche.* Weil du nicht Nein sagen konntest? Hast du mich dann genauso aus schlechtem Gewissen angelächelt?"
+    },
+    "lunch3_expose_honest_dy_3": {
+        "name": "Yuna",
+        "text": "*Ohne Dain, die zuerst durch die hintere Tür hinausgeht, auch nur anzusehen, packt Yuna ihre Brottüte vom Tisch und steht auf.* Von niemandem gehasst werden zu wollen, ist am Ende die verantwortungsloseste Ausrede überhaupt."
+    },
+    "lunch3_expose_excuse_2_dy": {
+        "name": "Yuna",
+        "text": "*Yuna greift den Riemen ihrer Tasche fester.* Hast du gedacht, es wäre alles in Ordnung, solange sich die Zeiten nicht überschneiden?"
+    },
+    "lunch3_expose_excuse_5_dy": {
+        "name": "Yuna",
+        "text": "*Sie nimmt ihre Tasche, steht auf und stößt leise hervor.* Zu glauben, man müsste nur die Zeiten aufteilen ... Mehr muss ich wirklich nicht hören."
     }
 }

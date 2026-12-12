@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*'Ei, ouvi dizer que Sojeong está indo bem na nova escola.' 'Que alívio, haha.' Nomes familiares dos dias em que passamos juntos aparecem na tela.*"
+        "text": "*Na sala vazia depois da aula, enquanto arrumo a mochila e ligo a tela do celular bloqueado, nomes familiares vão surgindo um atrás do outro no grupo da antiga escola.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -14,7 +14,7 @@
     "after_kakao_5": {},
     "after_kakao_end": {
         "name": "{name}",
-        "text": "*Depois de hesitar um bom tempo, toco para sair do grupo antigo. No topo da lista de conversas, só sobra o novo grupo da turma em que me colocaram hoje.*"
+        "text": "*Fico olhando o final da conversa por um instante e, com as notificações silenciadas, toco em 'Sair' no grupo antigo.*"
     },
     "after1_jealousy_seo_1": {
         "name": "Dain",
@@ -22,7 +22,7 @@
     },
     "after1_jealousy_seo_2": {
         "name": "{name}",
-        "text": "*Engulo o 'com a Seoyeon' que já estava na ponta da língua e penso um instante no que responder.*"
+        "text": "*Quase dizendo 'com a Seoyeon', dou uma hesitada de leve.*"
     },
     "after1_jealousy_seo_3": {
         "name": "Dain",
@@ -60,7 +60,7 @@
     },
     "after1_jealousy_seo_yuna": {
         "name": "Yuna",
-        "text": "*Depois que Dain vai embora, tiro e abro o bilhete dobrado que peguei da gaveta da minha carteira na sala. Alguém deve ter colocado ali pouco antes da 5ª aula; aparece a letra caprichada de Yuna em tinta lilás.* Vi você descendo do terraço no almoço. Parecia bem próximo da presidente."
+        "text": "*Depois que Dain vai embora, tiro do bolso o bilhete dobrado que estava antes na gaveta da minha carteira e o abro. É a letra certinha da Yuna em caneta lilás.* Vi você descendo do terraço na hora do almoço. Parecia bem próximo da presidente do grêmio."
     },
     "after1_jealousy_dain_1": {
         "name": "Seoyeon",
@@ -76,7 +76,7 @@
     },
     "after1_jealousy_yuna_2": {
         "name": "Dain",
-        "text": "Olha só. Ela odeia de verdade quando alguém fica do lado dela."
+        "text": "Que estranho, ela normalmente odeia que alguém chegue perto. Também vou me atrasar pro ginásio, até amanhã!"
     },
     "after1_pre_miss": {
         "name": "{name}",
@@ -113,29 +113,23 @@
     },
     "after_miss_dain_7": {
         "name": "Dain",
-        "text": "Amanhã no intervalo a gente conversa mais! *Lá na curva do corredor, ela passa a mão pela franja úmida de suor e acena.*"
+        "text": "A gente conversa de novo amanhã no intervalo! *Ela ajeita a franja bagunçada por ter vindo correndo lá da esquina do corredor e acena.*"
     },
     "after_yuna_skip": {},
     "after_miss_yuna_1": {
         "name": "{name}",
-        "text": "*Saio do prédio principal e, ao passar pelo corredor em frente ao anexo, esbarro com Yuna saindo com um livro grosso nos braços. Com a tatuagem no antebraço à mostra sob a manga dobrada, um pedacinho de papel escapa do meio do livro e cai no chão.*"
+        "text": "*Ao passar pelo corredor de ligação para o anexo, dou de cara com Yuna saindo com um livro grosso nos braços. No instante em que uma tatuagem no antebraço aparece sob a manga dobrada, um pedaço de papel cai de entre as páginas no chão.*"
     },
     "after_miss_yuna_1_b": {
         "name": "{name}",
-        "text": "Opa, isso caiu agora do meio dos livros."
+        "text": "*Pego o marcador gasto caído no chão e entrego a ela.* Ei, isso aqui acabou de cair do meio do seu livro."
     },
-    "after_miss_yuna_1_c": {
-        "name": "{name}",
-        "text": "*Eu pego o marcador de livro antigo que caiu no chão e o entrego. Yuna move o livro e pega o marcador de meus dedos.*"
-    },
+    "after_miss_yuna_1_c": {},
     "after_miss_yuna_2": {
         "name": "Yuna",
-        "text": "Ainda bem, o canto não amassou. *Ela passa um dedo branco na ponta do marcador e solta um pouco o ar.*"
+        "text": "Que bom, a pontinha não amassou. Obrigada por pegar. *Ela passa os dedos pálidos pela ponta do marcador e solta um suspiro baixinho.*"
     },
-    "after_miss_yuna_3": {
-        "name": "Yuna",
-        "text": "Obrigada por pegar."
-    },
+    "after_miss_yuna_3": {},
     "after_miss_yuna_3_b": {
         "name": "{name}",
         "text": "*Yuna encaixa o marcador bem fundo entre as páginas, vira-se em silêncio e se afasta.*"
@@ -151,11 +145,11 @@
     },
     "after_miss_seoyeon_3": {
         "name": "{name}",
-        "text": "Como assim, onde no almoço?"
+        "text": "No almoço? Eu fiquei um pouco na biblioteca do anexo."
     },
     "after_miss_seoyeon_4": {
         "name": "Seoyeon",
-        "text": "Eu disse para você subir ao terraço no almoço. Furar com o convite da presidente logo no primeiro dia mostra bastante coragem."
+        "text": "Eu disse pra você subir pro terraço no almoço. Escapar pra outro lugar sem nem avisar… você tem bastante coragem, hein."
     },
     "after_miss_seoyeon_5": {
         "name": "{name}",
@@ -229,27 +223,21 @@
     },
     "after_homeroom_ok": {
         "name": "Professora",
-        "text": "É? Ainda bem. Se alguma coisa travar, aparece na sala dos professores quando quiser. Ainda tem documento da transferência pra resolver."
+        "text": "É mesmo? Se for só um pouco de estranhamento, tá ótimo. Estranho seria se no primeiro dia você já se sentisse tão à vontade quanto na escola antiga."
     },
     "after_homeroom_ok_b": {
         "name": "{name}",
-        "text": "*Quando me sento na cadeira diante da mesa, a professora vira uma das folhas restantes da transferência na minha direção.*"
+        "text": "*A professora vira na minha direção a última folha da transferência sobre a mesa.* Só falta sua assinatura de confirmação aqui. Se travar em alguma coisa, apareça na sala dos professores quando quiser."
     },
-    "after_homeroom_ok_3": {
-        "name": "Professora",
-        "text": "Se só está achando um pouco estranho, já está indo muito bem. Estranho mesmo seria se sentir em casa logo no primeiro dia de transferência."
-    },
-    "after_homeroom_ok_4": {
-        "name": "{name}",
-        "text": "*A ponta dos dedos da professora para por um instante no canto dos documentos de transferência que ela ia virar.*"
-    },
+    "after_homeroom_ok_3": {},
+    "after_homeroom_ok_4": {},
     "after_homeroom_ok_5": {
         "name": "Professora",
         "text": "Se você tentar se encaixar perfeitamente desde o primeiro dia, se esgotará rápido. Tudo bem ir com calma. Certo, vá para casa agora."
     },
     "after_homeroom_ok_6": {
         "name": "Professora",
-        "text": "Vai com cuidado. *Ela deixa um cheiro leve de café e gira a cadeira de volta para a própria mesa.*"
+        "text": "Volte com cuidado para casa. *Depois de acenar brevemente com a cabeça, ela gira a cadeira de volta para sua mesa.*"
     },
     "after_homeroom_honest_1": {
         "name": "Professora",
@@ -263,17 +251,14 @@
         "name": "Professora",
         "text": "Não é exatamente uma transferência, mas já caí sozinha, do nada, num lugar estranho onde eu não conhecia ninguém."
     },
-    "after_homeroom_honest_3_b": {
-        "name": "{name}",
-        "text": "*A professora pousa a mão junto ao copo de papel, sorri de leve e retoma a conversa com calma.*"
-    },
+    "after_homeroom_honest_3_b": {},
     "after_homeroom_honest_4": {
         "name": "Professora",
-        "text": "Sempre que o clima da sala ficar abafado, pode vir pra cá. Eu tinha acabado de pegar uma latinha, então hoje toma esse suco aqui na mesa pra respirar um pouco."
+        "text": "*Ela move a mão em direção à latinha de suco na mesa e sorri de leve.* Que nada, só cuido porque acabei reparando. E por acaso eu tinha acabado de pegar uma na máquina também."
     },
     "after_homeroom_honest_5": {
         "name": "{name}",
-        "text": "Então, se eu vier à sala dos professores, a senhora mesma me compra a bebida?"
+        "text": "Então se eu vier à sala dos professores, também consigo ganhar bebida da senhora?"
     },
     "after_homeroom_honest_6": {
         "name": "Professora",
@@ -313,17 +298,11 @@
         "name": "Professora",
         "text": "*Sem o ar de brincadeira, ela me encara com calma.* Não passe do limite. Eu sou a professora da turma e você é meu aluno. Cuidar igualmente de qualquer aluno quando precisa faz parte do meu trabalho."
     },
-    "after_homeroom_honest_7": {
-        "name": "Professora",
-        "text": "Ah, {name}."
-    },
-    "after_homeroom_honest_8": {
-        "name": "{name}",
-        "text": "Sim, professora?"
-    },
+    "after_homeroom_honest_7": {},
+    "after_homeroom_honest_8": {},
     "after_homeroom_honest_9": {
         "name": "Professora",
-        "text": "Se eu notar que você está de fora ou sem conseguir se adaptar, eu mesma vou atrás de você. Então se cuida."
+        "text": "Aliás, {name}. Na frente dos outros alunos eu também vou agir de forma mais formal como professora, então não precisa ficar tenso e fique à vontade."
     },
     "after_homeroom_honest_9_b": {
         "name": "{name}",
@@ -335,13 +314,13 @@
     },
     "after_homeroom_freetalk": {
         "name": "Professora",
-        "text": "*Parada lado a lado no corredor em frente à sala dos professores, ela ajeita a bolsa no ombro.* Ainda ficou alguma dúvida sobre a vida aqui na escola?",
+        "text": "*Parada lado a lado no corredor em frente à sala dos professores, ela ajeita a caderneta nos braços.* O primeiro dia depois da transferência foi bem longo, né? Se tiver alguma dúvida sobre a escola antes de ir pra casa, pode perguntar.",
         "context": "[Meio: presencial] Em frente à sala dos professores, depois das aulas do primeiro dia. O aluno pediu ajuda para se adaptar e sua professora o ouviu. Continue a conversa com base no que ele disse e no motivo da visita.",
         "personality": "A professora está perto dos trinta anos e, embora pareça indiferente, não deixa de perceber o estado dos alunos. Tem cabelos castanhos, longos e ondulados, usa um cardigã bege e conduz orientação e acompanhamento pelos procedimentos oficiais da escola. No passado sonhava em ser romancista e ainda se interessa por escrita criativa."
     },
     "after_hidden_nurse_intro": {
         "name": "{name}",
-        "text": "*Uma tontura repentina me faz parar, com a mão apoiada na parede do corredor. Bem ao lado, aparece a placa da enfermaria em cima da porta.*"
+        "text": "*Ao chegar em frente à enfermaria, o cansaço acumulado desde a manhã começa a bater. Pela porta entreaberta vem o cheiro de antisséptico.*"
     },
     "after_hidden_nurse_choice": {
         "name": "{name}",
@@ -375,12 +354,9 @@
     },
     "after_nurse_enter_2": {
         "name": "Enfermeira",
-        "text": "Ora, visita atrasada depois da aula."
+        "text": "*Puxando uma nova ficha de atendimento, ela dá uns toquinhos na primeira linha com a ponta da caneta.* Ora, o aluno transferido? Já veio bater ponto na enfermaria logo no primeiro dia?"
     },
-    "after_nurse_enter_2_b": {
-        "name": "{name}",
-        "text": "*A enfermeira puxa uma ficha nova e, com a ponta fina do dedo, bate de leve na primeira linha.*"
-    },
+    "after_nurse_enter_2_b": {},
     "after_nurse_enter_3": {
         "name": "{name}",
         "text": "De repente o estômago embrulhou e eu fiquei tonto."
@@ -397,17 +373,14 @@
         "name": "Enfermeira",
         "text": "Primeiro que você é um rosto novo, e os vincos de roupa nova ainda estão inteirinhos nas mangas do uniforme. Acertei, não acertei?"
     },
-    "after_nurse_enter_4_d": {
-        "name": "{name}",
-        "text": "*Sem pressa, sorrindo com os olhos, a enfermeira me passa o termômetro digital e tira o aparelho de pressão da prateleira debaixo da mesa.*"
-    },
+    "after_nurse_enter_4_d": {},
     "after_nurse_enter_5": {
         "name": "{name}",
-        "text": "*Depois de conferir o número no termômetro, a enfermeira sobe a minha manga e enrola a braçadeira no meu braço com a ponta fria dos dedos.*"
+        "text": "*Tirando o termômetro do bolso do jaleco, ela encosta na minha testa e, com destreza, envolve meu braço com a braçadeira do aparelho de pressão e começa a inflar.*"
     },
     "after_nurse_enter_6": {
         "name": "Enfermeira",
-        "text": "Ainda bem, não tem febre. A pressão só está um pouco mais baixa que o normal."
+        "text": "Por sorte não está com febre, mas a pressão deu um pouco baixa."
     },
     "after_nurse_enter_6_b": {
         "name": "{name}",
@@ -431,11 +404,11 @@
     },
     "after_nurse_enter_choice": {
         "name": "{name}",
-        "text": "*Por trás da cortina branca meio fechada, dá pra ver a silhueta da enfermeira virando a ficha, tirando os óculos e pressionando de leve os olhos.*",
+        "text": "*Quando ia buscar água, a enfermeira para um instante diante da mesa para folhear a ficha, tira os óculos e pressiona de leve os cantos dos olhos.*",
         "choices": [
             "A senhora parece mais cansada do que eu",
-            "A enfermaria é bem silenciosa.",
-            "Deve ser tranquilo ter esta sala só para a senhora."
+            "A enfermaria é bem silenciosa",
+            "Deve ser bom ficar sozinha aqui neste espaço."
         ]
     },
     "after_nurse_enter_choice_a": {
@@ -456,15 +429,12 @@
     },
     "after_nurse_enter_8_c": {
         "name": "Enfermeira",
-        "text": "*Ela se aproxima pela fresta da cortina e a ponta dos dedos roça nas costas da minha mão ao me entregar um copo de água.* Bebe devagar e respira fundo que logo melhora. Se o enjoo continuar, avisamos também a sua professora titular."
+        "text": "*Ela se aproxima pela fresta da cortina e me entrega um copo de papel com água morna.* Beba devagar e recupere o fôlego que logo melhora. Se continuar enjoado, vamos avisar sua professora também."
     },
-    "after_nurse_enter_8_d": {
-        "name": "{name}",
-        "text": "*Tomo um gole de água e olho ao redor da enfermaria. Um vaso de planta do tamanho da palma da mão fica no canto, perto da janela iluminada pelo pôr do sol.*"
-    },
+    "after_nurse_enter_8_d": {},
     "after_nurse_enter_9_b": {
         "name": "{name}",
-        "text": "E aquele vaso verde da janela, a senhora mesma cultiva?"
+        "text": "*Tomando um gole de água, meu olhar vai até um vasinho no canto da janela banhada pelo pôr do sol.* Aquele vasinho ali na janela também é a senhora quem cuida?"
     },
     "after_nurse_enter_9_c": {
         "name": "Enfermeira",
@@ -484,7 +454,7 @@
     },
     "after_nurse_enter_10_b": {
         "name": "Enfermeira",
-        "text": "*Depois que o ponteiro dos minutos do relógio de parede avança mais dois riscos, a cortina se abre devagar.* Pronto, deu dez minutos. Como está o estômago? *Dentro da gaveta entreaberta da mesa, aparece um caderninho verde-claro desbotado.*"
+        "text": "*Quando o ponteiro dos minutos do relógio de parede avança dois números, a cortina se abre por completo.* Pronto, passaram-se dez minutos. Como está o estômago? *Dentro da gaveta entreaberta da mesa, aparece de relance um caderno verde-claro desbotado.*"
     },
     "after_nurse_enter_10_c": {
         "name": "{name}",
@@ -500,16 +470,13 @@
     },
     "after_nurse_enter_11_c": {
         "name": "Enfermeira",
-        "text": "*Ela gira a caneta no prontuário e estreita os olhos.* Se você esconder o quão doente está e continuar até desmaiar, é claro que vai levar uma bronca. É meu trabalho impedir que você aguente sozinho."
+        "text": "*Rolando a caneta sobre a ficha, ela aperta os olhos.* Se esconder que está mal e forçar até desmaiar, merece levar bronca mesmo. Pegar no pé para não aguentar calado é o meu trabalho."
     },
     "after_nurse_enter_11_d": {
         "name": "{name}",
         "text": "*Me levanto da beira da cama e entrego o copo de papel vazio; a enfermeira pega e pousa sobre a mesa.*"
     },
-    "after_nurse_enter_11_e": {
-        "name": "{name}",
-        "text": "*A enfermeira passa a mão uma vez pela nuca, por cima da gola do jaleco.*"
-    },
+    "after_nurse_enter_11_e": {},
     "after_nurse_enter_11_f": {
         "name": "Enfermeira",
         "text": "Ah, certo. Você disse mais cedo que eu parecia cansada, não foi? Eu devo sair mais cedo hoje também. Obrigada por se preocupar comigo."
@@ -543,13 +510,10 @@
         "name": "Enfermeira",
         "text": "Vou anotar no seu prontuário. Se sentir tontura novamente no caminho, não tente aguentar. Volte direto."
     },
-    "after_nurse_enter_12_b": {
-        "name": "{name}",
-        "text": "*Calço os sapatos direito e me viro para a porta; então a enfermeira gira a cadeira na minha direção.*"
-    },
+    "after_nurse_enter_12_b": {},
     "after_nurse_freetalk": {
         "name": "Enfermeira",
-        "text": "*Ela guarda a ficha de atendimento na pasta de prontuário e confere o relógio da parede.* A partir de amanhã, vê se toma café da manhã direitinho. Primeiro dia deve ter sido corrido — como está o clima da turma?",
+        "text": "*Encaixando a ficha na pasta de prontuários, ela gira a cadeira de rodinhas na minha direção.* A partir de amanhã, trate de comer direito no café da manhã antes de vir. O primeiro dia deve ter sido corrido, né? Como tá o clima da sua turma?",
         "context": "Dia 1 depois da aula. O aluno transferido sentiu tontura e foi à enfermaria. A enfermeira verificou os sintomas e o deixou descansar; a conversa continua enquanto ela observa a recuperação e a adaptação à escola.",
         "personality": "A enfermeira escolar fala com calma e é muito observadora. Veio para a escola depois de sofrer esgotamento profissional enquanto trabalhava como enfermeira em um hospital universitário e, quando necessário, usa um humor leve para aliviar a tensão dos alunos. Mantém limites profissionais no atendimento e no aconselhamento."
     },
@@ -560,5 +524,21 @@
     "after_nurse_enter_trap": {
         "name": "Enfermeira",
         "text": "Quando não tem alunos, ainda preciso preencher registros e conferir o estoque de remédios. Só porque a sala tá quieta não quer dizer que eu esteja à toa."
+    },
+    "after1_jealousy_seo_tease_2": {
+        "name": "Dain",
+        "text": "Quem disse que eu tava te procurando? É que você senta do meu lado, aí eu só fiquei curiosa pra saber onde você tinha ido, só isso! Da próxima vez pelo menos avisa que já vai indo."
+    },
+    "after1_jealousy_seo_knee": {
+        "name": "{name}",
+        "text": "*Enquanto caminha em direção ao ginásio, Dain para por um instante e apoia a mão no joelho direito. Logo sacode a mão e acelera o passo de novo como se nada tivesse acontecido.*"
+    },
+    "after1_jealousy_yuna_knee": {
+        "name": "{name}",
+        "text": "*Ao correr alguns passos em direção ao ginásio, Dain para um instante e apoia a mão no joelho direito. Logo sacode a mão e retoma o ritmo.*"
+    },
+    "after_homeroom_honest_choice2d": {
+        "name": "Professora",
+        "text": "*Ela franze de leve a testa e recolhe os dedos de perto da latinha.* Eu separei uma porque é seu primeiro dia, mas escolher bebida para você toda vez não faz parte do meu trabalho. Da próxima vez compre você mesmo na máquina."
     }
 }

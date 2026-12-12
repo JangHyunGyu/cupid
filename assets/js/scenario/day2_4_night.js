@@ -40,7 +40,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_laugh.png",
                 "opacity": 0.35
             }
         },
@@ -56,7 +56,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_smirk.png",
                 "opacity": 0.35
             }
         },
@@ -83,7 +83,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -99,7 +99,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_smirk.png",
                 "opacity": 0.35
             }
         },
@@ -110,7 +110,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -126,7 +126,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_shy.png",
                 "opacity": 0.35
             }
         },
@@ -144,10 +144,22 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "affinityGuard": {
             "character": "Dain",
             "minAffinity": -19,
-            "fallback": "night2_msg_dain_general_merge"
+            "fallback": "night2_msg_seo_general_route"
         },
-        "next": "night2_msg_dain_general_merge",
+        "next": "night2_msg_seo_general_route",
         "timeOfDay": "night"
+    },
+    "night2_msg_seo_general_route": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "chose_seo_after2",
+                "next": "night2_msg_yuna_general"
+            },
+            {
+                "next": "night2_msg_dain_general_merge"
+            }
+        ]
     },
     "night2_msg_dain_general_merge": {
         "background": "assets/images/background/room_my.png",
@@ -192,8 +204,13 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "night2_msg_seo_general_alt_gate": {
         "routeBeforeRender": true,
         "branches": [
-            { "condition": "chose_yuna_after2", "next": "night2_msg_7" },
-            { "next": "night2_msg_yuna_general" }
+            {
+                "condition": "chose_yuna_after2",
+                "next": "night2_msg_7"
+            },
+            {
+                "next": "night2_msg_yuna_general"
+            }
         ]
     },
     "night2_msg_yuna_general": {
@@ -246,7 +263,11 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "night2_msg_generic_3": {
         "routeBeforeRender": true,
-        "affinityGuard": {"character":"Yuna","minAffinity":-19,"fallback":"night2_msg_7"},
+        "affinityGuard": {
+            "character": "Yuna",
+            "minAffinity": -19,
+            "fallback": "night2_msg_7"
+        },
         "branches": [
             {
                 "condition": "chose_yuna_lunch",
@@ -304,7 +325,11 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "night2_reply_dain_1": {
         "routeBeforeRender": true,
-        "affinityGuard": {"character":"Dain","minAffinity":-19,"fallback":"night2_reply_dain_react_neg"},
+        "affinityGuard": {
+            "character": "Dain",
+            "minAffinity": -19,
+            "fallback": "night2_reply_dain_react_neg"
+        },
         "branches": [
             {
                 "condition": "chose_dain_after2",
@@ -318,7 +343,16 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "night2_reply_dain_1_visit": {
         "routeBeforeRender": true,
         "affinityChar": "Dain",
-        "affinityBranches": [{"minAffinity":-19,"next":"night2_reply_dain_1_established"},{"minAffinity":-100,"next":"night2_reply_dain_react_neg"}],
+        "affinityBranches": [
+            {
+                "minAffinity": -19,
+                "next": "night2_reply_dain_1_established"
+            },
+            {
+                "minAffinity": -100,
+                "next": "night2_reply_dain_react_neg"
+            }
+        ],
         "next": "night2_reply_dain_react_neg"
     },
     "night2_reply_dain_1_established": {
@@ -369,7 +403,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_surprised.png",
                 "opacity": 0.35
             }
         },
@@ -380,7 +414,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_laugh.png",
                 "opacity": 0.35
             }
         },
@@ -391,7 +425,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_laugh.png",
                 "opacity": 0.35
             }
         },
@@ -402,7 +436,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_pout.png",
                 "opacity": 0.35
             }
         },
@@ -443,7 +477,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_smile.png",
                 "opacity": 0.35
             }
         },
@@ -511,7 +545,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_smirk.png",
                 "opacity": 0.35
             }
         },
@@ -533,7 +567,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -574,7 +608,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_shy.png",
                 "opacity": 0.35
             }
         },
@@ -619,10 +653,14 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "night2_reply_yuna_1": {
         "routeBeforeRender": true,
-        "affinityGuard": {"character":"Yuna","minAffinity":-19,"fallback":"night2_reply_yuna_react_neg"},
+        "affinityGuard": {
+            "character": "Yuna",
+            "minAffinity": -19,
+            "fallback": "night2_reply_yuna_react_neg"
+        },
         "branches": [
             {
-                "condition": "chose_yuna_lunch",
+                "condition": "chose_yuna_lunch || chose_yuna_after2",
                 "next": "night2_reply_yuna_1_established"
             },
             {
@@ -686,15 +724,38 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "timeOfDay": "night"
     },
     "night2_reply_yuna_2": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "chose_yuna_after2",
+                "next": "night2_reply_yuna_2_music"
+            },
+            {
+                "next": "night2_reply_yuna_2_plain"
+            }
+        ]
+    },
+    "night2_reply_yuna_2_music": {
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_soft_smile.png",
                 "opacity": 0.35
             }
         },
-        "next": "night2_reply_yuna_3",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "next": "night2_reply_yuna_3"
+    },
+    "night2_reply_yuna_2_plain": {
+        "background": "assets/images/background/room_my.png",
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/yuna_soft_smile.png",
+                "opacity": 0.35
+            }
+        },
+        "timeOfDay": "night",
+        "next": "night2_reply_yuna_3"
     },
     "night2_reply_yuna_3": {
         "background": "assets/images/background/room_my.png",
@@ -722,14 +783,23 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "night2_reply_yuna_4_visit": {
         "routeBeforeRender": true,
         "affinityChar": "Yuna",
-        "affinityBranches": [{"minAffinity":-19,"next":"night2_reply_yuna_4_established"},{"minAffinity":-100,"next":"night2_reply_yuna_react_neg"}],
+        "affinityBranches": [
+            {
+                "minAffinity": -19,
+                "next": "night2_reply_yuna_4_established"
+            },
+            {
+                "minAffinity": -100,
+                "next": "night2_reply_yuna_react_neg"
+            }
+        ],
         "next": "night2_reply_yuna_react_neg"
     },
     "night2_reply_yuna_4_established": {
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -740,7 +810,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -778,7 +848,10 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
             }
         },
         "next": "night2_reply_yuna_6_c",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "setFlags": [
+            "heard_yuna_third_song"
+        ]
     },
     "night2_reply_yuna_6_c": {
         "background": "assets/images/background/room_my.png",
@@ -828,7 +901,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_shy.png",
                 "opacity": 0.35
             }
         },
@@ -896,7 +969,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
             }
         },
         "next": "night2_hidden_homeroom_2",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "messenger": false
     },
     "night2_hidden_homeroom_2": {
         "background": "assets/images/background/room_my.png",
@@ -907,7 +981,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
             }
         },
         "next": "night2_hidden_homeroom_3",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "messenger": false
     },
     "night2_hidden_homeroom_3": {
         "background": "assets/images/background/room_my.png",
@@ -926,7 +1001,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "next": "night2_end_1"
             }
         ],
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "messenger": false
     },
     "night2_hidden_nurse_1": {
         "background": "assets/images/background/room_my.png",
@@ -937,7 +1013,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
             }
         },
         "next": "night2_hidden_nurse_2",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "messenger": false
     },
     "night2_hidden_nurse_2": {
         "background": "assets/images/background/room_my.png",
@@ -948,7 +1025,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
             }
         },
         "next": "night2_end_1",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "messenger": false
     },
     "night2_end_1": {
         "background": "assets/images/background/room_my.png",
@@ -1006,7 +1084,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "night2_end_2": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night2_end_2_b"
+        "next": "night2_end_2_b",
+        "timeOfDay": "night"
     },
     "night2_end_2_b": {
         "next": "night2_end_3_b",
@@ -1015,7 +1094,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "night2_end_3_b": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night2_end_4_b"
+        "next": "night2_end_4_b",
+        "timeOfDay": "night"
     },
     "night2_end_4_b": {
         "background": "assets/images/background/room_my.png",
@@ -1035,81 +1115,116 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day2_seoyeon_apologize" },
-            { "next": "forced_violation_day2_seoyeon_excuse" }
-        ]
+            {
+                "next": "forced_violation_day2_seoyeon_apologize"
+            },
+            {
+                "next": "forced_violation_day2_seoyeon_excuse"
+            }
+        ],
+        "character": "assets/images/characters/seyoun_cold.png"
     },
     "forced_violation_day2_seoyeon_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/seyoun_cold.png"
     },
     "forced_violation_day2_seoyeon_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/seyoun_angry.png"
     },
     "forced_violation_day2_after_yuna": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day2_yuna_apologize" },
-            { "next": "forced_violation_day2_yuna_excuse" }
-        ]
+            {
+                "next": "forced_violation_day2_yuna_apologize"
+            },
+            {
+                "next": "forced_violation_day2_yuna_excuse"
+            }
+        ],
+        "character": "assets/images/characters/yuna_cold.png"
     },
     "forced_violation_day2_yuna_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/yuna_cold.png"
     },
     "forced_violation_day2_yuna_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/yuna_angry.png"
     },
     "forced_violation_day2_after_dain": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day2_dain_apologize" },
-            { "next": "forced_violation_day2_dain_excuse" }
-        ]
+            {
+                "next": "forced_violation_day2_dain_apologize"
+            },
+            {
+                "next": "forced_violation_day2_dain_excuse"
+            }
+        ],
+        "character": "assets/images/characters/dain_betrayed.png"
     },
     "forced_violation_day2_dain_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/dain_betrayed.png"
     },
     "forced_violation_day2_dain_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/dain_angry.png"
     },
     "forced_violation_day2_after_teacher": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day2_teacher_apologize" },
-            { "next": "forced_violation_day2_teacher_excuse" }
-        ]
+            {
+                "next": "forced_violation_day2_teacher_apologize"
+            },
+            {
+                "next": "forced_violation_day2_teacher_excuse"
+            }
+        ],
+        "character": "assets/images/characters/teacher_firm.png"
     },
     "forced_violation_day2_teacher_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/teacher_firm.png"
     },
     "forced_violation_day2_teacher_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/teacher_angry.png"
     },
     "forced_violation_day2_after_nurse": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day2_nurse_apologize" },
-            { "next": "forced_violation_day2_nurse_excuse" }
-        ]
+            {
+                "next": "forced_violation_day2_nurse_apologize"
+            },
+            {
+                "next": "forced_violation_day2_nurse_excuse"
+            }
+        ],
+        "character": "assets/images/characters/nurse_firm.png"
     },
     "forced_violation_day2_nurse_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/nurse_firm.png"
     },
     "forced_violation_day2_nurse_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day2_resume"
+        "next": "forced_violation_day2_resume",
+        "character": "assets/images/characters/nurse_angry.png"
     },
     "forced_violation_day2_resume": {
         "routeBeforeRender": true,
@@ -1119,7 +1234,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_cold.png",
                 "opacity": 0.35
             }
         },
@@ -1133,7 +1248,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_cold.png",
                 "opacity": 0.35
             }
         },
@@ -1147,7 +1262,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_cold.png",
                 "opacity": 0.35
             }
         },
@@ -1157,7 +1272,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "next": "night2_hidden_check",
         "timeOfDay": "night"
     }
-    };
+};
     for (const scene of Object.values(scenes)) {
         if (scene && typeof scene === 'object') {
             Object.defineProperty(scene, "__sourceFile", {

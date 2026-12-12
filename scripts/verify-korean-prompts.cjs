@@ -440,6 +440,22 @@ function verifyMainAndGalleryPrompts(context) {
     assert(context.window.buildCupidLowInformationContinuationRule('오늘 있었던 일을 말해 줘.', 'ko') === '',
         'substantive Korean input incorrectly receives the brief continuation rule');
 
+    // Cross-character shared cache prefix checks
+    const sharedPrefixLength = strings => {
+        const list = Object.values(strings).map(s => String(s || '').split('===CACHE_BOUNDARY===')[0]);
+        let idx = 0;
+        const first = list[0] || '';
+        while (idx < first.length && list.every(item => item[idx] === first[idx])) idx += 1;
+        return idx;
+    };
+    const mainSharedLen = sharedPrefixLength(mainPrompts);
+    const gallerySharedLen = sharedPrefixLength(galleryPrompts);
+    assert(mainSharedLen >= 1400, `Cupid main shared prefix across characters regressed to ${mainSharedLen} chars (expected >= 1400)`);
+    assert(gallerySharedLen >= 1300, `Cupid gallery shared prefix across characters regressed to ${gallerySharedLen} chars (expected >= 1300)`);
+    assert(gallery.HISTORY_WINDOW === 18, `Gallery HISTORY_WINDOW must be 18 (got ${gallery.HISTORY_WINDOW})`);
+    const gallerySource = read('assets/js/gallery-freetalk.js');
+    assert(/retainMessages:\s*6\b/.test(gallerySource), 'GalleryFreeTalk must retain 6 messages across epoch rollovers');
+
     const mainDynamicVariant = context.window.buildSystemPrompt({
         isEn: false,
         lang: 'ko',

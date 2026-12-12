@@ -17,7 +17,7 @@
     },
     "gate_1": {
         "name": "{name}",
-        "text": "*À sombra do portão, uma garota de cabelos longos e ondulados ajeita os óculos e confere o relógio de pulso. Ao som dos meus passos, o olhar dela sobe devagar por trás das lentes.*"
+        "text": "*Recupero o fôlego e entro pelo portão da escola. Na sombra, uma garota de cabelos longos e ondulados olha o relógio de pulso; ao ouvir meus passos, ela levanta o rosto e me encara.*"
     },
     "seoyeon_meet_1": {
         "name": "Seoyeon",
@@ -33,11 +33,11 @@
     },
     "seoyeon_meet_4": {
         "name": "Seoyeon",
-        "text": "Quem mais ficaria parado em frente ao portão com um uniforme novinho em folha? Além disso, eu já tinha recebido a lista dos transferidos e o guia da escola."
+        "text": "Quem mais ficaria rondando o portão com um uniforme novinho? Além disso, eu já tinha recebido a lista de transferidos e o material de orientação antes."
     },
     "seoyeon_meet_5": {
         "name": "Seoyeon",
-        "text": "Vem por aqui. Temos 15 minutos antes da chamada da manhã, então vou te mostrar a estrutura da escola primeiro."
+        "text": "Vem comigo por aqui. Ainda faltam quinze minutos para a chamada da manhã, então vou te mostrar primeiro a estrutura da escola."
     },
     "seoyeon_meet_6": {
         "name": "{name}",
@@ -49,7 +49,7 @@
     },
     "seoyeon_meet_8": {
         "name": "Seoyeon",
-        "text": "Pronto, vamos. *Quando ela se vira, um cheiro leve de amaciante de roupa recém-lavada sobe da gola do uniforme.*"
+        "text": "Vamos lá. *Ao se virar, um cheiro suave de amaciante passa com a brisa.*"
     },
     "seoyeon_choice": {
         "name": "{name}",
@@ -72,26 +72,17 @@
         "name": "{name}",
         "text": "*Seoyeon abraça a prancheta contra o peito e sobe com passo firme em direção à escada do prédio principal.*"
     },
-    "choice_flirt_1": {
-        "name": "{name}",
-        "text": "*Seoyeon para, se vira e abre um sorriso leve nos olhos por trás dos óculos.*"
-    },
+    "choice_flirt_1": {},
     "choice_flirt_2": {
         "name": "Seoyeon",
-        "text": "Já chegando com essa cara de pau logo no primeiro dia. Pelo menos o seu nome eu não esqueço mais."
+        "text": "*Seoyeon para, se vira e dá um sorriso leve por trás dos óculos.* Como assim de propósito? Eu vim por dever do grêmio. É a primeira vez que vejo alguém transferido ser tão cara de pau logo no primeiro dia."
     },
     "choice_flirt_3": {
         "name": "{name}",
         "text": "Vou levar como elogio. Pelo menos não causei má impressão logo no primeiro dia."
     },
-    "choice_flirt_4": {
-        "name": "Seoyeon",
-        "text": "Olha só, nem pegou o ritmo da escola ainda e já tá cheio de confiança."
-    },
-    "choice_flirt_5": {
-        "name": "{name}",
-        "text": "Não é melhor do que ficar travado de nervoso?"
-    },
+    "choice_flirt_4": {},
+    "choice_flirt_5": {},
     "choice_flirt_6": {
         "name": "Seoyeon",
         "text": "Quero ver se daqui a uma semana você ainda vai estar com essa marra toda."
@@ -114,7 +105,7 @@
     },
     "hallway_1": {
         "name": "Seoyeon",
-        "text": "Não liga se o pessoal puxar assunto no caminho, só acompanha o meu ritmo. *Ela responde aos cumprimentos dos alunos pelo corredor apenas erguendo a mão de leve.*"
+        "text": "Muita gente cumprimenta no corredor, então fica meio agitado. Não ligue e acompanhe o meu passo. *Ela responde aos cumprimentos dos alunos que passam apenas com um leve aceno de cabeça.*"
     },
     "hallway_3": {
         "name": "Seoyeon",
@@ -122,7 +113,7 @@
     },
     "hallway_4": {
         "name": "Seoyeon",
-        "text": "E isso aqui eu não mostro pra qualquer um. *Ela tira uma chave prateada do bolso do blazer e a faz tilintar na ponta dos dedos.*"
+        "text": "E guarde isso aqui só por referência. *Ela tira uma chave prateada do bolso do casaco e a ergue de leve.*"
     },
     "hallway_5": {
         "name": "Seoyeon",
@@ -134,31 +125,25 @@
     },
     "hallway_6_b": {
         "name": "Seoyeon",
-        "text": "*O tilintar claro do chaveiro para de repente na mão dela.* Você saca as coisas bem mais rápido do que eu pensava."
+        "text": "*O tilintar da chave em seus dedos para de repente.* Você é mais observador do que eu pensava."
     },
-    "hallway_6_c": {
-        "name": "{name}",
-        "text": "*Seoyeon ergue de leve o canto da boca e, em vez de responder, guarda a chave de novo no fundo do bolso.*"
-    },
+    "hallway_6_c": {},
     "hallway_7": {
         "name": "Seoyeon",
-        "text": "Depois, quando tiver oportunidade, eu te mostro lá. Por enquanto, o primeiro passo é sobreviver às aulas da manhã."
+        "text": "*Com um leve sorriso, ela guarda a chave de volta no bolso.* Eu te mostro lá outra hora quando tiver chance. Primeiro, o importante é aguentar as aulas da manhã."
     },
-    "hallway_8": {
-        "name": "{name}",
-        "text": "*Seoyeon para e aponta com o dedo para a placa da sala onde está escrito 3-2.*"
-    },
+    "hallway_8": {},
     "hallway_10": {
         "name": "Seoyeon",
-        "text": "Chegamos, esta é a sua sala. Entra logo antes de começar a chamada."
+        "text": "*Ela para e aponta para a placa da turma 3-2.* Chegamos. Essa é a sua sala."
     },
     "hallway_11": {
         "name": "{name}",
-        "text": "Ganhei um tour bem completo logo de manhã. A gente se vê no almoço também?"
+        "text": "Obrigado por me mostrar tudo logo de manhã. A gente se vê de novo no almoço?"
     },
     "hallway_12": {
         "name": "Seoyeon",
-        "text": "Se as coisas do grêmio não acumularem, a gente acaba se cruzando pelo corredor. Aguenta firme as aulas da manhã."
+        "text": "Se o trabalho do grêmio não acumular, pelo menos no corredor a gente se esbarra. Por enquanto, vai sentindo o clima da sua turma."
     },
     "hallway_13": {
         "name": "Seoyeon",
@@ -170,11 +155,11 @@
     },
     "classroom_1": {
         "name": "{name}",
-        "text": "*Quando abro a porta da frente, a sala barulhenta silencia e todos os olhares lá dentro se voltam para mim.* Bom dia."
+        "text": "*Pouco depois, a porta dos fundos da turma 3-2 se abre e, assim que entro atrás da professora, todos os olhares da sala se voltam para mim de uma vez.*"
     },
     "classroom_2_b": {
         "name": "{name}",
-        "text": "*Em frente à mesa está a professora da turma, aparentando perto dos 30 anos. De cardigã bege e com o diário nas mãos, ela faz um leve sinal na minha direção.*"
+        "text": "*Diante do púlpito está a professora, usando um cardigã bege. Com a caderneta na mão, ela faz um leve aceno na minha direção.*"
     },
     "classroom_3": {
         "name": "Professora",
@@ -190,7 +175,7 @@
     },
     "classroom_5_c": {
         "name": "{name}",
-        "text": "*Quando ergo o olhar lá da frente, um assobio brincalhão ecoa animado do fundo da sala.*"
+        "text": "*Quando ergo o rosto diante do púlpito, um assobio curto ecoa lá do fundo da sala.*"
     },
     "classroom_dain_1": {
         "name": "Dain",
@@ -198,7 +183,7 @@
     },
     "classroom_dain_2": {
         "name": "Dain",
-        "text": "Aqui, olha aqui! *Uma garota de cabelo curto castanho e uniforme de vôlei se levanta da carteira e acena animada.*"
+        "text": "Olha pra cá, pra cá! *Uma garota de cabelo castanho curto com uniforme de vôlei se levanta de salto perto da janela e acena com entusiasmo.*"
     },
     "classroom_dain_3": {
         "name": "Professora",
@@ -214,32 +199,26 @@
     },
     "classroom_dain_5_b": {
         "name": "Professora",
-        "text": "Dain, pelo menos enquanto eu faço a chamada, vamos com calma. *Com o giz na mão, ela bate de leve duas vezes na mesa.*"
+        "text": "Dain, nem tocou o sinal da primeira aula ainda. Sossegue pelo menos enquanto eu faço a chamada. *Com a mão que segura o giz, ela dá duas batidinhas leves no púlpito.*"
     },
-    "classroom_dain_5_c": {
-        "name": "Professora",
-        "text": "E se você gastar toda essa energia agora? O sinal da 1ª aula ainda nem tocou."
-    },
+    "classroom_dain_5_c": {},
     "classroom_dain_5_d": {
         "name": "{name}",
         "text": "*Soltando um breve suspiro, a professora franze de leve a testa e abre o diário de classe.*"
     },
     "classroom_yuna_1": {
         "name": "{name}",
-        "text": "*Apartada do barulho da sala, na última carteira perto da janela, apenas a garota de cabelo prateado vira as páginas em silêncio.*"
+        "text": "*Isolada do barulho da sala, na última carteira perto da janela, só uma garota de cabelos branco-prateados continua virando as páginas num ritmo constante, sem sequer erguer o rosto.*"
     },
     "classroom_yuna_2": {},
-    "classroom_yuna_4": {
-        "name": "{name}",
-        "text": "*Mesmo no meio da bagunça ao redor, a garota perto da janela não levanta a cabeça e vira a página seguinte num ritmo constante.*"
-    },
+    "classroom_yuna_4": {},
     "classroom_seat_1": {
         "name": "{name}",
         "text": "*Fechando o diário de classe, a professora aponta para uma carteira vazia lá no fundo, na fileira da janela.*"
     },
     "classroom_seat_2": {
         "name": "Dain",
-        "text": "Boa, é do meu lado mesmo! Não fica aí parado, vem logo sentar! *Ela puxa a cadeira e vira o corpo na minha direção.*"
+        "text": "Aí sim, você ficou mesmo bem do meu lado! Não fica aí parado não, vem sentar logo! *Ela puxa a cadeira e vira o corpo de supetão para mim.*"
     },
     "classroom_minsu_1": {
         "name": "{name}",
@@ -257,13 +236,10 @@
         "name": "Minsu",
         "text": "*Ele aponta o queixo pra Dain ao meu lado e abre um sorriso maroto.* Se quiser acompanhar esse pique todo, é melhor economizar fôlego desde já."
     },
-    "classroom_dain_talk_1": {
-        "name": "{name}",
-        "text": "*Assim que Minsu vira a cabeça, ouço o som de uma cadeira sendo puxada bem para perto na carteira ao lado, como se ela estivesse só esperando.*"
-    },
+    "classroom_dain_talk_1": {},
     "classroom_dain_talk_2": {
         "name": "Dain",
-        "text": "Liga pro que aquele cara falou não! Ei, posso te perguntar uma coisa? *Ela se inclina tanto que passa bem do limite da minha mesa.*"
+        "text": "*Assim que Minsu vira o rosto, ela puxa a cadeira bem para perto como se estivesse esperando por isso, com os olhos brilhando.* Liga pro que ele fala não! Mas e aí, posso te perguntar uma coisa que eu fiquei curiosa?"
     },
     "classroom_dain_talk_3": {
         "name": "Dain",
@@ -287,22 +263,19 @@
     },
     "classroom_dain_talk_8": {
         "name": "Dain",
-        "text": "E aí, quer tentar comigo? *Ela desenha rapidamente uma quadra de vôlei na mesa com o dedo.*"
+        "text": "E aí, topa tentar jogar junto? Não precisa responder agora não, pensa com calma e me avisa depois! *Ela desenha rapidinho uma quadra de vôlei na carteira com o dedo.*"
     },
     "classroom_yuna_note_1": {
         "name": "{name}",
-        "text": "*Um bilhete dobrado desliza da carteira atrás de mim para a borda da minha mesa. Eu me viro, mas a garota de cabelo prateado apenas olha pela janela como se não soubesse de nada.*"
+        "text": "*Enquanto Dain olha para o quadro lá na frente, um bilhete dobrado desliza de trás para cima da minha carteira. Quando olho para trás, a garota de cabelos branco-prateados se faz de desentendida e só olha pela janela.*"
     },
     "classroom_yuna_note_3": {
         "name": "Yuna",
         "text": "*Desdobro o bilhete e vejo uma letra caprichada em tinta lavanda.* Logo no primeiro dia pegou um lugar barulhento. - Yuna"
     },
-    "classroom_yuna_note_5": {
-        "name": "{name}",
-        "text": "*Dobro o bilhete, guardo no bolso e olho para trás; Yuna continua virando as páginas como se nada tivesse acontecido.*"
-    },
+    "classroom_yuna_note_5": {},
     "classroom_yuna_note_6": {
         "name": "{name}",
-        "text": "*Nesse momento toca o sinal da primeira aula. Tiro o livro da mochila e coloco sobre a carteira.*"
+        "text": "*Enquanto dobro o bilhete e guardo no bolso, toca o sinal da primeira aula. Dou uma olhada rápida para trás e vejo Yuna virando as páginas como se nada tivesse acontecido.*"
     }
 }

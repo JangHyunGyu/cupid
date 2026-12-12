@@ -25,15 +25,15 @@
     },
     "day5_ending_confess_fail": {
         "name": "{name}",
-        "text": "*Une fois tout ce que j'avais à dire confié, je m'arrête sous les lampadaires du parc au crépuscule. Dans le silence si calme qu'on entendrait nos souffles, j'attends sa réponse.*"
+        "text": "*Même en quittant l'arrière du lycée et en passant sous les réverbères du parc au crépuscule, un silence pesant perdure. Sur le chemin du retour, ce dernier visage face au mien est resté gravé avec netteté.*"
     },
     "confess_fail_cg_seo": {
         "name": "Seoyeon",
-        "text": "*Après m'avoir écouté jusqu'au bout, Seoyeon garde un instant les lèvres closes puis secoue la tête.* ...Merci pour ta déclaration. Je suis vraiment désolée, mais mon cœur n'en est pas là."
+        "text": "*S'arrêtant un instant les mains dans les poches de son uniforme, Seoyeon secoue la tête.* ...Merci, mais mon cœur n'en est pas encore là. Rentre comme ça pour aujourd'hui."
     },
     "confess_fail_cg_yuna": {
         "name": "Yuna",
-        "text": "*Devant la sortie du parc, Yuna regarde l'ombre du lampadaire. À un demi-pas de distance, nos doigts ne se touchent jamais.* ... Désolée. Je ne peux pas accepter les sentiments que tu m'as offerts et les garder avec la même intensité."
+        "text": "*Sous l'ombre du réverbère à l'entrée du parc, Yuna recule d'un pas.* ...Désolée. Je ne peux pas répondre à la hauteur des sentiments que tu m'as donnés."
     },
     "confess_fail_cg_dain": {
         "name": "Dain",
@@ -63,10 +63,7 @@
         "name": "{name}",
         "text": "*Plutôt que de briser la distance entre nous par une déclaration précipitée, je choisis de lui laisser ma gratitude. Assis sur un banc du parc éclairé par un lampadaire, je sors mon téléphone.*"
     },
-    "friend_1": {
-        "name": "{name}",
-        "text": "*J'ouvre la fenêtre de conversation et reste longtemps le doigt figé devant la première lettre.*"
-    },
+    "friend_1": {},
     "friend_2": {
         "name": "{name}",
         "text": "*Je repense aux mots que j'ai repoussés et ravalés tant de fois avant d'envoyer mes excuses tardives à Sojeong. Cette fois, je veux laisser une trace de ma voix tant que j'en ai encore la possibilité.*"
@@ -103,13 +100,10 @@
         "name": "{name}",
         "text": "*De retour chez moi la nuit, je vérifie la mention « lu » à côté de mon dernier message et ferme la fenêtre de saisie. J'entrouvre un peu la fenêtre pour laisser entrer l'air de la nuit.*"
     },
-    "friend_8": {
-        "name": "{name}",
-        "text": "*Le jour de la remise des diplômes, après le fil des saisons. Sur la photo de groupe dans mon album, mon visage souriant épaule contre épaule avec mes amis ne m'est plus étranger.*"
-    },
+    "friend_8": {},
     "friend_9": {
         "name": "{name}",
-        "text": "*Une photo prise à cinq dans la salle de classe le jour de la remise des diplômes. Sur la conversation de groupe qui n'arrête pas de sonner, la photo qu'on vient de prendre apparaît aussitôt.*"
+        "text": "*Dans la salle de classe le jour de la remise des diplômes, au fil d'une nouvelle saison, une photo prise tous les quatre réunis. La photo que nous venons de prendre s'affiche aussitôt dans le fil de discussion de groupe qui vibre.*"
     },
     "friend_10": {
         "name": "{name}",
@@ -133,20 +127,14 @@
     },
     "mayhem_3": {
         "name": "Dain",
-        "text": "*Dain s'apprête à esquisser un sourire, s'arrête et baisse les yeux vers le sol.* ...Merci pour tout jusque-là. Porte-toi bien."
+        "text": "*Dain esquisse un sourire puis s'interrompt et baisse les yeux vers le sol.* ...C'était bien pendant que ça durait. Maintenant, suivons chacun notre chemin."
     },
-    "mayhem_4": {
-        "name": "{name}",
-        "text": "*Les silhouettes des trois filles qui se séparent au bout du couloir s'éloignent par-delà l'escalier.*"
-    },
+    "mayhem_4": {},
     "mayhem_5": {
         "name": "{name}",
         "text": "*Des pétales de cerisier mouillés par la pluie de printemps sont éparpillés sur le sol de la cour. De retour en classe, tout autour de ma place reste vide et silencieux.*"
     },
-    "mayhem_6": {
-        "name": "{name}",
-        "text": "*Dans chaque fil laissé non lu ne subsistent intactes que les questions auxquelles je n’ai pas su répondre.*"
-    },
+    "mayhem_6": {},
     "mayhem_7": {
         "name": "{name}",
         "text": "*Je n'ai même pas pu envoyer à qui que ce soit ce qui concernait Sojeong, resté dans mes notes. Dans la chambre éteinte, l'écran du téléphone s'éteint sans un bruit.*"
@@ -237,15 +225,15 @@
         "text": "*Un vendredi soir, en rentrant tard du travail, je repère un nom familier, Seo Hyeran, sur l'affiche d'une rencontre littéraire à l'entrée d'un café-librairie. En relevant la tête, mon regard croise celui de mon ancienne professeure qui range ses affaires près de l'estrade.*"
     },
     "hidden_perfect_homeroom_3c": {
-        "name": "Professeure principale",
-        "text": "*Les yeux grands ouverts, elle porte la main à ses lèvres avant de s'approcher avec un sourire radieux.* Ça alors, quelle coïncidence ! *Elle pose les documents de la rencontre.* Tu rentres du travail ? Si tu as un moment, on s'assoit un peu pour se donner des nouvelles ?"
+        "name": "Seo Hyeran",
+        "text": "*Les yeux écarquillés de surprise, Seo Hyeran porte la main à sa bouche puis s'approche avec un sourire radieux.* Mon Dieu, quelle coïncidence. *Elle pose les documents de l'événement.* Tu rentres du travail aujourd'hui ? Si tu as un moment, on s'assoit discuter un peu de ce que tu deviens ?"
     },
     "hidden_perfect_homeroom_3e": {
-        "name": "Professeure principale",
-        "text": "Oui, j'enseigne toujours dans le même lycée. Et comme tu peux le voir... j'ai fini par publier un livre sous mon propre nom. — Quoi qu'il en soit, tu fais quoi comme travail, maintenant ?"
+        "name": "Seo Hyeran",
+        "text": "*Après nous être assis face à face au fond du café et avoir commandé du thé chaud, Seo Hyeran évoque la première de ses nouvelles.* Oui, je travaille toujours au lycée. Et comme tu le vois... j'ai fini par publier un livre sous mon propre nom. Et toi, comment vas-tu ces temps-ci ?"
     },
     "hidden_perfect_homeroom_3f": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "*Près de la vitrine du café, tandis que résonne l'annonce de fermeture, elle effleure doucement l'anse de sa tasse vide.* Dis, on se revoit ici la semaine prochaine ? Après quatre ans, il nous reste encore tant de choses à nous raconter."
     },
     "hidden_perfect_homeroom_3g": {
@@ -253,15 +241,15 @@
         "text": "*Nous approchons nos téléphones et enregistrons nos numéros personnels respectifs.*"
     },
     "hidden_perfect_homeroom_4b": {
-        "name": "Professeure principale",
-        "text": "*L'après-midi du week-end de notre deuxième rencontre. La professeure dépose entre mes mains son premier livre tout juste imprimé.* Cette fois, ce n'est plus le brouillon inachevé numéro 04, mais l'édition officielle publiée. ...En tant que mon tout premier lecteur, tu veux bien le lire ?"
+        "name": "Seo Hyeran",
+        "text": "*Un après-midi de week-end, lors de notre deuxième rencontre, Seo Hyeran dépose entre mes mains son tout premier livre fraîchement imprimé.* Cette fois, ce n'est pas le brouillon inachevé 04 de l'atelier de lecture, mais bien l'édition publiée. ...Veux-tu le lire en tant que mon tout premier lecteur ?"
     },
     "hidden_perfect_homeroom_4c": {
         "name": "{name}",
         "text": "*Adossé à mon lit sous la lampe de chevet, je lis jusqu'au dernier chapitre jusqu'à ce que l'aube éclaire la fenêtre. La véritable fin de l'histoire que je n'avais connue à dix-huit ans que sous forme du manuscrit numéro 04 se grave profondément en moi.*"
     },
     "hidden_perfect_homeroom_4d": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "*Assis l'un en face de l'autre dans un café en soirée pour notre troisième rencontre, elle remue son café une fois avant de retirer sa main de la tasse.* ...Tu as lu jusqu'au dernier chapitre ? Tu me dis ce que tu en as pensé ?"
     },
     "hidden_perfect_homeroom_4e": {
@@ -270,11 +258,11 @@
     },
     "hidden_perfect_homeroom_4f": {
         "name": "{name}",
-        "text": "*Sous le soleil printanier, vêtue d’une robe crème à épaules dénudées, Seo Hyeran serre un bouquet noué d’un ruban rose en levant les yeux vers moi. Sur le marbre reposent une tasse de thé et une part de fraisier.*"
+        "text": "*À une table en terrasse baignée par le soleil printanier, Seo Hyeran serre un bouquet noué d'un ruban rose et lève les yeux vers moi.*"
     },
     "hidden_perfect_homeroom_4g": {
-        "name": "Professeure principale",
-        "text": "*Resserrant le bouquet contre ses joues rosies, elle soutient mon regard avec douceur.* Merci d’avoir attendu que mes phrases trouvent le monde. Est-ce que tu veux bien vivre toutes les saisons à venir près de moi ?"
+        "name": "Seo Hyeran",
+        "text": "*Les joues rosies, elle réajuste le bouquet contre elle et me regarde.* Merci d'avoir attendu que j'aille au bout de mon écriture. Est-ce que je peux continuer à rester à tes côtés désormais ?"
     },
     "hidden_perfect_homeroom_ending_title": {
         "name": "",
@@ -302,7 +290,7 @@
     },
     "hidden_true_homeroom_1": {
         "name": "{name}",
-        "text": "*Quatre ans se sont écoulés depuis la remise des diplômes. Cela fait déjà six mois que j'ai terminé l'université et commencé mon premier travail. Sur le chemin du retour, je m'arrête devant l'affiche d'une rencontre littéraire dans la vitrine d'une librairie indépendante du quartier. Un nom familier : Seo Hyeran.*"
+        "text": "*Quatre ans ont passé depuis la remise des diplômes. Cela fait déjà quelques mois que j'ai fini l'université et commencé mon premier travail. En passant devant une librairie indépendante du quartier sur le chemin du retour, mes pas s'arrêtent devant l'affiche d'une rencontre littéraire en vitrine. Un nom familier : Seo Hyeran.*"
     },
     "hidden_true_homeroom_2": {
         "name": "{name}",
@@ -314,7 +302,7 @@
     },
     "hidden_true_homeroom_3": {
         "name": "Professeure principale",
-        "text": "*Ses yeux vacillent de surprise, puis un sourire ému éclaire aussitôt son visage.* ...Ça fait tellement longtemps. Comment devrait-on s'appeler, maintenant ?"
+        "text": "*Elle écarquille brièvement les yeux avant d'esquisser un sourire rayonnant.* ...Ça fait vraiment longtemps. Comment devrions-nous nous appeler maintenant ?"
     },
     "hidden_true_homeroom_3_b": {
         "name": "{name}",
@@ -362,7 +350,7 @@
     },
     "hidden_true_homeroom_5_b": {
         "name": "{name}",
-        "text": "*Sans faire un pas vers le comptoir de la librairie, elle attend ma réponse de ses yeux clairs et tremblants.*"
+        "text": "*Sans se diriger vers le comptoir de la librairie, elle reste sur place à attendre ma réponse.*"
     },
     "hidden_true_homeroom_5_c": {
         "name": "{name}",
@@ -385,7 +373,7 @@
         "text": "Voici mon numéro personnel. ...Tu peux l'enregistrer tout de suite sur ton téléphone. *Les joues légèrement rosies, elle me tend son téléphone la première, ouvert sur l'écran d'ajout de contact.*"
     },
     "hidden_true_homeroom_7_c": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "À partir d'aujourd'hui, n'essayons pas de forcer l'effacement de nos anciennes appellations. À la place, réapprenons tranquillement nos vrais prénoms."
     },
     "hidden_true_homeroom_7_d": {
@@ -393,7 +381,7 @@
         "text": "*De part et d'autre de la table parfumée au café, nous prononçons nos prénoms à voix basse. En face de moi aussi, sans l'ancien titre, elle m'appelle \"{name}\".*"
     },
     "hidden_true_homeroom_8": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "*Sous la lumière ambrée reposent deux tasses fumantes et un livre ouvert. Le menton posé sur sa main tandis que son gilet glisse d’une épaule, Seo Hyeran sourit tendrement.* On se revoit aussi la semaine prochaine ?"
     },
     "hidden_true_homeroom_ending_title": {
@@ -462,11 +450,11 @@
         "text": "*À une table près de la fenêtre dans un petit café face au lieu de l'événement. Les bandages de compression et la trousse de secours sont restés dans le sac, tandis que nos regards se croisent par-dessus la table pour la première fois en cinq ans.*"
     },
     "hidden_perfect_nurse_3b": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Elle entoure sa tasse de thé de ses deux mains avec un sourire prudent.* Autrefois, j'étais l'enseignante chargée de ton suivi. Même si tu es adulte maintenant, est-ce que ça ne te met pas mal à l'aise qu'on se retrouve en tête-à-tête comme ça ?"
     },
     "hidden_perfect_nurse_4": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "Je te demandais ça de peur que les souvenirs de l'infirmerie te gênent. Je voulais simplement voir ton visage et savoir si tu allais bien."
     },
     "hidden_perfect_nurse_4b": {
@@ -474,7 +462,7 @@
         "text": "Je ne suis pas mal à l'aise du tout. Aujourd'hui, plutôt que les consultations de l'infirmerie d'autrefois, j'ai envie d'entendre parler de la personne qu'est Lee Juwon aujourd'hui."
     },
     "hidden_perfect_nurse_5": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Son regard se détend et s'adoucit en une courbe chaleureuse.* ...Vraiment ? Dans ce cas, et si notre prochaine rencontre n'était ni un soin ni un entretien, mais un vrai rendez-vous rien que pour nous deux ?"
     },
     "hidden_perfect_nurse_5b": {
@@ -483,7 +471,7 @@
     },
     "hidden_perfect_nurse_ep1": {
         "name": "{name}",
-        "text": "*Après des mois de rendez-vous le week-end, nous partageons la même lumière du matin dans la chambre de Juwon. Le soleil filtre près du romarin et des voilages vers la table de chevet où reposent un verre d'eau et ses lunettes, tandis que Juwon pose sa joue dans sa main et soutient mon regard, chemise blanche entrouverte glissant d'une épaule.*"
+        "text": "*Après des mois à passer nos week-ends ensemble, nous partageons pour la première fois le même matin chez Juwon. Le soleil filtre à travers les rideaux et Juwon, allongée sur le ventre le menton dans la main, me regarde d'un air encore endormi.*"
     },
     "hidden_perfect_nurse_ending_title": {
         "name": "",
@@ -574,11 +562,11 @@
         "text": "Ce n'est pas la peine d'y réfléchir. Moi aussi, j'ai envie de revoir Juwon la semaine prochaine."
     },
     "hidden_true_nurse_7_d": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*En entendant ce prénom sans titre, ses oreilles virent au rouge avant qu’elle n’ouvre son agenda.* …Disons le week-end prochain, un jour où l’on peut rester libres du matin au soir."
     },
     "hidden_true_nurse_8": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "La prochaine fois, je ne viendrai pas comme intervenante pour la campagne de santé, mais simplement comme quelqu'un qui vient te voir."
     },
     "hidden_true_nurse_8_b": {
@@ -594,20 +582,20 @@
         "text": "*Ce soir-là, nous n'avons pas longuement parlé de l'ancien lycée. Nos discussions sur nos journées respectives et sur les endroits où nous voulions aller le week-end prochain se sont prolongées tard dans la nuit.*"
     },
     "hidden_true_nurse_8_e": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Juwon, la tête appuyée contre le dossier du canapé, chuchote doucement.* En réalité, l'année avant que tu ne sois diplômé, j'ai sérieusement envisagé de quitter le lycée."
     },
     "hidden_true_nurse_8_f": {
         "name": "{name}",
-        "text": "À l'époque, c'était votre propre choix de rester à l'infirmerie jusqu'au bout, n'est-ce pas ?"
+        "text": "*J'inspire doucement puis lève la tête.* Hésiter à tout arrêter ou non, au bout du compte c'était aussi ton propre choix, Juwon. ...Maintenant tu as quelqu'un à tes côtés pour y réfléchir avec toi, alors ne porte plus tout toute seule."
     },
     "hidden_true_nurse_8_g": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "Oui. Je suis restée parce que je voulais continuer d’aimer ce métier. Et te revoir ainsi sur mon canapé ce soir est aussi un choix que j’assume."
     },
     "hidden_true_nurse_8_h": {
-        "name": "{name}",
-        "text": "Je veux continuer ainsi la semaine prochaine et toutes les suivantes. *Dans le canapé baigné par la lueur douce de la télé par une nuit de pluie, en gilet épais sur sa nuisette de soie près de ses lunettes et des tisanes à la camomille, Juwon me regarde avec un sourire apaisé.*"
+        "name": "Lee Juwon",
+        "text": "Moi aussi, je veux continuer à rester ainsi avec toi la semaine prochaine et toutes les suivantes. *Par une nuit pluvieuse où seule la lueur vacillante de la télévision éclaire la pièce, Juwon remonte le plaid du canapé et sourit langoureusement, ses lunettes posées à côté.*"
     },
     "hidden_true_nurse_ending_title": {
         "name": "",
@@ -719,7 +707,7 @@
     },
     "perfect_epilogue_1_seo": {
         "name": "{name}",
-        "text": "*Même après avoir terminé le lycée, la porte du toit, imprégnée de nos souvenirs à nous deux, est restée grande ouverte dans mon cœur.*"
+        "text": "*Même après avoir obtenu notre diplôme de fin de lycée, la promesse échangée ce jour-là sur le toit a continué tout naturellement.*"
     },
     "perfect_epilogue_bridge_seo": {
         "name": "Système",
@@ -781,10 +769,7 @@
         "name": "Seoyeon",
         "text": "*Le lobe de l'oreille de Seoyeon devient rouge.* ...Oui, c'est pour ça que je l'ai écrit seule, la nuit. J'avais peur qu'en voyant ton visage, je fasse encore semblant d'être parfaite et que j'oublie ce que je voulais vraiment dire."
     },
-    "true_seo_7": {
-        "name": "Seoyeon",
-        "text": "Ah, ne le lis pas tout de suite ici. C'est encore trop embarrassant."
-    },
+    "true_seo_7": {},
     "true_seo_7_b": {
         "name": "Seoyeon",
         "text": "Je ne l'ai pas sorti pour te le montrer tout de suite. Un jour tu le liras tout, mais pas ce soir. *Seoyeon glisse le papier sous le sous-pot de la plante.*"
@@ -815,7 +800,7 @@
     },
     "perfect_yuna_2": {
         "name": "{name}",
-        "text": "*Au centre de la couverture du carnet que je prends, un titre écrit à l'encre violet pâle attire mon regard. C'est mon nom. La chaleur de Yuna subsiste sur ces lettres courtes.*"
+        "text": "*Au beau milieu de la couverture du carnet que je prends, mon prénom est inscrit à l'encre violet pâle. La chaleur de Yuna se transmet directement au bout de mes doigts.*"
     },
     "perfect_yuna_3": {
         "name": "Yuna",
@@ -839,11 +824,11 @@
     },
     "perfect_epilogue_2_yuna": {
         "name": "{name}",
-        "text": "*Un an plus tard, le premier roman complet de Yuna est publié. La dédicace sur la première page ne tient qu'en une seule ligne imprimée : « À la seule personne qui a écouté jusqu'au bout mon troisième morceau. »*"
+        "text": "*Un an plus tard, le premier roman de Yuna paraissait au grand jour. Sur la première page, une seule ligne est imprimée en dédicace : « À la seule personne qui a lu en premier la dernière page de mon histoire. »*"
     },
     "perfect_epilogue_3_yuna": {
         "name": "Yuna",
-        "text": "*Toujours aussi réservée devant les autres, Yuna glisse discrètement un billet mauve pâle dans ma poche. Au fil des saisons, ses phrases sont devenues un peu plus longues et plus tendres.* ...Ne le déplie qu'une fois rentré chez toi, tout seul."
+        "text": "*Toujours peu bavarde devant les autres, Yuna glisse discrètement un billet violet pâle dans ma poche.* ...Ouvre-le seulement une fois rentré et tout seul chez toi."
     },
     "perfect_epilogue_4_yuna": {
         "name": "Système",
@@ -886,10 +871,7 @@
         "name": "Yuna",
         "text": "Tu es venu tout en haut avec moi, alors reste un peu à mes côtés. Il y a encore quelque chose que je veux te montrer. *Yuna se tient le dos appuyé contre le bas garde-corps du toit.*"
     },
-    "true_yuna_3": {
-        "name": "{name}",
-        "text": "*Sur le petit toit secret au-dessus de la trappe, le coin du carnet que Yuna serre contre elle s'agite sous la brise du soir.*"
-    },
+    "true_yuna_3": {},
     "true_yuna_4": {
         "name": "{name}",
         "text": "*Yuna allume son téléphone et ouvre sa liste de lecture. Une toute petite étoile scintille à côté du titre de la troisième piste.*"
@@ -934,7 +916,7 @@
     },
     "perfect_dain_3": {
         "name": "Dain",
-        "text": "Honnêtement, je ne sais pas encore si je pourrai jouer sur la scène professionnelle comme avant. Mais maintenant, je vais essayer de trouver un moyen de continuer à vivre le volley, même en dehors du terrain."
+        "text": "Franchement, je ne sais pas encore si je pourrai jouer chez les pros comme avant. Malgré tout, je vais chercher un moyen de rester près du volley même en dehors du terrain."
     },
     "perfect_dain_3b": {
         "name": "Dain",
@@ -946,7 +928,7 @@
     },
     "perfect_dain_5": {
         "name": "Dain",
-        "text": "...Hé, je peux te serrer un instant dans mes bras ? *Lorsque j'ouvre les bras pour l'attirer contre moi, Dain prend appui sur son pied gauche et passe les bras autour de ma nuque. Tandis qu'elle s'appuie sur mes bras qui lui soutiennent la taille, son genou droit blessé reste légèrement soulevé du sol, et son souffle contre mon épaule est brûlant.*"
+        "text": "...Dis, je peux te serrer dans mes bras juste une seconde ? *Quand j'ouvre les bras, Dain prend appui sur son pied gauche valide tout en gardant son genou droit blessé légèrement relevé et passe ses bras autour de mon cou. Tandis que je la soutiens fermement par la taille, son souffle brûlant effleure mon épaule.*"
     },
     "perfect_epilogue_1_dain": {
         "name": "{name}",
@@ -1051,11 +1033,11 @@
     },
     "true_epilogue_2": {
         "name": "{name}",
-        "text": "*Sur le chemin du retour, sous la brise fraîche du dimanche soir, nous ralentissons nos pas côte à côte devant le portail du lycée. Demain matin, nous franchirons à nouveau ce portail ensemble.*"
+        "text": "*Après ce moment passé ensemble, nous quittons nos repères respectifs et nous retrouvons sur le chemin du retour devant le grand portail du lycée. Ralentissant le pas dans la brise fraîche, je songe que demain matin nous franchirons de nouveau ce portail côte à côte.*"
     },
     "true_epilogue_3": {
         "name": "{name}",
-        "text": "*Cinq jours se sont écoulés depuis mercredi, jour de mon arrivée dans cette classe inconnue. Dans la dernière case du calendrier de cette première semaine, je note soigneusement notre rendez-vous de demain, le cœur battant.*"
+        "text": "*Rentré chez moi, je m'assois à mon bureau dans ma chambre. Ç'a été une première semaine effrénée depuis le mercredi de mon arrivée. Dans la toute dernière case en bas du calendrier, j'inscris soigneusement notre rendez-vous de demain.*"
     },
     "true_epilogue_4": {},
     "true_epilogue_4_seo": {
@@ -1076,11 +1058,11 @@
     },
     "day5_ending_good": {
         "name": "{name}",
-        "text": "*Même après cet aveu tremblant, notre quotidien n'a pas basculé du jour au lendemain. Il y a simplement, dans mes journées, un rendez-vous rien qu'à nous deux de plus que j'attends avec impatience.*"
+        "text": "*Même après avoir confirmé nos sentiments, le quotidien n'a pas basculé du jour au lendemain. Une seule promesse attendue rien que pour nous deux est venue s'ajouter au fil de nos journées.*"
     },
     "good_1": {
         "name": "{name}",
-        "text": "*Pendant les premiers jours, la timidité nous faisait couper la conversation à chaque fois que nous nous regardions. Pourtant, nos messages nocturnes, eux, n'ont pas cessé un seul jour.*"
+        "text": "*Nos pas côte à côte dans le parc au crépuscule restent encore un peu maladroits et prudents. À chaque frôlement du dos de nos mains, nous détournons le regard sans raison, mais nos foulées ne cessent de s'accorder.*"
     },
     "good_1b": {
         "name": "{name}",
@@ -1102,13 +1084,10 @@
         "name": "Seoyeon",
         "text": "Quand j'ai dit qu'on devait y aller doucement, je ne voulais pas prendre de distance. Marcher au pas avec toi, c'est ça ce que je voulais dire. *Seoyeon ralentit et se tient près de moi.*"
     },
-    "good_1_seo_d": {
-        "name": "{name}",
-        "text": "*Sous la lumière du couchant, nos deux ombres et nos pas s'alignent.*"
-    },
+    "good_1_seo_d": {},
     "good_2_seo": {
         "name": "{name}",
-        "text": "*Au bout du chemin bordé de cerisiers, Seoyeon s'arrête devant la ligne blanche du passage piéton.*"
+        "text": "*Nos ombres qui s'étirent côte à côte sous le couchant. Au bout de l'allée de cerisiers, Seoyeon s'arrête devant la ligne blanche du passage piéton.*"
     },
     "good_3_seo": {
         "name": "Seoyeon",
@@ -1140,11 +1119,11 @@
     },
     "good_1_yuna": {
         "name": "Yuna",
-        "text": "*Yuna laisse échapper un léger souffle et lève les yeux vers les miens.* ...On aura fait bien des détours pour arriver jusqu'ici. Merci de me l'avoir dit jusqu'au bout sans le garder pour toi."
+        "text": "*Yuna expire doucement et lève les yeux vers moi.* ...Au bout de toutes ces hésitations, nous voilà enfin face à face. Merci de m'avoir dit ce que tu ressentais jusqu'au bout."
     },
     "good_1_yuna_b": {
         "name": "Yuna",
-        "text": "*Yuna me tend un petit mot qu'elle tenait plié dans sa paume. Une seule ligne écrite au stylo-plume violet clair.* La prochaine fois, dis-le-moi en premier, sans hésiter."
+        "text": "*Yuna me tend un petit mot qu'elle gardait plié dans sa paume. Une fois déplié, une seule ligne tracée au stylo-plume violet pâle s'y dessine.* À l'avenir, ne cache rien et dis-le-moi toujours en premier."
     },
     "good_1_yuna_b_b": {
         "name": "{name}",
@@ -1181,7 +1160,7 @@
     },
     "good_1_dain": {
         "name": "Dain",
-        "text": "Hé, je te préviens tout de suite, la gêne entre nous n'est pas encore dissipée à cent pour cent ! ...Mais pour mon genou, j'ai pris rendez-vous à l'hôpital cette semaine afin de refaire un vrai contrôle."
+        "text": "Hé, je te préviens d'avance : on sort ensemble depuis peu, alors c'est normal que je sois gênée ! ...Cela dit, j'ai décidé d'aller à l'hôpital cette semaine pour faire examiner sérieusement mon genou."
     },
     "good_2_dain": {
         "name": "{name}",
@@ -1205,7 +1184,7 @@
     },
     "good_epilogue_2_dain": {
         "name": "{name}",
-        "text": "*Une courte question taquine brille longuement et chaleureusement sur l'écran du téléphone.*"
+        "text": "*En lisant cette courte phrase taquine, un sourire m'échappe malgré moi.*"
     },
     "good_epilogue_3_dain": {
         "name": "{name}",
@@ -1225,12 +1204,9 @@
     },
     "alone_2": {
         "name": "{name}",
-        "text": "*Dans la chambre plongée dans le noir. Même en ouvrant le panneau de notifications de mon téléphone, à part quelques annonces générales, aucun nouveau message n'est arrivé.*"
+        "text": "*Dans la chambre plongée dans le noir. Il ne reste que quelques lignes d'annonces dans les notifications et, incapable d'écrire quoi que ce soit dans le champ vide, je pose mon téléphone sur le bureau.*"
     },
-    "alone_2_b": {
-        "name": "{name}",
-        "text": "*Je ferme la fenêtre de saisie où je n'ai écrit aucun mot et je pose doucement mon téléphone sur le bureau.*"
-    },
+    "alone_2_b": {},
     "alone_4": {
         "name": "{name}",
         "text": "*Je branche le chargeur et règle le réveil du matin. Même l’écran complètement éteint, seul le tic-tac régulier de l’horloge résonne dans la chambre noire.*"
@@ -1250,7 +1226,7 @@
     },
     "day5_seo_ending_freetalk_perfect": {
         "name": "Seoyeon",
-        "text": "*Appuyée contre la rambarde du toit de notre ancien lycée où passe la brise, Seoyeon referme son carnet en souriant.* Tu as vu la photo du balcon que je t'ai envoyée ce matin ? Allons choisir ce week-end le pot à mettre à la place vide là-bas. Maintenant, on a tout notre temps.",
+        "text": "*Appuyée contre le garde-corps du toit de notre ancien lycée balayé par la brise, Seoyeon referme son carnet en souriant.* Merci d'être monté jusqu'ici avec moi. Quand on ira au marché aux fleurs ce week-end, on choisit d'abord le pot pour la place libre sur la véranda ?",
         "context": "Conversation bonus un an après le PERFECT END de Seoyeon. Leur relation s’est poursuivie solidement après la remise des diplômes et, le matin du lendemain de la cérémonie d’entrée à l’université, Seoyeon a envoyé une photo avec deux nouveaux pots sur le balcon de chez elle et une place vide. Maintiens leur situation actuelle, où ils se sont choisis, sans créer de séparation ni remettre leur relation en question.",
         "personality": "Seoyeon est responsable et franche ; dans une relation proche et stable, elle montre sans gêne sa vulnérabilité et un peu d’espièglerie. Sans précipiter les engagements à long terme, elle parle en tenant naturellement pour acquis un avenir à deux."
     },
@@ -1262,7 +1238,7 @@
     },
     "day5_seo_ending_freetalk_good": {
         "name": "Seoyeon",
-        "text": "*Elle ouvre en grand la porte du toit, officiellement réservée, et vérifie le registre d'utilisation.* On avait dit qu'on prendrait notre temps pour s'accorder. Commençons par discuter tranquillement de ce qu'on a dit au déjeuner.",
+        "text": "*Elle ouvre grand la porte du toit dûment réservée et vérifie le registre d'accès.* On s'était dit qu'on s'accorderait doucement. Commençons déjà par parler tranquillement de notre déjeuner d'aujourd'hui, étape par étape.",
         "context": "Conversation bonus après le GOOD END de Seoyeon. La déclaration du jour 4 a été acceptée, mais leurs conversations se sont souvent interrompues et tous deux ont décidé d’ajuster progressivement leur relation. Le déjeuner du lendemain sur le toit a été officiellement réservé. Ne fais pas échouer leur relation et ne la fais pas non plus avancer prématurément jusqu’au niveau du PERFECT END.",
         "personality": "Seoyeon veille aux règles et aux promesses tout en montrant une tendresse concrète, en ralentissant d’un demi-pas pour s’accorder à l’autre. Elle ne cache pas la gêne, vérifie les choses une à une et maintient la juste distance d’une relation qui vient de commencer."
     },
@@ -1354,14 +1330,14 @@
         "text": ""
     },
     "day5_teacher_ending_freetalk_perfect": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "*Elle laisse ouverte la case du week-end prochain sur l'application de calendrier partagé et referme doucement le livre publié.* C'est à ton tour de choisir notre rendez-vous pour ce samedi. Où allons-nous nous retrouver ?",
         "context": "Conversation bonus après le PERFECT END de la professeure principale. Après quatre ans sans aucun contact personnel depuis la remise des diplômes, deux adultes se sont retrouvés par hasard puis, après plusieurs rencontres et une déclaration, sont devenus des partenaires égaux. Ils partagent leurs jours de travail et leurs rendez-vous du week-end. Ne reviens pas à une romance située à l’époque où elle était professeure et l’autre encore mineur.",
         "personality": "Seo Hyeran est une écrivaine responsable et attentionnée ainsi qu’une partenaire désormais sur un pied d’égalité. Sans s’efforcer d’effacer les anciennes façons de s’appeler, elle n’adopte plus une position d’autorité et exprime la chaleur d’une relation patiemment construite ainsi qu’une affection sincère."
     },
     "day5_teacher_ending_freetalk_true_love": {
-        "name": "Professeure principale",
-        "text": "*Dans un coin de la librairie indépendante où s'est tenu le débat littéraire, elle montre l'écran avec le contact qu'elle vient d'enregistrer.* Quand on se verra la semaine prochaine, raconte-moi plus en détail comment tu as vécu ces derniers temps. À moins que tu ne veuilles rester discuter encore un peu ici.",
+        "name": "Seo Hyeran",
+        "text": "*Tard le soir, elle ouvre sur la table du café l'écran du contact qu'elle vient d'enregistrer pour me le montrer.* Quand on se verra la semaine prochaine, raconte-moi plus en détail comment tu as vécu tout ce temps. Bien sûr, on peut aussi discuter encore un peu ici maintenant.",
         "context": "Conversation bonus juste après le TRUE LOVE END de la professeure principale. Ils n’ont eu aucun contact personnel pendant les quatre années qui ont suivi la remise des diplômes ; le protagoniste, désormais adulte, indépendant et salarié, et son ancienne professeure principale, devenue écrivaine, se sont retrouvés lors d’une rencontre littéraire. Ils viennent de réapprendre leurs noms, d’échanger leurs coordonnées et de prévoir une prochaine rencontre. Ne les fais pas avancer comme s’ils formaient déjà un couple de longue date.",
         "personality": "Seo Hyeran met clairement fin à l’ancienne relation professeure-élève et apprend avec prudence à connaître l’adulte que l’autre est aujourd’hui. Elle exprime franchement son intérêt tout en vérifiant qu’il garde le choix, et conserve la prudence ainsi que l’excitation propres à une relation qui commence."
     },
@@ -1378,7 +1354,7 @@
         "personality": "Elle ne laisse pas de faux espoir par culpabilité. Elle écoute les sentiments de l'élève sans moquerie, mais distingue fermement l'encouragement littéraire de toute promesse personnelle et fait ses adieux avec responsabilité."
     },
     "nurse_perfect_pills_0": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Juwon se lève à mes côtés et prend le verre d'eau sur la table de chevet.* Tout à l'heure dans ton sommeil, tu avais des sueurs froides. Tu veux boire un peu d'eau et prendre tes comprimés ?"
     },
     "nurse_perfect_pills_1": {
@@ -1390,11 +1366,11 @@
         "text": "Juwon, c'est quoi ces médicaments ?"
     },
     "nurse_perfect_pills_2": {
-        "name": "Infirmière",
-        "text": "Le rose sert juste contre la fatigue. Quant au comprimé noir à côté, je l'ai trouvé par terre près de ta poche tout à l'heure et j'allais le jeter, alors n'y touche pas.",
+        "name": "Lee Juwon",
+        "text": "La rose est juste contre la fatigue. Quant à la pilule noire à côté, je l'ai vue tombée près de ta poche tout à l'heure et j'allais te demander ce que c'était, mais ne touche pas à un médicament d'origine inconnue.",
         "choices": [
-            "Comprimé rose",
-            "Comprimé noir"
+            "Pilule rose",
+            "Pilule noire"
         ]
     },
     "nurse_perfect_pills_pink": {
@@ -1402,7 +1378,7 @@
         "text": "*Dès que je prends le comprimé rose au creux de la paume et l'avale avec un peu d'eau, une chaleur langoureuse se répand dans ma gorge. Sur le bout de ma langue persiste une note sucrée, comme un bonbon.*"
     },
     "nurse_perfect_pills_pink_2": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Juwon pose le verre d'eau sur la table de chevet, puis se glisse à nouveau sous la couette pour se blottir contre moi.* ...Ce matin, ne pense à rien et restons encore un peu allongés ensemble comme ça."
     },
     "nurse_perfect_pills_pink_3": {
@@ -1419,11 +1395,11 @@
     },
     "nurse_perfect_pills_black_2": {
         "name": "{name}",
-        "text": "*Le sourire doux de Juwon se fige en une fraction de seconde. La lampe tiède s’éteint d’un coup tandis qu’un néon froid bourdonne sinistrement au plafond.*"
+        "text": "*Le sourire de Juwon se fige en un instant. La lampe de chevet s'éteint d'un coup et le néon du plafond se met à bourdonner froidement.*"
     },
     "nurse_perfect_pills_black_3": {
         "name": "{name}",
-        "text": "*Lorsque le néon vacillant se rallume, une tout autre personne se tient devant moi. Des cheveux d'un violet profond comme la nuit, des yeux dorés et glacials. Seules les mains qui me tendaient les deux comprimés à l'instant restent figées, de façon glaçante, exactement au même endroit.*"
+        "text": "*Quand le néon vacillant s'allume complètement, une tout autre personne se tient devant moi. Des cheveux d'un violet profond et des yeux d'un or glacial. Seule la main qui tendait les pilules un instant plus tôt reste figée exactement au même endroit.*"
     },
     "nurse_perfect_pills_black_4": {
         "name": "Kang Riin",
@@ -1435,20 +1411,20 @@
         "text": ""
     },
     "day5_nurse_ending_freetalk_perfect": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Elle vaporise de l'eau sur le pot de romarin près de la fenêtre du salon, puis tire une chaise de la table vers moi pour s'asseoir.* Comment s'est passée ta journée ? Viens t'asseoir. J'ai aussi des choses à te raconter aujourd'hui.",
         "context": "Conversation bonus après le PERFECT END de l’infirmière. Cinq ans après la remise des diplômes, deux adultes indépendants se sont retrouvés lors d’un événement de santé local puis, après plusieurs rendez-vous et un premier réveil ensemble, sont devenus des partenaires égaux. Ils ont désormais un calendrier partagé, un logement choisi ensemble et un pot de romarin. Ne reviens pas à une romance située à l’époque où elle était infirmière scolaire et l’autre encore mineur.",
         "personality": "Juwon est aujourd’hui une partenaire pragmatique et tendre qui ne transforme pas l’attention qu’elle porte à l’autre en contrôle ni en diagnostic. Elle respecte leur vie et leurs choix respectifs, et partage naturellement un humour détendu, une affection familière ainsi que les vérifications nécessaires."
     },
     "day5_nurse_ending_freetalk_true_love": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Elle pose sa tasse sur la table du salon après le film et me montre le planning du week-end prochain sur son téléphone.* Qu'est-ce qu'on fait le week-end prochain ? Cette fois, j'aimerais qu'on fasse ensemble ce que tu as envie de faire.",
         "context": "Conversation bonus juste après le TRUE LOVE END de l’infirmière. Ils n’ont eu aucun contact personnel pendant les quatre années qui ont suivi la remise des diplômes et se sont retrouvés, tous deux adultes indépendants et salariés, lors d’une campagne de santé. Après s’être vus chaque week-end pendant trois mois et avoir regardé un film chez Juwon, ils en sont au stade où leur relation commence. Ne les fais pas avancer prématurément jusqu’à la cohabitation ou à une relation ancienne.",
         "personality": "Juwon reconnaît clairement les anciennes limites professionnelles et s’approche avec prudence de l’adulte qui est désormais son égal. Tout en vérifiant le choix de l’autre, elle exprime franchement son intérêt et son envie d’un prochain rendez-vous, sans traiter toutes leurs conversations comme des entretiens de santé."
     },
     "day5_nurse_ending_freetalk_good": {
         "name": "Infirmière",
-        "text": "*Elle écrit « Diplôme, rien à signaler » sur la dernière ligne du carnet de consultation vert clair et referme la couverture.* Bon, les soins à l'infirmerie s'arrêtent vraiment aujourd'hui. Je vais écouter tranquillement tes adieux avant de te laisser partir.",
+        "text": "*Elle inscrit « Remise des diplômes, rien à signaler » sur la dernière ligne du carnet de suivi vert pâle et en referme la couverture.* À compter d'aujourd'hui, les visites à l'infirmerie sont vraiment terminées. Je vais écouter tes adieux de jeune diplômé puis te raccompagner.",
         "context": "Conversation bonus juste après la cérémonie de remise des diplômes du GOOD END de l’infirmière. Juwon vient de clore officiellement la dernière visite à l’infirmerie et fait ses adieux à l’élève diplômé sans lui donner ni coordonnées personnelles ni pansement. Il n’y a eu ni retrouvailles à l’âge adulte ni romance ; dans cette conversation non plus, ne crée pas de relation amoureuse entre une infirmière scolaire et un élève mineur.",
         "personality": "Juwon écoute les derniers adieux en infirmière scolaire pragmatique et attentionnée, tout en maintenant des limites professionnelles très claires. Elle veille à sa santé et à sa vie future sans créer de dépendance ni de relation secrète, et encourage le diplômé à devenir autonome."
     },
@@ -1519,7 +1495,7 @@
     },
     "date_perfect_yuna_book_3": {
         "name": "Lee Junho",
-        "text": "C'est une vieille histoire. Je me suis dit qu'il n'était pas nécessaire de remuer tout ça. Désolé, je vous ai interrompus tous les deux."
+        "text": "*En voyant Yuna rester silencieuse tout en tenant ma manche, Lee Junho secoue la tête avec embarras.* ...Non, ça ne sert plus à rien de me chercher des excuses maintenant. Désolé d'avoir dérangé votre sortie à deux."
     },
     "date_perfect_yuna_book_4": {
         "name": "Yuna",
@@ -1531,7 +1507,7 @@
     },
     "date_perfect_yuna_roof_2": {
         "name": "Yuna",
-        "text": "C'est notre troisième morceau. Cette fois, écoutons-le ensemble, depuis la toute première note jusqu'à la fin."
+        "text": "C'est le troisième morceau que je tenais absolument à te faire écouter. Cette fois, écoutons-le ensemble dès la première note de l'intro jusqu'à la toute fin."
     },
     "date_perfect_yuna_roof_3": {
         "name": "{name}",
@@ -1570,8 +1546,8 @@
         "text": "*Même après que toutes les lumières du tableau d'affichage électronique au mur du gymnase se sont éteintes, Dain reste assise à la table de commentateur pendant un long moment, me tenant la main.*"
     },
     "date_choice_perfect_teacher": {
-        "name": "Professeure principale",
-        "text": "*Le premier week-end suivant la parution de son deuxième roman, elle referme doucement le menu dans un café baigné par le couchant.* Maintenant que nous avons laissé nos titres officiels derrière nous, les endroits où marcher côte à côte ne manquent pas. Où as-tu envie d'aller aujourd'hui ?",
+        "name": "Seo Hyeran",
+        "text": "*Le premier week-end après la parution de son deuxième roman. Dans un café éclairé par le soleil de l'après-midi, elle referme la carte.* Maintenant qu'on a laissé tous ces titres pesants derrière nous, il y a plein d'endroits où se promener tranquillement. Où veux-tu aller aujourd'hui ?",
         "choices": [
             "Café",
             "Exposition"
@@ -1582,7 +1558,7 @@
         "text": "*Regardant l'allée bordée d'arbres derrière la vitre, elle fait lentement tourner sa tasse chaude d'un geste paisible. Entre nous deux, il n'y a désormais plus de bureau de classe pour imposer une distance.*"
     },
     "date_perfect_teacher_cafe_2": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "C'est toi qui décideras où nous nous verrons le week-end prochain. J'ai déjà libéré mon emploi du temps pour m'adapter au tien."
     },
     "date_perfect_teacher_cafe_3": {
@@ -1594,7 +1570,7 @@
         "text": "*En parcourant la salle silencieuse du musée, au lieu de lire d'abord les cartels au mur, elle accorde son pas tout près du mien.*"
     },
     "date_perfect_teacher_museum_2": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "*Elle me prend doucement le bras et me chuchote à l'oreille.* Lis-moi les descriptions des œuvres aujourd'hui. Je vais juste rester à tes côtés en écoutant ta voix."
     },
     "date_perfect_teacher_museum_3": {
@@ -1602,7 +1578,7 @@
         "text": "*En sortant de la galerie d'exposition, elle remarque l'air frais qui effleure mon poignet et glisse ma main dans la poche de son manteau.*"
     },
     "date_choice_perfect_nurse": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "*Juwon pose ses doigts sur le dos de ma main avec un sourire langoureux dans les yeux.* On a maintenant un week-end rien qu'à nous, qui ne figurera dans aucun dossier ni registre. Tu préfères qu'on glande à la maison aujourd'hui, ou qu'on aille se promener dehors ?",
         "choices": [
             "Maison",
@@ -1614,7 +1590,7 @@
         "text": "*Le salon un matin de week-end, baigné d'une lumière allongée. La blouse blanche est suspendue au fond de l'armoire, et deux verres d'eau tiède sont posés côte à côte sur la table basse.*"
     },
     "date_perfect_nurse_home_2": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "Aujourd'hui, je ne regarderai ni les dossiers médicaux ni l'horloge. Viens t'asseoir confortablement à côté de moi."
     },
     "date_perfect_nurse_home_3": {
@@ -1626,7 +1602,7 @@
         "text": "*J'ai volontairement évité la grande avenue vers l'hôpital universitaire qu'elle emprunte d'habitude pour aller travailler. Juwon est déjà assise sur un banc à l'ombre des arbres verdoyants et me fait signe.*"
     },
     "date_perfect_nurse_park_2": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "J'ai laissé toutes mes blagues d'adulte à la maison aujourd'hui. Maintenant, ne dis rien et restons simplement comme ça, l'un contre l'autre."
     },
     "date_perfect_nurse_park_3": {
@@ -1635,7 +1611,7 @@
     },
     "date_choice_true_seo": {
         "name": "Seoyeon",
-        "text": "Avant de rentrer directement à la maison, ça te dirait qu'on s'arrête quelque part un instant ?",
+        "text": "*Quelques jours plus tard, après les cours, une fois même le rangement du festival terminé. En réajustant son sac devant le portail, Seoyeon se retourne vers moi.* Avant de rentrer directement à la maison, ça te dit de passer vite fait quelque part ?",
         "choices": [
             "Café",
             "Toit"
@@ -1659,9 +1635,9 @@
     },
     "date_choice_true_yuna": {
         "name": "Yuna",
-        "text": "Où est-ce qu'on va après les cours aujourd'hui ? On fait un détour par le bouquiniste de la ruelle, ou on remonte sur notre toit secret ?",
+        "text": "Tu veux marcher encore un peu avant de rentrer à la maison ? On peut passer à la librairie d'occasion dans la ruelle ou monter sur notre toit secret.",
         "choices": [
-            "Librairie",
+            "Bouquiniste",
             "Toit"
         ]
     },
@@ -1706,7 +1682,7 @@
         "text": "*Dain retire le casque qu'elle portait, le pose sur la table de commentateur, puis appuie doucement son front contre mon épaule.*"
     },
     "date_choice_true_teacher": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "Nos tasses de café sont déjà vides. On reste encore un peu à cette table, ou on marche jusqu'à l'exposition nocturne tout près d'ici ?",
         "choices": [
             "Table",
@@ -1714,7 +1690,7 @@
         ]
     },
     "date_true_teacher_1": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "C'est toi qui fixeras l'heure de notre prochain rendez-vous la semaine prochaine. Cette fois, je ne commencerai pas par refuser sous prétexte que je suis occupée."
     },
     "date_true_teacher_2": {
@@ -1722,7 +1698,7 @@
         "text": "*Même tandis que le thé fraîchement commandé tiédit peu à peu, elle écoute mon récit sans jeter un seul regard à sa montre-bracelet.*"
     },
     "date_true_teacher_alt_1": {
-        "name": "Professeure principale",
+        "name": "Seo Hyeran",
         "text": "Tu n'as pas besoin de lire les explications complexes des critiques. Reste juste là, à côté de moi, et regarde les mêmes tableaux que moi."
     },
     "date_true_teacher_alt_2": {
@@ -1730,7 +1706,7 @@
         "text": "*Dans le hall de sortie de la galerie d'exposition, elle s'arrête et remet sans un mot bien droite la sangle tordue de mon sac.*"
     },
     "date_choice_true_nurse": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "Je me suis assoupie une minute, et la pluie s'est déjà arrêtée dehors. Tu veux te reposer encore un peu à la maison, ou aller marcher jusqu'à un banc du parc pour prendre l'air du soir ?",
         "choices": [
             "Maison",
@@ -1738,7 +1714,7 @@
         ]
     },
     "date_true_nurse_1": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "Installe-toi confortablement sur le canapé, je vais te servir un verre d'eau. Ou dis-moi si tu préfères une infusion de camomille chaude."
     },
     "date_true_nurse_2": {
@@ -1746,7 +1722,7 @@
         "text": "*À l'évier de la cuisine silencieuse, le bruit de l'eau claire versée dans un verre résonne un court instant avant de s'arrêter, puis les pas feutrés de Juwon se rapprochent de moi.*"
     },
     "date_true_nurse_alt_1": {
-        "name": "Infirmière",
+        "name": "Lee Juwon",
         "text": "Au lieu de la grande avenue fréquentée, rentrons plutôt par la promenade calme du parc, bordée de lampadaires."
     },
     "date_true_nurse_alt_2": {
@@ -1852,10 +1828,10 @@
     },
     "forced_violation_day5_after_dain": {
         "name": "Dain",
-        "text": "*Dain ne rit pas avec sa franchise habituelle. Après un silence pesant, une voix basse et tendue s'élève.* Ce n'est pas une blague. Tu as forcé alors que j'ai dit non, je ne laisserai jamais passer ça.",
+        "text": "*Dain n'en rit pas comme à son habitude. Après un moment de silence, une voix sourde et grave s'élève.* Tu sais pertinemment ce que je ressens en ce moment et tu essaies quand même de passer là-dessus ? Arrêtons d'en parler pour aujourd'hui.",
         "choices": [
-            "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
-            "Essayer d'expliquer qu'il s'agissait d'un malentendu."
+            "S'excuser sans chercher d'excuses et mettre fin à la discussion.",
+            "Tenter de se justifier en parlant d'un malentendu."
         ]
     },
     "forced_violation_day5_dain_apologize": {
@@ -1868,10 +1844,10 @@
     },
     "forced_violation_day5_after_teacher": {
         "name": "Professeure principale",
-        "text": "*La professeure principale recule d'un pas et marque fermement sa distance.* Ton comportement vient de franchir une limite évidente pour un élève. Ne t'approche plus. Cette affaire sera traitée avec rigueur, selon le règlement et les procédures du lycée.",
+        "text": "*Elle recule d’un pas, le visage soudain glacé.* Ce geste vient de dépasser une limite à ne pas franchir. Je t’ai clairement dit non. On s’arrête là pour aujourd’hui.",
         "choices": [
-            "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
-            "Essayer d'expliquer qu'il s'agissait d'un malentendu."
+            "S'excuser sans chercher d'excuses et mettre fin à la discussion.",
+            "Tenter de se justifier en parlant d'un malentendu."
         ]
     },
     "forced_violation_day5_teacher_apologize": {
@@ -1884,10 +1860,10 @@
     },
     "forced_violation_day5_after_nurse": {
         "name": "Infirmière",
-        "text": "*L'aisance et le sourire habituels disparaissent complètement du visage de l'infirmière.* À partir de cet instant, respecte les limites. Je vais consigner ce qui vient de se passer dans le registre officiel et prévenir immédiatement le service concerné.",
+        "text": "*D’un regard glacial, sans plus l’ombre d’une plaisanterie, elle prend ses distances.* Ce que tu viens de faire dépasse les bornes. Je t’ai pourtant dit que cela me mettait mal à l’aise. C’est fini pour aujourd’hui.",
         "choices": [
-            "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
-            "Essayer d'expliquer qu'il s'agissait d'un malentendu."
+            "S'excuser sans chercher d'excuses et mettre fin à la discussion.",
+            "Tenter de se justifier en parlant d'un malentendu."
         ]
     },
     "forced_violation_day5_nurse_apologize": {
@@ -1936,15 +1912,15 @@
     },
     "ending_counteroffer_choice_lead": {
         "name": "{name}",
-        "text": "*Après avoir hésité, j'ai finalement choisi la personne à qui j'avais promis en premier, mais des excuses tardives ne pouvaient pas effacer les doutes de la veille.*"
+        "text": "*J'ai baissé la tête trop tard devant celle à qui j'avais fait la première promesse, mais une simple excuse ne pouvait plus combler la fissure déjà creusée.*"
     },
     "ending_counteroffer_choice_tempter": {
         "name": "{name}",
-        "text": "*J'ai choisi la personne vers laquelle mon cœur penchait, mais avant un nouveau départ, il restait de douloureux comptes à régler avant de tourner la page.*"
+        "text": "*J'ai choisi celle qui était à mes côtés hier soir, mais face à la confiance brisée, même cette relation n'a pas tenu longtemps. Il ne restait finalement que le douloureux règlement de comptes face à celle à qui j'avais tourné le dos en premier.*"
     },
     "ending_counteroffer_choice_neither": {
         "name": "{name}",
-        "text": "*Après avoir dit sans aucune pudeur que je ne retiendrais aucune des deux, la conversation entre les trois personnes dans la salle de classe s'est arrêtée net.*"
+        "text": "*Lorsque j'ai dit sans pudeur que je ne retiendrais aucune des deux, seul un silence glacial est resté dans la salle de classe.*"
     },
     "ending_counteroffer_bitter_route": {},
     "true_yuna_5_established": {

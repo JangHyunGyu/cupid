@@ -41,12 +41,9 @@
     },
     "tour_seo_8": {
         "name": "Seoyeon",
-        "text": "Dis, la forme ressemble pas mal à la clé du toit, non ? Le bout n'a juste pas de vrais crans. *Seoyeon sort de sa poche un porte-clés en métal argenté et le pose sur sa paume pour me le montrer.*"
+        "text": "Dis, ça ressemble beaucoup à la clé du toit, tu ne trouves pas ? Même s'il n'y a pas de vraies crans taillés au bout. Tiens, c'est pour toi. *Seoyeon sort un porte-clés argenté de sa poche et le dépose dans ma paume.*"
     },
-    "tour_seo_9": {
-        "name": "Seoyeon",
-        "text": "Tiens, c'est à toi."
-    },
+    "tour_seo_9": {},
     "tour_seo_10": {
         "name": "{name}",
         "text": "...Ce n'est pas une vraie clé du toit."
@@ -81,11 +78,11 @@
     },
     "tour_yuna_1": {
         "name": "{name}",
-        "text": "*Le long de la fenêtre de l'annexe silencieuse, le soleil paresseux de l'après-midi s'étire. Le vieux canapé de velours et l'odeur de poussière du vieux papier m'enveloppent, exactement comme le premier jour.*"
+        "text": "*Le soleil de l'après-midi s'étire longuement près de la fenêtre. Le vieux canapé en velours et l'odeur du papier ancien sont restés identiques au premier jour.*"
     },
     "tour_yuna_1b": {
         "name": "{name}",
-        "text": "*Sur le vieux canapé de l'annexe, celui où nous lisions épaule contre épaule, la lumière claire de l'après-midi se pose, douce.*"
+        "text": "*Le soleil de l'après-midi éclaire chaleureusement le vieux canapé où nous nous sommes assis côte à côte pour lire.*"
     },
     "tour_yuna_2": {
         "name": "Yuna",
@@ -93,7 +90,7 @@
     },
     "tour_yuna_3": {
         "name": "{name}",
-        "text": "*Je m'assois à côté de Yuna, et le bout de nos épaules se touche, tout doucement.* C'est bizarre. Dès qu'on passe cette porte, le bruit de la fête, sur le terrain, s'éloigne d'un coup."
+        "text": "*Lorsque je m'assieds à côté de Yuna, le bord de mon épaule effleure doucement la sienne.* C'est curieux. Dès qu'on ferme cette porte derrière soi, le bruit du terrain de sport s'éloigne comme par magie."
     },
     "tour_yuna_4": {
         "name": "Yuna",
@@ -129,16 +126,13 @@
     },
     "tour_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Sans pouvoir détacher les yeux du coin du carnet posé entre mes mains, elle reprend doucement son souffle.* ...Évidemment. Cette place, je te la gardais depuis le début. ...J'ai parlé un peu plus que d'habitude aujourd'hui."
+        "text": "*Incapable de détacher le regard du coin du carnet qu'elle m'a tendu, elle reprend doucement son souffle.* ...Évidemment. C'est une place que j'avais gardée libre pour toi depuis le tout début."
     },
     "tour_yuna_end": {
         "name": "Yuna",
         "text": "Si tu tombes sur des phrases bizarres en lisant, ne ris pas trop. ...Mais c'est vrai que c'est à toi en tout premier que je voulais montrer cette fin."
     },
-    "tour_yuna_end_2": {
-        "name": "{name}",
-        "text": "*Yuna se tait et baisse les yeux sur le carnet entre mes mains. Au-delà de la lucarne entrouverte, la rumeur de la fête reste lointaine, et le calme règne dans l'annexe.*"
-    },
+    "tour_yuna_end_2": {},
     "tour_dain_1_check": {
         "name": "{name}",
         "text": "*Je me dirige vers le gymnase, plein de l'énergie de la pause déjeuner.*"
@@ -185,7 +179,7 @@
     },
     "tour_dain_11": {
         "name": "{name}",
-        "text": "*Le ballon de volley posé au sol roule lentement le long de la ligne de fond blanche. Jusqu'à ce que Dain sorte les mots qu'elle garde en elle, je reste à côté, sans la presser.*"
+        "text": "*Le ballon de volley posé au sol roule lentement le long de la ligne blanche. Sans la presser, j'attends ce qu'elle va dire ensuite.*"
     },
     "tour_dain_11_b": {
         "name": "Dain",
@@ -201,11 +195,11 @@
     },
     "tour_dain_end": {
         "name": "Dain",
-        "text": "*Dain relève la tête, me regarde droit dans les yeux et sourit, lumineuse.* Évidemment. Maintenant, même hors du terrain, je suis plus toute seule, plantée là."
+        "text": "*Dain relève la tête, me regarde droit dans les yeux et sourit avec éclat.* Évidemment. Maintenant, même en dehors du terrain, je ne suis plus toute seule."
     },
     "tour_dain_freetalk": {
         "name": "Dain",
-        "text": "*Elle ramasse le ballon de volley qui avait roulé sur le côté, le cale de nouveau sous son bras et fait un demi-pas vers moi.* C'est un jour de fête, alors asseyons-nous encore un peu ici pour discuter avant de partir. Il nous reste encore plein de choses à nous dire."
+        "text": "*Elle ramasse le ballon de volley qui s'était arrêté sur le côté et le cale de nouveau sous son bras.* Puisque c'est le festival aujourd'hui, restons encore un petit moment assis ici avant le début de la suite."
     },
     "tour_dain_end_2": {
         "name": "{name}",
@@ -218,7 +212,7 @@
     },
     "tour_co_event_2": {
         "name": "{name}",
-        "text": "*Sur le dossier d'une chaise vide, un gilet de bénévole abandonné pend mollement. Personne ne dit à voix haute à qui était cette place.*"
+        "text": "*Une chasuble d'organisateur du festival pend toute seule sur le dossier d'une chaise vide. Alors que j'allais passer devant sans raison, je finis par détourner mes pas.*"
     },
     "tour_co_seo_1": {
         "name": "{name}",
@@ -242,7 +236,7 @@
     },
     "tour_co_yuna_3": {
         "name": "{name}",
-        "text": "*Le soleil de l'après-midi, passé par l'interstice de la fenêtre, s'étire jusqu'à la place vide à côté de moi. Yuna ne réduit pas la distance vers moi, jusqu'au bout.*"
+        "text": "*La lumière du soleil qui filtre par l'ouverture de la fenêtre s'étire jusqu'à la place vide à côté de moi, et pourtant Yuna ne vient finalement pas s'asseoir.*"
     },
     "tour_co_dain_1": {
         "name": "{name}",
@@ -274,7 +268,7 @@
     },
     "tour_seo_event_5": {
         "name": "Seoyeon",
-        "text": "*Jusqu'à ce que la silhouette de Haeun disparaisse au coin du bâtiment principal, Seoyeon reste immobile, son presse-papiers baissé, à la regarder courir.* ...C'est vrai. Le monde ne va pas s'écrouler parce qu'une tâche ne passe pas directement entre mes mains."
+        "text": "*Son porte-bloc baissé, Seoyeon regarde calmement Haeun s'éloigner en courant jusqu'à ce qu'elle tourne au coin du bâtiment principal.* ...Oui. Le monde ne va pas s'écrouler si je ne gère pas une tâche moi-même."
     },
     "tour_yuna_event_1": {
         "name": "{name}",
@@ -286,7 +280,7 @@
     },
     "tour_yuna_event_broken": {
         "name": "{name}",
-        "text": "*Dans un coin du panneau d'exposition du club littéraire, il ne reste toujours que les traces vides des punaises. Yuna passe devant sans un mot et repart la première vers le canapé de l'annexe.*"
+        "text": "*Dans un coin du panneau d'affichage du club de littérature, il ne reste toujours que des traces vides de punaises. En passant devant, Yuna jette un coup d'œil vers moi et murmure à voix basse.* ...Je ne l'ai pas affiché sur le panneau. Mais je ne veux pas te le cacher à toi. *Sur ces mots, Yuna repart la première vers le canapé de l'annexe.*"
     },
     "tour_yuna_event_2": {
         "name": "{name}",
@@ -331,16 +325,16 @@
     },
     "tour_seo_affinity_60": {
         "name": "Seoyeon",
-        "text": "Quand les événements de l'après-midi seront finis, passons aussi par le toit, un moment. Aujourd'hui, je monterai t'attendre avant que tu arrives."
+        "text": "Une fois les animations de l'après-midi terminées sans souci, ça te dirait d'aller prendre un peu l'air du soir ? Te voir aujourd'hui m'a vraiment apaisée."
     },
     "tour_yuna_affinity_check": {},
     "tour_yuna_affinity_80": {
         "name": "Yuna",
-        "text": "Quand l’agitation du festival sera retombée, j’ai un autre livre à te recommander. On en parlera après la journée."
+        "text": "Quand le festival sera fini et que tout sera plus calme, il y a un livre que je veux absolument te montrer en premier. Je te le sortirai tranquillement plus tard."
     },
     "tour_yuna_affinity_60": {
         "name": "Yuna",
-        "text": "Passe me voir un moment cet après-midi avant d’aller ailleurs. J’ai quelque chose à te dire."
+        "text": "On pourra se voir un moment après les animations de cet après-midi, n'est-ce pas ? Il y a quelque chose que je veux absolument te dire."
     },
     "tour_dain_affinity_check": {},
     "tour_dain_affinity_80": {
@@ -349,7 +343,7 @@
     },
     "tour_dain_affinity_60": {
         "name": "Dain",
-        "text": "Dès que le programme de cet après-midi se termine, viens me voir en premier, d’accord ? On se fera une vraie revanche."
+        "text": "Quand le programme de l'après-midi sera fini, tu viens me voir en premier, d'accord ? On sortira s'amuser dehors ensemble, ailleurs qu'au gymnase."
     },
     "tour_seo_skip": {},
     "tour_yuna_skip": {},
@@ -376,15 +370,15 @@
     },
     "day5_haeun_explain_choice": {
         "name": "{name}",
-        "text": "*Surprise, Haeun retire vite la main de son bracelet et se retourne. Dans l'air qui s'est étrangement figé, je prends la parole le premier.*",
+        "text": "*Surprise, Haeun lâche aussitôt le bracelet et se retourne. Dans l'atmosphère bizarrement figée, je prends la parole en premier.*",
         "choices": [
-            "Présenter Haeun",
-            "Remettre l'explication à plus tard"
+            "Expliquer la situation",
+            "Différer l'explication"
         ]
     },
     "day5_haeun_explain_open": {
         "name": "{name}",
-        "text": "*J'explique calmement que c'est Haeun, qui aide au travail du conseil des élèves, et qu'en portant ensemble la caisse de documents jusqu'à la salle radio, le fermoir de son bracelet s'était pris dans le bouton de ma manche, et qu'on était en train de le défaire. Le regard d'en face reste fixé sur le bout de nos manches, là où elles se touchaient.*"
+        "text": "*J'explique calmement qu'en portant des cartons de documents vers la salle de diffusion, le fermoir du bracelet de Haeun s'est accroché au bouton de ma manche et que je l'aidais juste à le détacher. Le regard en face reste posé sur nos poignets tout près l'un de l'autre.*"
     },
     "day5_haeun_explain_delay": {
         "name": "{name}",
@@ -392,11 +386,11 @@
     },
     "day5_haeun_defends": {
         "name": "Haeun",
-        "text": "C'est moi qui lui ai demandé un coup de main en premier. *Haeun rapproche la caisse de dossiers contre ses pieds.* Il n'y a vraiment rien qui prête à malentendu. ...Vraiment rien, alors pourquoi est-ce que ça sonne comme une excuse maladroite quand c'est moi qui le dis ?"
+        "text": "C'est moi qui ai demandé de l'aide en premier. *Haeun ramène le carton de documents près de ses pieds.* Il n'y a vraiment rien à mal interpréter. ...Euh, mais pourquoi est-ce qu'en le disant moi-même ça sonne encore plus comme une excuse ?"
     },
     "day5_haeun_waver_1": {
         "name": "Haeun",
-        "text": "*Lorsque l'annonce diffusée par les haut-parleurs s'apaise, elle se mordille légèrement la lèvre.* Ce que j'avais dit avant — que je vous encourageais tous les deux — me reste coincé dans la gorge. Je vais juste continuer à faire comme si de rien n'était et tout garder pour moi."
+        "text": "*Lorsque la diffusion dans les haut-parleurs s'apaise, elle se mordille légèrement la lèvre.* Ce que j'avais dit avant pour vous encourager tous les deux me reste sur le cœur. J'ai essayé de faire comme si de rien n'était, mais je n'y arrive pas."
     },
     "day5_haeun_waver_choice": {
         "name": "Haeun",
@@ -459,7 +453,7 @@
     },
     "day5_haeun_seoyeon_escalation": {
         "name": "Seoyeon",
-        "text": "Vous êtes donc assez proches pour vous demander un service sans façons. *Seoyeon se tourne vers moi, le regard calme, mais froid.* Pas la version de Haeun. Dis-le-moi en face. Depuis quand vous êtes aussi proches, tous les deux ?"
+        "text": "Je comprends que c'était une course. *Seoyeon me regarde d'un œil calme mais glacial.* Mais la distance entre vous deux tout à l'heure et l'expression de Haeun n'avaient rien d'une simple course."
     },
     "day5_haeun_seoyeon_escalation_delay": {
         "name": "Seoyeon",
@@ -467,7 +461,7 @@
     },
     "day5_haeun_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
-        "text": "*Seoyeon me presse de répondre sans relâcher son regard ferme.* Rien qu'à voir vos visages, on dirait tout sauf une simple commission. Arrête de tourner autour et explique ce qui s'est vraiment passé.",
+        "text": "*Sans adoucir son regard figé, Seoyeon me fixe.* Rien qu'à voir vos têtes, ce n'était pas une petite course anodine. Ne tourne pas autour du pot et dis la vérité.",
         "groupLocation": "Couloir devant la salle radio pendant la fête de l’école",
         "context": "Haeun et le protagoniste ont porté des documents à la salle radio. L’autre personne a vu Haeun se pencher pour dégager le fermoir de son bracelet du bouton de sa manche. Haeun l’a défendu en disant qu’elle lui demandait facilement de l’aide, aggravant le malentendu sur leur relation. L’affinité de l’autre personne a déjà baissé de 15 points, ou de 20 si l’explication a été différée. Il n’y a eu ni romance ni activité sexuelle entre Haeun et le protagoniste.",
         "personality": "L’autre personne demande une explication avec sa voix propre et selon son affinité actuelle. Être première en affinité ne prouve ni couple ni promesses antérieures. Haeun reste polie, rapporte uniquement ce qu’elle a vu et ne parle pas des sentiments du protagoniste à sa place. Laisse-lui la place de répondre ; ses explications peuvent dissiper ou entretenir le malentendu. Ne résous pas tout dès le début et ne transforme pas les soupçons en trahison avérée. Ne répète pas la pénalité initiale ; note uniquement les effets de la contribution actuelle. Note l’affinité de Haeun exactement comme dans une conversation personnelle : une explication sincère sans rejeter la faute sur Haeun vaut +2, et prendre concrètement soin de sa position délicate ou de son inquiétude après l’avoir défendu vaut jusqu’à +3.",
@@ -485,7 +479,7 @@
     },
     "day5_haeun_yuna_escalation": {
         "name": "Yuna",
-        "text": "*Yuna enroule le fil de l'écouteur qu'elle vient de retirer et le glisse dans la poche de son uniforme.* Que tu aies aidé à transporter les documents, je comprends. Mais vous deux, aussi proches, c'est la première fois que je le vois. ...Je veux aussi l'entendre de toi."
+        "text": "*Yuna enroule le fil de l'écouteur qu'elle vient de retirer et le glisse dans la poche de son uniforme.* J'ai compris que tu l'as aidée à porter les documents. Mais c'est la première fois que je vous vois aussi proches l'un de l'autre."
     },
     "day5_haeun_yuna_escalation_delay": {
         "name": "Yuna",
@@ -493,7 +487,7 @@
     },
     "day5_haeun_yuna_group_talk": {
         "name": "Yuna · Haeun",
-        "text": "*Yuna me regarde sans ciller et demande à voix basse.* Dire que ce n'était qu'une course ne suffit pas à me convaincre. Ne cache rien et dis-moi s'il n'y a vraiment rien d'autre entre vous deux.",
+        "text": "*Yuna me fixe d'un regard inébranlable.* Dire que le bracelet s'est juste accroché me laisse tout de même un doute. Il ne s'agissait pas d'autre chose entre vous deux, n'est-ce pas ?",
         "groupLocation": "Couloir devant la salle radio pendant la fête de l’école",
         "context": "Haeun et le protagoniste ont porté des documents à la salle radio. L’autre personne a vu Haeun se pencher pour dégager le fermoir de son bracelet du bouton de sa manche. Haeun l’a défendu en disant qu’elle lui demandait facilement de l’aide, aggravant le malentendu sur leur relation. L’affinité de l’autre personne a déjà baissé de 15 points, ou de 20 si l’explication a été différée. Il n’y a eu ni romance ni activité sexuelle entre Haeun et le protagoniste.",
         "personality": "L’autre personne demande une explication avec sa voix propre et selon son affinité actuelle. Être première en affinité ne prouve ni couple ni promesses antérieures. Haeun reste polie, rapporte uniquement ce qu’elle a vu et ne parle pas des sentiments du protagoniste à sa place. Laisse-lui la place de répondre ; ses explications peuvent dissiper ou entretenir le malentendu. Ne résous pas tout dès le début et ne transforme pas les soupçons en trahison avérée. Ne répète pas la pénalité initiale ; note uniquement les effets de la contribution actuelle. Note l’affinité de Haeun exactement comme dans une conversation personnelle : une explication sincère sans rejeter la faute sur Haeun vaut +2, et prendre concrètement soin de sa position délicate ou de son inquiétude après l’avoir défendu vaut jusqu’à +3.",
@@ -511,7 +505,7 @@
     },
     "day5_haeun_dain_escalation": {
         "name": "Dain",
-        "text": "*Dain tourne brusquement les yeux de Haeun vers moi.* Pas Haeun. Toi, dis-le. Tu l'aidais vraiment juste pour le conseil des élèves ?"
+        "text": "*Dain plisse les yeux en regardant tour à tour Haeun et mon poignet.* J'ai compris que ça s'est accroché en portant des cartons, d'accord, mais l'ambiance entre vous deux n'a rien d'une simple course, tu sais ?"
     },
     "day5_haeun_dain_escalation_delay": {
         "name": "Dain",
@@ -519,7 +513,7 @@
     },
     "day5_haeun_dain_group_talk": {
         "name": "Dain · Haeun",
-        "text": "*Dain croise les bras et plisse les yeux.* Je ne suis pas aveugle, ça crève les yeux qu'il y a un truc bizarre entre vous. Dis-moi honnêtement pourquoi vous étiez collés comme ça.",
+        "text": "*Dain croise les bras et penche la tête.* Je ne suis pas idiote, et ça saute aux yeux qu'il y a une ambiance bizarre. Dis-moi honnêtement pourquoi vous étiez tous les deux si crispés.",
         "groupLocation": "Couloir devant la salle radio pendant la fête de l’école",
         "context": "Haeun et le protagoniste ont porté des documents à la salle radio. L’autre personne a vu Haeun se pencher pour dégager le fermoir de son bracelet du bouton de sa manche. Haeun l’a défendu en disant qu’elle lui demandait facilement de l’aide, aggravant le malentendu sur leur relation. L’affinité de l’autre personne a déjà baissé de 15 points, ou de 20 si l’explication a été différée. Il n’y a eu ni romance ni activité sexuelle entre Haeun et le protagoniste.",
         "personality": "L’autre personne demande une explication avec sa voix propre et selon son affinité actuelle. Être première en affinité ne prouve ni couple ni promesses antérieures. Haeun reste polie, rapporte uniquement ce qu’elle a vu et ne parle pas des sentiments du protagoniste à sa place. Laisse-lui la place de répondre ; ses explications peuvent dissiper ou entretenir le malentendu. Ne résous pas tout dès le début et ne transforme pas les soupçons en trahison avérée. Ne répète pas la pénalité initiale ; note uniquement les effets de la contribution actuelle. Note l’affinité de Haeun exactement comme dans une conversation personnelle : une explication sincère sans rejeter la faute sur Haeun vaut +2, et prendre concrètement soin de sa position délicate ou de son inquiétude après l’avoir défendu vaut jusqu’à +3.",
@@ -537,7 +531,7 @@
     },
     "day5_haeun_teacher_escalation": {
         "name": "Professeure principale",
-        "text": "*Elle raffermit sa prise sur son dossier.* Ce n'est pas à Haeun de te couvrir. S'il s'agit de matériel pour la salle de diffusion, il faut l'apporter à l'heure : explique-moi toi-même pourquoi vous traîniez ici."
+        "text": "*Elle réajuste sa prise sur le dossier.* Si ce sont des fournitures pour la salle de diffusion, il faudrait les apporter à l'heure ; pourquoi aviez-vous tous les deux l'air si crispés au milieu du couloir ?"
     },
     "day5_haeun_teacher_escalation_delay": {
         "name": "Professeure principale",
@@ -563,7 +557,7 @@
     },
     "day5_haeun_nurse_escalation": {
         "name": "Infirmière",
-        "text": "*Son sourire s'efface des lèvres.* Ne fais pas comme si je devais l'apprendre par Haeun : tu veux bien me le dire toi-même ? Comme tu donnes l'impression de cacher quelque chose depuis tout à l'heure, j'ai encore plus besoin de vérifier."
+        "text": "*L'infirmière plisse les yeux en les observant tous les deux.* J'ai bien vu le bracelet accroché tout à l'heure. Mais personne n'est blessé, alors pourquoi avez-vous l'air si troublés et crispés ?"
     },
     "day5_haeun_nurse_escalation_delay": {
         "name": "Infirmière",
@@ -617,7 +611,7 @@
     },
     "day5_haeun_concern_seoyeon_escalation_delay": {
         "name": "Seoyeon",
-        "text": "Ce n'est pas une chose qu'on peut simplement passer sous silence. *Seoyeon me regarde droit dans les yeux, inflexible.* Puisque Haeun est là, mettons les choses au clair tout de suite."
+        "text": "Ce n'est pas quelque chose qu'on peut simplement balayer sous le tapis. *Seoyeon me regarde droit dans les yeux sans fléchir.* Comme Haeun est là, mettons les choses au clair ici et maintenant avant de continuer."
     },
     "day5_haeun_concern_seoyeon_group_talk": {
         "name": "Seoyeon · Haeun",
@@ -729,7 +723,7 @@
     },
     "day5_haeun_concern_nurse_arrival": {
         "name": "Infirmière",
-        "text": "*L'infirmière observe le visage fermé de Haeun, puis croise mon regard.* Qu'une cadette se soit sentie mal à l'aise en parlant, je ne peux pas le prendre à la légère. Il faut que j'entende ta version aussi."
+        "text": "*Après avoir observé le visage crispé de Haeun, l'infirmière plonge son regard dans le mien.* Haeun m'a dit s'être sentie mal à l'aise en parlant avec toi, je ne peux pas laisser passer ça. Il faut que j'entende ta version aussi."
     },
     "day5_haeun_concern_nurse_escalation": {
         "name": "Infirmière",

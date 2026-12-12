@@ -1,12 +1,9 @@
 {
     "night3_start": {
         "name": "{name}",
-        "text": "*周五晚上。筋疲力尽地回到家，我把包挂在椅背上。*"
+        "text": "*回到家把书包挂好，我在床边坐下。用指尖轻点亮扣在床头的手机屏幕。*"
     },
-    "night3_start_2": {
-        "name": "{name}",
-        "text": "*房间里只亮着一盏台灯，我把反扣在桌上的手机翻过来点亮屏幕。*"
-    },
+    "night3_start_2": {},
     "night3_cheat_start_check": {},
     "night3_faithful_check": {
         "name": "{name}",
@@ -46,7 +43,7 @@
     },
     "night3_faithful_msg_dain_1": {
         "name": "多因",
-        "text": "喂，要是想问我膝盖好不好，别用消息打发，明天早上亲自来问哈哈"
+        "text": "喂，你要是打算问我膝盖没事吧，别拿发消息糊弄过去，明天见面当面问我哈哈哈"
     },
     "night3_faithful_msg_dain_2": {
         "name": "多因",
@@ -58,24 +55,18 @@
     },
     "night3_dream_1": {
         "name": "{name}",
-        "text": "*躺在床上，我又一次拿起手机。放学后并肩平复呼吸时的那份距离感，在指尖依然鲜明。*"
+        "text": "*躺在床上望着天花板。今天近距离面对过的神情与温度，此刻还留有余韵。*"
     },
-    "night3_dream_2_b": {
-        "name": "{name}",
-        "text": "*我把手机放到枕边。脑子里反复斟酌着明天早上面对面要开口的第一句话，怎么也睡不着。*"
-    },
+    "night3_dream_2_b": {},
     "night3_faithful_reflect_1": {
         "name": "{name}",
         "text": "*睡前，我在相册最深处翻出以前学校时素晶的照片，长按了下去。*"
     },
     "night3_faithful_reflect_2_b": {
         "name": "{name}",
-        "text": "*屏幕弹出“确定要删除这张照片吗？”的确认框，拇指悬在删除键上方停住了。*"
+        "text": "*弹出“确定要删除这张照片吗？”的确认框，我的拇指停住了。曾布满素晶课桌的涂鸦，以及那些我扭过头去的清晨一幕幕掠过心头。*"
     },
-    "night3_faithful_reflect_2_c": {
-        "name": "{name}",
-        "text": "*脑海里闪过写满涂鸦的素晶课桌，还有那些我转开视线的早晨。*"
-    },
+    "night3_faithful_reflect_2_c": {},
     "night3_faithful_reflect_2_d": {
         "name": "{name}",
         "text": "*我在确认框上点了取消。删掉一张照片，也抹不去我当年逃避的事实。*"
@@ -88,10 +79,7 @@
         "name": "{name}",
         "text": "*没能对素晶说出口的道歉，这辈子再也递不到她面前了。所以至少对现在留在身旁的人，别再隐瞒了。*"
     },
-    "night3_faithful_reflect_4": {
-        "name": "{name}",
-        "text": "*在新文件夹里，一张照片安静地落了下来。*"
-    },
+    "night3_faithful_reflect_4": {},
     "night3_faithful_reflect_4_b": {},
     "night3_faithful_reflect_4_c": {},
     "night3_reflect_end_check": {},
@@ -105,7 +93,7 @@
     },
     "night3_dream_seo_bonus": {
         "name": "{name}",
-        "text": "*闭上眼，脑海里最先浮现出学生会室的夕阳、贴在我小臂上书妍发烫的额头，还有那微微敞开的衬衫衣领。*"
+        "text": "*一闭上眼，夕阳染红的学生会室里书妍贴在我手臂上的额头和微乱的衬衫领口最先浮现出来。*"
     },
     "night3_dream_yuna_bonus": {
         "name": "{name}",
@@ -117,7 +105,7 @@
     },
     "night3_cheat_msg_2": {
         "name": "书妍",
-        "text": "别对多因和由娜那样笑，只对我一个人笑，不行吗？"
+        "text": "就不能不对别人，只对我一个人那样笑吗？"
     },
     "night3_cheat_msg_3": {
         "name": "书妍",
@@ -133,11 +121,11 @@
     },
     "night3_cheat_msg_4_b": {
         "name": "由娜",
-        "text": "我也受不了，其他人也受不了，被并排摆成你的一个选项。"
+        "text": "不管是我还是其他人，都受不了并排摆在你的天平上被权衡。"
     },
     "night3_cheat_msg_5": {
         "name": "由娜",
-        "text": "明天想清楚只去找哪一个人，再过来。"
+        "text": "明天到底只去见哪一个人，明确决定好了再说"
     },
     "night3_cheat_msg_6": {
         "name": "由娜",
@@ -149,15 +137,15 @@
     },
     "night3_cheat_msg_7": {
         "name": "由娜",
-        "text": "我知道你已读不回。明天一早我会第一个拦住你。 *照亮昏暗房间的由娜的消息让我移不开眼。*"
+        "text": "我知道你现在已经看了却不回消息。明天早上我第一个就要确认你的回答。*我盯着照亮昏暗房间的由娜的消息，视线怎么也挪不开。*"
     },
     "night3_nightmare_1": {
         "name": "{name}",
-        "text": "*躺在昏暗房间的床上，心跳却剧烈得让人合不上眼，只有冰冷的屏幕微光映在掌心。*"
+        "text": "*在关了灯的房间里躺上床，却怎么也睡不着。只有亮着的手机屏幕光晕在掌心散开。*"
     },
     "night3_nightmare_2_b": {
         "name": "{name}",
-        "text": "*我用发颤的拇指重新点开书妍的聊天框。在那句放下全部自尊的“求你，拜托了。”上方，叠映出她湿润的眼神，紧接着又跳出一条新消息。*"
+        "text": "*我重新点开书妍的聊天窗口。正低头看着那句短短的“求你了”，屏幕下方忽然弹出了新消息。*"
     },
     "night3_nightmare_3": {
         "name": "书妍",
@@ -169,7 +157,7 @@
     },
     "night3_nightmare_4": {
         "name": "{name}",
-        "text": "*“别躲开我的眼睛。只答应我这一件。”简短的气泡背后，由娜那双仿佛能看穿人心的绯红眼瞳在黑暗中清晰浮现。*"
+        "text": "*“别躲开我的视线。只答应我这一点。”看着这短短的一句话，白天直直盯着我的由娜的眼神浮现出来，我索性按灭了屏幕。*"
     },
     "night3_nightmare_4_b": {
         "name": "{name}",
@@ -192,45 +180,30 @@
             "决定先和多因谈"
         ]
     },
-    "night3_nightmare_seo": {
-        "name": "{name}",
-        "text": "*我在书妍的输入框里打上“对不起，明天早上我第一个来见你，当面说。”然后把发抖的拇指放上发送键。*"
-    },
-    "night3_nightmare_yuna": {
-        "name": "{name}",
-        "text": "*在由娜的输入框里敲下“明天我绝不会躲开，会先走到你面前。”之后，光标在最后一个字后面急促闪烁。*"
-    },
-    "night3_nightmare_dain": {
-        "name": "{name}",
-        "text": "*我在多因的输入框里打下“抱歉让你一个人胡思乱想。明天一早就跟你说。”拇指停在发送键上方没有按下去。*"
-    },
+    "night3_nightmare_seo": {},
+    "night3_nightmare_yuna": {},
+    "night3_nightmare_dain": {},
     "night3_nightmare_end": {
         "name": "{name}",
         "text": "*输入框里写下的最后那一句，到底还是没发出去。*"
     },
-    "night3_nightmare_end_3": {
-        "name": "{name}",
-        "text": "*凌晨三点后仍未入睡，我关闭了即时通讯应用，将大拇指放在相册里素晶的照片上。*"
-    },
+    "night3_nightmare_end_3": {},
     "night3_cheat_reflect_2": {
         "name": "{name}",
         "text": "*去年春游合影里的素晶正对着镜头笑得明媚灿烂，唯独站在旁边的我别别扭扭地把视线移向别处。*"
     },
     "night3_cheat_reflect_3_c": {
         "name": "{name}",
-        "text": "*我慢慢往下翻看消息列表。在重叠约定留下的每一个名字旁，都嵌着一道各不相同的伤痕。*"
+        "text": "*我慢慢浏览着消息列表。在每一个只留下已读标记的聊天框里，今天我说过的那些话都原封不动地挂在上面。*"
     },
     "night3_cheat_reflect_3_d": {
         "name": "敏秀",
         "text": "*这时，屏幕上方弹出敏秀发来的一条短消息。* 怕了就往后拖，也不会自己消失。"
     },
-    "night3_cheat_reflect_3_e": {
-        "name": "{name}",
-        "text": "*我从第一行起平静地把留下的聊天记录重读一遍。这一次，哪一个窗口我都没有匆忙关掉。*"
-    },
+    "night3_cheat_reflect_3_e": {},
     "night3_cheat_reflect_5": {
         "name": "{name}",
-        "text": "*把没能发出的输入框空着，我反手扣下手机。我不打算用寥寥几行字糊弄过去，等天亮了就当面给出答复。*"
+        "text": "*我留着未发送的回复文字没动，把手机扣在桌上。我不打算靠短短几行字敷衍过去，等天亮了就当面站到她们面前亲口回答。*"
     },
     "night3_nightmare_end_4": {
         "name": "{name}",
@@ -238,7 +211,7 @@
     },
     "night3_end": {
         "name": "{name}",
-        "text": "*窗外夜色深沉，周五的夜晚正慢慢落幕。我把手机扣放在枕边，等待着即将到来的周末清晨，轻轻合上双眼。*"
+        "text": "*窗外已经彻底暗了下来。我把手机扣放在枕边，等待着明天清晨的到来，闭上了眼睛。*"
     },
     "forced_violation_day3_after_seoyeon": {
         "name": "书妍",
@@ -335,5 +308,30 @@
     "forced_violation_day3_nurse_excuse": {
         "name": "保健老师",
         "text": "*声音冷冷地沉下去。* 拿误会来搪塞，刚才的事就会变吗？我都明确说过不愿意了，还是无视的那个人是你吧。"
+    },
+    "night3_cheat_insufficient_dates": {},
+    "night3_nightmare_seo_promised": {
+        "name": "{name}",
+        "text": "*我在书妍的输入框里打下“抱歉，明天一早我就第一个当面跟你说”，随后把发抖的拇指悬在了发送键上。*"
+    },
+    "night3_nightmare_seo_unpromised": {
+        "name": "{name}",
+        "text": "*虽说和书妍没约过周末，可今天白天她受伤的神情一直牵动着我。我下定决心，明天一定要先好好听书妍把话说完。*"
+    },
+    "night3_nightmare_yuna_promised": {
+        "name": "{name}",
+        "text": "*在由娜的输入框里敲下“明天我绝不躲避，会第一个来见你”后，光标在最后一个字后面急促地闪烁着。*"
+    },
+    "night3_nightmare_yuna_unpromised": {
+        "name": "{name}",
+        "text": "*虽然没给过由娜周末的答复，但今天白天她悄悄躲开目光的样子总让我放心不下。我想明天也得把和由娜之间拧上的结解开。*"
+    },
+    "night3_nightmare_dain_promised": {
+        "name": "{name}",
+        "text": "*我在多因的输入框里写下“抱歉让你一个人胡思乱想。明天一早就跟你说。”拇指在发送键上方停住了。*"
+    },
+    "night3_nightmare_dain_unpromised": {
+        "name": "{name}",
+        "text": "*虽然没有和多因约过周末，可今天白天她紧绷的表情总在脑海里晃。我打定主意明天先好好向多因道个歉。*"
     }
 }

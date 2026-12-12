@@ -71,7 +71,7 @@ test('negative affinity uses a dedicated line instead of the default greeting', 
         ['hidden_homeroom_d5_skip', 'Teacher', 'hidden_homeroom_d5_neg', 'hidden_homeroom_d5_low'],
         ['hidden_nurse_d5_skip', 'Nurse', 'hidden_nurse_d5_neg', 'hidden_nurse_d5_low'],
 
-        ['confess_seo_yes_7', 'Seoyeon', 'confess_seo_yes_neg', 'confess_seo_yes_low_1'],
+        ['confess_seo_yes_5', 'Seoyeon', 'confess_seo_yes_neg', 'confess_seo_yes_low_1'],
         ['morning5_mood_check', 'selectByHighestAffinity', 'morning5_mood_neg', 'morning5_mood_low'],
         ['morning2_greet_none_tone', 'selectByHighestAffinity', 'morning2_greet_none_neg_1', 'morning2_greet_none_1']
     ];
@@ -144,7 +144,8 @@ test('below-threshold date and farewell guards split zero from negative', () => 
     assert.equal(createSceneRenderer({ Seoyeon: -25 }).resolveNextScene(scenes.lunch3_give_seo_aff), 'lunch3_give_seo_neg');
     assert.equal(createSceneRenderer({ Dain: 5 }).resolveNextScene(scenes.lunch3_give_dain_aff), 'lunch3_give_dain_cool');
     assert.equal(createSceneRenderer({ Dain: -25 }).resolveNextScene(scenes.lunch3_give_dain_aff), 'lunch3_give_dain_neg');
-    assert.equal(createSceneRenderer({ Yuna: -1 }).resolveNextScene(scenes.lunch3_give_yuna_aff), 'lunch3_give_yuna_1');
+    assert.equal(createSceneRenderer({ Yuna: 10 }).resolveNextScene(scenes.lunch3_give_yuna_aff), 'lunch3_give_yuna_1');
+    assert.equal(createSceneRenderer({ Yuna: -1 }).resolveNextScene(scenes.lunch3_give_yuna_aff), 'lunch3_give_yuna_cool');
     assert.equal(createSceneRenderer({ Yuna: -25 }).resolveNextScene(scenes.lunch3_give_yuna_aff), 'lunch3_give_yuna_neg');
     assert.equal(createSceneRenderer({ Seoyeon: 20, Yuna: 5, Dain: 8 }).resolveNextScene(scenes.lunch3_share_tone), 'lunch3_share_1');
     assert.equal(createSceneRenderer({ Seoyeon: 4, Yuna: 2, Dain: 1 }).resolveNextScene(scenes.lunch3_share_tone), 'lunch3_share_cool');
@@ -164,7 +165,7 @@ test('negative lunch and afterschool do not continue the warm hangout', () => {
     assert.equal(scenes.after2_seo_neg_1.next, 'after2_seo_neg_leave');
     assert.equal(scenes.after2_dain_neg_1.next, 'after2_dain_neg_leave');
     assert.equal(scenes.after2_yuna_neg_1.next, 'after2_yuna_neg_leave');
-    assert.equal(scenes.after2_dain_neg_leave.next, 'after2_dain_rival_seo_check');
+    assert.equal(scenes.after2_dain_neg_leave.next, 'minsu_warn_gate');
     assert.notEqual(scenes.after2_dain_neg_1.next, 'after2_dain_4');
     assert.notEqual(scenes.after2_yuna_neg_1.next, 'after2_yuna_3');
     assert.equal(scenes.lunch2_seo_2_cool.next, 'lunch2_seo_cool_cont');
@@ -209,7 +210,7 @@ test('negative lunch and afterschool do not continue the warm hangout', () => {
     assert.equal(scenes.after2_yuna_cool_1.next, 'after2_yuna_cool_cont');
     assert.equal(scenes.after2_dain_cool_1.next, 'after2_dain_cool_cont');
     assert.equal(scenes.after2_dain_cool_cont.next, 'after2_dain_neg_leave');
-    assert.equal(scenes.after2_yuna_cool_cont.next, 'after2_yuna_rival_dain_check');
+    assert.equal(scenes.after2_yuna_cool_cont.next, 'minsu_warn_gate');
     assert.equal(scenes.after2_seo_cool_1.next, 'after2_seo_cool_work');
     assert.equal(scenes.after2_seo_cool_work.next, 'after2_seo_9');
     assert.equal(
@@ -261,7 +262,7 @@ test('negative lunch and afterschool do not continue the warm hangout', () => {
     assert.equal(createSceneRenderer({ Seoyeon: 10 }).resolveNextScene(scenes.lunch2_seo_2), 'lunch2_seo_2_warm');
     assert.equal(createSceneRenderer({ Yuna: 9 }).resolveNextScene(scenes.lunch2_yuna_3), 'lunch2_yuna_3_cool');
     assert.equal(createSceneRenderer({ Yuna: 10 }).resolveNextScene(scenes.lunch2_yuna_3), 'lunch2_yuna_3_warm');
-    assert.equal(createSceneRenderer({ Seoyeon: -25 }).resolveNextScene(scenes.confess_seo_yes_7), 'confess_seo_yes_neg');
+    assert.equal(createSceneRenderer({ Seoyeon: -25 }).resolveNextScene(scenes.confess_seo_yes_5), 'confess_seo_yes_neg');
     assert.equal(scenes.lunch2_seo_2_neg.stats, undefined);
     assert.equal(scenes.lunch2_dain_2_neg.stats, undefined);
     assert.equal(scenes.lunch2_yuna_3_neg.stats, undefined);

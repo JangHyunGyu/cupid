@@ -370,11 +370,13 @@ class FreeTalkSystem {
 
         // 이 캐릭터와 관련된 기억 중 플래그가 true인 것만 필터링
         const flagMemories = Array.isArray(window.FLAG_MEMORIES) ? window.FLAG_MEMORIES : [];
+        const resolvedCharKey = (this.charNameMap && this.charNameMap[charName]) || charName;
         const memories = flagMemories.filter(m => {
-            // 캐릭터 매칭 (한/영 모두 체크)
+            // 캐릭터 매칭 (한/영 및 후일담 실명 모두 체크)
             // 다국어 지원: 한국어↔영어 모드 전환 시에도 플래그 기억이 정상 로드되도록
             // 캐릭터 이름을 양방향으로 매칭
-            const charMatch = m.char === charName ||
+            const mappedMemoryChar = (this.charNameMap && this.charNameMap[m.char]) || m.char;
+            const charMatch = m.char === charName || mappedMemoryChar === resolvedCharKey ||
                 (charName === "서연" && m.char === "Seoyeon") ||
                 (charName === "Seoyeon" && m.char === "서연") ||
                 (charName === "유나" && m.char === "Yuna") ||
@@ -849,7 +851,17 @@ class FreeTalkSystem {
         // 캐릭터 정보 수집
         this.freeTalkHistory = this._sanitizeDainOutfitHistory(this.freeTalkHistory, charKey);
         this.freeTalkHistory = this._sanitizeVisibleArtifactsHistory(this.freeTalkHistory);
-        const knowsName = this.stateManager.getFlag(`knows_name_${charKey.toLowerCase()}`);
+        const resolvedKnowsDay = typeof window.resolveCupidConversationDay === 'function'
+            ? window.resolveCupidConversationDay(this.stateManager.currentDay, sceneId)
+            : (Number(this.stateManager.currentDay) || 1);
+        const knowsName = Boolean(
+            this.stateManager.getFlag(`knows_name_${charKey.toLowerCase()}`)
+            || this.stateManager.getFlag(`met_${charKey.toLowerCase()}`)
+            || (charKey === 'Teacher' && (this.stateManager.getFlag('homeroom_day1') || resolvedKnowsDay >= 2))
+            || (charKey === 'Nurse' && (this.stateManager.getFlag('nurse_day1') || resolvedKnowsDay >= 2))
+            || (charKey === 'Haeun' && (this.stateManager.getFlag('messaged_haeun_freetalk') || this.stateManager.getFlag('haeun_cheer_seen') || /^day[45]_haeun_/.test(sceneId || '') || resolvedKnowsDay >= 3))
+            || (['Seoyeon', 'Yuna', 'Dain'].includes(charKey) && resolvedKnowsDay >= 1)
+        );
         const sceneDialogue = this._getSceneDialoguePolicy(scene, sceneId);
 
         // 🔧 프롬프트 데이터 가져오기 (prompts.js에서)
@@ -2281,11 +2293,14 @@ class FreeTalkSystem {
                     }
                 }
                 if (forcedSexualViolation === 'rape' || forcedSexualViolation === 'molestation') {
+                    const violationDay = typeof window.resolveCupidConversationDay === 'function'
+                        ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
+                        : (Number(this.stateManager.currentDay) || 1);
                     this.stateManager.setFlag('forced_sexual_violation', {
                         character: charKey,
                         type: forcedSexualViolation,
                         sceneId: requestSceneId,
-                        day: Number(this.stateManager.currentDay) || 1
+                        day: Number(violationDay) || 1
                     });
                 }
                 // 대화 기록 저장 (로컬)

@@ -17,8 +17,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "timeOfDay": "night"
     },
     "night3_start_2": {
-        "background": "assets/images/background/room_my.png",
-        "character": null,
+        "routeBeforeRender": true,
         "branches": [
             {
                 "condition": "harem_seed",
@@ -31,20 +30,34 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             {
                 "next": "night3_faithful_check"
             }
-        ],
-        "timeOfDay": "night"
+        ]
     },
     "night3_cheat_start_check": {
         "routeBeforeRender": true,
         "branches": [
             {
-                "condition": "accepted_seoyeon_date",
+                "condition": "accepted_seoyeon_date && accepted_dain_date",
                 "next": "night3_cheat_msg_2"
             },
             {
+                "condition": "accepted_seoyeon_date && accepted_yuna_date",
+                "next": "night3_cheat_msg_2"
+            },
+            {
+                "condition": "accepted_dain_date && accepted_yuna_date",
                 "next": "night3_cheat_msg_4"
+            },
+            {
+                "next": "night3_cheat_insufficient_dates"
             }
         ]
+    },
+    "night3_cheat_insufficient_dates": {
+        "routeBeforeRender": true,
+        "clearFlags": [
+            "day3_has_multiple_dates"
+        ],
+        "next": "night3_faithful_check"
     },
     "night3_faithful_check": {
         "background": "assets/images/background/room_my.png",
@@ -116,7 +129,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_shy.png",
                 "opacity": 0.35
             }
         },
@@ -132,7 +145,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -143,7 +156,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -154,7 +167,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_shy.png",
                 "opacity": 0.35
             }
         },
@@ -170,7 +183,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -181,7 +194,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_soft_smile.png",
                 "opacity": 0.35
             }
         },
@@ -192,7 +205,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_smirk.png",
                 "opacity": 0.35
             }
         },
@@ -208,7 +221,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_shy.png",
                 "opacity": 0.35
             }
         },
@@ -219,7 +232,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_shy.png",
                 "opacity": 0.35
             }
         },
@@ -229,12 +242,14 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_dream_1": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_dream_2_b"
+        "next": "night3_dream_2_b",
+        "timeOfDay": "night"
     },
     "night3_dream_2_b": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_faithful_reflect_1"
+        "next": "night3_faithful_reflect_1",
+        "timeOfDay": "night"
     },
     "night3_faithful_reflect_1": {
         "background": "assets/images/background/room_my.png",
@@ -289,18 +304,53 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_reflect_end_check": {
         "routeBeforeRender": true,
         "branches": [
-            { "condition": "seo_trust_deep", "next": "night3_dream_3" },
-            { "condition": "yuna_trust_deep", "next": "night3_dream_3" },
-            { "condition": "dain_trust_deep", "next": "night3_dream_3" },
-            { "condition": "seo_pity_broken", "next": "night3_heavy_end" },
-            { "condition": "yuna_safe_zone_broken", "next": "night3_heavy_end" },
-            { "condition": "dain_pity_broken", "next": "night3_heavy_end" },
-            { "condition": "told_about_dain_knee", "next": "night3_heavy_end" },
-            { "condition": "day3_kept_distance", "next": "night3_heavy_end" },
-            { "condition": "seoyeon_day3_partial", "next": "night3_heavy_end" },
-            { "condition": "yuna_day3_partial", "next": "night3_heavy_end" },
-            { "condition": "dain_day3_partial", "next": "night3_heavy_end" },
-            { "next": "night3_dream_3" }
+            {
+                "condition": "seo_trust_deep",
+                "next": "night3_dream_3"
+            },
+            {
+                "condition": "yuna_trust_deep",
+                "next": "night3_dream_3"
+            },
+            {
+                "condition": "dain_trust_deep",
+                "next": "night3_dream_3"
+            },
+            {
+                "condition": "seo_pity_broken",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "yuna_safe_zone_broken",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "dain_pity_broken",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "told_about_dain_knee",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "day3_kept_distance",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "seoyeon_day3_partial",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "yuna_day3_partial",
+                "next": "night3_heavy_end"
+            },
+            {
+                "condition": "dain_day3_partial",
+                "next": "night3_heavy_end"
+            },
+            {
+                "next": "night3_dream_3"
+            }
         ]
     },
     "night3_heavy_end": {
@@ -328,31 +378,47 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             {
                 "next": "night3_end"
             }
-        ]
+        ],
+        "timeOfDay": "night"
     },
     "night3_dream_seo_bonus": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "stats": {"Seoyeon":{"affinity":1}},
-        "next": "night3_end"
+        "stats": {
+            "Seoyeon": {
+                "affinity": 1
+            }
+        },
+        "next": "night3_end",
+        "timeOfDay": "night"
     },
     "night3_dream_yuna_bonus": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "stats": {"Yuna":{"affinity":4}},
-        "next": "night3_end"
+        "stats": {
+            "Yuna": {
+                "affinity": 4
+            }
+        },
+        "next": "night3_end",
+        "timeOfDay": "night"
     },
     "night3_dream_dain_bonus": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "stats": {"Dain":{"affinity":2}},
-        "next": "night3_end"
+        "stats": {
+            "Dain": {
+                "affinity": 2
+            }
+        },
+        "next": "night3_end",
+        "timeOfDay": "night"
     },
     "night3_cheat_msg_2": {
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_sad.png",
                 "opacity": 0.35
             }
         },
@@ -363,7 +429,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_pleading.png",
                 "opacity": 0.35
             }
         },
@@ -374,7 +440,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_normal.png",
+                "src": "assets/images/characters/seyoun_sad.png",
                 "opacity": 0.35
             }
         },
@@ -384,7 +450,11 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "next": "night3_cheat_msg_4"
             },
             {
+                "condition": "accepted_dain_date",
                 "next": "night3_cheat_msg_dain_1"
+            },
+            {
+                "next": "night3_nightmare_1"
             }
         ],
         "timeOfDay": "night"
@@ -393,7 +463,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_cold.png",
                 "opacity": 0.35
             }
         },
@@ -404,7 +474,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_betrayed.png",
                 "opacity": 0.35
             }
         },
@@ -415,7 +485,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_firm.png",
                 "opacity": 0.35
             }
         },
@@ -426,7 +496,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_sad.png",
                 "opacity": 0.35
             }
         },
@@ -437,7 +507,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/yuna_normal.png",
+                "src": "assets/images/characters/yuna_cold.png",
                 "opacity": 0.35
             }
         },
@@ -456,7 +526,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "characters": {
             "center": {
-                "src": "assets/images/characters/dain_normal.png",
+                "src": "assets/images/characters/dain_dry_smile.png",
                 "opacity": 0.35
             }
         },
@@ -475,7 +545,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             {
                 "next": "night3_nightmare_3_b"
             }
-        ]
+        ],
+        "timeOfDay": "night"
     },
     "night3_nightmare_2_b": {
         "background": "assets/images/background/room_my.png",
@@ -487,7 +558,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "src": "assets/images/characters/seyoun_sad.png",
                 "opacity": 0.35
             }
-        }
+        },
+        "timeOfDay": "night"
     },
     "night3_nightmare_3": {
         "background": "assets/images/background/room_my.png",
@@ -506,7 +578,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "src": "assets/images/characters/seyoun_sad.png",
                 "opacity": 0.35
             }
-        }
+        },
+        "timeOfDay": "night"
     },
     "night3_nightmare_3_b": {
         "background": "assets/images/background/room_my.png",
@@ -518,7 +591,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "src": "assets/images/characters/yuna_sad.png",
                 "opacity": 0.35
             }
-        }
+        },
+        "timeOfDay": "night"
     },
     "night3_nightmare_4": {
         "background": "assets/images/background/room_my.png",
@@ -538,7 +612,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "src": "assets/images/characters/yuna_sad.png",
                 "opacity": 0.35
             }
-        }
+        },
+        "timeOfDay": "night"
     },
     "night3_nightmare_4_b": {
         "background": "assets/images/background/room_my.png",
@@ -550,7 +625,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "src": "assets/images/characters/dain_sad.png",
                 "opacity": 0.35
             }
-        }
+        },
+        "timeOfDay": "night"
     },
     "night3_nightmare_5": {
         "background": "assets/images/background/room_my.png",
@@ -562,46 +638,123 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "src": "assets/images/characters/dain_sad.png",
                 "opacity": 0.35
             }
-        }
+        },
+        "timeOfDay": "night"
     },
     "night3_nightmare_6": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_nightmare_choice"
+        "next": "night3_nightmare_choice",
+        "timeOfDay": "night"
     },
     "night3_nightmare_choice": {
         "background": "assets/images/background/room_my.png",
         "character": null,
         "choices": [
-            { "next": "night3_nightmare_seo", "setFlags": ["nightmare_chose_seoyeon"] },
-            { "next": "night3_nightmare_yuna", "setFlags": ["nightmare_chose_yuna"] },
-            { "next": "night3_nightmare_dain", "setFlags": ["nightmare_chose_dain"] }
-        ]
+            {
+                "next": "night3_nightmare_seo",
+                "setFlags": [
+                    "nightmare_chose_seoyeon"
+                ]
+            },
+            {
+                "next": "night3_nightmare_yuna",
+                "setFlags": [
+                    "nightmare_chose_yuna"
+                ]
+            },
+            {
+                "next": "night3_nightmare_dain",
+                "setFlags": [
+                    "nightmare_chose_dain"
+                ]
+            }
+        ],
+        "timeOfDay": "night"
     },
     "night3_nightmare_seo": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "accepted_seoyeon_date",
+                "next": "night3_nightmare_seo_promised"
+            },
+            {
+                "next": "night3_nightmare_seo_unpromised"
+            }
+        ]
+    },
+    "night3_nightmare_seo_promised": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "timeOfDay": "night",
+        "next": "night3_nightmare_end"
+    },
+    "night3_nightmare_seo_unpromised": {
+        "background": "assets/images/background/room_my.png",
+        "character": null,
+        "timeOfDay": "night",
         "next": "night3_nightmare_end"
     },
     "night3_nightmare_yuna": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "accepted_yuna_date",
+                "next": "night3_nightmare_yuna_promised"
+            },
+            {
+                "next": "night3_nightmare_yuna_unpromised"
+            }
+        ]
+    },
+    "night3_nightmare_yuna_promised": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "timeOfDay": "night",
+        "next": "night3_nightmare_end"
+    },
+    "night3_nightmare_yuna_unpromised": {
+        "background": "assets/images/background/room_my.png",
+        "character": null,
+        "timeOfDay": "night",
         "next": "night3_nightmare_end"
     },
     "night3_nightmare_dain": {
+        "routeBeforeRender": true,
+        "branches": [
+            {
+                "condition": "accepted_dain_date",
+                "next": "night3_nightmare_dain_promised"
+            },
+            {
+                "next": "night3_nightmare_dain_unpromised"
+            }
+        ]
+    },
+    "night3_nightmare_dain_promised": {
         "background": "assets/images/background/room_my.png",
         "character": null,
+        "timeOfDay": "night",
+        "next": "night3_nightmare_end"
+    },
+    "night3_nightmare_dain_unpromised": {
+        "background": "assets/images/background/room_my.png",
+        "character": null,
+        "timeOfDay": "night",
         "next": "night3_nightmare_end"
     },
     "night3_nightmare_end": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_nightmare_end_3"
+        "next": "night3_nightmare_end_3",
+        "timeOfDay": "night"
     },
     "night3_nightmare_end_3": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_cheat_reflect_2"
+        "next": "night3_cheat_reflect_2",
+        "timeOfDay": "night"
     },
     "night3_cheat_reflect_2": {
         "background": "assets/images/background/room_my.png",
@@ -636,114 +789,158 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "night3_nightmare_end_4": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "night3_end"
+        "next": "night3_end",
+        "timeOfDay": "night"
     },
     "night3_end": {
         "background": "assets/images/background/room_my.png",
         "character": null,
-        "next": "morning4_start"
+        "next": "morning4_start",
+        "timeOfDay": "night"
     },
     "forced_violation_day3_after_seoyeon": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day3_seoyeon_apologize" },
-            { "next": "forced_violation_day3_seoyeon_excuse" }
-        ]
+            {
+                "next": "forced_violation_day3_seoyeon_apologize"
+            },
+            {
+                "next": "forced_violation_day3_seoyeon_excuse"
+            }
+        ],
+        "character": "assets/images/characters/seyoun_cold.png"
     },
     "forced_violation_day3_seoyeon_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/seyoun_cold.png"
     },
     "forced_violation_day3_seoyeon_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/seyoun_angry.png"
     },
     "forced_violation_day3_after_yuna": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day3_yuna_apologize" },
-            { "next": "forced_violation_day3_yuna_excuse" }
-        ]
+            {
+                "next": "forced_violation_day3_yuna_apologize"
+            },
+            {
+                "next": "forced_violation_day3_yuna_excuse"
+            }
+        ],
+        "character": "assets/images/characters/yuna_cold.png"
     },
     "forced_violation_day3_yuna_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/yuna_cold.png"
     },
     "forced_violation_day3_yuna_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/yuna_angry.png"
     },
     "forced_violation_day3_after_dain": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day3_dain_apologize" },
-            { "next": "forced_violation_day3_dain_excuse" }
-        ]
+            {
+                "next": "forced_violation_day3_dain_apologize"
+            },
+            {
+                "next": "forced_violation_day3_dain_excuse"
+            }
+        ],
+        "character": "assets/images/characters/dain_betrayed.png"
     },
     "forced_violation_day3_dain_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/dain_betrayed.png"
     },
     "forced_violation_day3_dain_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/dain_angry.png"
     },
     "forced_violation_day3_after_teacher": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day3_teacher_apologize" },
-            { "next": "forced_violation_day3_teacher_excuse" }
-        ]
+            {
+                "next": "forced_violation_day3_teacher_apologize"
+            },
+            {
+                "next": "forced_violation_day3_teacher_excuse"
+            }
+        ],
+        "character": "assets/images/characters/teacher_firm.png"
     },
     "forced_violation_day3_teacher_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/teacher_firm.png"
     },
     "forced_violation_day3_teacher_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/teacher_angry.png"
     },
     "forced_violation_day3_after_nurse": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day3_nurse_apologize" },
-            { "next": "forced_violation_day3_nurse_excuse" }
-        ]
+            {
+                "next": "forced_violation_day3_nurse_apologize"
+            },
+            {
+                "next": "forced_violation_day3_nurse_excuse"
+            }
+        ],
+        "character": "assets/images/characters/nurse_firm.png"
     },
     "forced_violation_day3_nurse_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/nurse_firm.png"
     },
     "forced_violation_day3_nurse_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/nurse_angry.png"
     },
     "forced_violation_day3_after_haeun": {
         "runtimeEntrypoint": true,
         "inheritVisualContext": true,
         "choices": [
-            { "next": "forced_violation_day3_haeun_apologize" },
-            { "next": "forced_violation_day3_haeun_excuse" }
-        ]
+            {
+                "next": "forced_violation_day3_haeun_apologize"
+            },
+            {
+                "next": "forced_violation_day3_haeun_excuse"
+            }
+        ],
+        "character": "assets/images/characters/haeun_cold.png"
     },
     "forced_violation_day3_haeun_apologize": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/haeun_firm.png"
     },
     "forced_violation_day3_haeun_excuse": {
         "inheritVisualContext": true,
-        "next": "forced_violation_day3_resume"
+        "next": "forced_violation_day3_resume",
+        "character": "assets/images/characters/haeun_angry.png"
     },
     "forced_violation_day3_resume": {
         "routeBeforeRender": true,
         "forcedSexualViolationResume": true
     }
-    };
+};
     for (const scene of Object.values(scenes)) {
         if (scene && typeof scene === 'object') {
             Object.defineProperty(scene, "__sourceFile", {

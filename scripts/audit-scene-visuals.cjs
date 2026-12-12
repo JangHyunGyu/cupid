@@ -24,7 +24,7 @@ function inspect() {
     const { rows, locales, GalleryData } = loadCorpus();
     const ids = new Set(rows.map(row => row.id)), byId = new Map(rows.map(row => [row.id, row]));
     const cgIds = GalleryData.getAllCGIds(), errors = [], predecessors = new Map(rows.map(row => [row.id, new Set()]));
-    const actorNames = { '서연': 'seyoun', '유나': 'yuna', '다인': 'dain', '담임': 'teacher', '담임선생님': 'teacher', '보건선생님': 'nurse', '하은': 'haeun', '민수': 'minsu', '이준호': 'junho' };
+    const actorNames = { '서연': 'seyoun', '유나': 'yuna', '다인': 'dain', '담임': 'teacher', '담임선생님': 'teacher', '서혜란': 'teacher', '보건선생님': 'nurse', '이주원': 'nurse', '하은': 'haeun', '민수': 'minsu', '이준호': 'junho' };
     const embedded = path => cgIds.has(base(path)) || /(?:sojeong_flashback|nurse_bedroom_pills|riin_lab_pills)/.test(path || '');
     function base(asset) { return String(asset || '').split('/').pop().replace(/\.(png|webp|jpe?g)$/i, ''); }
     function assets(scene) {

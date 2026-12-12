@@ -114,19 +114,21 @@ class DialogueSystem {
         this.charFileMap = {
             // Korean
             "서연": "seyoun", "유나": "yuna", "다인": "dain", "하은": "haeun",
-            "담임선생님": "teacher", "담임": "teacher", "보건선생님": "nurse",
+            "담임선생님": "teacher", "담임": "teacher", "서혜란": "teacher",
+            "보건선생님": "nurse", "이주원": "nurse",
             // English
             "Seoyeon": "seyoun", "Yuna": "yuna", "Dain": "dain", "Haeun": "haeun",
             "Teacher": "teacher", "Nurse": "nurse",
             "Homeroom Teacher": "teacher", "School Nurse": "nurse",
+            "Seo Hyeran": "teacher", "Lee Juwon": "nurse",
             // Spanish
             "Profesora": "teacher", "Enfermera": "nurse",
             // Portuguese
             "Professora": "teacher", "Enfermeira": "nurse",
             // Japanese
             "ソヨン": "seyoun", "ユナ": "yuna", "ダイン": "dain", "ハウン": "haeun",
-            "担任先生": "teacher", "担任の先生": "teacher",
-            "保健先生": "nurse", "保健室の先生": "nurse",
+            "担任先生": "teacher", "担任の先生": "teacher", "ソ・ヘラン": "teacher",
+            "保健先生": "nurse", "保健室の先生": "nurse", "イ・ジュウォン": "nurse",
             // French
             "Professeur Principal": "teacher", "Professeure principale": "teacher", "Professeure": "teacher",
             "Infirmière Scolaire": "nurse", "Infirmière scolaire": "nurse", "Infirmière": "nurse",
@@ -134,7 +136,8 @@ class DialogueSystem {
             "Klassenlehrerin": "teacher", "Lehrerin": "teacher", "Schulkrankenschwester": "nurse",
             // Chinese (Simplified)
             "书妍": "seyoun", "由娜": "yuna", "多因": "dain", "夏恩": "haeun", "荷恩": "haeun",
-            "班主任": "teacher", "保健老师": "nurse",
+            "班主任": "teacher", "徐慧兰": "teacher", "徐慧蘭": "teacher",
+            "保健老师": "nurse", "李朱媛": "nurse",
             // Unknown
             "???": "seyoun"
         };

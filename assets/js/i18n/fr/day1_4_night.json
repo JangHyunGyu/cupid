@@ -5,7 +5,7 @@
     },
     "night_start_3": {
         "name": "{name}",
-        "text": "*Dans la chambre silencieuse, le téléphone posé près de l'oreiller vibre brièvement et affiche une alerte de la messagerie du lycée.*"
+        "text": "*Dans la chambre silencieuse, le téléphone posé près de mon oreiller vibre brièvement et affiche une notification de messagerie.*"
     },
     "night_msg_seo_1": {
         "name": "Seoyeon",
@@ -21,7 +21,7 @@
     },
     "night_msg_seo_4": {
         "name": "Seoyeon",
-        "text": "C'est le service spécial pour le nouveau."
+        "text": "C'est un service spécial réservé à la première semaine du nouvel élève."
     },
     "night_msg_seo_5": {
         "name": "{name}",
@@ -37,7 +37,7 @@
     },
     "night_msg_yuna_3": {
         "name": "{name}",
-        "text": "*Pendant que je relis plusieurs fois de suite la phrase courte et sobre « je laisserai libre la place à côté de moi », l'écran du téléphone s'assombrit lentement.*"
+        "text": "*Je relis encore une fois cette courte phrase : « Je te garde la place à côté de moi ».*"
     },
     "night_msg_dain_1": {
         "name": "Dain",
@@ -62,7 +62,7 @@
     },
     "night_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*Je relis encore une fois la note de la professeure principale sous l'annonce de classe avant de poser mon téléphone face contre ma poitrine.*"
+        "text": "*Ce n'est qu'après avoir relu une fois encore la dernière ligne que je pose mon téléphone près de l'oreiller.*"
     },
     "night_hidden_nurse_1": {
         "name": "{name}",
@@ -75,7 +75,7 @@
     "night_late_transition": {},
     "night_late_branch": {
         "name": "{name}",
-        "text": "*J'éteins la lumière et m'apprête à fermer les yeux quand mon téléphone vibre de nouveau brièvement. 23 heures. Dans la chambre sombre, l'écran dans ma main s'illumine d'une lueur blanche.*"
+        "text": "*Alors que j'éteins la lumière et m'apprête à fermer les yeux, mon téléphone vibre brièvement de nouveau. 23 heures. Dans la pièce sombre, l'écran entre mes mains s'allume d'une lueur blanche.*"
     },
     "night_seo_late_1": {
         "name": "Seoyeon",
@@ -83,7 +83,7 @@
     },
     "night_seo_late_2": {
         "name": "Seoyeon",
-        "text": "Si tu n'es pas là à l'heure, je viendrai te chercher moi-même."
+        "text": "Si je ne te vois pas à l'heure, je viens te chercher directement devant la porte de ta classe."
     },
     "night_seo_late_3": {
         "name": "{name}",
@@ -95,7 +95,7 @@
     },
     "night_yuna_late_2": {
         "name": "Yuna",
-        "text": "Ah, je me suis trompée de destinataire *L'indicateur de saisie clignote plusieurs fois, s'interrompt, puis cette courte ligne finit par apparaître.*"
+        "text": "*L'indicateur de saisie clignote longuement puis s'interrompt avant qu'une courte ligne n'apparaisse.* Ah, envoyé par erreur"
     },
     "night_yuna_late_3": {
         "name": "{name}",
@@ -123,11 +123,11 @@
     },
     "night_dain_late_4_b": {
         "name": "{name}",
-        "text": "*Sous le message de Dain, des émoticônes de chiot tout excité s'enchaînent.*"
+        "text": "*Sous la réponse de Dain, une rafale d'émoticônes de chiot s'enchaîne sans s'arrêter.*"
     },
     "night_end_1": {
         "name": "{name}",
-        "text": "*Repensant tour à tour aux visages croisés en ce premier jour, je pose mon téléphone verrouillé près de l'oreiller.*"
+        "text": "*En repensant un à un aux visages croisés en ce premier jour d'élève transféré, j'éteins la lampe de chevet.*"
     },
     "night_end_3": {
         "name": "{name}",
@@ -143,7 +143,7 @@
     },
     "forced_violation_day1_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*Son visage fermé ne se détend pas d'un millimètre.* J'ai entendu tes excuses. Ça n'efface pas ce qui vient de se passer pour autant. Comme je l'ai dit, ne me contacte plus pour le moment."
+        "text": "*Son visage crispé ne se détend pas d'un pouce.* J'ai entendu tes excuses. Mais ça n'efface pas ce qui vient de se passer pour autant. Comme je l'ai dit, ne me contacte plus pendant un moment."
     },
     "forced_violation_day1_seoyeon_excuse": {
         "name": "Seoyeon",
@@ -183,15 +183,15 @@
     },
     "forced_violation_day1_after_teacher": {
         "name": "Professeure principale",
-        "text": "*Son expression se durcit froidement tandis qu'elle pose une limite nette.* Ton comportement vient de dépasser les bornes pour un élève. N'approche plus. Cette affaire sera traitée selon le règlement du lycée.",
+        "text": "*Son visage se fige froidement tandis qu'elle recule d'un pas.* Ce que tu viens de faire dépasse les limites en tant qu'élève. N'approche plus. Cette affaire sera traitée selon le règlement du lycée.",
         "choices": [
-            "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
-            "Essayer d'expliquer qu'il s'agissait d'un malentendu."
+            "S'excuser sans chercher d'excuses et mettre fin à la discussion.",
+            "Tenter d'expliquer qu'il s'agit d'un malentendu."
         ]
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Professeure principale",
-        "text": "*Elle reprend brièvement son souffle et parle d'un ton ferme.* J'ai pris note de tes excuses. Cela dit, les démarches nécessaires suivront la procédure réglementaire. Rentre pour aujourd'hui."
+        "text": "*Reprenant brièvement son souffle, elle raffermit sa prise sur le registre d'appel.* J'accepte tes excuses. Pour autant, la procédure nécessaire suivra son cours conformément au règlement. Rentre chez toi pour aujourd'hui."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Professeure principale",
@@ -212,5 +212,10 @@
     "forced_violation_day1_nurse_excuse": {
         "name": "Infirmière",
         "text": "*Sa voix descend encore d'un ton.* Tu crois qu'en appelant ça un malentendu, ce qui vient d'arriver va changer ? Tu m'as ignorée alors que j'avais clairement dit non."
+    },
+    "night_msg_seo_route": {},
+    "night_msg_seo_cool": {
+        "name": "Seoyeon",
+        "text": "Pense à consulter les documents d'accueil du conseil des élèves avant l'appel de demain. *Après ce seul message bref et formel, la discussion retombe dans le silence.*"
     }
 }

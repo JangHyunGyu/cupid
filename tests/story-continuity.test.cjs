@@ -132,7 +132,7 @@ test('history-dependent night messages have complete alternatives in every langu
     const all = scenarios();
     for (const [id, flag] of [
         ['night2_reply_dain_1', 'chose_dain_after2'],
-        ['night2_reply_yuna_1', 'chose_yuna_lunch'],
+        ['night2_reply_yuna_1', 'chose_yuna_lunch || chose_yuna_after2'],
         ['night2_reply_yuna_4', 'chose_yuna_after2'],
         ['night2_msg_generic_3', 'chose_yuna_lunch']
     ]) {
@@ -161,6 +161,7 @@ test('history routers select only established memories and preserve rewards on e
         ['true_yuna_6', 'heard_yuna_third_song'],
         ['good_epilogue_1_yuna', 'chose_yuna_lunch']
     ]) {
+        state.flags = {};
         state.setFlag(flag, false);
         assert.equal(renderer.resolveNextScene(all[id]), `${id}_first`);
         state.setFlag(flag, true);
@@ -183,6 +184,8 @@ test('history routers select only established memories and preserve rewards on e
         assert.equal(all[`${id}_first`].next, all[`${id}_established`].next, id);
         assert.equal(all[id].stats, undefined, 'routing itself must not grant the reward twice');
     }
+    state.flags = { chose_yuna_after2: true };
+    assert.equal(renderer.resolveNextScene(all.night2_reply_yuna_1), 'night2_reply_yuna_1_established');
 });
 
 test('trust messages do not follow rejection paths merely because the route event happened', () => {
@@ -219,8 +222,8 @@ test('Minsu recalls a warning only on paths where he actually gave it', () => {
     vm.runInContext(read('assets/js/modules/SceneRenderer.js'), context);
     const renderer = new window.SceneRenderer(state, {}, {});
     const all = scenarios();
-    const flags = ['chose_seoyeon_lunch', 'chose_seo_after2', 'chose_dain_lunch', 'chose_dain_after2', 'chose_yuna_lunch', 'chose_yuna_after2'];
-    for (let combination = 0; combination < 64; combination++) {
+    const flags = ['after2_left_alone', 'chose_seoyeon_lunch2', 'chose_seo_after2', 'chose_dain_lunch2', 'chose_dain_after2', 'chose_yuna_lunch2', 'chose_yuna_after2'];
+    for (let combination = 0; combination < 128; combination++) {
         state.flags = Object.fromEntries(flags.map((flag, i) => [flag, !!(combination & (1 << i))]));
         const wasWarned = renderer.resolveNextScene(all.minsu_warn_gate) === 'minsu_warn_1';
         assert.equal(renderer.resolveNextScene(all.minsu_d3_4), wasWarned ? 'minsu_d3_4_established' : 'minsu_d3_4_first', String(combination));
@@ -550,4 +553,17 @@ test('day 1-5 scenario overhaul preserves speaker alignment, branching continuit
     const gameEngine = read('assets/js/modules/GameEngine.js');
     assert.equal(gameEngine.includes('day4_counteroffer_accepted'), false);
     assert.equal(gameEngine.includes('day4_counteroffer_penalty_deferred'), true);
+
+    assert.equal(all.morning5_harem_fallout_3.next, 'after5_set_harem');
+    assert.equal(
+        all.after5_normal_start.branches.map(b => `${b.condition || 'default'}:${b.next}`).join('|'),
+        'day4_confession_accepted:after5_normal_start_committed|default:after5_sunset_1'
+    );
+
+    const configSrc = read('assets/js/modules/config.js');
+    assert.match(configSrc, /"서혜란":\s*"Teacher"/);
+    assert.match(configSrc, /"이주원":\s*"Nurse"/);
+    const dialogueSrc = read('assets/js/modules/DialogueSystem.js');
+    assert.match(dialogueSrc, /"서혜란":\s*"teacher"/);
+    assert.match(dialogueSrc, /"이주원":\s*"nurse"/);
 });

@@ -17,7 +17,7 @@
     },
     "gate_1": {
         "name": "{name}",
-        "text": "*In the shade of the school gate, a girl with long wavy hair pushes up her glasses and checks her wristwatch. Hearing my footsteps, she looks up at me.*"
+        "text": "*Catching my breath, I step inside the school gate. In the shade, a girl with long wavy hair is checking her wristwatch; hearing my footsteps, she looks up at me.*"
     },
     "seoyeon_meet_1": {
         "name": "Seoyeon",
@@ -33,7 +33,7 @@
     },
     "seoyeon_meet_4": {
         "name": "Seoyeon",
-        "text": "Who else would be lingering by the gate in a brand-new uniform? Besides, I got the transfer roster and campus map ahead of time."
+        "text": "Who else would be lingering by the gate in a brand-new uniform? Besides, I got the transfer roster and orientation materials ahead of time."
     },
     "seoyeon_meet_5": {
         "name": "Seoyeon",
@@ -49,7 +49,7 @@
     },
     "seoyeon_meet_8": {
         "name": "Seoyeon",
-        "text": "Alright, let's go. *As she turns around, a faint scent of freshly washed fabric softener rises from her uniform collar.*"
+        "text": "Alright, let's go. *As she turns around, a faint scent of fabric softener drifts past in the breeze.*"
     },
     "seoyeon_choice": {
         "name": "{name}",
@@ -72,26 +72,17 @@
         "name": "{name}",
         "text": "*Hugging the clipboard to her chest, Seoyeon walks with steady steps toward the main building stairs.*"
     },
-    "choice_flirt_1": {
-        "name": "{name}",
-        "text": "*Seoyeon stops and turns back, a faint smile reaching her eyes behind her glasses.*"
-    },
+    "choice_flirt_1": {},
     "choice_flirt_2": {
         "name": "Seoyeon",
-        "text": "Pretty smooth for your first day as a transfer student. Thanks to that, I definitely won't forget your name."
+        "text": "*Stopping and turning back, Seoyeon gives a faint smile behind her glasses.* What do you mean on purpose? I'm just out here on council duty. You're the first transfer student to act this smooth on day one."
     },
     "choice_flirt_3": {
         "name": "{name}",
         "text": "I'll take that as a compliment. At least I didn't get off on the wrong foot on day one."
     },
-    "choice_flirt_4": {
-        "name": "Seoyeon",
-        "text": "You barely know the vibe around here yet, and you're already this bold."
-    },
-    "choice_flirt_5": {
-        "name": "{name}",
-        "text": "Isn't it better than freezing up with nerves?"
-    },
+    "choice_flirt_4": {},
+    "choice_flirt_5": {},
     "choice_flirt_6": {
         "name": "Seoyeon",
         "text": "We'll see if you can still talk that casually a week from now."
@@ -114,7 +105,7 @@
     },
     "hallway_1": {
         "name": "Seoyeon",
-        "text": "Don't mind the kids saying hi as we pass—just match my stride. *She answers the greetings pouring in from students down the hall with a light raise of her hand.*"
+        "text": "A lot of students greet me in the hall, so it might feel a bit hectic. Don't mind them—just match my stride. *She answers the passing students' greetings with only a slight nod.*"
     },
     "hallway_3": {
         "name": "Seoyeon",
@@ -122,7 +113,7 @@
     },
     "hallway_4": {
         "name": "Seoyeon",
-        "text": "And this isn't something I show just anyone. *She takes a silver key from her jacket pocket and jingles it on her fingertips.*"
+        "text": "And keep this in mind just for reference. *She pulls a silver key from her jacket pocket and lifts it slightly into view.*"
     },
     "hallway_5": {
         "name": "Seoyeon",
@@ -134,31 +125,25 @@
     },
     "hallway_6_b": {
         "name": "Seoyeon",
-        "text": "*The clear jingle of the key ring stops short in her hand.* Quicker on the uptake than I thought."
+        "text": "*The jingling of the key at her fingertips stops dead.* Quicker on the uptake than I thought."
     },
-    "hallway_6_c": {
-        "name": "{name}",
-        "text": "*The corner of Seoyeon's mouth lifts slightly, and instead of answering, she slips the key deep back into her pocket.*"
-    },
+    "hallway_6_c": {},
     "hallway_7": {
         "name": "Seoyeon",
-        "text": "I'll show you around there when we get a chance later. First, focus on getting through morning classes."
+        "text": "*With the corners of her mouth slightly raised, she slips the key back into her pocket.* I'll show you around there when we get a chance later. First, getting through morning classes comes first."
     },
-    "hallway_8": {
-        "name": "{name}",
-        "text": "*Stopping at the door, Seoyeon points with a fingertip at the classroom plaque reading Class 3-2.*"
-    },
+    "hallway_8": {},
     "hallway_10": {
         "name": "Seoyeon",
-        "text": "Here we are—this is your classroom. Head on in before homeroom starts."
+        "text": "*Stopping her steps, she points to the Class 3-2 nameplate.* Here we are. This is your classroom."
     },
     "hallway_11": {
         "name": "{name}",
-        "text": "That was quite a tour first thing in the morning. Will I see you again at lunch?"
+        "text": "Thanks for showing me around first thing in the morning. Will I see you again at lunch?"
     },
     "hallway_12": {
         "name": "Seoyeon",
-        "text": "As long as council work doesn't pile up, we'll at least run into each other in the hall. Good luck getting through morning classes."
+        "text": "As long as council work doesn't pile up, we'll at least run into each other in the hall. For now, get a feel for your class's vibe first."
     },
     "hallway_13": {
         "name": "Seoyeon",
@@ -170,11 +155,11 @@
     },
     "classroom_1": {
         "name": "{name}",
-        "text": "*The front door slides open with a rattle. The chatter dies down at once, and every eye in the room turns on me.* Morning."
+        "text": "*A moment later, the back door of Class 3-2 slides open; as I step inside behind the homeroom teacher, every gaze in the room turns toward me at once.*"
     },
     "classroom_2_b": {
         "name": "{name}",
-        "text": "*Our homeroom teacher—late twenties, beige cardigan, attendance book in hand—stands at the lectern and gives me a brief nod.*"
+        "text": "*Standing at the lectern is our homeroom teacher in a beige cardigan. Attendance book in hand, she gives a slight nod in my direction.*"
     },
     "classroom_3": {
         "name": "Homeroom Teacher",
@@ -190,7 +175,7 @@
     },
     "classroom_5_c": {
         "name": "{name}",
-        "text": "*As I look up from the front of the room, a playful whistle rings out brightly from a back corner.*"
+        "text": "*As I lift my head from the lectern, a short whistle rings out from the back of the classroom.*"
     },
     "classroom_dain_1": {
         "name": "Dain",
@@ -198,7 +183,7 @@
     },
     "classroom_dain_2": {
         "name": "Dain",
-        "text": "Over here, over here! *A girl with short brown hair in a volleyball uniform gets up from her seat and gives a lively wave.*"
+        "text": "Look this way, this way! *A girl with short brown hair in a volleyball uniform springs up from her window-side seat and waves wildly.*"
     },
     "classroom_dain_3": {
         "name": "Homeroom Teacher",
@@ -214,32 +199,26 @@
     },
     "classroom_dain_5_b": {
         "name": "Homeroom Teacher",
-        "text": "Dain, at least settle down while I call attendance. *With the hand holding the chalk, she taps the podium lightly, twice.*"
+        "text": "Dain, the first-period bell hasn't even rung yet. Calm down at least while I take attendance. *With the hand holding the chalk, she taps the lectern lightly twice.*"
     },
-    "classroom_dain_5_c": {
-        "name": "Homeroom Teacher",
-        "text": "Don't burn through all that energy yet. The first-period bell hasn't even rung."
-    },
+    "classroom_dain_5_c": {},
     "classroom_dain_5_d": {
         "name": "{name}",
         "text": "*Letting out a brief sigh, the homeroom teacher furrows her brow slightly and opens the attendance book.*"
     },
     "classroom_yuna_1": {
         "name": "{name}",
-        "text": "*Tucked into the back window seat, detached from the noisy room, a girl with silver-white hair turns a page in silence.*"
+        "text": "*In the very back window seat, detached from the noisy classroom, only a girl with silver-white hair keeps turning pages at a steady rhythm without even looking up.*"
     },
     "classroom_yuna_2": {},
-    "classroom_yuna_4": {
-        "name": "{name}",
-        "text": "*Even amid the noise around her, the girl by the window never lifts her head, turning to the next page at a steady, unhurried pace.*"
-    },
+    "classroom_yuna_4": {},
     "classroom_seat_1": {
         "name": "{name}",
         "text": "*Closing the attendance book, the homeroom teacher points toward an empty desk near the back of the window row.*"
     },
     "classroom_seat_2": {
         "name": "Dain",
-        "text": "Nice, you really are right next to me! Don't just stand there—grab a seat! *She scoots her chair in and twists around to face me.*"
+        "text": "Awesome, you really are right next to me! Don't just stand there—hurry up and sit down! *Pulling her chair in, she whips her body around toward me.*"
     },
     "classroom_minsu_1": {
         "name": "{name}",
@@ -257,13 +236,10 @@
         "name": "Minsu",
         "text": "*He flicks his chin toward Dain beside me and grins.* If you want to keep up with that energy, you'd better start saving your stamina now."
     },
-    "classroom_dain_talk_1": {
-        "name": "{name}",
-        "text": "*The moment Minsu turns around, the chair beside me scrapes closer as if she'd been waiting for her cue.*"
-    },
+    "classroom_dain_talk_1": {},
     "classroom_dain_talk_2": {
         "name": "Dain",
-        "text": "Ignore him! Anyway, can I ask you something? *She leans halfway across my desk toward me.*"
+        "text": "*As soon as Minsu turns his head away, she pulls her chair right up as if she'd been waiting for it, eyes shining.* Ignore him! More importantly, can I ask you just one thing I'm curious about?"
     },
     "classroom_dain_talk_3": {
         "name": "Dain",
@@ -287,22 +263,19 @@
     },
     "classroom_dain_talk_8": {
         "name": "Dain",
-        "text": "So, want to try it together? *She sketches a volleyball court across the desk with her finger.*"
+        "text": "What do you think—want to try playing together? You don't have to answer right away, so think it over and let me know later! *She sketches a volleyball court across the desk with her finger.*"
     },
     "classroom_yuna_note_1": {
         "name": "{name}",
-        "text": "*A folded note slides onto my desk from behind. I glance back, but the silver-haired girl just stares out the window, playing dumb.*"
+        "text": "*While Dain turns toward the blackboard up front, a folded note slides onto my desk from behind. Glancing back, the silver-white-haired girl plays dumb and just looks out the window.*"
     },
     "classroom_yuna_note_3": {
         "name": "Yuna",
         "text": "*I unfold the creased note and see neat lavender handwriting inside.* Noisy seat from day one. - Yuna"
     },
-    "classroom_yuna_note_5": {
-        "name": "{name}",
-        "text": "*After folding the note into my pocket, I glance back to see Yuna turning pages as if nothing had happened.*"
-    },
+    "classroom_yuna_note_5": {},
     "classroom_yuna_note_6": {
         "name": "{name}",
-        "text": "*Just then, the bell for first period rings. I pull my textbook out of my bag and set it on the desk.*"
+        "text": "*While I fold the note and slip it into my pocket, the bell for first period rings. Glancing back casually, I see Yuna turning pages as if nothing happened.*"
     }
 }

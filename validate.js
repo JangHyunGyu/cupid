@@ -84,10 +84,11 @@ if (assetExists(I18N_DIR)) {
 // ===== Character name → image prefix mapping =====
 const NAME_TO_PREFIX = {
     "서연": "seyoun", "유나": "yuna", "다인": "dain",
-    "담임선생님": "teacher", "담임": "teacher", "보건선생님": "nurse", "보건": "nurse",
+    "담임선생님": "teacher", "담임": "teacher", "서혜란": "teacher", "보건선생님": "nurse", "보건": "nurse", "이주원": "nurse",
     "Seoyeon": "seyoun", "Yuna": "yuna", "Dain": "dain",
     "Teacher": "teacher", "Nurse": "nurse",
-    "Homeroom Teacher": "teacher", "School Nurse": "nurse"
+    "Homeroom Teacher": "teacher", "School Nurse": "nurse",
+    "Seo Hyeran": "teacher", "Lee Juwon": "nurse"
 };
 
 const errors = [];

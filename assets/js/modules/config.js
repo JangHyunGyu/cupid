@@ -310,26 +310,27 @@ const REGISTERED_CG_IDS = new Set([
 const CHAR_NAME_MAP = Object.freeze({
     // Korean
     "서연": "Seoyeon", "유나": "Yuna", "다인": "Dain", "하은": "Haeun",
-    "담임선생님": "Teacher", "담임": "Teacher",
-    "보건선생님": "Nurse", "보건": "Nurse",
+    "담임선생님": "Teacher", "담임": "Teacher", "서혜란": "Teacher", "혜란": "Teacher",
+    "보건선생님": "Nurse", "보건": "Nurse", "이주원": "Nurse", "주원": "Nurse",
     // English
     "Seoyeon": "Seoyeon", "Yuna": "Yuna", "Dain": "Dain", "Haeun": "Haeun",
     "Teacher": "Teacher", "Nurse": "Nurse",
     "Homeroom Teacher": "Teacher", "School Nurse": "Nurse",
+    "Seo Hyeran": "Teacher", "Hyeran": "Teacher", "Lee Juwon": "Nurse", "Juwon": "Nurse",
     // Spanish
     "Profesora": "Teacher", "Profesora titular": "Teacher", "Docente de la clase": "Teacher", "Enfermera": "Nurse", "Enfermera escolar": "Nurse",
     // Portuguese (PT-BR)
     "Professora": "Teacher", "Professor titular": "Teacher", "Professora responsável pela turma": "Teacher", "Enfermeira": "Nurse", "Enfermeira escolar": "Nurse",
     // Japanese
     "ソヨン": "Seoyeon", "ユナ": "Yuna", "ダイン": "Dain", "ハウン": "Haeun",
-    "担任先生": "Teacher", "担任の先生": "Teacher", "保健先生": "Nurse", "保健室の先生": "Nurse", "保健の先生": "Nurse",
+    "担任先生": "Teacher", "担任の先生": "Teacher", "ソ・ヘラン": "Teacher", "ヘラン": "Teacher", "保健先生": "Nurse", "保健室の先生": "Nurse", "保健の先生": "Nurse", "イ・ジュウォン": "Nurse", "ジュウォン": "Nurse",
     // French
     "Professeur Principal": "Teacher", "Professeure principale": "Teacher", "Professeure": "Teacher", "Infirmière Scolaire": "Nurse", "Infirmière scolaire": "Nurse", "Infirmière": "Nurse",
     // German
     "Klassenlehrerin": "Teacher", "Klassenlehrer": "Teacher", "Lehrerin": "Teacher", "Schulkrankenschwester": "Nurse",
     // Chinese (Simplified & Traditional)
     "书妍": "Seoyeon", "書妍": "Seoyeon", "李书妍": "Seoyeon", "李書妍": "Seoyeon", "瑞妍": "Seoyeon", "李瑞妍": "Seoyeon", "由娜": "Yuna", "申由娜": "Yuna", "宥娜": "Yuna", "申宥娜": "Yuna", "多因": "Dain", "姜多因": "Dain", "多仁": "Dain", "姜多仁": "Dain", "夏恩": "Haeun", "柳夏恩": "Haeun", "荷恩": "Haeun", "尹荷恩": "Haeun",
-    "班主任": "Teacher", "班導": "Teacher", "班導師": "Teacher", "導師": "Teacher", "保健老师": "Nurse", "保健老師": "Nurse", "校護": "Nurse", "護理師": "Nurse"
+    "班主任": "Teacher", "班導": "Teacher", "班導師": "Teacher", "導師": "Teacher", "徐慧兰": "Teacher", "徐慧蘭": "Teacher", "慧兰": "Teacher", "慧蘭": "Teacher", "保健老师": "Nurse", "保健老師": "Nurse", "校護": "Nurse", "護理師": "Nurse", "李朱媛": "Nurse", "朱媛": "Nurse"
 });
 
 
@@ -1065,11 +1066,20 @@ const CUPID_SPEAKER_AVATAR_PREFIXES = Object.freeze({
     'homeroom teacher': 'teacher',
     '담임선생님': 'teacher',
     '담임': 'teacher',
+    '서혜란': 'teacher',
+    'seo hyeran': 'teacher',
+    'ソ・ヘラン': 'teacher',
+    '徐慧兰': 'teacher',
+    '徐慧蘭': 'teacher',
     nurse: 'nurse',
     'school nurse': 'nurse',
     'health teacher': 'nurse',
     '보건선생님': 'nurse',
     '보건': 'nurse',
+    '이주원': 'nurse',
+    'lee juwon': 'nurse',
+    'イ・ジュウォン': 'nurse',
+    '李朱媛': 'nurse',
     haeun: 'haeun',
     '하은': 'haeun',
     minsu: 'minsu',

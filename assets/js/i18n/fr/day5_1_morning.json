@@ -9,7 +9,7 @@
     },
     "morning5_start": {
         "name": "{name}",
-        "text": "*Cinquième jour, dimanche matin. Par-delà le portail, les banderoles de la fête flottent dans le vent du matin. Le bout d'une semaine traversée à perdre haleine depuis mon transfert s'étend sous mes yeux.*"
+        "text": "*Cinquième jour, dimanche matin. À l'intérieur du portail, les banderoles du festival claquent au vent. Ma première semaine depuis le transfert touche déjà à son dernier jour.*"
     },
     "morning5_start_branch": {},
     "morning5_temptation_discovery_branch": {},
@@ -36,81 +36,81 @@
     },
     "morning5_caught_teacher_honest": {
         "name": "Professeure principale",
-        "text": "*Elle m'écoute jusqu'au bout, puis referme le registre de présence.* Merci d'avoir été honnête. La prochaine fois, tiens ta promesse de signaler ton retour. On s'arrête là pour aujourd'hui."
+        "text": "*La professeure range ses papiers en silence et secoue la tête.* Je sais gré de ta franchise, mais sauter la confirmation de retour sans prévenir ne peut pas passer. Vérifions directement les circonstances, y compris avec l'élève qui était avec toi hier soir."
     },
     "morning5_caught_teacher_lie": {
         "name": "Professeure principale",
-        "text": "*Le regard de la professeure principale passe lentement de mon visage à l'heure enregistrée dans l'appli.* Ça ne tient pas. N'invente pas d'excuses juste pour te tirer d'affaire maintenant. Quand tu y verras plus clair, on en reparlera au moment des entretiens du lycée."
+        "text": "*La professeure soupire et ferme l'écran non confirmé de l'application scolaire.* Les incohérences et les non-dits n'aident en rien à arranger la situation. Je vais devoir vérifier directement ce qui s'est passé."
     },
     "morning5_caught_nurse_honest": {
         "name": "Infirmière",
-        "text": "*L'infirmière écoute mon explication jusqu'au bout, puis referme la fiche de suivi.* Tant mieux si tu es bien rentré. La prochaine fois, préviens-moi d'abord en cas d'imprévu. On fixera un autre moment pour parler plus longuement. *Je salue d'un bref signe de tête, quitte l'infirmerie et retourne en classe.*"
+        "text": "*L'infirmière referme le dossier et pousse un léger soupir.* Être resté tard sans donner de nouvelles n'est pas anodin. Je vais d'abord devoir vérifier les faits avec l'élève qui était avec toi hier soir."
     },
     "morning5_caught_nurse_lie": {
         "name": "Infirmière",
-        "text": "*L'infirmière pose son stylo sur la fiche de suivi.* Certains points de ton explication ne collent pas avec l'emploi du temps. On reprendra tout ça avec le conseiller d'orientation. *Sans trouver quoi répondre, j'incline la tête et je quitte l'infirmerie d'un pas lourd pour regagner la classe.*"
+        "text": "*L'infirmière jette un œil à la salle de classe par la vitre puis secoue calmement la tête.* Ce n'est pas quelque chose qu'on peut éluder ou remettre à plus tard. Je n'aurai pas d'autre choix que de vérifier où tu étais hier soir et avec qui."
     },
     "morning5_caught_by_seoyeon_route": {},
     "morning5_caught_by_yuna_route": {},
     "morning5_caught_by_dain_route": {},
     "morning5_caught_seoyeon_by_dain": {
         "name": "Seoyeon",
-        "text": "*Classe du matin. Au moment où je pose mon téléphone sur le bureau face à Seoyeon, l'écran s'allume d'un coup. Sous le nom de Dain, une phrase apparaît nettement : « Merci d'être resté avec moi au gymnase hier. » Les cils de Seoyeon frémissent, puis se figent sur l'écran.* ...Tu n'as même pas mis un pied au parc, hier, et tu étais au gymnase ?",
+        "text": "*Au moment où Seoyeon s'apprête à évoquer le rendez-vous d'hier soir au parc, une notification résonne dans ma poche. Le message de Dain « Vraiment merci pour hier soir au gymnase » passe sur l'écran. Seoyeon lève un regard glacial.* ...Tu n'es même pas venu au parc hier, tu étais au gymnase ?",
         "choices": [
-            "Lui raconter ce qui s'est passé la veille",
-            "Prétendre que ce n'était rien d'important",
-            "Ne raconter que ce qui passe bien",
-            "La rassurer pour l’instant et garder les détails pour plus tard."
+            "Raconter exactement ce qui s'est passé hier soir",
+            "Esquiver en disant que ce n'était rien",
+            "Ne choisir que les mots rassurants",
+            "La rassurer d'abord et remettre les détails à plus tard"
         ]
     },
     "morning5_caught_seoyeon_by_yuna": {
         "name": "Seoyeon",
-        "text": "*Sur le bureau où je suis assis face à Seoyeon, l'écran du téléphone s'allume avec une courte vibration. Une notification de Yuna : « Merci d'être resté dans l'annexe hier. » Seoyeon lit cette courte ligne jusqu'au bout, ravale son souffle et relève lentement la tête.* ...Pas une ligne de réponse pendant que j'attendais sur le banc du parc hier, et tu étais dans l'annexe tard dans la nuit ?",
+        "text": "*Face à Seoyeon, qui s'assoit l'air grave comme pour demander pourquoi je n'ai pas répondu hier soir, le téléphone sonne brièvement. Le nom de Yuna et ces mots : « Merci d'être resté avec moi hier soir jusqu'à ce que les lumières de l'annexe s'éteignent. » Le regard de Seoyeon devient glacial.* ...Pas une seule réponse à mon rendez-vous, mais tu es resté aussi tard à l'annexe ?",
         "choices": [
-            "Lui raconter ce qui s'est passé la veille",
-            "Prétendre que ce n'était rien d'important",
-            "Ne raconter que ce qui passe bien",
-            "La rassurer pour l’instant et garder les détails pour plus tard."
+            "Raconter exactement ce qui s'est passé hier soir",
+            "Esquiver en disant que ce n'était rien",
+            "Ne choisir que les mots rassurants",
+            "La rassurer d'abord et remettre les détails à plus tard"
         ]
     },
     "morning5_caught_dain_by_seoyeon": {
         "name": "Dain",
-        "text": "*Au moment où Dain s'approche tout près de mon bureau, l'écran du téléphone sonne et affiche une notification de Seoyeon. « La main que j'ai tenue hier soir sur le toit, je m'en souviens encore. » Le sourire s'efface net au coin des lèvres de Dain, où traînait encore un air taquin.* ...Pendant que je t'attendais au gymnase, tu étais sur le toit ?",
+        "text": "*Au moment où Dain s'approche de mon bureau sur le point de me demander pourquoi je ne suis pas venu hier soir, une notification de Seoyeon s'affiche sur mon téléphone posé sur la table : « Je me souviens encore de la main que j'ai serrée sur le toit hier soir. » Les lèvres de Dain se figent d'un coup.* ...Pendant que j'attendais tard devant le gymnase hier soir, toi tu étais sur le toit ?",
         "choices": [
-            "Lui raconter ce qui s'est passé la veille",
-            "Prétendre que ce n'était rien d'important",
-            "Ne raconter que ce qui passe bien",
-            "La rassurer pour l’instant et garder les détails pour plus tard."
+            "Raconter exactement ce qui s'est passé hier soir",
+            "Esquiver en disant que ce n'était rien",
+            "Ne choisir que les mots rassurants",
+            "La rassurer d'abord et remettre les détails à plus tard"
         ]
     },
     "morning5_caught_dain_by_yuna": {
         "name": "Dain",
-        "text": "*Juste au moment où Dain tire la chaise devant moi pour s'asseoir, une notification de Yuna apparaît sur le téléphone posé sur le bureau. « Merci d'être resté dans l'annexe hier. » Le dos de la main de Dain, crispée sur le dossier, blanchit.* ...Tu as laissé de côté mon message où je te disais que j'attendais à la porte arrière du gymnase, et tu es parti vers l'annexe ?",
+        "text": "*Alors que Dain s'arrête devant mon bureau pour me demander pourquoi je n'ai plus donné signe de vie hier soir, une notification de Yuna apparaît sur le téléphone : « Merci d'être resté à l'annexe hier. » Le dos des mains de Dain blanchit de crispation.* ...Je t'avais dit que j'attendais à la porte arrière du gymnase, et tu m'as ignorée pour aller à l'annexe ?",
         "choices": [
-            "Lui raconter ce qui s'est passé la veille",
-            "Prétendre que ce n'était rien d'important",
-            "Ne raconter que ce qui passe bien",
-            "La rassurer pour l’instant et garder les détails pour plus tard."
+            "Raconter exactement ce qui s'est passé hier soir",
+            "Esquiver en disant que ce n'était rien",
+            "Ne choisir que les mots rassurants",
+            "La rassurer d'abord et remettre les détails à plus tard"
         ]
     },
     "morning5_caught_yuna_by_seoyeon": {
         "name": "Yuna",
-        "text": "*Sur le bureau où je suis assis face à Yuna, le téléphone vibre bas. Avec le nom de Seoyeon, cette phrase : « La main que j'ai tenue hier soir sur le toit, je m'en souviens encore. » Yuna lit chaque mot en silence, et alors seulement lève des yeux froids, enfoncés.* ...Tu as laissé mes messages tels quels, et tu es monté sur le toit.",
+        "text": "*Au moment où Yuna s'assoit en face de moi d'un regard froid, comme si elle avait attendu ma réponse hier soir, le téléphone posé sur la table sonne sourdement. Le nom de Seoyeon et cette phrase : « Je me souviens encore de la main que j'ai serrée sur le toit hier soir. » Yuna lève des yeux glacés.* ...Tu as laissé mon message de côté pour monter sur le toit.",
         "choices": [
-            "Lui raconter ce qui s'est passé la veille",
-            "Prétendre que ce n'était rien d'important",
-            "Ne raconter que ce qui passe bien",
-            "La rassurer pour l’instant et garder les détails pour plus tard."
+            "Raconter exactement ce qui s'est passé hier soir",
+            "Esquiver en disant que ce n'était rien",
+            "Ne choisir que les mots rassurants",
+            "La rassurer d'abord et remettre les détails à plus tard"
         ]
     },
     "morning5_caught_yuna_by_dain": {
         "name": "Yuna",
-        "text": "*Au moment où Yuna s'apprête à ouvrir le livre sur ses genoux, une notification de Dain se superpose sur mon écran où la conversation avec Yuna était encore ouverte. « Merci d'être resté avec moi au gymnase hier. » Le bout pâle des doigts de Yuna, posé sur la couverture, s'immobilise.* ...Mon nom était affiché à l'écran, et la nuit tu es resté au gymnase.",
+        "text": "*Au moment où Yuna s'approche pour prendre de mes nouvelles d'hier soir, une notification de Dain se superpose sur mon écran déjà ouvert : « Merci d'être resté avec moi au gymnase hier. » Les doigts pâles de Yuna se figent net.* ...Tu avais mon nom affiché à l'écran, et tu es resté au gymnase la nuit.",
         "choices": [
-            "Lui raconter ce qui s'est passé la veille",
-            "Prétendre que ce n'était rien d'important",
-            "Ne raconter que ce qui passe bien",
-            "La rassurer pour l’instant et garder les détails pour plus tard."
+            "Raconter exactement ce qui s'est passé hier soir",
+            "Esquiver en disant que ce n'était rien",
+            "Ne choisir que les mots rassurants",
+            "La rassurer d'abord et remettre les détails à plus tard"
         ]
     },
     "morning5_caught_seoyeon_honest": {
@@ -119,7 +119,7 @@
     },
     "morning5_caught_seoyeon_lie": {
         "name": "Seoyeon",
-        "text": "*Le regard froid de Seoyeon passe, coupant, de la notification du téléphone à mes yeux.* ...Plus que l'endroit où tu étais hier soir, ce qui fait mal, c'est ce que tu racontes maintenant devant moi, sans ciller une seule fois."
+        "text": "*Les yeux glacials de Seoyeon vont de la notification du téléphone à mon regard.* ...L'endroit où tu étais hier soir me fait moins mal que ton attitude à essayer de noyer le poisson devant moi maintenant."
     },
     "morning5_caught_dain_honest": {
         "name": "Dain",
@@ -127,7 +127,7 @@
     },
     "morning5_caught_dain_lie": {
         "name": "Dain",
-        "text": "*Les sourcils de Dain se lèvent de biais, mais pas une miette de son sourire habituel ne revient.* ...Hé. Tu m'as vraiment prise pour une idiote sans flair, juste parce que je ne fais que du sport ?"
+        "text": "*Le sourcil de Dain se relève de biais, sans l'ombre de son sourire habituel.* ...Hé. Même si je manque parfois de flair, ça crève les yeux que tu essaies de noyer le poisson pour t'en sortir, tu sais ?"
     },
     "morning5_caught_yuna_honest": {
         "name": "Yuna",
@@ -135,11 +135,11 @@
     },
     "morning5_caught_yuna_lie": {
         "name": "Yuna",
-        "text": "*De l'index, Yuna tapote de nouveau l'écran et braque droit devant mes yeux la notification qui vient d'arriver.* ...Je t'ai même laissé la chance de le dire toi-même, et tu essaies encore de me boucher les yeux jusqu'au bout."
+        "text": "*Yuna tapote l'écran de l'index pour mettre la notification qui vient d'apparaître droit sous mes yeux.* ...Je t'avais pourtant donné l'occasion de me le dire toi-même, et jusqu'au bout tu essaies de me tromper ou de rester flou."
     },
     "morning5_counteroffer_group_talk": {
         "name": "Toutes les deux",
-        "text": "*Au milieu de la salle de classe agitée juste avant l'annonce du festival, je fais face aux deux personnes liées par mon choix d'hier soir, dans un silence étouffant. Tandis que les heures sans réponse et les mots laissés en suspens remontent un à un, personne ne recule en premier.*\n« ...Alors, qu'est-ce que tu comptes faire maintenant ? »",
+        "text": "*Une salle de classe agitée juste avant l'annonce du festival. Mis face à face par le choix d'hier soir, nos regards se croisent dans un silence étouffant. Les heures sans nouvelles et les mots échangés refluent d'un coup.*\n« ...Cette histoire d'hier soir, comment comptes-tu la régler maintenant ? »",
         "context": "Matin du jour 5, dans une classe ouverte. Le protagoniste est resté après une autre invitation et n’a pas prévenu la personne à qui il avait promis en premier. Continuer son explication sincère ou son esquive. Deux élèves discutent d’engagements amoureux concurrents. Une enseignante ou infirmière demande les raisons de l’absence de confirmation comme membre du personnel, jamais comme partenaire. L’élève explique son invitation et ses sentiments. Les soins et le soutien ne dépendent pas du choix amoureux. Entre élèves, demander une explication directe des intentions et engagements du protagoniste.",
         "personality": "Lorsque les deux participantes sont élèves : Chacune garde sa voix et sa propre blessure. La personne trahie parle d’abord, puis celle qui l’a tenté répond après l’avoir entendue. La confrontation porte sur les explications du protagoniste : toutes deux l’interrogent directement et relèvent les failles de sa version. La personne trahie demande, à sa manière, pourquoi il a accepté quelqu’un d’autre tout en poursuivant leur relation, s’il jouait sur les deux tableaux depuis le début ou s’il s’est joué d’elle. Celle qui l’a tenté assume d’avoir fait le premier pas et ressent de la culpabilité pour le mal causé à l’autre, mais elle ne cache ni son désir de garder le protagoniste ni son envie d’être choisie. La culpabilité ne suffit pas à la faire reculer ou céder. Elles peuvent se répondre ou se contredire, mais elles n’écartent pas le protagoniste pour décider seules de la relation. Une question déjà résolue ne se répète pas : elles insistent sur le fait manquant, le sens de la relation ou le choix qu’il fera maintenant.\nSi un membre du personnel participe, remplacer le conflit amoureux ci-dessus par le retour non confirmé et la responsabilité de prévenir. Cet adulte n’est pas un rival amoureux et parle dans son rôle de soutien. L’élève explique son invitation et ses sentiments avec respect. Ne pas répéter les pénalités déjà appliquées.",
         "buttonText": "Répondre",
@@ -175,7 +175,7 @@
     },
     "morning5_mood_low": {
         "name": "{name}",
-        "text": "*La première semaine depuis mon transfert s'achève. Je baisse les yeux sur les trois noms alignés sur l'écran verrouillé, puis j'éteins l'écran sans avoir ouvert une seule conversation.*"
+        "text": "*Même en ce dimanche matin, mes pas restent lourds. Je baisse les yeux sur les trois noms alignés sur mon écran verrouillé, puis j’éteins l’écran sans ouvrir une seule discussion.*"
     },
     "morning5_gate": {},
     "morning5_seo_note_1": {
@@ -188,12 +188,9 @@
     },
     "morning5_yuna_story_gone": {
         "name": "{name}",
-        "text": "*Sur le panneau de liège, à l'endroit d'où le papier a été arraché, il ne reste que quatre trous de punaises, creusés tout seuls. Impossible de savoir si quelqu'un a affiché un manuscrit pendant la nuit puis l'a retiré, ou si la place était vide depuis le début.*"
+        "text": "*Sur le tableau de liège, il ne reste que quatre trous de punaise là où une feuille a été arrachée. Impossible de savoir si elle a été affichée puis retirée durant la nuit, ou si l'espace était vide depuis le début. J'effleure une fois les marques creusées et je retire ma main.*"
     },
-    "morning5_yuna_story_gone_2": {
-        "name": "{name}",
-        "text": "*J'effleure du bout des doigts les petits trous laissés par les punaises dans le liège, puis je retire doucement la main. Comme une histoire qui n'a jamais pu être affichée ici, il ne reste qu'un vide glacé.*"
-    },
+    "morning5_yuna_story_gone_2": {},
     "morning5_seo_note_1_c": {
         "name": "{name}",
         "text": "*Plusieurs pages d'une nouvelle sont épinglées sur le tableau d'affichage du club littéraire. Elle s'intitule « À la personne rencontrée à la bibliothèque ». L'encre lavande familière et une petite miette de pain sur un coin froissé attirent mon regard.*"
@@ -234,7 +231,7 @@
     "morning5_committed_start": {},
     "morning5_committed_seo": {
         "name": "{name}",
-        "text": "*Ce matin, mon bureau est tout à fait vide. Au lieu d'un mot secret, Seoyeon croise mon regard à l'avant de la classe, son presse-papiers contre elle, et me sourit. Yuna et Dain me transmettent posément le programme de la fête avant de passer leur chemin.*"
+        "text": "*En entrant en classe ce matin, Seoyeon, qui serre son porte-bloc devant, croise mon regard avec un sourire. Yuna et Dain me tendent calmement le seul programme du festival avant de passer.*"
     },
     "morning5_committed_yuna": {
         "name": "{name}",
@@ -251,20 +248,11 @@
     },
     "hidden_homeroom_d5_1_b": {
         "name": "Professeure principale",
-        "text": "*Elle relève la tête et laisse échapper un souffle léger.* Ah, te voilà."
+        "text": "*Levant la tête en expirant doucement, la professeure principale brandit l'épaisse enveloppe marron qu'elle tient en main.* Ah, te voilà. Ça t'intriguait, n'est-ce pas ?"
     },
-    "hidden_homeroom_d5_1_c": {
-        "name": "{name}",
-        "text": "Madame."
-    },
-    "hidden_homeroom_d5_1_d": {
-        "name": "Professeure principale",
-        "text": "*Elle lève un peu, à hauteur de mes yeux, l'enveloppe brune qu'elle tenait.* Je parle de ça."
-    },
-    "hidden_homeroom_d5_1_e": {
-        "name": "{name}",
-        "text": "Qu'est-ce qu'il y a dedans ?"
-    },
+    "hidden_homeroom_d5_1_c": {},
+    "hidden_homeroom_d5_1_d": {},
+    "hidden_homeroom_d5_1_e": {},
     "hidden_homeroom_d5_2": {
         "name": "Professeure principale",
         "text": "C'est l'exemplaire imprimé pour la séance de critique du club littéraire. La fin est encore vide, ce n'est pas fini... Mais les phrases que tu m'avais relevées la dernière fois, je les ai réécrites pendant la nuit."
@@ -293,7 +281,7 @@
     },
     "hidden_homeroom_d5_praise_trap_1": {
         "name": "Professeure principale",
-        "text": "*Elle sourit d’un air amer en lissant le coin de l’enveloppe.* Pas besoin d’esquiver avant même de tourner la première page. Garder un texte des années n’en fait pas un chef-d’œuvre."
+        "text": "*La professeure a un sourire amer et lisse le coin de l'enveloppe.* Tu n'as même pas encore tourné la première page, inutile de ménager ma susceptibilité dès maintenant. Garder un texte longtemps ne le rend pas bon pour autant."
     },
     "hidden_homeroom_d5_praise_trap_2": {
         "name": "Professeure principale",
@@ -315,10 +303,7 @@
         "name": "Professeure principale",
         "text": "Ce n'est rien. En échange, à la séance de critique, ne parle que des passages que tu auras lus toi-même."
     },
-    "hidden_homeroom_d5_praise_trap_7": {
-        "name": "{name}",
-        "text": "Madame..."
-    },
+    "hidden_homeroom_d5_praise_trap_7": {},
     "hidden_homeroom_d5_praise_trap_8": {
         "name": "Professeure principale",
         "text": "Je l'ai proposé à des maisons d'édition trois fois, et trois fois il m'est revenu. À chaque fois, plus qu'un réconfort vague, ce qu'il me fallait, c'était de savoir à quelle phrase le lecteur avait refermé le livre."
@@ -329,7 +314,7 @@
     },
     "hidden_homeroom_d5_praise_trap_10": {
         "name": "Professeure principale",
-        "text": "J'avais besoin des traces d'une lecture franche, plus que de jolis compliments. Si j'ai posé un poids inutile sur toi, qui es élève, c'est entièrement de ma faute."
+        "text": "Je n'avais pas besoin de jolis compliments, mais des traces d'une lecture sincère. Si j'ai mis une pression inutile sur un élève, c'est ma faute."
     },
     "hidden_homeroom_d5_praise_trap_11": {
         "name": "Professeure principale",
@@ -341,7 +326,7 @@
     },
     "hidden_homeroom_d5_correct_1": {
         "name": "{name}",
-        "text": "Madame, je peux le lire tout de suite ici ? Je veux voir par moi-même où vous avez bloqué. *J'entrouvre l'enveloppe que je tenais contre moi et sors le manuscrit à moitié en posant la question.*"
+        "text": "Si cela vous convient, je vais l'ouvrir tout de suite. *J'entrouvre l'enveloppe que je tenais et en sors prudemment la liasse du manuscrit.*"
     },
     "hidden_homeroom_d5_correct_2": {
         "name": "Professeure principale",
@@ -369,7 +354,7 @@
     },
     "hidden_homeroom_d5_correct_8": {
         "name": "Professeure principale",
-        "text": "...Juste à cette ligne. *Le doigt fin de la professeure principale frôle le dos de ma main et désigne la dernière phrase, coupée. Au loin, derrière la fenêtre, l'annonce de la fête qui résonnait s'apaise.*"
+        "text": "...Juste à cette ligne-ci. *Le bout de son doigt effleure le dos de ma main pour désigner la dernière phrase interrompue. Au-delà de la fenêtre, les annonces lointaines du festival s'estompent.*"
     },
     "hidden_homeroom_d5_correct_9": {
         "name": "{name}",
@@ -381,7 +366,7 @@
     },
     "hidden_homeroom_d5_correct_11": {
         "name": "{name}",
-        "text": "Oui. Là, je ne vous lis pas en tant qu'élève. Je lis comme le premier lecteur qui a suivi votre texte jusqu'au bout."
+        "text": "Oui. Pas pour me faire bien voir, mais parce que je veux écrire sincèrement en tant que lecteur qui l'a lu du début à la fin."
     },
     "hidden_homeroom_d5_correct_12": {
         "name": "Professeure principale",
@@ -408,10 +393,7 @@
         "name": "Professeure principale",
         "text": "Tu n'as qu'à noter sans rien embellir, seulement jusqu'où tu as lu. Pas besoin de mettre ton nom."
     },
-    "hidden_homeroom_d5_6_e": {
-        "name": "{name}",
-        "text": "Madame."
-    },
+    "hidden_homeroom_d5_6_e": {},
     "hidden_homeroom_d5_6_f": {
         "name": "{name}",
         "text": "En échange, vous non plus, ne cherchez pas exprès qui a écrit en regardant l'écriture."
@@ -447,10 +429,7 @@
         "text": "*Finalement, elle n'y tient plus et laisse échapper un petit rire.* ...Tu m'as eue. Oui. Écris-moi au moins une ligne, du moment que c'est franc."
     },
     "hidden_homeroom_d5_6_p": {},
-    "hidden_homeroom_d5_6_q": {
-        "name": "Professeure principale",
-        "text": "{name}."
-    },
+    "hidden_homeroom_d5_6_q": {},
     "hidden_homeroom_d5_6_r": {
         "name": "Professeure principale",
         "text": "Ta réponse, je la recevrai officiellement lundi, à l'heure du club littéraire. D'ici là, moi aussi, j'essaierai de faire avancer d'au moins une ligne la fin qui était restée bloquée."
@@ -468,10 +447,7 @@
         "text": "Bon. Le merci, je le garde pour plus tard. Retourne vite en classe et finis les préparatifs de la fête."
     },
     "hidden_homeroom_d5_7_b": {},
-    "hidden_homeroom_d5_7_c": {
-        "name": "Professeure principale",
-        "text": "Profite d'abord de la fête du lycée sans regret. La critique, on la reprendra lundi, dans la salle du club littéraire."
-    },
+    "hidden_homeroom_d5_7_c": {},
     "hidden_homeroom_d5_8": {
         "name": "Professeure principale",
         "text": "*En rassemblant ses feuilles sur le bureau, la professeure jette un dernier coup d’œil à la liste des stands du festival.*"
@@ -532,10 +508,7 @@
         "name": "Infirmière",
         "text": "Pendant la fête, la trousse de secours d'urgence est près de l'entrée principale du gymnase. Si jamais quelqu'un tombe, ne cherche pas non plus à le relever n'importe comment et appelle tout de suite le professeur responsable. Si tu te blesses aussi, ça me fait juste du travail en plus."
     },
-    "hidden_nurse_d5_4_b": {
-        "name": "{name}",
-        "text": "Madame."
-    },
+    "hidden_nurse_d5_4_b": {},
     "hidden_nurse_d5_4_c": {
         "name": "{name}",
         "text": "*Dans la case carrée en bas de l'attestation, un tampon à l'encre bleue s'imprime nettement : « Suivi terminé, nouveau rendez-vous si nécessaire. »*"
@@ -559,7 +532,7 @@
     },
     "hidden_nurse_d5_choice_a": {
         "name": "{name}",
-        "text": "Je vais bien la garder. Tant que je ne me blesse pas, je peux simplement la laisser dans la poche intérieure de mon sac, n'est-ce pas ? *L'infirmière hoche la tête tout en glissant la carte de premiers secours dans un fin étui transparent.*"
+        "text": "Je vais bien la garder. Tant que je ne me blesse pas, je peux la laisser dans la poche intérieure de mon sac, n'est-ce pas ? *L'infirmière hoche la tête et regarde de nouveau la carte dans sa main.*"
     },
     "hidden_nurse_d5_choice_a_b": {
         "name": "Infirmière",
@@ -587,15 +560,15 @@
     },
     "hidden_nurse_d5_choice_b_f": {
         "name": "Infirmière",
-        "text": "Si une urgence arrive, trop lourde à porter sur le moment, à qui tu en parleras en premier ?"
+        "text": "S'il t'arrive quelque chose de trop lourd à porter sur le moment, à qui en parleras-tu en premier ?"
     },
     "hidden_nurse_d5_choice_b_g": {
         "name": "{name}",
-        "text": "À mes parents à la maison, ou à un professeur en qui j'ai confiance au lycée. Je ne resterai plus à tout encaisser tout seul comme avant."
+        "text": "À mes parents ou à un professeur. Je ne garderai plus ça pour moi en silence comme avant."
     },
     "hidden_nurse_d5_6": {
         "name": "Infirmière",
-        "text": "*Son regard s'adoucit enfin, et elle dépose sur ma paume la carte glissée dans son étui transparent.* Oui, avec cette promesse-là, je suis déjà bien plus rassurée. Tiens, ta carte de premiers secours."
+        "text": "*Son regard s'adoucit et elle dépose dans ma paume la carte glissée dans sa pochette transparente de protection.* Oui, rien que cette promesse me rassure déjà beaucoup. Range-la bien dans la poche intérieure de ton sac."
     },
     "hidden_nurse_d5_6_b": {},
     "hidden_nurse_d5_6_c": {
@@ -626,7 +599,7 @@
     "hidden_nurse_d5_after_co_check": {},
     "morning5_after_counteroffer": {
         "name": "{name}",
-        "text": "*Une feuille d'appel posée au coin du bureau est poussée par l'air et glisse sans bruit jusqu'au sol. Pendant que personne n'ose se baisser pour la ramasser, le son enjoué de l'annonce d'ouverture du festival emplit la classe, refroidie.*"
+        "text": "*Une feuille de classe posée au coin du bureau du professeur glisse au sol poussée par un courant d'air. Tandis que personne n'ose la ramasser, l'annonce d'ouverture du festival retentit dans les haut-parleurs de la salle.*"
     },
     "morning5_sojeong_1": {
         "name": "{name}",
@@ -634,15 +607,15 @@
     },
     "morning5_sojeong_2": {
         "name": "{name}",
-        "text": "*Au lieu d'effacer et de réécrire pour la trente-neuvième fois, je tape ligne après ligne, avec application, la vérité que je n'ai pas su prononcer pendant si longtemps. J'expire une fois, puis j'appuie sur envoyer d'un pouce tremblant.*"
+        "text": "*Au lieu d'effacer et de réécrire une trente-neuvième fois, je tape ligne par ligne, avec soin, les sentiments sincères que je n'ai longtemps pas su prononcer à voix haute.*"
     },
     "morning5_sojeong_3": {
         "name": "{name}",
-        "text": "Sojeong. À l'époque, j'ai vu les graffitis sur ta table et j'ai détourné la tête en faisant semblant de rien. Chaque fois que j'ai voulu en parler au professeur, j'ai pensé à ma propre tranquillité et je me suis arrêté. Avoir fermé les yeux par lâcheté, c'est entièrement ma faute. Je suis vraiment désolé. Tu n'as pas besoin de répondre."
+        "text": "*Après avoir repris mon souffle un instant, j'appuie sur envoyer d'un pouce tremblant.* Sojeong. À l'époque, j'ai vu les graffitis sur ton bureau et j'ai détourné les yeux en faisant semblant de rien. Chaque fois que j'ai voulu en parler à un professeur, j'ai pensé d'abord à me protéger et je me suis arrêté. Avoir fermé les yeux par lâcheté, c'est entièrement ma faute. Je suis vraiment désolé. Tu n'as pas besoin de répondre."
     },
     "morning5_sojeong_4": {
         "name": "{name}",
-        "text": "*À côté de la bulle s'affichent la petite marque d'envoi et le chiffre 1. Je ne reste plus crispé devant l'écran à espérer anxieusement que le 1 disparaisse, comme autrefois. Le cœur serré mais bien plus léger, j'expire et je quitte tranquillement la conversation.*"
+        "text": "*Le chiffre 1 s'affiche à côté de la bulle. Contrairement à avant, je ne reste pas scotché à l'écran en attendant qu'il disparaisse. Je pousse un long soupir et quitte la discussion.*"
     },
     "morning5_sojeong_5": {
         "name": "{name}",
@@ -658,7 +631,7 @@
     },
     "morning5_caught_fallout_3": {
         "name": "{name}",
-        "text": "*Pendant toute la matinée, on n'a échangé que les vérifications de travail strictement nécessaires. Dès la fin de leur tour, les trois descendent en se dispersant par des escaliers différents, comme si c'était convenu.*"
+        "text": "*Tout au long de la matinée, seuls de brefs échanges strictement professionnels ont eu lieu. Dès leur tour terminé, toutes trois se sont dispersées par des escaliers différents comme sur un mot d'ordre.*"
     },
     "morning5_harem_fallout_1": {
         "name": "{name}",
@@ -670,7 +643,7 @@
     },
     "morning5_harem_fallout_3": {
         "name": "{name}",
-        "text": "*Mes lèvres remuent à peine, puis je hoche la tête sans force. Je regarde longtemps les trois s'éloigner côte à côte vers le bout du couloir, avant de leur emboîter le pas tout seul, en retrait.*"
+        "text": "*Mes lèvres frémissent à peine avant que je hoche faiblement la tête. Je regarde longtemps les trois s'éloigner côte à côte au bout du couloir, puis je les suis avec un pas de retard.*"
     },
     "morning5_counteroffer_choice": {
         "name": "{name}",
@@ -684,34 +657,34 @@
     "morning5_counteroffer_choice_lead": {},
     "morning5_counteroffer_choice_lead_staff": {
         "name": "{name}",
-        "text": "*Je salue d'abord madame d'une inclination respectueuse, puis je me tourne vers l'élève restée avec moi hier soir.* C'est ma faute si j'ai manqué à ma promesse de confirmer mon retour et si je ne vous ai pas prévenue. Je suis vraiment désolé. C'était aussi irresponsable de rester hier soir et de laisser naître de faux espoirs, alors je pose clairement la limite ici."
+        "text": "*Après avoir salué la professeure d'un hochement de tête, je regarde l'amie qui est restée avec moi hier soir.* Je suis vraiment désolé d'avoir manqué à ma promesse de signaler mon retour et de ne pas vous avoir prévenue. Rester hier soir et laisser naître de faux espoirs était aussi ma faute, alors je trace une limite nette ici même. *La professeure hoche silencieusement la tête et l'autre élève se mord la lèvre en détournant le regard vers la fenêtre.*"
     },
     "morning5_counteroffer_choice_lead_student": {
         "name": "{name}",
-        "text": "*Je me tourne vers la personne à qui j'avais promis en premier.* T'avoir fait attendre sans même envoyer un message, c'est entièrement ma faute. Je ne vais pas me chercher d'excuses pour avoir vacillé hier soir. Pardon."
+        "text": "*Je me tourne vers la personne à qui j'avais promis en premier.* T'avoir laissé attendre sans même donner signe de vie, c'est entièrement ma faute. Je ne cherche aucune excuse pour avoir hésité hier soir. Je suis désolé. *L'autre personne à côté évite mon regard sans répondre et se dirige en silence vers la porte de la classe.*"
     },
     "morning5_counteroffer_choice_tempter": {},
     "morning5_counteroffer_choice_tempter_staff": {
         "name": "{name}",
-        "text": "*Je regarde l'élève restée avec moi hier soir, puis je m'incline poliment devant madame.* Je suis vraiment désolé de vous avoir inquiétée en ne tenant pas ma promesse de vous prévenir. J'assume ce qui s'est passé hier soir et je vais finir d'en parler avec elle."
+        "text": "*M'inclinant poliment devant la professeure, je reporte mon regard vers l'amie qui est restée avec moi hier soir.* Je suis désolé de vous avoir inquiétée en ne tenant pas ma promesse de vous prévenir. J'assume la responsabilité d'hier soir et je vais finir de régler ça avec elle. *La professeure expire doucement et sort la première de la classe.*"
     },
     "morning5_counteroffer_choice_tempter_student": {
         "name": "{name}",
-        "text": "*Après un regard vers la personne qui était à mes côtés hier soir, je baisse la tête devant celle à qui j'avais promis en premier.* Pardon. Je savais que mon cœur avait penché, et pourtant je n'ai pas su le dire à temps. Continuer à vous retenir toutes les deux et à vous blesser, ça s'arrête ici."
+        "text": "*Après un regard vers celle qui est restée à mes côtés hier soir, je baisse la tête devant celle à qui j'avais promis d'abord.* Je suis désolé. Même en sachant que mon cœur penchait ailleurs, je n'ai pas su te le dire à temps. Vous retenir toutes les deux pour vous blesser s'arrête ici. *Celle qui attendait en premier serre les lèvres, le visage figé, et se détourne en silence.*"
     },
     "morning5_counteroffer_choice_neither": {},
     "morning5_counteroffer_choice_neither_staff": {
         "name": "{name}",
-        "text": "*Je recule d'un pas devant toutes les deux et m'incline d'abord devant madame.* Je suis désolé d'avoir négligé la confirmation de retour. Je ne dois pas non plus laisser celle qui est restée hier soir compter sur moi de façon irresponsable, alors je mets les choses au clair ici."
+        "text": "*Reculant d'un pas devant toutes les deux, je salue d'abord la professeure.* Je suis désolé d'avoir négligé le signalement de retour. Et envers l'amie qui était avec moi hier soir, je ne peux pas non plus la laisser s'appuyer sur moi à la légère dans ces conditions, alors j'arrête tout ici. *La professeure acquiesce sobrement et se dirige d'abord vers la porte.*"
     },
     "morning5_counteroffer_choice_neither_student": {
         "name": "{name}",
-        "text": "*Je recule d'un pas entre elles deux.* Après avoir brisé la confiance, je ne suis pas en position de choisir qui que ce soit. Je ne vous retiendrai pas toutes les deux par égoïsme."
+        "text": "*Je recule d'un pas entre elles deux.* Après avoir rompu ma promesse, je n'ai aucun droit de choisir qui que ce soit maintenant. Je ne vais pas vous retenir toutes les deux par pur égoïsme. *Toutes deux sortent sans un mot vers des portes opposées.*"
     },
     "morning5_counteroffer_gather": {},
     "morning5_counteroffer_gather_staff": {
         "name": "{name}",
-        "text": "*En classe avant l'appel du matin. Comme le message de l'élève restée hier soir et l'alerte de retour non confirmé se chevauchent, je décide de m'expliquer sans rien cacher devant madame et cette élève.*"
+        "text": "*Peu après, je croise la professeure dans le couloir devant la classe. Au moment où l'élève qui est restée avec moi hier soir s'arrête elle aussi là, la professeure commence calmement à vérifier les faits concernant l'oubli du signalement de retour.*"
     },
     "morning5_counteroffer_gather_student": {
         "name": "{name}",
@@ -720,7 +693,7 @@
     "morning5_counteroffer_gather_join": {},
     "morning5_mood_neg": {
         "name": "{name}",
-        "text": "*La première semaine depuis mon transfert s'achève, lourde. Sans oser affronter les noms affichés sur l'écran de verrouillage, je ne fais que monter la fermeture du sac jusqu'en haut.*"
+        "text": "*En ce dimanche matin, mes pas sont pesants. Incapable de regarder les noms affichés sur mon écran verrouillé, je remonte simplement la fermeture de mon sac jusqu’au bout.*"
     },
     "hidden_homeroom_d5_skip": {},
     "hidden_nurse_d5_skip": {},

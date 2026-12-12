@@ -14,7 +14,7 @@
     },
     "night2_msg_seo_general": {
         "name": "書妍",
-        "text": "明天午休我也把天台的門開著。別忘了上來。"
+        "text": "明天午休時我會把天台門開著。有空的話上來吧"
     },
     "night2_msg_seo_specific": {
         "name": "書妍",
@@ -42,11 +42,11 @@
     },
     "night2_msg_seo_general_alt": {
         "name": "書妍",
-        "text": "明天我也把天台的門開著。時間對得上就上來。"
+        "text": "明天午休時我會把天台門開著。有空的話上來吧"
     },
     "night2_msg_yuna_general": {
         "name": "由娜",
-        "text": "明天也會到圖書館別館這邊來嗎？"
+        "text": "明天中午你會來圖書館別館這邊嗎？"
     },
     "night2_msg_generic": {
         "name": "多因",
@@ -90,7 +90,7 @@
     },
     "night2_reply_dain_5": {
         "name": "{name}",
-        "text": "*今晚也一樣，多因特有的輕快氣泡連著湧出三行。*"
+        "text": "*多因的訊息一口氣連著發了三條過來。*"
     },
     "night2_reply_dain_react_high": {
         "name": "多因",
@@ -98,19 +98,19 @@
     },
     "night2_reply_dain_react_default": {
         "name": "多因",
-        "text": "哈哈，好，知道了。今晚好好睡，晚安！"
+        "text": "哈哈知道啦，今晚好好睡一覺！明天見！"
     },
     "night2_reply_seo_1": {
         "name": "{name}",
-        "text": "只要你叫我，我隨時都會去"
+        "text": "嘛，真急的時候叫我的話我還會再幫你的"
     },
     "night2_reply_seo_2": {
         "name": "書妍",
-        "text": "以後可能會後悔的話，你說得倒真輕鬆"
+        "text": "這句話就算你以後後悔了我也不放過你喔"
     },
     "night2_reply_seo_3": {
         "name": "{name}",
-        "text": "因為是真心，才容易說出口。"
+        "text": "只要沒什麼好後悔的就行了吧"
     },
     "night2_reply_seo_4": {
         "name": "書妍",
@@ -122,20 +122,17 @@
     },
     "night2_reply_seo_react_high": {
         "name": "書妍",
-        "text": "你說隨時都會來的這句話我可留作證據了，明天午休不許賴帳喔。"
+        "text": "那句隨時隨地都會來的話我可記住了。晚安。"
     },
     "night2_reply_seo_react_default": {
         "name": "書妍",
-        "text": "哈，知道了。別睡太晚，明天見。"
+        "text": "知道了。別睡太晚，明天見。"
     },
     "night2_reply_yuna_1": {},
-    "night2_reply_yuna_2": {
-        "name": "由娜",
-        "text": "好。等你讀完最後一頁，一定要把你的感想告訴我。"
-    },
+    "night2_reply_yuna_2": {},
     "night2_reply_yuna_3": {
         "name": "{name}",
-        "text": "*輸入框安靜地空了一陣，然後一個新氣泡小心翼翼地浮上來。*"
+        "text": "*安靜了許久的聊天視窗裡，過了一會兒跳出一條新訊息。*"
     },
     "night2_reply_yuna_4": {},
     "night2_reply_yuna_5": {
@@ -148,12 +145,9 @@
     },
     "night2_reply_yuna_6_b": {
         "name": "{name}",
-        "text": "*我把耳機戴上，按下播放鍵。在低沉的鋼琴旋律之下，有鼓聲如同心跳般層層疊疊。*"
+        "text": "*戴上耳機按下播放鍵。低沉的鋼琴聲背後鋪開厚重的鼓點。最後一個和弦漸漸消散，進度條停在盡頭。*"
     },
-    "night2_reply_yuna_6_c": {
-        "name": "{name}",
-        "text": "*最後一個音符消散，進度條停在了最後一段。*"
-    },
+    "night2_reply_yuna_6_c": {},
     "night2_reply_yuna_7": {
         "name": "{name}",
         "text": "*歌單標題正下方，由娜寫下的一行說明映進眼裡。「第三首最不安靜。」*"
@@ -187,12 +181,9 @@
     "night2_hidden_check": {},
     "night2_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*正要整理聊天視窗時，頂端通知欄之間又看見一則學校學務諮詢系統通知。「轉學生初期適應諮詢已完成。如需進一步面談，請利用班主任諮詢時段或預約輔導室。」*"
+        "text": "*正打算整理聊天視窗時，頂部通知欄裡掛著學校學業諮詢系統的提醒：「轉學生初期適應諮詢已完成。」下面還寫著放學後教務室無人的時段。*"
     },
-    "night2_hidden_homeroom_2": {
-        "name": "{name}",
-        "text": "*在班主任的名字下方，寫著教師辦公室空閒的課後時間。*"
-    },
+    "night2_hidden_homeroom_2": {},
     "night2_hidden_homeroom_3": {
         "name": "{name}",
         "text": "*我查看了諮詢預約按鈕的位置，然後關閉了通知。*"
@@ -205,17 +196,14 @@
         "name": "{name}",
         "text": "*我彎曲了一下手肘。保健老師貼的OK繃貼得非常緊，一點都沒有翹起。*"
     },
-    "night2_end_1": {
-        "name": "{name}",
-        "text": "*結束對話後長長吐出一口氣，退回到通訊軟體的主列表。*"
-    },
+    "night2_end_1": {},
     "night2_flashback_1": {
         "name": "{name}",
-        "text": "*我點開還沒回覆的聊天室，在鍵盤上反覆打字又刪除的手指漸漸變冷。*"
+        "text": "*結束對話後，我一直點開著那個沒能回覆的舊聊天視窗，打了幾個字又刪掉，反覆幾遍後手指停了下來。*"
     },
     "night2_flashback_2": {
         "name": "{name}",
-        "text": "*無意間把相簿滑到最底部，跳出一張去年春遊時的照片。素晶正站在我身旁笑著，可從下一週的照片開始，她的課桌被推到了最後面，寫滿塗鴉的桌面也被裁掉了。*"
+        "text": "*相簿裡留下的照片中，課桌桌面一角只半露著塗鴉的痕跡。*"
     },
     "night2_flashback_3": {
         "name": "{name}",
@@ -227,20 +215,14 @@
     },
     "night2_flashback_7": {
         "name": "{name}",
-        "text": "*我把微微發抖的拇指停在刪除圖示上方，終究沒能按下去，只是關掉了記事本。*"
+        "text": "*我把大拇指懸在刪除鍵上，終究還是沒按下去，關掉了備忘錄。*"
     },
-    "night2_flashback_8": {
-        "name": "{name}",
-        "text": "*畫面底下還留著的相簿視窗再次跳了出來。對著正面燦笑的素晶身旁，只有我尷尬地將頭轉向別處。*"
-    },
+    "night2_flashback_8": {},
     "night2_flashback_9": {
         "name": "{name}",
-        "text": "*我趕忙關掉相簿回到訊息列表。沒能回覆的兩個人名字旁，未讀數字「1」依舊停在那裡。*"
+        "text": "*還沒來得及回覆的兩個人的聊天框，原封不動地留在列表上方。*"
     },
-    "night2_flashback_10": {
-        "name": "{name}",
-        "text": "*我點進其中一個聊天室，卻只有閃爍的游標在空白輸入框裡原地打轉。*"
-    },
+    "night2_flashback_10": {},
     "night2_end_2": {
         "name": "{name}",
         "text": "*把終究沒能回覆的通知標記留在螢幕上，輕輕按下電源鍵熄滅了螢幕。*"
@@ -252,18 +234,15 @@
     },
     "night2_end_4_b": {
         "name": "{name}",
-        "text": "*睡不著覺，索性打開廚房的燈。在明天要帶的便當盒旁擺好了白飯、雞蛋和小熱狗。*"
+        "text": "*睡不著，便打開廚房的燈。笨手笨腳地煎好玉子燒，給香腸劃上花刀，裝進明天便當的配菜盒裡放進冰箱。*"
     },
-    "night2_end_4_c": {
-        "name": "{name}",
-        "text": "*我笨手笨腳地把煎好的玉子燒、小熱狗和白飯裝進便當盒，放進冰箱裡。*"
-    },
+    "night2_end_4_c": {},
     "forced_violation_day2_after_seoyeon": {
         "name": "書妍",
-        "text": "*漫長的空白之後，書妍發回了冷冽的回覆。* 剛才你的言行，別想當成沒發生過一樣糊弄過去。這段時間別出現在我面前，也別聯絡我。",
+        "text": "*片刻沉默後，冰冷的話語傳了回來。* 剛才那件事，無論如何都是不該越過的底線。今天就不要再繼續聊下去了。",
         "choices": [
-            "不找藉口，先道歉，然後結束這段對話。",
-            "試著解釋這是個誤會。"
+            "不做辯解地道歉並停止對話。",
+            "試圖解釋說那是場誤會。"
         ]
     },
     "forced_violation_day2_seoyeon_apologize": {
@@ -272,7 +251,7 @@
     },
     "forced_violation_day2_seoyeon_excuse": {
         "name": "書妍",
-        "text": "*回覆乾脆利落地打斷了我的話。* 誤會？從我明確表示拒絕的那一刻起，就已經過了能拿誤會搪塞的界線。別再說了。"
+        "text": "*書妍立刻打斷了我的話。* 這不是靠辯解就能糊弄過去的事吧。等各自冷靜整理好之前，先保持距離吧。"
     },
     "forced_violation_day2_after_yuna": {
         "name": "由娜",
@@ -284,7 +263,7 @@
     },
     "forced_violation_day2_yuna_apologize": {
         "name": "由娜",
-        "text": "*良久的沉默後，由娜發來了冷淡的回覆。* 道了歉也不代表剛才的事就會消失。到此為止吧。"
+        "text": "*沉默了好一會兒，才傳來簡短的回答。* 話我聽到了。但眼下我還是沒辦法靠太近。明天見吧。"
     },
     "forced_violation_day2_yuna_excuse": {
         "name": "由娜",
@@ -388,5 +367,14 @@
         "text": "……晚安。 *短短一句招呼之後，氣泡就在那裡斷了。*"
     },
     "night2_reply_dain_1_visit": {},
-    "night2_reply_yuna_4_visit": {}
+    "night2_reply_yuna_4_visit": {},
+    "night2_msg_seo_general_route": {},
+    "night2_reply_yuna_2_music": {
+        "name": "由娜",
+        "text": "嗯。剛才一起聽的那首鋼琴曲你喜歡就好。書等全都讀完之後，也一定要告訴我你的感想哦。"
+    },
+    "night2_reply_yuna_2_plain": {
+        "name": "由娜",
+        "text": "嗯。等從頭到尾讀完之後，一定要告訴我你的感想哦。"
+    }
 }

@@ -5,7 +5,7 @@
     },
     "night_start_3": {
         "name": "{name}",
-        "text": "*In the quiet room, the phone by my pillow buzzes once and shows a school messenger alert.*"
+        "text": "*In the quiet room, the phone resting by my pillow gives a short buzz and pops up a messenger alert.*"
     },
     "night_msg_seo_1": {
         "name": "Seoyeon",
@@ -21,7 +21,7 @@
     },
     "night_msg_seo_4": {
         "name": "Seoyeon",
-        "text": "Special service just for the transfer student."
+        "text": "Transfer-student first-week-only special service."
     },
     "night_msg_seo_5": {
         "name": "{name}",
@@ -37,7 +37,7 @@
     },
     "night_msg_yuna_3": {
         "name": "{name}",
-        "text": "*While I reread that short, plain line—“I'll keep the seat next to me open”—over and over, my phone screen dims.*"
+        "text": "*I look one more time at that short sentence: 'I'll keep the seat next to me open.'*"
     },
     "night_msg_dain_1": {
         "name": "Dain",
@@ -62,7 +62,7 @@
     },
     "night_hidden_homeroom_2": {
         "name": "{name}",
-        "text": "*I read the teacher's note below the class notice one more time before resting my phone face-down on my chest.*"
+        "text": "*Only after reading the last line one more time do I set my phone down beside my pillow.*"
     },
     "night_hidden_nurse_1": {
         "name": "{name}",
@@ -75,7 +75,7 @@
     "night_late_transition": {},
     "night_late_branch": {
         "name": "{name}",
-        "text": "*I turn off the light and am about to close my eyes when my phone gives another short buzz. 11:00 p.m. In the dark room, the screen in my hand glows white.*"
+        "text": "*Just as I turn off the light and start to close my eyes, my phone buzzes briefly again. 11:00 p.m. In the dark room, the screen in my hand lights up white.*"
     },
     "night_seo_late_1": {
         "name": "Seoyeon",
@@ -83,7 +83,7 @@
     },
     "night_seo_late_2": {
         "name": "Seoyeon",
-        "text": "If you're not there on time, I'll come find you myself."
+        "text": "If I don't see you on time, I'm coming straight to your classroom door to track you down."
     },
     "night_seo_late_3": {
         "name": "{name}",
@@ -95,7 +95,7 @@
     },
     "night_yuna_late_2": {
         "name": "Yuna",
-        "text": "Ah, sent that by mistake *The typing indicator blinks a few times and cuts off before a single short line finally appears.*"
+        "text": "*The typing indicator blinks for a long time before cutting off, and then a single short line comes through.* Ah, sent that by mistake"
     },
     "night_yuna_late_3": {
         "name": "{name}",
@@ -123,11 +123,11 @@
     },
     "night_dain_late_4_b": {
         "name": "{name}",
-        "text": "*Under Dain's message, excited-puppy emoticons pile on one after another.*"
+        "text": "*Under Dain's reply, puppy emojis come pouring in one after another.*"
     },
     "night_end_1": {
         "name": "{name}",
-        "text": "*Thinking back through the faces from my first day at the new school, I set my locked phone down beside the bed.*"
+        "text": "*Recalling one by one the faces that passed through my first day as a transfer student, I switch off the bedside lamp.*"
     },
     "night_end_3": {
         "name": "{name}",
@@ -143,7 +143,7 @@
     },
     "forced_violation_day1_seoyeon_apologize": {
         "name": "Seoyeon",
-        "text": "*Her stiff face doesn't ease at all.* I heard the apology. That doesn't undo what just happened. Like I said, don't contact me for a while."
+        "text": "*Her stiff expression doesn't soften a bit.* I heard your apology. Still, that doesn't erase what just happened. Like I said, don't contact me for a while."
     },
     "forced_violation_day1_seoyeon_excuse": {
         "name": "Seoyeon",
@@ -183,15 +183,15 @@
     },
     "forced_violation_day1_after_teacher": {
         "name": "Homeroom Teacher",
-        "text": "*Her expression turns cold and hard as she draws a firm line.* What you just did crossed a line as a student. Don't come any closer. I'll handle this by school rules.",
+        "text": "*Her expression turns icy hard as she steps back.* What you just did crossed the line as a student. Don't come any closer. This will be handled strictly by school regulations.",
         "choices": [
-            "Apologize without making excuses, then end the conversation.",
+            "Apologize without making excuses and stop the conversation.",
             "Try to explain that it was a misunderstanding."
         ]
     },
     "forced_violation_day1_teacher_apologize": {
         "name": "Homeroom Teacher",
-        "text": "*Taking a short breath, she speaks in a firm tone.* I heard your apology. Even so, this still gets handled by the book. Go home for today."
+        "text": "*Taking a short breath, she adjusts her grip on the attendance book.* I accept your apology. Even so, the required procedure will still proceed strictly by the rules. Go home for today."
     },
     "forced_violation_day1_teacher_excuse": {
         "name": "Homeroom Teacher",
@@ -212,5 +212,10 @@
     "forced_violation_day1_nurse_excuse": {
         "name": "School Nurse",
         "text": "*Her voice drops even lower.* You think calling it a misunderstanding changes what just happened? You ignored me even after I clearly told you no."
+    },
+    "night_msg_seo_route": {},
+    "night_msg_seo_cool": {
+        "name": "Seoyeon",
+        "text": "Make sure you check the student council orientation materials before homeroom tomorrow. *Leaving only that brief, businesslike message, the chat goes quiet.*"
     }
 }

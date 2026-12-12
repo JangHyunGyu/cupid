@@ -32,10 +32,7 @@
         "name": "Seoyeon",
         "text": "I figured as much. ...Still, I hope it doesn't look like I was the one who got scared and gave up first."
     },
-    "after5_farewell_seo_5": {
-        "name": "{name}",
-        "text": "Seoyeon..."
-    },
+    "after5_farewell_seo_5": {},
     "after5_farewell_seo_6": {
         "name": "Seoyeon",
         "text": "*Seoyeon looks up at me, trying to keep her gaze steady.* You thought it through, so I'll respect your choice. But… that doesn't mean I can neatly put my feelings away today."
@@ -59,7 +56,7 @@
     },
     "after5_farewell_yuna_3": {
         "name": "Yuna",
-        "text": "*Yuna holds my face in her quiet gaze.* Don't ever be late for the person you chose. …Even so, I still like you. A lot."
+        "text": "*Yuna looks straight at me with calm eyes.* Never be late for the person you chose. ...Still, I really like you."
     },
     "after5_farewell_yuna_4": {
         "name": "{name}",
@@ -69,10 +66,7 @@
         "name": "Yuna",
         "text": "*Where Yuna's presence has gone, I look down again at the line on the bookmark. Under the last character, the pale lavender ink has spread in a soft round blot.* ...Having you read my story—it really made me happy."
     },
-    "after5_farewell_yuna_5b": {
-        "name": "{name}",
-        "text": "*I walked quietly out into the hall, the book held to my chest.*"
-    },
+    "after5_farewell_yuna_5b": {},
     "after5_farewell_dain_check": {},
     "after5_farewell_dain_1": {
         "name": "{name}",
@@ -82,10 +76,7 @@
         "name": "Dain",
         "text": "*Dain stops in front of me and blows her bangs up with a deliberately loud breath.* Man, that really stings! ...But I'm not going to say I'm disappointed and walk away pretending I'm cool with it."
     },
-    "after5_farewell_dain_3": {
-        "name": "{name}",
-        "text": "Dain..."
-    },
+    "after5_farewell_dain_3": {},
     "after5_farewell_dain_4": {
         "name": "Dain",
         "text": "I know where your heart went. Still, liking you is my feeling, isn't it? Before we put an end to it, I can at least say that much myself, right?"
@@ -106,23 +97,20 @@
         "name": "{name}",
         "text": "*With trembling fingertips, Dain presses the Velcro on her knee brace down once more, then walks across the court into the equipment room without looking back.*"
     },
-    "after5_farewell_dain_5b": {
-        "name": "{name}",
-        "text": "*I rubbed at the weight in my chest, left the front of the gym, and headed for the back of the school.*"
-    },
+    "after5_farewell_dain_5b": {},
     "after5_sunset_1": {
         "name": "{name}",
-        "text": "*Over the school grounds, where a red sunset has settled long and low, the last announcement marking the end of the festival drifts out, faint.*"
+        "text": "*Over the schoolyard, across which a crimson sunset stretches long, the announcement marking the end of the festival rings out.*"
     },
     "after5_ending_check": {},
     "after5_hidden_route_choice_check": {},
     "after5_hidden_route_choice": {
         "name": "{name}",
-        "text": "*The tree-lined street leading out the gate and the hall back into the school building split before my eyes. Before the sunset fades completely, I have to decide who to give my answer to today.*",
+        "text": "*Before my eyes, the tree-lined street beyond the school gate and the hallway back into the school building split apart. Before the sunset fades completely, I have to decide who to end today with.*",
         "choices": [
-            "Step out the gate to find the person my heart turns to",
-            "Return to the homeroom teacher and organize the literature-club manuscript",
-            "Return to the school nurse and organize the counseling records"
+            "Walk toward the fork behind the school",
+            "Stop by the homeroom teacher to help wrap up class event work and say goodbye",
+            "Stop by the school nurse to help organize the first-aid kit and say goodbye"
         ]
     },
     "after5_last_chance_1": {
@@ -141,12 +129,9 @@
     "after5_last_chance_seo_aff_check": {},
     "after5_last_chance_2_b": {
         "name": "{name}",
-        "text": "*Without even lighting the screen, I shove my phone deep back into my pocket. Refusing to lose Seoyeon's slowing figure ahead, I take two long strides across the fork in the road and call out her name.*"
+        "text": "*Without even turning on the screen, I slip the phone I pulled out right back into my pocket. Taking long strides across the fork toward Seoyeon as her steps slow, I call her name.* Seoyeon!"
     },
-    "after5_last_chance_2_c": {
-        "name": "{name}",
-        "text": "Seoyeon!"
-    },
+    "after5_last_chance_2_c": {},
     "after5_last_chance_2_d": {
         "name": "{name}",
         "text": "*Seoyeon stops and turns fully toward me. Behind her, the festival banner dyed red flaps once, hard, in the evening wind.*"
@@ -167,13 +152,10 @@
         "name": "{name}",
         "text": "*Seoyeon takes one step closer and quietly holds out her right hand in the sunset light.*"
     },
-    "after5_last_chance_2_i": {
-        "name": "Seoyeon",
-        "text": "...Take it."
-    },
+    "after5_last_chance_2_i": {},
     "after5_last_chance_2_j": {
         "name": "Seoyeon",
-        "text": "If you're still not going to take it, say so here, straight. Don't leave me getting my hopes up for nothing again. *Seoyeon looks up at me without pulling back her trembling palm.*"
+        "text": "*Seoyeon looks up at me with her trembling palm held out.* ...Take it. If you're still not going to take it, tell me honestly right here. Don't leave me getting my hopes up by myself again."
     },
     "after5_last_chance_seo_low_1": {
         "name": "{name}",
@@ -214,7 +196,7 @@
     },
     "after5_last_chance_2_r": {
         "name": "{name}",
-        "text": "I went over it dozens of times on the way, but the second I see your eyes I'm out of breath and the words won't come. ...Just wait a little. *Dain wipes the reddened corner of her eye with the back of her hand.*"
+        "text": "*As Dain wipes the reddened corners of her eyes with the back of her hand, her voice drops as if her throat is tight.* I had everything I wanted to say lined up while running here, and now seeing your face I'm so out of breath the words won't come out. ...Just wait a second."
     },
     "after5_last_chance_2_s": {
         "name": "Dain",
@@ -235,7 +217,7 @@
     },
     "after5_last_chance_yuna_2": {
         "name": "{name}",
-        "text": "*The steady sound of shoes moving away takes two more steps, then cuts off. Yuna pulls the book in her arms in closer, and after two long breaths she slowly turns her head.*"
+        "text": "*The receding sound of shoes takes about two more steps, then stops short. Hugging her book tightly, Yuna catches her breath for a moment before slowly looking back.*"
     },
     "after5_last_chance_yuna_3": {
         "name": "Yuna",
@@ -260,7 +242,7 @@
     },
     "after5_last_chance_yuna_low_2": {
         "name": "Yuna",
-        "text": "*Yuna stops and looks back. Strength goes into the slender arms wrapped around her book, on guard.* ...Why."
+        "text": "*Yuna stops walking and looks back with cold, distant eyes. Her arms tighten around the book she holds.* ...What."
     },
     "after5_last_chance_choice": {
         "name": "{name}",
@@ -271,13 +253,10 @@
             "Let us both take some time to think."
         ]
     },
-    "after5_confess_yes": {
-        "name": "{name}",
-        "text": "*Drawing a deep breath to steady my racing chest, I look straight into her eyes and speak in a clear, steady voice.*"
-    },
+    "after5_confess_yes": {},
     "after5_confess_yes_2": {
         "name": "{name}",
-        "text": "I like you. Enough that I don't want us to stay just close friends. I'm way too late, but this, at least, I wanted to say myself."
+        "text": "*I take one deep breath and look straight at her.* I like you. Enough that I don't want us to stay just friends. I'm way too late, but I wanted to say these words to you myself."
     },
     "after5_confess_aff_seo": {},
     "after5_confess_react_seo": {
@@ -294,11 +273,11 @@
     },
     "after5_confess_react_seo_d": {
         "name": "{name}",
-        "text": "*Without letting go of each other's hands, we step out together onto the tree-lined street beyond the school gate. The fading sunset light settles warmly over our joined hands.*"
+        "text": "*Hand in hand, we walk out side by side onto the tree-lined street beyond the school gate. The evening sunset casts long shadows behind us.*"
     },
     "after5_confess_react_seo_low": {
         "name": "Seoyeon",
-        "text": "*Seoyeon says nothing until the crosswalk light in front of the school changes from green to red.* ...I heard what you just said. But today, leave it there."
+        "text": "*Seoyeon stays silent until the evening shadows stretch long over the wall behind the school.* ...I heard what you just said. But for today, please leave it right there."
     },
     "after5_confess_aff_dain": {},
     "after5_confess_react_dain": {
@@ -326,10 +305,7 @@
         "name": "Yuna",
         "text": "*Yuna quietly starts walking, matching her steps beside my shadow.* ...Yeah. I heard every word you just said. Didn't miss one."
     },
-    "after5_confess_react_yuna_call": {
-        "name": "{name}",
-        "text": "Yuna."
-    },
+    "after5_confess_react_yuna_call": {},
     "after5_confess_react_yuna_b": {
         "name": "Yuna",
         "text": "Hearing you say it out loud like this... I don't have to be scared anymore that I imagined how you felt. *Yuna carefully adjusts her grip on the corner of the book in her arms.*"
@@ -348,7 +324,7 @@
     },
     "after5_confess_react_yuna_f": {
         "name": "{name}",
-        "text": "*The last character is pressed deep, as if the fountain pen tip stayed there a long time. The square of paper still holds the soft creases of being folded and unfolded over and over in a pocket.*"
+        "text": "*Beneath the last character, the ink has soaked in unusually deep. The paper has worn soft from how many times it was folded and unfolded inside a pocket.*"
     },
     "after5_confess_react_yuna_g": {
         "name": "Yuna",
@@ -358,10 +334,7 @@
         "name": "{name}",
         "text": "*We walk side by side, the backs of our hands nearly brushing—neither of us says much, and it doesn't feel awkward at all.*"
     },
-    "after5_confess_react_yuna_i": {
-        "name": "{name}",
-        "text": "*We walked out through the school gate, dragging our long shadows side by side.*"
-    },
+    "after5_confess_react_yuna_i": {},
     "after5_confess_react_yuna_low": {
         "name": "Yuna",
         "text": "*Yuna clutches the book in her arms until her hands go white.* ...I heard how you feel. But I can't give you my answer right now."
@@ -376,7 +349,7 @@
     },
     "after5_confess_no": {
         "name": "{name}",
-        "text": "*Unable to force the decisive words past my lips, I lower my head and press my mouth shut.*"
+        "text": "*I swallow my breath and part my lips, yet the next words never come out.*"
     },
     "after5_confess_no_2": {
         "name": "{name}",
@@ -388,7 +361,7 @@
     },
     "after5_set_harem": {
         "name": "{name}",
-        "text": "*I look for a long time at the three names pinned side by side at the top of the messenger. After hesitating, I message all three, asking to meet briefly behind the school.*"
+        "text": "*The silence that lingered even after the morning events carried all the way into after school. After staring down for a long time at the three names pinned side by side at the top of my messenger, I finally send a message asking to meet briefly behind the school.*"
     },
     "after5_harem_commit": {
         "name": "{name}",
@@ -485,15 +458,12 @@
         "name": "Dain",
         "text": "...So today I won't be the one to call your name first."
     },
-    "after5_normal_start": {
-        "name": "{name}",
-        "text": "*As the noisy festival draws to a close, in the hallway where the sunset seeps in, I meet the two people I didn't choose in the end, one after the other.*"
-    },
+    "after5_normal_start": {},
     "after5_farewell_seo_affinity_check": {},
     "after5_farewell_seo_high_1": {},
     "after5_farewell_seo_high_2": {
         "name": "Seoyeon",
-        "text": "*Her fingertips briefly touch the key in her uniform pocket before she pulls her hand back out.* I thought I was the one who noticed you first, yet someone else is standing beside you at the end. *Behind her glasses, without hiding her reddened eyes, she smiles quietly.* You can fold away the note I left this morning now. Just... beside the person you chose, don't shoulder everything alone again."
+        "text": "*Her fingertips brush the key inside her uniform pocket before she quietly draws her hand back out.* I thought I was the one who noticed you first, yet someone else is standing at the end beside you. *Behind her glasses, her eyes reddened, she smiles softly.* You can fold away the note I left this morning. Just... beside the person you chose, don't keep carrying everything all by yourself again."
     },
     "after5_farewell_yuna_affinity_check": {},
     "after5_farewell_yuna_high_1": {
@@ -542,7 +512,7 @@
     "after5_last_chance_seo_history_check": {},
     "after5_last_chance_seo_postponed": {
         "name": "{name}",
-        "text": "*Across the sunset-lit fork, I see Seoyeon walking alone from behind. The words left unfinished on the rooftop last night rise right up to my throat.*"
+        "text": "*Across the sunset-lit fork, I see Seoyeon's back as she walks alone. The words left unfinished on the rooftop last night rise all the way up into my throat.*"
     },
     "after5_last_chance_seo_tentative": {
         "name": "{name}",
@@ -580,7 +550,7 @@
     },
     "after5_hidden_return_to_park": {
         "name": "{name}",
-        "text": "*I finish the last of the cleanup on campus and head to the park outside school. The festival flags that hung along the streets are folded, still, in the sunset.*"
+        "text": "*After finishing the festival cleanup, I step out through the school gates.*"
     },
     "after5_farewell_seo_skip": {},
     "after5_farewell_yuna_skip": {},
@@ -677,7 +647,7 @@
     },
     "day5_haeun_fallback": {
         "name": "Haeun",
-        "text": "Thank you for hearing me out today, Senior. It's not that I don't have feelings for you, but I can't stop thinking about how hurt she looked. I still feel too guilty to agree to date you right now. *Shouldering her bag, she leaves a goodbye and turns toward the park exit.*"
+        "text": "*Haeun avoids my gaze for a moment, then forces a small smile.* It feels like I wasn't able to win all of your heart, Senior. I can see your eyes keep drifting back toward the one who waited for you first. *After turning to say goodbye, Haeun walks off alone toward the park exit.*"
     },
     "day5_haeun_fallback_after": {},
     "day5_haeun_fallback_solo": {
@@ -714,31 +684,31 @@
     },
     "day5_ending_haeun_epilogue": {
         "name": "Haeun",
-        "text": "*The second spring after even Haeun has shed her school uniform, by a sunlit café window. As I push open the glass door, she looks up from the menu—a thin silver bracelet glinting at her wrist—beams brightly, and waves.* Senior, today isn't a student council errand, it's a real date! That's why I came early on purpose to save the window seat. I waited to pick from the menu together too, so what should we drink?"
+        "text": "*The second spring, after even Haeun has shed her school uniform, by a sunlit café window. As I push open the glass door, Haeun—a thin silver bracelet on her wrist—looks up from the menu, beams brightly, and waves.* Senior, over here!"
     },
     "day5_haeun_offer_seoyeon": {
         "name": "Haeun",
-        "text": "Senior, weren't you about to go toward Seoyeon? What do you mean, you want to stay with me longer? Honestly, I hoped things would work out between you and Seoyeon... but that wish to cheer you on keeps wavering, and I hate myself for it."
+        "text": "*Pausing for a moment, Haeun adjusts her bag strap.* I know how deeply you care about Seoyeon, Senior. Honestly, I wanted things to go well for the two of you all this time... but I keep getting greedy, and my feelings are all tangled up."
     },
     "day5_haeun_leave_seoyeon": {
         "name": "{name}",
-        "text": "*I message Seoyeon that I have something important to tell her, and we face each other by the hallway window. Haeun, following behind, stops carefully half a step beside me.* I'm sorry. The person I want to get to know more deeply from now on is Haeun. I'm leaving with her today. I wanted you to hear it straight from me, not from anyone else."
+        "text": "*A little while later, meeting Seoyeon in a quiet stretch of hallway, I begin carefully.* I'm sorry, Seoyeon. Lately my heart keeps pulling me toward Haeun. I'm going home with her today. I didn't want you hearing it from someone else, so I came to tell you myself."
     },
     "day5_haeun_offer_yuna": {
         "name": "Haeun",
-        "text": "Senior, weren't you about to go toward Yuna? What do you mean, you want to stay with me longer? Honestly, I hoped things would work out between you and Yuna... but that wish to cheer you on keeps wavering, and I hate myself for it."
+        "text": "*Haeun glances down the hallway toward the library before speaking carefully.* I know you've had feelings for Yuna, Senior. I truly wished you two the best... yet I keep wanting more for myself, and my heart's in a tangle."
     },
     "day5_haeun_leave_yuna": {
         "name": "{name}",
-        "text": "*I contact Yuna to say I have something I need to tell her, and we face each other by the hall window. Haeun, who followed, stops carefully half a step beside me.* Sorry. The person I want to know more deeply from now on is Haeun. I'm going with Haeun today. I wanted to say it myself, without hiding it."
+        "text": "*Running into Yuna in the hallway outside the library, I speak calmly.* I'm sorry, Yuna. My feelings are leaning more toward Haeun now. I'm heading out with her today. I didn't want to beat around the bush, so I came to tell you directly."
     },
     "day5_haeun_offer_dain": {
         "name": "Haeun",
-        "text": "Senior, weren't you about to go toward Dain? What do you mean, you want to stay with me longer? Honestly, I hoped things would work out between you and Dain... but that wish to cheer you on keeps wavering, and I hate myself for it."
+        "text": "*After glancing briefly toward the gym, Haeun draws a small breath.* I know how special Dain is to you, Senior. Even after saying I'd cheer you both on, I keep wanting more for myself, and it's tearing me up inside."
     },
     "day5_haeun_leave_dain": {
         "name": "{name}",
-        "text": "*I contact Dain to say I have something I need to tell her, and we face each other by the hall window. Haeun, who followed, stops carefully half a step beside me.* Sorry. The person I want to know more deeply from now on is Haeun. I'm going with Haeun today. I wanted to say it myself, without hiding it."
+        "text": "*To Dain, waiting in front of the gym, I tell her without hiding anything.* I'm sorry, Dain. My heart is leaning toward Haeun now. I'm going with her today. I didn't want you finding out from somewhere else, so I came to tell you myself."
     },
     "day5_haeun_offer_teacher": {
         "name": "Haeun",
@@ -746,7 +716,7 @@
     },
     "day5_haeun_leave_teacher": {
         "name": "{name}",
-        "text": "*I let my homeroom teacher know I have something to tell her, and we meet by the hallway window. Haeun stops carefully beside me.* Excuse me, ma'am—I'm going to finish up the rest of today's errands with Haeun first and head out together. It felt right to say goodbye to you before leaving."
+        "text": "*I walk up to my homeroom teacher as she's tidying up in the teachers' lounge hallway and greet her first.* Ma'am, thank you for listening to me and looking out for me all this time. I'm heading home with Haeun today, so I came to say goodbye before I go."
     },
     "day5_haeun_offer_nurse": {
         "name": "Haeun",
@@ -754,7 +724,7 @@
     },
     "day5_haeun_leave_nurse": {
         "name": "{name}",
-        "text": "*I send word to the school nurse that I have something to say, and we face each other by the hall window. Haeun stops carefully beside me.* Excuse me, ma'am—I'm planning to spend the rest of today with Haeun before heading home. It didn't feel right to just leave without letting you know, so I came to say goodbye in person."
+        "text": "*I knock on the infirmary door to greet the school nurse, who has finished tidying up.* Ma'am, thank you for looking out for me all week. I'm heading out with Haeun today, so I came to say goodbye."
     },
     "day5_haeun_switch_seoyeon_response": {
         "name": "Seoyeon",
@@ -815,11 +785,11 @@
     },
     "day5_haeun_switch_teacher_response": {
         "name": "Homeroom Teacher",
-        "text": "*She turns back from sorting the class roster, surprised.* I understand you're letting me know the two of you are heading home together. Still, you didn't need to pull me aside separately just to report that—what brought the two of you here together?"
+        "text": "*The homeroom teacher watches me for a moment, then closes her folder and lets out a sigh.* You didn't need to come out of your way to say goodbye to me. You're drawing a line ahead of time after everything I've looked after all week. ...If you're going with Haeun, get home safely."
     },
     "day5_haeun_switch_teacher_haeun": {
         "name": "Haeun",
-        "text": "*Standing beside me, she looks toward the homeroom teacher.* I'm sorry for coming to greet you so suddenly, ma'am. Before talking things over with senior, we thought it was right to tell you directly in person, so I came along."
+        "text": "*Adjusting her bag strap in front of the homeroom teacher, Haeun bows politely.* I'm sorry for dropping by so suddenly, ma'am. Before talking things over with Senior, we thought it was only right to greet you first, so I came along."
     },
     "day5_haeun_switch_teacher_group_talk": {
         "name": "Homeroom Teacher · Haeun",
@@ -834,7 +804,7 @@
     },
     "day5_haeun_switch_nurse_response": {
         "name": "School Nurse",
-        "text": "*Quietly lifting a palm, she stops me mid-sentence.* Hold on. I get that you're leaving with Haeun, but why do you both look so stiff? I'd better hear what happened before you head off."
+        "text": "*The school nurse sets down her chart and gives a light nod.* You didn't need to come tell me separately—drawing that line first actually leaves me feeling a little stung. ...Both of you, make sure you get home before it gets late."
     },
     "day5_haeun_switch_nurse_haeun": {
         "name": "Haeun",
@@ -850,5 +820,22 @@
         "companionTexts": {
             "Haeun": "*Taking a step back before the nurse, Haeun speaks to me in a calm voice.* We shouldn't make the nurse worry over nothing either. Please explain honestly in front of her why we came to talk today."
         }
+    },
+    "after5_normal_start_committed": {
+        "name": "{name}",
+        "text": "*Just as the noisy festival is drawing to a close, in the hallway bathed in sunset light, I cross paths one after another with the two people I could not bring myself to choose.*"
+    },
+    "after5_confess_no_react_check": {},
+    "after5_confess_no_react_seo": {
+        "name": "Seoyeon",
+        "text": "*When I fail to say another word, Seoyeon's extended right hand lowers slowly through the air. She gives a brief nod and turns her back without a word.*"
+    },
+    "after5_confess_no_react_dain": {
+        "name": "Dain",
+        "text": "*Dain slowly withdraws the expectant look in her eyes, presses her lips shut, and lowers her head. Without pressing further, she simply turns her sneakers around and walks toward the school gate.*"
+    },
+    "after5_confess_no_react_yuna": {
+        "name": "Yuna",
+        "text": "*Yuna studies my eyes quietly, then lowers her gaze. Adjusting her hold on the book against her chest, she turns around and walks away without a sound.*"
     }
 }

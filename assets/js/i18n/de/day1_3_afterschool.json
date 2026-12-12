@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*‚Hey, ich habe gehört, Sojeong kommt an ihrer neuen Schule gut zurecht.‘ ‚Puh, wie gut, haha.‘ Auf dem Bildschirm erscheinen wieder die vertrauten Namen aus meiner alten Klasse.*"
+        "text": "*Im leeren Klassenzimmer nach Schulschluss packe ich meine Tasche, entsperre mein Handy und sehe im Gruppenchat meiner alten Schule lauter vertraute Namen auftauchen.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -14,7 +14,7 @@
     "after_kakao_5": {},
     "after_kakao_end": {
         "name": "{name}",
-        "text": "*Nach langem Zögern tippe ich im alten Gruppenchat auf Verlassen. Ganz oben in der Chatliste bleibt nur die neue Klassengruppe, in die ich heute eingeladen wurde.*"
+        "text": "*Ich starre kurz auf das untere Ende des Chats, lasse die Benachrichtigungen stumm und tippe beim alten Gruppenchat auf „Verlassen“.*"
     },
     "after1_jealousy_seo_1": {
         "name": "Dain",
@@ -22,7 +22,7 @@
     },
     "after1_jealousy_seo_2": {
         "name": "{name}",
-        "text": "*Ich schlucke das ‚mit Seoyeon‘, das mir schon auf der Zunge liegt, wieder herunter und überlege kurz.*"
+        "text": "*Als ich gerade „mit Seoyeon“ sagen will, stocke ich kurz.*"
     },
     "after1_jealousy_seo_3": {
         "name": "Dain",
@@ -60,7 +60,7 @@
     },
     "after1_jealousy_seo_yuna": {
         "name": "Yuna",
-        "text": "*Nachdem Dain gegangen ist, hole ich den gefalteten Zettel hervor, den ich aus meinem Tischfach eingesteckt habe. Jemand muss ihn kurz vor der 5. Stunde hineingelegt haben – Yunas ordentliche Handschrift in Lavendeltinte springt ins Auge.* Ich habe dich mittags vom Dach kommen sehen. Du wirktest ziemlich vertraut mit der Schülersprecherin."
+        "text": "*Nachdem Dain gegangen ist, ziehe ich den gefalteten Zettel aus der Tasche, der vorhin in meiner Schreibtischschublade lag, und falte ihn auseinander. Es ist Yunas ordentliche Handschrift in blassem Violett.* Ich habe dich mittags vom Dach herunterkommen sehen. Du wirktest ziemlich vertraut mit der Schülersprecherin."
     },
     "after1_jealousy_dain_1": {
         "name": "Seoyeon",
@@ -76,7 +76,7 @@
     },
     "after1_jealousy_yuna_2": {
         "name": "Dain",
-        "text": "Komisch. Die hasst es eigentlich echt, wenn jemand neben ihr ist."
+        "text": "Komisch, normalerweise hasst sie es total, wenn ihr jemand zu nahe kommt. Ich komme gleich zu spät in die Sporthalle, bis morgen!"
     },
     "after1_pre_miss": {
         "name": "{name}",
@@ -113,29 +113,23 @@
     },
     "after_miss_dain_7": {
         "name": "Dain",
-        "text": "In der Pause morgen reden wir weiter! *An der Flurecke streicht sie sich den verschwitzten Pony aus der Stirn und winkt.*"
+        "text": "Reden wir morgen in der Pause weiter! *Sie streicht sich den vom Rennen aus der Ecke am Flurende zerzausten Pony zurück und winkt.*"
     },
     "after_yuna_skip": {},
     "after_miss_yuna_1": {
         "name": "{name}",
-        "text": "*Als ich aus dem Hauptgebäude trete und am Flur vor dem Nebengebäude vorbeigehe, begegne ich Yuna, die mit einem dicken Buch herauskommt. Unter dem hochgekrempelten Ärmel ist ein Tattoo auf ihrem Unterarm zu sehen, und ein Blatt Papier flattert zwischen den Seiten zu Boden.*"
+        "text": "*Als ich am Verbindungsgang zum Nebengebäude vorbeigehe, treffe ich auf Yuna, die mit einem dicken Buch im Arm herauskommt. In dem Moment, als unter ihrem hochgeschobenen Ärmel kurz ein Unterarm-Tattoo aufblitzt, fällt ein Stück Papier zwischen den Seiten auf den Boden.*"
     },
     "after_miss_yuna_1_b": {
         "name": "{name}",
-        "text": "Oh, das ist dir gerade aus dem Buch gefallen."
+        "text": "*Ich hebe das abgenutzte Lesezeichen vom Boden auf und reiche es ihr.* Oh, das ist dir gerade aus dem Buch gefallen."
     },
-    "after_miss_yuna_1_c": {
-        "name": "{name}",
-        "text": "*Ich hebe das alte Lesezeichen auf, das auf den Boden gefallen ist, und gebe es ihr. Yuna klemmt sich das Buch besser unter den Arm und nimmt das Lesezeichen aus meinen Fingern.*"
-    },
+    "after_miss_yuna_1_c": {},
     "after_miss_yuna_2": {
         "name": "Yuna",
-        "text": "Zum Glück, die Ecke ist nicht zerknittert. *Mit weißen Fingern streicht sie über das Ende des Lesezeichens und atmet leise aus.*"
+        "text": "Zum Glück ist die Ecke nicht geknickt. Danke fürs Aufheben. *Mit blassen Fingern streicht sie über das Ende des Lesezeichens und atmet leise aus.*"
     },
-    "after_miss_yuna_3": {
-        "name": "Yuna",
-        "text": "Danke, dass du es aufgehoben hast."
-    },
+    "after_miss_yuna_3": {},
     "after_miss_yuna_3_b": {
         "name": "{name}",
         "text": "*Yuna schiebt das Lesezeichen tief zwischen die Buchseiten, dreht sich lautlos um und geht davon.*"
@@ -151,11 +145,11 @@
     },
     "after_miss_seoyeon_3": {
         "name": "{name}",
-        "text": "Wo in der Mittagspause?"
+        "text": "In der Mittagspause? Ich war kurz in der Bibliothek im Nebengebäude."
     },
     "after_miss_seoyeon_4": {
         "name": "Seoyeon",
-        "text": "Ich hatte dir doch gesagt, du sollst mittags aufs Dach kommen. Schon am ersten Tag eine Einladung der Schülersprecherin auszuschlagen – ganz schön mutig."
+        "text": "Ich habe dir doch gesagt, du sollst mittags aufs Dach kommen. Einfach wortlos woandershin abzuschwirren – du hast ja ganz schön Nerven."
     },
     "after_miss_seoyeon_5": {
         "name": "{name}",
@@ -229,27 +223,21 @@
     },
     "after_homeroom_ok": {
         "name": "Klassenlehrerin",
-        "text": "Ach ja? Gut. Wenn irgendwas hakt, komm jederzeit ins Lehrerzimmer. Es sind auch noch Transferunterlagen offen."
+        "text": "Wirklich? Wenn es sich nur noch etwas ungewohnt anfühlt, läuft es richtig gut. Es wäre ja eher seltsam, wenn man sich am ersten Tag gleich so heimisch fühlte wie an der alten Schule."
     },
     "after_homeroom_ok_b": {
         "name": "{name}",
-        "text": "*Als ich mich auf den Stuhl vor dem Schreibtisch setze, dreht die Klassenlehrerin das verbliebene Schulwechselformular in meine Richtung.*"
+        "text": "*Die Lehrerin dreht das letzte verbliebene Schulwechsel-Formular auf ihrem Schreibtisch zu mir herum.* Hier fehlt nur noch deine Unterschrift zur Bestätigung. Falls du irgendwo nicht weiterkommst, komm jederzeit ins Lehrerzimmer."
     },
-    "after_homeroom_ok_3": {
-        "name": "Klassenlehrerin",
-        "text": "Wenn sich alles nur ein wenig ungewohnt anfühlt, läuft es bestens. Am ersten Tag schon so vertraut wie an der alten Schule zu sein, wäre eher seltsam."
-    },
-    "after_homeroom_ok_4": {
-        "name": "{name}",
-        "text": "*Die Fingerspitzen der Klassenlehrerin verweilen kurz an der Ecke der Wechselunterlagen, die sie gerade umblättern wollte.*"
-    },
+    "after_homeroom_ok_3": {},
+    "after_homeroom_ok_4": {},
     "after_homeroom_ok_5": {
         "name": "Klassenlehrerin",
         "text": "Wenn du versuchst, von Tag eins an perfekt zu sein, wirst du dich schnell erschöpfen. Es ist völlig okay, es langsam anzugehen. Gut, geh jetzt nach Hause."
     },
     "after_homeroom_ok_6": {
         "name": "Klassenlehrerin",
-        "text": "Komm gut heim. *Sie dreht den Stuhl wieder zu ihrem Schreibtisch und lässt einen leichten Kaffeeduft zurück.*"
+        "text": "Komm gut nach Hause. *Nach einem knappen Nicken dreht sie ihren Stuhl wieder zu ihrem Schreibtisch zurück.*"
     },
     "after_homeroom_honest_1": {
         "name": "Klassenlehrerin",
@@ -263,17 +251,14 @@
         "name": "Klassenlehrerin",
         "text": "Ein richtiger Schulwechsel war es nicht. Aber ich bin schon einmal allein an einem fremden Ort gelandet, ohne jemanden zu kennen."
     },
-    "after_homeroom_honest_3_b": {
-        "name": "{name}",
-        "text": "*Die Klassenlehrerin greift kurz zum Pappbecher, lächelt und spricht ruhig weiter.*"
-    },
+    "after_homeroom_honest_3_b": {},
     "after_homeroom_honest_4": {
         "name": "Klassenlehrerin",
-        "text": "Wenn dir die Luft im Klassenzimmer zu stickig wird, komm jederzeit her. Ich hatte mir vorhin zufällig eine Dose geholt – trink heute den Saft hier auf dem Schreibtisch und atme kurz durch."
+        "text": "*Sie greift nach der Saftdose auf ihrem Schreibtisch und lächelt kurz.* Ach was, ich kümmere mich bloß, weil du mir gerade aufgefallen bist. Und zufällig hatte ich auch noch eine aus dem Automaten geholt."
     },
     "after_homeroom_honest_5": {
         "name": "{name}",
-        "text": "Wenn ich ins Lehrerzimmer komme, kaufen Sie mir dann selbst etwas zu trinken?"
+        "text": "Heißt das, wenn ich ins Lehrerzimmer komme, bekomme ich bei Ihnen sogar was zu trinken spendiert?"
     },
     "after_homeroom_honest_6": {
         "name": "Klassenlehrerin",
@@ -313,17 +298,11 @@
         "name": "Klassenlehrerin",
         "text": "*Mit ruhigem Blick, aus dem jedes Scherzen gewichen ist, sieht sie mich direkt an.* Überschreite keine Grenzen. Ich bin deine Klassenlehrerin und du bist Schüler in meiner Klasse. Mich um jeden Schüler gleichermaßen zu kümmern, wenn es nötig ist, gehört zu meiner Arbeit."
     },
-    "after_homeroom_honest_7": {
-        "name": "Klassenlehrerin",
-        "text": "Ach ja, {name}."
-    },
-    "after_homeroom_honest_8": {
-        "name": "{name}",
-        "text": "Ja, Frau Lehrerin?"
-    },
+    "after_homeroom_honest_7": {},
+    "after_homeroom_honest_8": {},
     "after_homeroom_honest_9": {
         "name": "Klassenlehrerin",
-        "text": "Wenn du allein außen vor bleibst oder so wirkst, als würdest du nicht richtig ankommen, hole ich dich selbst. Also sieh zu, dass du gut klarkommst."
+        "text": "Übrigens, {name}. Vor den anderen Schülern werde ich mich als Klassenlehrerin etwas förmlicher verhalten, also sei nicht verkrampft und fühl dich ganz locker."
     },
     "after_homeroom_honest_9_b": {
         "name": "{name}",
@@ -335,13 +314,13 @@
     },
     "after_homeroom_freetalk": {
         "name": "Klassenlehrerin",
-        "text": "*Auf dem Flur vor dem Lehrerzimmer bleibt sie neben mir stehen und rückt ihre Tasche auf der Schulter zurecht.* Hast du noch Fragen zum Schulleben hier?",
+        "text": "*Nebeneinander auf dem Flur vor dem Lehrerzimmer stehend, klemmt sie sich das Klassenbuch neu unter den Arm.* Der erste Tag nach dem Schulwechsel war ziemlich lang, oder? Wenn du vor dem Heimweg noch Fragen zur Schule hast, frag ruhig.",
         "context": "[Medium: persönlich] Nach Schulschluss vor dem Lehrerzimmer am ersten Tag des neuen Schülers. Er hat um Rat zum Einleben gebeten, und seine Klassenlehrerin hat zugehört. Das Gespräch setzt bei seinen tatsächlichen Fragen und dem Anlass seines Besuchs an.",
         "personality": "Die Klassenlehrerin ist eine aufmerksame Frau Ende zwanzig mit langem, welligem braunem Haar und einer beigen Strickjacke. Beratung und Begleitung hält sie innerhalb der schulischen Verfahren. Früher wollte sie Romanautorin werden, und das Schreiben ist ihr weiterhin wichtig."
     },
     "after_hidden_nurse_intro": {
         "name": "{name}",
-        "text": "*Ein plötzlicher Schwindel lässt mich innehalten, und ich stütze mich an der Flurwand ab. Direkt neben mir fällt mein Blick auf das Schild des Krankenzimmers an der Tür.*"
+        "text": "*Als ich vor dem Krankenzimmer ankomme, macht sich langsam die seit dem Morgen angestaute Müdigkeit bemerkbar. Durch die halb geöffnete Tür weht der Geruch von Desinfektionsmittel.*"
     },
     "after_hidden_nurse_choice": {
         "name": "{name}",
@@ -375,12 +354,9 @@
     },
     "after_nurse_enter_2": {
         "name": "Schulkrankenschwester",
-        "text": "Oh, ein später Gast nach Schulschluss."
+        "text": "*Sie zieht ein neues Behandlungsblatt heran und tippt mit der Kugelschreiberspitze leicht auf die erste Zeile.* Nanu, der Neuzugang? Schon am ersten Tag hier, um dir die Anwesenheit im Krankenzimmer abstempeln zu lassen?"
     },
-    "after_nurse_enter_2_b": {
-        "name": "{name}",
-        "text": "*Die Schulkrankenschwester zieht ein neues Krankenblatt zu sich und tippt mit der schmalen Fingerspitze zweimal auf die erste Zeile.*"
-    },
+    "after_nurse_enter_2_b": {},
     "after_nurse_enter_3": {
         "name": "{name}",
         "text": "Mir ist plötzlich etwas übel und schwindelig."
@@ -397,17 +373,14 @@
         "name": "Schulkrankenschwester",
         "text": "Erstens bist du ein neues Gesicht, und die frischen Bügelfalten sind noch genauso in deinen Uniformärmeln. Gut geraten, oder?"
     },
-    "after_nurse_enter_4_d": {
-        "name": "{name}",
-        "text": "*Die Schulkrankenschwester lächelt entspannt mit den Augen, reicht mir ein digitales Thermometer und holt ein Blutdruckmessgerät aus dem Regal unter dem Schreibtisch.*"
-    },
+    "after_nurse_enter_4_d": {},
     "after_nurse_enter_5": {
         "name": "{name}",
-        "text": "*Nachdem sie die Temperatur auf dem Thermometer geprüft hat, schiebt die Schulkrankenschwester meinen Ärmel hoch und legt mit kühlen Fingerspitzen die Manschette um meinen Oberarm.*"
+        "text": "*Sie zieht ein Thermometer aus der Kitteltasche, hält es mir an die Stirn und legt mir routiniert die Blutdruckmanschette um den Oberarm, um sie aufzupumpen.*"
     },
     "after_nurse_enter_6": {
         "name": "Schulkrankenschwester",
-        "text": "Zum Glück kein Fieber, aber dein Blutdruck ist etwas niedriger als sonst."
+        "text": "Zum Glück kein Fieber, aber dein Blutdruck ist etwas niedrig."
     },
     "after_nurse_enter_6_b": {
         "name": "{name}",
@@ -431,11 +404,11 @@
     },
     "after_nurse_enter_choice": {
         "name": "{name}",
-        "text": "*Durch den halb zugezogenen weißen Vorhang zeichnet sich die Silhouette der Schulkrankenschwester ab, die in den Unterlagen blättert, dann kurz die Brille abnimmt und sich sanft die Augenwinkel drückt.*",
+        "text": "*Als sie Wasser holen will, bleibt die Schulkrankenschwester kurz am Schreibtisch stehen, blättert im Protokoll, nimmt ihre Brille ab und drückt sich kurz die Augenwinkel.*",
         "choices": [
-            "Ehrlich gesagt sehen Sie noch müder aus als ich",
-            "Im Krankenzimmer ist es angenehm ruhig",
-            "Hier ganz allein zu sein, muss ziemlich angenehm sein."
+            "Ehrlich gesagt sehen Sie müder aus als ich",
+            "Im Krankenzimmer ist es schön ruhig",
+            "Es muss angenehm sein, den Raum hier ganz für sich allein zu haben."
         ]
     },
     "after_nurse_enter_choice_a": {
@@ -456,15 +429,12 @@
     },
     "after_nurse_enter_8_c": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie tritt durch den Vorhangspalt heran, und ihre Fingerspitzen streifen meinen Handrücken, als sie mir einen Becher Wasser reicht.* Trink langsam und atme ruhig durch, dann wird es gleich besser. Falls dir weiter flau bleibt, geben wir auch deiner Klassenlehrerin Bescheid."
+        "text": "*Durch den Spalt im Vorhang tritt sie heran und reicht mir einen Pappbecher mit lauwarmem Wasser.* Trink langsam und komm erst einmal zu Atem, dann geht es dir gleich besser. Falls dir weiter flau bleibt, sagen wir auch deiner Klassenlehrerin Bescheid."
     },
-    "after_nurse_enter_8_d": {
-        "name": "{name}",
-        "text": "*Ich behalte einen Schluck Wasser im Mund und blicke mich im Krankenzimmer um. Ein handgroßer Blumentopf steht in der Ecke neben dem vom Sonnenuntergang beleuchteten Fenster.*"
-    },
+    "after_nurse_enter_8_d": {},
     "after_nurse_enter_9_b": {
         "name": "{name}",
-        "text": "Die grüne Pflanze da am Fenster, ziehen Sie die selbst?"
+        "text": "*Während ich einen Schluck Wasser nehme, fällt mein Blick auf den kleinen Blumentopf in der Ecke am vom Abendrot beschienenen Fenster.* Kümmern Sie sich auch selbst um die kleine Topfpflanze da am Fenster?"
     },
     "after_nurse_enter_9_c": {
         "name": "Schulkrankenschwester",
@@ -484,7 +454,7 @@
     },
     "after_nurse_enter_10_b": {
         "name": "Schulkrankenschwester",
-        "text": "*Als der Minutenzeiger der Wanduhr zwei Striche weitergerückt ist, gleitet der Vorhang leise auf.* So, zehn Minuten sind um. Wie fühlt sich der Magen jetzt an? *In der halb offenen Schreibtischschublade fällt mir kurz ein verblasstes hellgrünes Notizbuch auf.*"
+        "text": "*Als der Minutenzeiger der Wanduhr zwei Ziffern weitergewandert ist, wird der Vorhang ganz aufgezogen.* So, zehn Minuten sind um. Wie geht's dem Magen? *In der halb geöffneten Schreibtischschublade ist kurz ein verblichenes hellgrünes Notizbuch zu erkennen.*"
     },
     "after_nurse_enter_10_c": {
         "name": "{name}",
@@ -500,16 +470,13 @@
     },
     "after_nurse_enter_11_c": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie rollt den Stift über das Blatt und kneift die Augen leicht zusammen.* Wenn du Schmerzen versteckst und weitermachst, bis du umkippst, gibt es natürlich eine Standpauke. Es ist schließlich mein Job, dich davor zu bewahren, alles still auszuhalten."
+        "text": "*Sie rollt den Kugelschreiber über das Blatt und kneift die Augen zusammen.* Wer verheimlicht, dass es ihm schlecht geht, und durchhält, bis er umkippt, handelt sich Ärger ein. Dich zu ermahnen, nichts auszuhalten, ist schließlich mein Job."
     },
     "after_nurse_enter_11_d": {
         "name": "{name}",
         "text": "*Als ich von der Bettkante aufstehe und den leeren Pappbecher reiche, nimmt die Schulkrankenschwester ihn entgegen und stellt ihn auf den Schreibtisch.*"
     },
-    "after_nurse_enter_11_e": {
-        "name": "{name}",
-        "text": "*Die Schulkrankenschwester streicht sich einmal über den Nacken oberhalb ihres Kittelkragens.*"
-    },
+    "after_nurse_enter_11_e": {},
     "after_nurse_enter_11_f": {
         "name": "Schulkrankenschwester",
         "text": "Oh, richtig. Du hast vorhin gesagt, dass ich müde aussehe, nicht wahr? Ich sollte heute auch früher gehen. Danke, dass du dir Sorgen um mich machst."
@@ -543,13 +510,10 @@
         "name": "Schulkrankenschwester",
         "text": "Ich notiere es in deinem Formular. Wenn dir auf dem Weg wieder schwindelig wird, versuch es nicht auszuhalten. Komm sofort zurück."
     },
-    "after_nurse_enter_12_b": {
-        "name": "{name}",
-        "text": "*Als ich meine Schuhe richte und mich zur Tür wende, dreht sich die Schulkrankenschwester auf ihrem Drehstuhl zu mir um.*"
-    },
+    "after_nurse_enter_12_b": {},
     "after_nurse_freetalk": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie heftet das Behandlungsblatt in die Aktenmappe und schaut zur Wanduhr.* Ab morgen frühstückst du aber ordentlich, ja? Der erste Tag war sicher anstrengend – wie ist die Stimmung in deiner Klasse?",
+        "text": "*Sie heftet das Behandlungsblatt in eine Mappe und dreht ihren Drehstuhl zu mir.* Ab morgen frühstückst du vor der Schule aber ordentlich. Der erste Tag war bestimmt turbulent – wie ist die Stimmung in deiner Klasse?",
         "context": "Tag 1 nach der Schule. Dem neuen Schüler war schwindelig und er ging ins Krankenzimmer. Die Schulkrankenschwester prüfte die Symptome und ließ ihn ausruhen; im weiteren Gespräch beobachtet sie seine Erholung und Eingewöhnung.",
         "personality": "Die Schulkrankenschwester ist aufmerksam und gelassen. Nach einem Burnout als Krankenhausschwester wechselte sie an die Schule und kann leichten Humor einsetzen, wenn er einem Schüler beim Entspannen hilft. Bei Behandlung und Beratung wahrt sie professionelle Grenzen."
     },
@@ -560,5 +524,21 @@
     "after_nurse_enter_trap": {
         "name": "Schulkrankenschwester",
         "text": "Wenn keine Schüler da sind, muss ich auch Berichte schreiben und die Medikamentenvorräte prüfen. Nur weil es ruhig ist, habe ich nicht ständig Pause."
+    },
+    "after1_jealousy_seo_tease_2": {
+        "name": "Dain",
+        "text": "Wer hat denn gesagt, dass ich dich gesucht hätte? Wir sitzen nebeneinander, da habe ich mich bloß gefragt, wo du hin bist! Sag nächstes Mal wenigstens Bescheid, wenn du vorgehst."
+    },
+    "after1_jealousy_seo_knee": {
+        "name": "{name}",
+        "text": "*Auf dem Weg zur Sporthalle hält Dain kurz inne und greift sich ans rechte Knie. Sofort schüttelt sie die Hand ab und wird wieder schneller, als wäre nichts gewesen.*"
+    },
+    "after1_jealousy_yuna_knee": {
+        "name": "{name}",
+        "text": "*Als Dain ein paar Schritte Richtung Sporthalle joggt, hält sie kurz inne und fasst sich ans rechte Knie. Sofort schüttelt sie die Hand ab und zieht das Tempo wieder an.*"
+    },
+    "after_homeroom_honest_choice2d": {
+        "name": "Klassenlehrerin",
+        "text": "*Sie runzelt kurz die Stirn und zieht die Fingerspitzen neben der Dose zurück.* Ich habe dir eine besorgt, weil es dein erster Tag ist – dir jedes Mal Getränke auszusuchen gehört nicht zu meinen Aufgaben. Nächstes Mal ziehst du dir selbst eine am Automaten."
     }
 }

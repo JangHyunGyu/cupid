@@ -5,7 +5,7 @@
     },
     "hidden_homeroom_d4_neg": {
         "name": "Klassenlehrerin",
-        "text": "*Mit eisiger Miene schiebt die Klassenlehrerin den Papierumschlag in ihre Tasche.* Dir zeige ich kein Manuskript. Geh jetzt."
+        "text": "*Mit verhärteter Miene schiebt die Lehrerin den Papierumschlag in ihre Tasche.* Es gibt kein Manuskript, das ich dir zeigen könnte. Geh wieder nach Hause."
     },
     "hidden_nurse_d4_low": {
         "name": "Schulkrankenschwester",
@@ -23,19 +23,19 @@
     "morning4_nightmare_check": {},
     "morning4_nightmare_seo": {
         "name": "{name}",
-        "text": "*Der frühe Wecker „Antworten, nicht weglaufen“ klingelt auf dem Display. Auf dem im Halbschlaf eingeschalteten Bildschirm steht noch der halb getippte Entschuldigungssatz, bei dem ich gestern Nacht in Seoyeons Chat hängen geblieben bin.*"
+        "text": "*Der Wecker im Morgengrauen klingelt. Auf dem verschlafen eingeschalteten Display steht noch genau die halb getippte Entschuldigung von gestern Nacht in Seoyeons Chatfeld.*"
     },
     "morning4_nightmare_yuna": {
         "name": "{name}",
-        "text": "*Der frühe Wecker „Antworten, nicht weglaufen“ klingelt auf dem Display. Auf dem Bildschirm, den ich mit verschwommenem Blick einschalte, steht noch genau der Satz im Eingabefeld von Yunas Chat.*"
+        "text": "*Der Wecker im Morgengrauen klingelt. Auf dem verschlafen eingeschalteten Display steht noch genau die halb getippte Entschuldigung von gestern Nacht in Yunas Chatfeld.*"
     },
     "morning4_nightmare_dain": {
         "name": "{name}",
-        "text": "*Der frühe Wecker „Antworten, nicht weglaufen“ klingelt auf dem Display. Kaum ist der Bildschirm an, fällt mir die Zeile „Tut mir leid“ ins Auge, die gestern Nacht in Dains Eingabefeld stehen geblieben ist.*"
+        "text": "*Der Wecker im Morgengrauen klingelt. Auf dem verschlafen eingeschalteten Display steht noch genau die halb getippte Entschuldigung von gestern Nacht in Dains Chatfeld.*"
     },
     "morning4_nightmare_after": {
         "name": "{name}",
-        "text": "*Ich denke nacheinander an Sojeongs Foto in der Galerie und die sich überschneidenden Verabredungen, dann schalte ich den Wecker aus. Heute nehme ich mir vor, nicht wie damals wegzusehen.*"
+        "text": "*Sojeongs Foto und die überlappenden Termine ziehen mir durch den Kopf. Ich stelle den Wecker aus und stehe auf. Wenigstens heute will ich nicht weglaufen wie damals.*"
     },
     "minsu_cheer_1": {
         "name": "{name}",
@@ -51,12 +51,9 @@
     },
     "minsu_cheer_1_d": {
         "name": "Minsu",
-        "text": "Den ganzen Freitag hast du im Klassenzimmer wie verrückt Wochenendpläne geschmiedet, und dachtest, ich merk das nicht? haha"
+        "text": "Den ganzen Freitag warst du nur am Rotieren für deine Wochenendpläne – dachtest du, ich merk das nicht? haha Zieh dir was Ordentliches an, verdirb nicht die Stimmung und mach's gut, haha"
     },
-    "minsu_cheer_2": {
-        "name": "Minsu",
-        "text": "Zieh dich ordentlich an. Versau die Stimmung nicht und mach's gut. haha"
-    },
+    "minsu_cheer_2": {},
     "minsu_cheer_3": {
         "name": "{name}",
         "text": "Mach ich schon."
@@ -64,7 +61,7 @@
     "minsu_cheer_4_branch": {},
     "minsu_cheer_4_ins_single": {
         "name": "{name}",
-        "text": "*Ich öffne die Kalender-App. Die einzige Terminzeit im Samstagsfeld prägt sich scharf ein.*"
+        "text": "*Als ich die Kalender-App öffne, fällt mir sofort eine einzige Verabredung im Samstagsfeld ins Auge.*"
     },
     "minsu_cheer_4_c": {
         "name": "{name}",
@@ -91,12 +88,9 @@
     },
     "morning4_yuna_msg_1_b": {
         "name": "{name}",
-        "text": "*Nur eine kurze Zeile ganz ohne Punkt am Ende, und doch sehe ich Yuna schon vor mir, wie sie längst still am Fenster sitzt.*"
+        "text": "*Eine einzige kurze Zeile ohne Punkt am Ende, und doch sehe ich Yuna schon an ihrem Fensterplatz sitzen. Ich schicke eine Antwort und öffne den Kleiderschrank.*"
     },
-    "morning4_yuna_msg_single": {
-        "name": "{name}",
-        "text": "*Aus den knapp gesetzten Worten klingt direkt Yunas leise Stimme heraus. Ich schicke meine Antwort ab und öffne den Kleiderschrank.*"
-    },
+    "morning4_yuna_msg_single": {},
     "morning4_dain_msg_1": {
         "name": "Dain",
         "text": "Endlich ist es so weit! 10 Uhr vor der Turnhalle, hast du doch nicht vergessen, oder? Oh Mann, ich bin jetzt schon nervös. Hey, vergiss das Letzte gleich wieder!"
@@ -113,11 +107,11 @@
     },
     "hidden_homeroom_d4_1": {
         "name": "{name}",
-        "text": "Guten Morgen. *Ich bin vor unserer Verabredung früher aufgebrochen und komme an der Schule vorbei, als mir am Haupttor die Klassenlehrerin mit einem dicken braunen Papierumschlag entgegenkommt.*"
+        "text": "*Da ich früher als verabredet losgegangen bin und an der Schule vorbeikomme, spähe ich durch das geöffnete Haupttor und blicke genau meiner Klassenlehrerin in die Augen, die mit einem dicken braunen Umschlag im Arm herauskommt.*"
     },
     "hidden_homeroom_d4_1_b": {
         "name": "{name}",
-        "text": "*Als sich unsere Blicke treffen, versteckt sie den Umschlag reflexartig hinter dem Rücken.*"
+        "text": "*Als sich unsere Blicke treffen, zuckt die Lehrerin zusammen und rückt den Umschlag in ihren Armen leicht zurecht.*"
     },
     "hidden_homeroom_d4_2": {
         "name": "Klassenlehrerin",
@@ -131,10 +125,7 @@
         "name": "Klassenlehrerin",
         "text": "Beim Literaturklub ist eine Textbesprechung angesetzt, ich bin nur kurz vorbeigekommen. Nebenbei hole ich die Ausdrucke mit, die ich im Lehrerzimmer gelassen habe."
     },
-    "hidden_homeroom_d4_3_c": {
-        "name": "{name}",
-        "text": "*Statt des Klassenbuchs, das sie sonst am Pult trägt, hält sie heute einen dicken braunen Umschlag in beiden Armen.*"
-    },
+    "hidden_homeroom_d4_3_c": {},
     "hidden_homeroom_d4_3_d": {
         "name": "{name}",
         "text": "Halten Sie die Textbesprechung des Literaturklubs auch am freien Tag ab?"
@@ -159,10 +150,7 @@
         "name": "Klassenlehrerin",
         "text": "Für jemanden, der nur vorbeigeht, hast du ziemlich lange durchs Schultor geschaut."
     },
-    "hidden_homeroom_d4_4_e": {
-        "name": "{name}",
-        "text": "*Aus der Pförtnerloge weht leise Radiomusik im Morgenwind herüber.*"
-    },
+    "hidden_homeroom_d4_4_e": {},
     "hidden_homeroom_d4_5": {
         "name": "Klassenlehrerin",
         "text": "Die vom Literaturklub sind schon im Café in der Nähe, die anderen kommen auch gleich dazu. Wenn du Zeit hast, willst du bei der Textbesprechung vorbeischauen?"
@@ -230,7 +218,7 @@
     },
     "hidden_homeroom_d4_cafe_2_d": {
         "name": "{name}",
-        "text": "*Aus der offenen Tasche der Klassenlehrerin schaut der Manuskriptumschlag hervor. Der Falz ist vom vielen Öffnen und Schließen ganz abgegriffen.*"
+        "text": "*Mir fällt der braune Umschlag am Rand des Tisches ins Auge. Die Falzstelle ist vom vielen Öffnen und Schließen ganz abgewetzt.*"
     },
     "hidden_homeroom_d4_cafe_2_e": {
         "name": "Klassenlehrerin",
@@ -255,7 +243,7 @@
     },
     "hidden_homeroom_d4_cafe_choice_b": {
         "name": "Klassenlehrerin",
-        "text": "Genau. Alle haben denselben Ausdruck. Schreib mit Bleistift, ganz ungezwungen, damit deine Handschrift nicht auffällt."
+        "text": "Schreib deinen Namen nicht dazu, notier einfach ganz frei deine Gedanken."
     },
     "hidden_homeroom_d4_cafe_4": {
         "name": "Klassenlehrerin",
@@ -263,7 +251,7 @@
     },
     "hidden_homeroom_d4_cafe_4_b": {
         "name": "{name}",
-        "text": "*Der Daumen der Klassenlehrerin, die auf eine Antwort wartet, faltet die Ecke der Bechermanschette immer wieder klein und zieht sie wieder glatt.*"
+        "text": "*Während sie auf meine Antwort wartet, faltet und streicht ihr Daumen immer wieder an der Ecke einer Serviette auf dem Tisch herum.*"
     },
     "hidden_homeroom_d4_cafe_5": {
         "name": "{name}",
@@ -271,7 +259,7 @@
     },
     "hidden_homeroom_d4_cafe_5_b": {
         "name": "{name}",
-        "text": "So wie der Ausdruck aussieht, den Sie gerade herausgeholt haben, hat das Manuskript ganz schön Umfang. *Sie lässt von der Bechermanschette ab und lächelt.*"
+        "text": "Der Ausdruck ist doch ganz schön umfangreich."
     },
     "hidden_homeroom_d4_cafe_5_c": {
         "name": "Klassenlehrerin",
@@ -289,17 +277,14 @@
         "name": "{name}",
         "text": "*Ein Mitglied des Literaturklubs, das am Fenstertisch gewartet hat, kommt ganz selbstverständlich herüber und nimmt ein nummeriertes Exemplar des Manuskripts mit.*"
     },
-    "hidden_homeroom_d4_cafe_5_g": {
-        "name": "Klassenlehrerin",
-        "text": "Die Notizen, die hier zusammenkommen, ordne ich, und beim nächsten Klubtreffen sprechen wir gemeinsam darüber."
-    },
+    "hidden_homeroom_d4_cafe_5_g": {},
     "hidden_homeroom_d4_cafe_5_h": {
         "name": "{name}",
         "text": "Es ist ein seltsames Gefühl, außerhalb der Schule in einem Café einen Text von Ihnen zu lesen. *Die Lehrerin schreibt oben eine kleine Nummer auf den Ausdruck und schiebt ihn herüber; dabei berühren ihre Finger kurz meinen Handrücken.*"
     },
     "hidden_homeroom_d4_cafe_6": {
         "name": "Klassenlehrerin",
-        "text": "Das nächste Mal treffen wir uns in Ruhe in der Schulbibliothek. Ich war ungeduldig und habe den Ort viel zu überstürzt festgelegt."
+        "text": "*Während die Klubmitglieder am Fenster durch die Ausdrucke blättern, lese ich ebenfalls langsam den Anfang.* Nächstes Mal treffen wir uns in Ruhe in der Schulbibliothek. Ich war zu ungeduldig und habe den Ort viel zu überstürzt gewählt."
     },
     "hidden_homeroom_d4_cafe_6_b": {},
     "hidden_homeroom_d4_decline": {
@@ -312,16 +297,13 @@
     },
     "hidden_nurse_d4_morning_1": {
         "name": "{name}",
-        "text": "Guten Morgen. Ich bin pünktlich wie gestern besprochen. *Ich öffne die Tür zum stillen Krankenzimmer. Auf dem Schreibtisch liegen ein Beratungsbogen und ein Infoblatt.*"
+        "text": "*Ich betrete am Samstagmorgen das wegen der Veranstaltungsvorbereitungen geöffnete Krankenzimmer. Auf dem Schreibtisch liegen ein Beratungsbogen und ein Infoblatt.* Guten Morgen, ich bin pünktlich zu der Zeit da, die Sie gestern genannt haben."
     },
     "hidden_nurse_d4_morning_3": {
         "name": "Schulkrankenschwester",
         "text": "Du bist genau auf die Zeit da. Setz dich bequem auf den Stuhl hier."
     },
-    "hidden_nurse_d4_morning_4": {
-        "name": "{name}",
-        "text": "*Die Schulkrankenschwester schlägt mit ruhiger Hand das Beratungsprotokoll auf und lässt den Kugelschreiber klicken.*"
-    },
+    "hidden_nurse_d4_morning_4": {},
     "hidden_nurse_d4_morning_5": {
         "name": "{name}",
         "text": "Sie haben mich hergebeten, damit wir unser Gespräch von gestern in Ruhe zu Ende bringen, richtig?"
@@ -334,17 +316,11 @@
         "name": "{name}",
         "text": "*Der Blick der Schulkrankenschwester geht Punkt für Punkt die Checkliste durch, die sie bei der letzten Beratung sorgfältig notiert hat.*"
     },
-    "hidden_nurse_d4_morning_8": {
-        "name": "Schulkrankenschwester",
-        "text": "Bevor wir die Akte schließen, klären wir noch einen Punkt ganz klar."
-    },
-    "hidden_nurse_d4_morning_9": {
-        "name": "{name}",
-        "text": "Welchen Punkt meinen Sie?"
-    },
+    "hidden_nurse_d4_morning_8": {},
+    "hidden_nurse_d4_morning_9": {},
     "hidden_nurse_d4_morning_10": {
         "name": "{name}",
-        "text": "*Die Schulkrankenschwester dreht das Infoblatt zur schulischen Beratungshilfe gerade zu mir hin.*"
+        "text": "*Die Schulkrankenschwester drückt mit einem Klicken auf ihren Kugelschreiber und dreht das Infoblatt zu mir herum.* Lass uns eines ganz klar vorweg besprechen."
     },
     "hidden_nurse_d4_morning_11": {
         "name": "Schulkrankenschwester",
@@ -377,7 +353,7 @@
     },
     "hidden_nurse_d4_morning_13": {
         "name": "Schulkrankenschwester",
-        "text": "Was du hier erzählst, dringt ohne deine Erlaubnis nicht nach draußen. Wenn ich aber sehe, dass du ernsthaft in Gefahr bist, behalte ich das nicht für mich allein, sondern hole andere Lehrkräfte mit ins Boot."
+        "text": "Nichts, was du hier sagst, dringt ohne deine Erlaubnis nach außen. Wenn es aber wirklich gefährlich aussieht, behalte ich es nicht für mich, sondern hole andere Lehrkräfte zur Hilfe."
     },
     "hidden_nurse_d4_morning_freetalk": {
         "name": "Schulkrankenschwester",
@@ -393,7 +369,7 @@
     },
     "hidden_nurse_d4_1_b": {
         "name": "Schulkrankenschwester",
-        "text": "So, die Einzelberatung ist damit durch. Übrigens: Dass du dich freiwillig gemeldet hast, die Notfallsets für die Veranstaltung zu packen – das warst wirklich du, oder?"
+        "text": "So, genug der Einzelberatung. Übrigens, du hast dich doch wirklich selbst freiwillig fürs Packen der Erste-Hilfe-Sets für morgen gemeldet, oder?"
     },
     "hidden_nurse_d4_2": {
         "name": "Schulkrankenschwester",
@@ -427,10 +403,7 @@
         "name": "{name}",
         "text": "War es damals in der Uniklinik, von der Sie gestern erzählt haben, auch schon so knapp kalkuliert?"
     },
-    "hidden_nurse_d4_3": {
-        "name": "Schulkrankenschwester",
-        "text": "Selbst wenn es Schichtpersonal gab – wenn nachts mehrere Notfälle gleichzeitig reinkamen, fehlten überall Hände."
-    },
+    "hidden_nurse_d4_3": {},
     "hidden_nurse_d4_4": {
         "name": "Schulkrankenschwester",
         "text": "Wenn im Nachtdienst die Notfälle hereindrängten, gab es viele Nächte, in denen ich allein herumrennen und die Behandlungen von drei Pflegekräften abdecken musste."
@@ -443,10 +416,7 @@
         "name": "Schulkrankenschwester",
         "text": "Es stimmt schon, es hat mich ausgezehrt, aber ich habe nicht aufgehört, weil mir einfach die Arbeit zu viel wurde. *Die Schulkrankenschwester legt ein Bündel Beutel ab und hält einen Moment inne.*"
     },
-    "hidden_nurse_d4_4_d": {
-        "name": "Schulkrankenschwester",
-        "text": "Was mich damals am meisten mitgenommen hat, war gar nicht der endlose Strom an Patienten."
-    },
+    "hidden_nurse_d4_4_d": {},
     "hidden_nurse_d4_4_e": {
         "name": "{name}",
         "text": "Gab es neben der Sache mit der siebzehnjährigen Patientin noch einen anderen Grund?"
@@ -466,11 +436,11 @@
     },
     "hidden_nurse_d4_4_j": {
         "name": "Schulkrankenschwester",
-        "text": "Wenn dir also etwas über den Kopf wächst, klopf an – ob hier im Krankenzimmer oder bei der Beratungsstelle. Friss es nicht schweigend in dich hinein."
+        "text": "Ja. Eine Wunde, die man allein nicht verkraftet, rechtzeitig weiterzugeben, gehört auch zur Behandlung. Also wenn dir etwas zu schwer wird, friss es nicht allein in dich hinein, sondern klopf beim Krankenzimmer oder bei der Beratung an."
     },
     "hidden_nurse_d4_4_k": {
         "name": "{name}",
-        "text": "Auch der Reißverschluss am letzten Erste-Hilfe-Set ist zu. *Als ich die schwer gewordene Erste-Hilfe-Kiste fertig sortiere, heben die wartenden Schülerhelfer sie hoch und tragen sie weg.*"
+        "text": "Auch beim letzten Erste-Hilfe-Set ist der Reißverschluss zu. *Die wartenden Schülerhelfer räumen das leere Verpackungsmaterial beiseite.*"
     },
     "hidden_nurse_d4_5": {
         "name": "Schulkrankenschwester",
@@ -511,11 +481,11 @@
     },
     "hidden_nurse_d4_choice": {
         "name": "Schulkrankenschwester",
-        "text": "Jetzt fehlen nur noch die Bereichsetiketten auf den Kisten. Die Festhelfer wollen zum Imbiss und Snacks holen. Wer isst mit und macht danach den Rest fertig?",
+        "text": "Jetzt müssen nur noch die Bereichsetiketten außen auf die Kisten geklebt werden. Die Helfer gehen zum Imbiss – wer isst kurz mit und macht danach den Rest fertig?",
         "choices": [
-            "Ich klebe die Etiketten auf die Erste-Hilfe-Sets und gehe dann.",
-            "Nein danke, ich gehe jetzt.",
-            "Wenn Sie es selbst machen, geht es schneller."
+            "Ich esse kurz mit und klebe dann die Etiketten noch zu Ende.",
+            "Danke, ich mache mich jetzt auf den Weg",
+            "Sie sind bestimmt schneller, wenn Sie es allein machen."
         ]
     },
     "hidden_nurse_d4_meal_walk": {
@@ -532,7 +502,7 @@
     },
     "hidden_nurse_d4_meal_1_c": {
         "name": "Schulkrankenschwester",
-        "text": "Ich habe sie zuerst probiert, um die Schärfe zu prüfen, bevor die Schüler essen. *Sie trinkt das kalte Wasser in einem Zug und wischt sich die Lippen ab.* Die retten nicht einmal unsere Magen-Tabletten."
+        "text": "Ich habe erst probiert, wie scharf es ist, bevor es die Schüler essen. *Sie kippt das kalte Wasser auf einen Zug hinunter und wischt sich die Lippen ab.* Da hilft nicht einmal ein Magenmittel aus dem Krankenzimmer."
     },
     "hidden_nurse_d4_meal_1b": {
         "name": "{name}",
@@ -558,17 +528,11 @@
         "name": "Schulkrankenschwester",
         "text": "Gut, die Vorbereitungen sind durch. Prüft alle kurz eure eingetragenen Helferstunden und geht dann an eure jeweiligen Vorbereitungsplätze."
     },
-    "hidden_nurse_d4_meal_3_d": {
-        "name": "{name}",
-        "text": "*Als ich aufstehe und meine Tasche packe, kommt die Schulkrankenschwester mit einem Blatt Papier zu mir herüber.*"
-    },
-    "hidden_nurse_d4_meal_3_e": {
-        "name": "Schulkrankenschwester",
-        "text": "{name}, denk daran, deinen wichtigsten Nachweis für die Helferstunden einzustecken."
-    },
+    "hidden_nurse_d4_meal_3_d": {},
+    "hidden_nurse_d4_meal_3_e": {},
     "hidden_nurse_d4_meal_4": {
         "name": "Schulkrankenschwester",
-        "text": "{name}, vielen Dank, dass du an deinem freien Morgen mit angepackt hast. Pass morgen bei der Veranstaltung gut auf dich auf und prüf am Montag unbedingt im System nach, ob deine Helferstunden richtig eingetragen sind."
+        "text": "*Nachdem auch die leeren Kartons verstaut sind, begleitet sie mich bis zur Tür des Krankenzimmers und reicht mir die Helferbescheinigung.* Vielen Dank für heute. Pass auf dich auf und verletz dich morgen bei der Veranstaltung nicht."
     },
     "hidden_nurse_d4_meal_4_b": {
         "name": "{name}",
@@ -580,7 +544,7 @@
     },
     "hidden_homeroom_d4_freetalk": {
         "name": "Klassenlehrerin",
-        "text": "*Sie legt das nummerierte Manuskriptbündel ordentlich neben die abkühlende Kaffeetasse.* Bis die anderen dazukommen, haben wir noch kurz Zeit – magst du noch erzählen, was dir beim Lesen vorhin durch den Kopf ging oder wie es dir geht?",
+        "text": "Wir haben noch etwas Zeit, bis die anderen Klubmitglieder zu Ende gelesen haben – wollen wir noch ein bisschen über deine Gedanken zum Anfang reden, oder über dich?",
         "context": "Es ist der Morgen von Tag 4, direkt nach dem Gespräch über das alte Manuskript der Klassenlehrerin in einem Café nahe der Schule. Sie schätzt die ehrliche Reaktion des Schülers, doch sie bleiben Lehrerin und Schüler. Nutze nur Manuskriptfakten aus den vorherigen Szenen und verwandle private Nähe nicht in eine Beziehung, die diese Grenze überschreitet.",
         "personality": "Die Klassenlehrerin ist als Pädagogin und langjährige Autorin umsichtig und verantwortungsbewusst. Ehrliche Anspannung und Erleichterung zeigen sich bei Kritik, doch sie verlangt von einem Schüler weder Trost noch Geheimhaltung und führt das Gespräch reif."
     },
@@ -592,7 +556,7 @@
     },
     "morning4_end": {
         "name": "{name}",
-        "text": "*Wieder zu Hause mache ich mich zum Ausgehen fertig und stecke das Handy in die Jackentasche.*"
+        "text": "*Fertig angezogen gehe ich in den Flur zur Haustür. Ich stecke das Handy in meine Jackentasche und öffne die Tür.*"
     },
     "hidden_homeroom_d4_cafe_trap": {
         "name": "Klassenlehrerin",
@@ -625,7 +589,7 @@
     },
     "day4_haeun_concern_clarify": {
         "name": "Haeun",
-        "text": "Ich habe nichts aufgebauscht. Weil mir gestern im Gespräch etwas unangenehm aufgefallen ist, habe ich es nur vorsichtig angesprochen. *Haeun sieht mich direkt an.* Wenn es ein Missverständnis meinerseits war, sag es mir bitte gleich hier."
+        "text": "In unserem Gespräch gestern gab es etwas, das sich für mich unangenehm angefühlt hat, deshalb habe ich es vorsichtig angesprochen. *Haeun sieht mich direkt an.* Wenn es mein Missverständnis war, sag es mir bitte gleich hier."
     },
     "day4_haeun_concern_seoyeon_intro": {
         "name": "Haeun",
@@ -663,7 +627,7 @@
     },
     "day4_haeun_concern_yuna_arrival": {
         "name": "Yuna",
-        "text": "*Sie löst den Blick von Haeun und sieht mir still in die Augen.* Nachdem ich gehört habe, was Haeun erzählt hat, konnte ich nicht einfach weitergehen und habe auf dich gewartet."
+        "text": "*Yuna wendet den Blick von Haeun ab und sieht mich direkt an.* Nachdem ich gehört habe, was Haeun erzählt hat, konnte ich nicht einfach vorbeigehen und habe gewartet."
     },
     "day4_haeun_concern_yuna_escalation": {
         "name": "Yuna",
@@ -693,7 +657,7 @@
     },
     "day4_haeun_concern_dain_arrival": {
         "name": "Dain",
-        "text": "Als sie dich kommen sah, hat Haeun aufgehört zu reden. *Sie nimmt das Lächeln aus dem Gesicht und bleibt vor mir stehen.* Das sieht nicht nach etwas aus, das man einfach so stehen lassen kann, darum habe ich dich aufgehalten."
+        "text": "Als Haeun dich kommen sah, hörte sie sofort auf zu reden. *Ohne eine Spur ihrer üblichen Neckerei bleibt sie vor mir stehen.* Das klang nicht nach etwas, worüber man einfach hinweggehen sollte, also habe ich gewartet."
     },
     "day4_haeun_concern_dain_escalation": {
         "name": "Dain",
@@ -731,7 +695,7 @@
     },
     "day4_haeun_concern_teacher_escalation_delay": {
         "name": "Klassenlehrerin",
-        "text": "*Mit einer ruhigen Handbewegung hält sie mich zurück, als ich mich abwenden will.* Wenn du jetzt ausweichst, macht es das für Haeun und für dich nur noch schwerer. Bleib kurz stehen, damit wir das klären."
+        "text": "*Mit einer ruhigen Handbewegung hält sie mich auf, als ich mich abwenden will.* Wenn du dem jetzt ausweichst, wird es für Haeuns Herz und deine Lage nur noch schwerer. Bleib kurz stehen und lass uns reden, bevor du gehst."
     },
     "day4_haeun_concern_teacher_group_talk": {
         "name": "Klassenlehrerin",
@@ -757,11 +721,11 @@
     },
     "day4_haeun_concern_nurse_escalation": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie lässt ihr Lächeln schwinden und nickt ruhig.* Danke, dass du es dir gleich anhören willst. Klären wir das Schritt für Schritt, solange wir zu dritt hier sind."
+        "text": "*Die Miene der Schulkrankenschwester beruhigt sich gefasst.* Danke, dass du zuerst zuhören willst. Wo wir zu dritt sind, lösen wir das Schritt für Schritt."
     },
     "day4_haeun_concern_nurse_escalation_delay": {
         "name": "Schulkrankenschwester",
-        "text": "*Sie nimmt ihr Lächeln zurück und ruft mich leise zurück, als ich gehen will.* Wenn du jetzt einfach vorbeigehst, tut es euch beiden nur noch mehr weh. Bleib kurz stehen, damit wir das klären."
+        "text": "*Die Miene der Schulkrankenschwester wird ernst, als sie mich zurückruft, während ich mich abwenden will.* Wenn du jetzt einfach gehst, verletzt ihr euch beide nur noch mehr. Bleib kurz stehen und lass uns darüber reden."
     },
     "day4_haeun_concern_nurse_group_talk": {
         "name": "Schulkrankenschwester",
@@ -779,7 +743,7 @@
     },
     "day4_haeun_approach": {
         "name": "{name}",
-        "text": "Haeun, können wir kurz reden? *Ich gehe auf Haeun zu, die neben dem Pfosten des offenen Schultors ernst mit jemandem spricht.*"
+        "text": "Haeun, können wir kurz reden? *Auf dem Rückweg von den Veranstaltungsvorbereitungen in der Schule gehe ich auf Haeun zu, die neben dem offenen Schultor mit jemandem ein ernstes Gespräch geführt hat.*"
     },
     "day4_haeun_finish": {
         "name": "{name}",
@@ -801,11 +765,11 @@
     },
     "day4_haeun_notice_up": {
         "name": "Haeun",
-        "text": "*Sie errötet und lächelt vorsichtig.* Danke, dass du es ernst genommen und nicht einfach abgetan hast. Durch dich fühle ich mich gleich viel leichter."
+        "text": "*Ihre Wangen röten sich leicht.* Danke, dass du zuerst nachgefragt hast, statt es einfach abzutun. Dank dir fühle ich mich schon wohler."
     },
     "day4_haeun_notice_down": {
         "name": "Haeun",
-        "text": "*Sie zieht kaum die Mundwinkel hoch und umklammert einmal fest den Knoten ihres Armbands.* Ach… da habe ich wohl dummes Zeug geredet. Eigentlich ging es doch um Seoyeon. Bitte vergiss das eben. *Sie holt kurz Luft und hebt leicht den Kopf.*"
+        "text": "*Sie zieht die Mundwinkel nur kurz hoch, lässt sie wieder sinken und greift fest den Knoten ihres Armbands.* Ach... da habe ich wohl unnötiges Zeug geredet. Eigentlich ging es doch um Seoyeon. Vergiss bitte, was ich eben gesagt habe. *Sie holt kurz Luft und hebt den Kopf.*"
     },
     "day4_haeun_reputation_cg": {
         "name": "{name}",

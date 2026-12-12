@@ -1,11 +1,11 @@
 {
     "lunch3_start": {
         "name": "Yuna",
-        "text": "Have half of my bread, too. *At lunch on the third day, we push desks together in the classroom. Seoyeon sits beside me, Dain opposite, and Yuna pulls a chair up to my other side.*"
+        "text": "*Third day's lunch—we push desks together in the classroom to make room. Seoyeon sits beside me, Dain across from us, and Yuna pulls a chair up to the opposite side, sliding a bread bag over.* Have half of my bread too."
     },
     "lunch3_start_2_b": {
         "name": "Dain",
-        "text": "I can try this rolled omelet first, right? Just a taste! *Dain's chopsticks reach it half a beat before Yuna's. Before picking up her own chopsticks, Seoyeon watches Dain across the desks.*"
+        "text": "I can eat this rolled omelet first, right? Let me just have a taste! *As Dain quickly reaches out with her chopsticks and picks up a piece of rolled omelet, Seoyeon across the desks pauses before picking up hers and stares straight at Dain.*"
     },
     "lunch3_meal_1": {
         "name": "Dain",
@@ -27,13 +27,10 @@
         "name": "Seoyeon",
         "text": "*The corner of Seoyeon's mouth curls, just enough to annoy me.* Six out of ten is a pretty generous score by my standards."
     },
-    "lunch3_meal_6": {
-        "name": "{name}",
-        "text": "*Yuna, watching in silence, reaches out with her chopsticks and picks up a Vienna sausage from the middle of the lunchbox.*"
-    },
+    "lunch3_meal_6": {},
     "lunch3_meal_7": {
         "name": "{name}",
-        "text": "Yuna, that scored sausage was the one I was saving for last."
+        "text": "*Watching quietly, Yuna stretches her chopsticks and picks up the Vienna sausage from the center of the lunchbox.* Yuna, that scored sausage was the one I was saving most."
     },
     "lunch3_meal_7_b": {
         "name": "Yuna",
@@ -41,11 +38,11 @@
     },
     "lunch3_meal_10": {
         "name": "{name}",
-        "text": "Hey, wait! There's only one left of those. *The moment I speak up, all three pairs of eyes snap to the center of the lunchbox.*"
+        "text": "*Meanwhile, three pairs of chopsticks dart simultaneously toward the last single piece of rolled omelet left in the emptying side-dish compartment.* Hey, hold on! That's the very last one left."
     },
     "lunch3_meal_10_b": {
         "name": "{name}",
-        "text": "*In the corner of the emptied compartment, only one golden piece of rolled omelet remains, and three pairs of frozen chopsticks face off right above it.*"
+        "text": "*Only a single piece of rolled omelet remains in the empty side-dish compartment. Three pairs of chopsticks freeze together right above it.*"
     },
     "lunch3_meal_10_c": {},
     "lunch3_meal_10_d": {},
@@ -95,12 +92,12 @@
     },
     "lunch3_seo_witness_choice": {
         "name": "{name}",
-        "text": "*The heels of Dain's sneakers, always so loud, disappear without a sound down the hall.*",
+        "text": "*The heels of Dain's sneakers—usually so noisy—vanish silently around the corner of the hallway.*",
         "choices": [
             "Dain!",
             "Focus on Seoyeon",
-            "It'd be more fun if we invited Dain too.",
-            "I feel bad leaving Dain alone—I’ll call her over"
+            "Isn't it better if we call Dain over to eat together too?",
+            "I'd feel bad leaving Dain alone. I'll call her back to the seats"
         ]
     },
     "lunch3_seo_chase_dain_1": {
@@ -113,7 +110,7 @@
     },
     "lunch3_seo_chase_dain_2b": {
         "name": "Dain",
-        "text": "*Listening to me, Dain fills her water bottle and turns back toward the classroom.* ...Okay, maybe I got too touchy. Next time you better save a side dish for me too, alright?"
+        "text": "*After I apologize and soothe her, Dain fills her water bottle and turns back toward the classroom.* ...Okay, I was just being oversensitive for no reason. Next time you have to save a side dish for me too, alright?"
     },
     "lunch3_seo_focus_2": {
         "name": "Seoyeon",
@@ -217,7 +214,7 @@
     },
     "lunch3_expose_4": {
         "name": "{name}",
-        "text": "*The moment I speak, the air around the pushed-together desks turns ice-cold. Seoyeon's knuckles go white, and Yuna freezes over her bread bag.*"
+        "text": "*The instant the words leave my mouth, all laughter around the desks cuts off. The gazes from across and on both sides of me lock onto my face all at once.*"
     },
     "lunch3_expose_4_seo": {
         "name": "{name}",
@@ -226,11 +223,11 @@
     "lunch3_expose_5": {},
     "lunch3_expose_6": {
         "name": "{name}",
-        "text": "*The sound of someone snapping a lunchbox lid shut rings out as loudly as if the classroom were empty.*"
+        "text": "*Someone snaps a lunchbox lid shut with a sharp clack. In the unusually loud sound, nobody can bring themselves to speak.*"
     },
     "lunch3_expose_6_yuna": {
         "name": "Yuna",
-        "text": "Wait a minute. Did you just say you're going to the arcade? Then what was 'I'll go' on the back of my note earlier?"
+        "text": "Wait a second. Did you just say you're going to the arcade? Then what was it you wrote on my note earlier about coming?"
     },
     "lunch3_expose_6_sy": {
         "name": "Yuna",
@@ -258,7 +255,7 @@
     },
     "lunch3_expose_9_witness": {
         "name": "Yuna",
-        "text": "I thought it was weird how you kept nodding to both of them this morning. You really strung them both along."
+        "text": "I heard you answering Dain in the classroom this morning."
     },
     "lunch3_expose_10": {
         "name": "{name}",
@@ -278,7 +275,7 @@
     },
     "lunch3_expose_11_witness": {
         "name": "Yuna",
-        "text": "I heard you answering Dain in class this morning. And you had plans with Seoyeon too? That's way too much, doing that right in front of everyone."
+        "text": "And you had weekend plans with Seoyeon too? Doing that right in front of everybody is way too much."
     },
     "lunch3_expose_11_dy": {
         "name": "Yuna",
@@ -307,7 +304,7 @@
     },
     "lunch3_expose_honest_1": {
         "name": "{name}",
-        "text": "I'm really sorry. I didn't want to turn even one of you down. I like all of you, so I couldn't say no."
+        "text": "I'm really sorry. Because I like all of you, I just couldn't bring myself to turn any one of you down."
     },
     "lunch3_expose_honest_2": {
         "name": "Seoyeon",
@@ -317,14 +314,11 @@
         "name": "Seoyeon",
         "text": "A half-hearted smile given just so you won't be hated tricks the person waiting into believing they're special."
     },
-    "lunch3_expose_honest_4": {
-        "name": "{name}",
-        "text": "*Seoyeon snaps the lid shut on the lunchbox she hasn't finished.*"
-    },
+    "lunch3_expose_honest_4": {},
     "lunch3_expose_honest_4_b": {},
     "lunch3_expose_honest_5": {
         "name": "Seoyeon",
-        "text": "I won't sit there as one of several in some vague spot. If that's how it is, I'll step out first."
+        "text": "*Seoyeon snaps her lunchbox lid shut with a crisp click.* I don't do vague spots where I'm squeezed in as one among many. If it's like that, I'll step out first."
     },
     "lunch3_expose_honest_6": {
         "name": "{name}",
@@ -336,7 +330,7 @@
     },
     "lunch3_expose_honest_8": {
         "name": "{name}",
-        "text": "*Dain gives only a short nod and looks away. Not a trace of her usual upbeat energy remains around her tightly shut lips.*"
+        "text": "*Dain gives only a short nod and looks away. Across her tightly pressed lips, none of her usual playfulness is left.*"
     },
     "lunch3_expose_excuse_1": {
         "name": "{name}",
@@ -368,7 +362,7 @@
     },
     "lunch3_expose_run_2": {
         "name": "{name}",
-        "text": "*From the classroom I only hear chairs dragging. No one follows me out. All through afternoon class, I keep flicking my phone screen on and off under the desk.*"
+        "text": "*Only the sound of chairs scraping carries from inside the classroom; nobody follows me out. Unable to bring myself to go back in, I stand by the empty hallway window turning my phone screen on and off.*"
     },
     "lunch3_share_1": {
         "name": "{name}",
@@ -462,7 +456,7 @@
     },
     "lunch3_give_dain_seo_neg": {
         "name": "{name}",
-        "text": "*Seoyeon closes the lunchbox lid and walks out of the classroom with only the attendance book in her arms.*"
+        "text": "*Seoyeon shuts the lid of her lunchbox, grabs only her clipboard, and walks out of the classroom.*"
     },
     "lunch3_give_dain_yuna_neg": {
         "name": "{name}",
@@ -474,6 +468,26 @@
     },
     "lunch3_give_yuna_dain_neg": {
         "name": "{name}",
-        "text": "*Dain tucks one volleyball under her arm and walks toward the gym. She doesn't look back once.*"
+        "text": "*Dain tucks a single volleyball under her arm and walks out the back door. She doesn't look back once.*"
+    },
+    "lunch3_give_yuna_cool": {
+        "name": "Yuna",
+        "text": "*She accepts the side dish I held out without a word and sets it atop her lunchbox lid.* Thanks, I'll enjoy it."
+    },
+    "lunch3_expose_honest_dy_2": {
+        "name": "Dain",
+        "text": "*Dain clutches her bag strap roughly.* Because you couldn't say no? Then did you smile at me the same way out of pity too?"
+    },
+    "lunch3_expose_honest_dy_3": {
+        "name": "Yuna",
+        "text": "*Without even looking at Dain heading out the back door first, Yuna gathers her bread bag off the desk and stands up.* Not wanting to be hated by anyone turns out to be the most irresponsible excuse of all."
+    },
+    "lunch3_expose_excuse_2_dy": {
+        "name": "Yuna",
+        "text": "*Yuna adjusts her grip on her bag strap.* Did you think it'd be fine as long as the times didn't overlap?"
+    },
+    "lunch3_expose_excuse_5_dy": {
+        "name": "Yuna",
+        "text": "*Picking up her bag and standing, she lets out quietly.* To think you thought splitting up your schedule was enough... There's nothing more I need to hear."
     }
 }
