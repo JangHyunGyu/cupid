@@ -66,6 +66,8 @@
                 || /^\s*(?:[A-Za-z_$][\w$]*@?\s*){1,4}$/.test(trace) && rejection.length <= 12)) return 'external';
         }
         if (!appStack && (/Can't find variable: (gmo|__gCrWeb|ytcfg|__)/.test(msg)
+            || /\b__XL_CALLBACK_[A-Za-z0-9_]+\b\s+is not defined/i.test(msg)
+            || /Client can't handle this message[\s\S]*getElementHidingCountForiOS/i.test(msg)
             || /window\.ethereum|window\.__firefox__|standardSelectors/.test(msg))) return 'noise';
         if (/^undefined:/.test(src) && !appStack) return 'external';
         if (type === 'ResourceError' || /Loading chunk|dynamically imported module|load failed|failed to fetch|network request failed|fetch failed/i.test(msg)) return 'network';
