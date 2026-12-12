@@ -1480,7 +1480,7 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "hidden_nurse_d4_4_k": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_soft_smile.png",
-        "next": "hidden_nurse_d4_6"
+        "next": "hidden_nurse_d4_name_choice"
     },
     "hidden_nurse_d4_5": {
         "background": "assets/images/background/nurse_room.png",

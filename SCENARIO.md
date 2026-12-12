@@ -17487,45 +17487,6 @@
 
 ---
 
-### `hidden_nurse_d4_name_choice`
-- 배경: `nurse_room.png`
-- 선택지:
-  1. "언제 보건교사가 되길 잘했다고 느껴요?" → `hidden_nurse_d4_name_choice_a` | Nurse +4
-  2. "병원과 학교는 뭐가 제일 달라요?" → `hidden_nurse_d4_name_choice_b` | Nurse +2
-  3. "학교에선 크게 다칠 일도 드물어서 마음은 좀 편하시겠어요." → `hidden_nurse_d4_name_trap` | Nurse -3
-
-- 캐릭터: `nurse_normal.png`
-**{name}**: *보건선생님이 안경을 고쳐 쓰며 수량 확인표에 완성된 응급키트 개수를 적는다.*
-
----
-
-### `hidden_nurse_d4_name_choice_a`
-- 배경: `nurse_room.png`
-- 다음: `hidden_nurse_d4_6`
-
-- 캐릭터: `nurse_smile.png`
-**보건선생님**: 복도에서 서성거리며 혼자 참던 학생이 용기 내서 보건실 문을 먼저 똑똑 두드릴 때. 그 순간엔 정말 여기 오길 잘했다 싶어.
-
----
-
-### `hidden_nurse_d4_name_choice_b`
-- 배경: `nurse_room.png`
-- 다음: `hidden_nurse_d4_6`
-
-- 캐릭터: `nurse_soft_smile.png`
-**보건선생님**: 병원은 이미 크게 다친 뒤에야 실려 오는 곳이지만 여기서는 상처가 덧나기 전에 내가 먼저 안부를 물을 수 있어. 그게 제일 큰 차이야.
-
----
-
-### `hidden_nurse_d4_name_trap`
-- 배경: `nurse_room.png`
-- 다음: `hidden_nurse_d4_6`
-
-- 캐릭터: `nurse_firm.png`
-**보건선생님**: 눈에 보이는 외상만 치료하면 되는 곳이면 얼마나 좋겠어. 학교에는 티도 못 내고 속으로 곪아 가며 버티는 아이들이 훨씬 더 많거든.
-
----
-
 ### `hidden_homeroom_d4_skip`
 - 배경: `street.png`
 - 호감분기: Teacher
@@ -17916,10 +17877,49 @@
 
 ### `hidden_nurse_d4_4_k`
 - 배경: `nurse_room.png`
-- 다음: `hidden_nurse_d4_6`
+- 다음: `hidden_nurse_d4_name_choice`
 
 - 캐릭터: `nurse_soft_smile.png`
 **{name}**: 마지막 응급키트 지퍼까지 다 잠갔어요. *대기하던 학생 스태프들이 빈 포장지를 정리해 옆으로 치운다.*
+
+---
+
+### `hidden_nurse_d4_name_choice`
+- 배경: `nurse_room.png`
+- 선택지:
+  1. "언제 보건교사가 되길 잘했다고 느껴요?" → `hidden_nurse_d4_name_choice_a` | Nurse +4
+  2. "병원과 학교는 뭐가 제일 달라요?" → `hidden_nurse_d4_name_choice_b` | Nurse +2
+  3. "학교에선 크게 다칠 일도 드물어서 마음은 좀 편하시겠어요." → `hidden_nurse_d4_name_trap` | Nurse -3
+
+- 캐릭터: `nurse_normal.png`
+**{name}**: *보건선생님이 안경을 고쳐 쓰며 수량 확인표에 완성된 응급키트 개수를 적는다.*
+
+---
+
+### `hidden_nurse_d4_name_choice_a`
+- 배경: `nurse_room.png`
+- 다음: `hidden_nurse_d4_6`
+
+- 캐릭터: `nurse_smile.png`
+**보건선생님**: 복도에서 서성거리며 혼자 참던 학생이 용기 내서 보건실 문을 먼저 똑똑 두드릴 때. 그 순간엔 정말 여기 오길 잘했다 싶어.
+
+---
+
+### `hidden_nurse_d4_name_choice_b`
+- 배경: `nurse_room.png`
+- 다음: `hidden_nurse_d4_6`
+
+- 캐릭터: `nurse_soft_smile.png`
+**보건선생님**: 병원은 이미 크게 다친 뒤에야 실려 오는 곳이지만 여기서는 상처가 덧나기 전에 내가 먼저 안부를 물을 수 있어. 그게 제일 큰 차이야.
+
+---
+
+### `hidden_nurse_d4_name_trap`
+- 배경: `nurse_room.png`
+- 다음: `hidden_nurse_d4_6`
+
+- 캐릭터: `nurse_firm.png`
+**보건선생님**: 눈에 보이는 외상만 치료하면 되는 곳이면 얼마나 좋겠어. 학교에는 티도 못 내고 속으로 곪아 가며 버티는 아이들이 훨씬 더 많거든.
 
 ---
 

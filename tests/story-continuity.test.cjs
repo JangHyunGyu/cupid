@@ -554,6 +554,7 @@ test('day 1-5 scenario overhaul preserves speaker alignment, branching continuit
     assert.equal(gameEngine.includes('day4_counteroffer_accepted'), false);
     assert.equal(gameEngine.includes('day4_counteroffer_penalty_deferred'), true);
 
+    assert.equal(all.hidden_nurse_d4_4_k.next, 'hidden_nurse_d4_name_choice');
     assert.equal(all.morning5_harem_fallout_3.next, 'after5_set_harem');
     assert.equal(
         all.after5_normal_start.branches.map(b => `${b.condition || 'default'}:${b.next}`).join('|'),

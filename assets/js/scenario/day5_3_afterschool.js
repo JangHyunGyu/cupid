@@ -675,6 +675,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "after5_hidden_return_to_park": {
         "background": "assets/images/background/school.png",
         "character": null,
+        "locationTransition": true,
         "next": "ending_start"
     },
     "after5_last_chance_1": {
