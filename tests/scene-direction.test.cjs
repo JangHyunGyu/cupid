@@ -76,7 +76,7 @@ function soundHarness(){
   createGain(){const events=[];return{events,connect(){},disconnect(){},gain:{value:0.5,cancelScheduledValues(){},setValueAtTime(value,time){events.push(['set',value,time]);},linearRampToValueAtTime(value,time){events.push(['ramp',value,time]);}}};},
   createBufferSource(){const node={stops:[],connect(){},disconnect(){},start(){this.started=true;},stop(at){this.stops.push(at);}};nodes.push(node);return node;}
  };
- const ctx=vm.createContext({window:{CupidStorage:{getItem:()=>null}},console:{log(){},warn(){},error(){}},setTimeout:fn=>{timers.push(fn);return timers.length;},clearTimeout(){}});
+ const ctx=vm.createContext({window:{CupidStorage:{getItem:()=>null}},navigator:{onLine:true},document:{visibilityState:'visible'},console:{log(){},warn(){},error(){}},setTimeout:fn=>{timers.push(fn);return timers.length;},clearTimeout(){}});
  vm.runInContext(read('assets/js/sound.js'),ctx);
  const sound=ctx.window.soundManager;sound.audioContext=context;sound._unlocked=true;
  return{sound,context,nodes,timers};
@@ -144,4 +144,27 @@ test('stale engine audio cues never fetch bgm/none or sfx/synth:* files',async()
  assert.deepEqual(fetched,[]);assert.equal(reports,0);
  await h.sound.playSfx('assets/audio/sfx/affinity_up.mp3');
  assert.deepEqual(fetched,['assets/audio/sfx/affinity_up.mp3']);
+});
+
+test('BGM recovery skips reporting pure transport drops while still reporting HTTP 404/500 (D1 7478)', async () => {
+ const h = soundHarness();
+ const reported = [];
+ h.sound._reportSoundLoadError = (err, p, once) => { reported.push({ message: err && err.message, p, once }); };
+ h.sound.currentBgmPath = 'assets/audio/bgm/intro.mp3';
+ h.sound._bgmRecoveryAttempts = 3;
+ h.sound._fetchAudioArrayBuffer = async () => { throw new TypeError('Load failed'); };
+ assert.equal(await h.sound._loadBuffer('assets/audio/bgm/intro.mp3', true), null);
+ assert.equal(reported.length, 0);
+
+ h.sound._bgmRecoveryAttempts = 3;
+ h.sound._fetchAudioArrayBuffer = async () => { throw new Error('HTTP 500'); };
+ assert.equal(await h.sound._loadBuffer('assets/audio/bgm/intro.mp3', true), null);
+ assert.equal(reported.length, 1);
+ assert.equal(reported[0].message, 'HTTP 500');
+
+ h.sound._reportedBgmFailurePath = '';
+ h.sound._fetchAudioArrayBuffer = async () => { throw new Error('HTTP 404'); };
+ assert.equal(await h.sound._loadBuffer('assets/audio/bgm/intro.mp3', true), null);
+ assert.equal(reported.length, 2);
+ assert.equal(reported[1].message, 'HTTP 404');
 });

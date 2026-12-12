@@ -200,17 +200,20 @@ class SoundManager {
 
     _isRetryableAudioError(error) {
         if (this._isAudioDecodeError(error)) return true;
-        const name = String(((error === null || error === void 0 ? void 0 : error.name)) || '');
+        if (this._isTransientAudioTransportError(error)) return true;
         const message = String(((error === null || error === void 0 ? void 0 : error.message)) || error || '');
-        if (name === 'AbortError' || name === 'NetworkError') return true;
-        if (name === 'TypeError'
-            && /load failed|failed to fetch|network request failed|fetch failed/i.test(message)) {
-            return true;
-        }
         const httpMatch = message.match(/^HTTP\s+(\d{3})$/i);
         if (!httpMatch) return false;
         const status = Number(httpMatch[1]);
         return status === 408 || status === 425 || status === 429 || status >= 500;
+    }
+
+    _isTransientAudioTransportError(error) {
+        const name = String(((error === null || error === void 0 ? void 0 : error.name)) || '');
+        const message = String(((error === null || error === void 0 ? void 0 : error.message)) || error || '');
+        if (name === 'AbortError' || name === 'NetworkError') return true;
+        return name === 'TypeError'
+            && /load failed|failed to fetch|network request failed|fetch failed/i.test(message);
     }
 
     _isAudioDecodeError(error) {
@@ -388,7 +391,11 @@ class SoundManager {
                     if (isBgm && this.currentBgmPath === path) {
                         const recoveryStatus = this._scheduleBgmRecovery(path, this._bgmLoop);
                         if (recoveryStatus === 'exhausted') {
-                            this._reportSoundLoadError(e, path, true);
+                            if (this._isTransientAudioTransportError(e)) {
+                                console.warn("SoundManager: BGM 네트워크 복구 한도 도달, 온라인/가시성 전환 대기 ->", path);
+                            } else {
+                                this._reportSoundLoadError(e, path, true);
+                            }
                         }
                     } else if (!isBgm) {
                         // One-shot SFX is optional. After the bounded retry
