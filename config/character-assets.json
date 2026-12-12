@@ -4035,8 +4035,8 @@
             "assets/images/characters/haeun_climax_06.png",
             "assets/characters/haeun/expressions/climax/06/sprite.png"
           ],
-          "bytes": 656866,
-          "sha256": "30009fa1850ca8910099217619b98409e1417fd06e2b2bf5d19a2b3cec17634a"
+          "bytes": 662517,
+          "sha256": "31b59ec05d3becf0a588328b0b68cf8d3988485287f70d13c243333e697d0010"
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/climax/06/sprite.webp",
@@ -4044,8 +4044,8 @@
             "assets/images/characters/haeun_climax_06.webp",
             "assets/characters/haeun/expressions/climax/06/sprite.webp"
           ],
-          "bytes": 83363,
-          "sha256": "068dc359797314d443c23a17cc654a34fe45dadd5b79a2e19055c368ae75d4e1"
+          "bytes": 86251,
+          "sha256": "d677677ff1b9f98e3897e5b0937eef40349af6a7e2d0365abae82d86a89df119"
         }
       }
     },

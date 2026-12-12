@@ -3431,21 +3431,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_climax_06": {
-    "version": "fd45a4697c67910b6b3e5ebb",
+    "version": "66c91191f815cee73cd86612",
     "files": [
       {
         "path": "assets/images/characters/haeun_climax_06.png",
-        "key": "images/21a56709e1c3238fdbae79eff1dc59256771dc7243255a38393053159eb85bdf.png",
-        "sha256": "21a56709e1c3238fdbae79eff1dc59256771dc7243255a38393053159eb85bdf",
-        "etag": "ac4e18b9c7b36926b7dd77a811459269",
-        "size": 656829
+        "key": "images/87b196238539d16cc23b21dacd10c8c275922a2f58e0f67312bd163218668a67.png",
+        "sha256": "87b196238539d16cc23b21dacd10c8c275922a2f58e0f67312bd163218668a67",
+        "etag": "bb871ef5c499b4720eef962dd301cb1e",
+        "size": 662480
       },
       {
         "path": "assets/images/characters/haeun_climax_06.webp",
-        "key": "images/6062d1e176110312397b9d591c0f46306553d264ecab78c2e456a18af5b250f6.webp",
-        "sha256": "6062d1e176110312397b9d591c0f46306553d264ecab78c2e456a18af5b250f6",
-        "etag": "b896f5f836fa6923576317cae4a39b8f",
-        "size": 83326
+        "key": "images/a281ab29dbf4b7164195e93ce9fa05f3ba7b684217bdda11a7a1c2661640be64.webp",
+        "sha256": "a281ab29dbf4b7164195e93ce9fa05f3ba7b684217bdda11a7a1c2661640be64",
+        "etag": "d427c96bad1e569704ba4501621c2b48",
+        "size": 86214
       }
     ]
   },
