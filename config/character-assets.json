@@ -2282,8 +2282,8 @@
             "assets/images/characters/dain_undressed_shy.png",
             "assets/characters/dain/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "51478b3cdad7c08e48e8efd2b0e98051915a30e76b2d1e45bfe0f79f6587289b",
-          "bytes": 693116
+          "sha256": "4a4deb189a8c9dd2b57c97b025e499c132de7c43a5be380b0b1aea6a08f2cf54",
+          "bytes": 760860
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/undressed_shy/01/sprite.webp",
@@ -2291,8 +2291,8 @@
             "assets/images/characters/dain_undressed_shy.webp",
             "assets/characters/dain/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "d6ae31d930d7898d94abd62096082b5b7a7a6a5fcbb3b1b968de9bf3215a9ea7",
-          "bytes": 96959
+          "sha256": "a9725cc9624a707544c903e1b9a043d01bce28f1558161552893b5fdbb5eb3d6",
+          "bytes": 104859
         }
       }
     },
@@ -10308,8 +10308,8 @@
             "assets/images/characters/nurse_undressed_shy.png",
             "assets/characters/nurse/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "afd9c33e24f62ae2150029ea0b2a732a887253f3e4ccc559449fd3562fd7dcae",
-          "bytes": 893526
+          "sha256": "f926cea8e19a14b83c02213bf44f6f5db8d9371f24d1b7d33eff21ca03996e2d",
+          "bytes": 975340
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/undressed_shy/01/sprite.webp",
@@ -10317,8 +10317,8 @@
             "assets/images/characters/nurse_undressed_shy.webp",
             "assets/characters/nurse/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "5a7b977ca17eceba02d0ee4e6b8c877cd92757456e429fa68d9bd47fbd3f1cb2",
-          "bytes": 113343
+          "sha256": "bde0ee676d8f9c9839a79119d4c220ec5be674e2e5caf5b9376ac460f6756c9c",
+          "bytes": 122955
         }
       }
     },
@@ -13789,8 +13789,8 @@
             "assets/images/characters/seyoun_undressed_shy.png",
             "assets/characters/seoyeon/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "8e58936026650ac6349d3648df7439cbc292294aab6a361a99691b75a6e252b1",
-          "bytes": 836857
+          "sha256": "4fcf20e355f016486b47f9d86cd76f975dacb931590fafac965eae8a274ede9d",
+          "bytes": 854532
         },
         "sprite.webp": {
           "source": "assets/characters/seoyeon/expressions/undressed_shy/01/sprite.webp",
@@ -13798,8 +13798,8 @@
             "assets/images/characters/seyoun_undressed_shy.webp",
             "assets/characters/seoyeon/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "eaf7de3b347d4e7611e17090987057e1ea5cbeb8eed0cd191b94473933fff886",
-          "bytes": 105639
+          "sha256": "595c35fbf6349f0e3513bbe7fb7e1bfd90e85ef0112c9649c5484ba1a4840cb1",
+          "bytes": 108875
         }
       }
     },
@@ -17388,8 +17388,8 @@
             "assets/images/characters/teacher_undressed_shy.png",
             "assets/characters/teacher/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "ea6e1f9ac4e9b8e712d1389adccdbc074f3de25744eb5ad06a475bf0a4b4a7b4",
-          "bytes": 3297561
+          "sha256": "e561fd35fe14e68d9eb5fe7940ea1fea3b3025d6fcec27ec280431d99e72365e",
+          "bytes": 3127883
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/undressed_shy/01/sprite.webp",
@@ -17397,8 +17397,8 @@
             "assets/images/characters/teacher_undressed_shy.webp",
             "assets/characters/teacher/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "f350aabffb7c134d46418bd6e5c5a0cdc309de073d61cbbdf7a7429a253d0412",
-          "bytes": 301631
+          "sha256": "79c4bf43df9f3ca93de5ff78976a2ddccc66214d9c3172b837b038177941c241",
+          "bytes": 281251
         }
       }
     },
