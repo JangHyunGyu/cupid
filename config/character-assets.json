@@ -4818,8 +4818,8 @@
             "assets/images/characters/haeun_kiss.png",
             "assets/characters/haeun/expressions/kiss/01/sprite.png"
           ],
-          "sha256": "da523b19f43f8011bc5ccf21e057298f47fade3dfb9d742e7601b669c8613702",
-          "bytes": 682169
+          "sha256": "933fa2019bf6175f157fb52b0b22e948929ffe9b22337bc64fa56b5de8b073bd",
+          "bytes": 526618
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/kiss/01/sprite.webp",
@@ -4827,8 +4827,8 @@
             "assets/images/characters/haeun_kiss.webp",
             "assets/characters/haeun/expressions/kiss/01/sprite.webp"
           ],
-          "sha256": "8e8b0d71e929fb2c30a6b009ec438c8bb7297d451416b6d5ee08ea693828713a",
-          "bytes": 84369
+          "sha256": "7334eba07528b0e401d7e4a51253acc91f7dc96118dc1cfa34e0615797457987",
+          "bytes": 65533
         }
       }
     },

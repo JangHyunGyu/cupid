@@ -1872,14 +1872,14 @@
       "backupKey": "objects/sources/dae208e7e009b9c08d84f25c561309693f5e56f00a4db9c9b871d4043d895f74.webp"
     },
     "assets/characters/haeun/expressions/kiss/01/sprite.png": {
-      "sha256": "da523b19f43f8011bc5ccf21e057298f47fade3dfb9d742e7601b669c8613702",
-      "bytes": 682169,
-      "backupKey": "objects/sources/da523b19f43f8011bc5ccf21e057298f47fade3dfb9d742e7601b669c8613702.png"
+      "sha256": "933fa2019bf6175f157fb52b0b22e948929ffe9b22337bc64fa56b5de8b073bd",
+      "bytes": 526618,
+      "backupKey": "objects/sources/933fa2019bf6175f157fb52b0b22e948929ffe9b22337bc64fa56b5de8b073bd.png"
     },
     "assets/characters/haeun/expressions/kiss/01/sprite.webp": {
-      "sha256": "8e8b0d71e929fb2c30a6b009ec438c8bb7297d451416b6d5ee08ea693828713a",
-      "bytes": 84369,
-      "backupKey": "objects/sources/8e8b0d71e929fb2c30a6b009ec438c8bb7297d451416b6d5ee08ea693828713a.webp"
+      "sha256": "7334eba07528b0e401d7e4a51253acc91f7dc96118dc1cfa34e0615797457987",
+      "bytes": 65533,
+      "backupKey": "objects/sources/7334eba07528b0e401d7e4a51253acc91f7dc96118dc1cfa34e0615797457987.webp"
     },
     "assets/characters/haeun/expressions/laugh/01/sprite.png": {
       "sha256": "fc542ac921514d590f1ca62c8447aa8ff5d168dce991b530f167b09fb768bb1f",
@@ -11265,14 +11265,14 @@
       "backupKey": "objects/sources/98d33e161fa374a2946aefbb3b84f4d974b0b4c3c96931813aba5131af663cdf.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_kiss.png": {
-      "sha256": "9f8ac7dae413b88dcbfca1d777528764a8ba84f1d6e8ae0dc25f11717b078d64",
-      "bytes": 682132,
-      "backupKey": "objects/sources/9f8ac7dae413b88dcbfca1d777528764a8ba84f1d6e8ae0dc25f11717b078d64.png"
+      "sha256": "13de125bc4d671ac3c83781972a05245ba9f3fd376f190b8c5ecd35bee49ed34",
+      "bytes": 526581,
+      "backupKey": "objects/sources/13de125bc4d671ac3c83781972a05245ba9f3fd376f190b8c5ecd35bee49ed34.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_kiss.webp": {
-      "sha256": "cbca2f9fae48b9dd9e018dcbbc2426659ee797fddd97c943c07e1212974eec0a",
-      "bytes": 84332,
-      "backupKey": "objects/sources/cbca2f9fae48b9dd9e018dcbbc2426659ee797fddd97c943c07e1212974eec0a.webp"
+      "sha256": "9b7278c4e0752a9bcfe1820a68d482d63d30925284fd05dec4437e7efc865e85",
+      "bytes": 65496,
+      "backupKey": "objects/sources/9b7278c4e0752a9bcfe1820a68d482d63d30925284fd05dec4437e7efc865e85.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_laugh.png": {
       "sha256": "4ee5e20d7f102e5952cf9a75f31e2d2aa77c63d25230cd2ed21f07a2670abb80",
