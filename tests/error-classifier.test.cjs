@@ -28,7 +28,10 @@ const cases = [
     ['TypeError', "Uncaught TypeError: Failed to construct 'URL': Invalid URL", 'at l (https://s3.amazonaws.com/rooklearn/46bb5b6851.js:28:566)', 'https://s3.amazonaws.com/rooklearn/46bb5b6851.js', 'external'],
     ['TypeError', "Cannot read properties of undefined (reading 'state')", 'at tick (https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fcupid.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FGameEngine.js:10:5)', 'https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fcupid.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FGameEngine.js', 'app'],
     ['UnhandledRejection', 'Invalid call to runtime.sendMessage(). Tab not found.', '', 'https://cupid.archerlab.dev/', 'external'],
-    ['UnhandledRejection', 'Invalid call to runtime.sendMessage(). Tab not found.', 'at /assets/js/modules/GameEngine.js:10', '/assets/js/modules/GameEngine.js', 'app']
+    ['UnhandledRejection', 'Invalid call to runtime.sendMessage(). Tab not found.', 'at /assets/js/modules/GameEngine.js:10', '/assets/js/modules/GameEngine.js', 'app'],
+    ['Error', "[app:Error] Client can't handle this message.{\n    fun = getElementHidingCountForiOS;\n}", '@https://cupid.archerlab.dev/assets/js/error-reporter.js:818:84\n@user-script:1:26:34', 'https://cupid.archerlab.dev/seo/galgame-zaixian-wan', 'external'],
+    ['Error', 'Some userscript warning', '@https://cupid.archerlab.dev/assets/js/error-reporter.js:818:84\n@user-script:1:10:5', 'https://cupid.archerlab.dev/', 'external'],
+    ['Error', 'Real app console failure', '@https://cupid.archerlab.dev/assets/js/error-reporter.js:818:84\n@https://cupid.archerlab.dev/assets/js/modules/GameEngine.js:120:9', 'https://cupid.archerlab.dev/game.html', 'app']
 ];
 
 test('browser reporters and loader fallbacks classify the same corpus identically', () => {

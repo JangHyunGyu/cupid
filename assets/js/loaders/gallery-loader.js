@@ -36,12 +36,16 @@
         var trace = String(stack || '');
         var src = String(source || '');
         var text = [msg, trace, src].join('\n');
-        var appStack = /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(trace + '\n' + src);
-        var decodedTrace = decodeProxyText(trace + '\n' + src);
+        var effectiveTrace = trace.replace(/[^\n]*assets\/js\/error-reporter\.js[^\n]*/gi, '');
+        var effectiveSrc = /assets\/js\/error-reporter\.js/i.test(src) ? '' : src;
+        var appStack = /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(effectiveTrace + '\n' + effectiveSrc);
+        var decodedTrace = decodeProxyText(effectiveTrace + '\n' + effectiveSrc);
         var decodedAppStack = appStack || /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(decodedTrace);
         if (profile === 'worker' && type === 'UnhandledRejection'
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
+        if (!appStack && (/(?:^|[\s@(/])user-script:/i.test(trace + '\n' + src)
+            || (/Client can't handle this message\./i.test(msg) && /getElementHidingCountForiOS/i.test(msg)))) return 'external';
         if (/^Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/i.test(msg)
             && !appStack && !trace.replace(/^\s+|\s+$/g, '')) return 'external';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
@@ -259,7 +263,7 @@ window.__cupidShowGalleryLoadError = function() {
     if (window.CupidRuntimeSupport && !window.CupidRuntimeSupport.supported) return;
     if (window.CupidGalleryLoaderReady) return;
     const basePath = 'assets/js/';
-    const version = '2.9.410';
+    const version = '2.9.411';
     const LOAD_RETRIES = 3;
     const recoveryKey = 'cupid-gallery-load-recovery:' + window.location.pathname;
 

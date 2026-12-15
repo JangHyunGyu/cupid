@@ -507,9 +507,11 @@ if (koIndex) {
 // ===== 13-2. HTML Structure Sync (KO 기준 핵심 HTML 요소가 다른 언어에도 존재하는지) =====
 for (const file of htmlFiles.filter(f => /^index(?:-(?:zh-tw|en|es|ja|fr|de|pt|zh))?\.html$/.test(f.name))) {
     const earlyContactHandlerIndex = file.content.indexOf('window.openContactModal = function');
+    const earlyInstallHandlerIndex = file.content.indexOf('window.installApp = function');
     const gameLoaderIndex = file.content.indexOf('data-cupid-entry-script="true"');
-    if (earlyContactHandlerIndex < 0 || gameLoaderIndex < 0 || earlyContactHandlerIndex > gameLoaderIndex) {
-        errors.push('[LANDING_CONTROLS] ' + file.name + ': contact modal handlers must be defined before the blocking game loader');
+    if (earlyContactHandlerIndex < 0 || earlyInstallHandlerIndex < 0 || gameLoaderIndex < 0
+        || earlyContactHandlerIndex > gameLoaderIndex || earlyInstallHandlerIndex > gameLoaderIndex) {
+        errors.push('[LANDING_CONTROLS] ' + file.name + ': contact/install modal handlers must be defined before the blocking game loader');
     }
 }
 

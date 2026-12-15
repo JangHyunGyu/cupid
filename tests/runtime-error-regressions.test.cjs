@@ -535,3 +535,17 @@ test('gallery and index pages define toggleLangCombo before onclick without dupl
         }
     }
 });
+
+test('all index pages define window.installApp before onclick and before game-loader without duplicates', () => {
+    const langs = ['', '-en', '-es', '-ja', '-fr', '-de', '-pt', '-zh', '-zh-tw'];
+    for (const suffix of langs) {
+        const rel = `index${suffix}.html`;
+        const html = read(rel);
+        assert.equal((html.match(/window\.installApp\s*=\s*function/g) || []).length, 1, `${rel}: expected single early window.installApp`);
+        assert.equal((html.match(/function\s+installApp\s*\(/g) || []).length, 0, `${rel}: expected no duplicate bottom installApp definition`);
+        const defIdx = html.indexOf('window.installApp = function');
+        const loaderIdx = html.indexOf('data-cupid-entry-script="true"');
+        const clickIdx = html.indexOf('onclick="installApp()"');
+        assert.ok(defIdx >= 0 && loaderIdx > defIdx && clickIdx > defIdx, `${rel}: installApp must load before game-loader and onclick`);
+    }
+});
