@@ -3,7 +3,7 @@
   "verified": true,
   "method": "R2 full read-back SHA-256",
   "manifests": {
-    "config/image-sources.json": "b6d5b133b87faf42fc025c464f8e3a4b425a449cbdd07b9576581401f43b4314",
+    "config/image-sources.json": "627784e0567d298b93a8fb77f0b87ffc85975002c9dcf2533965f736d83a420d",
     "config/public-images.json": "b03fbd1762a140cd8fbb5bc2aeacf945a53e0fc7ea97715ab64832ebd16aea68"
   }
 }

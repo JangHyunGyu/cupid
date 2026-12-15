@@ -3657,8 +3657,8 @@
             "assets/images/characters/haeun_afterglow.png",
             "assets/characters/haeun/expressions/afterglow/01/sprite.png"
           ],
-          "sha256": "24618d901e6239dc860aefa8fffda23c87564c7b659cec9eed6a9025a8efaa9c",
-          "bytes": 630396
+          "sha256": "9846056de4a910544d4fadf586ee3c9c838c79f093a5f3a4ec7837f8ca843aff",
+          "bytes": 2252628
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/afterglow/01/sprite.webp",
@@ -3666,8 +3666,8 @@
             "assets/images/characters/haeun_afterglow.webp",
             "assets/characters/haeun/expressions/afterglow/01/sprite.webp"
           ],
-          "sha256": "52c259b370f9aaa461f72457077aaf9d06c3e0055ac3f5acd37d0e1b3e68e15f",
-          "bytes": 76129
+          "sha256": "540d084c9649ea2cb5184b6f9702d7334018a5fca4f8fd4f54878ca9ded8635f",
+          "bytes": 206483
         }
       }
     },
@@ -3738,8 +3738,8 @@
             "assets/images/characters/haeun_awkward.png",
             "assets/characters/haeun/expressions/awkward/01/sprite.png"
           ],
-          "sha256": "006ff22ca65c649066e919a8b690a28b8f4537dc2669c120e0c03763e6b57a70",
-          "bytes": 633830
+          "sha256": "bb2a84ca66a6b131153290715580322b0c721034ae3bc43f01aa5771ac92aa22",
+          "bytes": 2252309
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/awkward/01/sprite.webp",
@@ -3747,8 +3747,8 @@
             "assets/images/characters/haeun_awkward.webp",
             "assets/characters/haeun/expressions/awkward/01/sprite.webp"
           ],
-          "sha256": "9a1702a8e2aeedbde84e3501880efc10cd375c992b35623a994d060786165db7",
-          "bytes": 81321
+          "sha256": "547957542c2e4d18446bd93d9a9a168f020209cfe536450fab4df77e63764cb6",
+          "bytes": 212991
         }
       }
     },
@@ -3765,8 +3765,8 @@
             "assets/images/characters/haeun_begging_lust.png",
             "assets/characters/haeun/expressions/begging_lust/01/sprite.png"
           ],
-          "sha256": "225bd553ad662a68df255b4c4515c6524ff1bbeed54bef537ffe6be164e1d900",
-          "bytes": 616371
+          "sha256": "346dddc216d4be651678ef9bf399cc16fda23ab623d7491faa0a8d392cb233f9",
+          "bytes": 2170204
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/begging_lust/01/sprite.webp",
@@ -3774,8 +3774,8 @@
             "assets/images/characters/haeun_begging_lust.webp",
             "assets/characters/haeun/expressions/begging_lust/01/sprite.webp"
           ],
-          "sha256": "08cded422a8f3057ac5322069457c4d993abd04bc03252633b2dfc6a3f35c21d",
-          "bytes": 74865
+          "sha256": "f3bb745e87bec2889255e7fba02b0e4589f7b0d4bf12fef8cf33a1fbf64c0393",
+          "bytes": 207751
         }
       }
     },
@@ -3846,8 +3846,8 @@
             "assets/images/characters/haeun_breathless_kiss.png",
             "assets/characters/haeun/expressions/breathless_kiss/01/sprite.png"
           ],
-          "sha256": "93fc8a5bcb0d0c12bdd86db2a1399762a3964e1c00670ab681b9f43718549ad2",
-          "bytes": 672314
+          "sha256": "a1a13d9340956e38425c197b1c9cf269df30c867e9fbeddeeaa3ea284f20f0d1",
+          "bytes": 2431304
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/breathless_kiss/01/sprite.webp",
@@ -3855,8 +3855,8 @@
             "assets/images/characters/haeun_breathless_kiss.webp",
             "assets/characters/haeun/expressions/breathless_kiss/01/sprite.webp"
           ],
-          "sha256": "445659ffa9adae2bc504affcbd177124d019d19e7b1120644264013abbda2f0f",
-          "bytes": 89765
+          "sha256": "cd884041469bf4d214710cb06d187486b6ac24c4166a2700b6a6245ef20616f7",
+          "bytes": 245351
         }
       }
     },
@@ -4305,8 +4305,8 @@
             "assets/images/characters/haeun_disgusted.png",
             "assets/characters/haeun/expressions/disgusted/01/sprite.png"
           ],
-          "sha256": "df7fa96b9f249ddfe5010b4beb3c21aa73097ac5684cd8d8c51904ed2bec64f3",
-          "bytes": 573014
+          "sha256": "d17275e71d57a773e14c1c6e74d2efbc8f997f94899cfe8405b46f7cbc7493ee",
+          "bytes": 2080638
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/disgusted/01/sprite.webp",
@@ -4314,8 +4314,8 @@
             "assets/images/characters/haeun_disgusted.webp",
             "assets/characters/haeun/expressions/disgusted/01/sprite.webp"
           ],
-          "sha256": "045f3f139e4230e8e8bc1ab7cdc02fd8160f228118eb273ff600180cc403a48b",
-          "bytes": 69783
+          "sha256": "04e6380448125a9e208a9d5e3bd69fde0425c192f5ab10525c342853fb8f799f",
+          "bytes": 188965
         }
       }
     },
@@ -4467,8 +4467,8 @@
             "assets/images/characters/haeun_exhausted.png",
             "assets/characters/haeun/expressions/exhausted/01/sprite.png"
           ],
-          "sha256": "33f82d66c640e0ee352c7386b195f6ddc57a98b58f1d855f5ffc5d2ef5bb762c",
-          "bytes": 611881
+          "sha256": "50afdae8e1bd2d245db7bc701da51dfcb0da655baf362f7596da8426631429fc",
+          "bytes": 2160926
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/exhausted/01/sprite.webp",
@@ -4476,8 +4476,8 @@
             "assets/images/characters/haeun_exhausted.webp",
             "assets/characters/haeun/expressions/exhausted/01/sprite.webp"
           ],
-          "sha256": "d72dd42a4042ffcabacb18616274b6b86eb2cffc46bc09bb52cda545d3bf1cc9",
-          "bytes": 74973
+          "sha256": "f9f15e15771dd26512ff370b89ef37693c1a3cecb253be34915758b7e9cfcf93",
+          "bytes": 209329
         }
       }
     },
@@ -4575,8 +4575,8 @@
             "assets/images/characters/haeun_flushed_02.png",
             "assets/characters/haeun/expressions/flushed/02/sprite.png"
           ],
-          "sha256": "8e26e3eff60d4ba02ba82926b603bef1c2c1fff966cfc5c78497898c8f186bb2",
-          "bytes": 569781
+          "sha256": "61684a1d9ce0e7eacf6e648a83061a8439db50d307feec3387f8c41276c89fc9",
+          "bytes": 2065095
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/flushed/02/sprite.webp",
@@ -4584,8 +4584,8 @@
             "assets/images/characters/haeun_flushed_02.webp",
             "assets/characters/haeun/expressions/flushed/02/sprite.webp"
           ],
-          "sha256": "693ee81dd4662da8535782732244eb8f17615a29c7b91d19344f49c2e8afd138",
-          "bytes": 72963
+          "sha256": "8d31197970f3605fe0bccc3769b79c0f97a71c92a556af96651addaab3591230",
+          "bytes": 209029
         }
       }
     },
@@ -4602,8 +4602,8 @@
             "assets/images/characters/haeun_flushed_03.png",
             "assets/characters/haeun/expressions/flushed/03/sprite.png"
           ],
-          "sha256": "211e7152598760d8fbd7bf800a1f3712004bd8c7b9a49095e583ae5520623a90",
-          "bytes": 650665
+          "sha256": "fddc0d9c687a52a5178e478aa5f27ad556fc06a54d6083f12b07ae5b23fd02c0",
+          "bytes": 3500850
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/flushed/03/sprite.webp",
@@ -4611,8 +4611,8 @@
             "assets/images/characters/haeun_flushed_03.webp",
             "assets/characters/haeun/expressions/flushed/03/sprite.webp"
           ],
-          "sha256": "517ff5dcab4e1502d88c09a42742ecd871b86248894135a9fa9716b074beb7ec",
-          "bytes": 85375
+          "sha256": "ca71f7a250d36546901270fd373194bac679d64751374b7b277b721e473d083f",
+          "bytes": 2574437
         }
       }
     },
@@ -4899,8 +4899,8 @@
             "assets/images/characters/haeun_messy_afterglow.png",
             "assets/characters/haeun/expressions/messy_afterglow/01/sprite.png"
           ],
-          "sha256": "0947e1887889f3461c75e8923c15b76c3ca6604f1e62c63ee40474f16a995cd0",
-          "bytes": 689948
+          "sha256": "cef7210d244c8f1cb36ed278ae9e71670dda7d2d1543c1dfc5c3f92d2f720713",
+          "bytes": 2368209
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/messy_afterglow/01/sprite.webp",
@@ -4908,8 +4908,8 @@
             "assets/images/characters/haeun_messy_afterglow.webp",
             "assets/characters/haeun/expressions/messy_afterglow/01/sprite.webp"
           ],
-          "sha256": "db55b06ea296c5eb542b3f1fe367b5c42ab087cef958af8fd6f0b582f8d68ff0",
-          "bytes": 90045
+          "sha256": "e3b2c76e033db013dc0278ef6bbf195f8a27baf19db2c9e2b445e834c7770e5d",
+          "bytes": 231909
         }
       }
     },
@@ -4953,8 +4953,8 @@
             "assets/images/characters/haeun_obsessed.png",
             "assets/characters/haeun/expressions/obsessed/01/sprite.png"
           ],
-          "sha256": "5da6b58ed6a837dcdc8a2eb02fe9f3f55095ea42039424c0ed1e932e368a695c",
-          "bytes": 664847
+          "sha256": "1cdb8efa9b1927fd6875a2fbb3bc1fe02a027a56baeed87ca78f3e8c1eabd316",
+          "bytes": 2339758
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/obsessed/01/sprite.webp",
@@ -4962,8 +4962,8 @@
             "assets/images/characters/haeun_obsessed.webp",
             "assets/characters/haeun/expressions/obsessed/01/sprite.webp"
           ],
-          "sha256": "e9024d5525dbb0472b2275a254aec540f2eb441953c1710f4689a59ecef4afc1",
-          "bytes": 87635
+          "sha256": "74549b8174e2f52aab4685769a3a19c61a964c91b2e867628ab83aa5cdd03af7",
+          "bytes": 226509
         }
       }
     },
@@ -5034,8 +5034,8 @@
             "assets/images/characters/haeun_pain.png",
             "assets/characters/haeun/expressions/pain/01/sprite.png"
           ],
-          "sha256": "89704e2ac303803a7bcf50fd0dbd9978ca963819834383286bf95f51d880ee9c",
-          "bytes": 576986
+          "sha256": "f6ae245d0f015a694bacce3267d64b0fa74a19853a0fc52220c56cc88a6ca5f8",
+          "bytes": 2061918
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/pain/01/sprite.webp",
@@ -5043,8 +5043,8 @@
             "assets/images/characters/haeun_pain.webp",
             "assets/characters/haeun/expressions/pain/01/sprite.webp"
           ],
-          "sha256": "0306b9058383e23262422c62f4be97a9a1171d26b7c8eb6346ace63e6df2b027",
-          "bytes": 68763
+          "sha256": "c7a2570d1a3b9e2d52c209f996ee5d7164d4bd4e296acaa9101a0351422610ec",
+          "bytes": 190051
         }
       }
     },
@@ -5277,8 +5277,8 @@
             "assets/images/characters/haeun_secret_enduring.png",
             "assets/characters/haeun/expressions/secret_enduring/01/sprite.png"
           ],
-          "sha256": "833258ff58d5d8fc30c1295029943de514083e95b0ceaf608cf639c425f03544",
-          "bytes": 653144
+          "sha256": "92761112b2606d2e2b0caa43cd9975b005af17eb060a5d29544ddc64f03fc954",
+          "bytes": 2279435
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/secret_enduring/01/sprite.webp",
@@ -5286,8 +5286,8 @@
             "assets/images/characters/haeun_secret_enduring.webp",
             "assets/characters/haeun/expressions/secret_enduring/01/sprite.webp"
           ],
-          "sha256": "885f744ee0f9f010b312a7ca9776f33a7ae446f2c38e31eeeefa4ebde488d74f",
-          "bytes": 84563
+          "sha256": "ec108c1592aa715b66b663fa070c1560925dffd87588d5331fd0a5d57efb283a",
+          "bytes": 220485
         }
       }
     },
@@ -5304,8 +5304,8 @@
             "assets/images/characters/haeun_seductive.png",
             "assets/characters/haeun/expressions/seductive/01/sprite.png"
           ],
-          "sha256": "64609bc23ec2ce490d1575a80a0521f05ad4caa5186bec81455cfebf40f9b766",
-          "bytes": 622699
+          "sha256": "a9cd13a82f6c2e7f74f6aac2f63085916158c8620b27eabdef855ddca8945070",
+          "bytes": 2275500
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/seductive/01/sprite.webp",
@@ -5313,8 +5313,8 @@
             "assets/images/characters/haeun_seductive.webp",
             "assets/characters/haeun/expressions/seductive/01/sprite.webp"
           ],
-          "sha256": "675fccf151e5a9d728f605230cbd05d822d07fb69d509c2de69f6e4d4bf09521",
-          "bytes": 81217
+          "sha256": "d0f496b956b98c4db7d155d308f60fc60c29243154047a296f6f03dad0de2708",
+          "bytes": 221619
         }
       }
     },
@@ -5601,8 +5601,8 @@
             "assets/images/characters/haeun_suspicious.png",
             "assets/characters/haeun/expressions/suspicious/01/sprite.png"
           ],
-          "sha256": "71bc005f051811405181bc7a9e2afc343db88e057ad7a2ae11625bbcc93ffcc1",
-          "bytes": 642647
+          "sha256": "b64d43f1f4cab1db69d23a69476cb21d6623570ca40304f56bbea0988a0696f7",
+          "bytes": 2279210
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/suspicious/01/sprite.webp",
@@ -5610,8 +5610,8 @@
             "assets/images/characters/haeun_suspicious.webp",
             "assets/characters/haeun/expressions/suspicious/01/sprite.webp"
           ],
-          "sha256": "adc138176735275ad9d5a0cc48f6a01c8c56ae495358fccb17b9abac4fab6df6",
-          "bytes": 83023
+          "sha256": "c76dd086516f3bee08bd68cc2861928a687537fcbae861277f542e753825b7e0",
+          "bytes": 220465
         }
       }
     },
@@ -5682,8 +5682,8 @@
             "assets/images/characters/haeun_tipsy.png",
             "assets/characters/haeun/expressions/tipsy/01/sprite.png"
           ],
-          "sha256": "9666a41d62cea82d44a4158544788638845edb85a04032f5aaa3c1111a603ef0",
-          "bytes": 672881
+          "sha256": "7229a217cecbbf81bf886795043eaa73c0ec9f5b060a45151bb73c6509fe809d",
+          "bytes": 2357933
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/tipsy/01/sprite.webp",
@@ -5691,8 +5691,8 @@
             "assets/images/characters/haeun_tipsy.webp",
             "assets/characters/haeun/expressions/tipsy/01/sprite.webp"
           ],
-          "sha256": "9f408e94ec8fb965d673a8dc69522b98ff169047017a11df45b56ecea51a9ad1",
-          "bytes": 87119
+          "sha256": "be92ed97b5641d106205fbe49b309b3e100d2f22de23b150d71ec732f2f826ff",
+          "bytes": 227611
         }
       }
     },
