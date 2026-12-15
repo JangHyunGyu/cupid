@@ -2108,6 +2108,8 @@ class FreeTalkSystem {
                         characterId: charKey,
                         affinityContext: { [charKey]: { score: this.stateManager.getAffinity(charKey), locked: scene.affinityLocked === true,
                             nonRomance: charKey === 'Haeun' && scene.haeunRomance !== true,
+                            ...(_sceneDialogue.romanticInterlude ? { romanticInterlude: true } : {}),
+                            ...(_isDatingCurrentForBoundary && !(charKey === 'Haeun' && scene.haeunRomance !== true) ? { establishedRelationship: true } : {}),
                             ...(charKey === 'Haeun' && scene.affinityLocked !== true ? { storyCareAnchor: true } : {}) } },
                         chatLogContext: { sessionId: requestSceneId || '', conversationDay: effectiveConversationDay },
                         roleplaySurface: "game",
@@ -2991,11 +2993,19 @@ window.saveCupidChatLog({
                 body: JSON.stringify({
                     messages: optimized,
                     characterId: 'group',
-                    affinityContext: Object.fromEntries(this.groupParticipants.map(item => [item.id, {
-                        score: this.stateManager.getAffinity(item.id), locked: scene.affinityLocked === true,
-                        nonRomance: item.id === 'Haeun' && scene.haeunRomance !== true,
-                        ...(item.id === 'Haeun' && scene.affinityLocked !== true ? { storyCareAnchor: true } : {})
-                    }])),
+                    affinityContext: Object.fromEntries(this.groupParticipants.map(item => {
+                        const nonRomance = item.id === 'Haeun' && scene.haeunRomance !== true;
+                        const isDatingItem = Boolean(
+                            this.stateManager.getFlag(`isDating_${item.id}`)
+                            || (item.name && this.stateManager.getFlag(`isDating_${item.name}`))
+                        );
+                        return [item.id, {
+                            score: this.stateManager.getAffinity(item.id), locked: scene.affinityLocked === true,
+                            nonRomance,
+                            ...(isDatingItem && !nonRomance ? { establishedRelationship: true } : {}),
+                            ...(item.id === 'Haeun' && scene.affinityLocked !== true ? { storyCareAnchor: true } : {})
+                        }];
+                    })),
                     chatLogContext: { sessionId: requestSceneId || '', conversationDay: effectiveConversationDay },
                     roleplaySurface: 'game',
                     requestType: 'character',

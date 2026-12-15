@@ -1270,7 +1270,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
                     body: JSON.stringify({
                         messages,
                         characterId: requestCharId || '',
-                        affinityContext: { [requestCharId]: { score: _currentAffinity } },
+                        affinityContext: { [requestCharId]: { score: _currentAffinity, establishedRelationship: true } },
                         chatLogContext: { sessionId: 'gallery-freetalk' },
                         roleplaySurface: 'gallery',
                         requestType: 'character',

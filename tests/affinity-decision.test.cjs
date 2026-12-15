@@ -31,3 +31,11 @@ test('shared-server attribution correction survives the Cupid request and respon
  assert.equal(core.decisionAffinityValue(normalized),0,'use corrected score, never the proposed penalty');
  assert.equal(result.affinityDecision.evaluations[0].proposedDelta,-10,'retain cause audit separately');
 });
+
+test('Cupid client forwards romanticInterlude and establishedRelationship in affinityContext for story and gallery turns',()=>{
+ const main=fs.readFileSync(require.resolve('../assets/js/modules/FreeTalkSystem.js'),'utf8');
+ const gallery=fs.readFileSync(require.resolve('../assets/js/gallery-freetalk.js'),'utf8');
+ assert.match(main,/romanticInterlude:\s*true/);
+ assert.match(main,/establishedRelationship:\s*true/);
+ assert.match(gallery,/establishedRelationship:\s*true/);
+});

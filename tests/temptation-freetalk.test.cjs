@@ -287,3 +287,13 @@ test('confrontation history and relationship status change only the live prompt 
         assert.equal(context._getGroupChoiceState({groupChoiceState:'Fixed social context'},lang), 'Fixed social context');
     }
 });
+
+test('1:1, group, and gallery affinityContext forward romanticInterlude and establishedRelationship cleanly', () => {
+    const ftsSource = read('assets/js/modules/FreeTalkSystem.js');
+    assert.match(ftsSource, /_sceneDialogue\.romanticInterlude \? \{ romanticInterlude: true \} : \{\}/);
+    assert.match(ftsSource, /_isDatingCurrentForBoundary && !\(charKey === 'Haeun' && scene\.haeunRomance !== true\) \? \{ establishedRelationship: true \} : \{\}/);
+    assert.match(ftsSource, /isDatingItem && !nonRomance \? \{ establishedRelationship: true \} : \{\}/);
+
+    const gftSource = read('assets/js/gallery-freetalk.js');
+    assert.match(gftSource, /affinityContext:\s*\{\s*\[requestCharId\]:\s*\{\s*score:\s*_currentAffinity,\s*establishedRelationship:\s*true\s*\}\s*\}/);
+});
