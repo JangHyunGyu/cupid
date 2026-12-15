@@ -5710,14 +5710,14 @@
       "backupKey": "objects/sources/9e57853f08da5c79b1b0e12314c6d2fcfe801a64d617d82c4cd13c17fbc8f2a7.webp"
     },
     "assets/characters/teacher/expressions/cry/01/sprite.png": {
-      "sha256": "ff170ce9bd1b5bea6421249b23d70fedd17e5bf3ae9250497888d8b94a6369f5",
-      "bytes": 1342042,
-      "backupKey": "objects/sources/ff170ce9bd1b5bea6421249b23d70fedd17e5bf3ae9250497888d8b94a6369f5.png"
+      "sha256": "f16f73cc2c037df8266e3b36e3715e7f967bdc1a6bab0cc0bcb6b29dacf92937",
+      "bytes": 2899969,
+      "backupKey": "objects/sources/f16f73cc2c037df8266e3b36e3715e7f967bdc1a6bab0cc0bcb6b29dacf92937.png"
     },
     "assets/characters/teacher/expressions/cry/01/sprite.webp": {
-      "sha256": "b584c0bc7f96b4bafa2cd84389ba9a1ec29257b7e74e99055c784385102266d2",
-      "bytes": 145005,
-      "backupKey": "objects/sources/b584c0bc7f96b4bafa2cd84389ba9a1ec29257b7e74e99055c784385102266d2.webp"
+      "sha256": "1456fad7dd71393ec24a6233ee653a99e31cd879e5ba654beb23679c6860ae49",
+      "bytes": 280033,
+      "backupKey": "objects/sources/1456fad7dd71393ec24a6233ee653a99e31cd879e5ba654beb23679c6860ae49.webp"
     },
     "assets/characters/teacher/expressions/dazed/01/sprite.png": {
       "sha256": "9e815257eb54cc8eb6d67d6be33cc20b8e2203e34e6771e38af2c6d6d405810e",
@@ -15075,14 +15075,14 @@
       "backupKey": "objects/sources/b394c81da2f5110fee903b9dbff44acf592c92f308f0be126d316e619358d264.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_cry.png": {
-      "sha256": "a66df1d3226470182e543a3f5503d69444f8b836043130628e592b5e1e9b0d57",
-      "bytes": 1342005,
-      "backupKey": "objects/sources/a66df1d3226470182e543a3f5503d69444f8b836043130628e592b5e1e9b0d57.png"
+      "sha256": "c60c3d1889c4b51dced3ab92c4b6033cc5c44e379cbb4a328dc2484e6f7927e9",
+      "bytes": 2899932,
+      "backupKey": "objects/sources/c60c3d1889c4b51dced3ab92c4b6033cc5c44e379cbb4a328dc2484e6f7927e9.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_cry.webp": {
-      "sha256": "8948fc40aafa241d9c25ccd6daeae5d3ff861a0d107a308f70bccfec1c35eddb",
-      "bytes": 144968,
-      "backupKey": "objects/sources/8948fc40aafa241d9c25ccd6daeae5d3ff861a0d107a308f70bccfec1c35eddb.webp"
+      "sha256": "9105800260b47694f57851cccbc3fa68d930f94ee8578231249485c4980720a8",
+      "bytes": 279996,
+      "backupKey": "objects/sources/9105800260b47694f57851cccbc3fa68d930f94ee8578231249485c4980720a8.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_dazed.png": {
       "sha256": "5ee0880587dd9c79eec8e5577967d6f4369fbaf0d37e4bb35473371966bf4907",

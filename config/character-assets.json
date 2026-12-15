@@ -15822,8 +15822,8 @@
             "assets/images/characters/teacher_cry.png",
             "assets/characters/teacher/expressions/cry/01/sprite.png"
           ],
-          "sha256": "ff170ce9bd1b5bea6421249b23d70fedd17e5bf3ae9250497888d8b94a6369f5",
-          "bytes": 1342042
+          "sha256": "f16f73cc2c037df8266e3b36e3715e7f967bdc1a6bab0cc0bcb6b29dacf92937",
+          "bytes": 2899969
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/cry/01/sprite.webp",
@@ -15831,8 +15831,8 @@
             "assets/images/characters/teacher_cry.webp",
             "assets/characters/teacher/expressions/cry/01/sprite.webp"
           ],
-          "sha256": "b584c0bc7f96b4bafa2cd84389ba9a1ec29257b7e74e99055c784385102266d2",
-          "bytes": 145005
+          "sha256": "1456fad7dd71393ec24a6233ee653a99e31cd879e5ba654beb23679c6860ae49",
+          "bytes": 280033
         }
       }
     },

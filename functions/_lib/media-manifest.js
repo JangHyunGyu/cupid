@@ -11559,21 +11559,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_cry": {
-    "version": "ca2cfe4e0b7886da1ecb2b5d",
+    "version": "a25908e22157f18eb492af0d",
     "files": [
       {
         "path": "assets/images/characters/teacher_cry.png",
-        "key": "images/a66df1d3226470182e543a3f5503d69444f8b836043130628e592b5e1e9b0d57.png",
-        "sha256": "a66df1d3226470182e543a3f5503d69444f8b836043130628e592b5e1e9b0d57",
-        "etag": "a744475086f835cd3d46b31ddabc863c",
-        "size": 1342005
+        "key": "images/c60c3d1889c4b51dced3ab92c4b6033cc5c44e379cbb4a328dc2484e6f7927e9.png",
+        "sha256": "c60c3d1889c4b51dced3ab92c4b6033cc5c44e379cbb4a328dc2484e6f7927e9",
+        "etag": "0214d67ab944dbd03eb2a9c4d515dd73",
+        "size": 2899932
       },
       {
         "path": "assets/images/characters/teacher_cry.webp",
-        "key": "images/8948fc40aafa241d9c25ccd6daeae5d3ff861a0d107a308f70bccfec1c35eddb.webp",
-        "sha256": "8948fc40aafa241d9c25ccd6daeae5d3ff861a0d107a308f70bccfec1c35eddb",
-        "etag": "a7229418602638836f97af1bfdc7a2bf",
-        "size": 144968
+        "key": "images/9105800260b47694f57851cccbc3fa68d930f94ee8578231249485c4980720a8.webp",
+        "sha256": "9105800260b47694f57851cccbc3fa68d930f94ee8578231249485c4980720a8",
+        "etag": "792d2658c0ed471864ba2818a14b4328",
+        "size": 279996
       }
     ]
   },

@@ -8183,18 +8183,18 @@
     "size": 152984
   },
   "assets/images/characters/teacher_cry.png": {
-    "sourceHash": "ff170ce9bd1b5bea6421249b23d70fedd17e5bf3ae9250497888d8b94a6369f5",
-    "key": "images/a66df1d3226470182e543a3f5503d69444f8b836043130628e592b5e1e9b0d57.png",
-    "sha256": "a66df1d3226470182e543a3f5503d69444f8b836043130628e592b5e1e9b0d57",
-    "etag": "a744475086f835cd3d46b31ddabc863c",
-    "size": 1342005
+    "sourceHash": "f16f73cc2c037df8266e3b36e3715e7f967bdc1a6bab0cc0bcb6b29dacf92937",
+    "key": "images/c60c3d1889c4b51dced3ab92c4b6033cc5c44e379cbb4a328dc2484e6f7927e9.png",
+    "sha256": "c60c3d1889c4b51dced3ab92c4b6033cc5c44e379cbb4a328dc2484e6f7927e9",
+    "etag": "0214d67ab944dbd03eb2a9c4d515dd73",
+    "size": 2899932
   },
   "assets/images/characters/teacher_cry.webp": {
-    "sourceHash": "b584c0bc7f96b4bafa2cd84389ba9a1ec29257b7e74e99055c784385102266d2",
-    "key": "images/8948fc40aafa241d9c25ccd6daeae5d3ff861a0d107a308f70bccfec1c35eddb.webp",
-    "sha256": "8948fc40aafa241d9c25ccd6daeae5d3ff861a0d107a308f70bccfec1c35eddb",
-    "etag": "a7229418602638836f97af1bfdc7a2bf",
-    "size": 144968
+    "sourceHash": "1456fad7dd71393ec24a6233ee653a99e31cd879e5ba654beb23679c6860ae49",
+    "key": "images/9105800260b47694f57851cccbc3fa68d930f94ee8578231249485c4980720a8.webp",
+    "sha256": "9105800260b47694f57851cccbc3fa68d930f94ee8578231249485c4980720a8",
+    "etag": "792d2658c0ed471864ba2818a14b4328",
+    "size": 279996
   },
   "assets/images/characters/teacher_dazed.png": {
     "sourceHash": "9e815257eb54cc8eb6d67d6be33cc20b8e2203e34e6771e38af2c6d6d405810e",
