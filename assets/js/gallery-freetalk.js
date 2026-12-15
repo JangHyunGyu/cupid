@@ -1124,11 +1124,29 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             let _streamingStarted = false;
             this._streamedExpressionKeys = new Set();
             const expressionChoices = (() => {
+                var __oc_gft0;
                 const excluded = new Set(GalleryFreeTalkCore.NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS || ['bikini']);
+                const visibleExprMap = typeof window.getCharacterExpressionSet === 'function'
+                    ? window.getCharacterExpressionSet(requestCharKey || requestCharId, pendingCharName)
+                    : null;
+                const activePortrait = (((__oc_gft0 = window.getCupidChatAvatarAsset) === null || __oc_gft0 === void 0 ? void 0 : __oc_gft0.call(window, charImg)))
+                    || (charImg && charImg.dataset && charImg.dataset.cupidAvatarAsset)
+                    || this._sessionOutfitPortrait
+                    || '';
+                const galleryData = window.GalleryData;
+                const outfit = activePortrait && galleryData && typeof galleryData.parseOutfitAsset === 'function'
+                    ? galleryData.parseOutfitAsset(activePortrait)
+                    : null;
+                const outfitAllowed = outfit && galleryData.OUTFIT_EXPRESSIONS && galleryData.OUTFIT_EXPRESSIONS[outfit.charId]
+                    ? galleryData.OUTFIT_EXPRESSIONS[outfit.charId][outfit.outfitKey]
+                    : null;
+                const outfitSet = Array.isArray(outfitAllowed) && outfitAllowed.length ? new Set(outfitAllowed) : null;
                 const codes = [];
                 for (const value of this.CHAR_EXPRESSIONS[requestCharId] || []) {
                     const code = String(value || '').trim().toLowerCase();
                     if (!/^[a-z][a-z0-9_-]{0,31}$/.test(code) || excluded.has(code) || codes.includes(code)) continue;
+                    if (visibleExprMap && code !== 'normal' && !Object.hasOwn(visibleExprMap, code)) continue;
+                    if (outfitSet && !outfitSet.has(code)) continue;
                     codes.push(code);
                 }
                 if (!codes.includes('normal')) codes.unshift('normal');
@@ -1371,10 +1389,11 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             if (parsed.expression === 'neutral') {
                 parsed.expression = shownPortrait.expression || (displayFallback ? '' : 'normal');
             }
+            const validatedPreviewExpr = GalleryFreeTalkCore.normalizeAvailableExpression(parsed.expression, expressionChoices) || (shownPortrait.expression || '');
             (((__oc49 = window.recordCupidVisibleChat) === null || __oc49 === void 0 ? void 0 : __oc49.call(window, { charId: requestCharKey, role: 'assistant', content: displayText,
         sessionId: 'gallery-freetalk', turnId: requestContext.turnMeta.turnId,
         playerName: this.progress.getPlayerName() || '', responseMetadata: data,
-        expression: displayFallback ? (shownPortrait.expression || '') : parsed.expression,
+        expression: displayFallback ? (shownPortrait.expression || '') : validatedPreviewExpr,
         ...(displayFallback ? {
             expressionVariant: shownPortrait.expressionVariant || '',
             avatarAsset: shownPortrait.avatarAsset || ''
@@ -1392,7 +1411,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             const avatarAsset = (((__oc52 = window.pickCupidSpeakerAvatarAsset) === null || __oc52 === void 0 ? void 0 : __oc52.call(window, requestCharId, (__oc53 = window.getCupidChatAvatarAsset) === null || __oc53 === void 0 ? void 0 : __oc53.call(window, document.getElementById('gft-char-img')), selection === null || selection === void 0 ? void 0 : selection.avatarAsset))) || currentPortrait.avatarAsset || '';
             const loggedExpression = displayFallback
                 ? (currentPortrait.expression || shownPortrait.expression || '')
-                : (parsed.expression || currentPortrait.expression || '');
+                : (((selection && selection.expression)) || currentPortrait.expression || shownPortrait.expression || '');
             const expressionVariant = (((__oc54 = window.normalizeCupidExpressionVariant) === null || __oc54 === void 0 ? void 0 : __oc54.call(window, selection === null || selection === void 0 ? void 0 : selection.expressionVariant)))
                 || (((__oc55 = window.getCupidExpressionVariantId) === null || __oc55 === void 0 ? void 0 : __oc55.call(window, avatarAsset, loggedExpression)))
                 || currentPortrait.expressionVariant
@@ -2205,7 +2224,6 @@ window.saveCupidChatLog({
             validExprs
         );
         if (!validExprs.includes(resolvedExpression)) return;
-        ((window.CupidExpressionState || (window.CupidExpressionState = {})))[charId] = resolvedExpression;
 
         const img = document.getElementById('gft-char-img');
         if (!img) return;
@@ -2222,15 +2240,19 @@ window.saveCupidChatLog({
             : (typeof window.pickCharacterExpressionVariant === 'function'
                 ? window.pickCharacterExpressionVariant(charId, resolvedExpression, defaultPath, Math.random, { scope: `gallery:${this.lang}`, turn, reuse: !turn })
                 : defaultPath);
+        const renderedExpression = (isCasualOutfit && window.GalleryData && typeof window.GalleryData.extractExpressionFromPath === 'function')
+            ? (window.GalleryData.extractExpressionFromPath(path) || resolvedExpression)
+            : resolvedExpression;
+        ((window.CupidExpressionState || (window.CupidExpressionState = {})))[charId] = renderedExpression;
         const variantMatch = path.match(/\/([a-z0-9]+)_([a-z0-9_]+)\.(?:png|webp)$/i);
-        const unlockExpr = (variantMatch && variantMatch[1] === charId) ? variantMatch[2] : resolvedExpression;
+        const unlockExpr = (variantMatch && variantMatch[1] === charId) ? variantMatch[2] : renderedExpression;
         const avatarAsset = (((__oc87 = window.getCupidChatAvatarAssetFromPath) === null || __oc87 === void 0 ? void 0 : __oc87.call(window, path)))
             || (((__oc88 = window.getCupidChatAvatarAsset) === null || __oc88 === void 0 ? void 0 : __oc88.call(window, { dataset: { cupidAvatarAsset: path } })))
             || '';
-        const expressionVariant = (((__oc89 = window.normalizeCupidExpressionVariant) === null || __oc89 === void 0 ? void 0 : __oc89.call(window, (__oc90 = window.getCupidExpressionVariantId) === null || __oc90 === void 0 ? void 0 : __oc90.call(window, path || avatarAsset, resolvedExpression)))) || '';
+        const expressionVariant = (((__oc89 = window.normalizeCupidExpressionVariant) === null || __oc89 === void 0 ? void 0 : __oc89.call(window, (__oc90 = window.getCupidExpressionVariantId) === null || __oc90 === void 0 ? void 0 : __oc90.call(window, path || avatarAsset, renderedExpression)))) || '';
         this._lastExpressionSelection = {
             owner: charId,
-            expression: resolvedExpression,
+            expression: renderedExpression,
             path: path || '',
             avatarAsset,
             expressionVariant

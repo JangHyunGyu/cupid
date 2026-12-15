@@ -1393,8 +1393,8 @@ test('day-five confrontation uses two-speaker rendering, bounded recovery, and c
     assert.equal((scenario.match(/"next": "morning5_counteroffer_gather"/g) || []).length, 10);
     assert.equal((scenario.match(/"next": "morning5_counteroffer_group_talk"/g) || []).length, 1);
     assert.match(freeTalk, /'x-chat-mode': 'group'/);
-    assert.match(freeTalk, /responseSpeakers: this\.groupParticipants\.map\(item => \(\{ id: item\.id, key: item\.id, name: item\.name, expressions: cupidExpressionImageChoices\(item\.id, item\.name\) \}\)\)/);
-    assert.match(freeTalk, /responseSpeakers: \[\{ id: charKey, key: charKey, name: scene\.name, expressions: cupidExpressionImageChoices\(charKey, scene\.name\) \}\]/);
+    assert.match(freeTalk, /responseSpeakers:\s*this\.groupParticipants\.map\(item => \{[\s\S]{0,700}cupidExpressionImageChoices\(item\.id, item\.name, outfitScene\)/);
+    assert.match(freeTalk, /responseSpeakers:\s*\[\{ id: charKey, key: charKey, name: scene\.name, expressions: requestExpressionChoices \}\]/);
     assert.match(freeTalk, /speakerId: charKey,[\s\S]*?speakerName: scene\.name/);
     assert.match(freeTalk, /speakerStates: rendered\.map\(item => \(\{/);
     assert.match(freeTalk, /setChatMemory\(groupKey, requestHistory\)/);
@@ -3042,4 +3042,87 @@ test('gallery freetalk enables scene transitions while keeping affinity, hypnosi
     assert.match(gallerySource, /buildGalleryLatestUserCanonBlock\([^)]*\{\s*galleryFreeScene:\s*true\s*\}/);
     assert.match(gallerySource, /buildPostHistoryGuidance\([\s\S]*?galleryFreeScene:\s*true/);
     assert.doesNotMatch(read('assets/js/modules/FreeTalkSystem.js'), /galleryFreeScene:\s*true/);
+});
+
+test('casual outfit expression choices exclude missing school-only codes and logging records rendered fallback expression', () => {
+    const runtimeWindow = {
+        GAME_LANG: 'ko',
+        CupidFreeTalkCore: core,
+        GalleryFreeTalkCore: core
+    };
+    runtimeWindow.window = runtimeWindow;
+    const noopEl = {
+        classList: { add() {}, remove() {} },
+        querySelector: () => null,
+        querySelectorAll: () => [],
+        appendChild() {},
+        textContent: '',
+        innerHTML: '',
+        style: {},
+        dataset: {}
+    };
+    const gftImg = { src: '', dataset: { cupidAvatarAsset: 'assets/images/characters/nurse_home_normal.webp' }, classList: { add() {}, remove() {} } };
+    const centerImg = { src: '', dataset: { cupidAvatarAsset: 'assets/images/characters/seyoun_date_normal.webp' }, setAttribute() {} };
+    const centerSlot = { dataset: {}, querySelector: () => centerImg, appendChild() {} };
+    const sandbox = {
+        window: runtimeWindow,
+        CHAR_NAME_MAP: { 서연: 'Seoyeon', 유나: 'Yuna', 다인: 'Dain', 담임선생님: 'Teacher', 보건선생님: 'Nurse', 하은: 'Haeun', 민수: 'Minsu' },
+        DEFAULT_MAX_FREE_TALK_TURNS: 3,
+        document: {
+            documentElement: { lang: 'ko' },
+            getElementById: (id) => (id === 'gft-char-img' ? gftImg : noopEl),
+            querySelector: () => noopEl,
+            querySelectorAll: () => [],
+            createElement: () => ({ ...noopEl, setAttribute() {} }),
+            addEventListener() {}
+        },
+        navigator: { language: 'ko' },
+        location: { pathname: '/game.html', protocol: 'https:' },
+        localStorage: { getItem: () => null, setItem: () => {} },
+        console,
+        setTimeout,
+        clearTimeout,
+        URL,
+        URLSearchParams,
+        Math,
+        Date,
+        Object,
+        Array,
+        String,
+        Number,
+        Set,
+        Map,
+        Promise
+    };
+    vm.runInNewContext(read('assets/js/gallery-data.js'), sandbox);
+    vm.runInNewContext(read('assets/js/prompts.js'), sandbox);
+    vm.runInNewContext(read('assets/js/modules/FreeTalkSystem.js'), sandbox);
+    vm.runInNewContext(read('assets/js/gallery-freetalk.js'), sandbox);
+
+    const seoDateChoices = sandbox.cupidExpressionImageChoices('Seoyeon', '서연', { character: 'assets/images/characters/seyoun_date_normal.webp' });
+    const nurseHomeChoices = sandbox.cupidExpressionImageChoices('Nurse', '보건선생님', { character: 'assets/images/characters/nurse_home_normal.webp' });
+    for (const schoolOnly of ['sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss']) {
+        assert.equal(seoDateChoices.includes(schoolOnly), false, `Seoyeon date outfit must exclude ${schoolOnly}`);
+        assert.equal(nurseHomeChoices.includes(schoolOnly), false, `Nurse home outfit must exclude ${schoolOnly}`);
+    }
+    assert.equal(seoDateChoices.includes('begging_lust'), true);
+    assert.equal(nurseHomeChoices.includes('kiss'), true);
+
+    const ft = new runtimeWindow.FreeTalkSystem({}, {}, { charSlots: { center: centerSlot, left: centerSlot } }, {});
+    ft.charNameMap = sandbox.CHAR_NAME_MAP;
+    ft.currentSceneId = 'day5_seo_ending_freetalk_perfect';
+    ft._loadCupidProtectedImage = (el, path) => { el.dataset.cupidAvatarAsset = path; };
+    const ftSel = ft.applyExpression('submissive_lust', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' });
+    assert.equal(ftSel.path, 'assets/images/characters/seyoun_date_begging_lust.webp');
+    assert.equal(ftSel.expression, 'begging_lust');
+    assert.equal(ft.applyExpression('not_a_real_expr', { name: '서연' }), undefined);
+
+    const gft = Object.create(runtimeWindow.GalleryFreeTalk.prototype);
+    gft.CHAR_EXPRESSIONS = { nurse: Object.keys(runtimeWindow.CHARACTER_EXPRESSIONS.Nurse) };
+    gft.lang = 'ko';
+    gft._isCasualOutfitPath = (p) => /_(?:date|home)_/.test(String(p || ''));
+    const gftSel = gft._updateExpression('breathless_kiss', 'nurse', 'turn-1');
+    assert.equal(gftSel.path, 'assets/images/characters/nurse_home_kiss.webp');
+    assert.equal(gftSel.expression, 'kiss');
+    assert.equal(gft._updateExpression('not_a_real_expr', 'nurse', 'turn-2'), undefined);
 });
