@@ -242,7 +242,7 @@
     popover.className = 'header-more-popover';
     popover.id = 'header-more-popover';
 
-    ['.archerlab-link', '#landing-settings-btn', '.lang-combo', '[data-archerlab-account-slot]'].forEach(function (sel) {
+    ['.archerlab-link', '#landing-settings-btn', '.lang-combo'].forEach(function (sel) {
       var el = langSwitch.querySelector(sel);
       if (el) popover.appendChild(el);
     });

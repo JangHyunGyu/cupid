@@ -126,6 +126,17 @@
     display: block;
 }
 
+.gft-topbar {
+    position: fixed;
+    top: max(12px, env(safe-area-inset-top));
+    right: max(14px, env(safe-area-inset-right));
+    z-index: 25;
+    display: inline-flex;
+    align-items: center;
+    --al-min-height: 38px;
+    --al-compact-size: 38px;
+}
+
 /* ── 배경 이미지 ── */
 
 .gft-background {

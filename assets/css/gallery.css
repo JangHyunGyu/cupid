@@ -1605,40 +1605,62 @@ body::before {
 /* 모바일 세로 (480px 이하) */
 @media (max-width: 480px) {
 
-    /* 헤더 패딩 축소 */
+    /* 헤더 패딩 축소 - 한 줄 유지 */
     .gallery-header {
-        height: auto;
+        height: 54px;
         min-height: 54px;
-        padding: 6px 12px;
+        padding: 0 10px;
         gap: 6px;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
     }
 
     .gallery-header h1 {
-        font-size: 1rem;
-        letter-spacing: 1px;
+        font-size: 0.92rem;
+        letter-spacing: 0.5px;
         white-space: nowrap;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
     /* 헤더 버튼 간격 축소 */
     .header-actions {
         margin-left: auto;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
+        flex-shrink: 0;
         justify-content: flex-end;
         align-items: center;
         gap: 5px;
     }
 
+    .header-actions > [data-archerlab-account-slot] {
+        display: inline-flex;
+        align-items: center;
+        flex-shrink: 0;
+        --al-min-height: 34px;
+        --al-compact-size: 34px;
+        --al-font-size: 11px;
+    }
+
     /* 버튼 크기 축소 */
     .back-btn,
     .lang-btn {
-        padding: 5px 9px;
-        font-size: 0.78rem;
+        height: 34px;
+        padding: 0 9px;
+        display: inline-flex;
+        align-items: center;
+        font-size: 0.74rem;
+        letter-spacing: 0;
+        white-space: nowrap;
     }
 
     .lang-combo-selected {
-        padding: 5px 22px 5px 9px;
-        font-size: 0.78rem;
+        height: 34px;
+        padding: 0 20px 0 8px;
+        display: inline-flex;
+        align-items: center;
+        font-size: 0.74rem;
+        white-space: nowrap;
     }
 
     .tab-btn {
@@ -1687,6 +1709,37 @@ body::before {
 
     .cg-card .card-info p {
         font-size: 0.6rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .gallery-header {
+        padding: 0 8px;
+        gap: 4px;
+    }
+
+    .gallery-header h1 {
+        font-size: 0.84rem;
+        letter-spacing: 0;
+    }
+
+    .header-actions {
+        gap: 4px;
+    }
+
+    .back-btn,
+    .lang-btn {
+        padding: 0 7px;
+        font-size: 0.7rem;
+    }
+
+    .lang-combo-selected {
+        padding: 0 18px 0 7px;
+        font-size: 0.7rem;
+    }
+
+    .lang-combo-selected .lang-flag {
+        display: none;
     }
 }
 

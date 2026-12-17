@@ -65,7 +65,8 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   box-sizing: border-box;
   line-height: 1.3;
 }
-:is(#landing-settings-btn, #gallery-btn, #home-btn, #settings-btn, #chat-send, #upload-image-btn, #action-toggle-btn, .gft-close-btn) { min-width: 44px; min-height: 44px; }
+:is(#landing-settings-btn, #chat-send, #upload-image-btn, #action-toggle-btn, .gft-close-btn) { min-width: 44px; min-height: 44px; }
+:is(#gallery-btn, #home-btn, #settings-btn) { min-width: 38px; min-height: 38px; }
 #chat-send svg { fill: currentColor; }
 :is(.tab-btn.active, #action-toggle-btn.active) { background: #a64d6a80; border-color: #f6c4d2b3; }
 :is(.start-btn, .modal-btn, .cu-btn-accent, .cu-btn-soft, #name-confirm-btn, .freetalk-btn, .contact-link, .lang-btn, .lang-combo-selected, .archerlab-link, .tab-btn, .back-btn, #chat-skip-btn, #upload-image-btn, #action-toggle-btn, #gallery-btn, #home-btn, #settings-btn, .gft-close-btn, #chat-send, .choice-btn):focus-visible { outline: 2px solid #ffe0ec; outline-offset: 3px; }
@@ -190,23 +191,30 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
 }
 
 /* Account trigger matches Cupid frosted rose-obsidian glass in guest and member states. */
+archerlab-account-badge {
+  --al-bg: var(--button-surface);
+  --al-border: var(--button-edge);
+  --al-text: var(--button-ink);
+  --al-radius: 999px;
+  --al-min-height: 40px;
+  --al-compact-size: 38px;
+}
 archerlab-account-badge::part(trigger) {
-  min-height: 44px;
-  padding: 5px 12px 5px 10px;
-  border-style: solid;
-  border-width: 1px;
-  border-color: var(--button-edge);
-  border-radius: 8px;
-  background: var(--button-surface);
   color: var(--button-ink);
   text-shadow: 0 1px 3px rgba(18, 8, 16, 0.75);
   box-shadow: 0 6px 20px rgba(12, 6, 12, 0.24);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
-archerlab-account-badge[data-mode="inline"]::part(trigger) {
-  min-height: 36px;
-  padding: 3px 10px 3px 8px;
+@media (min-width: 521px) {
+  archerlab-account-badge:not([data-account-density="compact"])::part(trigger) {
+    min-height: 40px;
+    padding: 4px 12px 4px 10px;
+  }
+  archerlab-account-badge[data-mode="inline"]:not([data-account-density="compact"])::part(trigger) {
+    min-height: 38px;
+    padding: 3px 10px 3px 8px;
+  }
 }
 @media (hover: hover) and (pointer: fine) {
   archerlab-account-badge::part(trigger):hover {
@@ -235,6 +243,10 @@ archerlab-account-badge::part(trigger):active {
 
 @media (max-width: 768px), (orientation: portrait) {
   .lang-switch {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 6px;
     justify-content: flex-end;
     left: auto;
     right: max(12px, env(safe-area-inset-right));
@@ -242,14 +254,22 @@ archerlab-account-badge::part(trigger):active {
     width: auto;
   }
 
-  .header-more-btn {
+  .lang-switch > [data-archerlab-account-slot] {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    --al-min-height: 38px;
+    --al-compact-size: 38px;
+  }
+
+  body .header-more-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
-    min-width: 44px;
-    min-height: 44px;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
     border: 1px solid rgba(255, 224, 234, 0.36);
     border-radius: 10px;
     background: rgba(24, 15, 22, 0.72);
@@ -324,5 +344,12 @@ archerlab-account-badge::part(trigger):active {
     margin-top: 6px;
     max-height: 220px;
     overflow-y: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  body .gallery-header :is(.back-btn, .lang-btn, .lang-combo-selected) {
+    height: 34px;
+    min-height: 34px;
   }
 }

@@ -1683,6 +1683,118 @@ html[lang^="zh"] #message {
     -webkit-backdrop-filter: blur(10px);
 }
 
+#game-container .game-top-bar {
+    position: fixed;
+    top: max(12px, env(safe-area-inset-top));
+    left: max(14px, env(safe-area-inset-left));
+    right: max(14px, env(safe-area-inset-right));
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+    z-index: 95;
+    pointer-events: none;
+}
+
+#game-container .game-top-bar__left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    justify-self: start;
+    gap: 8px;
+}
+
+#game-container .game-top-bar__center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+}
+
+#game-container .game-top-bar__right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    justify-self: end;
+    flex-wrap: nowrap;
+    gap: 8px;
+    min-width: 0;
+}
+
+#game-container .game-top-bar__right > [data-archerlab-account-slot] {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    pointer-events: auto;
+    --al-min-height: 40px;
+    --al-compact-size: 38px;
+}
+
+#game-container .game-top-bar #gallery-btn,
+#game-container .game-top-bar #home-btn,
+#game-container .game-top-bar #settings-btn {
+    position: static;
+    top: auto;
+    left: auto;
+    right: auto;
+    transform: none;
+    flex-shrink: 0;
+    pointer-events: auto;
+}
+
+#game-container .game-top-bar #gallery-btn:hover,
+#game-container .game-top-bar #home-btn:hover {
+    transform: scale(1.08);
+}
+
+#game-container .game-top-bar #settings-btn:hover {
+    transform: rotate(30deg);
+}
+
+@media (max-width: 639px) {
+    #game-container .game-top-bar {
+        top: max(10px, env(safe-area-inset-top));
+        left: max(10px, env(safe-area-inset-left));
+        right: max(10px, env(safe-area-inset-right));
+        gap: 6px;
+    }
+
+    #game-container .game-top-bar__left,
+    #game-container .game-top-bar__right {
+        gap: 6px;
+    }
+
+    #game-container .game-top-bar #gallery-btn,
+    #game-container .game-top-bar #home-btn,
+    #game-container .game-top-bar #settings-btn {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        min-height: 38px;
+    }
+
+    #game-container .game-top-bar #gallery-btn svg,
+    #game-container .game-top-bar #home-btn svg,
+    #game-container .game-top-bar #settings-btn svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    #game-container .game-top-bar__right > [data-archerlab-account-slot] {
+        --al-min-height: 38px;
+        --al-compact-size: 38px;
+    }
+}
+
+@media (max-width: 389px) {
+    #game-container .game-top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+    }
+}
+
 #game-container #gallery-btn:hover,
 #game-container #home-btn:hover,
 #game-container #settings-btn:hover {

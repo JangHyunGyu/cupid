@@ -698,6 +698,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
 
         this.overlayEl.innerHTML = `
             <div class="gft-background" style="background-image: url('${bgUrl}')"></div>
+            <div class="gft-topbar"><span data-archerlab-account-slot="overlay" data-account-density="compact"></span></div>
             <div class="gft-character">
                 <img id="gft-char-img" src="" alt="${charName}" data-cupid-pending="assets/images/characters/${charId}_normal.png">
             </div>
