@@ -1443,7 +1443,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
                 turnAffinity: parsed.affinity,
                 decisionEvaluated: true
             });
-            const affinityResult = displayFallback ? { change: 0, requestedChange: 0, value: this.progress.getAffinity(requestCharId) } : this._applyAffinityChange(
+            const affinityResult = displayFallback ? { change: 0, requestedChange: 0, value: (typeof this.progress.getCurrentAffinity === 'function' ? this.progress.getCurrentAffinity(requestCharId) : this.progress.getAffinity(requestCharId)) } : this._applyAffinityChange(
                 incidentResult.affinityChange,
                 requestCharId,
                 finalContent,

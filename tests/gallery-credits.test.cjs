@@ -341,3 +341,34 @@ test('CupidGalleryCredits.mount places .cupid-gallery-balance inside .gft-topbar
  assert.equal(standalone.children.length,1);
  assert.equal(standalone.children[0].className,'cupid-gallery-balance');
 });
+
+test('2026-12-18 D1 stat-delta audit: mergeCupidUnsealedGallery preserves negative and dropped currentAffinity',async()=>{
+ const source=fs.readFileSync(path.join(__dirname,'../assets/js/gallery-credits.js'),'utf8');
+ const storage=new Map();
+ const CupidStorage={getItem:k=>storage.has(k)?storage.get(k):null,setItem:(k,v)=>storage.set(String(k),String(v)),removeItem:k=>storage.delete(k)};
+ let remoteCloud=null;
+ const root={GAME_LANG:'ko',CupidStorage,archerlabAccount:{ready:Promise.resolve(),user:{id:'u1'}},addEventListener(){},location:{href:'https://cupid.archerlab.dev/gallery.html'}};
+ const document={documentElement:{lang:'ko'},referrer:'',createElement:()=>({dataset:{},style:{},setAttribute(){},append(){}}),head:{append(){}},body:{append(){}},querySelectorAll:()=>[],querySelector:()=>null,addEventListener(){}};
+ const fetch=async(url,init={})=>{
+  const u=new URL(url);
+  if(u.pathname==='/api/session')return Response.json({user_id:'al:u1',token:'t',expires_at:Date.now()+3600000});
+  if(u.pathname==='/api/status')return Response.json({user:root.archerlabAccount.user,csrf:'c'});
+  if(u.pathname==='/api/credits')return Response.json({owner:'al:u1',kind:'account',balance:1000,price:10,movePrice:10,dailyEarned:0,dailyLimit:1000,dailyRemaining:1000});
+  if(u.pathname==='/api/me/cloud-state')return (init.method||'GET').toUpperCase()==='POST'?Response.json({ok:true}):Response.json(remoteCloud);
+  throw new Error(url);
+ };
+ vm.runInNewContext(source,{window:root,document,fetch,Headers,Response,Request,ReadableStream,AbortController,AbortSignal,DOMException,Intl,Date,TextEncoder,setTimeout,clearTimeout,console});
+ // Local has dropped currentAffinity (80 -> 20 with higher freeTalkCount=10) and negative (-40 with freeTalkCount=8)
+ storage.set('cupid_gallery',JSON.stringify({version:3,characters:{
+  seyoun:{unlocked:true,maxAffinity:80,currentAffinity:20,freeTalkCount:10},
+  yuna:{unlocked:true,maxAffinity:10,currentAffinity:-40,freeTalkCount:8}
+ }}));
+ remoteCloud={exists:true,app:'cupid',scope:'shared',updatedAt:Date.now(),state:{v:1,updatedAt:Date.now(),memory:{},galleryRaw:JSON.stringify({version:3,characters:{
+  seyoun:{unlocked:true,maxAffinity:80,currentAffinity:75,freeTalkCount:5},
+  yuna:{unlocked:true,maxAffinity:10,currentAffinity:0,freeTalkCount:3}
+ }})}};
+ await root.CupidGalleryCredits.syncCloudState({force:true});
+ const merged=JSON.parse(storage.get('cupid_gallery'));
+ assert.equal(merged.characters.seyoun.currentAffinity,20,'dropped currentAffinity on newer freeTalkCount must not revert to 75');
+ assert.equal(merged.characters.yuna.currentAffinity,-40,'negative currentAffinity must not be reset to 0 by Math.max');
+});

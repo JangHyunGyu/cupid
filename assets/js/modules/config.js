@@ -1020,7 +1020,7 @@ function enqueueCupidChatLogs(entries = []) {
 function normalizeCupidChatLogAffinity(value) {
     if (value === null || value === undefined || value === '') return null;
     const number = Number(value);
-    return Number.isFinite(number) ? Math.round(number) : null;
+    return Number.isFinite(number) ? Math.max(-100, Math.min(100, Math.round(number))) : null;
 }
 
 function getCupidResponseLogMetadata(payload = {}, fallbackOutputLanguage = '') {
@@ -1710,8 +1710,9 @@ function sendCupidPendingLogsOnPageHide() {
     let started = 0;
     const sendItem = (item, post, readQueue, writeQueue, getId) => {
         const id = getId(item);
+        const snapshot = JSON.stringify(item);
         post(item, { keepalive: true, keepaliveOnly: true })
-            .then(() => writeQueue(readQueue().filter(queued => getId(queued) !== id)))
+            .then(() => writeQueue(readQueue().filter(queued => getId(queued) !== id || JSON.stringify(queued) !== snapshot)))
             .catch(() => { /* 큐에 남겨 다음 방문 때 보냅니다. */ });
         started += 1;
     };

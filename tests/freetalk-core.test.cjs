@@ -3126,3 +3126,75 @@ test('casual outfit expression choices exclude missing school-only codes and log
     assert.equal(gftSel.expression, 'kiss');
     assert.equal(gft._updateExpression('not_a_real_expr', 'nurse', 'turn-2'), undefined);
 });
+
+test('2026-12-18 D1 stat-delta audit: _commitGalleryIncidentTurn preserves initial incident impact & _applyGroupAffinity respects affinityLocked', () => {
+    const runtimeWindow = {
+        GAME_LANG: 'ko',
+        CupidFreeTalkCore: core,
+        GalleryFreeTalkCore: core,
+        CHAR_EXPRESSIONS: {
+            Seoyeon: { normal: 'assets/images/characters/seyoun_normal.webp' },
+            Haeun: { normal: 'assets/images/characters/haeun_normal.webp' }
+        },
+        CHARACTER_EXPRESSIONS: {
+            Seoyeon: { normal: 'assets/images/characters/seyoun_normal.webp' },
+            Haeun: { normal: 'assets/images/characters/haeun_normal.webp' }
+        }
+    };
+    runtimeWindow.window = runtimeWindow;
+    const sandbox = {
+        window: runtimeWindow,
+        CHAR_NAME_MAP: { 서연: 'Seoyeon', 유나: 'Yuna', 다인: 'Dain', 담임선생님: 'Teacher', 보건선생님: 'Nurse', 하은: 'Haeun', 민수: 'Minsu' },
+        DEFAULT_MAX_FREE_TALK_TURNS: 3,
+        console: { warn() {}, log() {}, error() {} },
+        document: { getElementById: () => null, querySelector: () => null, querySelectorAll: () => [] },
+        fetch: async () => new Response('{}'),
+        Date, Math, JSON, Object, Array, String, Number, Set, Map, Promise
+    };
+    vm.runInNewContext(read('assets/js/gallery-data.js'), sandbox);
+    vm.runInNewContext(read('assets/js/prompts.js'), sandbox);
+    vm.runInNewContext(read('assets/js/modules/FreeTalkSystem.js'), sandbox);
+    vm.runInNewContext(read('assets/js/gallery-freetalk.js'), sandbox);
+
+    // 1) Planned incident start preserves authoritative turnAffinity when decisionEvaluated=true and falls back to normalized impact when decisionEvaluated=false
+    let savedIncident = null;
+    const gft = Object.create(runtimeWindow.GalleryFreeTalk.prototype);
+    gft.progress = {
+        getGalleryIncidentState: () => core.normalizeGalleryIncidentState({ completedTurns: 30, quietTurns: 30 }),
+        setGalleryIncidentState: (_id, st) => { savedIncident = st; return st; }
+    };
+    const evaluatedRes = gft._commitGalleryIncidentTurn({
+        charId: 'seyoun',
+        runtime: { plan: { category: 'conflict' }, state: core.normalizeGalleryIncidentState({ completedTurns: 30, quietTurns: 30 }) },
+        payload: { status: 'started', summary: '약속 시간 다툼', impact: -7 },
+        visibleText: '답장',
+        latestUserText: '왜 늦었어',
+        turnAffinity: 0,
+        decisionEvaluated: true
+    });
+    assert.equal(evaluatedRes.startedCategory, 'conflict');
+    assert.equal(evaluatedRes.affinityChange, 0);
+    assert.ok(savedIncident && savedIncident.activeIncident);
+
+    const fallbackRes = gft._commitGalleryIncidentTurn({
+        charId: 'seyoun',
+        runtime: { plan: { category: 'conflict' }, state: core.normalizeGalleryIncidentState({ completedTurns: 30, quietTurns: 30 }) },
+        payload: { status: 'started', summary: '약속 시간 다툼', impact: -7 },
+        visibleText: '답장',
+        latestUserText: '왜 늦었어',
+        turnAffinity: 0,
+        decisionEvaluated: false
+    });
+    assert.equal(fallbackRes.startedCategory, 'conflict');
+    assert.equal(fallbackRes.affinityChange, -7);
+
+    // 2) _applyGroupAffinity respects scene.affinityLocked === true
+    const ft = new runtimeWindow.FreeTalkSystem(
+        { stats: { Seoyeon: { affinity: 50 } }, getAffinity: () => 50, changeAffinity: () => { throw new Error('must not mutate locked scene'); } },
+        {},
+        {},
+        {}
+    );
+    const lockedRes = ft._applyGroupAffinity(3, 'Seoyeon', '안녕', { affinityLocked: true });
+    assert.deepEqual(JSON.parse(JSON.stringify(lockedRes)), { change: 0, value: 50, requestedChange: 0, appliedChange: 0, positiveUsed: 0 });
+});

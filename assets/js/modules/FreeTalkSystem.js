@@ -2388,7 +2388,9 @@ window.saveCupidChatLog({
                             context: '1:1',
                             conversationDay: (((__oc144 = (__oc143 = window.resolveCupidConversationDay) === null || __oc143 === void 0 ? void 0 : __oc143.call(window, this.stateManager.currentDay, requestSceneId)) !== null && __oc144 !== void 0 ? __oc144 : this.stateManager.currentDay)),
                             affinityChange: ((affinityResult === null || affinityResult === void 0 ? void 0 : affinityResult.change)),
-                            affinityCurrent: ((affinityResult === null || affinityResult === void 0 ? void 0 : affinityResult.value)),
+                            affinityCurrent: (affinityResult && affinityResult.value !== undefined && affinityResult.value !== null)
+                                ? affinityResult.value
+                                : (this.stateManager && this.stateManager.stats && this.stateManager.stats[charKey] ? this.stateManager.getAffinity(charKey) : undefined),
                             assistantRenderReceipt,
                             turnId: (((__oc145 = requestContext.turnMeta) === null || __oc145 === void 0 ? void 0 : __oc145.turnId)) || '',
                             responseMetadata: data,
@@ -2664,6 +2666,9 @@ window.saveCupidChatLog({
         if (!(((__oc173 = this.stateManager.stats) === null || __oc173 === void 0 ? void 0 : __oc173[speakerId]))) return null;
         if (!Number.isInteger(change)) return null;
         const previousValue = this.stateManager.getAffinity(speakerId);
+        if (scene && scene.affinityLocked === true) {
+            return { change: 0, value: previousValue, requestedChange: 0, appliedChange: 0, positiveUsed: 0 };
+        }
         // 클라이언트 정규식 강제 감점·상한 덮어쓰기 중단 -> 판정 모델 점수를 정규화 범위(-50~+5)로만 수신
         let requestedChange = CupidFreeTalkCore.normalizeAffinityChange(change);
         // 감점 면제 후처리 제거(2026-12-03): 모델 판정 점수 그대로 적용
@@ -2801,6 +2806,14 @@ window.saveCupidChatLog({
                         change: (Number.isFinite(Number(lineResult.change)) ? Number(lineResult.change) : 0) + groupCompletionBonus.bonus,
                         completionBonus: groupCompletionBonus.bonus,
                         value: groupCompletionBonus.value
+                    };
+                } else if (Array.isArray(this.groupParticipants) && this.groupParticipants.some(p => (p && p.id ? p.id : p) === 'Haeun')) {
+                    requestContext.extraCompletionBonus = {
+                        speakerId: 'Haeun',
+                        speakerName: (this.groupParticipants.find(p => (p && p.id ? p.id : p) === 'Haeun') || {}).name || 'Haeun',
+                        content: '[completion bonus]',
+                        affinityChange: groupCompletionBonus.bonus,
+                        affinityCurrent: groupCompletionBonus.value
                     };
                 }
             }
@@ -3122,10 +3135,24 @@ window.saveCupidChatLog({
                 avatarAsset: item.avatarAsset,
                 expressionVariant: item.expressionVariant,
                 affinityChange: (((__oc209 = item.affinityResult) === null || __oc209 === void 0 ? void 0 : __oc209.change)),
-                affinityCurrent: (((__oc210 = item.affinityResult) === null || __oc210 === void 0 ? void 0 : __oc210.value)),
+                affinityCurrent: (item.affinityResult && item.affinityResult.value !== undefined && item.affinityResult.value !== null)
+                    ? item.affinityResult.value
+                    : (this.stateManager && this.stateManager.stats && this.stateManager.stats[item.speakerId] ? this.stateManager.getAffinity(item.speakerId) : undefined),
                 renderReceipt: item.renderReceipt
             })
 ); });
+            if (requestContext.extraCompletionBonus) {
+                assistantMessages.push({
+                    speakerId: requestContext.extraCompletionBonus.speakerId,
+                    speakerName: requestContext.extraCompletionBonus.speakerName,
+                    content: requestContext.extraCompletionBonus.content,
+                    expression: '',
+                    avatarAsset: '',
+                    expressionVariant: '',
+                    affinityChange: requestContext.extraCompletionBonus.affinityChange,
+                    affinityCurrent: requestContext.extraCompletionBonus.affinityCurrent
+                });
+            }
             if (((displayFallback === null || displayFallback === void 0 ? void 0 : displayFallback.empty))) {
                 this._rollbackRequestHistory(requestContext);
                 this.stateManager.setChatMemory(groupKey, requestHistory);
@@ -3843,7 +3870,7 @@ window.saveCupidGroupChatLog({
      * 📊 applyAffinity - JSON 필드에서 받은 호감도 변화량 적용
      * @param {number} change - 호감도 변화량 (정수)
      * @param {Object} scene - 현재 씬 데이터
-     * @param {Object|null} consent - 판별 모델이 본 캐릭터 반응(reaction). welcomed면 키스·성행위 감점을 0으로 맞춘다(하은 제외).
+     * @param {Object|null} consent - 레거시 호환용 선택 인자(감점 면제 후처리 미사용)
      */
     applyAffinity(change, scene, latestUserText = '', consent = null) { var __oc258, __oc259;
         const charKey = this.charNameMap[scene.name] || scene.name;
@@ -3896,7 +3923,7 @@ window.saveCupidGroupChatLog({
 
     /**
      * 하은과 나누는 대화 일곱 장면을 끝까지 마쳤을 때 완료 보너스를 준다.
-     * 45 게이트 전 개인 대화 3장면과 5일차 오해 그룹은 +6, 선언 뒤 그룹과 개인 대화 2장면은 +7이다.
+     * 45 게이트 전 개인 대화 3장면과 5일차 오해 그룹은 완료 보너스 +3(턴 점수 포함 최대 +6), 선언 뒤 그룹과 개인 대화 2장면은 완료 보너스 +4(턴 점수 포함 최대 +7)이다.
      * 스킵이나 중간 이탈에는 주지 않고, 장면당 한 번만 반영한다.
      */
     _applyHaeunCompletionBonus(scene, sceneId = this.currentSceneId) {

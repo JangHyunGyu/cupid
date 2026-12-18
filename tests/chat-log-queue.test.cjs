@@ -274,3 +274,30 @@ test('network timeouts stay queued without delivery_delayed reports (row 6461)',
     }
     assert.deepEqual(h.reports.map(r => r.errorType), []);
 });
+
+test('2026-12-18 D1 stat-delta audit: pagehide keepalive retains upgraded realtime entry and normalizeCupidChatLogAffinity clamps [-100, 100]', async () => {
+    const source = fs.readFileSync(path.join(__dirname, '../assets/js/modules/config.js'), 'utf8');
+    let releaseKeepalive;
+    const gate = new Promise(resolve => { releaseKeepalive = resolve; });
+    const h = harness(async body => {
+        if (body.logSource === 'client-reply') await gate;
+        return new Response('{"ok":true}');
+    });
+    vm.runInContext(source.slice(source.indexOf('function normalizeCupidChatLogAffinity('), source.indexOf('function getCupidResponseLogMetadata(')), h.context);
+    h.context.window.__cupidKeepaliveBudget = { reserve: () => true, release() {} };
+    assert.equal(h.context.normalizeCupidChatLogAffinity(145.6), 100);
+    assert.equal(h.context.normalizeCupidChatLogAffinity(-120), -100);
+    assert.equal(h.context.normalizeCupidChatLogAffinity(3.6), 4);
+
+    h.run("enqueueCupidChatLog({ appId: 'cupid', clientMsgId: 'turn-upgrade', logSource: 'client-reply', content: 'preview', affinityChange: 1 })");
+    const started = h.run('sendCupidPendingLogsOnPageHide()');
+    assert.equal(started, 1);
+    // Before keepalive finishes, final realtime save upgrades the same clientMsgId with affinityCurrent
+    h.run("enqueueCupidChatLog({ appId: 'cupid', clientMsgId: 'turn-upgrade', logSource: 'realtime', content: 'final', affinityChange: 1, affinityCurrent: 45 })");
+    releaseKeepalive();
+    await new Promise(resolve => setImmediate(resolve));
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(h.logs().length, 1, 'upgraded realtime entry with affinityCurrent must NOT be deleted by resolved client-reply keepalive');
+    assert.equal(h.logs()[0].logSource, 'realtime');
+    assert.equal(h.logs()[0].affinityCurrent, 45);
+});

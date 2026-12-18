@@ -528,7 +528,11 @@ const attendancePrompted=new Set();
   for(const [id,rChar] of Object.entries(remoteObj.characters||{})){
    const lChar=merged.characters[id];
    if(!lChar){merged.characters[id]=rChar;continue;}
-   merged.characters[id]={...rChar,...lChar,unlocked:Boolean(lChar.unlocked||rChar.unlocked),met:Boolean(lChar.met||rChar.met),maxAffinity:Math.max(Number(lChar.maxAffinity)||0,Number(rChar.maxAffinity)||0),currentAffinity:Math.max(Number(lChar.currentAffinity)||0,Number(rChar.currentAffinity)||0),freeTalkCount:Math.max(Number(lChar.freeTalkCount)||0,Number(rChar.freeTalkCount)||0)};
+   const lCount=Number(lChar.freeTalkCount)||0,rCount=Number(rChar.freeTalkCount)||0;
+   const preferred=rCount>lCount?rChar:(lCount>rCount?lChar:((lChar.currentAffinity!==undefined&&lChar.currentAffinity!==null)?lChar:rChar));
+   const chosenCurrent=Number(preferred.currentAffinity);
+   const mergedCurrent=Number.isFinite(chosenCurrent)?Math.max(-100,Math.min(100,Math.round(chosenCurrent))):0;
+   merged.characters[id]={...rChar,...lChar,unlocked:Boolean(lChar.unlocked||rChar.unlocked),met:Boolean(lChar.met||rChar.met),maxAffinity:Math.max(Number(lChar.maxAffinity)||0,Number(rChar.maxAffinity)||0),currentAffinity:mergedCurrent,freeTalkCount:Math.max(lCount,rCount)};
   }
   for(const k of ['cg','endings','bgm']){
    for(const [id,rItem] of Object.entries(remoteObj[k]||{})){
