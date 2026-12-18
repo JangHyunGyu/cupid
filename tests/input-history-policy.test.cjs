@@ -143,9 +143,9 @@ test('FreeTalkSystem attaches storyCareAnchor only for unlocked Haeun and persis
  const soloEnd = src.indexOf('chatLogContext:', soloStart);
  assert.ok(soloStart > 0 && soloEnd > soloStart);
  const soloExpr = src.slice(soloStart, soloEnd).replace(/,\s*$/, '');
- const runSolo = (charKey, scene, score = 20) => JSON.parse(JSON.stringify(vm.runInNewContext(
+ const runSolo = (charKey, scene, score = 20, { romanticInterlude = false, isDating = false } = {}) => JSON.parse(JSON.stringify(vm.runInNewContext(
   `(function(charKey, scene){ return ({ ${soloExpr} }).affinityContext; })`,
-  {}
+  { _sceneDialogue: { romanticInterlude }, _isDatingCurrentForBoundary: isDating }
  ).call({ stateManager: { getAffinity: () => score } }, charKey, scene)));
 
  assert.deepEqual(runSolo('Haeun', { affinityLocked: false, haeunRomance: false }, 20), {
@@ -160,15 +160,27 @@ test('FreeTalkSystem attaches storyCareAnchor only for unlocked Haeun and persis
  assert.deepEqual(runSolo('Seoyeon', { affinityLocked: false }, 40), {
   Seoyeon: { score: 40, locked: false, nonRomance: false }
  });
+ assert.deepEqual(runSolo('Seoyeon', { affinityLocked: false }, 40, { romanticInterlude: true, isDating: true }), {
+  Seoyeon: { score: 40, locked: false, nonRomance: false, romanticInterlude: true, establishedRelationship: true }
+ });
+ assert.deepEqual(runSolo('Haeun', { affinityLocked: false, haeunRomance: false }, 20, { isDating: true }), {
+  Haeun: { score: 20, locked: false, nonRomance: true, storyCareAnchor: true }
+ });
 
  const groupStart = src.indexOf('affinityContext: Object.fromEntries(');
  const groupEnd = src.indexOf('chatLogContext:', groupStart);
  assert.ok(groupStart > 0 && groupEnd > groupStart);
  const groupExpr = src.slice(groupStart, groupEnd).replace(/,\s*$/, '');
- const runGroup = (groupParticipants, scene) => JSON.parse(JSON.stringify(vm.runInNewContext(
+ const runGroup = (groupParticipants, scene, flags = {}) => JSON.parse(JSON.stringify(vm.runInNewContext(
   `(function(scene){ return ({ ${groupExpr} }).affinityContext; })`,
   {}
- ).call({ groupParticipants, stateManager: { getAffinity: id => (id === 'Haeun' ? 15 : 35) } }, scene)));
+ ).call({
+  groupParticipants,
+  stateManager: {
+   getAffinity: id => (id === 'Haeun' ? 15 : 35),
+   getFlag: key => Boolean(flags[key])
+  }
+ }, scene)));
 
  assert.deepEqual(runGroup([{ id: 'Haeun' }, { id: 'Seoyeon' }], { affinityLocked: false, haeunRomance: false }), {
   Haeun: { score: 15, locked: false, nonRomance: true, storyCareAnchor: true },
@@ -178,6 +190,13 @@ test('FreeTalkSystem attaches storyCareAnchor only for unlocked Haeun and persis
   Haeun: { score: 15, locked: true, nonRomance: true },
   Seoyeon: { score: 35, locked: true, nonRomance: false }
  });
+ assert.deepEqual(
+  runGroup([{ id: 'Haeun' }, { id: 'Seoyeon', name: '윤서연' }], { affinityLocked: false, haeunRomance: false }, { isDating_Seoyeon: true }),
+  {
+   Haeun: { score: 15, locked: false, nonRomance: true, storyCareAnchor: true },
+   Seoyeon: { score: 35, locked: false, nonRomance: false, establishedRelationship: true }
+  }
+ );
  const groupSaveAt = src.lastIndexOf('addGroupConversationMemory');
  assert.ok(groupSaveAt > 0);
  assert.match(src.slice(groupSaveAt, groupSaveAt + 700), /displayUserContent:\s*finalContent/);

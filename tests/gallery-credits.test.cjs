@@ -221,9 +221,14 @@ function attendanceFixture({ claimed=false, balance=300, amount=100, owner='gu:b
  const matches=(n,sel)=>sel.split(',').map(s=>s.trim()).filter(Boolean).some(s=>matchesSingle(n,s));
  const createElement=tag=>{
   const data={},attrs={};
+  const walkChildren=(rootEl)=>{const list=[];const walk=n=>{for(const c of n.children||[]){list.push(c);walk(c);}};walk(rootEl);return list;};
   const el={tag,children:[],className:'',textContent:'',open:false,hidden:false,isConnected:true,
+   get firstChild(){return this.children[0]||null;},
    setAttribute(k,v){attrs[String(k)]=String(v);},getAttribute(k){return attrs[String(k)]??null;},
    append(...items){for(const n of items){if(n&&typeof n==='object'){n.parent=this;this.children.push(n);}}},
+   insertBefore(nodeToInsert,ref){const idx=ref?this.children.indexOf(ref):-1;nodeToInsert.parent=this;if(idx>=0)this.children.splice(idx,0,nodeToInsert);else this.children.push(nodeToInsert);return nodeToInsert;},
+   querySelector(sel){return walkChildren(this).find(n=>matches(n,sel))||null;},
+   querySelectorAll(sel){return walkChildren(this).filter(n=>matches(n,sel));},
    remove(){this.removed=true;body.children=body.children.filter(c=>c!==this);},
    showModal(){this.open=true;},close(){this.open=false;},focus(){},
    addEventListener(type,fn){(this._listeners||={})[type]=fn;},
@@ -315,4 +320,24 @@ test('gallery-freetalk.js triggers promptAttendance on open, guards focus agains
  assert.match(gftSrc,/CupidGalleryCredits\.promptAttendance\(\)/);
  assert.match(gftSrc,/document\.querySelector\(['"]dialog\[open\]['"]\)/);
  assert.match(gftSrc,/CupidGalleryCredits\.unmount\(\)/);
+});
+
+test('CupidGalleryCredits.mount places .cupid-gallery-balance inside .gft-topbar before account slot and falls back on plain host',()=>{
+ const f=attendanceFixture({claimed:true});
+ const overlay=f.document.createElement('div');
+ const topbar=f.document.createElement('div');
+ topbar.className='gft-topbar';
+ const accountSlot=f.document.createElement('span');
+ accountSlot.setAttribute('data-archerlab-account-slot','overlay');
+ topbar.append(accountSlot);
+ overlay.append(topbar);
+ f.document.body.append(overlay);
+ f.api.mount(overlay);
+ assert.equal(topbar.children.length,2);
+ assert.equal(topbar.children[0].className,'cupid-gallery-balance');
+ assert.equal(topbar.children[1],accountSlot);
+ const standalone=f.document.createElement('div');
+ f.api.mount(standalone);
+ assert.equal(standalone.children.length,1);
+ assert.equal(standalone.children[0].className,'cupid-gallery-balance');
 });

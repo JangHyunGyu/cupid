@@ -962,7 +962,11 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
  async function beforeSend(){try{const value=await refresh();if(value.balance>=value.price)return true;show('insufficient');}catch (_err) {show('unavailable');}return false;}
  function mount(host){
   mounted=true;
-  const button=node('button','cupid-gallery-balance',t('loading'));button.type='button';button.onclick=()=>show();host.append(button);render();void refresh().catch(()=>{});
+  const button=node('button','cupid-gallery-balance',t('loading'));button.type='button';button.onclick=()=>show();
+  const topbar=host&&typeof host.querySelector==='function'?host.querySelector('.gft-topbar'):null;
+  if(topbar&&typeof topbar.insertBefore==='function')topbar.insertBefore(button,topbar.firstChild||null);
+  else host.append(button);
+  render();void refresh().catch(()=>{});
  }
  function unmount(){
   mounted=false;
@@ -1025,6 +1029,9 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
  }
  const style=node('style');style.textContent=`
 .cupid-gallery-balance{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));z-index:6;max-width:calc(100% - 24px);min-height:44px;padding:9px 14px;border:1px solid #d7ae6388;border-radius:18px;background:#30212ee8;color:#ffe9b5;font-family:inherit;font-size:13px;font-weight:700;line-height:1.4;cursor:pointer;white-space:normal}
+.gft-topbar{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;max-width:calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right))}
+.gft-topbar>[data-archerlab-account-slot]{display:inline-flex;align-items:center;flex:0 0 auto}
+.gft-topbar .cupid-gallery-balance{position:static;top:auto;right:auto;z-index:auto;max-width:100%;min-height:38px;padding:7px 14px;border-radius:999px;font-size:12.5px;line-height:1.3;white-space:normal;text-align:center;flex:0 1 auto}
 .cupid-gallery-credit-dialog{box-sizing:border-box;margin:auto;inset:0;width:min(500px,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:20px;border:1px solid #92704c;border-radius:16px;background:#1b1017;color:#f7edf4;box-shadow:inset 0 0 0 4px #1b1017,inset 0 0 0 5px #6f503440,0 24px 80px #000a;overflow:auto;font:14px/1.6 sans-serif}
 .cupid-gallery-credit-dialog::backdrop{background:#09050ccc}
 .cupid-gallery-credit-dialog .harem-credit-heading{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #b48b5040}
@@ -1053,7 +1060,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
 .cupid-gallery-credit-dialog:is(.harem-attendance-dialog,.harem-attendance-notice)>p{text-align:center;margin:8px 0}
 .cupid-gallery-credit-toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:16000;padding:14px 24px;border:1px solid #b48b5088;border-radius:10px;background:#321016;color:#fff1d6;font-size:14px;font-weight:700;box-shadow:0 12px 32px #000a;pointer-events:auto;cursor:pointer;text-align:center}
 .cupid-gallery-credit-dialog :focus-visible,.cupid-gallery-balance:focus-visible{outline:2px solid #ffe4ed;outline-offset:3px}
-@media(max-width:480px){.cupid-gallery-credit-dialog{padding:16px}.cupid-gallery-credit-dialog .harem-credit-summary{padding:14px 16px}.cupid-gallery-credit-dialog .harem-credit-total{font-size:24px}}
+@media(max-width:480px){.cupid-gallery-credit-dialog{padding:16px}.cupid-gallery-credit-dialog .harem-credit-summary{padding:14px 16px}.cupid-gallery-credit-dialog .harem-credit-total{font-size:24px}.gft-topbar{gap:6px}.gft-topbar .cupid-gallery-balance{min-height:36px;padding:6px 11px;font-size:12px}}
 .cupid-login-nudge{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:16000;box-sizing:border-box;width:min(460px,calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right)));display:flex;flex-direction:column;gap:10px;padding:14px 16px;border:1px solid #9c794e;border-radius:14px;background:radial-gradient(ellipse at 100% 0,#5b223966,transparent 60%),#1b1017f5;color:#f7edf4;box-shadow:0 12px 32px #000a,inset 0 1px #f7d7a31f;font:14px/1.6 sans-serif;overflow-wrap:anywhere}
 .cupid-login-nudge__copy{margin:0;font-size:13px;line-height:1.6;color:#ffe9b5;word-break:keep-all}
 .cupid-login-nudge__actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
