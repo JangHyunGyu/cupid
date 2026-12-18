@@ -208,3 +208,111 @@ test('gallery-credits triggers 5-turn guest login nudge across all 9 locales wit
  const guardedTimeouts=cfgSrc.match(/typeof AbortSignal\.timeout\s*===\s*'function'\s*\?\s*AbortSignal\.timeout\(/g)||[];
  assert.equal(rawTimeouts.length,guardedTimeouts.length,'all AbortSignal.timeout calls in modules/config.js must be runtime-guarded');
 });
+
+function attendanceFixture({ claimed=false, balance=300, amount=100, owner='gu:browser', kind='guest', fetchOverride=null }={}){
+ const nodes=[];
+ const body={children:[],append(...items){for(const n of items){if(n&&typeof n==='object'){n.parent=body;this.children.push(n);}}}};
+ const all=()=>{const out=[];const walk=n=>{for(const c of n.children||[]){out.push(c);walk(c);}};walk(body);return out;};
+ const matchesSingle=(n,sel)=>{
+  if(sel==='#gallery-freetalk-overlay.active')return n.id==='gallery-freetalk-overlay'&&Boolean(n.className&&String(n.className).split(/\s+/).includes('active'));
+  if(sel.startsWith('.'))return String(n.className||'').split(/\s+/).includes(sel.slice(1));
+  return false;
+ };
+ const matches=(n,sel)=>sel.split(',').map(s=>s.trim()).filter(Boolean).some(s=>matchesSingle(n,s));
+ const createElement=tag=>{
+  const data={},attrs={};
+  const el={tag,children:[],className:'',textContent:'',open:false,hidden:false,isConnected:true,
+   setAttribute(k,v){attrs[String(k)]=String(v);},getAttribute(k){return attrs[String(k)]??null;},
+   append(...items){for(const n of items){if(n&&typeof n==='object'){n.parent=this;this.children.push(n);}}},
+   remove(){this.removed=true;body.children=body.children.filter(c=>c!==this);},
+   showModal(){this.open=true;},close(){this.open=false;},focus(){},
+   addEventListener(type,fn){(this._listeners||={})[type]=fn;},
+   click(){if(this._listeners&&typeof this._listeners.click==='function')this._listeners.click();}};
+  Object.defineProperty(el,'dataset',{get:()=>data,enumerable:true,configurable:true});
+  nodes.push(el);return el;
+ };
+ const errors=[],calls=[];
+ let walletClaimed=claimed,curBalance=balance;
+ const makeWallet=()=>({owner,kind,balance:curBalance,price:10,movePrice:10,day:'2026-12-18',dailyEarned:0,dailyLimit:kind==='account'?1000:300,dailyRemaining:kind==='account'?1000:300,roomFreeLimit:20,roomFreeRemaining:20,resetAt:'2026-12-19T00:00:00+09:00',attendanceClaimed:walletClaimed,attendanceAccountClaimed:walletClaimed,attendanceAmount:amount});
+ const document={documentElement:{lang:'ko'},createElement,head:createElement('head'),body,querySelectorAll:sel=>all().filter(n=>matches(n,sel)),querySelector:sel=>all().find(n=>matches(n,sel))||null,addEventListener(){}};
+ const root={GAME_LANG:'ko',archerlabAccount:{ready:Promise.resolve(),user:kind==='account'?{id:owner.replace(/^al:/,'')}:null},logCupidError:(err,ctx)=>errors.push({err,ctx}),addEventListener(){},location:{href:'https://cupid.archerlab.dev/gallery.html'}};
+ const fetch=async(url,init={})=>{
+  const u=new URL(url);calls.push(u.pathname);
+  if(fetchOverride)return fetchOverride(u.pathname,init);
+  if(u.pathname==='/api/session')return Response.json({user_id:owner,token:'tok',expires_at:Date.now()+3600000});
+  if(u.pathname==='/api/status')return Response.json({user:root.archerlabAccount.user,csrf:'csrf'});
+  if(u.pathname==='/api/session/start')return Response.json({request:'r',state:'s'});
+  if(u.pathname==='/api/sso')return Response.json({code:'c'});
+  if(u.pathname==='/api/credits')return Response.json(makeWallet());
+  if(u.pathname==='/api/credits/attendance'){walletClaimed=true;curBalance+=amount;return Response.json({amount,wallet:makeWallet()});}
+  throw new Error(url);
+ };
+ vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../assets/js/gallery-credits.js'),'utf8'),{window:root,document,fetch,Headers,Response,Request,ReadableStream,AbortController,AbortSignal,DOMException,Intl,Date,setTimeout,clearTimeout,console});
+ return {api:root.CupidGalleryCredits,document,body,nodes,errors,calls,root};
+}
+
+test('gallery freetalk promptAttendance opens once when mounted and unclaimed, claims via backend, and blocks repeats',async()=>{
+ const f=attendanceFixture({claimed:false,balance:300,amount:100});
+ const host=f.document.createElement('div');
+ f.document.body.append(host);
+ f.api.mount(host);
+ assert.equal(await f.api.promptAttendance(),true);
+ const dlgs=f.document.querySelectorAll('.harem-attendance-dialog');
+ assert.equal(dlgs.length,1);assert.equal(dlgs[0].open,true);
+ const confirmBtn=dlgs[0].children.find(n=>n.tag==='button');
+ await confirmBtn.onclick();
+ assert.equal(f.api.wallet.balance,400);
+ assert.equal(f.api.wallet.attendanceClaimed,true);
+ assert.equal(await f.api.promptAttendance(),false,'must not prompt again on same owner/day');
+ assert.equal(f.document.querySelectorAll('.harem-attendance-dialog').length,0);
+});
+
+test('gallery freetalk promptAttendance does not open when already claimed in harem or chatbot',async()=>{
+ const f=attendanceFixture({claimed:true});
+ const host=f.document.createElement('div');
+ f.document.body.append(host);
+ f.api.mount(host);
+ assert.equal(await f.api.promptAttendance(),false);
+ assert.equal(f.document.querySelector('.harem-attendance-dialog'),null);
+});
+
+test('gallery freetalk promptAttendance aborts silently if overlay is unmounted before check finishes',async()=>{
+ let releaseCredits;
+ const f=attendanceFixture({
+  claimed:false,
+  fetchOverride:async(p)=>{
+   if(p==='/api/session')return Response.json({user_id:'gu:browser',token:'tok',expires_at:Date.now()+3600000});
+   if(p==='/api/credits'){await new Promise(r=>{releaseCredits=r;});return Response.json({owner:'gu:browser',kind:'guest',balance:300,price:10,day:'2026-12-18',attendanceClaimed:false,attendanceAmount:100});}
+   throw new Error(p);
+  }
+ });
+ const host=f.document.createElement('div');
+ f.document.body.append(host);
+ f.api.mount(host);
+ const pending=f.api.promptAttendance();
+ await new Promise(r=>setTimeout(r,15));
+ f.api.unmount();
+ host.remove();
+ releaseCredits();
+ assert.equal(await pending,false);
+ assert.equal(f.document.querySelector('.harem-attendance-dialog'),null);
+});
+
+test('gallery freetalk promptAttendance suppresses transient network failures without error logs',async()=>{
+ const f=attendanceFixture({
+  fetchOverride:async()=>{throw new TypeError('Failed to fetch');}
+ });
+ const host=f.document.createElement('div');
+ f.document.body.append(host);
+ f.api.mount(host);
+ assert.equal(await f.api.promptAttendance(),false);
+ assert.equal(f.errors.length,0);
+ assert.equal(f.document.querySelector('.harem-attendance-dialog'),null);
+});
+
+test('gallery-freetalk.js triggers promptAttendance on open, guards focus against open dialogs, and unmounts on close',()=>{
+ const gftSrc=fs.readFileSync(path.join(__dirname,'../assets/js/gallery-freetalk.js'),'utf8');
+ assert.match(gftSrc,/CupidGalleryCredits\.promptAttendance\(\)/);
+ assert.match(gftSrc,/document\.querySelector\(['"]dialog\[open\]['"]\)/);
+ assert.match(gftSrc,/CupidGalleryCredits\.unmount\(\)/);
+});

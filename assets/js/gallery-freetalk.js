@@ -621,10 +621,21 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
         // 마지막 AI 메시지가 있으면 대사창에 표시
         this._showLastAssistantMessage();
 
+        // 갤러리 프리토킹 입장 시 미출석 상태면 자동 출석체크 팝업 표시
+        try {
+            if (window.CupidGalleryCredits && typeof window.CupidGalleryCredits.promptAttendance === 'function') {
+                const pendingPrompt = window.CupidGalleryCredits.promptAttendance();
+                if (pendingPrompt && typeof pendingPrompt.catch === 'function') {
+                    pendingPrompt.catch(() => {});
+                }
+            }
+        } catch (_) {}
+
         // 입력 포커스
         const input = document.getElementById('chat-input');
         if (input && (!window.isCupidDesktopPointer || window.isCupidDesktopPointer())) {
             setTimeout(() => { var __oc10, __oc11;
+                if (document.querySelector && document.querySelector('dialog[open]')) return;
                 if (this._galleryTalkEpoch === openEpoch
                     && this.currentCharId === charId
                     && (((__oc11 = (__oc10 = this.overlayEl) === null || __oc10 === void 0 ? void 0 : __oc10.classList) === null || __oc11 === void 0 ? void 0 : __oc11.contains('active')))) {
@@ -650,6 +661,11 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
 
         this.overlayEl.classList.remove('active');
         this.overlayEl.innerHTML = '';
+        try {
+            if (window.CupidGalleryCredits && typeof window.CupidGalleryCredits.unmount === 'function') {
+                window.CupidGalleryCredits.unmount();
+            }
+        } catch (_) {}
         this.isProcessing = false;
         this.isTyping = false;
         this.skipTyping = false;
