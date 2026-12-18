@@ -152,12 +152,66 @@
         ]
     });
 
+    function _extractOutingSection(rawText, candidateTitles, sectionIndex) {
+        const src = String(rawText || '').trim();
+        if (!src) return null;
+        const headerRe = /^\s*===\s*\[([^\]]+)\]\s*===\s*$/m.test(src)
+            ? /^\s*===\s*\[([^\]]+)\]\s*===\s*$/
+            : /^\s*\[([^\]]+)\]\s*$/;
+        const lines = src.split('\n');
+        const sections = [];
+        let curTitle = null;
+        let curLines = [];
+        for (const line of lines) {
+            const m = line.match(headerRe);
+            if (m) {
+                if (curTitle !== null || curLines.some(l => l.trim())) {
+                    sections.push({ title: curTitle || '', body: curLines.join('\n').trim() });
+                }
+                curTitle = m[1].trim();
+                curLines = [];
+            } else {
+                curLines.push(line);
+            }
+        }
+        if (curTitle !== null || curLines.some(l => l.trim())) {
+            sections.push({ title: curTitle || '', body: curLines.join('\n').trim() });
+        }
+        if (!sections.length) return src;
+        const wanted = (candidateTitles || []).map(title => String(title || '').trim().toLowerCase());
+        const byTitle = sections.find(s => wanted.includes(s.title.toLowerCase()));
+        if (byTitle && byTitle.body) return byTitle.body;
+        if (typeof sectionIndex === 'number' && sectionIndex >= 0 && sections[sectionIndex] && sections[sectionIndex].body) {
+            return sections[sectionIndex].body;
+        }
+        return null;
+    }
+
+    const OUTING_TO_GALLERY_ID = { seyoun: 'Seoyeon', yuna: 'Yuna', dain: 'Dain', teacher: 'Teacher', nurse: 'Nurse' };
+
+    function _resolveOutingPlaceOverride(store, charId, placeId, placeIndex, lang) {
+        if (!store || typeof store.get !== 'function' || !charId || !placeId) return null;
+        const galleryId = OUTING_TO_GALLERY_ID[charId];
+        if (galleryId) {
+            const rawProfile = store.get('individual', `gallery.${galleryId}.profile`, lang);
+            if (rawProfile !== null) {
+                const extracted = _extractOutingSection(
+                    rawProfile,
+                    [`외출: ${placeId}`, `Outing: ${placeId}`, placeId],
+                    placeIndex + 1
+                );
+                if (extracted !== null) return extracted;
+            }
+        }
+        return store.get('individual', `outing.${charId}.${placeId}`, lang);
+    }
+
     function getPlaces(charId, lang) {
         const list = PLACES[charId] || [];
         const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
         if (!store || typeof store.get !== 'function') return list;
-        return list.map(place => {
-            const ov = store.get('individual', `outing.${charId}.${place.id}`, lang || 'ko');
+        return list.map((place, idx) => {
+            const ov = _resolveOutingPlaceOverride(store, charId, place.id, idx, lang || 'ko');
             if (ov === null) return place;
             const normLang = String(lang || 'ko').toLowerCase().split('_')[0];
             return { ...place, hints: { ...(place.hints || {}), [normLang]: ov } };
@@ -182,11 +236,14 @@
         if (store && typeof store.get === 'function' && place.id) {
             const ownerKey = charId || Object.keys(PLACES).find(k => (PLACES[k] || []).some(p => p.id === place.id)) || '';
             if (ownerKey) {
-                const ovHint = store.get('individual', `outing.${ownerKey}.${place.id}`, lang);
+                const placeIdx = (PLACES[ownerKey] || []).findIndex(p => p.id === place.id);
+                const ovHint = _resolveOutingPlaceOverride(store, ownerKey, place.id, placeIdx, lang);
                 if (ovHint !== null) hint = ovHint;
             }
         }
-        const _ovTpl = store && typeof store.get === 'function' ? store.get('common', 'client.gallery.outingRuntimeTemplate', lang) : null;
+        const _ovEvents = store && typeof store.get === 'function' ? store.get('common', 'client.galleryAndEvents', lang) : null;
+        const _ovTpl = (_ovEvents !== null ? _extractOutingSection(_ovEvents, ['외출 데이트 런타임', 'Outing Runtime Template'], 5) : null)
+            ?? (store && typeof store.get === 'function' ? store.get('common', 'client.gallery.outingRuntimeTemplate', lang) : null);
         if (_ovTpl !== null) {
             return String(_ovTpl)
                 .split('{placeName}').join(name)

@@ -164,10 +164,58 @@ function _getFreeTalkPromptOverridesRevision() {
     return (store && typeof store.getRevision === 'function') ? String(store.getRevision() || '') : '';
 }
 
+function _extractFreeTalkSection(rawText, candidateTitles, sectionIndex) {
+    const src = String(rawText || '').trim();
+    if (!src) return null;
+    const headerRe = /^\s*===\s*\[([^\]]+)\]\s*===\s*$/m.test(src)
+        ? /^\s*===\s*\[([^\]]+)\]\s*===\s*$/
+        : /^\s*\[([^\]]+)\]\s*$/;
+    const lines = src.split('\n');
+    const sections = [];
+    let curTitle = null;
+    let curLines = [];
+    for (const line of lines) {
+        const m = line.match(headerRe);
+        if (m) {
+            if (curTitle !== null || curLines.some(l => l.trim())) {
+                sections.push({ title: curTitle || '', body: curLines.join('\n').trim() });
+            }
+            curTitle = m[1].trim();
+            curLines = [];
+        } else {
+            curLines.push(line);
+        }
+    }
+    if (curTitle !== null || curLines.some(l => l.trim())) {
+        sections.push({ title: curTitle || '', body: curLines.join('\n').trim() });
+    }
+    if (!sections.length) return src;
+    const wanted = (candidateTitles || []).map(title => String(title || '').trim().toLowerCase());
+    const byTitle = sections.find(s => wanted.includes(s.title.toLowerCase()));
+    if (byTitle && byTitle.body) return byTitle.body;
+    if (typeof sectionIndex === 'number' && sectionIndex >= 0 && sections[sectionIndex] && sections[sectionIndex].body) {
+        return sections[sectionIndex].body;
+    }
+    return null;
+}
+
 function _resolveFreeTalkSceneOverride(sceneId, field, lang, fallback) {
     if (!sceneId) return fallback;
     const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
-    return (store && typeof store.resolve === 'function')
+    if (!store) return fallback;
+    if (typeof store.get === 'function') {
+        const unifiedRaw = store.get('individual', `scene.${sceneId}`, lang);
+        if (unifiedRaw !== null) {
+            const isCtx = field === 'context';
+            const extracted = _extractFreeTalkSection(
+                unifiedRaw,
+                isCtx ? ['장면 상황', 'Scene Context', 'Context'] : ['인물 태도', 'Scene Personality', 'Personality'],
+                isCtx ? 0 : 1
+            );
+            if (extracted !== null) return extracted;
+        }
+    }
+    return (typeof store.resolve === 'function')
         ? store.resolve('individual', `scene.${sceneId}.${field}`, lang, fallback)
         : fallback;
 }
@@ -742,9 +790,19 @@ class FreeTalkSystem {
         const parts = [];
         if (stage && STAGES[stage]) {
             const store = typeof globalThis !== 'undefined' ? globalThis.ArcherlabPromptOverrides : (typeof window !== 'undefined' ? window.ArcherlabPromptOverrides : null);
-            const resolvedStage = (store && typeof store.resolve === 'function')
-                ? store.resolve('individual', `haeunStage.${stage}`, language, pick(STAGES[stage]))
-                : pick(STAGES[stage]);
+            let resolvedStage = null;
+            if (store && typeof store.get === 'function') {
+                const rawHaeun = store.get('individual', 'haeunStages', language);
+                if (rawHaeun !== null) {
+                    const stageOrder = ['cheer', 'notice', 'waver', 'guilt', 'decide', 'misunderstanding'];
+                    resolvedStage = _extractFreeTalkSection(rawHaeun, [stage], stageOrder.indexOf(stage));
+                }
+            }
+            if (resolvedStage === null) {
+                resolvedStage = (store && typeof store.resolve === 'function')
+                    ? store.resolve('individual', `haeunStage.${stage}`, language, pick(STAGES[stage]))
+                    : pick(STAGES[stage]);
+            }
             parts.push(String(resolvedStage || '').replace(/\{R\}/g, rivalName));
         }
         // 하은이 말하는 모든 장면(자유 대화·그룹 대화·스위치 그룹·private_1/2)에 같은 호감도 기준을 붙인다.

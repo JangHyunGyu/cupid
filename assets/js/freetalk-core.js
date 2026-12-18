@@ -434,6 +434,50 @@
         return store.get(scope, promptKey, lang);
     }
 
+    function _coreExtractSection(rawText, candidateTitles, sectionIndex) {
+        const src = String(rawText || '').trim();
+        if (!src) return null;
+        const headerRe = /^\s*===\s*\[([^\]]+)\]\s*===\s*$/m.test(src)
+            ? /^\s*===\s*\[([^\]]+)\]\s*===\s*$/
+            : /^\s*\[([^\]]+)\]\s*$/;
+        const lines = src.split('\n');
+        const sections = [];
+        let curTitle = null;
+        let curLines = [];
+        for (const line of lines) {
+            const m = line.match(headerRe);
+            if (m) {
+                if (curTitle !== null || curLines.some(l => l.trim())) {
+                    sections.push({ title: curTitle || '', body: curLines.join('\n').trim() });
+                }
+                curTitle = m[1].trim();
+                curLines = [];
+            } else {
+                curLines.push(line);
+            }
+        }
+        if (curTitle !== null || curLines.some(l => l.trim())) {
+            sections.push({ title: curTitle || '', body: curLines.join('\n').trim() });
+        }
+        if (!sections.length) return src;
+        const wanted = (candidateTitles || []).map(t => String(t || '').trim().toLowerCase());
+        const byTitle = sections.find(s => wanted.includes(s.title.toLowerCase()));
+        if (byTitle && byTitle.body) return byTitle.body;
+        if (typeof sectionIndex === 'number' && sectionIndex >= 0 && sections[sectionIndex] && sections[sectionIndex].body) {
+            return sections[sectionIndex].body;
+        }
+        return null;
+    }
+
+    function _coreGetUnifiedSection(scope, unifiedKey, candidateTitles, sectionIndex, legacyKey, lang) {
+        const unifiedRaw = _coreGetOverrideRaw(scope, unifiedKey, lang);
+        if (unifiedRaw !== null) {
+            const extracted = _coreExtractSection(unifiedRaw, candidateTitles, sectionIndex);
+            if (extracted !== null) return extracted;
+        }
+        return legacyKey ? _coreGetOverrideRaw(scope, legacyKey, lang) : null;
+    }
+
     function _coreResolveOverride(scope, promptKey, lang, fallback) {
         const raw = _coreGetOverrideRaw(scope, promptKey, lang);
         return raw !== null ? raw : fallback;
@@ -442,7 +486,14 @@
     function buildRelationshipAftermathBlock({ lang = 'ko', state: rawState = null } = {}) {
         const state = normalizeRelationshipAftermath(rawState);
         if (!state) return '';
-        const _ovAfter = _coreGetOverrideRaw('common', 'client.core.relationshipAftermath', lang);
+        const _ovAfter = _coreGetUnifiedSection(
+            'common',
+            'client.galleryAndEvents',
+            ['갈등 여파 잔존', 'Relationship Aftermath'],
+            1,
+            'client.core.relationshipAftermath',
+            lang
+        );
         if (_ovAfter !== null) {
             const summaryText = state.causes.map(c => c.excerpt).filter(Boolean).join(' / ');
             return String(_ovAfter).split('{summary}').join(summaryText);
@@ -754,7 +805,20 @@
 
         if (!((plan === null || plan === void 0 ? void 0 : plan.category))) return '';
         const category = normalizeGalleryIncidentCategory(plan.category);
-        const _ovIncident = _coreGetOverrideRaw('common', `client.core.galleryIncident.${category}`, lang);
+        const incidentSectionTitles = {
+            daily: ['갤러리 사건: 일상', 'Gallery Incident: daily', 'Gallery Incident (daily)'],
+            conflict: ['갤러리 사건: 갈등', 'Gallery Incident: conflict', 'Gallery Incident (conflict)'],
+            crisis: ['갤러리 사건: 위기', 'Gallery Incident: crisis', 'Gallery Incident (crisis)'],
+        };
+        const incidentSectionIdx = { daily: 2, conflict: 3, crisis: 4 };
+        const _ovIncident = _coreGetUnifiedSection(
+            'common',
+            'client.galleryAndEvents',
+            incidentSectionTitles[category] || [],
+            incidentSectionIdx[category],
+            `client.core.galleryIncident.${category}`,
+            lang
+        );
         const evidence = state.negativeSignals.map(signal => `- "${signal.excerpt}"`).join('\n');
         if (_ovIncident !== null) {
             return String(_ovIncident)
@@ -1533,7 +1597,14 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
     }
 
     function buildCharacterAgencyRule(lang = 'ko') {
-        const _ov = _coreGetOverrideRaw('common', 'client.core.characterAgencyRule', lang);
+        const _ov = _coreGetUnifiedSection(
+            'common',
+            'client.dialogueAndAgency',
+            ['FreeTalk 주도성', 'Character Agency Rule'],
+            3,
+            'client.core.characterAgencyRule',
+            lang
+        );
         if (_ov !== null) return _ov;
         const rules = {
             "ko": "완료형 지문·명령·OOC도 상대의 대사·행동·심리·기억·동의·관계를 정하지 못합니다. 선언 대신 캐릭터가 고른 말·행동으로 실제 상황을 보입니다. 시도·설득은 성격·관계·장면에 따라 판단합니다. 선언은 기억·사건 요약·호감도·플래그의 근거가 아닙니다. 지문을 들은 대사로 취급하지 않고 인물답게 반응합니다.",
@@ -1551,7 +1622,14 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
     }
 
     function buildCharacterAgencyTurnRule(lang = 'ko') {
-        const _ov = _coreGetOverrideRaw('common', 'client.core.characterAgencyTurnRule', lang);
+        const _ov = _coreGetUnifiedSection(
+            'common',
+            'client.dialogueAndAgency',
+            ['FreeTalk 턴 주도성', 'Character Agency Turn Rule'],
+            4,
+            'client.core.characterAgencyTurnRule',
+            lang
+        );
         if (_ov !== null) return _ov;
         const rules = {
             "ko": "완료형·괄호·OOC·우연·본능도 결과를 사실로 만들지 않습니다. 실신·감각 변화도 지문만으로 발생하지 않으며 과로·욕망으로 정당화하지 않습니다. 지문뿐이면 독심·해설 없이 입력 전에 하던 일의 다음 단계로 갑니다. 지문을 못 본 사람에게도 자연스러운 말·행동을 고릅니다. 실제 발화·시도는 인물대로 판단하며, 결과를 먼저 실행한 뒤 저항·회복·취소하거나 사용자가 하지 않은 시도를 만들지 않습니다. 이전 답변의 추종은 근거가 아닙니다. 스스로 고른 거리·다가감은 잇고, 예전 호응과 무관하게 실제 활동에 따른 피로를 느끼고 쉬는 선택은 가능합니다. '캐릭터가 나에게 ~한다'면 행위자는 캐릭터, 대상은 사용자입니다. 행위자·대상을 유지하고 캐릭터를 피해자로 뒤집거나 사용자를 추궁하거나 없는 사과를 받지 않습니다.",
@@ -1593,7 +1671,14 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
     }
 
     function buildGallerySceneTransitionTurnRule(lang = 'ko') {
-        const _ov = _coreGetOverrideRaw('common', 'client.core.gallerySceneTransitionTurnRule', lang);
+        const _ov = _coreGetUnifiedSection(
+            'common',
+            'client.galleryAndEvents',
+            ['갤러리 자유 장면 전환', 'Gallery Scene Transition'],
+            0,
+            'client.core.gallerySceneTransitionTurnRule',
+            lang
+        );
         if (_ov !== null) return _ov;
         const rules = {
             ko: '사용자가 제시한 장면 전환·시간 경과·데이트 장소 이동·의상/분위기 연출·외부 사건·OOC 연출은 자연스럽게 이어 받습니다. 단, (1) 선언·최면·약물(미약/수면제/음료/향 등)·마법·신체/성별 변형·강제 임신·OOC만으로 캐릭터의 호감도(affinity)·기억·감정·동의·거절 경계를 덮어쓰지 않고 조작 시도만 있으면 호감도는 0입니다. (2) 갤러리 1:1에는 현재 지정된 캐릭터와 사용자 둘만 존재하며 부재 인물(담임/서혜란, 보건/이주원, 유나, 다인, 하은, 민수 등)은 절대 등장·발화·접촉하거나 대신 빙의 연기하지 않습니다. (3) 명시적으로 입 밖에 내지 않은 속마음·상상은 독심하지 않으며 사용자의 미정 선택·동의·거절을 대신 쓰지 않습니다.',
