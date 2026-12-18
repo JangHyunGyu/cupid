@@ -3184,21 +3184,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_ahegao": {
-    "version": "4ee1c6811a5232c3713271af",
+    "version": "2f7c6ae81d16afc96d10b908",
     "files": [
       {
         "path": "assets/images/characters/haeun_ahegao.png",
-        "key": "images/65a4c9468e16981da8c59e98dcab3e9fca9c3963289a725185725ef89e89a25c.png",
-        "sha256": "65a4c9468e16981da8c59e98dcab3e9fca9c3963289a725185725ef89e89a25c",
-        "etag": "38e8653b2e9c907152cbea737ac7b423",
-        "size": 732291
+        "key": "images/223308d1f59442450899de4a3a58dc3d0e19add264ac00ffbd95936f18d03ffe.png",
+        "sha256": "223308d1f59442450899de4a3a58dc3d0e19add264ac00ffbd95936f18d03ffe",
+        "etag": "6f3d12f232dd83d0afbc89c73f09d67a",
+        "size": 728336
       },
       {
         "path": "assets/images/characters/haeun_ahegao.webp",
-        "key": "images/26ba1d83c3bacec53462c998e277a44f4b019443d313c72beb8faffc191d7618.webp",
-        "sha256": "26ba1d83c3bacec53462c998e277a44f4b019443d313c72beb8faffc191d7618",
-        "etag": "bc19b3effca6592a36300f8b44bc2409",
-        "size": 95062
+        "key": "images/c6c9386872a43b208c187cd1cc222ec5ca2fd813b8b657520718103b6cad8d41.webp",
+        "sha256": "c6c9386872a43b208c187cd1cc222ec5ca2fd813b8b657520718103b6cad8d41",
+        "etag": "839d8257f4b02893f3bb98fa244c1a80",
+        "size": 94522
       }
     ]
   },
@@ -3317,21 +3317,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_choking": {
-    "version": "b08798cf7a9b40f877b0b016",
+    "version": "9505378699a74e1f94a7c379",
     "files": [
       {
         "path": "assets/images/characters/haeun_choking.png",
-        "key": "images/72deee481ec67780baaef71dfa6d8ba4efc5b96d66119f87d865810618228d5d.png",
-        "sha256": "72deee481ec67780baaef71dfa6d8ba4efc5b96d66119f87d865810618228d5d",
-        "etag": "01c53d0cf3cc4f0412b4cdb67ce9bbeb",
-        "size": 1901691
+        "key": "images/b7372806cb4c71e14c37232214ab69e68aa188b7f37cbe7e730a295ce9f97940.png",
+        "sha256": "b7372806cb4c71e14c37232214ab69e68aa188b7f37cbe7e730a295ce9f97940",
+        "etag": "cf1d13d31eee49404eb4ff6c03403b42",
+        "size": 2322517
       },
       {
         "path": "assets/images/characters/haeun_choking.webp",
-        "key": "images/688085f5fc4613c34a0be00044f4b76f0b0ce98d1f8268314bd1518797cca3ca.webp",
-        "sha256": "688085f5fc4613c34a0be00044f4b76f0b0ce98d1f8268314bd1518797cca3ca",
-        "etag": "768d5f6ff2f36cb6617fbfe90b7943fc",
-        "size": 186388
+        "key": "images/aa94826828f4a40d2786044312f032d5b2dc8927bdc1e1d739e648c34dd7fc0a.webp",
+        "sha256": "aa94826828f4a40d2786044312f032d5b2dc8927bdc1e1d739e648c34dd7fc0a",
+        "etag": "2c7b71e0a427239efae88aee939f81d9",
+        "size": 229770
       }
     ]
   },
@@ -3374,21 +3374,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_climax_03": {
-    "version": "e50df24949336d2291ad357f",
+    "version": "da316d38940ea07874ba6fa1",
     "files": [
       {
         "path": "assets/images/characters/haeun_climax_03.png",
-        "key": "images/b4c7922e3b0193035546208d98979f3534508887b6062a49b41b42d4d0d59904.png",
-        "sha256": "b4c7922e3b0193035546208d98979f3534508887b6062a49b41b42d4d0d59904",
-        "etag": "e58893d5d1aec211b7aaec85b652b11a",
-        "size": 1099709
+        "key": "images/d6d320e2769bff1841ab661bd8b91384f940571d718356395e13bf44f21fbc38.png",
+        "sha256": "d6d320e2769bff1841ab661bd8b91384f940571d718356395e13bf44f21fbc38",
+        "etag": "8d8d62c98d735b69d314f46cb94cd4c1",
+        "size": 2325142
       },
       {
         "path": "assets/images/characters/haeun_climax_03.webp",
-        "key": "images/65aec0dcc4099b6d98c348c4dd812b8c833aca87cd2ccda8c21a5e036521df32.webp",
-        "sha256": "65aec0dcc4099b6d98c348c4dd812b8c833aca87cd2ccda8c21a5e036521df32",
-        "etag": "6b1fadc20375b2275937ff99e696b825",
-        "size": 129226
+        "key": "images/8a2eff50073b3609ba228380f628a82f84d7acecb70cf29a1f01b11f05526bc9.webp",
+        "sha256": "8a2eff50073b3609ba228380f628a82f84d7acecb70cf29a1f01b11f05526bc9",
+        "etag": "1fa06a317016adc4f7f2a05fa46e4e4f",
+        "size": 222436
       }
     ]
   },
