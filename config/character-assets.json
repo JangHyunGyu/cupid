@@ -16173,41 +16173,14 @@
             "assets/images/characters/teacher_flushed_02.png",
             "assets/characters/teacher/expressions/flushed/02/sprite.png"
           ],
-          "sha256": "e5569e9f9452b429a5f374d7f700e11cdadcb0b89f908e3719a52e00574ff4c0",
-          "bytes": 2869694
+          "sha256": "cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1",
+          "bytes": 3242182
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/flushed/02/sprite.webp",
           "publicPaths": [
             "assets/images/characters/teacher_flushed_02.webp",
             "assets/characters/teacher/expressions/flushed/02/sprite.webp"
-          ],
-          "sha256": "e432abaa64cc0d9b8e84471fdebe8c7af72405cbcf8d7eae45a9280c8ea2673f",
-          "bytes": 272603
-        }
-      }
-    },
-    {
-      "id": "teacher/expressions/flushed/03",
-      "characterId": "teacher",
-      "role": "expression",
-      "expression": "flushed",
-      "variant": "03",
-      "files": {
-        "sprite.png": {
-          "source": "assets/characters/teacher/expressions/flushed/03/sprite.png",
-          "publicPaths": [
-            "assets/images/characters/teacher_flushed_03.png",
-            "assets/characters/teacher/expressions/flushed/03/sprite.png"
-          ],
-          "sha256": "cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1",
-          "bytes": 3242182
-        },
-        "sprite.webp": {
-          "source": "assets/characters/teacher/expressions/flushed/03/sprite.webp",
-          "publicPaths": [
-            "assets/images/characters/teacher_flushed_03.webp",
-            "assets/characters/teacher/expressions/flushed/03/sprite.webp"
           ],
           "sha256": "35fcd7c5c126478bc191cc0ba983b54eccc2906401e7f5797dac3bebe98361e6",
           "bytes": 316681

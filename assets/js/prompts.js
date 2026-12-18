@@ -1085,10 +1085,7 @@ const CHARACTER_EXPRESSION_VARIANT_PATHS = Object.freeze({
     }),
     Teacher: Object.freeze({
         smile: makeCharacterExpressionVariants('teacher', 'smile', 2),
-        flushed: Object.freeze([
-            'assets/images/characters/teacher_flushed.png',
-            'assets/images/characters/teacher_flushed_03.png'
-        ]),
+        flushed: makeCharacterExpressionVariants('teacher', 'flushed', 2),
         climax: makeCharacterExpressionVariants('teacher', 'climax', 11)
     }),
     Nurse: Object.freeze({

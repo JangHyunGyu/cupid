@@ -8365,27 +8365,13 @@
     "size": 272072
   },
   "assets/images/characters/teacher_flushed_02.png": {
-    "sourceHash": "e5569e9f9452b429a5f374d7f700e11cdadcb0b89f908e3719a52e00574ff4c0",
-    "key": "images/c30faad7bf56d3c9e4c1067d5e51856e8728616ce867b403805a5d9dfb5814d2.png",
-    "sha256": "c30faad7bf56d3c9e4c1067d5e51856e8728616ce867b403805a5d9dfb5814d2",
-    "etag": "e4dc862e013126850b9491a3dba09368",
-    "size": 2869657
-  },
-  "assets/images/characters/teacher_flushed_02.webp": {
-    "sourceHash": "e432abaa64cc0d9b8e84471fdebe8c7af72405cbcf8d7eae45a9280c8ea2673f",
-    "key": "images/5b0c59b176d9e939ff7b9bd4658a10cae779408c5310ea4ec8f516e6c7864a89.webp",
-    "sha256": "5b0c59b176d9e939ff7b9bd4658a10cae779408c5310ea4ec8f516e6c7864a89",
-    "etag": "865beef93c0056fe549afc2959271756",
-    "size": 272566
-  },
-  "assets/images/characters/teacher_flushed_03.png": {
     "sourceHash": "cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1",
     "key": "images/3ff4fa586581f683eab579a5cc5f30227bf7cb0dc2b08655615a4424f30f3a30.png",
     "sha256": "3ff4fa586581f683eab579a5cc5f30227bf7cb0dc2b08655615a4424f30f3a30",
     "etag": "87345e1e0393f4b45e7dc621307b5b5a",
     "size": 3242145
   },
-  "assets/images/characters/teacher_flushed_03.webp": {
+  "assets/images/characters/teacher_flushed_02.webp": {
     "sourceHash": "35fcd7c5c126478bc191cc0ba983b54eccc2906401e7f5797dac3bebe98361e6",
     "key": "images/7362161a138f0e0a6f5aac972951690396e6ae6dc91a68546294169356d1582f.webp",
     "sha256": "7362161a138f0e0a6f5aac972951690396e6ae6dc91a68546294169356d1582f",

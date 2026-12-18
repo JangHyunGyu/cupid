@@ -5840,21 +5840,11 @@
       "backupKey": "objects/sources/10c656a92ecfc40f390035ab9d8addf5b141963c19c3af4105bc8fbd956c9f31.webp"
     },
     "assets/characters/teacher/expressions/flushed/02/sprite.png": {
-      "sha256": "e5569e9f9452b429a5f374d7f700e11cdadcb0b89f908e3719a52e00574ff4c0",
-      "bytes": 2869694,
-      "backupKey": "objects/sources/e5569e9f9452b429a5f374d7f700e11cdadcb0b89f908e3719a52e00574ff4c0.png"
-    },
-    "assets/characters/teacher/expressions/flushed/02/sprite.webp": {
-      "sha256": "e432abaa64cc0d9b8e84471fdebe8c7af72405cbcf8d7eae45a9280c8ea2673f",
-      "bytes": 272603,
-      "backupKey": "objects/sources/e432abaa64cc0d9b8e84471fdebe8c7af72405cbcf8d7eae45a9280c8ea2673f.webp"
-    },
-    "assets/characters/teacher/expressions/flushed/03/sprite.png": {
       "sha256": "cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1",
       "bytes": 3242182,
       "backupKey": "objects/sources/cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1.png"
     },
-    "assets/characters/teacher/expressions/flushed/03/sprite.webp": {
+    "assets/characters/teacher/expressions/flushed/02/sprite.webp": {
       "sha256": "35fcd7c5c126478bc191cc0ba983b54eccc2906401e7f5797dac3bebe98361e6",
       "bytes": 316681,
       "backupKey": "objects/sources/35fcd7c5c126478bc191cc0ba983b54eccc2906401e7f5797dac3bebe98361e6.webp"
@@ -15205,21 +15195,11 @@
       "backupKey": "objects/sources/560f13d2b2d221de3b08e490004e7dc7869905145f587bef86e283f886719ff8.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/teacher_flushed_02.png": {
-      "sha256": "c30faad7bf56d3c9e4c1067d5e51856e8728616ce867b403805a5d9dfb5814d2",
-      "bytes": 2869657,
-      "backupKey": "objects/sources/c30faad7bf56d3c9e4c1067d5e51856e8728616ce867b403805a5d9dfb5814d2.png"
-    },
-    "tests/fixtures/corrected-media/assets/images/characters/teacher_flushed_02.webp": {
-      "sha256": "5b0c59b176d9e939ff7b9bd4658a10cae779408c5310ea4ec8f516e6c7864a89",
-      "bytes": 272566,
-      "backupKey": "objects/sources/5b0c59b176d9e939ff7b9bd4658a10cae779408c5310ea4ec8f516e6c7864a89.webp"
-    },
-    "tests/fixtures/corrected-media/assets/images/characters/teacher_flushed_03.png": {
       "sha256": "3ff4fa586581f683eab579a5cc5f30227bf7cb0dc2b08655615a4424f30f3a30",
       "bytes": 3242145,
       "backupKey": "objects/sources/3ff4fa586581f683eab579a5cc5f30227bf7cb0dc2b08655615a4424f30f3a30.png"
     },
-    "tests/fixtures/corrected-media/assets/images/characters/teacher_flushed_03.webp": {
+    "tests/fixtures/corrected-media/assets/images/characters/teacher_flushed_02.webp": {
       "sha256": "7362161a138f0e0a6f5aac972951690396e6ae6dc91a68546294169356d1582f",
       "bytes": 316644,
       "backupKey": "objects/sources/7362161a138f0e0a6f5aac972951690396e6ae6dc91a68546294169356d1582f.webp"

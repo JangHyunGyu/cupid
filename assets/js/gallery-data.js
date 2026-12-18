@@ -2980,7 +2980,7 @@ GalleryData.EXPRESSION_VARIANTS = Object.freeze({
     },
     teacher: {
         smile: ['02'],
-        flushed: ['03'],
+        flushed: ['02'],
         climax: ['02', '03', '04', '05', '06', '07', '08', '09', '10', '11']
     },
     nurse: {
