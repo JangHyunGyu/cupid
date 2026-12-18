@@ -1120,7 +1120,8 @@ const makeCharacterExpressionVariants = (charId, expr, maxVariant) => {
 const CHARACTER_EXPRESSION_VARIANT_PATHS = Object.freeze({
     Seoyeon: Object.freeze({
         flushed: makeCharacterExpressionVariants('seyoun', 'flushed', 6),
-        climax: makeCharacterExpressionVariants('seyoun', 'climax', 6)
+        climax: makeCharacterExpressionVariants('seyoun', 'climax', 6),
+        afterglow: makeCharacterExpressionVariants('seyoun', 'afterglow', 2)
     }),
     Yuna: Object.freeze({
         flushed: makeCharacterExpressionVariants('yuna', 'flushed', 3),
@@ -1133,17 +1134,21 @@ const CHARACTER_EXPRESSION_VARIANT_PATHS = Object.freeze({
     }),
     Teacher: Object.freeze({
         smile: makeCharacterExpressionVariants('teacher', 'smile', 2),
-        flushed: makeCharacterExpressionVariants('teacher', 'flushed', 2),
-        climax: makeCharacterExpressionVariants('teacher', 'climax', 11)
+        climax: makeCharacterExpressionVariants('teacher', 'climax', 12),
+        scared: makeCharacterExpressionVariants('teacher', 'scared', 2),
+        submissive_lust: makeCharacterExpressionVariants('teacher', 'submissive_lust', 2)
     }),
     Nurse: Object.freeze({
         smile: makeCharacterExpressionVariants('nurse', 'smile', 2),
-        flushed: makeCharacterExpressionVariants('nurse', 'flushed', 3),
-        climax: makeCharacterExpressionVariants('nurse', 'climax', 9)
+        flushed: makeCharacterExpressionVariants('nurse', 'flushed', 4),
+        climax: makeCharacterExpressionVariants('nurse', 'climax', 9),
+        seductive: makeCharacterExpressionVariants('nurse', 'seductive', 2),
+        smirk: makeCharacterExpressionVariants('nurse', 'smirk', 2),
+        very_shy: makeCharacterExpressionVariants('nurse', 'very_shy', 2)
     }),
     Haeun: Object.freeze({
-        flushed: makeCharacterExpressionVariants('haeun', 'flushed', 3),
-        climax: makeCharacterExpressionVariants('haeun', 'climax', 8)
+        flushed: makeCharacterExpressionVariants('haeun', 'flushed', 4),
+        climax: makeCharacterExpressionVariants('haeun', 'climax', 7)
     }),
     Minsu: Object.freeze({
         smile: makeCharacterExpressionVariants('minsu', 'smile', 2),

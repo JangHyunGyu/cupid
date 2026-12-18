@@ -2967,7 +2967,8 @@ GalleryData.OUTFIT_EXPRESSIONS = Object.freeze({
 GalleryData.EXPRESSION_VARIANTS = Object.freeze({
     seyoun: {
         flushed: ['02', '03', '04', '05', '06'],
-        climax: ['02', '03', '04', '05', '06']
+        climax: ['02', '03', '04', '05', '06'],
+        afterglow: ['02']
     },
     yuna: {
         flushed: ['02', '03'],
@@ -2980,17 +2981,21 @@ GalleryData.EXPRESSION_VARIANTS = Object.freeze({
     },
     teacher: {
         smile: ['02'],
-        flushed: ['02'],
-        climax: ['02', '03', '04', '05', '06', '07', '08', '09', '10', '11']
+        climax: ['02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
+        scared: ['02'],
+        submissive_lust: ['02']
     },
     nurse: {
         smile: ['02'],
-        flushed: ['02', '03'],
-        climax: ['02', '03', '04', '05', '06', '07', '08', '09']
+        flushed: ['02', '03', '04'],
+        climax: ['02', '03', '04', '05', '06', '07', '08', '09'],
+        seductive: ['02'],
+        smirk: ['02'],
+        very_shy: ['02']
     },
     haeun: {
-        flushed: ['02', '03'],
-        climax: ['02', '03', '04', '05', '06', '07', '08']
+        flushed: ['02', '03', '04'],
+        climax: ['02', '03', '04', '05', '06', '07']
     }
 });
 GalleryData.getExpressionRequirement = function (charId, expression) { var __oc8, __oc9;

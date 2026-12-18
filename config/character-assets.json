@@ -4077,33 +4077,6 @@
       }
     },
     {
-      "id": "haeun/expressions/climax/08",
-      "characterId": "haeun",
-      "role": "expression",
-      "expression": "climax",
-      "variant": "08",
-      "files": {
-        "sprite.png": {
-          "source": "assets/characters/haeun/expressions/climax/08/sprite.png",
-          "publicPaths": [
-            "assets/images/characters/haeun_climax_08.png",
-            "assets/characters/haeun/expressions/climax/08/sprite.png"
-          ],
-          "bytes": 1593322,
-          "sha256": "8fa52c74e7586747e3f9554199842881dfbc221aa2d3b778d5707503c9d787a7"
-        },
-        "sprite.webp": {
-          "source": "assets/characters/haeun/expressions/climax/08/sprite.webp",
-          "publicPaths": [
-            "assets/images/characters/haeun_climax_08.webp",
-            "assets/characters/haeun/expressions/climax/08/sprite.webp"
-          ],
-          "bytes": 189625,
-          "sha256": "de2068ad8d309cc075b36b223d901b0bd3f0563e4c83375609ca303e4835e49b"
-        }
-      }
-    },
-    {
       "id": "haeun/expressions/cold/01",
       "characterId": "haeun",
       "role": "expression",
@@ -4613,6 +4586,33 @@
           ],
           "sha256": "ca71f7a250d36546901270fd373194bac679d64751374b7b277b721e473d083f",
           "bytes": 2574437
+        }
+      }
+    },
+    {
+      "id": "haeun/expressions/flushed/04",
+      "characterId": "haeun",
+      "role": "expression",
+      "expression": "flushed",
+      "variant": "04",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/haeun/expressions/flushed/04/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/haeun_flushed_04.png",
+            "assets/characters/haeun/expressions/flushed/04/sprite.png"
+          ],
+          "sha256": "8fa52c74e7586747e3f9554199842881dfbc221aa2d3b778d5707503c9d787a7",
+          "bytes": 1593322
+        },
+        "sprite.webp": {
+          "source": "assets/characters/haeun/expressions/flushed/04/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/haeun_flushed_04.webp",
+            "assets/characters/haeun/expressions/flushed/04/sprite.webp"
+          ],
+          "sha256": "de2068ad8d309cc075b36b223d901b0bd3f0563e4c83375609ca303e4835e49b",
+          "bytes": 189625
         }
       }
     },
@@ -9135,6 +9135,33 @@
       }
     },
     {
+      "id": "nurse/expressions/flushed/04",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "flushed",
+      "variant": "04",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/flushed/04/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_flushed_04.png",
+            "assets/characters/nurse/expressions/flushed/04/sprite.png"
+          ],
+          "sha256": "da1412b4f2461555154a95fbce3660076d520302b871fe895b7117032ba9c769",
+          "bytes": 2973119
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/flushed/04/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_flushed_04.webp",
+            "assets/characters/nurse/expressions/flushed/04/sprite.webp"
+          ],
+          "sha256": "8b6e4ad46bbde45611e97480db1a1bce9801a138a2c467421e0771d25bb49245",
+          "bytes": 310331
+        }
+      }
+    },
+    {
       "id": "nurse/expressions/forced_cry/01",
       "characterId": "nurse",
       "role": "expression",
@@ -9417,8 +9444,8 @@
             "assets/images/characters/nurse_messy_afterglow.png",
             "assets/characters/nurse/expressions/messy_afterglow/01/sprite.png"
           ],
-          "sha256": "da1412b4f2461555154a95fbce3660076d520302b871fe895b7117032ba9c769",
-          "bytes": 2973119
+          "sha256": "10b1a7a55752599e564145d8ce888f1b10e8b191cdcacd8885d75a0eb09a0b4a",
+          "bytes": 2251876
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/messy_afterglow/01/sprite.webp",
@@ -9426,8 +9453,8 @@
             "assets/images/characters/nurse_messy_afterglow.webp",
             "assets/characters/nurse/expressions/messy_afterglow/01/sprite.webp"
           ],
-          "sha256": "8b6e4ad46bbde45611e97480db1a1bce9801a138a2c467421e0771d25bb49245",
-          "bytes": 310331
+          "sha256": "a1f85411a9dfd76bb0eba7611b8757a44fa91a4aebae406fc586090fdea9cb34",
+          "bytes": 326251
         }
       }
     },
@@ -9498,8 +9525,8 @@
             "assets/images/characters/nurse_oral_service.png",
             "assets/characters/nurse/expressions/oral_service/01/sprite.png"
           ],
-          "sha256": "d2bda123785e51f1aceef095222a6b1ec0d6107ba4aa779ab8b728f0085b4147",
-          "bytes": 2351302
+          "sha256": "4da8bb0832d577e1dd0ecc7b9316e3c271e08920a078e64a4d0ec20d87da0873",
+          "bytes": 2384389
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/oral_service/01/sprite.webp",
@@ -9507,8 +9534,8 @@
             "assets/images/characters/nurse_oral_service.webp",
             "assets/characters/nurse/expressions/oral_service/01/sprite.webp"
           ],
-          "sha256": "6e34e6b3da2dbe06c053afd04ce5f8b79b3ad5c3e3b1a6a8ba24dbb88dbcdc77",
-          "bytes": 290341
+          "sha256": "a1f05960be5aa99634fe93ed996fae5ec12a7d4d0ae347e546c41b7384eeadf2",
+          "bytes": 334367
         }
       }
     },
@@ -9837,6 +9864,33 @@
       }
     },
     {
+      "id": "nurse/expressions/seductive/02",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "seductive",
+      "variant": "02",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/seductive/02/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_seductive_02.png",
+            "assets/characters/nurse/expressions/seductive/02/sprite.png"
+          ],
+          "sha256": "d2bda123785e51f1aceef095222a6b1ec0d6107ba4aa779ab8b728f0085b4147",
+          "bytes": 2351302
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/seductive/02/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_seductive_02.webp",
+            "assets/characters/nurse/expressions/seductive/02/sprite.webp"
+          ],
+          "sha256": "6e34e6b3da2dbe06c053afd04ce5f8b79b3ad5c3e3b1a6a8ba24dbb88dbcdc77",
+          "bytes": 290341
+        }
+      }
+    },
+    {
       "id": "nurse/expressions/sensitive_shiver/01",
       "characterId": "nurse",
       "role": "expression",
@@ -10026,6 +10080,33 @@
       }
     },
     {
+      "id": "nurse/expressions/smirk/02",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "smirk",
+      "variant": "02",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/smirk/02/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_smirk_02.png",
+            "assets/characters/nurse/expressions/smirk/02/sprite.png"
+          ],
+          "sha256": "0c4e1518eb5f4991e8221e62726d305bba626f580516af35a1205d3be3307982",
+          "bytes": 1608226
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/smirk/02/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_smirk_02.webp",
+            "assets/characters/nurse/expressions/smirk/02/sprite.webp"
+          ],
+          "sha256": "9dc6fecda64cb0704ae32503d0a62fcf18a617316f6a7aac9c391a1931615a16",
+          "bytes": 173667
+        }
+      }
+    },
+    {
       "id": "nurse/expressions/sob/01",
       "characterId": "nurse",
       "role": "expression",
@@ -10146,8 +10227,8 @@
             "assets/images/characters/nurse_suspicious.png",
             "assets/characters/nurse/expressions/suspicious/01/sprite.png"
           ],
-          "sha256": "0c4e1518eb5f4991e8221e62726d305bba626f580516af35a1205d3be3307982",
-          "bytes": 1608226
+          "sha256": "676338d44bc2557bb16ac9503f0218b15c2a59b5ff1b94c1d2daf52aac31fcd2",
+          "bytes": 1809535
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/suspicious/01/sprite.webp",
@@ -10155,8 +10236,8 @@
             "assets/images/characters/nurse_suspicious.webp",
             "assets/characters/nurse/expressions/suspicious/01/sprite.webp"
           ],
-          "sha256": "9dc6fecda64cb0704ae32503d0a62fcf18a617316f6a7aac9c391a1931615a16",
-          "bytes": 173667
+          "sha256": "01d9a8b026d88d15ae6aa1abdaca26b8dc3f4c4308e7b496fb1d35cb926f2406",
+          "bytes": 259705
         }
       }
     },
@@ -10308,8 +10389,8 @@
             "assets/images/characters/nurse_undressed_shy.png",
             "assets/characters/nurse/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "5cac85870d5c2b86a8983f15a6408fa9a1455c60ed438c6ecaafab9d52d393a9",
-          "bytes": 798514
+          "sha256": "7a16924d778287edf196e9476749449cc2c33f0181afbe7e3391218778b515be",
+          "bytes": 1466849
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/undressed_shy/01/sprite.webp",
@@ -10317,8 +10398,8 @@
             "assets/images/characters/nurse_undressed_shy.webp",
             "assets/characters/nurse/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "64b9eee46c86fdc5998dbad04a01b1213694a9547c1e7161d6c4f260e6366669",
-          "bytes": 111813
+          "sha256": "558b7dffd56eb179c4fd32bf6492d13e2b787126eaed16b0fc5edfb3ff09f56a",
+          "bytes": 211703
         }
       }
     },
@@ -10346,6 +10427,33 @@
           ],
           "sha256": "90354f21cf86b9e93284a3f96c309a551af2af43a5ccccd2ddad0245591d373b",
           "bytes": 112139
+        }
+      }
+    },
+    {
+      "id": "nurse/expressions/very_shy/02",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "very_shy",
+      "variant": "02",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/very_shy/02/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_very_shy_02.png",
+            "assets/characters/nurse/expressions/very_shy/02/sprite.png"
+          ],
+          "sha256": "5cac85870d5c2b86a8983f15a6408fa9a1455c60ed438c6ecaafab9d52d393a9",
+          "bytes": 798514
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/very_shy/02/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_very_shy_02.webp",
+            "assets/characters/nurse/expressions/very_shy/02/sprite.webp"
+          ],
+          "sha256": "64b9eee46c86fdc5998dbad04a01b1213694a9547c1e7161d6c4f260e6366669",
+          "bytes": 111813
         }
       }
     },
@@ -11602,8 +11710,8 @@
             "assets/images/characters/seyoun_afterglow.png",
             "assets/characters/seoyeon/expressions/afterglow/01/sprite.png"
           ],
-          "sha256": "8b106f65ed9983a9f44e6c3498ece7a3677c4fe3a85df82644aa0321b54817cd",
-          "bytes": 2731286
+          "sha256": "eb02e57bcb531296bf6c9aaf8e2ae37abfd66e62ba15904ac077073584661f90",
+          "bytes": 2040761
         },
         "sprite.webp": {
           "source": "assets/characters/seoyeon/expressions/afterglow/01/sprite.webp",
@@ -11611,8 +11719,35 @@
             "assets/images/characters/seyoun_afterglow.webp",
             "assets/characters/seoyeon/expressions/afterglow/01/sprite.webp"
           ],
-          "sha256": "892bad6dc82c5f3916befa5bdc0961bc4d115c1afca4af7f12d895ddd91cbfb2",
-          "bytes": 250395
+          "sha256": "115bd6216793cc82d4136e8a64d183f602f4405bb1d6e80f51bfce3d6ba4a364",
+          "bytes": 287849
+        }
+      }
+    },
+    {
+      "id": "seoyeon/expressions/afterglow/02",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "afterglow",
+      "variant": "02",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/seoyeon/expressions/afterglow/02/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/seyoun_afterglow_02.png",
+            "assets/characters/seoyeon/expressions/afterglow/02/sprite.png"
+          ],
+          "sha256": "8ee566f1beb685e6f7fe5814b6921a1e7452acb26cac7f04d30c5581e7543f73",
+          "bytes": 1565271
+        },
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/expressions/afterglow/02/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_afterglow_02.webp",
+            "assets/characters/seoyeon/expressions/afterglow/02/sprite.webp"
+          ],
+          "sha256": "efad19204980a1e08c70069acfc2c6d387b5c277c50652820da6d1f6b0f387f6",
+          "bytes": 179121
         }
       }
     },
@@ -12412,8 +12547,8 @@
             "assets/images/characters/seyoun_exhausted.png",
             "assets/characters/seoyeon/expressions/exhausted/01/sprite.png"
           ],
-          "sha256": "8ee566f1beb685e6f7fe5814b6921a1e7452acb26cac7f04d30c5581e7543f73",
-          "bytes": 1565271
+          "sha256": "b9cb6a03e16ac449e09fa9d7e336cd6e56542a156bfb6efeda5277f9ab3379be",
+          "bytes": 1688803
         },
         "sprite.webp": {
           "source": "assets/characters/seoyeon/expressions/exhausted/01/sprite.webp",
@@ -12421,8 +12556,8 @@
             "assets/images/characters/seyoun_exhausted.webp",
             "assets/characters/seoyeon/expressions/exhausted/01/sprite.webp"
           ],
-          "sha256": "efad19204980a1e08c70069acfc2c6d387b5c277c50652820da6d1f6b0f387f6",
-          "bytes": 179121
+          "sha256": "7581be21ac9761df7afa360042fd129b56a2dcc5fdc503077dc91517f9c1c57a",
+          "bytes": 237739
         }
       }
     },
@@ -15702,6 +15837,33 @@
       }
     },
     {
+      "id": "teacher/expressions/climax/12",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "climax",
+      "variant": "12",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/climax/12/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_climax_12.png",
+            "assets/characters/teacher/expressions/climax/12/sprite.png"
+          ],
+          "sha256": "7a0f610ff23077c88373c11b1a4cf6d959ad78214b2921d068ebb957cfdc56ba",
+          "bytes": 2135663
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/climax/12/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_climax_12.webp",
+            "assets/characters/teacher/expressions/climax/12/sprite.webp"
+          ],
+          "sha256": "87a2db859055da84ed9d23f6bdaa36dd62d21bea0574c01359fc5d064425b24e",
+          "bytes": 293575
+        }
+      }
+    },
+    {
       "id": "teacher/expressions/cold/01",
       "characterId": "teacher",
       "role": "expression",
@@ -16157,33 +16319,6 @@
           ],
           "sha256": "10c656a92ecfc40f390035ab9d8addf5b141963c19c3af4105bc8fbd956c9f31",
           "bytes": 272109
-        }
-      }
-    },
-    {
-      "id": "teacher/expressions/flushed/02",
-      "characterId": "teacher",
-      "role": "expression",
-      "expression": "flushed",
-      "variant": "02",
-      "files": {
-        "sprite.png": {
-          "source": "assets/characters/teacher/expressions/flushed/02/sprite.png",
-          "publicPaths": [
-            "assets/images/characters/teacher_flushed_02.png",
-            "assets/characters/teacher/expressions/flushed/02/sprite.png"
-          ],
-          "sha256": "cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1",
-          "bytes": 3242182
-        },
-        "sprite.webp": {
-          "source": "assets/characters/teacher/expressions/flushed/02/sprite.webp",
-          "publicPaths": [
-            "assets/images/characters/teacher_flushed_02.webp",
-            "assets/characters/teacher/expressions/flushed/02/sprite.webp"
-          ],
-          "sha256": "35fcd7c5c126478bc191cc0ba983b54eccc2906401e7f5797dac3bebe98361e6",
-          "bytes": 316681
         }
       }
     },
@@ -16782,6 +16917,33 @@
       }
     },
     {
+      "id": "teacher/expressions/scared/02",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "scared",
+      "variant": "02",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/scared/02/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_scared_02.png",
+            "assets/characters/teacher/expressions/scared/02/sprite.png"
+          ],
+          "sha256": "ced97b8c94e1500dbbd3802b53c8542e9a2a2b97266c4356e4f440aecfad8f70",
+          "bytes": 1848252
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/scared/02/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_scared_02.webp",
+            "assets/characters/teacher/expressions/scared/02/sprite.webp"
+          ],
+          "sha256": "fd4d2c631d8c70fd9213c1ba055a2d2ab6e8a92cdd4cf7cf3b77eb4c543aa193",
+          "bytes": 253921
+        }
+      }
+    },
+    {
       "id": "teacher/expressions/scheming/01",
       "characterId": "teacher",
       "role": "expression",
@@ -17156,6 +17318,33 @@
           ],
           "sha256": "b34df7d6419df19dd79c4086518a8043ea8fa28a73b5800c9ea318d9c5120b51",
           "bytes": 304587
+        }
+      }
+    },
+    {
+      "id": "teacher/expressions/submissive_lust/02",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "submissive_lust",
+      "variant": "02",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/submissive_lust/02/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_submissive_lust_02.png",
+            "assets/characters/teacher/expressions/submissive_lust/02/sprite.png"
+          ],
+          "sha256": "cbde85db931e960e11b6dbf863971f2bcc3ae669fbb245d4517a4f523c2965b1",
+          "bytes": 3242182
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/submissive_lust/02/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_submissive_lust_02.webp",
+            "assets/characters/teacher/expressions/submissive_lust/02/sprite.webp"
+          ],
+          "sha256": "35fcd7c5c126478bc191cc0ba983b54eccc2906401e7f5797dac3bebe98361e6",
+          "bytes": 316681
         }
       }
     },
@@ -19683,8 +19872,8 @@
             "assets/images/characters/yuna_undressed_shy.png",
             "assets/characters/yuna/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "9114a96377c4e821c6d0d0c0c6604fbbdd5feba80eb69fe83611f6ec1b9096aa",
-          "bytes": 2222330
+          "sha256": "d546826cad6cc68f2a06f420d57279c2aa3b70f703e590c881dafde7f41560c8",
+          "bytes": 1971800
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/undressed_shy/01/sprite.webp",
@@ -19692,8 +19881,8 @@
             "assets/images/characters/yuna_undressed_shy.webp",
             "assets/characters/yuna/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "8ed0acde8415a1d299a7cb2043a8f7c11a47c1b62ee316242a87f26aeeeb9ee1",
-          "bytes": 256725
+          "sha256": "3a9f90f057c18da0f5bab4c0c26061de75109e89ee5ed3ea1040ab9c0fe3fa24",
+          "bytes": 297071
         }
       }
     },
