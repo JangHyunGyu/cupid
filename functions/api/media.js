@@ -43,7 +43,7 @@ export async function onRequestGet(context) {
   // 백업 뷰어에서 숨긴 이미지는 권한·캐시 확인보다 먼저 막는다(엣지·브라우저에 남은 사본도 서버 응답은 더 나오지 않는다).
   // 같은 id 의 파일 중 하나라도 숨겼다면 id 전체를 숨긴 것으로 본다.
   {
-    const { shas } = await getHiddenImages();
+    const { shas } = await getHiddenImages({ waitUntil: typeof context.waitUntil === 'function' ? context.waitUntil.bind(context) : null });
     if (entry.files.some(item => shas.has(hiddenShaOf(item)))) {
       return jsonResponse({ error: 'hidden_asset' }, 404);
     }

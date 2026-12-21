@@ -2370,7 +2370,15 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         this.saveManager.clear();
 
         // 🎬 "start" 씬부터 게임 시작
-        await this.renderScene("start");
+        try {
+            await this.renderScene("start");
+        } catch (error) {
+            if (error && error.name === 'ProgressConflictError') {
+                await this._handleAsyncError('startNewGame', error);
+                return;
+            }
+            throw error;
+        }
     }
 
     /**
@@ -2447,7 +2455,15 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             }
 
             // 🎬 저장된 씬부터 렌더링 재개
-            await this.renderScene(this.sceneRenderer.currentSceneId, { restoring: !saveData.pendingEntryEffects });
+            try {
+                await this.renderScene(this.sceneRenderer.currentSceneId, { restoring: !saveData.pendingEntryEffects });
+            } catch (error) {
+                if (error && error.name === 'ProgressConflictError') {
+                    await this._handleAsyncError('continueGame', error);
+                    return;
+                }
+                throw error;
+            }
 
         } else {
             // ═══════════════════════════════════════════════════

@@ -45,13 +45,16 @@
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
         if (!appStack && (/(?:^|[\s@(/])user-script:/i.test(trace + '\n' + src)
+            || /\bExpired userscript document\b/i.test(msg)
             || (/Client can't handle this message\./i.test(msg) && /getElementHidingCountForiOS/i.test(msg)))) return 'external';
         if (/^Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/i.test(msg)
             && !appStack && !trace.replace(/^\s+|\s+$/g, '')) return 'external';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
-        if (/ERROR FROM MAPLE INTERNALS/i.test(msg)
+        if (/ERROR FROM (?:MAPLE|SCRAMJET) INTERNALS/i.test(msg)
             && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
+                || /\/scram\d*\/scramjet\.js/i.test(text)
                 || /\bRawProxy\b|Symbol\(xhr original args\)/i.test(text))) return 'external';
+        if (!appStack && /\/scram\d*\/scramjet\.js/i.test(text)) return 'external';
         if (type !== 'ResourceError' && isS3ProxyUrl(src) && !decodedAppStack) {
             var stackUrls = trace.match(/https?:\/\/[^\s)]+/gi) || [];
             var allS3 = true;
@@ -139,7 +142,7 @@
      * 
      * 예: 2.2.0 → 2.2.1 또는 2.3.1
      */
-    const version = '2.9.415';
+    const version = '2.9.416';
     const LOAD_RETRIES = 3;
 
     // =========================================================================
@@ -333,9 +336,17 @@
     var loadedScenarioDays = new Set();
     var scenarioDayPromises = new Map();
     var requiredGlobals = [
-        'CupidProgressIntegrity', 'StateManager', 'SaveManager', 'GalleryManager', 'KoreanProcessor',
+        'CHAR_NAME_MAP', 'GalleryData', 'CupidProgressIntegrity', 'StateManager', 'SaveManager', 'GalleryManager', 'KoreanProcessor',
         'UIManager', 'DialogueSystem', 'FreeTalkSystem', 'SceneRenderer', 'GameEngine'
     ];
+    // 전송이 중간에 끊겨 SyntaxError가 나면 onload는 발화해도 전역이 비어 있다. 전역 등록 여부를 즉시 확인해 재시도한다.
+    var expectedScriptGlobals = {
+        'modules/config.js': 'CHAR_NAME_MAP',
+        'gallery-data.js': 'GalleryData',
+        'progression-integrity.js': 'CupidProgressIntegrity',
+        'modules/UIManager.js': 'UIManager',
+        'modules/GameEngine.js': 'GameEngine'
+    };
 
     function createEvent(name, detail) {
         if (typeof CustomEvent === 'function') {
@@ -401,6 +412,11 @@
             script.setAttribute('data-cupid-managed-script', 'true');
             script.onload = function() {
                 if (settled) return;
+                var expectedGlobal = expectedScriptGlobals[src];
+                if (expectedGlobal && !window[expectedGlobal]) {
+                    rejectLoad('missing-global:' + expectedGlobal);
+                    return;
+                }
                 settled = true;
                 cleanup();
                 resolve(src);

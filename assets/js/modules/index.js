@@ -96,12 +96,20 @@ window.gameEngine = null;
  * <button onclick="initGame()">새 게임</button>
  */
 // Request during the initiating gesture, before localization or save loading.
-window.initGame = async () => {
-if (window._i18nReady) await window._i18nReady;
-    gameEngine = new GameEngine();  // 게임 엔진 인스턴스 생성
-    window.gameEngine = gameEngine; // 개발자 도구에서 접근 가능
-    await gameEngine.startNewGame();  // 처음부터 시작
-    if (window.sendGAGameStart) window.sendGAGameStart('new');
+let _landingInitPromise = null;
+
+window.initGame = () => {
+    if (_landingInitPromise) return _landingInitPromise;
+    _landingInitPromise = (async () => {
+        if (window._i18nReady) await window._i18nReady;
+        gameEngine = new GameEngine();  // 게임 엔진 인스턴스 생성
+        window.gameEngine = gameEngine; // 개발자 도구에서 접근 가능
+        await gameEngine.startNewGame();  // 처음부터 시작
+        if (window.sendGAGameStart) window.sendGAGameStart('new');
+    })().finally(() => {
+        _landingInitPromise = null;
+    });
+    return _landingInitPromise;
 };
 
 /**
@@ -110,12 +118,18 @@ if (window._i18nReady) await window._i18nReady;
  * 사용 예시 (HTML):
  * <button onclick="initGameFromSave()">이어하기</button>
  */
-window.initGameFromSave = async (saveData) => {
-if (window._i18nReady) await window._i18nReady;
-    gameEngine = new GameEngine();  // 게임 엔진 인스턴스 생성
-    window.gameEngine = gameEngine; // 개발자 도구에서 접근 가능
-    await gameEngine.continueGame();  // 저장 지점부터 재개
-    if (window.sendGAGameStart) window.sendGAGameStart('continue');
+window.initGameFromSave = (saveData) => {
+    if (_landingInitPromise) return _landingInitPromise;
+    _landingInitPromise = (async () => {
+        if (window._i18nReady) await window._i18nReady;
+        gameEngine = new GameEngine();  // 게임 엔진 인스턴스 생성
+        window.gameEngine = gameEngine; // 개발자 도구에서 접근 가능
+        await gameEngine.continueGame();  // 저장 지점부터 재개
+        if (window.sendGAGameStart) window.sendGAGameStart('continue');
+    })().finally(() => {
+        _landingInitPromise = null;
+    });
+    return _landingInitPromise;
 };
 
 /**

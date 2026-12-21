@@ -2639,23 +2639,29 @@ function getCupidCharacterAdultIntimacy(sceneName, displayName, lang = 'ko', pha
     if (!block) return '';
     const isKo = String(lang || 'ko').toLowerCase().startsWith('ko');
     const isGal = phase === 'gallery';
-    const characterProfile = _cupidGetUnifiedSection(
+    const _characterProfileRaw = _cupidGetUnifiedSection(
         'individual',
         (isGal ? 'gallery.' : 'character.') + key + '.profile',
         isGal ? ['갤러리 성인 친밀', 'Gallery Adult Intimacy'] : ['본편 성인 성향', 'School Adult Intimacy'],
         isGal ? 0 : 8,
         (isGal ? 'gallery.' : 'character.') + key + '.adultIntimacy',
         lang
-    ) ?? (isKo ? block.ko : block.en);
+    );
+    const characterProfile = _characterProfileRaw !== null && _characterProfileRaw !== undefined
+        ? _characterProfileRaw
+        : (isKo ? block.ko : block.en);
     if (!isGal) return characterProfile;
-    const contrastRule = _cupidGetUnifiedSection(
+    const _contrastRuleRaw = _cupidGetUnifiedSection(
         'common',
         'client.adultRomance',
         ['갤러리 히로인 대비', 'Gallery Character Contrast'],
         5,
         'client.galleryAdultCharacterContrast',
         lang
-    ) ?? (isKo ? CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.ko : CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.en);
+    );
+    const contrastRule = _contrastRuleRaw !== null && _contrastRuleRaw !== undefined
+        ? _contrastRuleRaw
+        : (isKo ? CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.ko : CUPID_GALLERY_ADULT_CHARACTER_CONTRAST.en);
     return `${characterProfile} ${contrastRule}`;
 }
 

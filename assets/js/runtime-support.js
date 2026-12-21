@@ -80,6 +80,35 @@
             }
             return undefined;
           });
+          function flattenInto(target, source, depth, mapper, thisArg) {
+            var len = source.length >>> 0;
+            for (var i = 0; i < len; i++) {
+              if (!(i in source)) continue;
+              var val = mapper ? mapper.call(thisArg, source[i], i, source) : source[i];
+              if (depth > 0 && Array.isArray(val)) {
+                flattenInto(target, val, depth - 1, null, undefined);
+              } else {
+                target.push(val);
+              }
+            }
+          }
+          def(Array.prototype, 'flat', function (depth) {
+            if (this == null) throw new TypeError("Array.prototype.flat called on null or undefined");
+            var list = Object(this);
+            var d = depth === undefined ? 1 : Number(depth);
+            if (d !== d || d <= 0) d = 0;
+            var out = [];
+            flattenInto(out, list, d, null, undefined);
+            return out;
+          });
+          def(Array.prototype, 'flatMap', function (callback, thisArg) {
+            if (this == null) throw new TypeError("Array.prototype.flatMap called on null or undefined");
+            if (typeof callback !== 'function') throw new TypeError('callback must be a function');
+            var list = Object(this);
+            var out = [];
+            flattenInto(out, list, 1, callback, thisArg);
+            return out;
+          });
           def(String.prototype, 'replaceAll', function (search, replacement) {
             if (this == null) throw new TypeError("String.prototype.replaceAll called on null or undefined");
             var str = String(this);

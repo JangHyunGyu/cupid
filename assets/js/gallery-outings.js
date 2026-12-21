@@ -242,8 +242,10 @@
             }
         }
         const _ovEvents = store && typeof store.get === 'function' ? store.get('common', 'client.galleryAndEvents', lang) : null;
-        const _ovTpl = (_ovEvents !== null ? _extractOutingSection(_ovEvents, ['외출 데이트 런타임', 'Outing Runtime Template'], 5) : null)
-            ?? (store && typeof store.get === 'function' ? store.get('common', 'client.gallery.outingRuntimeTemplate', lang) : null);
+        const _ovTplSection = _ovEvents !== null ? _extractOutingSection(_ovEvents, ['외출 데이트 런타임', 'Outing Runtime Template'], 5) : null;
+        const _ovTpl = _ovTplSection !== null && _ovTplSection !== undefined
+            ? _ovTplSection
+            : (store && typeof store.get === 'function' ? store.get('common', 'client.gallery.outingRuntimeTemplate', lang) : null);
         if (_ovTpl !== null) {
             return String(_ovTpl)
                 .split('{placeName}').join(name)

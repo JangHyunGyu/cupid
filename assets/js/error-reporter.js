@@ -245,13 +245,16 @@
             && isExpectedTransientNetworkError({ name: errorName, message: msg })) return 'noise';
         if (!msg || msg === 'Script error.' && !trace || /ResizeObserver loop/.test(msg)) return 'noise';
         if (!appStack && (/(?:^|[\s@(/])user-script:/i.test(trace + '\n' + src)
+            || /\bExpired userscript document\b/i.test(msg)
             || (/Client can't handle this message\./i.test(msg) && /getElementHidingCountForiOS/i.test(msg)))) return 'external';
         if (/^Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/i.test(msg)
             && !appStack && !trace.replace(/^\s+|\s+$/g, '')) return 'external';
         if (/chrome-extension:|moz-extension:|safari-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) return 'external';
-        if (/ERROR FROM MAPLE INTERNALS/i.test(msg)
+        if (/ERROR FROM (?:MAPLE|SCRAMJET) INTERNALS/i.test(msg)
             && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
+                || /\/scram\d*\/scramjet\.js/i.test(text)
                 || /\bRawProxy\b|Symbol\(xhr original args\)/i.test(text))) return 'external';
+        if (!appStack && /\/scram\d*\/scramjet\.js/i.test(text)) return 'external';
         if (type !== 'ResourceError' && isS3ProxyUrl(src) && !decodedAppStack) {
             var stackUrls = trace.match(/https?:\/\/[^\s)]+/gi) || [];
             var allS3 = true;
@@ -288,6 +291,8 @@
     'use strict';
 
     if (window.__cupidErrorReporterInstalled) return;
+    // 제3자 웹 프록시(proxysite.com)가 HTML/JS를 재작성해 실행한 페이지는 보고하지 않는다.
+    if (window.location && /(?:^|\.)proxysite\.com$/i.test(String(window.location.hostname || ''))) return;
 
     var VERSION = '20261105-turnstile-stage';
     var ERROR_ENDPOINT = 'https://chatbot-api.archerlab.dev/error-logs';
