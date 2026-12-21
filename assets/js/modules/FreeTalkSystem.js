@@ -1894,25 +1894,6 @@ class FreeTalkSystem {
 
         const charKey = this.charNameMap[scene.name] || scene.name;
         if (this.currentCharKey !== charKey) return;
-        if (typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function') {
-            await globalThis.ArcherlabPromptOverrides.ensureFresh();
-            const latestRev = _getFreeTalkPromptOverridesRevision();
-            if (latestRev && latestRev !== this._promptOverrideRevision && typeof this._rebuildActiveSystemPrompt === 'function') {
-                const rebuilt = this._rebuildActiveSystemPrompt();
-                if (rebuilt) {
-                    if (requestHistory[0] && requestHistory[0].role === 'system') requestHistory[0].content = rebuilt;
-                    else requestHistory.unshift({ role: 'system', content: rebuilt });
-                    this._promptOverrideRevision = latestRev;
-                }
-            }
-        }
-        const resolvedDay = typeof window.resolveCupidConversationDay === 'function'
-            ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
-            : null;
-        const effectiveConversationDay = resolvedDay !== null && resolvedDay !== undefined
-            ? resolvedDay
-            : this.stateManager.currentDay;
-
         const requestOwner = {};
         const requestContext = {
             owner: requestOwner,
@@ -1928,6 +1909,36 @@ class FreeTalkSystem {
         this._activeRequestOwner = requestOwner;
         this._activeRequestContext = requestContext;
         this.isProcessingChat = true;
+        const stagedImage = stagedImageEarly;
+
+        if (typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function') {
+            try {
+                await globalThis.ArcherlabPromptOverrides.ensureFresh();
+                const latestRev = _getFreeTalkPromptOverridesRevision();
+                if (latestRev && latestRev !== this._promptOverrideRevision && typeof this._rebuildActiveSystemPrompt === 'function') {
+                    const rebuilt = this._rebuildActiveSystemPrompt();
+                    if (rebuilt) {
+                        if (requestHistory[0] && requestHistory[0].role === 'system') requestHistory[0].content = rebuilt;
+                        else requestHistory.unshift({ role: 'system', content: rebuilt });
+                        this._promptOverrideRevision = latestRev;
+                    }
+                }
+            } catch (_) {}
+            if (this._activeRequestOwner !== requestOwner || this._freeTalkEpoch !== requestEpoch || this.currentSceneId !== requestSceneId || this.currentCharKey !== charKey) {
+                if (this._activeRequestOwner === requestOwner) {
+                    this.isProcessingChat = false;
+                    this._activeRequestOwner = null;
+                    this._activeRequestContext = null;
+                }
+                return;
+            }
+        }
+        const resolvedDay = typeof window.resolveCupidConversationDay === 'function'
+            ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
+            : null;
+        const effectiveConversationDay = resolvedDay !== null && resolvedDay !== undefined
+            ? resolvedDay
+            : this.stateManager.currentDay;
 
         this.uiManager.chatInput.value = "";
         (((__oc102 = (__oc101 = this.uiManager).resizeChatInput) === null || __oc102 === void 0 ? void 0 : __oc102.call(__oc101)));
@@ -1940,7 +1951,6 @@ class FreeTalkSystem {
         this.uiManager.updateNameTag(playerLabel);
 
         // 이미지와 메시지 결합 처리
-        const stagedImage = this.uiManager.stagedImage;
         const finalContent = stagedImage
             ? (text ? `${text}\n\n${stagedImage}` : stagedImage)
             : text;
@@ -2908,25 +2918,6 @@ window.saveCupidChatLog({
         const requestEpoch = this._freeTalkEpoch;
         const groupKey = this.currentCharKey;
         if (!scene || scene.type !== 'group_free_talk' || !((groupKey === null || groupKey === void 0 ? void 0 : groupKey.startsWith('group:')))) return;
-        if (typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function') {
-            await globalThis.ArcherlabPromptOverrides.ensureFresh();
-            const latestRev = _getFreeTalkPromptOverridesRevision();
-            if (latestRev && latestRev !== this._promptOverrideRevision && typeof this._rebuildActiveSystemPrompt === 'function') {
-                const rebuilt = this._rebuildActiveSystemPrompt();
-                if (rebuilt) {
-                    if (requestHistory[0] && requestHistory[0].role === 'system') requestHistory[0].content = rebuilt;
-                    else requestHistory.unshift({ role: 'system', content: rebuilt });
-                    this._promptOverrideRevision = latestRev;
-                }
-            }
-        }
-        const resolvedDay = typeof window.resolveCupidConversationDay === 'function'
-            ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
-            : null;
-        const effectiveConversationDay = resolvedDay !== null && resolvedDay !== undefined
-            ? resolvedDay
-            : this.stateManager.currentDay;
-
         const requestOwner = {};
         const requestContext = {
             owner: requestOwner,
@@ -2942,6 +2933,36 @@ window.saveCupidChatLog({
         this._activeRequestOwner = requestOwner;
         this._activeRequestContext = requestContext;
         this.isProcessingChat = true;
+
+        if (typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function') {
+            try {
+                await globalThis.ArcherlabPromptOverrides.ensureFresh();
+                const latestRev = _getFreeTalkPromptOverridesRevision();
+                if (latestRev && latestRev !== this._promptOverrideRevision && typeof this._rebuildActiveSystemPrompt === 'function') {
+                    const rebuilt = this._rebuildActiveSystemPrompt();
+                    if (rebuilt) {
+                        if (requestHistory[0] && requestHistory[0].role === 'system') requestHistory[0].content = rebuilt;
+                        else requestHistory.unshift({ role: 'system', content: rebuilt });
+                        this._promptOverrideRevision = latestRev;
+                    }
+                }
+            } catch (_) {}
+            if (this._activeRequestOwner !== requestOwner || this._freeTalkEpoch !== requestEpoch || this.currentSceneId !== requestSceneId || this.currentCharKey !== groupKey) {
+                if (this._activeRequestOwner === requestOwner) {
+                    this.isProcessingChat = false;
+                    this._activeRequestOwner = null;
+                    this._activeRequestContext = null;
+                }
+                return;
+            }
+        }
+        const resolvedDay = typeof window.resolveCupidConversationDay === 'function'
+            ? window.resolveCupidConversationDay(this.stateManager.currentDay, requestSceneId)
+            : null;
+        const effectiveConversationDay = resolvedDay !== null && resolvedDay !== undefined
+            ? resolvedDay
+            : this.stateManager.currentDay;
+
         this.freeTalkTurns += 1;
         if (this.uiManager.turnCountEl) this.uiManager.turnCountEl.textContent = this.currentMaxTurns - this.freeTalkTurns;
 

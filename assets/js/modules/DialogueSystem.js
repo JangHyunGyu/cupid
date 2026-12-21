@@ -116,6 +116,8 @@ class DialogueSystem {
             "서연": "seyoun", "유나": "yuna", "다인": "dain", "하은": "haeun",
             "담임선생님": "teacher", "담임": "teacher", "서혜란": "teacher",
             "보건선생님": "nurse", "이주원": "nurse",
+            "書妍": "seyoun", "由娜": "yuna", "多因": "dain", "夏恩": "haeun",
+            "班主任": "teacher", "保健老師": "nurse",
             // English
             "Seoyeon": "seyoun", "Yuna": "yuna", "Dain": "dain", "Haeun": "haeun",
             "Teacher": "teacher", "Nurse": "nurse",
@@ -174,7 +176,7 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
         // 주인공이나 시스템 메시지는 애니메이션 없음
         const nonCharacterNames = new Set([
             "나", "Me", "Yo", "Moi", "Ich", "Eu", "我", "俺", "僕", "私",
-            "시스템", "System", "Sistema", "Système", "システム", "系统"
+            "시스템", "System", "Sistema", "Système", "システム", "系统", "系統"
         ]);
         if (!charName || nonCharacterNames.has(charName)) {
             // 모든 캐릭터의 말하기 애니메이션 제거
@@ -224,7 +226,7 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
         // 주인공/시스템 메시지인지 확인
         const isPlayer = new Set([
             "나", "Me", "Yo", "Moi", "Ich", "Eu", "我", "俺", "僕", "私",
-            "시스템", "System", "Sistema", "Système", "システム", "系统"
+            "시스템", "System", "Sistema", "Système", "システム", "系统", "系統"
         ]).has(charName);
         const charKey = charName && (this.charNameMap[charName] || charName);
 

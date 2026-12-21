@@ -170,7 +170,6 @@
                 retryPendingAction();
             };
             btn.onclick = onRetry;
-            (((__oc12 = btn.addEventListener) === null || __oc12 === void 0 ? void 0 : __oc12.call(btn, 'click', onRetry)));
             wrap.append ? wrap.append(text, btn) : ((((__oc13 = wrap.appendChild) === null || __oc13 === void 0 ? void 0 : __oc13.call(wrap, text))), (((__oc14 = wrap.appendChild) === null || __oc14 === void 0 ? void 0 : __oc14.call(wrap, btn))));
             wrap.retryButton = btn;
             retryBanner = wrap;

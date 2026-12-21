@@ -52,9 +52,9 @@ class GalleryManager {
             'Teacher': 'teacher', 'Nurse': 'nurse',
             '서연': 'seyoun', '유나': 'yuna', '다인': 'dain',
             '담임선생님': 'teacher', '보건선생님': 'nurse',
-            'Minsu': 'minsu', '민수': 'minsu',
+            'Minsu': 'minsu', '민수': 'minsu', 'ミンス': 'minsu', '敏秀': 'minsu',
             'Haeun': 'haeun', '하은': 'haeun',
-            'Lee Junho': 'junho', '이준호': 'junho', 'イ・ジュンホ': 'junho'
+            'Lee Junho': 'junho', '이준호': 'junho', 'イ・ジュンホ': 'junho', '李俊浩': 'junho'
         };
     }
 

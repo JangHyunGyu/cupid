@@ -26,6 +26,15 @@
             if (obj == null) throw new TypeError('Cannot convert undefined or null to object');
             return Object.prototype.hasOwnProperty.call(Object(obj), prop);
           });
+          if (typeof Element === 'function') {
+            def(Element.prototype, 'replaceChildren', function () {
+              while (this.firstChild) this.removeChild(this.firstChild);
+              for (var i = 0; i < arguments.length; i++) {
+                var arg = arguments[i];
+                this.appendChild(typeof arg === 'string' ? document.createTextNode(arg) : arg);
+              }
+            });
+          }
           def(Object, 'fromEntries', function (entries) {
             var out = {};
             if (entries == null) throw new TypeError("Object.fromEntries requires an iterable");

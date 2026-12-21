@@ -276,22 +276,23 @@ class GalleryUI {
         const currentAffinity = this.progress.getAffinity(charId);
         const freeTalkCount = this.progress.getFreeTalkCount(charId);
 
-        const affinityStatus = currentAffinity >= 100 ? '✅' : '❌';
+        const reqAffinity = (charId === 'teacher' || charId === 'nurse') ? 80 : 100;
+        const affinityStatus = currentAffinity >= reqAffinity ? '✅' : '❌';
         const talkStatus = freeTalkCount >= 30 ? '✅' : '❌';
         const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.lang] || en;
 
         this.showUnlockPopup({
             title: L('💎 특별 표정', '💎 Special Expression', '💎 Expresión especial', '💎 特別な表情', '💎 Expression spéciale', '💎 Besonderer Ausdruck', '💎 Expressão especial', '💎 特别表情', '💎 特別表情'),
             message: L(
-                `${charName}의 특별한 모습을 보려면<br>두 가지를 모두 채워야 해요.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 프리토킹: ${freeTalkCount}/30회 ${talkStatus}</span>`,
-                `To see ${charName}'s special appearance,<br>complete both requirements.<br><br><span class="condition-line">💕 Highest Affinity: ${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 Free-talk sessions: ${freeTalkCount}/30 ${talkStatus}</span>`,
-                `Para ver el atuendo especial de ${charName},<br>¡debes cumplir ambas condiciones!<br><br><span class="condition-line">💕 Afinidad máxima: ${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 Charlas libres: ${freeTalkCount}/30 ${talkStatus}</span>`,
-                `${charName}の特別な姿を見るには、<br>次の2つの条件を両方達成してください。<br><br><span class="condition-line">💕 最大好感度：${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 フリートーク：${freeTalkCount}/30回 ${talkStatus}</span>`,
-                `Pour découvrir la tenue spéciale de ${charName},<br>remplissez les deux conditions.<br><br><span class="condition-line">💕 Affinité maximale : ${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 Discussions libres : ${freeTalkCount}/30 ${talkStatus}</span>`,
-                `Um ${charName}s besonderen Look zu sehen,<br>musst du beide Bedingungen erfüllen.<br><br><span class="condition-line">💕 Höchste Zuneigung: ${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 Freie Gespräche: ${freeTalkCount}/30 ${talkStatus}</span>`,
-                `Para ver o visual especial de ${charName},<br>você precisa cumprir as duas condições.<br><br><span class="condition-line">💕 Afinidade máxima: ${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 Conversas livres: ${freeTalkCount}/30 ${talkStatus}</span>`,
-                `想看到${charName}的特别模样，<br>需要同时满足两个条件！<br><br><span class="condition-line">💕 最高好感度：${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 自由对话：${freeTalkCount}/30次 ${talkStatus}</span>`,
-                `想看到${charName}的特別模樣，<br>需要同時滿足兩個條件！<br><br><span class="condition-line">💕 最高好感度：${currentAffinity}/100 ${affinityStatus}</span><span class="condition-line">💬 自由對話：${freeTalkCount}/30次 ${talkStatus}</span>`
+                `${charName}의 특별한 모습을 보려면<br>두 가지를 모두 채워야 해요.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 프리토킹: ${freeTalkCount}/30회 ${talkStatus}</span>`,
+                `To see ${charName}'s special appearance,<br>complete both requirements.<br><br><span class="condition-line">💕 Highest Affinity: ${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 Free-talk sessions: ${freeTalkCount}/30 ${talkStatus}</span>`,
+                `Para ver el atuendo especial de ${charName},<br>¡debes cumplir ambas condiciones!<br><br><span class="condition-line">💕 Afinidad máxima: ${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 Charlas libres: ${freeTalkCount}/30 ${talkStatus}</span>`,
+                `${charName}の特別な姿を見るには、<br>次の2つの条件を両方達成してください。<br><br><span class="condition-line">💕 最大好感度：${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 フリートーク：${freeTalkCount}/30回 ${talkStatus}</span>`,
+                `Pour découvrir la tenue spéciale de ${charName},<br>remplissez les deux conditions.<br><br><span class="condition-line">💕 Affinité maximale : ${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 Discussions libres : ${freeTalkCount}/30 ${talkStatus}</span>`,
+                `Um ${charName}s besonderen Look zu sehen,<br>musst du beide Bedingungen erfüllen.<br><br><span class="condition-line">💕 Höchste Zuneigung: ${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 Freie Gespräche: ${freeTalkCount}/30 ${talkStatus}</span>`,
+                `Para ver o visual especial de ${charName},<br>você precisa cumprir as duas condições.<br><br><span class="condition-line">💕 Afinidade máxima: ${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 Conversas livres: ${freeTalkCount}/30 ${talkStatus}</span>`,
+                `想看到${charName}的特别模样，<br>需要同时满足两个条件！<br><br><span class="condition-line">💕 最高好感度：${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 自由对话：${freeTalkCount}/30次 ${talkStatus}</span>`,
+                `想看到${charName}的特別模樣，<br>需要同時滿足兩個條件！<br><br><span class="condition-line">💕 最高好感度：${currentAffinity}/${reqAffinity} ${affinityStatus}</span><span class="condition-line">💬 自由對話：${freeTalkCount}/30次 ${talkStatus}</span>`
             ),
             icon: '💎'
         });

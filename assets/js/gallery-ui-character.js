@@ -446,7 +446,7 @@ class CharacterRenderer {
             (((__oc3 = window.galleryFreeTalk) === null || __oc3 === void 0 ? void 0 : __oc3.open(charId)));
             return;
         }
-        const places = outings.getPlaces(charId);
+        const places = outings.getPlaces(charId, this.ui.lang);
         if (!places.length) {
             talk.open(charId);
             return;

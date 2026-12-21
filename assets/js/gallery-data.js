@@ -285,7 +285,8 @@ class GalleryData {
             ...(this.cg.fr || []).map(cg => cg.id),
             ...(this.cg.de || []).map(cg => cg.id),
             ...(this.cg.pt || []).map(cg => cg.id),
-            ...(this.cg.zh || []).map(cg => cg.id)
+            ...(this.cg.zh || []).map(cg => cg.id),
+            ...(this.cg['zh-tw'] || []).map(cg => cg.id)
         ]);
     }
 
@@ -2846,7 +2847,7 @@ const pleadingExpressionLabels = { ko: '애원 (간청)', en: 'Pleading', ja: '�
 const entrancedExpressionLabels = { ko: '황홀 (매혹)', en: 'Entranced', ja: '恍惚', es: 'Extasiada', fr: 'Envoûtée', de: 'Verzückt', pt: 'Extasiada', zh: '恍惚' , 'zh-tw': '恍惚' };
 const seductiveExpressionLabels = { ko: '유혹', en: 'Seductive', ja: '誘惑', es: 'Seductora', fr: 'Séduisante', de: 'Verführerisch', pt: 'Sedutora', zh: '诱惑' , 'zh-tw': '誘惑' };
 const jealousExpressionLabels = { ko: '질투', en: 'Jealous', ja: '嫉妬', es: 'Celosa', fr: 'Jalouse', de: 'Eifersüchtig', pt: 'Ciumenta', zh: '嫉妒' , 'zh-tw': '嫉妒' };
-const coldExpressionLabels = { ko: '차갑게 (경멸)', en: 'Cold Glare', ja: '冷담 (軽蔑)', es: 'Mirada fría', fr: 'Regard froid', de: 'Kalter Blick', pt: 'Olhar frio', zh: '冷漠' , 'zh-tw': '冷漠' };
+const coldExpressionLabels = { ko: '차갑게 (경멸)', en: 'Cold Glare', ja: '冷淡 (軽蔑)', es: 'Mirada fría', fr: 'Regard froid', de: 'Kalter Blick', pt: 'Olhar frio', zh: '冷漠' , 'zh-tw': '冷漠' };
 const suspiciousExpressionLabels = { ko: '의심 (추궁)', en: 'Suspicious', ja: '疑念 (追及)', es: 'Sospechosa', fr: 'Soupçonneuse', de: 'Misstrauisch', pt: 'Desconfiada', zh: '怀疑' , 'zh-tw': '懷疑' };
 const lovestruckExpressionLabels = { ko: '사랑에 빠짐', en: 'Lovestruck', ja: 'メロメロ (溺愛)', es: 'Enamorada', fr: 'Éprise', de: 'Verliebt', pt: 'Apaixonada', zh: '沉溺爱意' , 'zh-tw': '沉溺愛意' };
 const kissExpressionLabels = { ko: '입맞춤 (키스)', en: 'Kiss', ja: 'キス', es: 'Beso', fr: 'Baiser', de: 'Kuss', pt: 'Beijo', zh: '亲吻' , 'zh-tw': '親吻' };

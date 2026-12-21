@@ -169,24 +169,26 @@ class MusicRenderer {
         if (window.soundManager && window.soundManager._loadBuffer) {
             try {
                 const ctx = window.soundManager ? soundManager._ensureAudioContext() : null;
-                if (!ctx) return;
-                const buffer = window.soundManager ? await soundManager._loadBuffer(file) : null;
-                if (!buffer || this.currentBgmId !== id) return;
+                if (ctx) {
+                    const buffer = window.soundManager ? await soundManager._loadBuffer(file) : null;
+                    if (this.currentBgmId !== id) return;
+                    if (buffer) {
+                        const source = ctx.createBufferSource();
+                        source.buffer = buffer;
+                        source.loop = true;
 
-                const source = ctx.createBufferSource();
-                source.buffer = buffer;
-                source.loop = true;
+                        const gain = ctx.createGain();
+                        gain.gain.value = window.CupidStorage.getItem('bgmVolume') !== null ? parseFloat(window.CupidStorage.getItem('bgmVolume')) : 0.5;
 
-                const gain = ctx.createGain();
-                gain.gain.value = window.CupidStorage.getItem('bgmVolume') !== null ? parseFloat(window.CupidStorage.getItem('bgmVolume')) : 0.5;
+                        source.connect(gain);
+                        gain.connect(ctx.destination);
+                        source.start(0);
 
-                source.connect(gain);
-                gain.connect(ctx.destination);
-                source.start(0);
-
-                this._sourceNode = source;
-                this._gainNode = gain;
-                return;
+                        this._sourceNode = source;
+                        this._gainNode = gain;
+                        return;
+                    }
+                }
             } catch (e) {
                 console.log('Gallery: AudioBuffer 방식 실패, fallback 사용:', e);
             }

@@ -271,7 +271,7 @@ Array.isArray(((data === null || data === void 0 ? void 0 : data.appliedAffinity
     }
     async function initialize() {
         const device = ((storage === null || storage === void 0 ? void 0 : storage.getItem('cupid_device_id')));
-        if (!device) return;
+        if (!device || !crypto || !crypto.subtle || typeof TextEncoder !== 'function') return;
         const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(device));
         const fingerprint = Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, '0')).join('');
         matches = manifest.filter(item => item.deviceSha256 === fingerprint);

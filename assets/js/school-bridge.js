@@ -47,13 +47,18 @@
             const identityKey = family === 'cupid' ? 'cupid_device_id' : 'harem:backupUserId';
             let userId = store.getItem(identityKey);
             if (!userId) {
-                userId = family === 'cupid' ? `cupid_${root.crypto.randomUUID()}` : `harem_${now}_${root.crypto.randomUUID().slice(0,8)}`;
+                const randToken = () => ((root.crypto && typeof root.crypto.randomUUID === 'function')
+                    ? root.crypto.randomUUID().replace(/-/g, '')
+                    : (Date.now().toString(36) + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2))).slice(0, 12);
+                userId = family === 'cupid' ? `cupid_${now.toString(36)}_${randToken()}` : `harem_${now}_${randToken().slice(0,8)}`;
                 store.setItem(identityKey,userId);
             }
             const rawLang = String((((__oc3 = (__oc2 = (__oc1 = root.document) === null || __oc1 === void 0 ? void 0 : __oc1.documentElement) === null || __oc2 === void 0 ? void 0 : __oc2.lang) === null || __oc3 === void 0 ? void 0 : __oc3) || '')).toLowerCase().replace(/_/g, '-');
             const lang = language(/^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0]);
             const appId = family === 'harem' ? 'harem' : (lang === 'ko' ? 'cupid' : `cupid-${lang}`);
-            const eventId = root.crypto.randomUUID();
+            const eventId = (root.crypto && typeof root.crypto.randomUUID === 'function')
+                ? root.crypto.randomUUID()
+                : `evt_${now.toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
             const isTest = root.CUPID_ROUTE_TELEMETRY_TEST === true || /^(localhost|127\.0\.0\.1)$/.test(root.location.hostname) || root.location.hostname.endsWith('.pages.dev');
             const event = { eventId, runId:eventId, eventType:`school_crossing_${direction}`, sceneId:'school_gate', nextSceneId:'', day:1, route:'', version:'school-bridge.1', clientTime:new Date(now).toISOString(), isTest, details:{} };
             store.setItem(CROSSING_KEY,JSON.stringify([...pendingCrossings(),{appId,userId,event}].slice(-100)));

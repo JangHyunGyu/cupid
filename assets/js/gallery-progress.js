@@ -239,7 +239,7 @@ class GalleryProgress {
                     needsReset = true;
                     console.log('[GalleryProgress] 데이터 버전 업데이트로 인해 초기화됩니다.');
                 } else {
-                    this.data = window.CupidGalleryStore.sanitize(parsed);
+                    this.data = parsed;
                     // trueEndingCleared → perfectEndingCleared 마이그레이션
                     this._migratePerfectEndingKey();
                     // 기존 100점 및 퍼펙트 전용 해금을 새 기준에 맞춰 1회 재조정
@@ -247,6 +247,7 @@ class GalleryProgress {
                     this._migrateEndingLedger();
                     // 기존 최고 호감도를 갤러리 프리토킹의 최초 현재값으로 사용
                     this._migrateCurrentAffinity();
+                    this.data = window.CupidGalleryStore.sanitize(this.data);
                     return this.data;
                 }
             } catch (e) {

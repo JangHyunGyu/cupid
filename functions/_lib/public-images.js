@@ -39,7 +39,11 @@ export async function serveImage(context, manifest, edgeCache = caches.default, 
   if (cached) {
     headers.set('Content-Length', String(item.bytes));
     headers.set('X-Image-Cache', 'HIT');
-    return new Response(request.method === 'HEAD' ? null : cached.body, { headers });
+    if (request.method === 'HEAD') {
+      waitUntil(cached.body?.cancel?.().catch?.(() => {}));
+      return new Response(null, { headers });
+    }
+    return new Response(cached.body, { headers });
   }
   if (!env.PUBLIC_IMAGE_BUCKET) return new Response('Image storage unavailable', { status: 503, headers: { 'Cache-Control': 'no-store' } });
   const object = request.method === 'HEAD'

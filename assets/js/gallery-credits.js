@@ -833,7 +833,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   const button=node('button','harem-credit-action harem-credit-action--primary',t('confirm'));button.type='button';
   const finish=()=>{if(typeof sheet.close==='function')sheet.close();if(typeof sheet.remove==='function')sheet.remove();if(trigger&&trigger.isConnected&&trigger!==document.body&&typeof trigger.focus==='function')trigger.focus();};
   button.onclick=finish;on(sheet,'cancel',e=>{e.preventDefault();finish();});
-  sheet.append(title,node('p','harem-credit-copy',t(key)),button);document.body.append(sheet);sheet.showModal();
+  sheet.append(title,node('p','harem-credit-copy',t(key)),button);document.body.append(sheet);if(typeof sheet.showModal==='function')sheet.showModal();else sheet.setAttribute('open','');
  }
  function openAttendance(){ var __oc11;
   if(!wallet||wallet.attendanceClaimed||attendanceDialog||(typeof document.querySelector==='function'&&document.querySelector('.harem-attendance-dialog')))return;
@@ -859,7 +859,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   };
   const amount=money((((__oc11 = wallet.attendanceAmount) !== null && __oc11 !== void 0 ? __oc11 : (wallet.kind==='guest'?100:200))));
   sheet.append(title,node('p','harem-credit-copy',t('attendanceConfirm',{amount})),node('p','harem-credit-muted',t('attendanceInfo',{amount})),confirm,cancel);
-  document.body.append(sheet);sheet.showModal();
+  document.body.append(sheet);if(typeof sheet.showModal==='function')sheet.showModal();else sheet.setAttribute('open','');
  }
  async function requestAttendance(){
   const version=epoch;
@@ -919,7 +919,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
    dialog.append(warn);
    const retry=node('button','harem-credit-action harem-credit-action--primary',t('retry'));retry.type='button';
    retry.onclick=()=>void refresh().then(()=>show('')).catch(()=>show('unavailable'));
-   dialog.append(retry);document.body.append(dialog);dialog.showModal();dismiss.focus();return;
+   dialog.append(retry);document.body.append(dialog);if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');dismiss.focus();return;
   }
   const summary=node('div','harem-credit-summary');
   summary.append(node('span','harem-credit-caption',t('balance')),node('p','harem-credit-total',money(wallet.balance)),node('p','harem-credit-muted',t('turns',{n:num(Math.max(0,Math.floor(wallet.balance/price)))})));
@@ -961,7 +961,7 @@ String((((__oc1 = (__oc0 = root.archerlabAccount) === null || __oc0 === void 0 ?
   const roomUrl=lang()==='ko'?'https://harem.archerlab.dev/?character=mixed_5':`https://harem.archerlab.dev/index-${lang()}.html?character=mixed_5`;
   const room=node('a','harem-credit-action harem-credit-action--primary',t('room'));
   room.href=roomUrl;room.target='_blank';room.rel='noopener noreferrer';dialog.append(room);
-  document.body.append(dialog);dialog.showModal();dismiss.focus();
+  document.body.append(dialog);if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');dismiss.focus();
  }
  async function beforeSend(){try{const value=await refresh();if(value.balance>=value.price)return true;show('insufficient');}catch (_err) {show('unavailable');}return false;}
  function mount(host){

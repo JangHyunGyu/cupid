@@ -579,7 +579,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
         this.currentCharKey = this.CHAR_ID_TO_KEY[charId];
         if (!this.currentCharKey) return;
         const outings = window.CupidGalleryOutings;
-        this.currentOuting = (((__oc4 = outings === null || outings === void 0 ? void 0 : outings.getPlace) === null || __oc4 === void 0 ? void 0 : __oc4.call(outings, charId, outingId))) || null;
+        this.currentOuting = (((__oc4 = outings === null || outings === void 0 ? void 0 : outings.getPlace) === null || __oc4 === void 0 ? void 0 : __oc4.call(outings, charId, outingId, this.lang))) || null;
         if (outings && this.progress) {
             (((__oc6 = (__oc5 = this.progress).setLastOuting) === null || __oc6 === void 0 ? void 0 : __oc6.call(__oc5, charId, ((__oc7 = this.currentOuting) === null || __oc7 === void 0 ? void 0 : __oc7.id) || outingId || '')));
         }
@@ -1092,9 +1092,19 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
         this._removeStagedImage();
 
         // 직전 턴에서 바뀐 현재 호감도와 관계 온도를 시스템 상태에 반영
-        await ((typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function')
-            ? globalThis.ArcherlabPromptOverrides.ensureFresh()
-            : Promise.resolve());
+        try {
+            await ((typeof globalThis !== 'undefined' && globalThis.ArcherlabPromptOverrides && typeof globalThis.ArcherlabPromptOverrides.ensureFresh === 'function')
+                ? globalThis.ArcherlabPromptOverrides.ensureFresh()
+                : Promise.resolve());
+        } catch (_) {}
+        if (this._activeRequestOwner !== requestOwner || this._galleryTalkEpoch !== requestContext.epoch || this.currentCharId !== requestCharId) {
+            if (this._activeRequestOwner === requestOwner) {
+                this.isProcessing = false;
+                this._activeRequestOwner = null;
+                this._activeRequestContext = null;
+            }
+            return;
+        }
         const currentSystemPrompt = this._buildCachedSystemPrompt(requestCharId);
         if ((((__oc26 = requestHistory[0]) === null || __oc26 === void 0 ? void 0 : __oc26.role)) === 'system') {
             requestHistory[0].content = currentSystemPrompt;
@@ -2874,7 +2884,7 @@ ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
         return outings.buildOutingRuntimeBlock({
             lang: this.lang,
             characterName: charName,
-            place: this.currentOuting || outings.getPlace(charId),
+            place: this.currentOuting || outings.getPlace(charId, '', this.lang),
             birthday: outings.isBirthday(charId)
         });
     }
