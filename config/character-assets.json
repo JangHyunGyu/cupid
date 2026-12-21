@@ -15282,8 +15282,8 @@
             "assets/images/characters/teacher_afterglow.png",
             "assets/characters/teacher/expressions/afterglow/01/sprite.png"
           ],
-          "sha256": "4d9e3faec7b5848c3fb7c3702923f55496480377528dfe10b9a24013f4243d2f",
-          "bytes": 2854543
+          "sha256": "2c5d3c61c2a040ec421c60870ec7e7b06fe113361d3e8cc81c6387a3c34cf367",
+          "bytes": 2482230
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/afterglow/01/sprite.webp",
@@ -15291,8 +15291,8 @@
             "assets/images/characters/teacher_afterglow.webp",
             "assets/characters/teacher/expressions/afterglow/01/sprite.webp"
           ],
-          "sha256": "675fdc824f2d7220bbbf00fb90248f5c20958fa87be36b1cee00aa81a9a72e2f",
-          "bytes": 281285
+          "sha256": "cfc8a29c26b056e9c540fdb9ea0acfe3239e30a32b3ed37a16c42cc356779dec",
+          "bytes": 276893
         }
       }
     },
@@ -15390,8 +15390,8 @@
             "assets/images/characters/teacher_begging_lust.png",
             "assets/characters/teacher/expressions/begging_lust/01/sprite.png"
           ],
-          "sha256": "3be385b6bd54d9987dad5daec02be50513507a31bb46b9661608c0c138b124c5",
-          "bytes": 3329241
+          "sha256": "be41a64afcc9ab6afd63ddcab686e7162923e0f19c26ccccb18bca351508df74",
+          "bytes": 2501051
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/begging_lust/01/sprite.webp",
@@ -15399,8 +15399,8 @@
             "assets/images/characters/teacher_begging_lust.webp",
             "assets/characters/teacher/expressions/begging_lust/01/sprite.webp"
           ],
-          "sha256": "26a30c662adca6bc40e11ced6795e509996a6be14dfae3c0e5a9bc45377a718d",
-          "bytes": 326485
+          "sha256": "78b48ff6add406217d58b61583b1d4eaa67ebd895f32ef7e14b55a0c31657b45",
+          "bytes": 274635
         }
       }
     },
@@ -15498,8 +15498,8 @@
             "assets/images/characters/teacher_breathless_kiss.png",
             "assets/characters/teacher/expressions/breathless_kiss/01/sprite.png"
           ],
-          "sha256": "495ca24ddda3942d2386aad709eea25bf01d0dd97209e767f23295cf32f4c775",
-          "bytes": 2853295
+          "sha256": "9f9b0e224b734de3d2cf0541255922caa37c802ce6f3f8083027c33940385bc8",
+          "bytes": 2974253
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/breathless_kiss/01/sprite.webp",
@@ -15507,8 +15507,8 @@
             "assets/images/characters/teacher_breathless_kiss.webp",
             "assets/characters/teacher/expressions/breathless_kiss/01/sprite.webp"
           ],
-          "sha256": "2f45bb6263a5fc6e2cf7b887582f60f3ce9b29a9b536fb83170e92bcb0f319f1",
-          "bytes": 279689
+          "sha256": "9d53dc10c2aab2e0eeb037f6a4dddb973306b4290cd1d2a27196c0eb96bf88ef",
+          "bytes": 313987
         }
       }
     },
@@ -15579,8 +15579,8 @@
             "assets/images/characters/teacher_climax_02.png",
             "assets/characters/teacher/expressions/climax/02/sprite.png"
           ],
-          "bytes": 2954388,
-          "sha256": "8e2bf88f4ce154e4164d34b3dada55cfc358f8e3d1281974ce735ecb26176fb4"
+          "bytes": 2795549,
+          "sha256": "bdd15036b45dacef4de0e9a00be117a40adc84bd67f003184fd18b9efd1f690b"
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/climax/02/sprite.webp",
@@ -15588,8 +15588,8 @@
             "assets/images/characters/teacher_climax_02.webp",
             "assets/characters/teacher/expressions/climax/02/sprite.webp"
           ],
-          "bytes": 289397,
-          "sha256": "4cd0614ccecdcd2620e82b74edf0f2a40d567ef6b1a848e6c3b62b732f371b5b"
+          "bytes": 297205,
+          "sha256": "3306fa63ac9f09e3af3e7f2503854d290ed8f73ec90c4ebcc32cadb872490d3b"
         }
       }
     },
@@ -15633,8 +15633,8 @@
             "assets/images/characters/teacher_climax_04.png",
             "assets/characters/teacher/expressions/climax/04/sprite.png"
           ],
-          "bytes": 2811005,
-          "sha256": "5b5902a57ff5606343bfaad24e9ca9694d78ee534fc5b0a8c49183c76fa64838"
+          "bytes": 2586243,
+          "sha256": "a34560987004063c109242b23d7820024dab6dc9b71fa3cbced64b68d1a5326e"
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/climax/04/sprite.webp",
@@ -15642,8 +15642,8 @@
             "assets/images/characters/teacher_climax_04.webp",
             "assets/characters/teacher/expressions/climax/04/sprite.webp"
           ],
-          "bytes": 273925,
-          "sha256": "a40069a2c741caeb2c912d3d8b8acc31c3b89aa7d6b094b467e5f0f9684b3ff4"
+          "bytes": 289025,
+          "sha256": "52b9699996a7f110b801d7188527fc9caf0e1453ae6141a844af0ee5b26f2336"
         }
       }
     },
@@ -15741,8 +15741,8 @@
             "assets/images/characters/teacher_climax_08.png",
             "assets/characters/teacher/expressions/climax/08/sprite.png"
           ],
-          "bytes": 3238772,
-          "sha256": "b856ef8a8580551be3dc9e187cc99c2c7b7a6438c0df38db90de0a66e400d8ae"
+          "bytes": 2751037,
+          "sha256": "f1c0ea303affac59fa7d568687c9ed53075792c41964c973615493384c20acc1"
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/climax/08/sprite.webp",
@@ -15750,8 +15750,8 @@
             "assets/images/characters/teacher_climax_08.webp",
             "assets/characters/teacher/expressions/climax/08/sprite.webp"
           ],
-          "bytes": 309213,
-          "sha256": "01c3d797e863fa4affa1cd8c54ad02f7da808a06af89b19ec0ec652f5c3c5a53"
+          "bytes": 289627,
+          "sha256": "f443e206407875911c838425d34021d12cb176e289427689fa197218f93b4c64"
         }
       }
     },
@@ -15930,8 +15930,8 @@
             "assets/images/characters/teacher_conflicted_pleasure.png",
             "assets/characters/teacher/expressions/conflicted_pleasure/01/sprite.png"
           ],
-          "sha256": "d16b45102d54f229338392bc869e3c4f8d5885758092fc63afa422f45baa68d6",
-          "bytes": 3185028
+          "sha256": "cdce28bcfe0be45fa08c2d2bc925643abe8084a26252d41accaeb0f9ee896aa0",
+          "bytes": 2842794
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/conflicted_pleasure/01/sprite.webp",
@@ -15939,8 +15939,8 @@
             "assets/images/characters/teacher_conflicted_pleasure.webp",
             "assets/characters/teacher/expressions/conflicted_pleasure/01/sprite.webp"
           ],
-          "sha256": "6968a5231930636475933a85aa2dbdc998beb4d8679e68732e0084f2d32de65e",
-          "bytes": 292677
+          "sha256": "339a65733717d4cf8115d47784ecec9a613a7d6c5fc46e194de061b396ec9069",
+          "bytes": 315943
         }
       }
     },

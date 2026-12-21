@@ -11179,21 +11179,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_afterglow": {
-    "version": "3154350d303aed1a2064ddbf",
+    "version": "bd85a80831aef9309564d9c0",
     "files": [
       {
         "path": "assets/images/characters/teacher_afterglow.png",
-        "key": "images/97cbd78d5c98843bff0b35612d1809c68b7458a8d7cc459459ab57771fe7e2bb.png",
-        "sha256": "97cbd78d5c98843bff0b35612d1809c68b7458a8d7cc459459ab57771fe7e2bb",
-        "etag": "14c517fdd65b679349d1568a3aac58e9",
-        "size": 2854506
+        "key": "images/fd651d88d3ee96238d3e5f6c18545867e6d4abc7f80dfa5ad607fbc392f4fa23.png",
+        "sha256": "fd651d88d3ee96238d3e5f6c18545867e6d4abc7f80dfa5ad607fbc392f4fa23",
+        "etag": "606bfcfc8a8479a24f09f32c375ce2f0",
+        "size": 2482193
       },
       {
         "path": "assets/images/characters/teacher_afterglow.webp",
-        "key": "images/4f56eb4a4082615e43e430d632fa21399a15bbf38375ee405e214cadaf4cc339.webp",
-        "sha256": "4f56eb4a4082615e43e430d632fa21399a15bbf38375ee405e214cadaf4cc339",
-        "etag": "8d55a14e2134e21283c8302ece49da3f",
-        "size": 281248
+        "key": "images/ca41c81e1c4e67c0f113743a89698a230db699b51f1a9e257367aefb6faa96fe.webp",
+        "sha256": "ca41c81e1c4e67c0f113743a89698a230db699b51f1a9e257367aefb6faa96fe",
+        "etag": "7f4332e7ba9a202f51bea5952acc6da9",
+        "size": 276856
       }
     ]
   },
@@ -11255,21 +11255,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_begging_lust": {
-    "version": "6eee2076f46623a10039c93e",
+    "version": "622f86c5e20db0733f0888e6",
     "files": [
       {
         "path": "assets/images/characters/teacher_begging_lust.png",
-        "key": "images/743d32f0809f3a43361569b7546c399e0198613dbb426f0597155d30b068c957.png",
-        "sha256": "743d32f0809f3a43361569b7546c399e0198613dbb426f0597155d30b068c957",
-        "etag": "3315eba338452b23b8919bd344bc7172",
-        "size": 3329204
+        "key": "images/27af6c8a41cf5acc744dc04ad63b1fc87f851b459d8535b20b026f056a3bb6c1.png",
+        "sha256": "27af6c8a41cf5acc744dc04ad63b1fc87f851b459d8535b20b026f056a3bb6c1",
+        "etag": "9b5d31881959a96aebfa14b59d5d5ff7",
+        "size": 2501014
       },
       {
         "path": "assets/images/characters/teacher_begging_lust.webp",
-        "key": "images/4c5fb725e8f5cbb1ac13fce1bf11f303ed9f96c905cd83f23a71287b13141b21.webp",
-        "sha256": "4c5fb725e8f5cbb1ac13fce1bf11f303ed9f96c905cd83f23a71287b13141b21",
-        "etag": "f03c7a05872ebe243ff2bef1cc228f92",
-        "size": 326448
+        "key": "images/bc5c23f87eda755bec70ede39aad0af0c1f7ce3989cd128c7656b9c419dc43ff.webp",
+        "sha256": "bc5c23f87eda755bec70ede39aad0af0c1f7ce3989cd128c7656b9c419dc43ff",
+        "etag": "6bd74f3bec503d5ac7a04d46e36039c0",
+        "size": 274598
       }
     ]
   },
@@ -11331,21 +11331,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_breathless_kiss": {
-    "version": "0299092685daf67c97b4b0fc",
+    "version": "520a82e8a1707729ed059831",
     "files": [
       {
         "path": "assets/images/characters/teacher_breathless_kiss.png",
-        "key": "images/039fa894aa0919218b9683c54ee33362254663057ab274b9814609fbe235773c.png",
-        "sha256": "039fa894aa0919218b9683c54ee33362254663057ab274b9814609fbe235773c",
-        "etag": "cd0df080ae9a169ee517ce61924cf878",
-        "size": 2853258
+        "key": "images/18e0ed3e9bdcfa149ef29cd33dbfc3187f94ee8d2c2f8de121d501d6dc176f07.png",
+        "sha256": "18e0ed3e9bdcfa149ef29cd33dbfc3187f94ee8d2c2f8de121d501d6dc176f07",
+        "etag": "954573d9b97f17cdaf984edea2b033f4",
+        "size": 2974216
       },
       {
         "path": "assets/images/characters/teacher_breathless_kiss.webp",
-        "key": "images/7c4b73d9e43895cf83b780d737924af676908349c2b6d9caaf4e309d1755f92f.webp",
-        "sha256": "7c4b73d9e43895cf83b780d737924af676908349c2b6d9caaf4e309d1755f92f",
-        "etag": "612067e41cda8c9c2f94dba963304617",
-        "size": 279652
+        "key": "images/54d74ced45f2595fe55cca3ad0069721be93827e3adb0b80ddc37ca85f58a0f0.webp",
+        "sha256": "54d74ced45f2595fe55cca3ad0069721be93827e3adb0b80ddc37ca85f58a0f0",
+        "etag": "adfc28c75bbede98c74f038c8a97bde5",
+        "size": 313950
       }
     ]
   },
@@ -11388,21 +11388,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_climax_02": {
-    "version": "99335033e047bac952c5f656",
+    "version": "c2d0871cb09bb47384014f1f",
     "files": [
       {
         "path": "assets/images/characters/teacher_climax_02.png",
-        "key": "images/c60105a2f876e12fce310fd5b56c88daa4d30ba92c1c66028bf1c5fec4de8561.png",
-        "sha256": "c60105a2f876e12fce310fd5b56c88daa4d30ba92c1c66028bf1c5fec4de8561",
-        "etag": "868f8257cf48068a74beca8038f07107",
-        "size": 2954351
+        "key": "images/ff225b6433e6b1a902ae12cacc5d7d9af111b6d4b6452ab2f62c70faf896aade.png",
+        "sha256": "ff225b6433e6b1a902ae12cacc5d7d9af111b6d4b6452ab2f62c70faf896aade",
+        "etag": "a2122439ef23b9841bf67d15efc5e66e",
+        "size": 2795512
       },
       {
         "path": "assets/images/characters/teacher_climax_02.webp",
-        "key": "images/2dfe252ef839e885af7302fbd8b9bb0cf7ee220678f7ceeb99ca731b09fd2003.webp",
-        "sha256": "2dfe252ef839e885af7302fbd8b9bb0cf7ee220678f7ceeb99ca731b09fd2003",
-        "etag": "27de2a940a781dd85f51b5d256fb571f",
-        "size": 289360
+        "key": "images/3e0d56d98c754e8450c3c372ba5458e77710fdc92b4e2276c04c07fcc399c22f.webp",
+        "sha256": "3e0d56d98c754e8450c3c372ba5458e77710fdc92b4e2276c04c07fcc399c22f",
+        "etag": "79229bbaecd64527463ebfd230591431",
+        "size": 297168
       }
     ]
   },
@@ -11426,21 +11426,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_climax_04": {
-    "version": "b30658ee78def4fcae0ecd60",
+    "version": "889621a480d5a1e40f2f95a5",
     "files": [
       {
         "path": "assets/images/characters/teacher_climax_04.png",
-        "key": "images/ce2756f2acc46a0e05e7e7dacb4ff66100b21791028568306e59286deaf8153b.png",
-        "sha256": "ce2756f2acc46a0e05e7e7dacb4ff66100b21791028568306e59286deaf8153b",
-        "etag": "a77853fd4b0ee14f03d5ae9e74d86b95",
-        "size": 2810968
+        "key": "images/30b672592ee0cfde7f61395a7a65ebbeb99a48663b591be730bfefd2fed25d25.png",
+        "sha256": "30b672592ee0cfde7f61395a7a65ebbeb99a48663b591be730bfefd2fed25d25",
+        "etag": "8852c71c2aa4986c5ba8c24822f7468a",
+        "size": 2586206
       },
       {
         "path": "assets/images/characters/teacher_climax_04.webp",
-        "key": "images/0635a8e4bec466017ce8cbe9342fbb57eb43e5217e63c5665aa65003e4d9e927.webp",
-        "sha256": "0635a8e4bec466017ce8cbe9342fbb57eb43e5217e63c5665aa65003e4d9e927",
-        "etag": "1be5d609bae2628d0deaafdc1813feeb",
-        "size": 273888
+        "key": "images/e4f747583a9830fc0817f4c23115fe87d090c3a49d206441ab828ef993d03d89.webp",
+        "sha256": "e4f747583a9830fc0817f4c23115fe87d090c3a49d206441ab828ef993d03d89",
+        "etag": "5e3a779c8f72572b8b7c4c915ac8b673",
+        "size": 288988
       }
     ]
   },
@@ -11502,21 +11502,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_climax_08": {
-    "version": "044a502efbe47874a0f504d0",
+    "version": "40fb42b66f4cdf06948d9371",
     "files": [
       {
         "path": "assets/images/characters/teacher_climax_08.png",
-        "key": "images/0af9f36b6a04732676ebc1958add1298b82f504e6343c373717dca5e975e4d8d.png",
-        "sha256": "0af9f36b6a04732676ebc1958add1298b82f504e6343c373717dca5e975e4d8d",
-        "etag": "3ec9ff41c5213dca0a0599318321e93d",
-        "size": 3238735
+        "key": "images/2ef3d7da0e444c297541c6aed94b4f0dc68726894c3ba7783b9f2be5df54b581.png",
+        "sha256": "2ef3d7da0e444c297541c6aed94b4f0dc68726894c3ba7783b9f2be5df54b581",
+        "etag": "9fc0f470375f2ad93e1b5a480ba35c0e",
+        "size": 2751000
       },
       {
         "path": "assets/images/characters/teacher_climax_08.webp",
-        "key": "images/a1fe0d55c568a99a28c4018ab535c624009fbed41dd1695173c9ae30a4187d43.webp",
-        "sha256": "a1fe0d55c568a99a28c4018ab535c624009fbed41dd1695173c9ae30a4187d43",
-        "etag": "74e704c626787094cd063fc5a3ae33f7",
-        "size": 309176
+        "key": "images/3f52d9078c520ab3823b95e3596c5692da2ef24c10e2ebb1e4973fa32ba953c8.webp",
+        "sha256": "3f52d9078c520ab3823b95e3596c5692da2ef24c10e2ebb1e4973fa32ba953c8",
+        "etag": "4f136ef48a27dd596ff6e7b2248bdee1",
+        "size": 289590
       }
     ]
   },
@@ -11635,21 +11635,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/teacher_conflicted_pleasure": {
-    "version": "b1b34ad21e40cc1904526ce0",
+    "version": "4d1b563c9b95e1be874a9310",
     "files": [
       {
         "path": "assets/images/characters/teacher_conflicted_pleasure.png",
-        "key": "images/4c37721e2fe7b7d7773c50e7380e12c37dfe5801b6817ffc15d02164f1612a6f.png",
-        "sha256": "4c37721e2fe7b7d7773c50e7380e12c37dfe5801b6817ffc15d02164f1612a6f",
-        "etag": "29c775fa4c830e13fb23edd87695319a",
-        "size": 3184991
+        "key": "images/6e98b50270aa123ce0a8a14f7116c029cac8dd994e3a8997ac6ae1ee68dcb3d0.png",
+        "sha256": "6e98b50270aa123ce0a8a14f7116c029cac8dd994e3a8997ac6ae1ee68dcb3d0",
+        "etag": "5837b8dbc1e8c36c522a6dcdf6edde25",
+        "size": 2842757
       },
       {
         "path": "assets/images/characters/teacher_conflicted_pleasure.webp",
-        "key": "images/a9321e81ea57ad5a6ccfbac1074f5ac8fb35a6772352a31c1e779a1890c84c8f.webp",
-        "sha256": "a9321e81ea57ad5a6ccfbac1074f5ac8fb35a6772352a31c1e779a1890c84c8f",
-        "etag": "118cd611370330cfbc8be1cf065c9249",
-        "size": 292640
+        "key": "images/fac9678e20e46c135aa1f612140b158e47019ee7ad4672806454cfacbf365d7c.webp",
+        "sha256": "fac9678e20e46c135aa1f612140b158e47019ee7ad4672806454cfacbf365d7c",
+        "etag": "605fd4cc89676624a420c59ed9af658e",
+        "size": 315906
       }
     ]
   },
