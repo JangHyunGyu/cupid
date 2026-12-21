@@ -1866,7 +1866,7 @@ try {
     const gftContent = fs.readFileSync(path.join(__dirname, 'assets/js/gallery-freetalk.js'), 'utf8');
     const ftCoreContent = fs.readFileSync(path.join(__dirname, 'assets/js/freetalk-core.js'), 'utf8');
     const galleryRuntimeContent = gftContent + '\n' + ftCoreContent;
-    const requiredKo = '사용자 자신의 말·행동·의도·명시적 상태를 반영하며 캐릭터별 사실 잠금은 유지합니다';
+    const requiredKo = '사용자의 말·행동·의도·명시적 상태를 반영하며 캐릭터별 사실 잠금은 유지합니다';
     const requiredEn = "Honor the user's own speech, actions, intent, and explicit state while preserving character canon locks";
     if (!galleryRuntimeContent.includes(requiredKo) || !galleryRuntimeContent.includes(requiredEn)) {
         errors.push('[FREETALK_CANON] 갤러리의 기존 최신 유저 사실화 계약 누락');
@@ -2072,7 +2072,7 @@ try {
     }
     if (!promptsContent.includes('function buildCupidLivingInitiativeRule(')
         || !promptsContent.includes('[살아 있는 인물의 주도성]')
-        || !promptsContent.includes('사건·행동 할당량 없이')
+        || !promptsContent.includes('억지 사건이나 억지 행동 없이')
         || !promptsContent.includes('function buildCupidLowInformationContinuationRule(')
         || !promptsContent.includes('[이번 입력은 짧은 계속 신호]')
         || !promptsContent.includes('이 짧은 입력 자체를 새로운 동의로 해석하지 않습니다')

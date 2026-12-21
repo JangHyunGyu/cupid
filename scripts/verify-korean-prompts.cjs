@@ -174,7 +174,7 @@ function assertCommonKoreanPrompt(prompt, label) {
         `${label} still contains an always-on input recap prohibition`);
     assert(prompt.includes('===CACHE_BOUNDARY==='), `${label} is missing the cache boundary`);
     assert(prompt.includes('현재 상태:'), `${label} is missing the Korean state label`);
-    assert(stablePrompt.includes('[감정의 파동]'), `${label} stable prefix is missing the emotional-range rule`);
+    assert(stablePrompt.includes('[감정과 여파]'), `${label} stable prefix is missing the emotional-range rule`);
     assert(stablePrompt.includes('[살아 있는 인물의 주도성]'), `${label} stable prefix is missing living initiative`);
     assert((stablePrompt.match(/\[살아 있는 인물의 주도성\]/g) || []).length === 1,
         `${label} duplicates living initiative in the stable prefix`);
@@ -194,7 +194,7 @@ function assertCommonKoreanPrompt(prompt, label) {
         `${label} duplicates turn-specific short-input guidance in the static scene block`);
     assert(stablePrompt.includes('자기 욕구·판단으로 움직입니다.'),
         `${label} still frames the character as purely reactive`);
-    assert(stablePrompt.includes('사건·행동 할당량 없이'),
+    assert(stablePrompt.includes('억지 사건이나 억지 행동 없이'),
         `${label} living initiative can still become a rigid action quota`);
     assert(stablePrompt.includes('사용자의 말·행동·속마음·동의·거절·선택을 대신 정하지 않습니다.'),
         `${label} living initiative no longer preserves user-owned choices`);
@@ -379,9 +379,9 @@ function verifyMainAndGalleryPrompts(context) {
             `[gallery/${character.key}] can still hide established adult sex behind indirect wording`);
         assert(galleryPrompt.includes(character.intimateGallerySignal || character.intimateSignal),
             `[gallery/${character.key}] is missing its character-owned adult intimacy cadence`);
-        assert(galleryPrompt.includes('이름만 바꿔도 같다면'),
+        assert(galleryPrompt.includes('다른 인물로 바꿔도 그대로 통하는 뻔한 반응은 쓰지 않습니다'),
             `[gallery/${character.key}] is missing the adult character-substitution guard`);
-        assert(!mainPrompt.includes('이름만 바꿔도 같다면'),
+        assert(!mainPrompt.includes('다른 인물로 바꿔도 그대로 통하는 뻔한 반응은 쓰지 않습니다'),
             `[main/${character.key}] post-graduation adult contrast leaked into the school route`);
         if (character.key === 'Teacher' || character.key === 'Nurse') {
             assert(galleryPrompt.includes('과거 호칭이나 친밀함이 현재 감정을 정하지 않습니다'),
@@ -659,7 +659,7 @@ function verifyLatestUserCanon(context) {
     for (const [label, block] of [['gallery', gallery]]) {
         assert(block.includes('[이번 턴 사용자 입력]'), `${label} canon block has the old heading`);
         assert(block.includes('최신 사용자 입력:'), `${label} canon block has the old user label`);
-        assert(block.includes('사용자 자신의 말·행동·의도·명시적 상태를 반영') && !block.includes('충돌해도 같습니다'),
+        assert(block.includes('사용자의 말·행동·의도·명시적 상태를 반영') && !block.includes('충돌해도 같습니다'),
             `${label} canon block must limit declarations to the user own state`);
         assert(block.includes('완료형도 상대의 선택을 정하지 않으며'),
             `${label} completed narration must not dictate another character`);
