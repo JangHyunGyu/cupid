@@ -7,6 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const { readPlainMedia } = require('../scripts/lib/read-plain-media.cjs');
+const { registeredSource } = require('../scripts/image-assets.cjs');
 const root = path.resolve(__dirname, '..');
 const read = f => fs.readFileSync(path.join(root, f), 'utf8');
 const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
@@ -235,7 +236,10 @@ test('all locales have Haeun route copy, registered expressions and gallery prom
             if (!scene.routeBeforeRender) assert.ok(copy[id]?.text, `${lang}/${id}`);
         }
         assert.deepEqual(Array.from(Gallery.characters[lang].haeun.expressions).filter(e => !/_[0-9]{2}$/.test(e)), ['normal', 'worried', 'firm', 'relieved', 'shy', 'smile', 'sad', 'climax', 'soft_smile', 'dry_smile', 'bored', 'tired', 'very_shy', 'angry', 'flushed', 'laugh', 'pout', 'surprised', 'scared', 'aegyo', 'ahegao', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry', 'cry', 'pain', 'exhausted']);
-        for (const expression of Gallery.characters[lang].haeun.expressions) assert.ok(fs.existsSync(resolveAssetSource(root, `assets/images/characters/haeun_${expression}.webp`)));
+        for (const expression of Gallery.characters[lang].haeun.expressions) {
+            const rel = `assets/images/characters/haeun_${expression}.webp`;
+            assert.ok(fs.existsSync(resolveAssetSource(root, rel)) || Boolean(registeredSource(root, rel)), rel);
+        }
         let affinity = 100;
         const talk = new context.window.GalleryFreeTalk(lang, { getPlayerName: () => 'TEST_PLAYER', getAffinity: () => affinity, getCurrentAffinity: () => affinity });
         const a = talk._buildSystemPrompt('haeun');
@@ -287,7 +291,11 @@ test('Haeun ending has one native square CG registered in every locale', async (
     assert.equal(scenes.day5_ending_haeun.background,`assets/images/background/${id}.png`);
     assert.equal(scenes.day5_ending_haeun.character,null);
     assert.equal(context.window.GalleryData.PERFECT_CG_BY_CHARACTER.haeun,id);
-    const png=readPlainMedia(path.join(root,`assets/images/background/${id}.png`));
-    assert.equal(png.readUInt32BE(16),2048);assert.equal(png.readUInt32BE(20),2048);
+    const bgRel = `assets/images/background/${id}.png`;
+    assert.ok(registeredSource(root, bgRel), bgRel);
+    if (process.env.CUPID_VERIFY_IMAGE_ORIGINALS === '1' || fs.existsSync(resolveAssetSource(root, bgRel))) {
+        const png=readPlainMedia(path.join(root, bgRel));
+        assert.equal(png.readUInt32BE(16),2048);assert.equal(png.readUInt32BE(20),2048);
+    }
     for(const lang of languages)assert.equal(context.window.GalleryData.cg[lang].filter(cg=>cg.id===id).length,1);
 });

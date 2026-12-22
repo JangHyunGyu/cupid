@@ -7,6 +7,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const test = require('node:test');
 const { readPlainMedia } = require('../scripts/lib/read-plain-media.cjs');
+const { registeredSource } = require('../scripts/image-assets.cjs');
 const root = path.resolve(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const characters = ['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse'];
@@ -121,7 +122,7 @@ test('every visible new scene has seven-language copy, valid choices and existin
                 for (const field of ['context', 'personality', 'groupLocation']) assert.ok(copy[id][field], `${lang}/${id}/${field}`);
                 assert.ok(copy[id].groupChoiceState.open && copy[id].groupChoiceState.delay);
             }
-            for (const asset of [scene.character, scene.background].filter(Boolean)) assert.ok(fs.existsSync(resolveAssetSource(root, asset)), asset);
+            for (const asset of [scene.character, scene.background].filter(Boolean)) assert.ok(fs.existsSync(resolveAssetSource(root, asset)) || Boolean(registeredSource(root, asset)), asset);
         }
     }
 });
@@ -142,31 +143,38 @@ test('Haeun CGs use square lossless crops, retain original masters and register 
         assert.equal(scene.stats, undefined);
         assert.equal(scene.background, `assets/images/background/${id}.png`);
         assert.ok(registered.includes(id));
-        const png = readPlainMedia(path.join(root, scene.background));
-        assert.equal(png.subarray(1,4).toString(), 'PNG');
-        const width = png.readUInt32BE(16), height = png.readUInt32BE(20);
-        assert.equal(width, height);
-        assert.ok(height >= 2160);
-        const master = fs.readFileSync(path.join(root, `assets/images/masters/${id}_landscape.png`));
-        assert.ok(master.readUInt32BE(16) >= 3840);
-        assert.equal(master.readUInt32BE(20), height, 'side cropping must preserve native height without resizing');
-        assert.ok(master.readUInt32BE(16) > width);
-        assert.ok(png.length < 25 * 1024 * 1024);
-        const webp = readPlainMedia(path.join(root, scene.background.replace('.png', '.webp')));
-        assert.equal(webp.subarray(8,12).toString(), 'WEBP');
-        assert.ok(webp.length < 25 * 1024 * 1024);
-        let dimensions = null;
-        for (let offset = 12; offset + 8 <= webp.length;) {
-            const size = webp.readUInt32LE(offset + 4);
-            if (webp.subarray(offset, offset + 4).toString() === 'VP8L') {
-                assert.equal(webp[offset + 8], 0x2f);
-                const packed = webp.readUInt32LE(offset + 9);
-                dimensions = [(packed & 0x3fff) + 1, ((packed >>> 14) & 0x3fff) + 1];
-                break;
+        const bgWebp = scene.background.replace('.png', '.webp');
+        const masterPath = `assets/images/masters/${id}_landscape.png`;
+        assert.ok(registeredSource(root, scene.background), scene.background);
+        assert.ok(registeredSource(root, bgWebp), bgWebp);
+        assert.ok(registeredSource(root, masterPath), masterPath);
+        if (process.env.CUPID_VERIFY_IMAGE_ORIGINALS === '1' || fs.existsSync(resolveAssetSource(root, path.join(root, scene.background)))) {
+            const png = readPlainMedia(path.join(root, scene.background));
+            assert.equal(png.subarray(1,4).toString(), 'PNG');
+            const width = png.readUInt32BE(16), height = png.readUInt32BE(20);
+            assert.equal(width, height);
+            assert.ok(height >= 2160);
+            const master = fs.readFileSync(path.join(root, masterPath));
+            assert.ok(master.readUInt32BE(16) >= 3840);
+            assert.equal(master.readUInt32BE(20), height, 'side cropping must preserve native height without resizing');
+            assert.ok(master.readUInt32BE(16) > width);
+            assert.ok(png.length < 25 * 1024 * 1024);
+            const webp = readPlainMedia(path.join(root, bgWebp));
+            assert.equal(webp.subarray(8,12).toString(), 'WEBP');
+            assert.ok(webp.length < 25 * 1024 * 1024);
+            let dimensions = null;
+            for (let offset = 12; offset + 8 <= webp.length;) {
+                const size = webp.readUInt32LE(offset + 4);
+                if (webp.subarray(offset, offset + 4).toString() === 'VP8L') {
+                    assert.equal(webp[offset + 8], 0x2f);
+                    const packed = webp.readUInt32LE(offset + 9);
+                    dimensions = [(packed & 0x3fff) + 1, ((packed >>> 14) & 0x3fff) + 1];
+                    break;
+                }
+                offset += 8 + size + (size % 2);
             }
-            offset += 8 + size + (size % 2);
+            assert.deepEqual(dimensions, [width, height], 'lossless WebP must preserve the PNG master dimensions');
         }
-        assert.deepEqual(dimensions, [width, height], 'lossless WebP must preserve the PNG master dimensions');
         for (const lang of languages) {
             const items = context.window.GalleryData.getCGList(lang).filter(cg => cg.id === id);
             assert.equal(items.length, 1, `${lang}/${id}`);

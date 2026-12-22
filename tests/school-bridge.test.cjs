@@ -30,12 +30,14 @@ test('all Cupid languages round trip through a supported school language without
         assert.equal(back.searchParams.get('from'), 'school');
     }
 });
-test('reloads retain only the return language; blocked storage has an in-memory fallback', () => {
+test('reloads retain the device identity and return language; blocked storage has an in-memory fallback', () => {
     const storage = new Map();
     const school = runtime('https://harem.archerlab.dev/?school=cupid&cupidLang=fr', storage);
     school.SchoolBridge.takeSchoolArrival();
+    const identity = storage.get('harem:backupUserId');
+    assert.match(identity, /^harem_\d+_[a-z0-9]+$/);
     assert.equal(runtime('https://harem.archerlab.dev/', storage).SchoolBridge.getReturnLanguage('ko'), 'fr');
-    assert.deepEqual([...storage.entries()], [['harem:cupidReturnLanguage', 'fr']]);
+    assert.deepEqual([...storage.entries()], [['harem:backupUserId', identity], ['harem:cupidReturnLanguage', 'fr']]);
     const blocked = runtime('https://harem.archerlab.dev/?school=cupid&cupidLang=ja');
     Object.defineProperty(blocked, 'sessionStorage', { get() { throw new Error('blocked'); } });
     assert.equal(blocked.SchoolBridge.takeSchoolArrival(), true);

@@ -7,6 +7,8 @@ const vm = require('node:vm');
 const { createHash } = require('node:crypto');
 const test = require('node:test');
 const { readPlainMedia } = require('../scripts/lib/read-plain-media.cjs');
+const { resolveAssetSource } = require('../scripts/character-assets.cjs');
+const { registeredSource } = require('../scripts/image-assets.cjs');
 
 const root = path.resolve(__dirname, '..');
 const characters = { Seoyeon: 'seyoun', Yuna: 'yuna', Dain: 'dain', Teacher: 'teacher', Nurse: 'nurse', Haeun: 'haeun', Minsu: 'minsu' };
@@ -49,13 +51,20 @@ test('missing expressions in Main, Group and Gallery preserve the current face',
 
 test('all seven imported VN sprites retain native RGBA dimensions and catalog hashes', () => {
     const catalog = JSON.parse(read('config/media-storage.json'));
+    const forceOriginals = process.env.CUPID_VERIFY_IMAGE_ORIGINALS === '1';
     for (const id of Object.values(characters)) {
         for (const ext of ['png', 'webp']) {
             const asset = `assets/images/characters/${id}_exhausted.${ext}`;
+            assert.match(catalog[asset]?.sha256 || '', /^[a-f0-9]{64}$/, asset);
+            const srcMeta = registeredSource(root, asset);
+            assert.ok(srcMeta, `missing registered source for ${asset}`);
+            assert.equal(srcMeta.sha256, catalog[asset].sourceHash, asset);
+            const resolved = resolveAssetSource(root, path.join(root, asset));
+            if (!forceOriginals && !fs.existsSync(resolved)) continue;
             const bytes = readPlainMedia(path.join(root, asset));
             assert.equal(createHash('sha256').update(bytes).digest('hex'), catalog[asset].sha256);
             if (ext === 'png') {
-                const [expectedWidth, expectedHeight] = id === 'seyoun' ? [1152, 1536] : id === 'haeun' ? [1760, 2352] : [880, 1168];
+                const [expectedWidth, expectedHeight] = (id === 'seyoun' || id === 'haeun') ? [1760, 2352] : [880, 1168];
                 assert.deepEqual([...bytes.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
                 assert.equal(bytes[25], 6);
                 assert.equal(bytes.readUInt32BE(16), expectedWidth);

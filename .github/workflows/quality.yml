@@ -4,6 +4,12 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      verify_image_originals:
+        description: Restore and verify all published image originals
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -21,12 +27,36 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Restore verified image originals
+      - name: Check whether published images changed
+        id: images
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          VERIFY_ORIGINALS: ${{ inputs.verify_image_originals }}
+        run: |
+          changed=false
+          if [ "$VERIFY_ORIGINALS" = "true" ]; then
+            changed=true
+          elif [ -n "$BASE_SHA" ] && ! [[ "$BASE_SHA" =~ ^0+$ ]]; then
+            git fetch --no-tags --depth=1 origin "$BASE_SHA"
+            git diff --name-only "$BASE_SHA" HEAD > "$RUNNER_TEMP/cupid-image-changes.txt"
+            if grep -Eq '^config/(character-assets|public-images|image-sources|image-publication|media-storage|media-delivery)\.json$' "$RUNNER_TEMP/cupid-image-changes.txt"; then
+              changed=true
+            fi
+          elif [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            changed=true
+          fi
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+      - run: npm test
+      - run: npm run images:check
+      - name: Restore verified image originals only for image changes
+        if: steps.images.outputs.changed == 'true'
         run: npm exec --yes --package=wrangler@4.123.0 -- python scripts/image-storage.py restore --from-git
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: f5ced3498c8b7674581b5c9987f31585
-      - run: npm test
+      - name: Verify original bytes and dimensions
+        if: steps.images.outputs.changed == 'true'
+        run: npm run images:originals:check
 
   browser-e2e:
     runs-on: ubuntu-24.04

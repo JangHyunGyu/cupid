@@ -1,5 +1,6 @@
-const { resolveAssetSource } = require('./scripts/character-assets.cjs');
-const assetExists = file => require('node:fs').existsSync(resolveAssetSource(__dirname, file));
+const { resolveAssetSource, catalog } = require('./scripts/character-assets.cjs');
+const { registeredSource } = require('./scripts/image-assets.cjs');
+const assetExists = file => require('node:fs').existsSync(resolveAssetSource(__dirname, file)) || Boolean(registeredSource(__dirname, file));
 /**
  * Cupid 시나리오 종합 검증 스크립트
  * - 씬 참조 무결성
@@ -641,8 +642,21 @@ try {
         'yuna_gallery_bikini_sexy_20260813.png'
     ]);
     for (const charId of mainGalleryCharacters) {
-        const diskExpressions = fs.readdirSync(charImgDir)
-            .filter(file => file.startsWith(charId + '_') && file.endsWith('.png') && !ignoredCharacterImages.has(file))
+        const localPngs = fs.existsSync(charImgDir)
+            ? fs.readdirSync(charImgDir).filter(file => file.startsWith(charId + '_') && file.endsWith('.png') && !ignoredCharacterImages.has(file))
+            : [];
+        const sourcePngs = localPngs.length
+            ? localPngs
+            : [...new Set(
+                catalog(__dirname).data.assets
+                    .flatMap(asset => Object.values(asset.files))
+                    .filter(item => registeredSource(__dirname, item.source))
+                    .flatMap(item => item.publicPaths)
+                    .filter(pub => pub.startsWith(`assets/images/characters/${charId}_`) && pub.endsWith('.png'))
+                    .map(pub => path.basename(pub))
+                    .filter(file => !ignoredCharacterImages.has(file))
+            )];
+        const diskExpressions = sourcePngs
             .map(file => file.slice((charId + '_').length, -'.png'.length))
             .sort();
         for (const lang of galleryLanguages) {

@@ -6,7 +6,9 @@ const path = require('node:path');
 const vm = require('node:vm');
 const { loadCorpus } = require('../scripts/audit-scene-visuals.cjs');
 const { resolveAssetSource } = require('../scripts/character-assets.cjs');
+const { registeredSource } = require('../scripts/image-assets.cjs');
 const root = path.resolve(__dirname, '..');
+const hasAsset = asset => fs.existsSync(resolveAssetSource(root, asset)) || Boolean(registeredSource(root, asset));
 const { rows } = loadCorpus();
 const scene = id => rows.find(row => row.id === id).scene;
 
@@ -44,7 +46,7 @@ test('fixed free-talk openings preserve their authored tone and outfit', () => {
 test('all authored free-talk portraits exist and remote messages retain their opacity', () => {
     for (const row of rows.filter(row => /free_talk/.test(row.scene.type))) {
         const assets = [row.scene.character, ...Object.values(row.scene.characters || {}).map(value => typeof value === 'string' ? value : value?.src)].filter(Boolean);
-        for (const asset of assets) assert.ok(fs.existsSync(resolveAssetSource(root, asset)), `${row.id}: ${asset}`);
+        for (const asset of assets) assert.ok(hasAsset(asset), `${row.id}: ${asset}`);
     }
     for (const id of ['night2_dain_freetalk', 'night2_seo_freetalk', 'night2_yuna_freetalk']) {
         assert.equal(scene(id).characters.center.opacity, 0.35);
@@ -70,7 +72,7 @@ test('every dynamic confrontation opens with each participant’s own emotion in
                 assert.equal(participants[1].initialExpression, 'worried');
                 for (const participant of participants) {
                     const prefix = participant.id === 'Seoyeon' ? 'seyoun' : participant.id.toLowerCase();
-                    assert.ok(fs.existsSync(resolveAssetSource(root, `assets/images/characters/${prefix}_${participant.initialExpression}.png`)));
+                    assert.ok(hasAsset(`assets/images/characters/${prefix}_${participant.initialExpression}.png`));
                 }
             }
         }

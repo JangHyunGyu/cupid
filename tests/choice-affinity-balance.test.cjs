@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
+const { registeredSource } = require('../scripts/image-assets.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const SCENARIO_DIR = path.join(ROOT, 'assets', 'js', 'scenario');
@@ -821,7 +822,7 @@ test('new temptation and bittersweet CGs are registered and localized in every g
             const entry = context.window.GalleryData.getCG(locale, cgId);
             assert.ok(entry, `${locale}:${cgId} must be present in the gallery`);
             assert.ok(entry.name && entry.description && entry.unlockHint, `${locale}:${cgId} copy must be complete`);
-            assert.equal(fs.existsSync(path.join(ROOT, entry.file)), true, `${cgId} image must exist`);
+            assert.equal(fs.existsSync(path.join(ROOT, entry.file)) || Boolean(registeredSource(ROOT, entry.file)), true, `${cgId} image must exist`);
         }
     }
 });

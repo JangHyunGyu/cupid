@@ -3,7 +3,7 @@ const fs = require('node:fs'), path = require('node:path'), crypto = require('no
 const IMAGE = /\.(png|webp|jpe?g|gif|avif|svg|ico)$/i;
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 function read(root, file) { return JSON.parse(fs.readFileSync(path.join(root, file), 'utf8')); }
-function verifyPublished(root) {
+function verifyPublished(root, { verifyLocalSources = false } = {}) {
   const manifest = read(root, 'config/public-images.json');
   const sources = read(root, 'config/image-sources.json');
   const receipt = read(root, 'config/image-publication.json');
@@ -15,7 +15,7 @@ function verifyPublished(root) {
   const { inside, catalog } = require('./character-assets.cjs');
   for (const [name, item] of Object.entries(sources.files)) {
     const local = inside(root, name);
-    if (fs.existsSync(local)) {
+    if (verifyLocalSources && fs.existsSync(local)) {
       const bytes = fs.readFileSync(local);
       if (bytes.length !== item.bytes || hash(bytes) !== item.sha256) throw new Error('Local image changed; publish it before building: ' + name);
     }
@@ -44,8 +44,37 @@ function verifyPublished(root) {
       if (Object.hasOwn(manifest.routes, name) || Object.hasOwn(manifest.routes, source)) throw new Error('Protected image exposed publicly: ' + name);
     }
   }
-  console.log(`[images] ${Object.keys(sources.files).length} backed-up sources; ${Object.keys(manifest.routes).length} public URLs verified`);
+  console.log(`[images:${verifyLocalSources ? 'local' : 'manifests'}] ${Object.keys(sources.files).length} source records; ${Object.keys(manifest.routes).length} published routes${verifyLocalSources ? '' : '; no local image reads'}`);
   return { manifest, sources };
+}
+const published = new Map();
+function normalizeAssetKey(root, relative) {
+  const { inside } = require('./character-assets.cjs');
+  const slash = value => value.split(path.sep).join('/');
+  const resolvedRoot = path.resolve(root);
+  const raw = String(relative).split(/[?#]/)[0];
+  const rel = path.isAbsolute(raw) ? slash(path.relative(resolvedRoot, raw)) : raw.replace(/^\/+/, '');
+  inside(resolvedRoot, rel);
+  return rel;
+}
+function loadPublished(root) {
+  const resolvedRoot = path.resolve(root);
+  if (!published.has(resolvedRoot)) published.set(resolvedRoot, verifyPublished(resolvedRoot));
+  return published.get(resolvedRoot);
+}
+function publishedAsset(root, relative) {
+  const name = normalizeAssetKey(root, relative);
+  const { manifest } = loadPublished(root);
+  if (!Object.hasOwn(manifest.routes, name)) return null;
+  return manifest.objects[manifest.routes[name]] || null;
+}
+function registeredSource(root, relative) {
+  const resolvedRoot = path.resolve(root);
+  const name = normalizeAssetKey(resolvedRoot, relative);
+  const { catalog } = require('./character-assets.cjs');
+  const resolved = catalog(resolvedRoot).aliases.get(name) || name;
+  const { sources } = loadPublished(resolvedRoot);
+  return Object.hasOwn(sources.files, resolved) ? sources.files[resolved] : null;
 }
 function prepareImageRoutes(root, output) {
   const { manifest } = verifyPublished(root);
@@ -58,5 +87,5 @@ function prepareImageRoutes(root, output) {
   fs.writeFileSync(path.join(output, '_routes.json'), JSON.stringify({ version: 1, include: [...includes].sort(), exclude: [] }, null, 2) + '\n');
   return manifest;
 }
-module.exports = { IMAGE, verifyPublished, prepareImageRoutes };
-if (require.main === module) verifyPublished(path.resolve(__dirname, '..'));
+module.exports = { IMAGE, verifyPublished, prepareImageRoutes, publishedAsset, registeredSource };
+if (require.main === module) verifyPublished(path.resolve(__dirname, '..'), { verifyLocalSources: process.argv.includes('--local') });
