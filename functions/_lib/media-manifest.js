@@ -4248,21 +4248,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/haeun_scared": {
-    "version": "3688bb4f395f8c03919592dd",
+    "version": "31e726972229bce6d8c3df31",
     "files": [
       {
         "path": "assets/images/characters/haeun_scared.png",
-        "key": "images/45f2daba8282ddc8255d89b40953625988023ca7970a08948740272da9cd3163.png",
-        "sha256": "45f2daba8282ddc8255d89b40953625988023ca7970a08948740272da9cd3163",
-        "etag": "49d1e57479d731970a36f4e938e37034",
-        "size": 635960
+        "key": "images/e844d30c8938ea9f54814c0985dc73862eb68c3705004b3b414529a94983c536.png",
+        "sha256": "e844d30c8938ea9f54814c0985dc73862eb68c3705004b3b414529a94983c536",
+        "etag": "26a1d4408d57216080003dcd0e67fbff",
+        "size": 2143262
       },
       {
         "path": "assets/images/characters/haeun_scared.webp",
-        "key": "images/7d250312506176a5b32e6e0a90ca13e6b528a9b89dfa91d7e20a04673c8e7412.webp",
-        "sha256": "7d250312506176a5b32e6e0a90ca13e6b528a9b89dfa91d7e20a04673c8e7412",
-        "etag": "4d9b1ef493544523481053d219ac3bd8",
-        "size": 80738
+        "key": "images/7ec8c4b5568842b2e6fa064055d3386b23d7ef72f79c42d1a288c8ce5cb55683.webp",
+        "sha256": "7ec8c4b5568842b2e6fa064055d3386b23d7ef72f79c42d1a288c8ce5cb55683",
+        "etag": "61ddfebae1350312608ff48681b32108",
+        "size": 201738
       }
     ]
   },

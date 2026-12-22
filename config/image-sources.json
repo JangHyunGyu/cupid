@@ -2012,14 +2012,14 @@
       "backupKey": "objects/sources/f6908640a8999dd89ee1f56ef3b472026eb2a00050eefa465c8a27ecde97b6dc.webp"
     },
     "assets/characters/haeun/expressions/scared/01/sprite.png": {
-      "sha256": "cb50184fce6a52fa080bf89c3ba6902341f1e7d4785b0e8b15f4a84ebc6439cf",
-      "bytes": 635997,
-      "backupKey": "objects/sources/cb50184fce6a52fa080bf89c3ba6902341f1e7d4785b0e8b15f4a84ebc6439cf.png"
+      "sha256": "fdff3ce821dbded8d0b14421e0041983fc2f735428c8e760fbc4a506cfe6e68d",
+      "bytes": 2143299,
+      "backupKey": "objects/sources/fdff3ce821dbded8d0b14421e0041983fc2f735428c8e760fbc4a506cfe6e68d.png"
     },
     "assets/characters/haeun/expressions/scared/01/sprite.webp": {
-      "sha256": "3877268085cc872cb9d41ddde92bab1ba57318e13a75b956d7cb33d142cf3581",
-      "bytes": 80775,
-      "backupKey": "objects/sources/3877268085cc872cb9d41ddde92bab1ba57318e13a75b956d7cb33d142cf3581.webp"
+      "sha256": "a9b51c414c9c17bba85477e3fef03696abf5423f5c25c9330cfe1dc811d8cc8e",
+      "bytes": 201775,
+      "backupKey": "objects/sources/a9b51c414c9c17bba85477e3fef03696abf5423f5c25c9330cfe1dc811d8cc8e.webp"
     },
     "assets/characters/haeun/expressions/scheming/01/sprite.png": {
       "sha256": "0d90b77ec0c09f9a7968ef22fbab98f66a80535c922ce5a189ccd8cedeede4bb",
@@ -11465,14 +11465,14 @@
       "backupKey": "objects/sources/c86609cb7e6e3712267d269ee8b5a965e2602ae1a42fb69f4e14c1e1665456f8.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_scared.png": {
-      "sha256": "45f2daba8282ddc8255d89b40953625988023ca7970a08948740272da9cd3163",
-      "bytes": 635960,
-      "backupKey": "objects/sources/45f2daba8282ddc8255d89b40953625988023ca7970a08948740272da9cd3163.png"
+      "sha256": "e844d30c8938ea9f54814c0985dc73862eb68c3705004b3b414529a94983c536",
+      "bytes": 2143262,
+      "backupKey": "objects/sources/e844d30c8938ea9f54814c0985dc73862eb68c3705004b3b414529a94983c536.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_scared.webp": {
-      "sha256": "7d250312506176a5b32e6e0a90ca13e6b528a9b89dfa91d7e20a04673c8e7412",
-      "bytes": 80738,
-      "backupKey": "objects/sources/7d250312506176a5b32e6e0a90ca13e6b528a9b89dfa91d7e20a04673c8e7412.webp"
+      "sha256": "7ec8c4b5568842b2e6fa064055d3386b23d7ef72f79c42d1a288c8ce5cb55683",
+      "bytes": 201738,
+      "backupKey": "objects/sources/7ec8c4b5568842b2e6fa064055d3386b23d7ef72f79c42d1a288c8ce5cb55683.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_scheming.png": {
       "sha256": "3eb67f169336bf2ce2adec68adaac27590c025462853401f1880143aca9c0f44",

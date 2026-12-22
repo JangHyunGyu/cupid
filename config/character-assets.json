@@ -5196,8 +5196,8 @@
             "assets/images/characters/haeun_scared.png",
             "assets/characters/haeun/expressions/scared/01/sprite.png"
           ],
-          "sha256": "cb50184fce6a52fa080bf89c3ba6902341f1e7d4785b0e8b15f4a84ebc6439cf",
-          "bytes": 635997
+          "sha256": "fdff3ce821dbded8d0b14421e0041983fc2f735428c8e760fbc4a506cfe6e68d",
+          "bytes": 2143299
         },
         "sprite.webp": {
           "source": "assets/characters/haeun/expressions/scared/01/sprite.webp",
@@ -5205,8 +5205,8 @@
             "assets/images/characters/haeun_scared.webp",
             "assets/characters/haeun/expressions/scared/01/sprite.webp"
           ],
-          "sha256": "3877268085cc872cb9d41ddde92bab1ba57318e13a75b956d7cb33d142cf3581",
-          "bytes": 80775
+          "sha256": "a9b51c414c9c17bba85477e3fef03696abf5423f5c25c9330cfe1dc811d8cc8e",
+          "bytes": 201775
         }
       }
     },
