@@ -67,7 +67,7 @@
         } catch (_) { /* Blocked storage must not prevent crossing the gate. */ }
     }
     const COPY = {
-        ko: ['학교 둘러보기', '공개방', '교문 · 나의 이야기로', 'Cupid에서 저장한 이야기 이어가기', '진행 기록을 저장하지 못했어요. 저장 공간을 확인한 뒤 다시 눌러 주세요.', '이야기를 열지 못했어요. 계속하기를 다시 눌러 주세요.'],
+        ko: ['학교 둘러보기', '공개방', '교문 · 내 이야기로', 'Cupid에서 저장한 이야기 이어가기', '진행 기록을 저장하지 못했어요. 저장 공간을 확인한 뒤 다시 눌러 주세요.', '이야기를 열지 못했어요. 계속하기를 다시 눌러 주세요.'],
         en: ['Visit the school', 'Public room', 'School gate · My story', 'Continue your saved story in Cupid', 'Your progress could not be saved. Check your storage space and try again.', 'Your story could not be opened. Try Continue again.'],
         ja: ['学校を訪ねる', '公開ルーム', '校門 · 自分の物語へ', 'Cupidで保存した物語の続きを遊ぶ', '進行を保存できませんでした。空き容量を確認して、もう一度お試しください。', '物語を開けませんでした。「続きから」をもう一度押してください。'],
         es: ['Visitar la escuela', 'Sala pública', 'Puerta · Mi historia', 'Continuar tu historia guardada en Cupid', 'No se pudo guardar tu progreso. Comprueba el espacio disponible e inténtalo de nuevo.', 'No se pudo abrir tu historia. Pulsa Continuar otra vez.'],

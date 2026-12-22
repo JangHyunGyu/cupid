@@ -9,9 +9,9 @@ const OUT = __dirname;
 const LASTMOD = '2026-10-01';
 const SEO_IMAGE = 'https://cupid.archerlab.dev/assets/images/social/cupid-seoyeon-portrait.png';
 const SOCIAL_IMAGE = SEO_IMAGE;
-const GAME_DESCRIPTION = 'Cupid is a free browser romance visual novel with a five-day school story, five character routes, multiple endings, and support for eight languages.';
+const GAME_DESCRIPTION = 'Cupid is a free browser romance visual novel with a five-day school story, five character routes, multiple endings, and support for nine languages.';
 const GAME_DESCRIPTIONS = {
-  de: 'Cupid ist eine kostenlose romantische Visual Novel für den Browser mit einer fünftägigen Schulgeschichte, fünf Charakterrouten, mehreren Enden und Unterstützung für acht Sprachen.'
+  de: 'Cupid ist eine kostenlose romantische Visual Novel für den Browser mit einer fünftägigen Schulgeschichte, fünf Charakterrouten, mehreren Enden und Unterstützung für neun Sprachen.'
 };
 const SOCIAL_IMAGE_ALTS = Object.fromEntries(['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'].map(lang => [lang, 'Seoyeon from Cupid against the sunset title-screen background']));
 const RELATED_NAV_LABELS = {

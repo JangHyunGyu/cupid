@@ -639,7 +639,7 @@ class FreeTalkSystem {
         ,
             'zh-tw': {
                 header: '[只有這個角色知道的昨晚]',
-                guard: '這次接觸只有引誘主角的那個人和主角知道。原本的物件在主角說出來之前，不知道具體的細節。不要把這段記憶變成原本的物件親眼看到或說出的內容。'
+                guard: '這次接觸只有引誘主角的那個人和主角知道。原本的對象在主角說出來之前，不知道具體的細節。不要把這段記憶變成原本的對象親眼看到或說出的內容。'
             }
         };
         const localized = copy[language] || copy.en;
@@ -754,7 +754,7 @@ class FreeTalkSystem {
                 pt: "[Referências de afinidade de Haeun] Pontuações altas ficam reservadas ao cuidado concreto e sincero. Palavras sinceras podem render +2; cuidado concreto ou empatia que toca a situação ou a hesitação de Haeun, até +3. Frases vazias, elogios de praxe e a cortesia comum logo depois de Haeun se abrir ficam em 0 a +1. Falas curtas ou sem esforço também ficam em 0 a +1: respostas de uma ou duas palavras como “o quê?” ou “kkk”, uma cantada solta de uma linha só ou um elogio vazio como “você é tão legal” ou “que incrível” sem nada por trás. Se a fala não responde de forma concreta ao que Haeun disse ou à situação dela, não dê +2 ou mais, por mais calorosa que pareça. Mantenha as faixas de penalidade e o limite por turno, e siga as regras de limite existentes para aproximações românticas.",
                 zh: "[夏恩好感度标准] 高分只留给具体而真诚的关心。发自真心的话可给+2；针对夏恩的处境或犹豫所做的具体关心和共情，最多可给+3。空话、流于形式的夸奖，以及夏恩敞开心扉之后的普通礼貌，都只给0到+1。简短或敷衍的话同样只给0到+1，例如“干嘛”“哈哈”这类一两个词的回应、随口抛出的一句搭讪，或没有任何依据、只说“你真好”“好厉害”的夸奖。没有具体回应夏恩说的话或她处境的话，听起来再温柔也不给+2及以上。扣分标准和每回合上限保持不变，恋爱方面的接近仍遵守现有的界限规则。"
             ,
-                'zh-tw': "[夏恩好感度標準] 高分只留給具體而真誠的關心。發自真心的話可給+2；針對夏恩的處境或猶豫所做的具體關心和共情，最多可給+3。空話、流於形式的誇獎，以及夏恩敞開心扉之後的普通禮貌，都只給0到+1。簡短或敷衍的話同樣只給0到+1，例如“幹嘛”“哈哈”這類一兩個詞的回應、隨口丟擲的一句搭訕，或沒有任何依據、只說“你真好”“好厲害”的誇獎。沒有具體回應夏恩說的話或她處境的話，聽起來再溫柔也不給+2及以上。扣分標準和每回合上限保持不變，戀愛方面的接近仍遵守現有的界限規則。"
+                'zh-tw': "[夏恩好感度標準] 高分只留給具體而真誠的關心。發自真心的話可給+2；針對夏恩的處境或猶豫所做的具體關心和共情，最多可給+3。空話、流於形式的誇獎，以及夏恩敞開心扉之後的普通禮貌，都只給0到+1。簡短或敷衍的話同樣只給0到+1，例如“幹嘛”“哈哈”這類一兩個詞的回應、隨口拋出的一句搭訕，或沒有任何依據、只說“你真好”“好厲害”的誇獎。沒有具體回應夏恩說的話或她處境的話，聽起來再溫柔也不給+2及以上。扣分標準和每回合上限保持不變，戀愛方面的接近仍遵守現有的界限規則。"
             };
         const GENERIC_OTHER = {
                 ko: "다른 사람",
@@ -1290,7 +1290,7 @@ class FreeTalkSystem {
             "zh-tw": [
                 "第三天，同學們發現了重疊的約會約定。這幾位同學現在可能更懷疑這個解釋。不要假定教職工知道這段經過，也不要重複已經扣過的分數。",
                 "第三天，大家一起吃了午飯之後，重疊的約定仍然沒有理清。讓這件事影響同學們的信任；光是分食物，並不能確立交往的約定，也不代表分手。",
-                "與原來的物件之間，被接受的告白並未成立。在同學之間，把衝突集中在被違背的約定和聯絡中斷上；不要編造已經成立的情侶關係。"
+                "與原來的對象之間，被接受的告白並未成立。在同學之間，把衝突集中在被違背的約定和聯絡中斷上；不要編造已經成立的情侶關係。"
             ]
         };
         const notes = history[language] || history.en;

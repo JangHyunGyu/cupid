@@ -7,7 +7,7 @@
 URL: https://cupid.archerlab.dev/seo/cupid-about
 Last updated: 2026-10-02
 
-Cupid(큐피드)는 전학 첫날부터 닷새 동안 선택과 대화로 이야기가 갈리는 무료 웹 미연시(비주얼 노벨)입니다. 다운로드, 설치, 회원가입 없이 모바일과 데스크톱 브라우저에서 바로 시작하고 진행 상황은 브라우저에 자동 저장됩니다. 한국어를 비롯해 8개 언어로 할 수 있습니다.
+Cupid(큐피드)는 전학 첫날부터 닷새 동안 선택과 대화로 이야기가 갈리는 무료 웹 미연시(비주얼 노벨)입니다. 다운로드, 설치, 회원가입 없이 모바일과 데스크톱 브라우저에서 바로 시작하고 진행 상황은 브라우저에 자동 저장됩니다. 한국어를 비롯해 9개 언어로 할 수 있습니다.
 
 ### 한눈에 보기
 - 게임: Cupid — 5일간의 학원 로맨스 비주얼 노벨(웹 미연시)
@@ -35,7 +35,7 @@ Cupid(큐피드)는 전학 첫날부터 닷새 동안 선택과 대화로 이야
 - 선택지와 호감도, 4일차 고백 여부로 갈리는 멀티 엔딩
 - 직접 문장을 입력해 인물과 대화하는 자유 대화(AI 답변)
 - 갤러리, 호감도 게이지 표시 설정, 배경음악·효과음 설정
-- 8개 언어, 모바일과 데스크톱
+- 9개 언어, 모바일과 데스크톱
 
 ### Notes / 알아 둘 점
 - 진행 기록은 브라우저에 저장됩니다. 다른 기기나 브라우저로 자동 이동하지 않고 시크릿 모드나 브라우저 데이터를 지우면 사라질 수 있습니다. 새 게임을 시작하면 지금 저장된 진행이 지워집니다.
@@ -69,7 +69,7 @@ Cupid(큐피드)는 전학 첫날부터 닷새 동안 선택과 대화로 이야
 URL: https://cupid.archerlab.dev/seo/cupid-about-en
 Last updated: 2026-10-02
 
-Cupid is a free browser visual novel (dating sim) in which your choices and conversations shape five school days, starting on the first day at a new school. It needs no download, install or signup, runs on mobile and desktop browsers, and saves progress automatically in the browser. It is available in eight languages.
+Cupid is a free browser visual novel (dating sim) in which your choices and conversations shape five school days, starting on the first day at a new school. It needs no download, install or signup, runs on mobile and desktop browsers, and saves progress automatically in the browser. It is available in nine languages.
 
 ### At a glance
 - Game: Cupid — five-day school romance visual novel
@@ -97,7 +97,7 @@ Cupid is a free browser visual novel (dating sim) in which your choices and conv
 - Multiple endings shaped by choices, affinity and the day-4 confession
 - Free talk: type your own lines and an AI writes the character's reply, which also affects affinity
 - Gallery, affinity gauge option, music and sound settings
-- Eight languages; mobile and desktop
+- Nine languages; mobile and desktop
 
 ### Notes / 알아 둘 점
 - Progress is stored in your browser. It does not move to another device or browser, and private mode or clearing site data can erase it. Starting a new game deletes the current save.
@@ -146,7 +146,7 @@ Cupid is a free romance visual novel (dating sim) that runs in your browser. Ope
 
 ### What is the Cupid game?
 Cupid (full title "Cupid: 5 Days of Love") is a browser visual novel set in a Korean high school. You play a transfer student for five days. Seoyeon, Yuna and Dain are the first characters you meet, and hidden routes open from your choices on Day 1. Scenes read like a messenger chat, so it is easy to play on a phone.
-Korean is the original language. The other seven languages are translations, so some lines may read less smoothly than the Korean text.
+Korean is the original language. The other eight languages are translations, so some lines may read less smoothly than the Korean text.
 
 ### How to play Cupid game online
 - Open the Cupid game page and press New Game.
@@ -274,7 +274,7 @@ Cupid（キューピッド）は、ブラウザだけで遊べる無料の学園
 - フリートーク: 自分で文章を入力してキャラクターと会話（返答はAIが生成）
 - セーブ: 同じ端末・ブラウザに自動保存（アカウント連携なし）
 - 対象年齢: 全年齢向けの恋愛ゲーム
-- 言語: 日本語を含む8言語。原文は韓国語で、日本語版は翻訳です
+- 言語: 日本語を含む9言語。原文は韓国語で、日本語版は翻訳です
 
 ### Cupidはどんなゲームですか
 高校に転校してきた主人公として5日間を過ごす恋愛ビジュアルノベルです。最初にソヨン、ユナ、ダインと出会い、1日目の選択によって隠しルートも開きます。会話はメッセンジャー風に進むので、スマホの縦画面でも読みやすい作りです。
@@ -314,7 +314,7 @@ Cupid（キューピッド）は、ブラウザだけで遊べる無料の学園
 20以上あります。分岐の条件はネタバレを抑えてエンディングガイドにまとめています。
 
 **日本語で遊べますか？**
-はい。日本語を含む8言語に対応しています。原文は韓国語で、日本語版は翻訳です。
+はい。日本語を含む9言語に対応しています。原文は韓国語で、日本語版は翻訳です。
 
 **年齢制限はありますか？**
 全年齢向けの恋愛ビジュアルノベルです。
