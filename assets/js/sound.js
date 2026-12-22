@@ -327,7 +327,26 @@ class SoundManager {
                     cache: shouldRefresh ? 'reload' : 'default'
                 });
                 if (!response.ok) {
-                    lastError = new Error(`HTTP ${response.status}`);
+                    let isSwOffline = false;
+                    if (response.status === 503) {
+                        const offlineHeader = response.headers && typeof response.headers.get === 'function'
+                            ? response.headers.get('x-cupid-offline')
+                            : '';
+                        if (offlineHeader === '1') {
+                            isSwOffline = true;
+                        } else if (typeof response.text === 'function') {
+                            try {
+                                isSwOffline = (await response.text()).trim() === 'Offline';
+                            } catch (_) { /* ignore */ }
+                        }
+                    }
+                    if (isSwOffline) {
+                        const offlineError = new Error('Offline (service worker)');
+                        offlineError.name = 'NetworkError';
+                        lastError = offlineError;
+                    } else {
+                        lastError = new Error(`HTTP ${response.status}`);
+                    }
                     continue;
                 }
                 // fetch() resolves after headers arrive. Consume the full body

@@ -265,6 +265,7 @@
         }
         // Injected browser wrappers can use ordinary HTTPS URLs instead of extension URLs.
         if (!appStack && /https?:\/\/[^/\s)]+\.z\d+\.web\.core\.windows\.net\/(?:js\/chrome\.js|assets\/app\.js)(?:[?:\s)]|$)/i.test(trace + '\n' + src)) return 'external';
+        if (/^https?:\/\/[^/]+\/via_inject_blocker\.css(?:[?#]|$)/i.test(src) || /\bvia_inject_css_blocker\b/i.test(text)) return 'external';
         if (/googletagmanager|google-analytics|gtag\/js|cdn\.jsdelivr\.net|wcs\.pstatic\.net\/wcslog\.js|ssl\.pstatic\.net\/melona\/libs\/gfp-nac-module\/synchronizer\.js|static\.cloudflareinsights\.com\/beacon\.min\.js/i.test(text)) return 'external';
         if (type === 'UnhandledRejection') {
             var rejection = msg.replace(/^\[app:UnhandledRejection\]\s*/i, '').trim();
@@ -643,6 +644,10 @@
             if (inFlightId === current.id) inFlightId = null;
             var status = Number(error && error.status || 0);
             var retryable = (error && error.transient) || isRetryableStatus(status);
+            if (document.visibilityState === 'hidden' && retryable) {
+                persistQueue();
+                return;
+            }
             current.attempts = Number(current.attempts || 0) + 1;
             if (!retryable || current.attempts >= MAX_ATTEMPTS) {
                 dropQueuedEvent(current, retryable ? 'max_attempts' : 'non_retryable', error && error.message);
@@ -716,12 +721,13 @@
         }
     }
 
-    function isIgnorableResourceError(tagName, resource) {
+    function isIgnorableResourceError(tagName, resource, target) {
         // Pretendard is an optional, same-origin font stylesheet; GA is optional too.
         // 둘 다 게임 오류가 아니며 로드가 취소되어도 핵심 기능을 중단시키지 않는다.
         if (tagName === 'LINK'
             && (/\/assets\/vendor\/pretendard\/pretendard\.css(?:[?#]|$)/i.test(resource || '')
-                || /^https?:\/\/[^/]+\/adb_hide_css(?:[?#]|$)/i.test(resource || ''))) {
+                || /^https?:\/\/[^/]+\/(?:adb_hide_css|via_inject_blocker\.css)(?:[?#]|$)/i.test(resource || '')
+                || String(target && target.id || '').toLowerCase() === 'via_inject_css_blocker')) {
             return true;
         }
         if (tagName === 'SCRIPT'
@@ -745,7 +751,7 @@
             var tagName = String(target.tagName || '').toUpperCase();
             if (tagName !== 'SCRIPT' && tagName !== 'LINK') return;
             var resource = target.src || target.href || '';
-            if (isIgnorableResourceError(tagName, resource)) return;
+            if (isIgnorableResourceError(tagName, resource, target)) return;
             if (target.getAttribute && target.getAttribute('data-cupid-managed-script') === 'true') return;
             if (tryRecoverSameOriginResource(target, resource, tagName)) return;
             report(
@@ -805,9 +811,9 @@
         );
     }
 
-    // 탭이 가려질 때는 일반 요청으로 보냅니다. keepalive(sendBeacon)는 pagehide에서만 씁니다.
+    // 탭이 보일 때만 전송한다. 백그라운드에서 소켓이 제한돼 재시도 횟수를 소모하지 않게 한다.
     function handleVisibilityChange() {
-        flushQueue();
+        if (document.visibilityState !== 'hidden') flushQueue();
     }
 
     window.addEventListener('error', handleWindowError, true);

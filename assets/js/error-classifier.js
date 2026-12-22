@@ -64,6 +64,7 @@
         }
         // Injected browser wrappers can use ordinary HTTPS URLs instead of extension URLs.
         if (!appStack && /https?:\/\/[^/\s)]+\.z\d+\.web\.core\.windows\.net\/(?:js\/chrome\.js|assets\/app\.js)(?:[?:\s)]|$)/i.test(trace + '\n' + src)) return 'external';
+        if (/^https?:\/\/[^/]+\/via_inject_blocker\.css(?:[?#]|$)/i.test(src) || /\bvia_inject_css_blocker\b/i.test(text)) return 'external';
         if (/googletagmanager|google-analytics|gtag\/js|cdn\.jsdelivr\.net|wcs\.pstatic\.net\/wcslog\.js|ssl\.pstatic\.net\/melona\/libs\/gfp-nac-module\/synchronizer\.js|static\.cloudflareinsights\.com\/beacon\.min\.js/i.test(text)) return 'external';
         if (type === 'UnhandledRejection') {
             var rejection = msg.replace(/^\[app:UnhandledRejection\]\s*/i, '').trim();
