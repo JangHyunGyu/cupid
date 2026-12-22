@@ -335,7 +335,7 @@ class FreeTalkSystem {
         const copy = {
             ko: {
                 header: '[함께 있었던 대면 대화]',
-                guard: '아래 기록은 이 캐릭터와 주인공, 다른 인물이 한자리에서 실제로 나눈 지난 대화입니다. 누가 한 말인지 구분해 기억하세요. 다른 인물의 말을 이 캐릭터 자신의 말이나 생각으로 바꾸지 말고, 지금 장면에는 현재 함께 있는 인물만 등장시킵니다.',
+                guard: '아래 기록은 이 캐릭터와 주인공, 다른 인물이 한자리에서 실제로 나눈 지난 대화입니다. 누가 한 말인지 구분해 기억하세요. 다른 인물의 말을 이 캐릭터의 말이나 생각으로 바꾸지 말고, 지금 장면에는 현재 함께 있는 인물만 등장시킵니다.',
                 player: '주인공', image: '[첨부 이미지]'
             },
             en: {
@@ -1049,7 +1049,7 @@ class FreeTalkSystem {
             };
             chatGuideEl.innerHTML = tips[lang] || (isRemote
                 ? "<i>*웃으며* 자?</i>처럼 말투나 상황을 적어도 돼요."
-                : "<i>*음료수를 건네며* 아까 좀 지쳐 보이더라. 이거 마시고 잠깐 쉬어.</i> 행동과 말도 같이 적어도 돼요.");
+                : "<i>*음료수를 건네며* 아까 좀 지쳐 보이더라. 이거 마시고 잠깐 쉬어.</i> 행동과 말을 함께 적어도 돼요.");
         }
 
         // ─────────────────────────────────────────────────────────────
@@ -1566,7 +1566,7 @@ class FreeTalkSystem {
         const chatGuideEl = typeof document !== 'undefined' ? document.getElementById('chat-guide') : null;
         if (chatGuideEl) {
             const guides = {
-                ko: '<b>대면 대화:</b> 두 사람의 발언은 한 명씩 표시됩니다. 다음 사람의 말을 보려면 대화창을 누르세요.',
+                ko: '<b>대면 대화:</b> 두 사람의 말은 한 명씩 차례로 나옵니다. 다음 사람의 말을 보려면 대화창을 누르세요.',
                 en: '<b>Group conversation:</b> Each character speaks in turn on screen. Tap the dialogue box to see the next speaker.',
                 es: '<b>Conversación en grupo:</b> Cada personaje aparecerá por separado. Toca el cuadro de diálogo para ver a quien sigue.',
                 ja: '<b>三人での対話：</b>二人の発言は一人ずつ表示されます。次の発言を見るには会話欄を押してください。',
@@ -1662,7 +1662,7 @@ class FreeTalkSystem {
         const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
         const confirmMsg = skippedGroupParticipants.length === 2
             ? this._getGroupSkipConfirmMessage(skippedGroupParticipants, lang)
-            : ({ es: "¿Terminar esta conversación y continuar?", ja: "この会話を終えて、次のシーンへ進みますか？", en: "End this conversation and continue?", fr: "Terminer cette conversation et continuer ?", de: "Dieses Gespräch beenden und fortfahren?", pt: "Encerrar esta conversa e continuar?", zh: "结束这段对话并继续吗？" , 'zh-tw': "結束這段對話並繼續嗎？" }[lang] || "이 장면 삽입을 끝내고 다음 장면으로 넘어가시겠습니까?");
+            : ({ es: "¿Terminar esta conversación y continuar?", ja: "この会話を終えて、次のシーンへ進みますか？", en: "End this conversation and continue?", fr: "Terminer cette conversation et continuer ?", de: "Dieses Gespräch beenden und fortfahren?", pt: "Encerrar esta conversa e continuar?", zh: "结束这段对话并继续吗？" , 'zh-tw': "結束這段對話並繼續嗎？" }[lang] || "이 대화를 끝내고 다음 장면으로 넘어갈까요?");
 
         const confirmed = await this.uiManager.showModal(confirmMsg);
         if (confirmed) {
@@ -1700,7 +1700,7 @@ class FreeTalkSystem {
                 console.warn('[Cupid FreeTalk] Could not persist the skipped conversation', saveError);
             }
 
-            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" , 'zh-tw': "<br><br>（對話已結束。點選螢幕繼續。）" }[lang] || "<br><br>(장면 삽입이 종료되었습니다. 화면을 클릭하여 계속하세요.)";
+            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" , 'zh-tw': "<br><br>（對話已結束。點選螢幕繼續。）" }[lang] || "<br><br>(대화가 끝났습니다. 화면을 눌러 계속하세요.)";
             this.uiManager.messageEl.innerHTML += endMsg;
         }
     }
@@ -1710,7 +1710,7 @@ class FreeTalkSystem {
         const names = participants.map(participant => participant.name || participant.id).join(' · ');
         const penalty = Math.abs(GROUP_FREE_TALK_SKIP_AFFINITY_PENALTY);
         const messages = {
-            ko: `그룹 채팅을 건너뛰면 ${names}의 호감도가 각각 ${penalty}씩 떨어집니다. 그래도 다음 장면으로 넘어갈까요?`,
+            ko: `그룹 대화를 건너뛰면 ${names}의 호감도가 각각 ${penalty}씩 떨어집니다. 그래도 다음 장면으로 넘어갈까요?`,
             en: `Skipping this group conversation will lower the affinity of ${names} by ${penalty} each. Continue to the next scene?`,
             es: `Si omites esta conversación grupal, la afinidad de ${names} bajará ${penalty} puntos para cada personaje. ¿Quieres pasar a la siguiente escena?`,
             ja: `グループ会話をスキップすると、${names}の好感度がそれぞれ${penalty}下がります。それでも次のシーンへ進みますか？`,
@@ -4178,7 +4178,7 @@ window.saveCupidGroupChatLog({
 
             // 종료 안내 메시지
             const langEnd = window.GAME_LANG || document.documentElement.lang || 'ko';
-            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" , 'zh-tw': "<br><br>（對話已結束。點選螢幕繼續。）" }[langEnd] || "<br><br>(장면 삽입이 종료되었습니다. 화면을 클릭하여 계속하세요.)";
+            const endMsg = { es: "<br><br>(La conversación ha terminado. Haz clic para continuar.)", ja: "<br><br>（会話が終了しました。画面をクリックして先へ進んでください。）", en: "<br><br>(The conversation has ended. Click to continue.)", fr: "<br><br>(La conversation est terminée. Cliquez pour continuer.)", de: "<br><br>(Das Gespräch ist beendet. Klicke, um fortzufahren.)", pt: "<br><br>(A conversa terminou. Clique para continuar.)", zh: "<br><br>（对话已结束。点击屏幕继续。）" , 'zh-tw': "<br><br>（對話已結束。點選螢幕繼續。）" }[langEnd] || "<br><br>(대화가 끝났습니다. 화면을 눌러 계속하세요.)";
             this.uiManager.messageEl.innerHTML += endMsg;
         }, 500);
     }

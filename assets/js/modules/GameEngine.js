@@ -469,7 +469,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
 
         const EPIGRAPHS = {
             perfect: {
-                ko: '망설임 끝에 고른 단 하나의 마음이, 계절을 건너 가장 선명한 봄으로 남았다.',
+                ko: '망설임 끝에 고른 한 사람이 계절을 건너 가장 환한 봄이 되었다.',
                 en: 'One heart chosen past every hesitation lingered across the seasons as the clearest spring.',
                 ja: '迷いの果てに選んだたった一つの想いが、季節を越えていちばん澄んだ春になった。',
                 es: 'Un solo corazón elegido más allá de toda duda quedó, tras las estaciones, como la primavera más clara.',
@@ -481,7 +481,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '越過所有猶豫選定的唯一心意，穿過四季，化作了最明澈的春天。'
             },
             true: {
-                ko: '서툴렀던 한 주간의 망설임을 지나, 비로소 같은 보폭으로 걷기 시작했다.',
+                ko: '서툴렀던 닷새를 지나 이제 같은 보폭으로 걷기 시작했다.',
                 en: 'Past a week of clumsy hesitation, two shadows finally fell into the same stride.',
                 ja: '不器用だった一週間の迷いを越えて、ようやく同じ歩幅で歩き始めた。',
                 es: 'Tras una semana de dudas torpes, al fin comenzaron a caminar al mismo paso.',
@@ -493,7 +493,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '走過笨拙而猶豫的一週，終於真正開始了並肩同行的步伐。'
             },
             good: {
-                ko: '아직 완벽하지 않아도, 내일을 함께 약속할 수 있는 온기가 손끝에 남았다.',
+                ko: '아직 서툰 구석은 많아도 내일을 함께 약속할 만큼 가까워졌다.',
                 en: 'Not yet effortless, perhaps, but warm enough to promise tomorrow hand in hand.',
                 ja: 'まだ完璧ではなくても、明日を約束できるぬくもりが指先に残った。',
                 es: 'Quizá aún no sea perfecto, pero quedó en las manos el calor suficiente para prometer el mañana.',
@@ -505,7 +505,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '或許還不算完美，但指尖已留住足以約定明天的溫度。'
             },
             lateGood: {
-                ko: '한 발 늦은 고백이었지만, 진심이 닿은 자리에서 비로소 두 사람의 계절이 열렸다.',
+                ko: '한 발 늦은 고백이었지만 진심이 닿은 날부터 둘의 시간이 시작됐다.',
                 en: 'A heartbeat late, yet honest enough to open a season of your own.',
                 ja: '一歩遅れた告白でも、本心が届いた場所から二人の季節が始まった。',
                 es: 'Llegó un latido tarde, pero fue tan sincero que abrió al fin vuestra propia estación.',
@@ -517,7 +517,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '雖遲了一步的告白，卻在真心相觸的那一刻開啟了只屬於兩人的季節。'
             },
             counteroffer: {
-                ko: '흔들린 시선 끝에서 놓쳐 버린 온기는, 뒤늦은 후회 속에서만 선명하게 남았다.',
+                ko: '잠깐 흔들린 사이에 놓쳐 버린 마음은 뒤늦은 후회로만 돌아왔다.',
                 en: 'The warmth slipped away where your gaze wavered, clearest only in hindsight.',
                 ja: '揺らいだ視線の先で手放したぬくもりは、遅すぎた後悔の中だけに鮮やかに残った。',
                 es: 'El calor que se escapó donde dudó tu mirada solo quedó nítido en el arrepentimiento.',
@@ -529,7 +529,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '在視線動搖處失落的溫度，只能在遲來的懊悔裡清晰留存。'
             },
             bittersweet: {
-                ko: '닫히지 않은 문틈으로 새어 나온 여운처럼, 끝내 닿지 못한 마음이 계절에 남았다.',
+                ko: '다 닫히지 않은 문틈처럼 끝내 닿지 못한 마음이 오래 남았다.',
                 en: 'Like light through a half-shut door, unspoken feelings lingered softly in the season.',
                 ja: '閉まりきらない扉の隙間から漏れる余韻のように、届かなかった想いが季節に残った。',
                 es: 'Como una luz tras la puerta entreabierta, lo no dicho quedó suspendido en la estación.',
@@ -541,7 +541,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '像半掩門縫透出的微光，未能抵達的心意悄然留在季節裡。'
             },
             confessFail: {
-                ko: '꺼낸 말보다 삼킨 침묵이 더 길었던 밤, 엇갈린 타이밍이 조용히 식어 갔다.',
+                ko: '꺼낸 말보다 삼킨 말이 더 길었던 밤, 엇갈린 때가 조용히 지나갔다.',
                 en: 'On a night weighed down by delayed words, mistimed honesty quietly grew cold.',
                 ja: '伝えた言葉より飲み込んだ沈黙が長かった夜、すれ違ったタイミングが静かに冷えていった。',
                 es: 'En una noche de palabras postergadas, el silencio pesó más que el momento perdido.',
@@ -553,7 +553,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '在吞下沉默遠勝開口的夜裡，錯過的時機悄然冷卻。'
             },
             friend: {
-                ko: '선 너머로 가지 않았기에 지킬 수 있었던 웃음이, 평범한 내일로 이어졌다.',
+                ko: '선을 넘지 않아 지킬 수 있었던 웃음이 평범한 내일에도 그대로 남았다.',
                 en: 'Because no line was crossed, the laughter beside you stayed intact into tomorrow.',
                 ja: '一線を越えなかったからこそ守れた笑顔が、穏やかな明日へと続いていった。',
                 es: 'Al no cruzar la línea, las risas a tu lado siguieron intactas hacia un mañana sereno.',
@@ -565,7 +565,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '正因為未曾越過那條線，身旁的笑聲才安穩地延續到平凡的明天。'
             },
             mayhem: {
-                ko: '모든 문 앞에 동시에 섰던 대가로, 빈자리와 침묵만이 가장 솔직한 답으로 남았다.',
+                ko: '모두를 잡으려 했던 닷새 끝에 빈자리와 침묵만 남았다.',
                 en: 'Standing at every door at once left only empty seats and silence as the honest answer.',
                 ja: 'すべての扉の前に同時に立った代償として、空席と沈黙だけが正直な答えになった。',
                 es: 'Estar frente a todas las puertas a la vez dejó solo sillas vacías y silencio por respuesta.',
@@ -577,7 +577,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '同時站在每一扇門前的代價，只剩下空位與沉默作為最坦誠的回答。'
             },
             unresolved: {
-                ko: '정하지 못한 대답들은 봉투에 담긴 채, 세 개의 이름 위로 긴 여백을 남겼다.',
+                ko: '끝내 정하지 못한 대답이 봉투에 담긴 채 세 이름 위에 긴 여백으로 남았다.',
                 en: 'Left sealed without an answer, three names lingered across an unfinished page.',
                 ja: '決めきれない答えは封をされたまま、三つの名前のうえに長い余白を残した。',
                 es: 'Sin una respuesta elegida, tres nombres dejaron un largo silencio sobre la página.',
@@ -589,7 +589,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '未曾落筆的回答被原封收起，只在三個名字之上留下長長的空白。'
             },
             alone: {
-                ko: '누구의 손도 잡지 않았던 닷새가 조용히 저물고, 낯선 방에 혼자만의 밤이 내렸다.',
+                ko: '아무의 손도 잡지 못한 닷새가 조용히 저물고 낯선 방에 혼자만의 밤이 왔다.',
                 en: 'Five days passed with no hand held, and night settled quietly into an unshared room.',
                 ja: '誰の手も取らなかった五日間が静かに暮れ、ひとりきりの夜が部屋に降りた。',
                 es: 'Cinco días pasaron sin tomar ninguna mano, y la noche cayó tranquila en una habitación vacía.',
@@ -1286,7 +1286,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         if (/[\u1100-\u11ff\u3130-\u318f\ua960-\ua97f\ud7b0-\ud7ff\uffa0-\uffdc]/u.test(name)
             || !/^[\p{L}\p{Nd}][\p{L}\p{M}\p{Nd} ]*$/u.test(name)) {
             msg = {
-                ko: '이름에는 특수문자나 한글 낱자 자음·모음을 사용할 수 없어요.',
+                ko: '이름에는 특수문자나 한글 낱자 자음·모음을 넣을 수 없습니다.',
                 en: 'Symbols and standalone Korean consonants or vowels are not allowed in names.',
                 es: 'No se permiten símbolos ni consonantes o vocales coreanas sueltas en el nombre.',
                 ja: '名前に記号やハングルの子音・母音だけの文字は使えません。',
@@ -1299,7 +1299,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             }[lang] || 'Special characters are not allowed in names.';
         } else if (hasMixed && lang === 'ko') {
             // 한영 혼합 입력
-            msg = { es: "Por favor, usa solo coreano o solo inglés. No se permite mezclar.", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please use only Korean or only English. Mixing is not allowed.", fr: "Veuillez utiliser uniquement le coréen ou uniquement l'anglais. Le mélange n'est pas autorisé.", de: "Bitte verwende nur Koreanisch oder nur Englisch. Mischen ist nicht erlaubt.", pt: "Use apenas coreano ou apenas inglês. Não é permitido misturar.", zh: "请只使用韩文或只使用英文，不能混用。" , 'zh-tw': "請只使用韓文或只使用英文，不能混用。" }[lang] || "한글과 영문을 섞어서 사용할 수 없습니다.";
+            msg = { es: "Por favor, usa solo coreano o solo inglés. No se permite mezclar.", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please use only Korean or only English. Mixing is not allowed.", fr: "Veuillez utiliser uniquement le coréen ou uniquement l'anglais. Le mélange n'est pas autorisé.", de: "Bitte verwende nur Koreanisch oder nur Englisch. Mischen ist nicht erlaubt.", pt: "Use apenas coreano ou apenas inglês. Não é permitido misturar.", zh: "请只使用韩文或只使用英文，不能混用。" , 'zh-tw': "請只使用韓文或只使用英文，不能混用。" }[lang] || "한글과 영문을 섞어 쓸 수 없습니다.";
         } else if (hasJamo) {
             // 한글 자모만 입력 (ㄱ, ㅏ 등)
             msg = { es: "Por favor, ingresa caracteres coreanos completos (ej: 가, no ㄱ).", ja: "名前は日本語（ひらがな・カタカナ・漢字）1〜8文字、または英字1〜12文字で入力してください。", en: "Please enter complete Korean characters (e.g., 가, not ㄱ).", fr: "Veuillez entrer des caractères coréens complets (ex : 가, pas ㄱ).", de: "Bitte gib vollständige koreanische Zeichen ein (z.B. 가, nicht ㄱ).", pt: "Insira caracteres coreanos completos (ex.: 가, não ㄱ).", zh: "请输入完整的韩文字符（例如：가，而不是ㄱ）。" , 'zh-tw': "請輸入完整的韓文字元（例如：가，而不是ㄱ）。" }[lang] || "완성된 한글로 입력해 주세요. (예: ㄱ이 아니라 가)";
@@ -1307,7 +1307,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             // KO 페이지: 한글 1-6자 또는 영문 1-12자
             const nameRegex = hasKorean ? /^[가-힣]{1,6}$/ : /^[a-zA-Z]{1,12}$/;
             if (!nameRegex.test(name)) {
-                msg = "이름은 한글 1~6자, 또는 영문 1~12자로 입력해 주세요.";
+                msg = "이름은 한글 1~6자 또는 영문 1~12자로 입력해 주세요.";
             }
         } else if (lang === 'ja') {
             // JA 페이지: 히라가나/카타카나/한자 1-8자 또는 영문 1-12자

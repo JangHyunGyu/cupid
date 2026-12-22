@@ -1167,7 +1167,7 @@ GalleryData.expressions = {
         ko: {
             normal: '기본',      // 기본 표정
             shy: '수줍음',       // 수줍은 표정
-            very_shy: '더 수줍음',     // 약한 수줍음보다 더한 표정
+            very_shy: '몹시 수줍음',     // 약한 수줍음보다 더한 표정
             angry: '화남',       // 화난 표정
             sad: '슬픔',         // 슬픈 표정
             pain: '통증',
@@ -1181,7 +1181,7 @@ GalleryData.expressions = {
             smile: '미소',       // 미소짓는 표정
             bored: '지루함',     // 지루해하는 표정
             active: '활발',      // 활발한 표정
-            sweat: '땀흘림',     // 땀에 젖은 표정
+            sweat: '땀 흘림',     // 땀에 젖은 표정
             flushed: '달아오름',
             climax: '절정',
             bikini: '???',       // 특별 표정 라벨 (호감도 100 + 프리토킹 30회 해금). 미스터리 연출 위해 '???' 사용 — 해금 전까지 무엇인지 숨김
@@ -1401,7 +1401,7 @@ GalleryData.cg = {
                 id: 'dain_hurt_event1',
                 name: '다인의 부상',
                 character: '다인',
-                description: '체육관에서 무릎 부상을 당한 다인',
+                description: '체육관에서 무릎을 다친 다인',
                 file: 'assets/images/background/dain_hurt_event1.png',
                 thumbnail: 'assets/images/background/dain_hurt_event1.png'
             },
@@ -1531,7 +1531,7 @@ GalleryData.cg = {
                 unlockHint: "다인에게 고백 거절당하기"
             },
             { id: 'ending_mayhem', name: '읽음 뒤의 거리', character: null, description: '답하지 못한 세 대화방과 각자 다른 방향으로 멀어진 세 사람', file: 'assets/images/background/ending_mayhem.png', thumbnail: 'assets/images/background/ending_mayhem.png',
-                unlockHint: "양다리가 들통나기"
+                unlockHint: "양다리 들키기"
             },
             { id: 'event_temptation_seoyeon', name: '돌아갈 틈', character: '서연', description: '밤바람이 부는 옥상에서 서연이 망설임 없이 손을 내밀며 대답을 기다린 순간', file: 'assets/images/background/event_temptation_seoyeon.png', thumbnail: 'assets/images/background/event_temptation_seoyeon.png',
                 unlockHint: "4일차에 라이벌 서연의 제안을 받아들이기"
@@ -1554,7 +1554,7 @@ GalleryData.cg = {
             { id: 'ending_good_nurse', name: '마지막 확인', character: '보건선생님', description: '졸업식 날 상담 기록을 종결하고 졸업생과 가볍게 인사를 나누는 보건선생님', file: 'assets/images/background/ending_good_nurse.png', thumbnail: 'assets/images/background/ending_good_nurse.png',
                 unlockHint: "보건선생님 굿 엔딩 도달"
             },
-            { id: 'ending_perfect_teacher', name: '벚꽃 아래 꽃다발', character: '담임선생님', description: '졸업 4년 뒤 성인이 되어 다시 만난 두 사람. 벚꽃 테라스에서 작가가 된 그녀가 꽃다발을 건네는 순간', file: 'assets/images/background/ending_perfect_teacher.png', thumbnail: 'assets/images/background/ending_perfect_teacher.png',
+            { id: 'ending_perfect_teacher', name: '벚꽃 아래 꽃다발', character: '담임선생님', description: '졸업 4년 뒤 성인이 되어 다시 만난 두 사람. 벚꽃 테라스에서 작가가 된 혜란이 꽃다발을 건네는 순간', file: 'assets/images/background/ending_perfect_teacher.png', thumbnail: 'assets/images/background/ending_perfect_teacher.png',
                 unlockHint: "담임선생님 퍼펙트 엔딩 도달"
             },
             { id: 'ending_perfect_nurse', name: '함께 맞은 아침', character: '보건선생님', description: '졸업 5년 뒤 성인이 되어 다시 만나 몇 달간 약속을 이어 온 두 사람이 함께 맞은 아침', file: 'assets/images/background/ending_perfect_nurse.png', thumbnail: 'assets/images/background/ending_perfect_nurse.png',
@@ -2347,15 +2347,15 @@ GalleryData.endingCopy = {
             hints: {
                 perfect: '{character} 루트에서 호감도 100으로 마지막 날까지 가세요.',
                 true: '{character} 루트에서 호감도 60 이상으로 마지막 날까지 가세요.',
-                good: '고백을 받아들인 {character} 루트에서 호감도 40 이상을 유지하세요.',
-                counteroffer: '{character}에게 약속한 뒤 다른 사람의 제안을 받아들이고 그 결과를 확인하세요.',
+                good: '{character}의 고백을 받아들이고 호감도 40 이상을 유지하세요.',
+                counteroffer: '{character}에게 약속한 뒤 다른 사람의 제안을 받아들이고 그 결과를 마주하세요.',
                 bittersweet: '{character} 루트에서 호감도 40 미만으로 마지막 날까지 가세요.',
                 lateGood: '{character}의 고백을 미룬 뒤 마지막 기회에 마음을 전하세요.',
                 confessFail: '{character}의 고백을 미루고 관계가 깊어지기 전에 마지막 고백을 선택하세요.',
-                friend: '마지막 고백 대신 친구로 남는 답을 선택하세요.',
+                friend: '마지막 고백 대신 친구로 남는 쪽을 선택하세요.',
                 mayhem: '여러 사람과 약속을 겹쳐 잡았다가 들킨 채로 마지막 날까지 가세요.',
-                unresolved: '여러 관계에 하나의 답을 정하지 않은 채 마지막 날까지 가세요.',
-                alone: '누구의 루트도 선택하지 않은 채 마지막 날까지 가세요.'
+                unresolved: '여러 사람 사이에서 누구도 고르지 않은 채 마지막 날까지 가세요.',
+                alone: '아무 루트도 고르지 않은 채 마지막 날까지 가세요.'
             }
         },
         en: {
@@ -2548,7 +2548,7 @@ const haeunGalleryProfiles = {
         "name": "하은",
         "title": "대화로 가까워진 후배",
         "shortDescription": "서연을 걱정하던 학생회 후배. 어려운 말도 존댓말로 또박또박 전한다.",
-        "description": "서연을 걱정하던 후배. 남의 말보다 직접 나눈 대화를 믿는다. 불편한 일도 존댓말로 분명히 말한다. 축제 뒤 단둘이 나눈 대화 끝에 연인이 된다. 서연과 주인공을 응원하다 자기 마음이 흔들리는 걸 알게 되고 미안함을 안은 채 천천히 마음을 정한다.",
+        "description": "서연을 걱정하던 후배. 남의 말보다 직접 나눈 대화를 믿고, 불편한 일도 존댓말로 분명히 말한다. 서연과 주인공을 응원하다 흔들리는 감정을 깨닫고, 서연에게 미안한 마음을 숨기지 않은 채 축제 뒤 단둘이 나눈 대화 끝에 연인이 된다.",
         "age": "미공개",
         "birthday": "미공개",
         "height": "미공개",
@@ -2847,7 +2847,7 @@ const pleadingExpressionLabels = { ko: '애원 (간청)', en: 'Pleading', ja: '�
 const entrancedExpressionLabels = { ko: '황홀 (매혹)', en: 'Entranced', ja: '恍惚', es: 'Extasiada', fr: 'Envoûtée', de: 'Verzückt', pt: 'Extasiada', zh: '恍惚' , 'zh-tw': '恍惚' };
 const seductiveExpressionLabels = { ko: '유혹', en: 'Seductive', ja: '誘惑', es: 'Seductora', fr: 'Séduisante', de: 'Verführerisch', pt: 'Sedutora', zh: '诱惑' , 'zh-tw': '誘惑' };
 const jealousExpressionLabels = { ko: '질투', en: 'Jealous', ja: '嫉妬', es: 'Celosa', fr: 'Jalouse', de: 'Eifersüchtig', pt: 'Ciumenta', zh: '嫉妒' , 'zh-tw': '嫉妒' };
-const coldExpressionLabels = { ko: '차갑게 (경멸)', en: 'Cold Glare', ja: '冷淡 (軽蔑)', es: 'Mirada fría', fr: 'Regard froid', de: 'Kalter Blick', pt: 'Olhar frio', zh: '冷漠' , 'zh-tw': '冷漠' };
+const coldExpressionLabels = { ko: '냉담 (경멸)', en: 'Cold Glare', ja: '冷淡 (軽蔑)', es: 'Mirada fría', fr: 'Regard froid', de: 'Kalter Blick', pt: 'Olhar frio', zh: '冷漠' , 'zh-tw': '冷漠' };
 const suspiciousExpressionLabels = { ko: '의심 (추궁)', en: 'Suspicious', ja: '疑念 (追及)', es: 'Sospechosa', fr: 'Soupçonneuse', de: 'Misstrauisch', pt: 'Desconfiada', zh: '怀疑' , 'zh-tw': '懷疑' };
 const lovestruckExpressionLabels = { ko: '사랑에 빠짐', en: 'Lovestruck', ja: 'メロメロ (溺愛)', es: 'Enamorada', fr: 'Éprise', de: 'Verliebt', pt: 'Apaixonada', zh: '沉溺爱意' , 'zh-tw': '沉溺愛意' };
 const kissExpressionLabels = { ko: '입맞춤 (키스)', en: 'Kiss', ja: 'キス', es: 'Beso', fr: 'Baiser', de: 'Kuss', pt: 'Beijo', zh: '亲吻' , 'zh-tw': '親吻' };
@@ -2857,7 +2857,7 @@ const oralServiceExpressionLabels = { ko: '구강 봉사 (낼름)', en: 'Oral Se
 const undressedShyExpressionLabels = { ko: '흐트러진 옷차림 (수치)', en: 'Disheveled & Shy', ja: '着崩れ (羞恥)', es: 'Desarreglada y tímida', fr: 'Débraillée et pudique', de: 'Zerzaust und scheu', pt: 'Desalinhada e tímida', zh: '衣衫不整 (羞耻)' , 'zh-tw': '衣衫不整 (羞恥)' };
 const dominantArousedExpressionLabels = { ko: '주도적 흥분 (도발)', en: 'Dominant Arousal', ja: '主導的な興奮', es: 'Excitación dominante', fr: 'Désir dominant', de: 'Dominante Erregung', pt: 'Excitação dominante', zh: '主导兴奋' , 'zh-tw': '主導興奮' };
 const messyAfterglowExpressionLabels = { ko: '격렬한 정사 직후', en: 'Intense Afterglow', ja: '激しい事後の余韻', es: 'Resplandor intenso', fr: 'Après-coup intense', de: 'Intensives Nachglühen', pt: 'Pós-amor intenso', zh: '激烈事后余韵' , 'zh-tw': '激烈事後餘韻' };
-const beggingLustExpressionLabels = { ko: '애원하는 욕망', en: 'Craving & Pleading', ja: 'おねだり (渇望)', es: 'Deseo suplicante', fr: 'Désir suppliant', de: 'Flehendes Verlangen', pt: 'Desejo suplicante', zh: '渴求哀求' , 'zh-tw': '渴求哀求' };
+const beggingLustExpressionLabels = { ko: '간절한 애원', en: 'Craving & Pleading', ja: 'おねだり (渇望)', es: 'Deseo suplicante', fr: 'Désir suppliant', de: 'Flehendes Verlangen', pt: 'Desejo suplicante', zh: '渴求哀求' , 'zh-tw': '渴求哀求' };
 const betrayedExpressionLabels = { ko: '배신감 (충격)', en: 'Betrayed', ja: '裏切りのショック', es: 'Traicionada', fr: 'Trahie', de: 'Verraten', pt: 'Traída', zh: '遭背叛 (震惊)' , 'zh-tw': '遭背叛 (震驚)' };
 const combatReadyExpressionLabels = { ko: '무력 제압 (경고)', en: 'Combat Ready', ja: '威圧 (制圧態勢)', es: 'Lista para actuar', fr: 'Prête à intervenir', de: 'Kampfbereit', pt: 'Pronta para agir', zh: '武力压制 (警告)' , 'zh-tw': '武力壓制 (警告)' };
 const groggyExpressionLabels = { ko: '의식 회복 (어지러움)', en: 'Groggy', ja: '意識回復 (めまい)', es: 'Aturdida', fr: 'Étourdie', de: 'Benommen', pt: 'Tonta', zh: '意识恢复 (眩晕)' , 'zh-tw': '意識恢復 (眩暈)' };
@@ -2871,9 +2871,9 @@ const tipsyExpressionLabels = { ko: '취함 (알딸딸)', en: 'Tipsy', ja: 'ほ�
 const secretEnduringExpressionLabels = { ko: '몰래 참기 (입막음)', en: 'Secretly Enduring', ja: '口を押さえて我慢', es: 'Conteniéndose en secreto', fr: 'Se retenant en secret', de: 'Heimlich zurückhaltend', pt: 'Contendo-se às escondidas', zh: '捂嘴强忍' , 'zh-tw': '捂嘴強忍' };
 const sensitiveShiverExpressionLabels = { ko: '움찔 전율', en: 'Sensitive Shiver', ja: 'ビクッと震え', es: 'Escalofrío sensible', fr: 'Frisson sensible', de: 'Empfindliches Schaudern', pt: 'Arrepio sensível', zh: '敏感战栗' , 'zh-tw': '敏感戰慄' };
 const hungryLustExpressionLabels = { ko: '억누른 욕정', en: 'Hungry Lust', ja: '抑えきれぬ欲情', es: 'Deseo hambriento', fr: 'Désir affamé', de: 'Hungriges Verlangen', pt: 'Desejo voraz', zh: '难耐欲望' , 'zh-tw': '難耐慾望' };
-const submissiveLustExpressionLabels = { ko: '순종적 올려다봄', en: 'Submissive Gaze', ja: '従順な上目遣い', es: 'Mirada sumisa', fr: 'Regard soumis', de: 'Unterwürfiger Blick', pt: 'Olhar submisso', zh: '顺从仰视' , 'zh-tw': '順從仰視' };
+const submissiveLustExpressionLabels = { ko: '순종적인 눈빛', en: 'Submissive Gaze', ja: '従順な上目遣い', es: 'Mirada sumisa', fr: 'Regard soumis', de: 'Unterwürfiger Blick', pt: 'Olhar submisso', zh: '顺从仰视' , 'zh-tw': '順從仰視' };
 const conflictedPleasureExpressionLabels = { ko: '갈등 속 쾌감', en: 'Conflicted Pleasure', ja: '葛藤する快感', es: 'Placer en conflicto', fr: 'Plaisir partagé', de: 'Zwiespältige Lust', pt: 'Prazer em conflito', zh: '挣扎快感' , 'zh-tw': '掙扎快感' };
-const overwhelmedPleasureExpressionLabels = { ko: '쾌감 눈물 (한계)', en: 'Overwhelmed Pleasure', ja: '快感の涙 (限界)', es: 'Placer desbordante', fr: 'Plaisir submergeant', de: 'Überwältigende Lust', pt: 'Prazer transbordante', zh: '极限欢愉 (泪眼)' , 'zh-tw': '極限歡愉 (淚眼)' };
+const overwhelmedPleasureExpressionLabels = { ko: '쾌감의 눈물 (한계)', en: 'Overwhelmed Pleasure', ja: '快感の涙 (限界)', es: 'Placer desbordante', fr: 'Plaisir submergeant', de: 'Überwältigende Lust', pt: 'Prazer transbordante', zh: '极限欢愉 (泪眼)' , 'zh-tw': '極限歡愉 (淚眼)' };
 const breathlessKissExpressionLabels = { ko: '키스 직후 여운', en: 'Breathless After Kiss', ja: 'キスの余韻', es: 'Sin aliento tras el beso', fr: 'À bout de souffle', de: 'Atemlos nach dem Kuss', pt: 'Sem fôlego após o beijo', zh: '深吻余韵' , 'zh-tw': '深吻餘韻' };
 const sexualRefusalExpressionLabels = { ko: '성접촉 거부', en: 'Sexual Refusal', ja: '性的拒絶', es: 'Rechazo sexual', fr: 'Refus sexuel', de: 'Sexuelle Abwehr', pt: 'Recusa sexual', zh: '拒绝性接触', 'zh-tw': '拒絕性接觸' };
 const forcedResistExpressionLabels = { ko: '몸부림 저항', en: 'Forced Resistance', ja: '接触への抵抗', es: 'Resistencia al contacto', fr: 'Résistance forcée', de: 'Körperliche Abwehr', pt: 'Resistência forçada', zh: '推拒抵抗', 'zh-tw': '推拒抵抗' };

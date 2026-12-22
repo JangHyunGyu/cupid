@@ -1,380 +1,380 @@
 {
-    "night2_start": {
-        "name": "{name}",
-        "text": "*샤워를 마치고 침대에 눕자마자 휴대폰이 연달아 울리며 새 메시지 알림이 떠오른다.*"
-    },
-    "night2_msg_1": {},
-    "night2_msg_dain_specific": {
-        "name": "다인",
-        "text": "야 오늘 방과후에 먹은 떡볶이 진짜 맛있었지!"
-    },
-    "night2_msg_dain_specific_2": {
-        "name": "다인",
-        "text": "내일도 나랑 내기하자 대신 이번엔 내가 이길 종목으로 바꿔서!"
-    },
-    "night2_msg_seo_general": {
-        "name": "서연",
-        "text": "내일 점심시간에 옥상 문 열어 둘게. 시간 맞으면 올라와"
-    },
-    "night2_msg_seo_specific": {
-        "name": "서연",
-        "text": "오늘 학생회실 와서 도와준 거 고마웠어. 네 덕분에 평소보다 훨씬 일찍 끝났네"
-    },
-    "night2_msg_seo_specific_2": {
-        "name": "서연",
-        "text": "일 잘하는 거 알았으니까 다음에도 또 부를지 몰라. 미리 각오해 둬"
-    },
-    "night2_msg_yuna_specific": {
-        "name": "유나",
-        "text": "오늘 별관에서 같이 들었던 피아노 곡, 어땠어?"
-    },
-    "night2_msg_yuna_specific_2": {
-        "name": "유나",
-        "text": "다음엔 네가 평소에 자주 듣는 곡도 나한테 들려줘."
-    },
-    "night2_msg_dain_general": {
-        "name": "다인",
-        "text": "야 내일 점심엔 무조건 매점 같이 가자!"
-    },
-    "night2_msg_dain_general_merge": {
-        "name": "서연",
-        "text": "오늘 하루도 정신없었지? 너무 늦게까지 깨어 있진 마"
-    },
-    "night2_msg_seo_general_alt": {
-        "name": "서연",
-        "text": "내일 점심시간에 옥상 문 열어 둘게. 시간 맞으면 올라와"
-    },
-    "night2_msg_yuna_general": {
-        "name": "유나",
-        "text": "내일 점심엔 도서관 별관 쪽으로 올 거야?"
-    },
-    "night2_msg_generic": {
-        "name": "다인",
-        "text": "야 내일 아침에 교실에서 보자 늦지 마!"
-    },
-    "night2_msg_generic_2": {
-        "name": "서연",
-        "text": "내일 점심엔 옥상 열어 놓을게"
-    },
-    "night2_msg_generic_3": {},
-    "night2_msg_7": {
-        "name": "{name}",
-        "text": "*화면 위 대화방 목록을 번갈아 본다. 누구에게 먼저 답장을 보내야 할지 잠깐 망설여진다.*"
-    },
-    "night2_choice": {
-        "name": "{name}",
-        "text": "*메신저 목록 위에서 누구에게 가장 먼저 답장을 보낼까?*",
-        "choices": [
-            "다인에게 먼저 답장한다",
-            "서연에게 먼저 답장한다",
-            "유나에게 먼저 답장한다"
-        ]
-    },
-    "night2_reply_dain_1": {},
-    "night2_reply_dain_2": {},
-    "night2_reply_dain_2_established": {
-        "name": "다인",
-        "text": "헐, 아까 내가 물 찾을 때 멀쩡한 척하더니 너도 매웠던 거야?!"
-    },
-    "night2_reply_dain_2_first": {
-        "name": "다인",
-        "text": "오 떡볶이 완전 콜! 근데 너도 은근히 매운 거 약한 편이야?!"
-    },
-    "night2_reply_dain_3": {
-        "name": "다인",
-        "text": "좋았어, 다음엔 제일 순한 맛으로 시키자! 나도 매운 거 먹으면 입안에서 불나거든ㅋㅋ"
-    },
-    "night2_reply_dain_4": {
-        "name": "다인",
-        "text": "아 근데 솔직히 안 매운 건 떡볶이라고 부르면 안 되지ㅋㅋ"
-    },
-    "night2_reply_dain_5": {
-        "name": "{name}",
-        "text": "*다인의 메시지가 쉴 틈 없이 세 줄 연달아 올라온다.*"
-    },
-    "night2_reply_dain_react_high": {
-        "name": "다인",
-        "text": "아 밤에 떡볶이 얘기하니까 또 배고파지네ㅋㅋ 내일 방과후엔 꼭 체육관 와야 해!"
-    },
-    "night2_reply_dain_react_default": {
-        "name": "다인",
-        "text": "ㅋㅋ 알았어, 오늘 푹 자! 내일 봐!"
-    },
-    "night2_reply_seo_1": {
-        "name": "{name}",
-        "text": "뭐, 급할 때 부르면 또 도와줄게"
-    },
-    "night2_reply_seo_2": {
-        "name": "서연",
-        "text": "그 말 나중에 후회해도 안 봐준다"
-    },
-    "night2_reply_seo_3": {
-        "name": "{name}",
-        "text": "후회할 일 없으면 되지"
-    },
-    "night2_reply_seo_4": {
-        "name": "서연",
-        "text": "그럼 내일 점심엔 안 빠지는 거다. 옥상에서 기다릴게"
-    },
-    "night2_reply_seo_5": {
-        "name": "{name}",
-        "text": "*답장이 멈춘 화면 위로 서연의 입력 중 표시가 짧게 깜빡였다 사라진다.*"
-    },
-    "night2_reply_seo_react_high": {
-        "name": "서연",
-        "text": "언제든 온다는 그 말 꼭 기억해 둘게. 잘 자."
-    },
-    "night2_reply_seo_react_default": {
-        "name": "서연",
-        "text": "알겠어. 늦지 않게 자고 내일 봐."
-    },
-    "night2_reply_yuna_1": {},
-    "night2_reply_yuna_2": {},
-    "night2_reply_yuna_3": {
-        "name": "{name}",
-        "text": "*한참 조용하던 대화방에 잠시 뒤 새 메시지가 뜬다.*"
-    },
-    "night2_reply_yuna_4": {},
-    "night2_reply_yuna_5": {
-        "name": "{name}",
-        "text": "*유나가 보내 준 심야 재생목록 링크를 누른다. 나열된 곡들 중 세 번째 트랙 옆에서 작은 재생 표시가 깜빡인다.*"
-    },
-    "night2_reply_yuna_6": {
-        "name": "유나",
-        "text": "그 곡은 마지막 음이 사라질 때까지 들어 봐"
-    },
-    "night2_reply_yuna_6_b": {
-        "name": "{name}",
-        "text": "*이어폰을 꽂고 재생 버튼을 누른다. 낮은 피아노 소리 뒤로 묵직한 드럼 박자가 깔린다. 마지막 화음이 잦아들고 재생 바가 끝 칸에 멈춘다.*"
-    },
-    "night2_reply_yuna_6_c": {},
-    "night2_reply_yuna_7": {
-        "name": "{name}",
-        "text": "*재생목록 제목 바로 아래에 유나가 적어 둔 한 줄짜리 설명이 눈에 들어온다. '세 번째가 제일 덜 조용해.'*"
-    },
-    "night2_reply_yuna_react_high": {
-        "name": "유나",
-        "text": "끝까지 다 들었으면 내일 만나서 어땠는지 말해 줘. 별관으로 올래?"
-    },
-    "night2_reply_yuna_react_default": {
-        "name": "유나",
-        "text": "지금쯤 다 들었겠네. 늦었는데 잘 자."
-    },
-    "night2_dain_freetalk": {
-        "name": "다인",
-        "text": "잠깐, 진짜 자기 전에. 오늘 제일 재밌었던 건 뭐였어?",
-        "context": "[매체: 휴대폰 메시지] 전학 이틀째 밤, 다인과 하루를 돌아보는 대화다. 오늘 함께 있었던 장소나 활동은 저장된 사건이 있을 때만 회상한다. 방금 주고받은 메시지는 그대로 이어가며 두 사람은 아직 연인이 아니다.",
-        "personality": "다인은 솔직하고 반응이 빠른 배구부 선수다. 메시지에서도 활기가 묻어나고 상대의 답을 재촉하지 않으며 관심이 생기면 장난과 직접적인 질문으로 자연스럽게 드러낸다."
-    },
-    "night2_seo_freetalk": {
-        "name": "서연",
-        "text": "아, 잠깐. 아직 안 잤지?",
-        "context": "전학 이틀째 밤, 서연과 메신저로 대화를 조금 더 이어 가는 중이다. 오늘 학교에서 있었던 일과 방금까지 주고받은 메시지는 확정된 사실이다. 두 사람은 아직 연인이 아니며 서로를 더 알아 가는 단계다. 대화는 휴대폰 메시지이므로 신체 접촉이나 같은 공간의 행동을 만들어 내지 않는다.",
-        "personality": "서연은 침착하고 자기 기준이 분명한 학생회장이다. 관심이 있어도 과장하지 않고 짧은 농담과 솔직한 질문 사이로 호기심을 드러낸다. 상대의 말을 통제하거나 이미 정해진 관계처럼 굴지 않는다."
-    },
-    "night2_yuna_freetalk": {
-        "name": "유나",
-        "text": "잠깐. 아직 깨어 있으면... 조금만 더 얘기할래?",
-        "context": "[매체: 휴대폰 메시지] 전학 이틀째 밤, 유나와 조용히 대화를 이어간다. 책 대출, 별관 방문, 곡 공유는 저장된 사건과 방금 나눈 메시지에서 확인되는 범위만 기억한다. 두 사람은 아직 연인이 아니며 같은 장소에 있지 않다.",
-        "personality": "유나는 신중하고 관찰력이 좋은 독서가다. 메시지를 보내기 전에 생각을 고르며 편안해질수록 자기 취향과 궁금증을 조금씩 먼저 꺼낸다. 침묵을 불안으로 단정하지 않고 상대의 속도를 존중한다."
-    },
-    "night2_hidden_check": {},
-    "night2_hidden_homeroom_1": {
-        "name": "{name}",
-        "text": "*메신저 창을 정리하려는데 상단 알림 목록에 학교 학사 상담 시스템 알림이 떠 있다. '전학생 초기 적응 상담 완료.' 아래에는 방과후 교무실이 비는 시간대도 적혀 있다.*"
-    },
-    "night2_hidden_homeroom_2": {},
-    "night2_hidden_homeroom_3": {
-        "name": "{name}",
-        "text": "*상담 예약 버튼 위치를 확인한 뒤 알림 창을 닫는다.*"
-    },
-    "night2_hidden_nurse_1": {
-        "name": "{name}",
-        "text": "*상단 알림 목록에 학교 건강 관리 앱 알림이 떠 있다. '보건실 기록: 팔꿈치 찰과상(경미). 내일 등교 전까지 방수 밴드를 유지하고 들뜨면 보건실에서 교체할 것.'*"
-    },
-    "night2_hidden_nurse_2": {
-        "name": "{name}",
-        "text": "*팔꿈치를 굽혀 본다. 선생님이 붙여 준 밴드는 들뜨지 않고 단단히 붙어 있다.*"
-    },
-    "night2_end_1": {},
-    "night2_flashback_1": {
-        "name": "{name}",
-        "text": "*대화를 마치고 답하지 못한 옛 대화창을 열어 둔 채 몇 글자 적었다 지우기를 반복하다 손가락이 멈춘다.*"
-    },
-    "night2_flashback_2": {
-        "name": "{name}",
-        "text": "*앨범에 남은 사진 속 책상 상판 모서리엔 낙서 자국만 반쯤 걸려 있다.*"
-    },
-    "night2_flashback_3": {
-        "name": "{name}",
-        "text": "*이어 열어 본 메모장에는 전송하지 못한 문장들이 줄줄이 남아 있다. '선생님, 소정이 책상에—' '오늘도 애들이—' 모두 첫 줄에서 끊겼고 마지막 수정 시각은 새벽 2시 17분이다.*"
-    },
-    "night2_flashback_5": {
-        "name": "{name}",
-        "text": "*38번째 임시 저장 메모가 마지막이다. 다음 날 종례 때까지 소정이 자리는 비어 있었고 담임은 소정이가 전학 갔다고만 짧게 말했었다.*"
-    },
-    "night2_flashback_7": {
-        "name": "{name}",
-        "text": "*삭제 버튼 위에 엄지를 올렸다가 끝내 누르지 못하고 메모장을 닫는다.*"
-    },
-    "night2_flashback_8": {},
-    "night2_flashback_9": {
-        "name": "{name}",
-        "text": "*아직 답장하지 못한 두 사람의 대화방이 목록 위쪽에 그대로 남아 있다.*"
-    },
-    "night2_flashback_10": {},
-    "night2_end_2": {
-        "name": "{name}",
-        "text": "*끝내 답장을 보내지 못한 알림 표시를 화면 위에 남긴 채 조용히 전원 버튼을 눌러 액정을 끈다.*"
-    },
-    "night2_end_2_b": {},
-    "night2_end_3_b": {
-        "name": "{name}",
-        "text": "*불빛이 꺼진 휴대폰을 한참 동안 손에서 놓지 못한다.*"
-    },
-    "night2_end_4_b": {
-        "name": "{name}",
-        "text": "*잠이 오지 않아 부엌 불을 켠다. 서툰 손길로 계란말이를 부치고 소시지에 칼집을 내어 내일 도시락 반찬통에 담아 냉장고에 넣어 둔다.*"
-    },
-    "night2_end_4_c": {},
-    "forced_violation_day2_after_seoyeon": {
-        "name": "서연",
-        "text": "*잠시 침묵이 흐른 뒤 서늘한 말이 돌아온다.* 방금 그건 아무리 그래도 넘지 말아야 할 선이었어. 오늘은 여기까지만 하는 게 좋겠네.",
-        "choices": [
-            "변명하지 않고 사과한 뒤 대화를 멈춘다.",
-            "오해였다고 해명하려 든다."
-        ]
-    },
-    "forced_violation_day2_seoyeon_apologize": {
-        "name": "서연",
-        "text": "*굳은 어조는 조금도 누그러지지 않는다.* 사과는 확인했어. 그렇다고 방금 일이 없던 일이 되진 않아. 말한 대로 당분간 연락하지 마."
-    },
-    "forced_violation_day2_seoyeon_excuse": {
-        "name": "서연",
-        "text": "*서연이 곧바로 말을 끊는다.* 변명할 내용 아니잖아. 정리될 때까지 당분간 거리 두자."
-    },
-    "forced_violation_day2_after_yuna": {
-        "name": "유나",
-        "text": "*길게 멈춰 있던 침묵 끝에 싸늘한 답이 돌아온다.* 싫다고 했는데도 끝까지 무시했잖아. 지금은 너랑 어떤 말도 섞기 싫어. 다신 연락하지 마.",
-        "choices": [
-            "변명하지 않고 사과한 뒤 대화를 멈춘다.",
-            "오해였다고 해명하려 든다."
-        ]
-    },
-    "forced_violation_day2_yuna_apologize": {
-        "name": "유나",
-        "text": "*잠시 침묵이 흐른 뒤에야 짧은 대답이 돌아온다.* 말로는 다 들었어. 그래도 당장은 더 못 붙어 있겠어. 내일 다시 보자."
-    },
-    "forced_violation_day2_yuna_excuse": {
-        "name": "유나",
-        "text": "*변명에는 더 대꾸하지 않고 선을 긋는다.* 분명히 싫다고 했어. 변명 따위 받아 줄 일 아니야."
-    },
-    "forced_violation_day2_after_dain": {
-        "name": "다인",
-        "text": "*평소의 장난기가 완전히 사라진 채 무거운 침묵 끝에 답이 돌아온다.* 이거 장난 아니야. 내가 싫다는데도 막무가내로 구는 거, 절대 그냥 안 넘어가.",
-        "choices": [
-            "변명하지 않고 사과한 뒤 대화를 멈춘다.",
-            "오해였다고 해명하려 든다."
-        ]
-    },
-    "forced_violation_day2_dain_apologize": {
-        "name": "다인",
-        "text": "*한참 뒤에야 짧게 답을 남긴다.* 알았어. 오늘은 여기까지야. 다음에 다시 얘기할지는 내가 정할게."
-    },
-    "forced_violation_day2_dain_excuse": {
-        "name": "다인",
-        "text": "*싸늘하게 말을 자른다.* 아니, 핑계 대지 마. 내가 싫다고 했는데도 밀어붙인 건 너잖아."
-    },
-    "forced_violation_day2_after_teacher": {
-        "name": "담임선생님",
-        "text": "*단호한 어조로 선을 긋는다.* 방금 네 행동은 명백히 선을 넘었어. 더는 가까이 오지 마. 이 일은 필요한 절차대로 처리할 거야.",
-        "choices": [
-            "변명하지 않고 사과한 뒤 대화를 멈춘다.",
-            "오해였다고 해명하려 든다."
-        ]
-    },
-    "forced_violation_day2_teacher_apologize": {
-        "name": "담임선생님",
-        "text": "*짧게 숨을 고르고 말한다.* 사과는 들었어. 그래도 필요한 절차는 원칙대로 진행할 거야. 더 말하지 마."
-    },
-    "forced_violation_day2_teacher_excuse": {
-        "name": "담임선생님",
-        "text": "*차분하지만 단단하게 말을 끊는다.* 지금은 변명부터 늘어놓을 상황이 아니야. 더 말하지 말고 거리를 둬."
-    },
-    "forced_violation_day2_after_nurse": {
-        "name": "보건선생님",
-        "text": "*얼굴에서 장난기가 순식간에 사라진다.* 지금부터는 거리를 지켜. 방금 일은 그대로 기록하고 필요한 사람에게 알릴 거야.",
-        "choices": [
-            "변명하지 않고 사과한 뒤 대화를 멈춘다.",
-            "오해였다고 해명하려 든다."
-        ]
-    },
-    "forced_violation_day2_nurse_apologize": {
-        "name": "보건선생님",
-        "text": "*잠시 뒤 단호히 답한다.* 사과는 들을게. 그래도 공식 기록과 연락은 그대로 진행할 거야. 오늘 대화는 여기까지."
-    },
-    "forced_violation_day2_nurse_excuse": {
-        "name": "보건선생님",
-        "text": "*목소리가 한층 낮아진다.* 오해라고 부르면 방금 일이 달라질 것 같아? 내가 싫다고 했는데 무시한 거잖아."
-    },
-    "night2_reply_dain_1_established": {
-        "name": "{name}",
-        "text": "솔직히 오늘 떡볶이 나한테도 꽤 맵긴 했어 ㅋㅋ"
-    },
-    "night2_reply_dain_1_first": {
-        "name": "{name}",
-        "text": "내일 방과후엔 학교 앞 떡볶이도 어때? 대신 난 매운 건 좀 약한데ㅋㅋ"
-    },
-    "night2_reply_yuna_1_established": {
-        "name": "{name}",
-        "text": "네가 빌려준 책 벌써 반쯤 읽었어. 꽤 재밌더라"
-    },
-    "night2_reply_yuna_1_first": {
-        "name": "{name}",
-        "text": "내일 별관 가면 네가 아끼는 책 한 권 빌려줄래? 끝까지 읽어 볼게."
-    },
-    "night2_reply_yuna_1_music_check": {},
-    "night2_reply_yuna_1_music": {
-        "name": "{name}",
-        "text": "참, 아까 별관에서 같이 들은 피아노 곡도 분위기 진짜 좋았어. 다음엔 내 취향 곡도 들려줄게"
-    },
-    "night2_reply_yuna_4_established": {
-        "name": "유나",
-        "text": "아까 같이 들은 재생목록 링크 보냈어. 거기 세 번째 곡도 꼭 들어 봐"
-    },
-    "night2_reply_yuna_4_first": {
-        "name": "유나",
-        "text": "내가 아끼는 재생목록 하나 보낼게. 세 번째 곡부터 들어 봐."
-    },
-    "night2_msg_generic_3_established": {
-        "name": "유나",
-        "text": "내가 빌려준 책, 어디까지 읽었어?"
-    },
-    "night2_msg_generic_3_first": {
-        "name": "유나",
-        "text": "넌 평소에 어떤 책 주로 읽어?"
-    },
-    "night2_reply_dain_react_neg": {
-        "name": "다인",
-        "text": "알겠어. 그냥 자라. *안 읽음 숫자 '1'만 사라지고 더는 답장이 오지 않는다.*"
-    },
-    "night2_reply_seo_react_neg": {
-        "name": "서연",
-        "text": "내일 봐. *답장을 보내자마자 바로 읽음 표시가 뜨고 건조한 인사만 짧게 돌아온다.*"
-    },
-    "night2_reply_yuna_react_neg": {
-        "name": "유나",
-        "text": "...잘 자. *짧은 인사 끝에 말풍선이 거기서 끊긴다.*"
-    },
-    "night2_reply_dain_1_visit": {},
-    "night2_reply_yuna_4_visit": {},
-    "night2_msg_seo_general_route": {},
-    "night2_reply_yuna_2_music": {
-        "name": "유나",
-        "text": "응. 아까 같이 들은 피아노 곡 마음에 들었다니 다행이야. 책도 끝까지 다 읽으면 어땠는지 꼭 얘기해 줘."
-    },
-    "night2_reply_yuna_2_plain": {
-        "name": "유나",
-        "text": "응. 끝까지 다 읽고 나면 어땠는지 꼭 얘기해 줘."
-    }
+  "night2_start": {
+    "name": "{name}",
+    "text": "*샤워를 마치고 침대에 눕자마자 휴대폰이 연달아 울리며 새 메시지 알림이 떠오른다.*"
+  },
+  "night2_msg_1": {},
+  "night2_msg_dain_specific": {
+    "name": "다인",
+    "text": "야 오늘 방과후에 먹은 떡볶이 진짜 맛있었지!"
+  },
+  "night2_msg_dain_specific_2": {
+    "name": "다인",
+    "text": "내일도 나랑 내기하자 대신 이번엔 내가 이길 종목으로 바꿔서!"
+  },
+  "night2_msg_seo_general": {
+    "name": "서연",
+    "text": "내일 점심시간에 옥상 문 열어 둘게. 시간 맞으면 올라와"
+  },
+  "night2_msg_seo_specific": {
+    "name": "서연",
+    "text": "오늘 학생회실 와서 도와준 거 고마웠어. 네 덕분에 평소보다 훨씬 일찍 끝났네"
+  },
+  "night2_msg_seo_specific_2": {
+    "name": "서연",
+    "text": "일 잘하는 거 알았으니까 다음에도 또 부를지 몰라. 미리 각오해 둬"
+  },
+  "night2_msg_yuna_specific": {
+    "name": "유나",
+    "text": "오늘 별관에서 같이 들었던 피아노 곡, 어땠어?"
+  },
+  "night2_msg_yuna_specific_2": {
+    "name": "유나",
+    "text": "다음엔 네가 평소에 자주 듣는 곡도 나한테 들려줘."
+  },
+  "night2_msg_dain_general": {
+    "name": "다인",
+    "text": "야 내일 점심엔 무조건 매점 같이 가자!"
+  },
+  "night2_msg_dain_general_merge": {
+    "name": "서연",
+    "text": "오늘 하루도 정신없었지? 너무 늦게까지 깨어 있진 마"
+  },
+  "night2_msg_seo_general_alt": {
+    "name": "서연",
+    "text": "내일 점심시간에 옥상 문 열어 둘게. 시간 맞으면 올라와"
+  },
+  "night2_msg_yuna_general": {
+    "name": "유나",
+    "text": "내일 점심엔 도서관 별관 쪽으로 올 거야?"
+  },
+  "night2_msg_generic": {
+    "name": "다인",
+    "text": "야 내일 아침에 교실에서 보자 늦지 마!"
+  },
+  "night2_msg_generic_2": {
+    "name": "서연",
+    "text": "내일 점심엔 옥상 열어 놓을게"
+  },
+  "night2_msg_generic_3": {},
+  "night2_msg_7": {
+    "name": "{name}",
+    "text": "*화면 위 대화방 목록을 번갈아 본다. 누구에게 먼저 답장을 보내야 할지 잠깐 망설여진다.*"
+  },
+  "night2_choice": {
+    "name": "{name}",
+    "text": "*메신저 목록 위에서 누구에게 가장 먼저 답장을 보낼까?*",
+    "choices": [
+      "다인에게 먼저 답장한다",
+      "서연에게 먼저 답장한다",
+      "유나에게 먼저 답장한다"
+    ]
+  },
+  "night2_reply_dain_1": {},
+  "night2_reply_dain_2": {},
+  "night2_reply_dain_2_established": {
+    "name": "다인",
+    "text": "헐, 아까 내가 물 찾을 때 멀쩡한 척하더니 너도 매웠던 거야?!"
+  },
+  "night2_reply_dain_2_first": {
+    "name": "다인",
+    "text": "오 떡볶이 완전 콜! 근데 너도 은근히 매운 거 약한 편이야?!"
+  },
+  "night2_reply_dain_3": {
+    "name": "다인",
+    "text": "좋았어, 다음엔 제일 순한 맛으로 시키자! 나도 매운 거 먹으면 입안에서 불나거든ㅋㅋ"
+  },
+  "night2_reply_dain_4": {
+    "name": "다인",
+    "text": "아 근데 솔직히 안 매운 건 떡볶이라고 부르면 안 되지ㅋㅋ"
+  },
+  "night2_reply_dain_5": {
+    "name": "{name}",
+    "text": "*다인의 메시지가 쉴 틈 없이 세 줄 연달아 올라온다.*"
+  },
+  "night2_reply_dain_react_high": {
+    "name": "다인",
+    "text": "아 밤에 떡볶이 얘기하니까 또 배고파지네ㅋㅋ 내일 방과후엔 꼭 체육관 와야 해!"
+  },
+  "night2_reply_dain_react_default": {
+    "name": "다인",
+    "text": "ㅋㅋ 알았어, 오늘 푹 자! 내일 봐!"
+  },
+  "night2_reply_seo_1": {
+    "name": "{name}",
+    "text": "뭐, 급할 때 부르면 또 도와줄게"
+  },
+  "night2_reply_seo_2": {
+    "name": "서연",
+    "text": "그 말 나중에 후회해도 안 봐준다"
+  },
+  "night2_reply_seo_3": {
+    "name": "{name}",
+    "text": "후회할 일 없으면 되지"
+  },
+  "night2_reply_seo_4": {
+    "name": "서연",
+    "text": "그럼 내일 점심엔 안 빠지는 거다. 옥상에서 기다릴게"
+  },
+  "night2_reply_seo_5": {
+    "name": "{name}",
+    "text": "*답장이 멈춘 화면 위로 서연의 입력 중 표시가 짧게 깜빡였다 사라진다.*"
+  },
+  "night2_reply_seo_react_high": {
+    "name": "서연",
+    "text": "언제든 온다는 그 말 꼭 기억해 둘게. 잘 자."
+  },
+  "night2_reply_seo_react_default": {
+    "name": "서연",
+    "text": "알겠어. 늦지 않게 자고 내일 봐."
+  },
+  "night2_reply_yuna_1": {},
+  "night2_reply_yuna_2": {},
+  "night2_reply_yuna_3": {
+    "name": "{name}",
+    "text": "*한참 조용하던 대화방에 잠시 뒤 새 메시지가 뜬다.*"
+  },
+  "night2_reply_yuna_4": {},
+  "night2_reply_yuna_5": {
+    "name": "{name}",
+    "text": "*유나가 보내 준 심야 재생목록 링크를 누른다. 나열된 곡들 중 세 번째 트랙 옆에서 작은 재생 표시가 깜빡인다.*"
+  },
+  "night2_reply_yuna_6": {
+    "name": "유나",
+    "text": "그 곡은 마지막 음이 사라질 때까지 들어 봐"
+  },
+  "night2_reply_yuna_6_b": {
+    "name": "{name}",
+    "text": "*이어폰을 꽂고 재생 버튼을 누른다. 낮은 피아노 소리 뒤로 묵직한 드럼 박자가 깔린다. 마지막 화음이 잦아들고 재생 바가 끝 칸에 멈춘다.*"
+  },
+  "night2_reply_yuna_6_c": {},
+  "night2_reply_yuna_7": {
+    "name": "{name}",
+    "text": "*재생목록 제목 바로 아래에 유나가 적어 둔 한 줄짜리 설명이 눈에 들어온다. '세 번째가 제일 덜 조용해.'*"
+  },
+  "night2_reply_yuna_react_high": {
+    "name": "유나",
+    "text": "끝까지 다 들었으면 내일 만나서 어땠는지 말해 줘. 별관으로 올래?"
+  },
+  "night2_reply_yuna_react_default": {
+    "name": "유나",
+    "text": "지금쯤 다 들었겠네. 늦었는데 잘 자."
+  },
+  "night2_dain_freetalk": {
+    "name": "다인",
+    "text": "잠깐, 진짜 자기 전에. 오늘 제일 재밌었던 건 뭐였어?",
+    "context": "[매체: 휴대폰 메시지] 전학 이틀째 밤, 다인과 하루를 돌아보는 대화다. 오늘 함께 있었던 장소나 활동은 저장된 사건이 있을 때만 회상한다. 방금 주고받은 메시지는 그대로 이어가며 두 사람은 아직 연인이 아니다.",
+    "personality": "다인은 솔직하고 반응이 빠른 배구부 선수다. 메시지에서도 활기가 묻어나고 상대의 답을 재촉하지 않으며 관심이 생기면 장난과 직접적인 질문으로 자연스럽게 드러낸다."
+  },
+  "night2_seo_freetalk": {
+    "name": "서연",
+    "text": "아, 잠깐. 아직 안 잤지?",
+    "context": "전학 이틀째 밤, 서연과 메신저로 대화를 조금 더 이어 가는 중이다. 오늘 학교에서 있었던 일과 방금까지 주고받은 메시지는 확정된 사실이다. 두 사람은 아직 연인이 아니며 서로를 더 알아 가는 단계다. 대화는 휴대폰 메시지이므로 신체 접촉이나 같은 공간의 행동을 만들어 내지 않는다.",
+    "personality": "서연은 침착하고 자기 기준이 분명한 학생회장이다. 관심이 있어도 과장하지 않고 짧은 농담과 솔직한 질문 사이로 호기심을 드러낸다. 상대의 말을 통제하거나 이미 정해진 관계처럼 굴지 않는다."
+  },
+  "night2_yuna_freetalk": {
+    "name": "유나",
+    "text": "잠깐. 아직 깨어 있으면... 조금만 더 얘기할래?",
+    "context": "[매체: 휴대폰 메시지] 전학 이틀째 밤, 유나와 조용히 대화를 이어간다. 책 대출, 별관 방문, 곡 공유는 저장된 사건과 방금 나눈 메시지에서 확인되는 범위만 기억한다. 두 사람은 아직 연인이 아니며 같은 장소에 있지 않다.",
+    "personality": "유나는 신중하고 관찰력이 좋은 독서가다. 메시지를 보내기 전에 생각을 고르며 편안해질수록 자기 취향과 궁금증을 조금씩 먼저 꺼낸다. 침묵을 불안으로 단정하지 않고 상대의 속도를 존중한다."
+  },
+  "night2_hidden_check": {},
+  "night2_hidden_homeroom_1": {
+    "name": "{name}",
+    "text": "*메신저 창을 정리하려는데 상단 알림 목록에 학교 학사 상담 시스템 알림이 떠 있다. '전학생 초기 적응 상담 완료.' 아래에는 방과후 교무실이 비는 시간대도 적혀 있다.*"
+  },
+  "night2_hidden_homeroom_2": {},
+  "night2_hidden_homeroom_3": {
+    "name": "{name}",
+    "text": "*상담 예약 버튼 위치를 확인한 뒤 알림 창을 닫는다.*"
+  },
+  "night2_hidden_nurse_1": {
+    "name": "{name}",
+    "text": "*상단 알림 목록에 학교 건강 관리 앱 알림이 떠 있다. '보건실 기록: 팔꿈치 찰과상(경미). 내일 등교 전까지 방수 밴드를 유지하고 들뜨면 보건실에서 교체할 것.'*"
+  },
+  "night2_hidden_nurse_2": {
+    "name": "{name}",
+    "text": "*팔꿈치를 굽혀 본다. 선생님이 붙여 준 밴드는 들뜨지 않고 단단히 붙어 있다.*"
+  },
+  "night2_end_1": {},
+  "night2_flashback_1": {
+    "name": "{name}",
+    "text": "*대화를 마치고 답하지 못한 옛 대화창을 열어 둔 채 몇 글자 적었다 지우기를 반복하다 손가락이 멈춘다.*"
+  },
+  "night2_flashback_2": {
+    "name": "{name}",
+    "text": "*앨범에 남은 사진 속 책상 상판 모서리엔 낙서 자국만 반쯤 걸려 있다.*"
+  },
+  "night2_flashback_3": {
+    "name": "{name}",
+    "text": "*이어 열어 본 메모장에는 전송하지 못한 문장들이 줄줄이 남아 있다. '선생님, 소정이 책상에—' '오늘도 애들이—' 모두 첫 줄에서 끊겼고 마지막 수정 시각은 새벽 2시 17분이다.*"
+  },
+  "night2_flashback_5": {
+    "name": "{name}",
+    "text": "*38번째 임시 저장 메모가 마지막이다. 다음 날 종례 때까지 소정이 자리는 비어 있었고 담임은 소정이가 전학 갔다고만 짧게 말했었다.*"
+  },
+  "night2_flashback_7": {
+    "name": "{name}",
+    "text": "*삭제 버튼 위에 엄지를 올렸다가 끝내 누르지 못하고 메모장을 닫는다.*"
+  },
+  "night2_flashback_8": {},
+  "night2_flashback_9": {
+    "name": "{name}",
+    "text": "*아직 답장하지 못한 두 사람의 대화방이 목록 위쪽에 그대로 남아 있다.*"
+  },
+  "night2_flashback_10": {},
+  "night2_end_2": {
+    "name": "{name}",
+    "text": "*끝내 답장을 보내지 못한 알림 표시를 화면 위에 남긴 채 조용히 전원 버튼을 눌러 액정을 끈다.*"
+  },
+  "night2_end_2_b": {},
+  "night2_end_3_b": {
+    "name": "{name}",
+    "text": "*불빛이 꺼진 휴대폰을 한참 동안 손에서 놓지 못한다.*"
+  },
+  "night2_end_4_b": {
+    "name": "{name}",
+    "text": "*잠이 오지 않아 부엌 불을 켠다. 서툰 손길로 계란말이를 부치고 소시지에 칼집을 내어 내일 도시락 반찬통에 담아 냉장고에 넣어 둔다.*"
+  },
+  "night2_end_4_c": {},
+  "forced_violation_day2_after_seoyeon": {
+    "name": "서연",
+    "text": "*잠시 침묵이 흐른 뒤 서늘한 말이 돌아온다.* 방금 그건 아무리 그래도 넘지 말아야 할 선이었어. 오늘은 여기까지만 하는 게 좋겠네.",
+    "choices": [
+      "변명하지 않고 사과한 뒤 대화를 멈춘다.",
+      "오해였다고 해명하려 든다."
+    ]
+  },
+  "forced_violation_day2_seoyeon_apologize": {
+    "name": "서연",
+    "text": "*굳은 어조는 조금도 누그러지지 않는다.* 사과는 확인했어. 그렇다고 방금 일이 없던 일이 되진 않아. 말한 대로 당분간 연락하지 마."
+  },
+  "forced_violation_day2_seoyeon_excuse": {
+    "name": "서연",
+    "text": "*서연이 곧바로 말을 끊는다.* 변명할 내용 아니잖아. 정리될 때까지 당분간 거리 두자."
+  },
+  "forced_violation_day2_after_yuna": {
+    "name": "유나",
+    "text": "*길게 멈춰 있던 침묵 끝에 싸늘한 답이 돌아온다.* 싫다고 했는데도 끝까지 무시했잖아. 지금은 너랑 어떤 말도 섞기 싫어. 다신 연락하지 마.",
+    "choices": [
+      "변명하지 않고 사과한 뒤 대화를 멈춘다.",
+      "오해였다고 해명하려 든다."
+    ]
+  },
+  "forced_violation_day2_yuna_apologize": {
+    "name": "유나",
+    "text": "*잠시 침묵이 흐른 뒤에야 짧은 대답이 돌아온다.* 말로는 다 들었어. 그래도 당장은 더 못 붙어 있겠어. 내일 다시 보자."
+  },
+  "forced_violation_day2_yuna_excuse": {
+    "name": "유나",
+    "text": "*변명에는 더 대꾸하지 않고 선을 긋는다.* 분명히 싫다고 했어. 변명 따위 받아 줄 일 아니야."
+  },
+  "forced_violation_day2_after_dain": {
+    "name": "다인",
+    "text": "*평소의 장난기가 완전히 사라진 채 무거운 침묵 끝에 답이 돌아온다.* 이거 장난 아니야. 내가 싫다는데도 막무가내로 구는 거, 절대 그냥 안 넘어가.",
+    "choices": [
+      "변명하지 않고 사과한 뒤 대화를 멈춘다.",
+      "오해였다고 해명하려 든다."
+    ]
+  },
+  "forced_violation_day2_dain_apologize": {
+    "name": "다인",
+    "text": "*한참 뒤에야 짧게 답을 남긴다.* 알았어. 오늘은 여기까지야. 다음에 다시 얘기할지는 내가 정할게."
+  },
+  "forced_violation_day2_dain_excuse": {
+    "name": "다인",
+    "text": "*싸늘하게 말을 자른다.* 아니, 핑계 대지 마. 내가 싫다고 했는데도 밀어붙인 건 너잖아."
+  },
+  "forced_violation_day2_after_teacher": {
+    "name": "담임선생님",
+    "text": "*단호한 어조로 선을 긋는다.* 방금 네 행동은 명백히 선을 넘었어. 더는 가까이 오지 마. 이 일은 필요한 절차대로 처리할 거야.",
+    "choices": [
+      "변명하지 않고 사과한 뒤 대화를 멈춘다.",
+      "오해였다고 해명하려 든다."
+    ]
+  },
+  "forced_violation_day2_teacher_apologize": {
+    "name": "담임선생님",
+    "text": "*짧게 숨을 고르고 말한다.* 사과는 들었어. 그래도 필요한 절차는 원칙대로 진행할 거야. 더 말하지 마."
+  },
+  "forced_violation_day2_teacher_excuse": {
+    "name": "담임선생님",
+    "text": "*차분하지만 단단하게 말을 끊는다.* 지금은 변명부터 늘어놓을 상황이 아니야. 더 말하지 말고 거리를 둬."
+  },
+  "forced_violation_day2_after_nurse": {
+    "name": "보건선생님",
+    "text": "*얼굴에서 장난기가 순식간에 사라진다.* 지금부터는 거리를 지켜. 방금 일은 그대로 기록하고 학교 쪽에 알릴 거야.",
+    "choices": [
+      "변명하지 않고 사과한 뒤 대화를 멈춘다.",
+      "오해였다고 해명하려 든다."
+    ]
+  },
+  "forced_violation_day2_nurse_apologize": {
+    "name": "보건선생님",
+    "text": "*잠시 뒤 단호히 답한다.* 사과는 들을게. 그래도 공식 기록과 연락은 그대로 진행할 거야. 오늘 대화는 여기까지."
+  },
+  "forced_violation_day2_nurse_excuse": {
+    "name": "보건선생님",
+    "text": "*목소리가 한층 낮아진다.* 오해라고 하면 방금 일이 달라질 것 같아? 내가 싫다고 했는데 무시한 거잖아."
+  },
+  "night2_reply_dain_1_established": {
+    "name": "{name}",
+    "text": "솔직히 오늘 떡볶이 나한테도 꽤 맵긴 했어 ㅋㅋ"
+  },
+  "night2_reply_dain_1_first": {
+    "name": "{name}",
+    "text": "내일 방과후엔 학교 앞 떡볶이도 어때? 대신 난 매운 건 좀 약한데ㅋㅋ"
+  },
+  "night2_reply_yuna_1_established": {
+    "name": "{name}",
+    "text": "네가 빌려준 책 벌써 반쯤 읽었어. 꽤 재밌더라"
+  },
+  "night2_reply_yuna_1_first": {
+    "name": "{name}",
+    "text": "내일 별관 가면 네가 아끼는 책 한 권 빌려줄래? 끝까지 읽어 볼게."
+  },
+  "night2_reply_yuna_1_music_check": {},
+  "night2_reply_yuna_1_music": {
+    "name": "{name}",
+    "text": "참, 아까 별관에서 같이 들은 피아노 곡도 분위기 진짜 좋았어. 다음엔 내 취향 곡도 들려줄게"
+  },
+  "night2_reply_yuna_4_established": {
+    "name": "유나",
+    "text": "아까 같이 들은 재생목록 링크 보냈어. 거기 세 번째 곡도 꼭 들어 봐"
+  },
+  "night2_reply_yuna_4_first": {
+    "name": "유나",
+    "text": "내가 아끼는 재생목록 하나 보낼게. 세 번째 곡부터 들어 봐."
+  },
+  "night2_msg_generic_3_established": {
+    "name": "유나",
+    "text": "내가 빌려준 책, 어디까지 읽었어?"
+  },
+  "night2_msg_generic_3_first": {
+    "name": "유나",
+    "text": "넌 평소에 어떤 책 주로 읽어?"
+  },
+  "night2_reply_dain_react_neg": {
+    "name": "다인",
+    "text": "알겠어. 그냥 자라. *안 읽음 숫자 '1'만 사라지고 더는 답장이 오지 않는다.*"
+  },
+  "night2_reply_seo_react_neg": {
+    "name": "서연",
+    "text": "내일 봐. *답장을 보내자마자 바로 읽음 표시가 뜨고 건조한 인사만 짧게 돌아온다.*"
+  },
+  "night2_reply_yuna_react_neg": {
+    "name": "유나",
+    "text": "...잘 자. *짧은 인사 끝에 말풍선이 거기서 끊긴다.*"
+  },
+  "night2_reply_dain_1_visit": {},
+  "night2_reply_yuna_4_visit": {},
+  "night2_msg_seo_general_route": {},
+  "night2_reply_yuna_2_music": {
+    "name": "유나",
+    "text": "응. 아까 같이 들은 피아노 곡 마음에 들었다니 다행이야. 책도 끝까지 다 읽으면 어땠는지 꼭 얘기해 줘."
+  },
+  "night2_reply_yuna_2_plain": {
+    "name": "유나",
+    "text": "응. 끝까지 다 읽고 나면 어땠는지 꼭 얘기해 줘."
+  }
 }

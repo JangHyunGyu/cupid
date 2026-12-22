@@ -272,7 +272,7 @@
         return;
     }
     var copies = {
-        ko: ['브라우저 업데이트가 필요합니다', '이 브라우저에서는 게임을 실행할 수 없습니다. 브라우저와 기기 운영체제를 최신 버전으로 업데이트해 주세요. 업데이트할 수 없다면 다른 기기에서 접속해 주세요.'],
+        ko: ['브라우저 업데이트가 필요합니다', '이 브라우저에서는 게임을 열 수 없습니다. 브라우저와 기기 운영체제를 최신 버전으로 업데이트해 주세요. 업데이트가 어렵다면 다른 기기에서 접속해 주세요.'],
         en: ['Browser update required', 'This browser cannot run the game. Update your browser and device operating system. If updates are unavailable, open the game on another device.'],
         ja: ['ブラウザの更新が必要です', 'このブラウザではゲームを実行できません。ブラウザと端末のOSを最新バージョンに更新してください。更新できない場合は、別の端末からアクセスしてください。'],
         es: ['Actualiza tu navegador', 'Este navegador no puede ejecutar el juego. Actualiza el navegador y el sistema operativo de tu dispositivo. Si no puedes actualizarlos, abre el juego en otro dispositivo.'],

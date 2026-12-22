@@ -358,7 +358,7 @@ class CharacterRenderer {
         const affinity = this.ui.progress.getAffinity(char.id);
 
         const labels = {
-            ko: { age: '나이', birthday: '생일', height: '키', weight: '몸무게', bust: '신체사이즈', hobby: '취미' },
+            ko: { age: '나이', birthday: '생일', height: '키', weight: '몸무게', bust: '신체 사이즈', hobby: '취미' },
             en: { age: 'Age', birthday: 'Birthday', height: 'Height', weight: 'Weight', bust: 'Measurements', hobby: 'Hobbies' },
             es: { age: 'Edad', birthday: 'Cumpleaños', height: 'Altura', weight: 'Peso', bust: 'Medidas', hobby: 'Pasatiempos' },
             ja: { age: '年齢', birthday: '誕生日', height: '身長', weight: '体重', bust: 'スリーサイズ', hobby: '趣味' },
@@ -492,7 +492,7 @@ class CharacterRenderer {
         if (charId === 'haeun') {
             this.ui.showUnlockPopup({
                 title: L('대화 미해금', 'Chat Locked', 'Chat bloqueado', 'トーク未解放', 'Discussion verrouillée', 'Chat gesperrt', 'Chat bloqueado', '对话未解锁', '對話未解鎖'),
-                message: L('하은을 선택하고 호감도 100으로 하은 엔딩을 보면 대화가 열립니다.',
+                message: L('하은을 선택하고 호감도 100으로 하은 엔딩을 보면 대화가 열려요.',
                     'Choose Haeun and reach her ending with 100 affinity to unlock this chat.',
                     'Elige a Haeun y alcanza su final con 100 de afinidad para desbloquear este chat.',
                     'ハウンを選び、好感度100でエンディングを迎えると会話が解放されます。',

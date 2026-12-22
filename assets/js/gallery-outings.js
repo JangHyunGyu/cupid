@@ -259,8 +259,8 @@
     }
 
     const pickerCopy = {
-        title: { ko: '오늘 어디 갈래', en: 'Where should we go today?', es: '¿Adónde vamos hoy?', ja: '今日はどこにする？', fr: 'Où on va aujourd’hui', de: 'Wohin sollen wir heute gehen?', pt: 'Aonde a gente vai hoje', zh: '今天去哪儿？', 'zh-tw': '今天去哪裡？' },
-        birthday: { ko: '오늘 생일이다', en: 'Today is their birthday', es: 'Hoy es su cumpleaños', ja: '今日は誕生日', fr: 'C’est son anniversaire', de: 'Heute ist ihr Geburtstag', pt: 'Hoje é aniversário', zh: '今天是她的生日', 'zh-tw': '今天是她的生日' },
+        title: { ko: '오늘 어디 갈래?', en: 'Where should we go today?', es: '¿Adónde vamos hoy?', ja: '今日はどこにする？', fr: 'Où on va aujourd’hui', de: 'Wohin sollen wir heute gehen?', pt: 'Aonde a gente vai hoje', zh: '今天去哪儿？', 'zh-tw': '今天去哪裡？' },
+        birthday: { ko: '오늘 생일이야', en: 'Today is their birthday', es: 'Hoy es su cumpleaños', ja: '今日は誕生日', fr: 'C’est son anniversaire', de: 'Heute ist ihr Geburtstag', pt: 'Hoje é aniversário', zh: '今天是她的生日', 'zh-tw': '今天是她的生日' },
         start: { ko: '여기서 보자', en: 'Meet there', es: 'Allí', ja: 'ここで会おう', fr: 'On s’y retrouve', de: 'Dort treffen', pt: 'A gente se encontra lá', zh: '就在那儿见', 'zh-tw': '就在那裡見' }
     };
 

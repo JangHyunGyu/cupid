@@ -252,7 +252,7 @@ class GalleryUI {
         this.showUnlockPopup({
             title: L('표정 미해금', 'Expression Locked', 'Expresión bloqueada', '未解放の表情', 'Expression verrouillée', 'Ausdruck gesperrt', 'Expressão bloqueada', '表情未解锁', '表情未解鎖'),
             message: L(
-                `"${exprName}" 표정을 보려면<br>호감도 ${requiredAffinity} 이상이 필요합니다.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: ${requiredAffinity}</span>`,
+                `"${exprName}" 표정을 보려면<br>호감도 ${requiredAffinity} 이상이 필요해요.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: ${requiredAffinity}</span>`,
                 `To unlock the “${exprName}” expression,<br>reach an affinity of ${requiredAffinity}.<br><br><span class="condition-line">💕 Highest Affinity: ${currentAffinity}</span><span class="condition-line">🎯 Required: ${requiredAffinity}</span>`,
                 `Para desbloquear la expresión «${exprName}»,<br>necesitas ${requiredAffinity} puntos de afinidad.<br><br><span class="condition-line">💕 Afinidad máxima: ${currentAffinity}</span><span class="condition-line">🎯 Nivel requerido: ${requiredAffinity}</span>`,
                 `表情「${exprName}」を解放するには、<br>好感度が${requiredAffinity}以上必要です。<br><br><span class="condition-line">💕 最大好感度：${currentAffinity}</span><span class="condition-line">🎯 必要好感度：${requiredAffinity}</span>`,
@@ -311,7 +311,7 @@ class GalleryUI {
         this.showUnlockPopup({
             title: L('소개 미해금', 'Description Locked', 'Descripción bloqueada', 'プロフィールは未解放です', 'Description verrouillée', 'Beschreibung gesperrt', 'Descrição bloqueada', '介绍未解锁', '介紹未解鎖'),
             message: L(
-                `${char.name}의 전체 소개를 보려면<br>호감도 80이 필요합니다.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: 80</span>`,
+                `${char.name}의 전체 소개를 보려면<br>호감도 80이 필요해요.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: 80</span>`,
                 `To view ${char.name}'s full profile,<br>reach an affinity of 80.<br><br><span class="condition-line">💕 Highest Affinity: ${currentAffinity}</span><span class="condition-line">🎯 Required: 80</span>`,
                 `Para ver el perfil completo de ${char.name},<br>necesitas 80 puntos de afinidad.<br><br><span class="condition-line">💕 Afinidad máxima: ${currentAffinity}</span><span class="condition-line">🎯 Nivel requerido: 80</span>`,
                 `${char.name}のプロフィールをすべて見るには、<br>好感度が80以上必要です。<br><br><span class="condition-line">💕 最大好感度：${currentAffinity}</span><span class="condition-line">🎯 必要好感度：80</span>`,
@@ -340,7 +340,7 @@ class GalleryUI {
             this.showUnlockPopup({
                 title: L('몸무게 미해금', 'Weight Locked', 'Peso bloqueado', '体重は未解放です', 'Poids verrouillé', 'Gewicht gesperrt', 'Peso bloqueado', '体重未解锁', '體重未解鎖'),
                 message: L(
-                    `${charName}의 몸무게를 보려면<br>호감도 80이 필요합니다.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: 80</span>`,
+                    `${charName}의 몸무게를 보려면<br>호감도 80이 필요해요.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: 80</span>`,
                     `To view ${charName}'s weight,<br>reach an affinity of 80.<br><br><span class="condition-line">💕 Highest Affinity: ${currentAffinity}</span><span class="condition-line">🎯 Required: 80</span>`,
                     `Para ver el peso de ${charName},<br>necesitas 80 puntos de afinidad.<br><br><span class="condition-line">💕 Afinidad máxima: ${currentAffinity}</span><span class="condition-line">🎯 Nivel requerido: 80</span>`,
                     `${charName}の体重を見るには、<br>好感度が80以上必要です。<br><br><span class="condition-line">💕 最大好感度：${currentAffinity}</span><span class="condition-line">🎯 必要好感度：80</span>`,
@@ -354,9 +354,9 @@ class GalleryUI {
             });
         } else if (statType === 'bust') {
             this.showUnlockPopup({
-                title: L('신체사이즈 미해금', 'Measurements Locked', 'Medidas bloqueadas', 'スリーサイズは未解放です', 'Mensurations verrouillées', 'Körpermaße gesperrt', 'Medidas bloqueadas', '三围未解锁', '三圍未解鎖'),
+                title: L('신체 사이즈 미해금', 'Measurements Locked', 'Medidas bloqueadas', 'スリーサイズは未解放です', 'Mensurations verrouillées', 'Körpermaße gesperrt', 'Medidas bloqueadas', '三围未解锁', '三圍未解鎖'),
                 message: L(
-                    `${charName}의 신체사이즈를 보려면<br>호감도 100이 필요합니다.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: 100</span>`,
+                    `${charName}의 신체 사이즈를 보려면<br>호감도 100이 필요해요.<br><br><span class="condition-line">💕 최대 호감도: ${currentAffinity}</span><span class="condition-line">🎯 필요 호감도: 100</span>`,
                     `To view ${charName}'s measurements,<br>reach an affinity of 100.<br><br><span class="condition-line">💕 Highest Affinity: ${currentAffinity}</span><span class="condition-line">🎯 Required: 100</span>`,
                     `Para ver las medidas de ${charName},<br>necesitas 100 puntos de afinidad.<br><br><span class="condition-line">💕 Afinidad máxima: ${currentAffinity}</span><span class="condition-line">🎯 Nivel requerido: 100</span>`,
                     `${charName}のスリーサイズを見るには、<br>好感度が100以上必要です。<br><br><span class="condition-line">💕 最大好感度：${currentAffinity}</span><span class="condition-line">🎯 必要好感度：100</span>`,

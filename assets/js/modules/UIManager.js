@@ -199,7 +199,7 @@ class UIManager {
                             const remBtn = document.createElement('button');
                             remBtn.id = 'remove-image-btn';
                             remBtn.type = 'button';
-                            remBtn.title = { es: 'Eliminar imagen', ja: '画像を削除', en: 'Remove image', fr: 'Supprimer l\'image', de: 'Bild entfernen', pt: 'Remover imagem', zh: '移除图片' , 'zh-tw': '移除圖片' }[(window.GAME_LANG || document.documentElement.lang)] || '미리보기 제거';
+                            remBtn.title = { es: 'Eliminar imagen', ja: '画像を削除', en: 'Remove image', fr: 'Supprimer l\'image', de: 'Bild entfernen', pt: 'Remover imagem', zh: '移除图片' , 'zh-tw': '移除圖片' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 제거';
                             remBtn.textContent = '×';
                             previewDiv.appendChild(remBtn);
 
@@ -402,7 +402,7 @@ class UIManager {
             return;
         }
         if (file.size > 50 * 1024 * 1024) {
-            alert({ es: 'La imagen supera el límite de 50 MB.', ja: '画像サイズが50MBを超えています。', en: 'The image exceeds the 50 MB limit.', fr: "L’image dépasse la limite de 50 Mo.", de: 'Das Bild überschreitet das Limit von 50 MB.', pt: 'A imagem excede o limite de 50 MB.', zh: '图片超过了50 MB的限制。' , 'zh-tw': '圖片超過了50 MB的限制。' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지 크기가 50MB를 초과합니다.');
+            alert({ es: 'La imagen supera el límite de 50 MB.', ja: '画像サイズが50MBを超えています。', en: 'The image exceeds the 50 MB limit.', fr: "L’image dépasse la limite de 50 Mo.", de: 'Das Bild überschreitet das Limit von 50 MB.', pt: 'A imagem excede o limite de 50 MB.', zh: '图片超过了50 MB的限制。' , 'zh-tw': '圖片超過了50 MB的限制。' }[(window.GAME_LANG || document.documentElement.lang)] || '이미지가 50MB를 넘습니다.');
             return;
         }
 

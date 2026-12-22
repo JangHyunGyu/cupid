@@ -2062,7 +2062,7 @@ function optimizeImageHistory(messages, recentCount = 5) {
     const r2ImageRegex = /https?:\/\/[^\s]+\.(?:jpg|jpeg|png|gif|webp)(?:\?[^\s]*)?/i;
     const lang = window.GAME_LANG || document.documentElement.lang || 'ko';
     const placeholder = {
-        ko: '[첨부 이미지: 현재 텍스트 모델은 이미지 픽셀을 직접 읽을 수 없습니다. 유저의 텍스트와 대화 맥락에만 근거해 반응하세요.]',
+        ko: '[첨부 이미지: 현재 텍스트 모델은 이미지 픽셀을 직접 읽을 수 없습니다. 사용자의 텍스트와 대화 맥락만 보고 반응하세요.]',
         en: '[Image attachment: the current text model cannot inspect image pixels directly. Respond using only the user text and conversation context.]',
         es: '[Imagen adjunta: el modelo de texto actual no puede analizar directamente los píxeles de la imagen. Responde basándote únicamente en el texto del usuario y el contexto de la conversación.]',
         ja: '[画像添付：現在のテキストモデルは画像そのものを読み取れません。ユーザーの文章と会話の文脈だけをもとに返答してください。]',
