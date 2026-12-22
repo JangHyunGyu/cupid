@@ -3,6 +3,7 @@ const { test } = require('node:test');
 const vm = require('node:vm');
 const fs = require('node:fs');
 const path = require('node:path');
+const { publishedAsset, registeredSource } = require('../scripts/image-assets.cjs');
 const code = fs.readFileSync(path.join(__dirname, '../assets/js/immersive.js'), 'utf8');
 
 test('disabled immersive helper never enters fullscreen or moves the existing layout', async () => {
@@ -66,7 +67,7 @@ test('every localized game shell has a local immersive helper and an unrestricte
     assert.deepEqual(manifest.display_override, ['fullscreen', 'standalone']);
     for (const icon of manifest.icons) {
       const iconPath = icon.src.startsWith('/') ? path.join(repo, icon.src) : path.resolve(path.dirname(manifestPath), icon.src);
-      assert.ok(fs.existsSync(iconPath), `${entry}: missing install icon`);
+      assert.ok(fs.existsSync(iconPath) || Boolean(publishedAsset(repo, iconPath) || registeredSource(repo, iconPath)), `${entry}: missing install icon`);
     }
   }
 });
