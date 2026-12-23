@@ -17,6 +17,10 @@ module.exports = defineConfig({
         browserName: 'chromium',
         locale: 'ko-KR',
         serviceWorkers: 'block',
+        // 모킹에서 빠진 요청의 운영 서버 도달 차단, 로컬 테스트 서버만 허용
+        launchOptions: {
+            args: ['--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost']
+        },
         trace: 'retain-on-failure'
     },
     webServer: {

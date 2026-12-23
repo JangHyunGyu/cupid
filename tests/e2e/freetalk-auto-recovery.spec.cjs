@@ -12,7 +12,6 @@ for (const surface of ['single', 'group', 'gallery']) for (const lang of ['ko', 
         await page.route('**/*', async route => {
             const request = route.request();
             const url = new URL(request.url());
-            if (url.hostname !== '127.0.0.1' && url.hostname !== 'localhost') return route.continue();
             if (request.method() !== 'POST') return route.continue();
             let body = {};
             try { body = request.postDataJSON() || {}; } catch (_) { body = {}; }

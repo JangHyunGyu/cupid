@@ -407,9 +407,17 @@ class UIManager {
         }
 
         const uploadVersion = ++this._imageUploadVersion;
+        // 읽기·디코딩 실패 안내, 먼저 첨부한 이미지는 유지
+        const handleOpenError = () => {
+            if (this._imageUploadVersion !== uploadVersion) return;
+            this._setImageUploadState(false);
+            alert({ es: 'No se pudo abrir esta imagen.', ja: 'この画像を開けませんでした。', en: 'This image could not be opened.', fr: 'Impossible d’ouvrir cette image.', de: 'Dieses Bild konnte nicht geöffnet werden.', pt: 'Não foi possível abrir esta imagem.', zh: '无法打开这张图片。', 'zh-tw': '無法開啟這張圖片。' }[(window.GAME_LANG || document.documentElement.lang)] || '이 이미지를 열 수 없습니다.');
+        };
         const reader = new FileReader();
+        reader.onerror = handleOpenError;
         reader.onload = (e) => {
             const img = new Image();
+            img.onerror = handleOpenError;
             img.onload = () => {
                 // 이미지 리사이징 (최대 1024px)
                 const canvas = document.createElement('canvas');

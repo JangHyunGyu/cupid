@@ -326,12 +326,15 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
             };
 
             // 포커스가 빠져나가면 다시 잡아주기 (사용자 편의)
-            // 단, 확인 버튼 클릭으로 포커스 이동한 경우는 제외
+            // 단, 다른 조작 요소로 이동했거나 모달이 열린 경우는 제외
             this.uiManager.playerNameInput.onblur = (e) => {
-                if (e.relatedTarget === this.uiManager.nameConfirmBtn) return;
-                if (this.uiManager.nameInputContainer.style.display === 'block') {
-                    setTimeout(() => this.uiManager.playerNameInput.focus(), 10);
-                }
+                if (e.relatedTarget) return;
+                setTimeout(() => {
+                    if (this.uiManager.nameInputContainer.style.display !== 'block') return;
+                    const modalOpen = Array.from(document.querySelectorAll('.modal-overlay'))
+                        .some(modal => window.getComputedStyle(modal).display !== 'none');
+                    if (!modalOpen) this.uiManager.playerNameInput.focus();
+                }, 10);
             };
         }
     }

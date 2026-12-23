@@ -6,7 +6,7 @@
 const { test, expect } = require('@playwright/test');
 const { installAffinitySeeder } = require('./helpers/affinity-seed.cjs');
 
-const API_HOST = /chatbot-api\.[^/]+\.workers\.dev/;
+const API_HOST = /^https:\/\/(?:chatbot-api|avatar)\.archerlab\.dev\//;
 const CASES = {
     ko: { page: '/game.html', appId: 'cupid', input: '오늘 수업 많이 힘들었지? 매점에서 네가 좋아하는 우유 사 왔어.', reply: '어? 고마워. 마침 목말랐는데, 이거 어떻게 알았어?' },
     en: { page: '/game-en.html', appId: 'cupid-en', input: 'Long morning, huh? I grabbed you the milk you like from the shop.', reply: 'Oh, thank you. I was thirsty, actually. How did you know?' },

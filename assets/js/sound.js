@@ -441,6 +441,17 @@ class SoundManager {
     }
 
     /**
+     * 현재 곡·재생 대기 곡·keepPath를 뺀 BGM 디코딩 버퍼 해제
+     * 곡당 수십 MB라 계속 쌓이면 메모리 부족, 페이드 아웃 중인 노드는 자체 참조로 재생 유지
+     */
+    _releaseUnusedBgmBuffers(keepPath = '') {
+        const keep = [this.currentBgmPath, this._pendingPlay && this._pendingPlay.path, keepPath];
+        for (const key of Object.keys(this._bufferCache)) {
+            if (key.includes('/audio/bgm/') && !keep.includes(key)) delete this._bufferCache[key];
+        }
+    }
+
+    /**
      * BGM 재생 요청
      */
     async playBgm(path, loop = true, force = false) { var __oc3;
@@ -481,7 +492,10 @@ class SoundManager {
         if (!buffer) return;
 
         // 다운로드 중 다른 곡으로 전환된 경우 무시
-        if (this.currentBgmPath !== path) return;
+        if (this.currentBgmPath !== path) {
+            this._releaseUnusedBgmBuffers();
+            return;
+        }
 
         // AudioContext가 잠금 상태면 대기
         if (!this._unlocked) {
@@ -548,6 +562,7 @@ class SoundManager {
                 }
             };
         }
+        this._releaseUnusedBgmBuffers();
     }
 
     /**

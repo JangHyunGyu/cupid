@@ -73,3 +73,80 @@ test('versioned backgrounds use lossless WebP and retain a successfully loaded P
     await page.evaluate(() => gameEngine.sceneRenderer.setBackground('assets/images/background/missing-test-background.png'));
     expect(await page.locator('#background-layer').evaluate(el => el.style.backgroundImage)).toBe(fallback);
 });
+
+test('settings opened on the name-entry scene keep keyboard focus', async ({ page }) => {
+    await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1' ? route.fallback() : route.abort());
+    await page.goto('/game.html');
+    await page.waitForFunction(() => window.gameEngine?.sceneRenderer && !window.gameEngine._isRendering);
+    const active = () => page.evaluate(() => document.activeElement.id);
+    await page.evaluate(() => {
+        gameEngine.uiManager.nameInputContainer.style.display = 'block';
+        gameEngine.uiManager.playerNameInput.focus();
+    });
+    expect(await active()).toBe('player-name-input');
+    // 빈 곳을 눌러 포커스가 풀리면 이름 칸으로 복귀
+    await page.evaluate(() => document.activeElement.blur());
+    await expect.poll(active).toBe('player-name-input');
+
+    await page.evaluate(() => openSettingsModal());
+    await page.evaluate(() => document.activeElement.blur());
+    await page.waitForTimeout(100);
+    expect(await active()).not.toBe('player-name-input');
+    await page.evaluate(() => gameEngine.uiManager.playerNameInput.focus());
+    for (const id of ['affinityToggle', 'bgmVolume', 'sfxVolume']) {
+        await page.evaluate(id => document.getElementById(id).focus(), id);
+        await page.waitForTimeout(100);
+        expect(await active()).toBe(id);
+    }
+    const before = await page.locator('#bgmVolume').inputValue();
+    await page.locator('#bgmVolume').press('ArrowRight');
+    expect(Number(await page.locator('#bgmVolume').inputValue())).toBeGreaterThan(Number(before));
+});
+
+for (const [lang, message] of Object.entries({
+    ko: '이 이미지를 열 수 없습니다.', en: 'This image could not be opened.', es: 'No se pudo abrir esta imagen.',
+    ja: 'この画像を開けませんでした。', fr: 'Impossible d’ouvrir cette image.', de: 'Dieses Bild konnte nicht geöffnet werden.',
+    pt: 'Não foi possível abrir esta imagem.', zh: '无法打开这张图片。', 'zh-tw': '無法開啟這張圖片。'
+})) {
+    test(`${lang}: an undecodable image shows a message and keeps the staged image`, async ({ page }) => {
+        const dialogs = [];
+        page.on('dialog', dialog => { dialogs.push(dialog.message()); return dialog.accept(); });
+        const upload = target => page.evaluate(target => {
+            const owner = target === 'game' ? gameEngine.uiManager : galleryFreeTalk;
+            owner.stagedImage = 'data:image/png;base64,kept';
+            const file = new File(['not an image'], 'photo.heic', { type: 'image/heic' });
+            if (target === 'game') owner.handleImageUpload(file); else owner._handleImageUpload(file);
+        }, target);
+        const staged = target => page.evaluate(target => (target === 'game' ? gameEngine.uiManager : galleryFreeTalk).stagedImage, target);
+
+        await gallery(page, lang);
+        await page.waitForFunction(() => window.galleryFreeTalk);
+        await upload('gallery');
+        await expect.poll(() => dialogs).toEqual([message]);
+        expect(await staged('gallery')).toBe('data:image/png;base64,kept');
+
+        await page.goto(`/game${lang === 'ko' ? '' : '-' + lang}.html`);
+        await page.waitForFunction(() => window.gameEngine?.sceneRenderer && !window.gameEngine._isRendering);
+        await upload('game');
+        await expect.poll(() => dialogs).toEqual([message, message]);
+        expect(await staged('game')).toBe('data:image/png;base64,kept');
+    });
+}
+
+for (const lang of ['fr', 'pt']) {
+    test(`${lang}: gallery tab labels fit their buttons on narrow phones`, async ({ page }) => {
+        await gallery(page, lang);
+        for (const width of [320, 360, 375, 414, 480]) {
+            await page.setViewportSize({ width, height: 740 });
+            const result = await page.evaluate(() => ({
+                spill: [...document.querySelectorAll('.tab-btn')].filter(tab => {
+                    const range = document.createRange(); range.selectNodeContents(tab);
+                    return range.getBoundingClientRect().width > tab.getBoundingClientRect().width;
+                }).map(tab => tab.textContent.trim()),
+                page: document.documentElement.scrollWidth - innerWidth,
+                bar: (bar => bar.scrollWidth - bar.clientWidth)(document.querySelector('.tab-btn').parentElement)
+            }));
+            expect(result, `${width}px`).toEqual({ spill: [], page: 0, bar: 0 });
+        }
+    });
+}

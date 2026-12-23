@@ -1671,6 +1671,16 @@ body::before {
         letter-spacing: 0.2px;
     }
 
+    /* 긴 프랑스어·포르투갈어 탭 이름, 글자 폭에 맞춘 버튼 너비 */
+    html[lang='fr'] .tab-btn,
+    html[lang='pt'] .tab-btn {
+        flex-basis: auto;
+        min-width: min-content;
+        padding-inline: 2px;
+        font-size: 0.64rem;
+        letter-spacing: 0;
+    }
+
     .ending-grid {
         grid-template-columns: 1fr;
         gap: 10px;

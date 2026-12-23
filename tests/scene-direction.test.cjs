@@ -168,3 +168,42 @@ test('BGM recovery skips reporting pure transport drops while still reporting HT
  assert.equal(reported.length, 2);
  assert.equal(reported[1].message, 'HTTP 404');
 });
+
+test('played BGM buffers are released while current, pending and SFX buffers stay cached',async()=>{
+ const h=soundHarness();const bgm=name=>`assets/audio/bgm/${name}.mp3`;
+ h.sound._fetchAudioArrayBuffer=async path=>path;
+ h.context.decodeAudioData=async path=>({path,duration:1});
+ const cached=()=>Object.keys(h.sound._bufferCache).sort();
+ await h.sound._loadBuffer('assets/audio/sfx/click.mp3');h.sound._createSoundscapeBuffer('door');
+ for(const name of ['daily','date','night1'])await h.sound.playBgm(bgm(name));
+ assert.deepEqual(cached(),[bgm('night1'),'assets/audio/sfx/click.mp3','synth:door']);
+ assert.equal(h.nodes.at(-1).buffer.path,bgm('night1'));
+
+ // 연속 전환으로 재생되지 못한 곡도 해제
+ await Promise.all(['daily','date','morning'].map(name=>h.sound.playBgm(bgm(name))));
+ assert.deepEqual(cached(),[bgm('morning'),'assets/audio/sfx/click.mp3','synth:door']);
+ assert.equal(h.nodes.at(-1).buffer.path,bgm('morning'));
+
+ // 사용자 입력 대기 중인 곡 유지, 해제된 곡은 다시 디코딩해 재생
+ h.sound._unlocked=false;await h.sound.playBgm(bgm('daily'));
+ h.sound._releaseUnusedBgmBuffers();
+ assert.ok(h.sound._bufferCache[bgm('daily')]);
+ h.sound._unlocked=true;h.sound._startPlayback(bgm('daily'),true);
+ assert.equal(h.nodes.at(-1).buffer.path,bgm('daily'));
+ assert.deepEqual(cached(),[bgm('daily'),'assets/audio/sfx/click.mp3','synth:door']);
+});
+
+test('gallery music room keeps only the selected BGM buffer',async()=>{
+ const h=soundHarness();const bgm=name=>`assets/audio/bgm/${name}.mp3`;
+ h.sound._fetchAudioArrayBuffer=async path=>path;
+ h.context.decodeAudioData=async path=>({path,duration:1});
+ const ctx=vm.createContext({window:{CupidStorage:{getItem:()=>null},soundManager:h.sound},soundManager:h.sound,console,document:{getElementById:()=>null}});
+ vm.runInContext(read('assets/js/gallery-ui-music.js'),ctx);
+ const music=new ctx.window.MusicRenderer({lang:'ko'});
+ for(const name of ['intro','daily','date'])await music.play(name,bgm(name));
+ assert.deepEqual(Object.keys(h.sound._bufferCache),[bgm('date')]);
+ assert.equal(music._sourceNode.buffer.path,bgm('date'));
+ await Promise.all(['intro','daily'].map(name=>music.play(name,bgm(name))));
+ assert.deepEqual(Object.keys(h.sound._bufferCache),[bgm('daily')]);
+ assert.equal(music._sourceNode.buffer.path,bgm('daily'));
+});

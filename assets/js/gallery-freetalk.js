@@ -2598,9 +2598,27 @@ window.saveCupidChatLog({
         }
 
         const uploadVersion = ++this._imageUploadVersion;
+        // 읽기·디코딩 실패 안내, 먼저 첨부한 이미지는 유지
+        const handleOpenError = () => {
+            if (this._imageUploadVersion !== uploadVersion) return;
+            this._setImageUploadState(false);
+            alert(this._L(
+                '이 이미지를 열 수 없습니다.',
+                'This image could not be opened.',
+                'No se pudo abrir esta imagen.',
+                'この画像を開けませんでした。',
+                'Impossible d’ouvrir cette image.',
+                'Dieses Bild konnte nicht geöffnet werden.',
+                'Não foi possível abrir esta imagem.',
+                '无法打开这张图片。',
+                '無法開啟這張圖片。'
+            ));
+        };
         const reader = new FileReader();
+        reader.onerror = handleOpenError;
         reader.onload = (e) => {
             const img = new Image();
+            img.onerror = handleOpenError;
             img.onload = () => {
                 const canvas = document.createElement('canvas');
                 let w = img.width, h = img.height;

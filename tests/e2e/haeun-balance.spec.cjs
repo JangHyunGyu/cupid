@@ -22,7 +22,7 @@ async function installAiMock(page, handler) {
         if (request.method() !== 'POST' || isMediaFixtureRequest(request)) return route.continue();
         const url = new URL(request.url());
         if (url.hostname !== '127.0.0.1' && url.hostname !== 'localhost' && url.pathname !== '/api/ai') {
-            return route.continue();
+            return route.fulfill({ json: { ok: true } });
         }
         let body = {};
         try { body = request.postDataJSON() || {}; } catch (_) { return route.continue(); }

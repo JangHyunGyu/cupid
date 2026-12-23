@@ -164,6 +164,7 @@ class MusicRenderer {
         this.stop();
 
         this.currentBgmId = id;
+        this.currentBgmFile = file;
 
         // soundManager의 버퍼 캐시 활용 (이미 다운로드된 파일 재사용)
         if (window.soundManager && window.soundManager._loadBuffer) {
@@ -171,6 +172,8 @@ class MusicRenderer {
                 const ctx = window.soundManager ? soundManager._ensureAudioContext() : null;
                 if (ctx) {
                     const buffer = window.soundManager ? await soundManager._loadBuffer(file) : null;
+                    // 지금 고른 곡만 남기고 이전 곡의 디코딩 버퍼 해제
+                    window.soundManager._releaseUnusedBgmBuffers(this.currentBgmFile);
                     if (this.currentBgmId !== id) return;
                     if (buffer) {
                         const source = ctx.createBufferSource();
@@ -223,6 +226,7 @@ class MusicRenderer {
             this.audio = null;
         }
         this.currentBgmId = null;
+        this.currentBgmFile = null;
     }
 
     /**
