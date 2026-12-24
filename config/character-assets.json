@@ -1715,8 +1715,8 @@
             "assets/images/characters/dain_scared.png",
             "assets/characters/dain/expressions/scared/01/sprite.png"
           ],
-          "sha256": "fbf070a695d3ddf4e0ec7002dddefdb0064573fc36e25b2c0e847987fd3f6a29",
-          "bytes": 755968
+          "sha256": "5a29ce2771e797dd2a0687a950bdcac2301f7ebd9774f923349d3252f2774992",
+          "bytes": 2065032
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/scared/01/sprite.webp",
@@ -1724,8 +1724,8 @@
             "assets/images/characters/dain_scared.webp",
             "assets/characters/dain/expressions/scared/01/sprite.webp"
           ],
-          "sha256": "dbab95d0ac55ec3fbfea8e19546754747f982824fda6e800529abdec9d1fa9f1",
-          "bytes": 112939
+          "sha256": "cf60343a43385d8833fc84593fb0abbb2b5c762b123e7e1ee4a2cb9d58e7be5c",
+          "bytes": 297173
         }
       }
     },
@@ -2012,8 +2012,8 @@
             "assets/images/characters/dain_sob.png",
             "assets/characters/dain/expressions/sob/01/sprite.png"
           ],
-          "sha256": "365328fb0b1da6278bfcd4d0d2874833901d1a9e7fdde174a8d9c0b06ad6dc1b",
-          "bytes": 852457
+          "sha256": "c8954074914441dbd545643a180bf2f0e1e8e462ddf893ffa855b955e514799d",
+          "bytes": 2096268
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/sob/01/sprite.webp",
@@ -2021,8 +2021,8 @@
             "assets/images/characters/dain_sob.webp",
             "assets/characters/dain/expressions/sob/01/sprite.webp"
           ],
-          "sha256": "c0c172fc3983c0faa6d3de7550669c15304a2bd38d835e9253cd62c819f73b70",
-          "bytes": 121135
+          "sha256": "bc0cc79e924619a5015e04487e988d83dfa842dc57a57fdf0106d073444d9ef3",
+          "bytes": 306069
         }
       }
     },
@@ -8580,8 +8580,8 @@
             "assets/images/characters/nurse_climax_08.png",
             "assets/characters/nurse/expressions/climax/08/sprite.png"
           ],
-          "bytes": 3164803,
-          "sha256": "1e8589d192d2b943dc16c64026e283fd5c462fef117cdaab920343a574131b72"
+          "bytes": 4356314,
+          "sha256": "512d578f85f7523ea9fc0b38d6c7b97483c79eac8d7b1f5db45238d15aa73344"
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/climax/08/sprite.webp",
@@ -8589,8 +8589,8 @@
             "assets/images/characters/nurse_climax_08.webp",
             "assets/characters/nurse/expressions/climax/08/sprite.webp"
           ],
-          "bytes": 331759,
-          "sha256": "ff00a05f8f77de1a86c9d82228b520f6370eeb1a8c2cb68171a5da9f7acb3e81"
+          "bytes": 508633,
+          "sha256": "9743cd33176ae21433cbab9e74884178f2f506948c8e15430dab3075f527e8e5"
         }
       }
     },
@@ -9228,8 +9228,8 @@
             "assets/images/characters/nurse_furious.png",
             "assets/characters/nurse/expressions/furious/01/sprite.png"
           ],
-          "sha256": "d64a5a6c57aedf78c9ebe3ef5b393241e85fb5f49d0aee7ec5d8a128791864b3",
-          "bytes": 1181825
+          "sha256": "ffc103cd61473ca0e7d803261a39f3b888df1437535fbda0de239c088f2a2dec",
+          "bytes": 2436556
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/furious/01/sprite.webp",
@@ -9237,8 +9237,8 @@
             "assets/images/characters/nurse_furious.webp",
             "assets/characters/nurse/expressions/furious/01/sprite.webp"
           ],
-          "sha256": "15b56477cb79b11ed09ca9acdd825882564697e1054863602e16f0062b68d3ae",
-          "bytes": 137635
+          "sha256": "04e77e5f767c0ebe892bfb42ee15f6b825b4539da261ad77e5d5e753435d12bf",
+          "bytes": 333267
         }
       }
     },
@@ -9606,8 +9606,8 @@
             "assets/images/characters/nurse_pleading.png",
             "assets/characters/nurse/expressions/pleading/01/sprite.png"
           ],
-          "sha256": "04a15397c20b9954322ab96aacef1d442a67bd07696582a60fa7af1eba018bf5",
-          "bytes": 1195819
+          "sha256": "ce5ea94e89b1390c7de7c4ad26569041cf54b6b28f821d17ed6ca764fa8758da",
+          "bytes": 2299607
         },
         "sprite.webp": {
           "source": "assets/characters/nurse/expressions/pleading/01/sprite.webp",
@@ -9615,8 +9615,8 @@
             "assets/images/characters/nurse_pleading.webp",
             "assets/characters/nurse/expressions/pleading/01/sprite.webp"
           ],
-          "sha256": "99caa72d3dad5e3e591a7bd263afac95c55fbbd472e3cae26e497b6388abd52c",
-          "bytes": 155051
+          "sha256": "cb40de10c5eadc1775a5f04c74a56fd3f0956571fb3310132597438513e3b480",
+          "bytes": 308403
         }
       }
     },
@@ -16902,8 +16902,8 @@
             "assets/images/characters/teacher_scared.png",
             "assets/characters/teacher/expressions/scared/01/sprite.png"
           ],
-          "sha256": "ae12d3da853ea898f0ff00c860ce901b51aac4f0d900fb65c439bd44e1d8e427",
-          "bytes": 880592
+          "sha256": "a4dcf3278cb027cef78aca149ad8c3b3a868560edda50732ce2801452c4bddf1",
+          "bytes": 2163992
         },
         "sprite.webp": {
           "source": "assets/characters/teacher/expressions/scared/01/sprite.webp",
@@ -16911,8 +16911,8 @@
             "assets/images/characters/teacher_scared.webp",
             "assets/characters/teacher/expressions/scared/01/sprite.webp"
           ],
-          "sha256": "64975d9db1ffe18b79b7a3f92f319493ef5a9be2a1255c27eb746d394bd24844",
-          "bytes": 120685
+          "sha256": "38e486f82a1e717fa80ff5bce341c906c305de72b709b63e4f770564b7e39fa5",
+          "bytes": 287773
         }
       }
     },
@@ -19494,8 +19494,8 @@
             "assets/images/characters/yuna_shy.png",
             "assets/characters/yuna/expressions/shy/01/sprite.png"
           ],
-          "sha256": "d462c28deaa40a5fe8641156f7251a7645cd18bb8e390d4a5c6474772d5fee9c",
-          "bytes": 1210891
+          "sha256": "edeeab4e19045d6930a91d22967bcb42b0dc6ea829310a5e861581c751dd78c4",
+          "bytes": 2037744
         },
         "sprite.webp": {
           "source": "assets/characters/yuna/expressions/shy/01/sprite.webp",
@@ -19503,8 +19503,8 @@
             "assets/images/characters/yuna_shy.webp",
             "assets/characters/yuna/expressions/shy/01/sprite.webp"
           ],
-          "sha256": "a104ca9dd85dba858d65f80aa3cfdb2b469a45e62c00934439e61236e447d772",
-          "bytes": 152119
+          "sha256": "c8e5763153ed084e2211ef0fb8fb82a4560b2674086198d4b38798035e6c46a6",
+          "bytes": 308921
         }
       }
     },
