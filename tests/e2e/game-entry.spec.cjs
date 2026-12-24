@@ -96,7 +96,7 @@ test('four-choice affinity scene renders all options and applies a trap penalty'
     await expect(choices).toHaveClass([/choice-ready/, /choice-ready/, /choice-ready/, /choice-ready/]);
 
     const trapChoice = page.getByRole('button', {
-        name: '정성까지 들였는데 한 입만 먹어줄게',
+        name: '정성을 봐서 한 입만 먹어 줄게',
         exact: true
     });
     await expect(trapChoice).toBeVisible();

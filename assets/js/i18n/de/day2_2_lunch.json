@@ -180,7 +180,7 @@
     },
     "lunch2_dain_1_check": {
         "name": "{name}",
-        "text": "*Ich passe mich Dains lebhaftem Schritt an und gehe hinunter zum Schulkiosk im Keller.*"
+        "text": "*Ich passe mich Dains lebhaftem Schritt an und gehe hinunter zum Schulkiosk im Erdgeschoss.*"
     },
     "lunch2_dain_1b": {
         "name": "{name}",
@@ -245,7 +245,7 @@
     },
     "lunch2_dain_5b": {
         "name": "{name}",
-        "text": "*Selbst mit Kampfgeschrei verliert Dain beim Schere-Stein-Papier schon wieder sang- und klanglos.*"
+        "text": "*Selbst mit Kampfgeschrei verliert Dain beim Schere-Stein-Papier sang- und klanglos.*"
     },
     "lunch2_dain_6": {
         "name": "Dain",
@@ -298,7 +298,7 @@
     },
     "lunch2_dain_c3_2": {
         "name": "Dain",
-        "text": "Du hast doch gesagt, vom Brötchen wird dir der Hals trocken! Nimm schon! *Als wollte sie ihre roten Wangen verbergen, zerknüllt sie fest die leere Brötchentüte.*"
+        "text": "Nur Brötchen, da bleibt dir doch alles im Hals stecken! Nimm schon! *Als wollte sie ihre roten Wangen verbergen, zerknüllt sie fest die leere Brötchentüte.*"
     },
     "lunch2_dain_end": {
         "name": "{name}",

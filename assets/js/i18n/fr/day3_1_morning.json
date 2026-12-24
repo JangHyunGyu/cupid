@@ -272,7 +272,7 @@
     },
     "hidden_homeroom_d3_choice": {
         "name": "{name}",
-        "text": "*Tout près, avec rien que le bureau entre nous. La paume refermée sur le bord du manuscrit, la professeure principale regarde mes lèvres.*",
+        "text": "*Nous sommes face à face, le bureau entre nous. La professeure principale tient le bord du manuscrit et attend que je parle.*",
         "choices": [
             "J'ai vu que c'est un manuscrit. — Vous écrivez un roman ?",
             "Pardon, je n'ai rien vu.",

@@ -272,7 +272,7 @@
     },
     "hidden_homeroom_d3_choice": {
         "name": "{name}",
-        "text": "*Pouca distância, só a mesa entre nós. A professora segura a ponta do manuscrito na palma e olha para os meus lábios.*",
+        "text": "*Ficamos frente a frente, com a mesa entre nós. A professora segura a ponta do manuscrito e espera que eu fale.*",
         "choices": [
             "Eu vi que é folha de redação. — A senhora tá escrevendo um romance?",
             "Desculpa, não vi nada.",

@@ -272,7 +272,7 @@
     },
     "hidden_homeroom_d3_choice": {
         "name": "{name}",
-        "text": "*Nahe, nur ein Pult zwischen uns. Die Klassenlehrerin umschließt das Ende des Manuskripts mit der Handfläche und sieht auf meine Lippen.*",
+        "text": "*Wir stehen uns am Pult gegenüber. Die Klassenlehrerin hält den Rand des Manuskripts fest und wartet darauf, dass ich etwas sage.*",
         "choices": [
             "Ich habe das Manuskriptpapier gesehen. Schreiben Sie einen Roman?",
             "Entschuldigung, ich hab nichts gesehen.",

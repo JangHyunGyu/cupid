@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*En el aula vacía después de clase, mientras recojo mi mochila y enciendo el móvil bloqueado, aparecen uno tras otro nombres conocidos en el chat grupal de mi antiguo instituto.*"
+        "text": "*Me detengo frente a un aula vacía y abro el chat grupal. Aparecen uno tras otro nombres conocidos.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -227,7 +227,7 @@
     },
     "after_homeroom_ok_b": {
         "name": "{name}",
-        "text": "*La profesora gira hacia mí el último papel del traslado que queda sobre su escritorio.* Solo falta tu firma de confirmación aquí. Si alguna vez te atascas con algo, pásate por la sala de profesores cuando quieras."
+        "text": "*La profesora gira hacia mí el último papel del traslado. Dice que solo falta mi firma y que, si me atasco con algo, pase por la sala de profesores cuando quiera.*"
     },
     "after_homeroom_ok_3": {},
     "after_homeroom_ok_4": {},

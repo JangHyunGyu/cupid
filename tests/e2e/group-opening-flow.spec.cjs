@@ -186,7 +186,7 @@ test('morning5_counteroffer_group_talk and day5_haeun_seoyeon_group_talk play di
     });
     await page.waitForFunction(() => window.gameEngine.freeTalkSystem._groupAdvanceResolver);
     expect(await page.locator('#name-tag').textContent()).toContain('담임선생님');
-    expect(await page.locator('#message').textContent()).toContain('귀가 확인 알림');
+    expect(await page.locator('#message').textContent()).toContain('귀가 확인이 안 올라와서');
     await page.locator('#dialogue-box').click();
     await page.evaluate(() => window.__staffCounterofferPromise);
     expect(await page.locator('#name-tag').textContent()).toContain('다인');

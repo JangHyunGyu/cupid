@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*Na sala vazia depois da aula, enquanto arrumo a mochila e ligo a tela do celular bloqueado, nomes familiares vão surgindo um atrás do outro no grupo da antiga escola.*"
+        "text": "*Paro em frente a uma sala vazia e abro o grupo. Nomes familiares vão surgindo um atrás do outro.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -227,7 +227,7 @@
     },
     "after_homeroom_ok_b": {
         "name": "{name}",
-        "text": "*A professora vira na minha direção a última folha da transferência sobre a mesa.* Só falta sua assinatura de confirmação aqui. Se travar em alguma coisa, apareça na sala dos professores quando quiser."
+        "text": "*A professora vira na minha direção a última folha da transferência. Diz que só falta a minha assinatura e que, se eu travar em alguma coisa, posso aparecer na sala dos professores quando quiser.*"
     },
     "after_homeroom_ok_3": {},
     "after_homeroom_ok_4": {},

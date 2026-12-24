@@ -481,8 +481,8 @@ test('audited trap copy follows the selected intent into a matching reaction', (
     assert.equal(scenes.lunch2_yuna_trap_compare.next, 'lunch2_yuna_trap_bridge');
     assert.equal(scenes.lunch2_yuna_trap_exclusive.next, 'lunch2_yuna_trap_bridge');
     assert.equal(scenes.lunch2_yuna_trap_bridge.next, 'lunch2_yuna_end');
-    assert.match(korean.lunch2_yuna_trap_compare.text, /가볍게 비교할 대상이 아니야/);
-    assert.match(korean.lunch2_yuna_trap_exclusive.text, /내가 직접 정해/);
+    assert.match(korean.lunch2_yuna_trap_compare.text, /그렇게 쉽게 비교하지 마/);
+    assert.match(korean.lunch2_yuna_trap_exclusive.text, /얘기할지는 내가 정해/);
 
     for (const [sceneId, character, flag] of [
         ['confess_seo_choice', 'Seoyeon', 'postponed_seoyeon'],
@@ -513,7 +513,7 @@ test('two-option screens retain their original response and add the trap as a th
         ['hidden_homeroom_d4_cafe_choice', { Teacher: 4 }, '문예부 애들한테도 전부 보여주실 거죠?'],
         ['hidden_nurse_d4_name_choice', { Nurse: 2 }, '병원과 학교는 뭐가 제일 달라요?'],
         ['hidden_nurse_d4_choice', { Nurse: 2 }, '괜찮아요, 저 이만 갈게요'],
-        ['date_seo_compliment_choice', { Seoyeon: 4 }, '신경 많이 썼다, 오늘.'],
+        ['date_seo_compliment_choice', { Seoyeon: 4 }, '오늘 신경 많이 썼네.'],
         ['date_yuna_compliment_choice', { Yuna: 4 }, '오늘은 좀 달라 보이네.'],
         ['hidden_nurse_d5_choice', { Nurse: 4 }, '카드보다 상담실 예약 방법을 알려주세요.'],
         ['after5_last_chance_choice', {}, '아직 말하지 않는다']
@@ -935,7 +935,7 @@ test('authored optimal-route choice budgets stay fixed after added group turns',
     assert.ok(scenes.after3_dain_dilemma_final.choices[1].setFlags.includes('dain_planned_nurse_visit'));
     assert.equal(scenes.after3_dain_dilemma_final.choices[1].setFlags.includes('ignored_dain_knee'), false);
     assert.equal(korean.after3_dain_dilemma_final.choices[1], '알겠어. 네가 직접 말해. 대신 보건실엔 같이 갈게.');
-    assert.equal(korean.after3_dain_choice1_react3.text, "*다인의 뜨거운 손가락이 벤치 위에서 내 손등을 살며시 덮어 쥔다.* 나 보건실 내려갈 때, 문 앞까지만이라도 꼭 옆에 같이 있어 줘.");
+    assert.equal(korean.after3_dain_choice1_react3.text, "*다인이 벤치 위에 놓인 내 손등을 뜨거운 손으로 살며시 덮는다.* 나 보건실 갈 때 문 앞까지만이라도 꼭 같이 있어 줘.");
     assert.equal(scenes.wall_dain_choice.choices[1].stats.Dain.affinity, 5);
     assert.equal(scenes.hidden_homeroom_d4_choice.choices[0].stats.Teacher.affinity, 5);
     assert.equal(scenes.hidden_homeroom_d4_cafe_choice.choices[0].stats.Teacher.affinity, 7);
@@ -1817,9 +1817,9 @@ test('day 2 through 5 rivalry copy stays synchronized across every supported loc
         'after5_farewell_seo_4', 'after5_farewell_seo_6', 'after5_farewell_yuna_3',
         'after5_farewell_dain_2', 'after5_farewell_dain_4', 'after5_farewell_dain_4_c'
     ];
-    // Reviewed dialogue-balance copy in all eight languages; see docs/qa/dialogue-balance-2026-10-04.json, docs/qa/scene-upgrade-20261015.json, and docs/qa/scenario-copy-polish-20261015.json.
+    // Reviewed dialogue-balance copy in all eight languages; see docs/qa/dialogue-balance-2026-10-04.json, docs/qa/scene-upgrade-20261015.json, docs/qa/scenario-copy-polish-20261015.json, and docs/qa/scenario-copy-polish-20261224.json.
     const expectedDigests = {
-        "ko": "da4d682ea0138029cbc00ec9aadcdded380b61957f70424fee326070507cd28a",
+        "ko": "01b602bcc255326b386e569648067786ba2c66fd51512217e5a93fc9c0361155",
         "en": "1a375015302c7848a7e0d28a771eb8ca7c2fa8b97ad442bbb412d19d2af39b84",
         "ja": "5d283b559abef87a4cd83e089c07c5c1bb9704f9280dd0fce7857e4905334d40",
         "es": "b246b459156b4f03b89ae0c80313ea4b9897efa9c3a2b067534768b65ed9dc8b",
@@ -1892,20 +1892,20 @@ test('character-specific trap choices retain their understated Korean wording an
         lunch_dain_trap_1: "야, 관심 없으면 차라리 없다고 솔직히 말해. 억지로 분위기 맞춰 주는 게 제일 별로거든.",
         after_nurse_enter_trap: "학생들이 없을 땐 일지도 정리하고 약품 재고도 맞춰야 해. 방이 조용하다고 해서 늘 놀고 있는 건 아니란다.",
         hidden_homeroom_d2_choice1_trap: "국어 선생이라고 해서 쉬는 시간에 읽는 책까지 딱딱하고 어려울 필요는 없잖아.",
-        lunch2_seo_trap_1: "*내밀었던 물티슈를 말없이 거두어들인다.* 그래, 그런 건 혼자서도 알아서 잘하니까.",
-        after2_yuna_trap: "…이 방이 좋다는 게 아니라, 나랑 있는 게 좋다는 얘기인 줄 알았는데.",
-        date_seo_role_trap: "*서연의 손가락이 가방끈에서 스르르 풀린다.* 오늘은 학생회장 자격으로 나온 자리가 아닌데.",
-        date_yuna_trap: "그럼 학교에서 볼 때는 나한테 말 걸기가 그만큼 불편했다는 뜻이네.",
-        date_dain_bright: "*웃던 다인이 모자챙을 한 번 더 깊숙이 눌러쓴다.* 하하, 그렇지? 역시 난 꾸미는 것보다 활동하기 편한 운동복이 제일 잘 맞나 봐.",
-        hidden_homeroom_d4_cafe_trap: "그렇게 인사치레만 들으려는 자리였으면 애초에 인쇄본을 돌리지도 않았지. 담임이 쓴 글이라고 덮어놓고 봐주는 건 사양이야.",
-        hidden_nurse_d4_name_trap: "눈에 보이는 외상만 치료하면 되는 곳이면 얼마나 좋겠어. 학교에는 티도 못 내고 속으로 곪아 가며 버티는 아이들이 훨씬 더 많거든.",
-        hidden_nurse_d4_trap: "혼자서도 할 수야 있지. 그래도 기왕 시작한 일, 네가 마지막 상자까지 같이 옆에서 마무리해 주면 좋겠다 싶어서 물어본 거야.",
+        lunch2_seo_trap_1: "*내밀었던 물티슈를 말없이 거둔다.* 그래, 그런 건 혼자서도 잘하겠지.",
+        after2_yuna_trap: "…이 방 말고 나랑 있는 게 좋다는 얘기인 줄 알았는데.",
+        date_seo_role_trap: "*서연이 쥐고 있던 가방끈을 스르르 놓는다.* 오늘은 학생회장으로 나온 거 아닌데.",
+        date_yuna_trap: "그럼 학교에서는 나한테 말 걸기가 그만큼 불편했다는 거네.",
+        date_dain_bright: "*웃던 다인이 모자챙을 한 번 더 깊숙이 눌러쓴다.* 하하, 그렇지? 역시 난 꾸미는 것보다 편한 운동복이 제일 잘 맞나 봐.",
+        hidden_homeroom_d4_cafe_trap: "그런 인사치레나 들을 자리였으면 애초에 인쇄본을 돌리지도 않았지. 담임이 쓴 글이라고 덮어놓고 봐주는 건 사양이야.",
+        hidden_nurse_d4_name_trap: "눈에 보이는 상처만 치료하면 되는 곳이면 얼마나 좋겠어. 학교엔 티도 못 내고 속으로 곪으면서 버티는 애들이 훨씬 많거든.",
+        hidden_nurse_d4_trap: "혼자서도 할 수야 있지. 그래도 기왕 시작한 거 마지막 상자까지 같이 마무리해 주면 좋겠다 싶어서 물어본 거야.",
         wall_seo_line_react_3: "다 아는 것처럼 그렇게 쉽게 말하지 마.",
         wall_dain_lastspike_2: "*공 보관함 쪽을 바라보던 다인이 불현듯 고개를 든다.* 잠깐만. 내 공인데 왜 네가 마음대로 다 정리하려고 해.",
-        hidden_nurse_d5_choice_trap: "*단호하게 고개를 젓는다.* 정반대야. 이 카드는 너 혼자서 참아 내라고 쥐여 주는 부적이 아니야.",
-        after5_defer_seo: "*내밀었던 오른손을 천천히 거두어 가방끈 위에 올린다.* ...그래. 네가 그렇게 정했다면 어쩔 수 없지.",
-        after5_defer_dain: "*다인이 배구공을 다시 두 팔로 끌어안는다.* ...그래. 오늘도 여기서 멈추는 거네.",
-        after5_defer_yuna: "*유나가 조금 내렸던 책을 다시 가슴팍으로 끌어안는다.* ...알겠어. 오늘도 우리 이야기는 여기서 멈추는 거네."
+        hidden_nurse_d5_choice_trap: "*단호하게 고개를 젓는다.* 정반대야. 이 카드는 너 혼자 참으라고 주는 부적이 아니야.",
+        after5_defer_seo: "*서연이 내밀었던 오른손을 천천히 거두어 가방끈을 쥔다.* ...그래. 네가 그렇게 정했다면 어쩔 수 없지.",
+        after5_defer_dain: "*다인이 배구공을 다시 두 팔로 끌어안는다.* ...그래. 오늘도 여기까지네.",
+        after5_defer_yuna: "*유나가 조금 내렸던 책을 다시 가슴에 끌어안는다.* ...알겠어. 오늘도 우리 얘기는 여기까지네."
     };
 
     for (const [sceneId, text] of Object.entries(reactions)) {

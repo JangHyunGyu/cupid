@@ -180,7 +180,7 @@
     },
     "lunch2_dain_1_check": {
         "name": "{name}",
-        "text": "*Bajo hacia la tienda del sótano, al ritmo del paso animado de Dain.*"
+        "text": "*Bajo hacia la tienda de la planta baja, al ritmo del paso animado de Dain.*"
     },
     "lunch2_dain_1b": {
         "name": "{name}",
@@ -245,7 +245,7 @@
     },
     "lunch2_dain_5b": {
         "name": "{name}",
-        "text": "*Incluso tras lanzar un grito de ánimo antes de sacar, Dain vuelve a perder miserablemente a piedra, papel o tijera.*"
+        "text": "*Incluso tras lanzar un grito de ánimo antes de sacar, Dain pierde miserablemente a piedra, papel o tijera.*"
     },
     "lunch2_dain_6": {
         "name": "Dain",
@@ -298,7 +298,7 @@
     },
     "lunch2_dain_c3_2": {
         "name": "Dain",
-        "text": "¡Dijiste que el pan se te hace bola! ¡Cógelo ya! *Como ocultando sus mejillas sonrojadas, arruga con fuerza la bolsa vacía del pan.*"
+        "text": "¡El pan solo se te hace bola! ¡Cógelo ya! *Como ocultando sus mejillas sonrojadas, arruga con fuerza la bolsa vacía del pan.*"
     },
     "lunch2_dain_end": {
         "name": "{name}",

@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*In the empty classroom after school, as I pack my bag and wake my locked phone, familiar names pop up one after another in my old school's group chat.*"
+        "text": "*I stop outside an empty classroom and open the group chat. Familiar names scroll up one after another.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -227,7 +227,7 @@
     },
     "after_homeroom_ok_b": {
         "name": "{name}",
-        "text": "*The teacher turns the remaining transfer form on her desk around toward me.* Only your confirmation signature is left here. If anything gets tricky, drop by the staff room anytime."
+        "text": "*The teacher turns the last transfer form around toward me. She says it only needs my signature, and that I can drop by the staff room anytime if I get stuck on something.*"
     },
     "after_homeroom_ok_3": {},
     "after_homeroom_ok_4": {},

@@ -180,7 +180,7 @@
     },
     "lunch2_dain_1_check": {
         "name": "{name}",
-        "text": "*Au rythme des pas vifs de Dain, je descends vers la supérette du sous-sol.*"
+        "text": "*Au rythme des pas vifs de Dain, je descends vers la supérette du rez-de-chaussée.*"
     },
     "lunch2_dain_1b": {
         "name": "{name}",
@@ -245,7 +245,7 @@
     },
     "lunch2_dain_5b": {
         "name": "{name}",
-        "text": "*Malgré son cri d'encouragement au moment de jouer, Dain perd encore lamentablement à pierre-papier-ciseaux.*"
+        "text": "*Malgré son cri d'encouragement au moment de jouer, Dain perd lamentablement à pierre-papier-ciseaux.*"
     },
     "lunch2_dain_6": {
         "name": "Dain",
@@ -298,7 +298,7 @@
     },
     "lunch2_dain_c3_2": {
         "name": "Dain",
-        "text": "Tu disais que le pain donne soif ! Prends-le vite ! *Comme pour cacher ses joues rougies, elle froisse nerveusement le sachet de pain vide dans sa main.*"
+        "text": "Le pain tout seul, ça étouffe ! Prends-le vite ! *Comme pour cacher ses joues rougies, elle froisse nerveusement le sachet de pain vide dans sa main.*"
     },
     "lunch2_dain_end": {
         "name": "{name}",

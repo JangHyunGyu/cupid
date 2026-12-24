@@ -5,7 +5,7 @@
     },
     "after_kakao_1": {
         "name": "{name}",
-        "text": "*Im leeren Klassenzimmer nach Schulschluss packe ich meine Tasche, entsperre mein Handy und sehe im Gruppenchat meiner alten Schule lauter vertraute Namen auftauchen.*"
+        "text": "*Ich bleibe vor einem leeren Klassenzimmer stehen und öffne den Gruppenchat. Ein vertrauter Name nach dem anderen taucht auf.*"
     },
     "after_kakao_3": {
         "name": "{name}",
@@ -227,7 +227,7 @@
     },
     "after_homeroom_ok_b": {
         "name": "{name}",
-        "text": "*Die Lehrerin dreht das letzte verbliebene Schulwechsel-Formular auf ihrem Schreibtisch zu mir herum.* Hier fehlt nur noch deine Unterschrift zur Bestätigung. Falls du irgendwo nicht weiterkommst, komm jederzeit ins Lehrerzimmer."
+        "text": "*Die Lehrerin dreht das letzte Schulwechsel-Formular zu mir herum. Es fehle nur noch meine Unterschrift, sagt sie, und wenn ich irgendwo nicht weiterkomme, könne ich jederzeit ins Lehrerzimmer kommen.*"
     },
     "after_homeroom_ok_3": {},
     "after_homeroom_ok_4": {},

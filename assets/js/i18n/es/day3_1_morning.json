@@ -272,7 +272,7 @@
     },
     "hidden_homeroom_d3_choice": {
         "name": "{name}",
-        "text": "*Muy cerca, con solo el escritorio de por medio. La profesora, con la palma cerrada sobre el borde del manuscrito, me mira los labios.*",
+        "text": "*Quedamos frente a frente, con el escritorio de por medio. La profesora sujeta el borde del manuscrito y espera a que yo hable.*",
         "choices": [
             "Vi el manuscrito. — ¿Está escribiendo una novela?",
             "Perdón, no vi nada.",

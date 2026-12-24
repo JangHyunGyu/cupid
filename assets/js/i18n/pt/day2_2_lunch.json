@@ -180,7 +180,7 @@
     },
     "lunch2_dain_1_check": {
         "name": "{name}",
-        "text": "*Acompanho o passo animado da Dain e desço para a cantina do subsolo.*"
+        "text": "*Acompanho o passo animado da Dain e desço para a cantina no térreo.*"
     },
     "lunch2_dain_1b": {
         "name": "{name}",
@@ -245,7 +245,7 @@
     },
     "lunch2_dain_5b": {
         "name": "{name}",
-        "text": "*Mesmo soltando um grito de guerra na hora de jogar, Dain perde feio de novo no pedra, papel e tesoura.*"
+        "text": "*Mesmo soltando um grito de guerra na hora de jogar, Dain perde feio no pedra, papel e tesoura.*"
     },
     "lunch2_dain_6": {
         "name": "Dain",
@@ -298,7 +298,7 @@
     },
     "lunch2_dain_c3_2": {
         "name": "Dain",
-        "text": "Você disse que comer pão seca a garganta! Pega logo! *Como quem tenta esconder as bochechas coradas, ela amassa bem o saquinho vazio do pão.*"
+        "text": "Só pão engasga! Pega logo! *Como quem tenta esconder as bochechas coradas, ela amassa bem o saquinho vazio do pão.*"
     },
     "lunch2_dain_end": {
         "name": "{name}",
