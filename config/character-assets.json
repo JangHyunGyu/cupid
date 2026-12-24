@@ -4584,8 +4584,8 @@
             "assets/images/characters/haeun_flushed_03.webp",
             "assets/characters/haeun/expressions/flushed/03/sprite.webp"
           ],
-          "sha256": "ca71f7a250d36546901270fd373194bac679d64751374b7b277b721e473d083f",
-          "bytes": 2574437
+          "sha256": "019b109ca739a32d4a04a1fa6884ba817614b87460f7a31311228f4603fc0aca",
+          "bytes": 290011
         }
       }
     },
@@ -6132,8 +6132,8 @@
             "assets/images/characters/minsu_choking.webp",
             "assets/characters/minsu/expressions/choking/01/sprite.webp"
           ],
-          "sha256": "4091ef00f6868dbfdf2120f2b0babb10ba77fa07bb9b4c9ff14d5835f9952948",
-          "bytes": 4042277
+          "sha256": "2f59013d4ff301f58f8407e882602ed149480f2c80088f966c71229fe5f3a127",
+          "bytes": 844499
         }
       }
     },
@@ -6240,8 +6240,8 @@
             "assets/images/characters/minsu_climax_04.webp",
             "assets/characters/minsu/expressions/climax/04/sprite.webp"
           ],
-          "bytes": 3614441,
-          "sha256": "b6dce5712ead0bd336fb59de3a6f059664f4144e72681e1fd6129d08bdd8dba0"
+          "bytes": 316381,
+          "sha256": "cc99184324cb20898e0866b734031e1b12b779ba192fa6e4e23637cb7ed723a8"
         }
       }
     },
@@ -6294,8 +6294,8 @@
             "assets/images/characters/minsu_climax_06.webp",
             "assets/characters/minsu/expressions/climax/06/sprite.webp"
           ],
-          "bytes": 3205917,
-          "sha256": "7d8b48f707c9a4989fef0240a871a0f7cb5ce3560136b031cdf3c6713439d079"
+          "bytes": 336899,
+          "sha256": "7331cf7f4ac82e884691d5505a9636fd27598f807b7cd0aa2b8be7889e26f392"
         }
       }
     },
@@ -6645,8 +6645,8 @@
             "assets/images/characters/minsu_entranced.webp",
             "assets/characters/minsu/expressions/entranced/01/sprite.webp"
           ],
-          "sha256": "a9ca2283a3faade043912ba71bc80b71b6726ef8a3516c68b63c267614061851",
-          "bytes": 870887
+          "sha256": "f0d925e809c54e5ed30c6a5f21d2060ab51bde3746da972f8c71c8ad3f2dbc22",
+          "bytes": 125345
         }
       }
     },

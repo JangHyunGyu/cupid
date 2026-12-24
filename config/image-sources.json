@@ -1787,9 +1787,9 @@
       "backupKey": "objects/sources/fddc0d9c687a52a5178e478aa5f27ad556fc06a54d6083f12b07ae5b23fd02c0.png"
     },
     "assets/characters/haeun/expressions/flushed/03/sprite.webp": {
-      "sha256": "ca71f7a250d36546901270fd373194bac679d64751374b7b277b721e473d083f",
-      "bytes": 2574437,
-      "backupKey": "objects/sources/ca71f7a250d36546901270fd373194bac679d64751374b7b277b721e473d083f.webp"
+      "sha256": "019b109ca739a32d4a04a1fa6884ba817614b87460f7a31311228f4603fc0aca",
+      "bytes": 290011,
+      "backupKey": "objects/sources/019b109ca739a32d4a04a1fa6884ba817614b87460f7a31311228f4603fc0aca.webp"
     },
     "assets/characters/haeun/expressions/flushed/04/sprite.png": {
       "sha256": "8fa52c74e7586747e3f9554199842881dfbc221aa2d3b778d5707503c9d787a7",
@@ -2357,9 +2357,9 @@
       "backupKey": "objects/sources/12faa3d688610903e1954387f6ad5139bc309da54847f43e0441ac5d09cde475.png"
     },
     "assets/characters/minsu/expressions/choking/01/sprite.webp": {
-      "sha256": "4091ef00f6868dbfdf2120f2b0babb10ba77fa07bb9b4c9ff14d5835f9952948",
-      "bytes": 4042277,
-      "backupKey": "objects/sources/4091ef00f6868dbfdf2120f2b0babb10ba77fa07bb9b4c9ff14d5835f9952948.webp"
+      "sha256": "2f59013d4ff301f58f8407e882602ed149480f2c80088f966c71229fe5f3a127",
+      "bytes": 844499,
+      "backupKey": "objects/sources/2f59013d4ff301f58f8407e882602ed149480f2c80088f966c71229fe5f3a127.webp"
     },
     "assets/characters/minsu/expressions/climax/01/sprite.png": {
       "sha256": "639f11047d295c3d515a55062785efb9c1887cac2d21a0d86a6f4496308e0df5",
@@ -2397,9 +2397,9 @@
       "backupKey": "objects/sources/d00a3288425922029c27c83dfc881fb34d4d36595a54dbb14dabc3bcaa627cef.png"
     },
     "assets/characters/minsu/expressions/climax/04/sprite.webp": {
-      "sha256": "b6dce5712ead0bd336fb59de3a6f059664f4144e72681e1fd6129d08bdd8dba0",
-      "bytes": 3614441,
-      "backupKey": "objects/sources/b6dce5712ead0bd336fb59de3a6f059664f4144e72681e1fd6129d08bdd8dba0.webp"
+      "sha256": "cc99184324cb20898e0866b734031e1b12b779ba192fa6e4e23637cb7ed723a8",
+      "bytes": 316381,
+      "backupKey": "objects/sources/cc99184324cb20898e0866b734031e1b12b779ba192fa6e4e23637cb7ed723a8.webp"
     },
     "assets/characters/minsu/expressions/climax/05/sprite.png": {
       "sha256": "e799a579d84941c5f568953d56f3a64a8c8cc24ff7c897c2d559fec9ffc0650f",
@@ -2417,9 +2417,9 @@
       "backupKey": "objects/sources/89201533462acc7413330e8725fae11dad73717fb26d626cc42118ebc658ee75.png"
     },
     "assets/characters/minsu/expressions/climax/06/sprite.webp": {
-      "sha256": "7d8b48f707c9a4989fef0240a871a0f7cb5ce3560136b031cdf3c6713439d079",
-      "bytes": 3205917,
-      "backupKey": "objects/sources/7d8b48f707c9a4989fef0240a871a0f7cb5ce3560136b031cdf3c6713439d079.webp"
+      "sha256": "7331cf7f4ac82e884691d5505a9636fd27598f807b7cd0aa2b8be7889e26f392",
+      "bytes": 336899,
+      "backupKey": "objects/sources/7331cf7f4ac82e884691d5505a9636fd27598f807b7cd0aa2b8be7889e26f392.webp"
     },
     "assets/characters/minsu/expressions/cold/01/sprite.png": {
       "sha256": "2110a38ad8c2dd2b04e2998429170fa96d6bf10555cbde1a9a86145cb2c483d8",
@@ -2547,9 +2547,9 @@
       "backupKey": "objects/sources/0182f63b62eec8dd20c7783082dee8974aca7a785e230203abb1b0e95d848151.png"
     },
     "assets/characters/minsu/expressions/entranced/01/sprite.webp": {
-      "sha256": "a9ca2283a3faade043912ba71bc80b71b6726ef8a3516c68b63c267614061851",
-      "bytes": 870887,
-      "backupKey": "objects/sources/a9ca2283a3faade043912ba71bc80b71b6726ef8a3516c68b63c267614061851.webp"
+      "sha256": "f0d925e809c54e5ed30c6a5f21d2060ab51bde3746da972f8c71c8ad3f2dbc22",
+      "bytes": 125345,
+      "backupKey": "objects/sources/f0d925e809c54e5ed30c6a5f21d2060ab51bde3746da972f8c71c8ad3f2dbc22.webp"
     },
     "assets/characters/minsu/expressions/exhausted/01/sprite.png": {
       "sha256": "600213005e5ad995c8e5def3d93f74f8f3ab9ae99e6c131aeb6fc6348cf909b5",
@@ -11240,9 +11240,9 @@
       "backupKey": "objects/sources/23f5dda1e0b0188d2d3bebb6d1a37183c764c0de723642f18d7609feab5b938f.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_flushed_03.webp": {
-      "sha256": "60305356f4ea291ac95e8b0bfde4cb02cfb0e8af2de1431869251bb237cfd450",
-      "bytes": 2574400,
-      "backupKey": "objects/sources/60305356f4ea291ac95e8b0bfde4cb02cfb0e8af2de1431869251bb237cfd450.webp"
+      "sha256": "229306d9b4bed2846ba852801ced4fe442eed61290e967b3986e11d3df5d50a1",
+      "bytes": 289974,
+      "backupKey": "objects/sources/229306d9b4bed2846ba852801ced4fe442eed61290e967b3986e11d3df5d50a1.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/haeun_flushed_04.png": {
       "sha256": "6b273fc79c5946239c2560caa86bfe0c816f4b2bac2d2309cbd62e4e970f5ec8",
@@ -11810,9 +11810,9 @@
       "backupKey": "objects/sources/f419523c47cda7527006a4c23b3134a6ad540f045cfe36a80b99b90cd9c03076.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_choking.webp": {
-      "sha256": "19deeef71bcc454186666126434b2824847cc9f258557a9a852a000749f42cb3",
-      "bytes": 4042240,
-      "backupKey": "objects/sources/19deeef71bcc454186666126434b2824847cc9f258557a9a852a000749f42cb3.webp"
+      "sha256": "796e012bd840260ebea990db0944cb2a1abd1604411c23dd67611413c9ba40b0",
+      "bytes": 844462,
+      "backupKey": "objects/sources/796e012bd840260ebea990db0944cb2a1abd1604411c23dd67611413c9ba40b0.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_climax.png": {
       "sha256": "786efaaf292bf947cbeaa44dc272da871cfb0121919862dd662315430c77ad16",
@@ -11850,9 +11850,9 @@
       "backupKey": "objects/sources/4d9401d03aee7fb15e0424c2083e928a381a91411deea9931e7c32096fc8eac3.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_climax_04.webp": {
-      "sha256": "69d7a083ecb6d480c753870c4095c039456df53673812a59204e6db2dc3bad26",
-      "bytes": 3614404,
-      "backupKey": "objects/sources/69d7a083ecb6d480c753870c4095c039456df53673812a59204e6db2dc3bad26.webp"
+      "sha256": "c66707d8cf1e2759dba182970b370b70bf6b82fecd4202f6effeca37e3200a56",
+      "bytes": 316344,
+      "backupKey": "objects/sources/c66707d8cf1e2759dba182970b370b70bf6b82fecd4202f6effeca37e3200a56.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_climax_05.png": {
       "sha256": "79c0565156206cbb554c4ce029d9f6880d92aa7fd854a96dd0678f8ec0d45359",
@@ -11870,9 +11870,9 @@
       "backupKey": "objects/sources/d49d50f2270533e084d3c842e32f23f36e6d8e278e27c7c67c91b9c9f5a2df91.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_climax_06.webp": {
-      "sha256": "ee6a9f3c729e69525b8777068bb549710f881763e8a6e37e68cb260ecffc9737",
-      "bytes": 3205880,
-      "backupKey": "objects/sources/ee6a9f3c729e69525b8777068bb549710f881763e8a6e37e68cb260ecffc9737.webp"
+      "sha256": "35af930d01ec334dbf99cee83314903574bfd8053abcddfd262d4ca45fa0d008",
+      "bytes": 336862,
+      "backupKey": "objects/sources/35af930d01ec334dbf99cee83314903574bfd8053abcddfd262d4ca45fa0d008.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_cold.png": {
       "sha256": "bb5e837ba6edbb8307a66b373179283b208360d831d6f80c156c4e9d4e6a8957",
@@ -12000,9 +12000,9 @@
       "backupKey": "objects/sources/89caaa04c1f42818bbdd1d1f78bc3b9931e26338fb0761a75744a9e86e1a41a1.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_entranced.webp": {
-      "sha256": "60f7255de612a7fb2f81664e89dc7747453117dba3e7e3f9ab533a8bcb991974",
-      "bytes": 870850,
-      "backupKey": "objects/sources/60f7255de612a7fb2f81664e89dc7747453117dba3e7e3f9ab533a8bcb991974.webp"
+      "sha256": "cd0887f9be1254a7b60da29b790dc231185c6d4eb01e4409d7c829d683eea5c1",
+      "bytes": 125308,
+      "backupKey": "objects/sources/cd0887f9be1254a7b60da29b790dc231185c6d4eb01e4409d7c829d683eea5c1.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_exhausted.png": {
       "sha256": "a3a97e9df511f17a347092275a4aebe80ca2b2ac89ba790179148b730ce35215",
