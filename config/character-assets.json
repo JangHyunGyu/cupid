@@ -2282,8 +2282,8 @@
             "assets/images/characters/dain_undressed_shy.png",
             "assets/characters/dain/expressions/undressed_shy/01/sprite.png"
           ],
-          "sha256": "4a4deb189a8c9dd2b57c97b025e499c132de7c43a5be380b0b1aea6a08f2cf54",
-          "bytes": 760860
+          "sha256": "020c15e2a215a73fd7b51458cddb1c1719991ef0a4bec0c55a762ab2ce2566ef",
+          "bytes": 1751738
         },
         "sprite.webp": {
           "source": "assets/characters/dain/expressions/undressed_shy/01/sprite.webp",
@@ -2291,8 +2291,8 @@
             "assets/images/characters/dain_undressed_shy.webp",
             "assets/characters/dain/expressions/undressed_shy/01/sprite.webp"
           ],
-          "sha256": "a9725cc9624a707544c903e1b9a043d01bce28f1558161552893b5fdbb5eb3d6",
-          "bytes": 104859
+          "sha256": "6f43268ddcdd1290fe669c710768aefdf1e50e277c0f6181410a988d63e466d0",
+          "bytes": 248651
         }
       }
     },

@@ -1057,14 +1057,14 @@
       "backupKey": "objects/sources/56a133351630bc73b6dac4bd53509e22cd371cce0a46e39e026c52e38599e1ad.webp"
     },
     "assets/characters/dain/expressions/undressed_shy/01/sprite.png": {
-      "sha256": "4a4deb189a8c9dd2b57c97b025e499c132de7c43a5be380b0b1aea6a08f2cf54",
-      "bytes": 760860,
-      "backupKey": "objects/sources/4a4deb189a8c9dd2b57c97b025e499c132de7c43a5be380b0b1aea6a08f2cf54.png"
+      "sha256": "020c15e2a215a73fd7b51458cddb1c1719991ef0a4bec0c55a762ab2ce2566ef",
+      "bytes": 1751738,
+      "backupKey": "objects/sources/020c15e2a215a73fd7b51458cddb1c1719991ef0a4bec0c55a762ab2ce2566ef.png"
     },
     "assets/characters/dain/expressions/undressed_shy/01/sprite.webp": {
-      "sha256": "a9725cc9624a707544c903e1b9a043d01bce28f1558161552893b5fdbb5eb3d6",
-      "bytes": 104859,
-      "backupKey": "objects/sources/a9725cc9624a707544c903e1b9a043d01bce28f1558161552893b5fdbb5eb3d6.webp"
+      "sha256": "6f43268ddcdd1290fe669c710768aefdf1e50e277c0f6181410a988d63e466d0",
+      "bytes": 248651,
+      "backupKey": "objects/sources/6f43268ddcdd1290fe669c710768aefdf1e50e277c0f6181410a988d63e466d0.webp"
     },
     "assets/characters/dain/expressions/undressed_shy/02/sprite.png": {
       "sha256": "6d467e5b08da755a8aa8ae5b338be52ec8d6ae8dabf46b446855fa1d80b60a5a",
@@ -10815,14 +10815,14 @@
       "backupKey": "objects/sources/25f6b081cff8dd143ee3f80336f0b314faf2e1503d761d909e6d6fcf7ac62a99.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_undressed_shy.png": {
-      "sha256": "918e2e618f5dc67b18d7ef27667f8cbab19bbc58851380a1f905720db29e77d7",
-      "bytes": 760823,
-      "backupKey": "objects/sources/918e2e618f5dc67b18d7ef27667f8cbab19bbc58851380a1f905720db29e77d7.png"
+      "sha256": "096f71ac3fe8e228fd8ba12243c22d03d56a94decbe4bf4310443b4f2e0cbfd4",
+      "bytes": 1751701,
+      "backupKey": "objects/sources/096f71ac3fe8e228fd8ba12243c22d03d56a94decbe4bf4310443b4f2e0cbfd4.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_undressed_shy.webp": {
-      "sha256": "e6712052a63b114351c7949c3a5d1fcd3cc058240ab70ea06c58fba26ed27b95",
-      "bytes": 104822,
-      "backupKey": "objects/sources/e6712052a63b114351c7949c3a5d1fcd3cc058240ab70ea06c58fba26ed27b95.webp"
+      "sha256": "6bca96b02bbe57daf430af0eddc696963c4130e7aeeda0840f64f24220d1a7cb",
+      "bytes": 248614,
+      "backupKey": "objects/sources/6bca96b02bbe57daf430af0eddc696963c4130e7aeeda0840f64f24220d1a7cb.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_undressed_shy_02.png": {
       "sha256": "d52ccea7663de6c0468c515dd48b855d6541338b5d92b5abec79dbf890f0f05b",

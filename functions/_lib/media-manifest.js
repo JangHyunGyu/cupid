@@ -3013,21 +3013,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/dain_undressed_shy": {
-    "version": "11ad581aa1fba7dc7385aefb",
+    "version": "f6300c92522f62fa224fea9b",
     "files": [
       {
         "path": "assets/images/characters/dain_undressed_shy.png",
-        "key": "images/918e2e618f5dc67b18d7ef27667f8cbab19bbc58851380a1f905720db29e77d7.png",
-        "sha256": "918e2e618f5dc67b18d7ef27667f8cbab19bbc58851380a1f905720db29e77d7",
-        "etag": "1c0c3e4baabb27817de16f1a8dc5b025",
-        "size": 760823
+        "key": "images/096f71ac3fe8e228fd8ba12243c22d03d56a94decbe4bf4310443b4f2e0cbfd4.png",
+        "sha256": "096f71ac3fe8e228fd8ba12243c22d03d56a94decbe4bf4310443b4f2e0cbfd4",
+        "etag": "05e18b1bee3c8892107857cfeddfa341",
+        "size": 1751701
       },
       {
         "path": "assets/images/characters/dain_undressed_shy.webp",
-        "key": "images/e6712052a63b114351c7949c3a5d1fcd3cc058240ab70ea06c58fba26ed27b95.webp",
-        "sha256": "e6712052a63b114351c7949c3a5d1fcd3cc058240ab70ea06c58fba26ed27b95",
-        "etag": "67a42d1120db839a2ad658ba62b0a459",
-        "size": 104822
+        "key": "images/6bca96b02bbe57daf430af0eddc696963c4130e7aeeda0840f64f24220d1a7cb.webp",
+        "sha256": "6bca96b02bbe57daf430af0eddc696963c4130e7aeeda0840f64f24220d1a7cb",
+        "etag": "e45660b689bfc01acedae40acfccc80e",
+        "size": 248614
       }
     ]
   },
