@@ -1007,7 +1007,7 @@ function enqueueCupidChatLogs(entries = []) {
         const index = queue.findIndex(item => item.clientMsgId === rawEntry.clientMsgId);
         const existing = index >= 0 ? queue[index] : null;
         const hasIdentityRuntime = Boolean(typeof window !== 'undefined' && (window.HaremLogIdentity || window.archerlabAccount || ((existing === null || existing === void 0 ? void 0 : existing.viewerIdentitySubject)) || rawEntry.viewerIdentitySubject));
-        const entry = rawEntry.role === 'user' && hasIdentityRuntime ? {
+        const entry = ['user', 'assistant', 'system'].includes(rawEntry.role) && hasIdentityRuntime ? {
             ...rawEntry,
             viewerIdentitySubject: String(((existing === null || existing === void 0 ? void 0 : existing.viewerIdentitySubject)) || rawEntry.viewerIdentitySubject || currentCupidViewerIdentitySubject())
         } : rawEntry;
@@ -1489,7 +1489,7 @@ function assertCupidLogAcknowledged(response) {
 
 async function postCupidChatLogEntry(entry, options = {}) { var __oc23;
     const payload = stripCupidLogQueueFields(entry);
-    if (payload.role === 'user' && !payload.viewerIdentityProof && typeof window !== 'undefined' && typeof (((__oc23 = window.HaremLogIdentity) === null || __oc23 === void 0 ? void 0 : __oc23.proofFor)) === 'function') {
+    if (['user', 'assistant', 'system'].includes(payload.role) && !payload.viewerIdentityProof && typeof window !== 'undefined' && typeof (((__oc23 = window.HaremLogIdentity) === null || __oc23 === void 0 ? void 0 : __oc23.proofFor)) === 'function') {
         const subject = String(((entry === null || entry === void 0 ? void 0 : entry.viewerIdentitySubject)) || currentCupidViewerIdentitySubject());
         const proof = await window.HaremLogIdentity.proofFor(subject);
         if (proof) payload.viewerIdentityProof = proof;

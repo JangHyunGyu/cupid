@@ -67,16 +67,18 @@ test('chat-logs outbox attaches viewerIdentityProof from HaremLogIdentity and pr
  assert.equal(logRequests.length,2);
  assert.equal(logRequests[0].body.viewerIdentityProof,'guest-token');
  assert.equal(logRequests[0].body.viewerIdentitySubject,undefined);
- assert.equal(logRequests[1].body.viewerIdentityProof,undefined);
+ assert.equal(logRequests[1].body.viewerIdentityProof,'guest-token');
  context.navigator.onLine=false;
- vm.runInContext("enqueueCupidChatLog({appId:'cupid',clientMsgId:'u2',role:'user',content:'queued as guest'})",context);
+ vm.runInContext("enqueueCupidChatLog({appId:'cupid',clientMsgId:'u2',role:'user',content:'queued as guest'});enqueueCupidChatLog({appId:'cupid',clientMsgId:'a2',role:'assistant',content:'queued assistant as guest'});",context);
  f.root.archerlabAccount.user={id:'member'};f.listeners['archerlab:session']();
  vm.runInContext("enqueueCupidChatLog({appId:'cupid',clientMsgId:'u2',role:'user',content:'queued as guest updated'});enqueueCupidChatLog({appId:'cupid',clientMsgId:'u3',role:'user',content:'sent as member'});",context);
  context.navigator.onLine=true;
  await vm.runInContext('flushCupidChatLogQueue()',context);
  const u2=logRequests.find(r=>r.body.clientMsgId==='u2');
+ const a2=logRequests.find(r=>r.body.clientMsgId==='a2');
  const u3=logRequests.find(r=>r.body.clientMsgId==='u3');
  assert.equal(u2.body.viewerIdentityProof,undefined);
+ assert.equal(a2.body.viewerIdentityProof,undefined);
  assert.equal(u3.body.viewerIdentityProof,'member-token');
 });
 test('gallery modal renders full 8-locale Harem parity with attendance check-in, progress bar, guest bonus, and renewed notice copy',async()=>{
