@@ -1452,6 +1452,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
         if (!scene) {
             releaseRenderLock();
             if (((sceneId === null || sceneId === void 0 ? void 0 : sceneId.endsWith('.html')))) {
+                if (!/^[a-z0-9_-]+\.html$/i.test(sceneId)) return;
                 // index.html 계열은 언어별 라우팅 적용
                 if (sceneId === 'index.html') {
                     this.uiManager.goToHome();

@@ -279,17 +279,23 @@
     function sendBatch() {
       var guest = getGuestId();
       var deviceId = String(storageGet('cupid_device_id') || '').trim();
-      var headers = {
-        'content-type': 'application/json',
-        'X-Cupid-Guest': guest
-      };
-      if (deviceId) headers['X-Cupid-Device'] = deviceId;
-      return fetch('/api/gallery/unlocks', {
-      method: 'POST',
-      headers: headers,
-      body: JSON.stringify(deviceId ? { guestId: guest, deviceId: deviceId, assets: batch } : { guestId: guest, assets: batch }),
-      credentials: 'same-origin',
-      keepalive: true
+      var proofPromise = (window.HaremLogIdentity && typeof window.HaremLogIdentity.resolveProofFor === 'function')
+        ? Promise.resolve(window.HaremLogIdentity.resolveProofFor()).catch(function () { return ''; })
+        : Promise.resolve('');
+      return proofPromise.then(function (rt1) {
+        var headers = {
+          'content-type': 'application/json',
+          'X-Cupid-Guest': guest
+        };
+        if (deviceId) headers['X-Cupid-Device'] = deviceId;
+        if (rt1) headers['Authorization'] = 'Bearer ' + rt1;
+        return fetch('/api/gallery/unlocks', {
+        method: 'POST',
+        headers: headers,
+        body: JSON.stringify(deviceId ? { guestId: guest, deviceId: deviceId, assets: batch } : { guestId: guest, assets: batch }),
+        credentials: 'same-origin',
+        keepalive: true
+        });
       });
     }
     return sendBatch().then(function (resp) {

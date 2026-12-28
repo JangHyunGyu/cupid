@@ -20,8 +20,11 @@
             const first = pending[0];
             if (!first) return;
             const batch = pending.filter(row => row.appId === first.appId && row.userId === first.userId).slice(0, 16);
+            const rt1 = root.HaremLogIdentity && typeof root.HaremLogIdentity.resolveProofFor === 'function'
+                ? await root.HaremLogIdentity.resolveProofFor()
+                : '';
             const response = await root.fetch('https://chatbot-api.archerlab.dev/cupid-route-events', {
-                method: 'POST', headers: { 'Content-Type': 'application/json', 'x-app-id': first.appId }, keepalive: true,
+                method: 'POST', headers: { 'Content-Type': 'application/json', 'x-app-id': first.appId, ...(rt1 ? { Authorization: 'Bearer ' + rt1 } : {}) }, keepalive: true,
                 body: JSON.stringify({ appId:first.appId, userId:first.userId, events:batch.map(row=>row.event) }),
                 signal: (((__oc0 = root.AbortSignal) === null || __oc0 === void 0 ? void 0 : __oc0.timeout(10000))),
             });

@@ -19,6 +19,8 @@ import { createMediaGrant } from '../../_lib/media-grant.js';
 import { warmGrantedMedia } from '../../_lib/media-storage.js';
 
 const BATCH_CAP = 100;
+const MAX_UNLOCKS_PER_GUEST = 500;
+const UNLOCK_RATE_LIMIT = new Map();
 const PERFECT_CG_TO_CHAR = Object.freeze({
   'background/ending_perfect_seoyeon': 'Seoyeon',
   'background/ending_perfect_yuna': 'Yuna',
@@ -35,7 +37,7 @@ function corsHeaders(request) {
   const headers = {
     'cache-control': 'no-store',
     'access-control-allow-methods': 'GET, POST, OPTIONS',
-    'access-control-allow-headers': 'content-type, x-cupid-guest, x-cupid-device'
+    'access-control-allow-headers': 'content-type, authorization, x-cupid-guest, x-cupid-device'
   };
   if (origin === new URL(request.url).origin) headers['access-control-allow-origin'] = origin;
   return headers;
@@ -127,6 +129,27 @@ export async function onRequestPost(context) {
     return jsonResponse({ error: 'no_valid_assets' }, 400, corsHeaders(request));
   }
 
+  const nowMs = Date.now();
+  const rateKey = `${sessionGuest}:${request.headers.get('cf-connecting-ip') || 'local'}`;
+  const rateEntry = UNLOCK_RATE_LIMIT.get(rateKey);
+  if (UNLOCK_RATE_LIMIT.size > 512) {
+    for (const [k, v] of UNLOCK_RATE_LIMIT) { if (v.expiresAt <= nowMs) UNLOCK_RATE_LIMIT.delete(k); }
+  }
+  if (!rateEntry || rateEntry.expiresAt <= nowMs) {
+    UNLOCK_RATE_LIMIT.set(rateKey, { count: 1, expiresAt: nowMs + 60000 });
+  } else if (rateEntry.count >= 30) {
+    return jsonResponse({ error: 'rate_limited' }, 429, corsHeaders(request));
+  } else {
+    rateEntry.count += 1;
+  }
+
+  const countRow = await env.DB.prepare(
+    'SELECT COUNT(*) AS c FROM cupid_gallery_unlocks WHERE guest_id = ?'
+  ).bind(guestId).first();
+  if (Number(countRow?.c || 0) >= MAX_UNLOCKS_PER_GUEST) {
+    return jsonResponse({ error: 'guest_unlock_cap_reached' }, 429, corsHeaders(request));
+  }
+
   const normalIds = logicalIds.filter((id) => !Object.hasOwn(PERFECT_CG_TO_CHAR, id));
   const perfectIds = logicalIds.filter((id) => Object.hasOwn(PERFECT_CG_TO_CHAR, id));
   const acceptedPerfect = [];
@@ -135,7 +158,8 @@ export async function onRequestPost(context) {
 
   if (perfectIds.length > 0) {
     const deviceId = String(body?.deviceId || request.headers.get('X-Cupid-Device') || '').trim();
-    if (!CUPID_DEVICE_ID_RE.test(deviceId)) {
+    const authHeader = String(request.headers.get('Authorization') || '').trim();
+    if (!CUPID_DEVICE_ID_RE.test(deviceId) || !/^Bearer\s+rt1\./.test(authHeader)) {
       rejected.push(...perfectIds);
     } else {
       const fetchImpl = typeof env.CUPID_UNLOCK_VERIFY_FETCH === 'function' ? env.CUPID_UNLOCK_VERIFY_FETCH : fetch;
@@ -145,7 +169,7 @@ export async function onRequestPost(context) {
       try {
         const verifyRes = await fetchImpl(`${baseUrl}?userId=${encodeURIComponent(deviceId)}`, {
           method: 'GET',
-          headers: { accept: 'application/json' },
+          headers: { accept: 'application/json', authorization: authHeader },
           ...(controller ? { signal: controller.signal } : {})
         });
         const verifyPayload = verifyRes && verifyRes.ok ? await verifyRes.json().catch(() => null) : null;

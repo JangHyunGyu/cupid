@@ -1361,7 +1361,15 @@ async function sendCupidLogRequest(url, {
     keepaliveOnly = false,
     timeoutMs = CUPID_LOG_REQUEST_TIMEOUT_MS
 } = {}) {
-    const init = { method: 'POST', headers, body, credentials: 'omit', cache: 'no-store' };
+    const reqHeaders = { ...headers };
+    if (String(url || '').includes('/cupid-route-events') && !reqHeaders.Authorization && !reqHeaders.authorization
+        && typeof window !== 'undefined' && typeof window.HaremLogIdentity?.proofFor === 'function') {
+        try {
+            const proof = await window.HaremLogIdentity.proofFor();
+            if (proof) reqHeaders.Authorization = 'Bearer ' + proof;
+        } catch (_) {}
+    }
+    const init = { method: 'POST', headers: reqHeaders, body, credentials: 'omit', cache: 'no-store' };
     if (keepalive) {
         const budget = getCupidKeepaliveBudget();
         const bytes = getCupidLogByteLength(body);
@@ -2250,7 +2258,7 @@ String((((__oc50 = (__oc49 = root.archerlabAccount) === null || __oc49 === void 
         session = null;
         pending = null;
     })));
-        root.HaremLogIdentity = Object.freeze({ capture: subject, proofFor, prepare: () => { void proofFor().catch(() => {}); } });
+        root.HaremLogIdentity = Object.freeze({ capture: subject, proofFor, resolveProofFor: proofFor, prepare: () => { void proofFor().catch(() => {}); } });
     })(window);
 }
 if (typeof window !== 'undefined') {

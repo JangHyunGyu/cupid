@@ -85,15 +85,18 @@ export async function getHiddenImages({ fetchImpl = globalThis.fetch, now = Date
       if (list) {
         memo.shas = list.shas;
         memo.revision = list.revision;
+        memo.at = now;
         if (cache) {
           const putTask = writeEdgeHiddenList(cache, list);
           if (typeof waitUntil === 'function') waitUntil(putTask);
           else await putTask;
         }
+      } else {
+        // Short 2s backoff on cold failure so recovery is quick.
+        memo.at = now - HIDDEN_TTL_MS + 2000;
       }
-      memo.at = now;
     } catch {
-      memo.at = now;
+      memo.at = now - HIDDEN_TTL_MS + 2000;
     }
   };
 
