@@ -274,7 +274,7 @@
   },
   "hidden_perfect_homeroom_ep1": {
     "name": "{name}",
-    "text": "*That night at our table, we barely talked about high school at all. Instead, we stayed up late talking about the four years each of us had pushed through and the days we'd build together next.*"
+    "text": "*That night at our table, we barely talked about school at all. Instead, we stayed up late talking about the four years each of us had pushed through and the days we'd build together next.*"
   },
   "hidden_perfect_homeroom_ep2": {
     "name": "{name}",
@@ -439,7 +439,7 @@
   "hidden_perfect_nurse_check": {},
   "hidden_perfect_nurse_1": {
     "name": "{name}",
-    "text": "*Five years have passed since I graduated high school. It's already been two years of working away from home and living alone. On a weekend afternoon I happen into a booth at a health fair, and I stop when I see the name tag on the chest of the first-aid instructor. A name I never once forgot: Lee Juwon.*"
+    "text": "*Five years have passed since I graduated from school. It's already been two years of working away from home and living alone. On a weekend afternoon I happen into a booth at a health fair, and I stop when I see the name tag on the chest of the first-aid instructor. A name I never once forgot: Lee Juwon.*"
   },
   "hidden_perfect_nurse_2": {
     "name": "School Nurse",
@@ -491,7 +491,7 @@
   },
   "hidden_true_nurse_1": {
     "name": "{name}",
-    "text": "*Four years have passed since high school graduation. On a spring commute home, a year after I took my first job and moved out on my own, I hear a gentle voice at a local health campaign booth in the plaza in front of the station, and it stops me.*"
+    "text": "*Four years have passed since school graduation. On a spring commute home, a year after I took my first job and moved out on my own, I hear a gentle voice at a local health campaign booth in the plaza in front of the station, and it stops me.*"
   },
   "hidden_true_nurse_2": {
     "name": "{name}",
@@ -707,7 +707,7 @@
   },
   "perfect_epilogue_1_seo": {
     "name": "{name}",
-    "text": "*Even after graduating from high school, the promise we shared on the rooftop that day carried right on.*"
+    "text": "*Even after graduating from school, the promise we shared on the rooftop that day carried right on.*"
   },
   "perfect_epilogue_bridge_seo": {
     "name": "System",

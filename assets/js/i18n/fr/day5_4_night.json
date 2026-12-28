@@ -274,7 +274,7 @@
   },
   "hidden_perfect_homeroom_ep1": {
     "name": "{name}",
-    "text": "*Ce soir-là, assis face à face à table, nous avons peu parlé de nos années de lycée. Les quatre années passées chacun de notre côté et le quotidien que nous allions bâtir ensemble ont nourri notre conversation tard dans la nuit.*"
+    "text": "*Ce soir-là, assis face à face à table, nous avons peu parlé de nos années d'école. Les quatre années passées chacun de notre côté et le quotidien que nous allions bâtir ensemble ont nourri notre conversation tard dans la nuit.*"
   },
   "hidden_perfect_homeroom_ep2": {
     "name": "{name}",
@@ -439,7 +439,7 @@
   "hidden_perfect_nurse_check": {},
   "hidden_perfect_nurse_1": {
     "name": "{name}",
-    "text": "*Cinq ans se sont écoulés depuis ma sortie du lycée. Cela fait déjà deux ans que je travaille loin de chez moi et que je vis seul. Un après-midi de week-end, je tombe sur un stand lors d'une foire de santé, et je m'arrête en voyant le nom sur le badge de l'instructrice de premiers secours. Un nom que je n'ai jamais oublié. Lee Juwon.*"
+    "text": "*Cinq ans se sont écoulés depuis ma sortie de l'école. Cela fait déjà deux ans que je travaille loin de chez moi et que je vis seul. Un après-midi de week-end, je tombe sur un stand lors d'une foire de santé, et je m'arrête en voyant le nom sur le badge de l'instructrice de premiers secours. Un nom que je n'ai jamais oublié. Lee Juwon.*"
   },
   "hidden_perfect_nurse_2": {
     "name": "Infirmière",
@@ -491,7 +491,7 @@
   },
   "hidden_true_nurse_1": {
     "name": "{name}",
-    "text": "*Quatre ans ont passé depuis la fin du lycée. Un jour de printemps, alors que je rentrais du travail après un an d'indépendance dans mon premier emploi, j'entends une voix chaleureuse qui m'arrête net devant un stand de campagne de santé locale sur la place devant la gare.*"
+    "text": "*Quatre ans ont passé depuis la fin de l'école. Un jour de printemps, alors que je rentrais du travail après un an d'indépendance dans mon premier emploi, j'entends une voix chaleureuse qui m'arrête net devant un stand de campagne de santé locale sur la place devant la gare.*"
   },
   "hidden_true_nurse_2": {
     "name": "{name}",
@@ -707,7 +707,7 @@
   },
   "perfect_epilogue_1_seo": {
     "name": "{name}",
-    "text": "*Même après avoir obtenu notre diplôme de fin de lycée, la promesse échangée ce jour-là sur le toit a continué tout naturellement.*"
+    "text": "*Même après avoir obtenu avoir terminé l'école, la promesse échangée ce jour-là sur le toit a continué tout naturellement.*"
   },
   "perfect_epilogue_bridge_seo": {
     "name": "Système",

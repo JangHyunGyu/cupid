@@ -439,7 +439,7 @@
   "hidden_perfect_nurse_check": {},
   "hidden_perfect_nurse_1": {
     "name": "{name}",
-    "text": "*Fünf Jahre sind seit dem Highschool-Abschluss vergangen. Seit zwei Jahren arbeite ich in einer anderen Stadt und lebe allein. An einem Wochenendnachmittag komme ich zufällig an einem Stand auf einer Gesundheitsmesse vorbei und bleibe beim Anblick des Namensschilds der Erste-Hilfe-Ausbilderin stehen. Ein Name, den ich nie vergessen habe: Lee Juwon.*"
+    "text": "*Fünf Jahre sind seit dem Schulabschluss vergangen. Seit zwei Jahren arbeite ich in einer anderen Stadt und lebe allein. An einem Wochenendnachmittag komme ich zufällig an einem Stand auf einer Gesundheitsmesse vorbei und bleibe beim Anblick des Namensschilds der Erste-Hilfe-Ausbilderin stehen. Ein Name, den ich nie vergessen habe: Lee Juwon.*"
   },
   "hidden_perfect_nurse_2": {
     "name": "Schulkrankenschwester",
@@ -491,7 +491,7 @@
   },
   "hidden_true_nurse_1": {
     "name": "{name}",
-    "text": "*Vier Jahre sind seit dem Highschool-Abschluss vergangen. Auf dem Heimweg im Frühling, im ersten Jahr nach meinem Berufseinstieg und Auszug. Auf dem Bahnhofsvorplatz lässt mich eine vertraute, freundliche Stimme am Stand einer Gesundheitskampagne innehalten.*"
+    "text": "*Vier Jahre sind seit dem Schulabschluss vergangen. Auf dem Heimweg im Frühling, im ersten Jahr nach meinem Berufseinstieg und Auszug. Auf dem Bahnhofsvorplatz lässt mich eine vertraute, freundliche Stimme am Stand einer Gesundheitskampagne innehalten.*"
   },
   "hidden_true_nurse_2": {
     "name": "{name}",

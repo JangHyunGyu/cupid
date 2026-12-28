@@ -274,7 +274,7 @@
   },
   "hidden_perfect_homeroom_ep1": {
     "name": "{name}",
-    "text": "*Naquela noite, à mesa onde nos sentamos frente a frente, não falamos muito dos tempos do ensino médio. As noites que cada um enfrentou nos últimos quatro anos e o cotidiano que preencheríamos juntos daqui em diante seguiram até tarde da noite.*"
+    "text": "*Naquela noite, à mesa onde nos sentamos frente a frente, não falamos muito dos tempos da escola. As noites que cada um enfrentou nos últimos quatro anos e o cotidiano que preencheríamos juntos daqui em diante seguiram até tarde da noite.*"
   },
   "hidden_perfect_homeroom_ep2": {
     "name": "{name}",
@@ -439,7 +439,7 @@
   "hidden_perfect_nurse_check": {},
   "hidden_perfect_nurse_1": {
     "name": "{name}",
-    "text": "*Cinco anos se passaram desde a formatura do ensino médio. Já faz dois anos que trabalho em outra cidade e moro sozinho. Numa tarde de fim de semana, paro diante de um estande numa feira de saúde por onde passei por acaso ao ver o crachá da instrutora de primeiros socorros. Um nome que nunca esqueci: Lee Juwon.*"
+    "text": "*Cinco anos se passaram desde a formatura da escola. Já faz dois anos que trabalho em outra cidade e moro sozinho. Numa tarde de fim de semana, paro diante de um estande numa feira de saúde por onde passei por acaso ao ver o crachá da instrutora de primeiros socorros. Um nome que nunca esqueci: Lee Juwon.*"
   },
   "hidden_perfect_nurse_2": {
     "name": "Enfermeira",
@@ -491,7 +491,7 @@
   },
   "hidden_true_nurse_1": {
     "name": "{name}",
-    "text": "*Quatro anos se passaram desde a formatura do ensino médio. Voltando do trabalho num dia de primavera, no primeiro ano desde que consegui meu primeiro emprego e fui morar sozinho. Uma voz acolhedora vinda de um estande de campanha de saúde local na praça diante da estação faz meus passos pararem.*"
+    "text": "*Quatro anos se passaram desde a formatura da escola. Voltando do trabalho num dia de primavera, no primeiro ano desde que consegui meu primeiro emprego e fui morar sozinho. Uma voz acolhedora vinda de um estande de campanha de saúde local na praça diante da estação faz meus passos pararem.*"
   },
   "hidden_true_nurse_2": {
     "name": "{name}",
@@ -707,7 +707,7 @@
   },
   "perfect_epilogue_1_seo": {
     "name": "{name}",
-    "text": "*Mesmo depois de nos formarmos no ensino médio, a promessa que fizemos naquele dia no terraço continuou firme.*"
+    "text": "*Mesmo depois de nos formarmos na escola, a promessa que fizemos naquele dia no terraço continuou firme.*"
   },
   "perfect_epilogue_bridge_seo": {
     "name": "Sistema",
