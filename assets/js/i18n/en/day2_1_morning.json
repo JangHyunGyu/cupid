@@ -1,361 +1,361 @@
 {
-    "hidden_homeroom_d2_low": {
-        "name": "Homeroom Teacher",
-        "text": "*Adjusting the folder in her arms as she walks past, she says,* I'm busy today, so it'll be hard to talk one-on-one. See you in class."
-    },
-    "hidden_homeroom_d2_neg": {
-        "name": "Homeroom Teacher",
-        "text": "*Holding the file folder against her chest, she looks away.* There's nothing we need to talk about right now. Hurry back to class."
-    },
-    "morning2_start": {
-        "name": "{name}",
-        "text": "*My second morning after transferring. The creases in my uniform sleeves have faded since yesterday. Running over the class schedule I jotted down yesterday, I pause outside our classroom's front door.*"
-    },
-    "morning2_start_2": {},
-    "morning2_greet_seo_1": {},
-    "morning2_greet_seo_1_roof": {
-        "name": "Seoyeon",
-        "text": "You kept lunch open today like we talked about on the roof yesterday, right?"
-    },
-    "morning2_greet_seo_1_gate": {
-        "name": "Seoyeon",
-        "text": "I'm here for the morning headcount. Sit down."
-    },
-    "morning2_greet_seo_2": {
-        "name": "Seoyeon",
-        "text": "You're here early today. Finding your way to the classroom isn't confusing anymore, right? *At her voice from the hallway doorway, Dain's chair shifts beside me and Yuna turns a page by the window.*"
-    },
-    "morning2_greet_seo_others_2": {
-        "name": "{name}",
-        "text": "*Seoyeon adjusts her glasses, gives me a brief nod of acknowledgment, and turns back toward the hallway leading to the staff room.*"
-    },
-    "morning2_greet_dain_1": {},
-    "morning2_greet_dain_2": {
-        "name": "Dain",
-        "text": "Still half asleep? Why the slow response? *Stepping right up beside me, she gives my shoulder a light tap.*"
-    },
-    "morning2_greet_dain_others": {
-        "name": "{name}",
-        "text": "I'll be wiped out before morning homeroom even starts. Why is your voice so loud first thing in the morning? *Beyond the hallway window, Seoyeon walks past flipping through a file folder.*"
-    },
-    "morning2_greet_dain_others_seo": {
-        "name": "Seoyeon",
-        "text": "Full of energy, this early in the morning."
-    },
-    "morning2_greet_dain_others_yuna": {
-        "name": "{name}",
-        "text": "*In the seat behind me, the tip of Yuna's fountain pen pauses, leaving a tiny violet ink dot on the corner of her open notebook.*"
-    },
-    "morning2_greet_yuna_1": {},
-    "morning2_greet_yuna_2": {
-        "name": "{name}",
-        "text": "*About to sit down, I spot a folded note on my desk. Unfolding it, I find a line written in pale violet ink: 'To the library annex at lunch. — Yuna'.*"
-    },
-    "morning2_greet_yuna_others": {},
-    "morning2_greet_yuna_others_seo": {
-        "name": "Seoyeon",
-        "text": "A secret letter this early in the morning? Is it something I'm not allowed to see? *She glances at the corner of the paper in my hand.*"
-    },
-    "morning2_greet_yuna_others_dain": {
-        "name": "Dain",
-        "text": "Oh, what's that! Show me too, quick!"
-    },
-    "morning2_greet_yuna_others_2": {
-        "name": "{name}",
-        "text": "*I quickly fold the note in half and hide it in my palm. My fingers tighten around it, afraid of getting caught.*"
-    },
-    "morning2_yuna_seen": {
-        "name": "Yuna",
-        "text": "*Gazing steadily at my face from her window seat, she tilts her head slightly and murmurs.* ...Strange. You really look like someone I've seen before."
-    },
-    "morning2_note_1": {
-        "name": "{name}",
-        "text": "*With those words, Yuna turns toward the window. Puzzled, I go to sit at my desk and find a neatly folded note right in the middle.*"
-    },
-    "morning2_note_2": {
-        "name": "{name}",
-        "text": "*'Come to the library annex at lunch. — Yuna'*"
-    },
-    "morning2_seo_1": {},
-    "morning2_seo_4": {
-        "name": "{name}",
-        "text": "For a busy student council president, you sure drop by someone else's classroom doorway a lot in the morning."
-    },
-    "morning2_seo_5": {
-        "name": "Seoyeon",
-        "text": "I stopped for a second on my way to drop papers at the staff room. Just wanted to check in and see how you're holding up."
-    },
-    "morning2_minsu_1": {
-        "name": "Seoyeon",
-        "text": "I've seen you now, so I'll get going. Wouldn't look great if I came to see you and ended up late myself. *As she turns, the corner of her clipboard taps against the doorframe.*"
-    },
-    "morning2_minsu_1b": {
-        "name": "{name}",
-        "text": "*I'm watching Seoyeon disappear around the corner when Minsu, sitting in front of me, whips around looking bewildered.*"
-    },
-    "morning2_minsu_3": {
-        "name": "Minsu",
-        "text": "Hey, you've only been here two days, and the student council president already comes to the door to say hello? I've been here a whole year and can barely even catch her eye in the hall."
-    },
-    "morning2_dain_claim_1": {
-        "name": "{name}",
-        "text": "Probably because you're always making a racket in the hallway."
-    },
-    "morning2_dain_claim_2": {
-        "name": "Minsu",
-        "text": "Hey, even if it's true, do you have to throw it straight in my face?! That's not the point right now!"
-    },
-    "morning2_dain_claim_3": {
-        "name": "{name}",
-        "text": "*Beyond the hallway window, Seoyeon flashes past with papers hugged to her chest, brushing a hand over her reddened ear as she walks.*"
-    },
-    "morning2_dain_claim_4": {
-        "name": "Dain",
-        "text": "Ooh, looks like that strict student council president has her eye on our transfer student. You've got more game than I thought!"
-    },
-    "morning2_dain_claim_5": {
-        "name": "{name}",
-        "text": "Did you just say “our” transfer student?"
-    },
-    "morning2_dain_claim_6": {
-        "name": "Dain",
-        "text": "Obviously. Same class, and I'm the desk partner right next to you! I can at least call dibs on that much."
-    },
-    "morning2_break_transition": {
-        "name": "{name}",
-        "text": "*First period ends, and I step out to the hall window to cool off from the noisy heat of the classroom.*"
-    },
-    "morning2_break_transition_b": {
-        "name": "{name}",
-        "text": "*By the window, I lock eyes with my homeroom teacher walking down the hallway, an attendance book tucked under one arm.*"
-    },
-    "hidden_homeroom_d2_1": {
-        "name": "Homeroom Teacher",
-        "text": "Good timing, {name}. Come with me to the staff room for a minute."
-    },
-    "hidden_homeroom_d2_1_b": {
-        "name": "{name}",
-        "text": "Did some kind of problem come up?"
-    },
-    "hidden_homeroom_d2_1_c": {
-        "name": "Homeroom Teacher",
-        "text": "No need to be scared. There's still transfer paperwork left to check. It's purely administrative."
-    },
-    "hidden_homeroom_d2_2": {
-        "name": "{name}",
-        "text": "*From between the pages of the attendance book she's holding, the corner of the transfer papers with my name on them peeks out slightly.*"
-    },
-    "hidden_homeroom_d2_2_b": {
-        "name": "{name}",
-        "text": "*As I approach the homeroom teacher's desk, a stack of manuscript paper is visible through the half-open drawer.* Ma'am, is it all right if I sit here?"
-    },
-    "hidden_homeroom_d2_3": {
-        "name": "Homeroom Teacher",
-        "text": "Yeah, have a seat. Looking at your records from your old school, your Korean grades stood out—does the subject suit you well?"
-    },
-    "hidden_homeroom_d2_3_b": {
-        "name": "{name}",
-        "text": "Reading the passages in class just feels less boring than the rest."
-    },
-    "hidden_homeroom_d2_3_c": {
-        "name": "{name}",
-        "text": "You have quite a lot of literature books on your staff-room desk too. *The teacher slides the attendance book from under her arm over the edge of the desk, blocking my view of the open drawer.*"
-    },
-    "hidden_homeroom_d2_3_d": {
-        "name": "Homeroom Teacher",
-        "text": "Oh, yeah. As I organize things, they end up piling up everywhere. *She checks the half-open drawer out of the corner of her eye, then looks back at me.* Do you enjoy reading books too?"
-    },
-    "hidden_homeroom_d2_3_e": {},
-    "hidden_homeroom_d2_3_f": {
-        "name": "{name}",
-        "text": "I like reading, though I haven't worked up the nerve to try writing anything myself yet."
-    },
-    "hidden_homeroom_d2_3_g": {
-        "name": "Homeroom Teacher",
-        "text": "Oh, the drawer rail caught again. Anyway, outside of textbooks, do you read much on your own? *Nudging the stuck drawer shut with her knee, she catches my eye.*"
-    },
-    "hidden_homeroom_d2_choice1": {
-        "name": "{name}",
-        "text": "*Closing the drawer and lifting her head, the homeroom teacher waits across the desk for my answer.*",
-        "choices": [
-            "What about you? What do you read?",
-            "I do like reading.",
-            "You only read difficult books, right?"
-        ]
-    },
-    "hidden_homeroom_d2_choice1_a": {
-        "name": "Homeroom Teacher",
-        "text": "I read mystery novels a lot. Less about who did it, more about following someone's mind all the way to why they made that choice."
-    },
-    "hidden_homeroom_d2_choice1_b": {
-        "name": "Homeroom Teacher",
-        "text": "*She lightly taps the corner of a file folder with the tip of her pen.* Is that so? Knowing how to patiently read someone else's story is a good habit."
-    },
-    "hidden_homeroom_d2_5": {},
-    "hidden_homeroom_d2_6": {
-        "name": "Homeroom Teacher",
-        "text": "Well, it just crossed my mind so I asked. My desk's a bit messy, isn't it? Start of the semester means lots of paperwork to sort through. *She tidies a stack of handouts at the corner of her desk.*"
-    },
-    "hidden_homeroom_d2_7": {
-        "name": "Homeroom Teacher",
-        "text": "So how's day two treating you? Does the class feel a bit more comfortable than yesterday?"
-    },
-    "hidden_homeroom_d2_7_b": {
-        "name": "{name}",
-        "text": "Yes. It's much more comfortable than yesterday. The kids in class talk to me first, too."
-    },
-    "hidden_homeroom_d2_8": {
-        "name": "Homeroom Teacher",
-        "text": "Dain sitting next to you can be pretty loud, right? Still, there's a big difference between a kid who stirs up trouble and one who's just bursting with energy."
-    },
-    "hidden_homeroom_d2_8_b": {
-        "name": "{name}",
-        "text": "Hearing you put it like that, Dain must be pretty well-known in the staff room too."
-    },
-    "hidden_homeroom_d2_8_c": {
-        "name": "Homeroom Teacher",
-        "text": "It's not so much that she's famous—as her homeroom teacher, I just can't help worrying about her. *She shifts her gaze toward the window, then lowers her eyes to the attendance book on her desk.*"
-    },
-    "hidden_homeroom_d2_8_d": {
-        "name": "{name}",
-        "text": "*In the open attendance book, beside the name “Dain,” the pen tip in the homeroom teacher's hand pauses.*"
-    },
-    "hidden_homeroom_d2_8_e": {
-        "name": "Homeroom Teacher",
-        "text": "*She closes the attendance book without a sound.* Anyway, your transfer paperwork is all processed now. Nothing out of order."
-    },
-    "hidden_homeroom_d2_8_f": {},
-    "hidden_homeroom_d2_9": {
-        "name": "{name}",
-        "text": "That's a relief. I got a little nervous thinking I might've missed a form."
-    },
-    "hidden_homeroom_d2_10": {
-        "name": "Homeroom Teacher",
-        "text": "This much is just part of a homeroom teacher's regular duties. Don't feel sorry or make it awkward."
-    },
-    "hidden_homeroom_d2_choice2": {
-        "name": "{name}",
-        "text": "*The homeroom teacher's fingertips trace the corner of the cork coaster.*",
-        "choices": [
-            "For 'just work,' you look pretty happy about it.",
-            "Thanks for looking out for me.",
-            "Is checking on me like this part of your job, too?"
-        ]
-    },
-    "hidden_homeroom_d2_choice2_trap": {
-        "name": "Homeroom Teacher",
-        "text": "*Her fingers stop cold on the coaster.* If you read a teacher's concern that way, we have a problem."
-    },
-    "hidden_homeroom_d2_choice2_a": {
-        "name": "Homeroom Teacher",
-        "text": "If the new student in my class is settling in well, of course that feels good."
-    },
-    "hidden_homeroom_d2_choice2_b": {
-        "name": "Homeroom Teacher",
-        "text": "Well, hearing you put it like that makes sorting all that paperwork feel worth it."
-    },
-    "hidden_homeroom_d2_11": {
-        "name": "Homeroom Teacher",
-        "text": "Since you're all seniors, everyone's on edge—kids drop by the staff room pretty often when something's weighing on them. Come find me too if anything's bothering you."
-    },
-    "hidden_homeroom_d2_11_b": {
-        "name": "Homeroom Teacher",
-        "text": "You don't need to feel sorry for coming to the staff room. It's okay if you don't say things that are still hard to bring up. *Tugging her cardigan sleeve down slightly, she adds in a low voice.*"
-    },
-    "hidden_homeroom_d2_12": {},
-    "morning2_seo_dust_1": {
-        "name": "Seoyeon",
-        "text": "What have you got all over your shoulder? *Stopping in the hallway, she looks at my shoulder.*"
-    },
-    "morning2_seo_dust_2": {
-        "name": "Seoyeon",
-        "text": "Don't move. Stay still for a second."
-    },
-    "morning2_seo_dust_3": {
-        "name": "{name}",
-        "text": "*Seoyeon steps closer, and her fingertips touch my uniform at the shoulder. With a gentle touch, she lightly brushes the dust off twice.*"
-    },
-    "morning2_seo_dust_4": {
-        "name": "Seoyeon",
-        "text": "There was something like chalk dust on your shoulder."
-    },
-    "morning2_seo_dust_5": {
-        "name": "{name}",
-        "text": "Your hand shot over without warning—you startled me. *Feeling oddly flustered, I adjust my uniform jacket.*"
-    },
-    "morning2_seo_dust_6": {
-        "name": "Seoyeon",
-        "text": "Why are you jumping like that? I only brushed it off for a second."
-    },
-    "morning2_dain_react_1": {
-        "name": "{name}",
-        "text": "*After Seoyeon disappears down the end of the hall, I lightly brush a hand over the shoulder she just touched.*"
-    },
-    "morning2_dain_react_3": {
-        "name": "Dain",
-        "text": "Hey, what was that just now? The student council president touched your shoulder, right?"
-    },
-    "morning2_dain_react_4": {
-        "name": "{name}",
-        "text": "She wasn't feeling me up—there was something on my shoulder, so she brushed it off."
-    },
-    "morning2_dain_react_5": {
-        "name": "Dain",
-        "text": "Sounds suspicious. Was there actually something on there?"
-    },
-    "morning2_dain_react_6": {
-        "name": "{name}",
-        "text": "It was chalk dust, I swear. Why are you squinting at me like that? *I casually slip my hand off my shoulder and into my pocket.*"
-    },
-    "hidden_homeroom_d2_freetalk": {
-        "name": "Homeroom Teacher",
-        "text": "*She turns her chair toward me.* Anything else you wanted to ask?",
-        "context": "It is the morning of Day 2, just after a counseling meeting in the faculty office. The transfer student happened to glimpse a bundle of manuscript paper in the homeroom teacher's half-open drawer but does not yet know what kind of writing it is or its history. They are a teacher and student beginning to build trust. Do not arbitrarily decide the manuscript's contents or cross the teacher-student boundary.",
-        "personality": "The homeroom teacher is calm, responsible, and listens before she advises. Her embarrassment about the personal manuscript appears in a brief hesitation, but she does not place emotional responsibility on the student and keeps a warm, appropriate boundary."
-    },
-    "hidden_homeroom_d2_choice1_trap": {
-        "name": "Homeroom Teacher",
-        "text": "Being a language teacher doesn't mean the books I read on my breaks have to be difficult and dry."
-    },
-    "morning2_greet_none_1": {
-        "name": "{name}",
-        "text": "*I open the classroom door and step in, and no one comes over. Only the thud of my bag landing on my desk hangs heavy in the room.*"
-    },
-    "morning2_greet_none_2": {
-        "name": "{name}",
-        "text": "*Passing the hallway window, Seoyeon only flips through a file folder while Dain turns toward her friends. By the window, Yuna doesn't lift her eyes from her open book.*"
-    },
-    "morning2_greet_none_tone": {},
-    "morning2_greet_none_neg_1": {
-        "name": "{name}",
-        "text": "*I open the classroom's front door, and the few eyes that flick over quickly look away, cold. The sound of my bag hitting the desk echoes far too loud.*"
-    },
-    "morning2_greet_none_neg_2": {
-        "name": "{name}",
-        "text": "*In the end, not one of the three gives this way so much as a glance.*"
-    },
-    "morning2_greet_dain_1_fun": {
-        "name": "Dain",
-        "text": "*Quick footsteps catch up right behind me.* Hey, yesterday was fun, wasn't it? Hang out with me again today!"
-    },
-    "morning2_greet_dain_1_plain": {
-        "name": "Dain",
-        "text": "*Just as I'm about to step over the classroom threshold, a cheerful voice rings out from behind me.* Oh, transfer student! Make sure you keep your energy up from the morning today too!"
-    },
-    "morning2_greet_yuna_1_thanks": {
-        "name": "Yuna",
-        "text": "*When our eyes meet from her window seat, she speaks softly.* Thanks for staying beside me yesterday."
-    },
-    "morning2_seo_1_fresh": {
-        "name": "Seoyeon",
-        "text": "*As the classroom briefly quiets down, she pauses at the open front door and leans her head slightly inside the doorframe.* Did you sleep well last night without tossing and turning?"
-    },
-    "morning2_seo_1_again": {
-        "name": "Seoyeon",
-        "text": "*Just before morning homeroom as the classroom quiets down, Seoyeon pokes her head back through the open front door.* Oh, I forgot to ask earlier—did you sleep well last night?"
-    },
-    "hidden_homeroom_d2_11_cool": {
-        "name": "Homeroom Teacher",
-        "text": "*She takes a brief breath and closes the file folder.* If you need counseling, apply during official advising hours. Don't invite needless misunderstandings."
-    }
+  "hidden_homeroom_d2_low": {
+    "name": "Homeroom Teacher",
+    "text": "*Adjusting the folder in her arms as she walks past, she says,* I'm busy today, so it'll be hard to talk one-on-one. See you in class."
+  },
+  "hidden_homeroom_d2_neg": {
+    "name": "Homeroom Teacher",
+    "text": "*Holding the file folder against her chest, she looks away.* There's nothing we need to talk about right now. Hurry back to class."
+  },
+  "morning2_start": {
+    "name": "{name}",
+    "text": "*My second morning after transferring. The creases in my uniform sleeves have faded since yesterday. Running over the class schedule I jotted down yesterday, I pause outside our classroom's front door.*"
+  },
+  "morning2_start_2": {},
+  "morning2_greet_seo_1": {},
+  "morning2_greet_seo_1_roof": {
+    "name": "Seoyeon",
+    "text": "You kept lunch open today like we talked about on the roof yesterday, right?"
+  },
+  "morning2_greet_seo_1_gate": {
+    "name": "Seoyeon",
+    "text": "I'm here for the morning headcount. Sit down."
+  },
+  "morning2_greet_seo_2": {
+    "name": "Seoyeon",
+    "text": "You're here early today. Finding your way to the classroom isn't confusing anymore, right? *At her voice from the hallway doorway, Dain's chair shifts beside me and Yuna turns a page by the window.*"
+  },
+  "morning2_greet_seo_others_2": {
+    "name": "{name}",
+    "text": "*Seoyeon adjusts her glasses, gives me a brief nod of acknowledgment, and turns back toward the hallway leading to the staff room.*"
+  },
+  "morning2_greet_dain_1": {},
+  "morning2_greet_dain_2": {
+    "name": "Dain",
+    "text": "Still half asleep? Why the slow response? *Stepping right up beside me, she gives my shoulder a light tap.*"
+  },
+  "morning2_greet_dain_others": {
+    "name": "{name}",
+    "text": "I'll be wiped out before morning homeroom even starts. Why is your voice so loud first thing in the morning? *Beyond the hallway window, Seoyeon walks past flipping through a file folder.*"
+  },
+  "morning2_greet_dain_others_seo": {
+    "name": "Seoyeon",
+    "text": "Full of energy, this early in the morning."
+  },
+  "morning2_greet_dain_others_yuna": {
+    "name": "{name}",
+    "text": "*In the seat behind me, the tip of Yuna's fountain pen pauses, leaving a tiny violet ink dot on the corner of her open notebook.*"
+  },
+  "morning2_greet_yuna_1": {},
+  "morning2_greet_yuna_2": {
+    "name": "{name}",
+    "text": "*About to sit down, I spot a folded note on my desk. Unfolding it, I find a line written in pale violet ink: 'To the library annex at lunch. — Yuna'.*"
+  },
+  "morning2_greet_yuna_others": {},
+  "morning2_greet_yuna_others_seo": {
+    "name": "Seoyeon",
+    "text": "A secret letter this early in the morning? Is it something I'm not allowed to see? *She glances at the corner of the paper in my hand.*"
+  },
+  "morning2_greet_yuna_others_dain": {
+    "name": "Dain",
+    "text": "Oh, what's that! Show me too, quick!"
+  },
+  "morning2_greet_yuna_others_2": {
+    "name": "{name}",
+    "text": "*I quickly fold the note in half and hide it in my palm. My fingers tighten around it, afraid of getting caught.*"
+  },
+  "morning2_yuna_seen": {
+    "name": "Yuna",
+    "text": "*Gazing steadily at my face from her window seat, she tilts her head slightly and murmurs.* ...Strange. You really look like someone I've seen before."
+  },
+  "morning2_note_1": {
+    "name": "{name}",
+    "text": "*With those words, Yuna turns toward the window. Puzzled, I go to sit at my desk and find a neatly folded note right in the middle.*"
+  },
+  "morning2_note_2": {
+    "name": "{name}",
+    "text": "*'Come to the library annex at lunch. — Yuna'*"
+  },
+  "morning2_seo_1": {},
+  "morning2_seo_4": {
+    "name": "{name}",
+    "text": "For a busy student council president, you sure drop by someone else's classroom doorway a lot in the morning."
+  },
+  "morning2_seo_5": {
+    "name": "Seoyeon",
+    "text": "I stopped for a second on my way to drop papers at the staff room. Just wanted to check in and see how you're holding up."
+  },
+  "morning2_minsu_1": {
+    "name": "Seoyeon",
+    "text": "I've seen you now, so I'll get going. Wouldn't look great if I came to see you and ended up late myself. *As she turns, the corner of her clipboard taps against the doorframe.*"
+  },
+  "morning2_minsu_1b": {
+    "name": "{name}",
+    "text": "*I'm watching Seoyeon disappear around the corner when Minsu, sitting in front of me, whips around looking bewildered.*"
+  },
+  "morning2_minsu_3": {
+    "name": "Minsu",
+    "text": "Hey, you've only been here two days, and the student council president already comes to the door to say hello? I've been here a whole year and can barely even catch her eye in the hall."
+  },
+  "morning2_dain_claim_1": {
+    "name": "{name}",
+    "text": "Probably because you're always making a racket in the hallway."
+  },
+  "morning2_dain_claim_2": {
+    "name": "Minsu",
+    "text": "Hey, even if it's true, do you have to throw it straight in my face?! That's not the point right now!"
+  },
+  "morning2_dain_claim_3": {
+    "name": "{name}",
+    "text": "*Beyond the hallway window, Seoyeon flashes past with papers hugged to her chest, brushing a hand over her reddened ear as she walks.*"
+  },
+  "morning2_dain_claim_4": {
+    "name": "Dain",
+    "text": "Ooh, looks like that strict student council president has her eye on our transfer student. You've got more game than I thought!"
+  },
+  "morning2_dain_claim_5": {
+    "name": "{name}",
+    "text": "Did you just say “our” transfer student?"
+  },
+  "morning2_dain_claim_6": {
+    "name": "Dain",
+    "text": "Obviously. Same class, and I'm the desk partner right next to you! I can at least call dibs on that much."
+  },
+  "morning2_break_transition": {
+    "name": "{name}",
+    "text": "*First period ends, and I step out to the hall window to cool off from the noisy heat of the classroom.*"
+  },
+  "morning2_break_transition_b": {
+    "name": "{name}",
+    "text": "*By the window, I lock eyes with my homeroom teacher walking down the hallway, an attendance book tucked under one arm.*"
+  },
+  "hidden_homeroom_d2_1": {
+    "name": "Homeroom Teacher",
+    "text": "Good timing, {name}. Come with me to the staff room for a minute."
+  },
+  "hidden_homeroom_d2_1_b": {
+    "name": "{name}",
+    "text": "Did some kind of problem come up?"
+  },
+  "hidden_homeroom_d2_1_c": {
+    "name": "Homeroom Teacher",
+    "text": "No need to be scared. There's still transfer paperwork left to check. It's purely administrative."
+  },
+  "hidden_homeroom_d2_2": {
+    "name": "{name}",
+    "text": "*From between the pages of the attendance book she's holding, the corner of the transfer papers with my name on them peeks out slightly.*"
+  },
+  "hidden_homeroom_d2_2_b": {
+    "name": "{name}",
+    "text": "*As I approach the homeroom teacher's desk, a stack of manuscript paper is visible through the half-open drawer.* Ma'am, is it all right if I sit here?"
+  },
+  "hidden_homeroom_d2_3": {
+    "name": "Homeroom Teacher",
+    "text": "Yeah, have a seat. Looking at your records from your old school, your Korean grades stood out—does the subject suit you well?"
+  },
+  "hidden_homeroom_d2_3_b": {
+    "name": "{name}",
+    "text": "Reading the passages in class just feels less boring than the rest."
+  },
+  "hidden_homeroom_d2_3_c": {
+    "name": "{name}",
+    "text": "You have quite a lot of literature books on your staff-room desk too. *The teacher slides the attendance book from under her arm over the edge of the desk, blocking my view of the open drawer.*"
+  },
+  "hidden_homeroom_d2_3_d": {
+    "name": "Homeroom Teacher",
+    "text": "Oh, yeah. As I organize things, they end up piling up everywhere. *She checks the half-open drawer out of the corner of her eye, then looks back at me.* Do you enjoy reading books too?"
+  },
+  "hidden_homeroom_d2_3_e": {},
+  "hidden_homeroom_d2_3_f": {
+    "name": "{name}",
+    "text": "Reading is fine, though actually trying to write something myself still feels tough."
+  },
+  "hidden_homeroom_d2_3_g": {
+    "name": "Homeroom Teacher",
+    "text": "Oh, the drawer rail caught again. Anyway, outside of textbooks, do you read much on your own? *Nudging the stuck drawer shut with her knee, she catches my eye.*"
+  },
+  "hidden_homeroom_d2_choice1": {
+    "name": "{name}",
+    "text": "*Closing the drawer, the homeroom teacher asks, \"Do you enjoy reading—or ever try writing a few lines?\" and waits across the desk.*",
+    "choices": [
+      "What about you? What do you read?",
+      "I do like reading.",
+      "You only read difficult books, right?"
+    ]
+  },
+  "hidden_homeroom_d2_choice1_a": {
+    "name": "Homeroom Teacher",
+    "text": "I read mystery novels a lot. Less about who did it, more about following someone's mind all the way to why they made that choice."
+  },
+  "hidden_homeroom_d2_choice1_b": {
+    "name": "Homeroom Teacher",
+    "text": "*She lightly taps the corner of a file folder with the tip of her pen.* Is that so? Knowing how to patiently read someone else's story is a good habit."
+  },
+  "hidden_homeroom_d2_5": {},
+  "hidden_homeroom_d2_6": {
+    "name": "Homeroom Teacher",
+    "text": "Well, it just crossed my mind so I asked. My desk's a bit messy, isn't it? Start of the semester means lots of paperwork to sort through. *She tidies a stack of handouts at the corner of her desk.*"
+  },
+  "hidden_homeroom_d2_7": {
+    "name": "Homeroom Teacher",
+    "text": "So how's day two treating you? Does the class feel a bit more comfortable than yesterday?"
+  },
+  "hidden_homeroom_d2_7_b": {
+    "name": "{name}",
+    "text": "Yes. It's much more comfortable than yesterday. The kids in class talk to me first, too."
+  },
+  "hidden_homeroom_d2_8": {
+    "name": "Homeroom Teacher",
+    "text": "Dain sitting next to you can be pretty loud, right? Still, there's a big difference between a kid who stirs up trouble and one who's just bursting with energy."
+  },
+  "hidden_homeroom_d2_8_b": {
+    "name": "{name}",
+    "text": "Hearing you put it like that, Dain must be pretty well-known in the staff room too."
+  },
+  "hidden_homeroom_d2_8_c": {
+    "name": "Homeroom Teacher",
+    "text": "It's not so much that she's famous—as her homeroom teacher, I just can't help worrying about her. *She shifts her gaze toward the window, then lowers her eyes to the attendance book on her desk.*"
+  },
+  "hidden_homeroom_d2_8_d": {
+    "name": "{name}",
+    "text": "*In the open attendance book, beside the name “Dain,” the pen tip in the homeroom teacher's hand pauses.*"
+  },
+  "hidden_homeroom_d2_8_e": {
+    "name": "Homeroom Teacher",
+    "text": "*She closes the attendance book without a sound.* Anyway, your transfer paperwork is all processed now. Nothing out of order."
+  },
+  "hidden_homeroom_d2_8_f": {},
+  "hidden_homeroom_d2_9": {
+    "name": "{name}",
+    "text": "That's a relief. I got a little nervous thinking I might've missed a form."
+  },
+  "hidden_homeroom_d2_10": {
+    "name": "Homeroom Teacher",
+    "text": "This much is just part of a homeroom teacher's regular duties. Don't feel sorry or make it awkward."
+  },
+  "hidden_homeroom_d2_choice2": {
+    "name": "{name}",
+    "text": "*The homeroom teacher's fingertips trace the corner of the cork coaster.*",
+    "choices": [
+      "For 'just work,' you look pretty happy about it.",
+      "Thanks for looking out for me.",
+      "Is checking on me like this part of your job, too?"
+    ]
+  },
+  "hidden_homeroom_d2_choice2_trap": {
+    "name": "Homeroom Teacher",
+    "text": "*Her fingers stop cold on the coaster.* If you read a teacher's concern that way, we have a problem."
+  },
+  "hidden_homeroom_d2_choice2_a": {
+    "name": "Homeroom Teacher",
+    "text": "If the new student in my class is settling in well, of course that feels good."
+  },
+  "hidden_homeroom_d2_choice2_b": {
+    "name": "Homeroom Teacher",
+    "text": "Well, hearing you put it like that makes sorting all that paperwork feel worth it."
+  },
+  "hidden_homeroom_d2_11": {
+    "name": "Homeroom Teacher",
+    "text": "Since you're all seniors, everyone's on edge—kids drop by the staff room pretty often when something's weighing on them. Come find me too if anything's bothering you."
+  },
+  "hidden_homeroom_d2_11_b": {
+    "name": "Homeroom Teacher",
+    "text": "You don't need to feel sorry for coming to the staff room. It's okay if you don't say things that are still hard to bring up. *Tugging her cardigan sleeve down slightly, she adds in a low voice.*"
+  },
+  "hidden_homeroom_d2_12": {},
+  "morning2_seo_dust_1": {
+    "name": "Seoyeon",
+    "text": "What have you got all over your shoulder? *Stopping in the hallway, she looks at my shoulder.*"
+  },
+  "morning2_seo_dust_2": {
+    "name": "Seoyeon",
+    "text": "Don't move. Stay still for a second."
+  },
+  "morning2_seo_dust_3": {
+    "name": "{name}",
+    "text": "*Seoyeon steps closer, and her fingertips touch my uniform at the shoulder. With a gentle touch, she lightly brushes the dust off twice.*"
+  },
+  "morning2_seo_dust_4": {
+    "name": "Seoyeon",
+    "text": "There was something like chalk dust on your shoulder."
+  },
+  "morning2_seo_dust_5": {
+    "name": "{name}",
+    "text": "Your hand shot over without warning—you startled me. *Feeling oddly flustered, I adjust my uniform jacket.*"
+  },
+  "morning2_seo_dust_6": {
+    "name": "Seoyeon",
+    "text": "Why are you jumping like that? I only brushed it off for a second."
+  },
+  "morning2_dain_react_1": {
+    "name": "{name}",
+    "text": "*After Seoyeon disappears down the end of the hall, I lightly brush a hand over the shoulder she just touched.*"
+  },
+  "morning2_dain_react_3": {
+    "name": "Dain",
+    "text": "Hey, what was that just now? The student council president touched your shoulder, right?"
+  },
+  "morning2_dain_react_4": {
+    "name": "{name}",
+    "text": "She wasn't feeling me up—there was something on my shoulder, so she brushed it off."
+  },
+  "morning2_dain_react_5": {
+    "name": "Dain",
+    "text": "Sounds suspicious. Was there actually something on there?"
+  },
+  "morning2_dain_react_6": {
+    "name": "{name}",
+    "text": "It was chalk dust, I swear. Why are you squinting at me like that? *I casually slip my hand off my shoulder and into my pocket.*"
+  },
+  "hidden_homeroom_d2_freetalk": {
+    "name": "Homeroom Teacher",
+    "text": "*She turns her chair toward me.* Anything else you wanted to ask?",
+    "context": "It is the morning of Day 2, just after a counseling meeting in the faculty office. The transfer student happened to glimpse a bundle of manuscript paper in the homeroom teacher's half-open drawer but does not yet know what kind of writing it is or its history. They are a teacher and student beginning to build trust. Do not arbitrarily decide the manuscript's contents or cross the teacher-student boundary.",
+    "personality": "The homeroom teacher is calm, responsible, and listens before she advises. Her embarrassment about the personal manuscript appears in a brief hesitation, but she does not place emotional responsibility on the student and keeps a warm, appropriate boundary."
+  },
+  "hidden_homeroom_d2_choice1_trap": {
+    "name": "Homeroom Teacher",
+    "text": "Being a language teacher doesn't mean the books I read on my breaks have to be difficult and dry."
+  },
+  "morning2_greet_none_1": {
+    "name": "{name}",
+    "text": "*I open the classroom door and step in, and no one comes over. Only the thud of my bag landing on my desk hangs heavy in the room.*"
+  },
+  "morning2_greet_none_2": {
+    "name": "{name}",
+    "text": "*Passing the hallway window, Seoyeon only flips through a file folder while Dain turns toward her friends. By the window, Yuna doesn't lift her eyes from her open book.*"
+  },
+  "morning2_greet_none_tone": {},
+  "morning2_greet_none_neg_1": {
+    "name": "{name}",
+    "text": "*I open the classroom's front door, and the few eyes that flick over quickly look away, cold. The sound of my bag hitting the desk echoes far too loud.*"
+  },
+  "morning2_greet_none_neg_2": {
+    "name": "{name}",
+    "text": "*In the end, not one of the three gives this way so much as a glance.*"
+  },
+  "morning2_greet_dain_1_fun": {
+    "name": "Dain",
+    "text": "*Quick footsteps catch up right behind me.* Hey, yesterday was fun, wasn't it? Hang out with me again today!"
+  },
+  "morning2_greet_dain_1_plain": {
+    "name": "Dain",
+    "text": "*Just as I'm about to step over the classroom threshold, a cheerful voice rings out from behind me.* Oh, transfer student! Make sure you keep your energy up from the morning today too!"
+  },
+  "morning2_greet_yuna_1_thanks": {
+    "name": "Yuna",
+    "text": "*When our eyes meet from her window seat, she speaks softly.* Thanks for staying beside me yesterday."
+  },
+  "morning2_seo_1_fresh": {
+    "name": "Seoyeon",
+    "text": "*As the classroom briefly quiets down, she pauses at the open front door and leans her head slightly inside the doorframe.* Did you sleep well last night without tossing and turning?"
+  },
+  "morning2_seo_1_again": {
+    "name": "Seoyeon",
+    "text": "*Just before morning homeroom as the classroom quiets down, Seoyeon pokes her head back through the open front door.* Oh, I forgot to ask earlier—did you sleep well last night?"
+  },
+  "hidden_homeroom_d2_11_cool": {
+    "name": "Homeroom Teacher",
+    "text": "*Setting her pen down on the folder, she pauses.* Officially you should book a counseling slot. Since you're already here, though, I'll hear you out briefly."
+  }
 }

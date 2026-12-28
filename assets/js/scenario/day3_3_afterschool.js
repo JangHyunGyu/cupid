@@ -437,7 +437,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/student_room.png",
         "character": "assets/images/characters/seyoun_worried.png",
         "next": "after3_seo_partial_2",
-        "timeOfDay": "day"
+        "timeOfDay": "sunset"
     },
     "after3_seo_partial_2": {
         "background": "assets/images/background/student_room.png",
@@ -446,7 +446,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             "seoyeon_day3_partial"
         ],
         "next": "after3_seo_end",
-        "timeOfDay": "day"
+        "timeOfDay": "sunset"
     },
     "after3_seo_low_1": {
         "background": "assets/images/background/student_room.png",
@@ -459,7 +459,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             "day3_kept_distance"
         ],
         "next": "after3_final",
-        "timeOfDay": "day"
+        "timeOfDay": "sunset"
     },
     "after3_yuna_affinity_check": {
         "affinityChar": "Yuna",
@@ -1146,7 +1146,10 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             }
         },
         "next": "after3_rival_yuna_done",
-        "backgroundVariant": "empty"
+        "backgroundVariant": "empty",
+        "setFlags": [
+            "yuna_trust_broken"
+        ]
     },
     "after3_dain_1": {
         "background": "assets/images/background/gym.png",
@@ -1484,7 +1487,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "after3_dain_tell_confirm_2": {
         "background": "assets/images/background/gym.png",
-        "character": "assets/images/characters/dain_angry.png",
+        "character": null,
         "next": "after3_dain_tell_confirm_3",
         "timeOfDay": "day"
     },
@@ -1841,8 +1844,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/school_stairwell.png",
         "next": "after3_confront_end",
         "characters": {
-            "left": "assets/images/characters/seyoun_angry.png",
-            "right": "assets/images/characters/dain_sad.png"
+            "center": "assets/images/characters/seyoun_angry.png"
         }
     },
     "after3_confront_lie_b": {
@@ -1884,7 +1886,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "after3_confront_sy_1": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/yuna_cold.png",
+        "character": "assets/images/characters/seyoun_cold.png",
         "bgm": "none",
         "bgmFadeOut": 1,
         "ambient": "none",
@@ -2139,7 +2141,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "minsu_d3_5b": {
         "background": "assets/images/background/school.png",
         "character": "assets/images/characters/minsu_normal.png",
-        "next": "minsu_d3_6"
+        "next": "minsu_d3_6",
+        "routeBeforeRender": true
     },
     "minsu_d3_6": {
         "background": "assets/images/background/school.png",
@@ -2164,7 +2167,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "minsu_d3_9": {
         "background": "assets/images/background/school.png",
         "character": "assets/images/characters/minsu_normal.png",
-        "next": "minsu_d3_10"
+        "next": "minsu_d3_10",
+        "routeBeforeRender": true
     },
     "minsu_d3_10": {
         "background": "assets/images/background/school.png",
@@ -2174,7 +2178,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "haeun_warn_1": {
         "background": "assets/images/background/school_hallway.png",
         "character": null,
-        "next": "haeun_warn_1_b"
+        "next": "haeun_warn_1_b",
+        "routeBeforeRender": true
     },
     "haeun_warn_1_b": {
         "background": "assets/images/background/school_hallway.png",
@@ -2219,7 +2224,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "haeun_warn_5": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/haeun_worried.png",
-        "next": "haeun_warn_5b"
+        "next": "haeun_warn_5b",
+        "routeBeforeRender": true
     },
     "haeun_warn_5b": {
         "background": "assets/images/background/school_hallway.png",
@@ -2229,7 +2235,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "haeun_warn_5c": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/haeun_worried.png",
-        "next": "haeun_warn_5c_b"
+        "next": "haeun_warn_5c_b",
+        "routeBeforeRender": true
     },
     "haeun_warn_5c_b": {
         "routeBeforeRender": true,
@@ -2260,7 +2267,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "haeun_warn_6_b": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/haeun_firm.png",
-        "next": "haeun_cheer_1"
+        "next": "haeun_cheer_1",
+        "routeBeforeRender": true
     },
     "haeun_cheer_1": {
         "background": "assets/images/background/school_hallway.png",
@@ -2463,7 +2471,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             "day3_kept_distance"
         ],
         "next": "after3_final",
-        "timeOfDay": "day"
+        "timeOfDay": "sunset"
     },
     "after3_yuna_neg_1": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -2511,7 +2519,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             }
         ],
         "next": "after3_seo_neg_1",
-        "timeOfDay": "day"
+        "timeOfDay": "sunset"
     },
     "after3_yuna_skip": {
         "background": "assets/images/background/yuna_hideout_day.webp",

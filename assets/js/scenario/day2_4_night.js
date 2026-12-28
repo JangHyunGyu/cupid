@@ -865,7 +865,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "setFlags": [
             "heard_yuna_third_song"
         ],
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night2_reply_yuna_7": {
         "background": "assets/images/background/room_my.png",
@@ -982,7 +983,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         },
         "next": "night2_hidden_homeroom_3",
         "timeOfDay": "night",
-        "messenger": false
+        "messenger": false,
+        "routeBeforeRender": true
     },
     "night2_hidden_homeroom_3": {
         "background": "assets/images/background/room_my.png",
@@ -1032,7 +1034,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night2_flashback_1",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night2_flashback_1": {
         "background": "assets/images/background/room_my.png",
@@ -1043,7 +1046,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "night2_flashback_2": {
         "background": "assets/images/background/sojeong_flashback.png",
         "character": null,
-        "next": "night2_flashback_3"
+        "next": "night2_flashback_3",
+        "timeOfDay": "day"
     },
     "night2_flashback_3": {
         "background": "assets/images/background/room_my.png",
@@ -1067,7 +1071,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night2_flashback_9",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night2_flashback_9": {
         "background": "assets/images/background/room_my.png",
@@ -1079,7 +1084,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night2_end_2",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night2_end_2": {
         "background": "assets/images/background/room_my.png",
@@ -1109,7 +1115,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "character": null,
         "next": "morning3_start",
         "timeOfDay": "night",
-        "backgroundVariant": "warm"
+        "backgroundVariant": "warm",
+        "routeBeforeRender": true
     },
     "forced_violation_day2_after_seoyeon": {
         "runtimeEntrypoint": true,
@@ -1122,17 +1129,35 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "next": "forced_violation_day2_seoyeon_excuse"
             }
         ],
-        "character": "assets/images/characters/seyoun_cold.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/seyoun_cold.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_seoyeon_apologize": {
         "inheritVisualContext": true,
         "next": "forced_violation_day2_resume",
-        "character": "assets/images/characters/seyoun_cold.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/seyoun_cold.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_seoyeon_excuse": {
         "inheritVisualContext": true,
         "next": "forced_violation_day2_resume",
-        "character": "assets/images/characters/seyoun_angry.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/seyoun_angry.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_after_yuna": {
         "runtimeEntrypoint": true,
@@ -1145,17 +1170,35 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "next": "forced_violation_day2_yuna_excuse"
             }
         ],
-        "character": "assets/images/characters/yuna_cold.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/yuna_cold.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_yuna_apologize": {
         "inheritVisualContext": true,
         "next": "forced_violation_day2_resume",
-        "character": "assets/images/characters/yuna_cold.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/yuna_cold.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_yuna_excuse": {
         "inheritVisualContext": true,
         "next": "forced_violation_day2_resume",
-        "character": "assets/images/characters/yuna_angry.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/yuna_angry.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_after_dain": {
         "runtimeEntrypoint": true,
@@ -1168,17 +1211,35 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "next": "forced_violation_day2_dain_excuse"
             }
         ],
-        "character": "assets/images/characters/dain_betrayed.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/dain_betrayed.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_dain_apologize": {
         "inheritVisualContext": true,
         "next": "forced_violation_day2_resume",
-        "character": "assets/images/characters/dain_betrayed.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/dain_betrayed.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_dain_excuse": {
         "inheritVisualContext": true,
         "next": "forced_violation_day2_resume",
-        "character": "assets/images/characters/dain_angry.png"
+        "character": null,
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/dain_angry.png",
+                "opacity": 0.35
+            }
+        }
     },
     "forced_violation_day2_after_teacher": {
         "runtimeEntrypoint": true,

@@ -1,696 +1,696 @@
 {
-    "lunch2_start": {
-        "name": "{name}",
-        "text": "*When the fourth-period bell rings, the classroom doors held shut all morning fly open at once. The hallway turns noisy in an instant.*"
-    },
-    "lunch2_choice": {
-        "name": "{name}",
-        "text": "*Lunchtime on day two. Who do I eat with?*",
-        "choices": [
-            "Follow Yuna's note to the library annex",
-            "Follow Seoyeon to the rooftop",
-            "Go to the school store with Dain"
-        ]
-    },
-    "lunch2_seo_1_check": {
-        "name": "{name}",
-        "text": "*I follow the sunlit stairs up to the rooftop.*"
-    },
-    "lunch2_seo_1b": {
-        "name": "Seoyeon",
-        "text": "First time coming all the way up to the roof, right? *Seated on a folding chair in the shade, Seoyeon sets the lunch bag from her lap down and looks up.*"
-    },
-    "lunch2_seo_2b_check": {},
-    "lunch2_seo_2b": {},
-    "lunch2_seo_2b_dain": {
-        "name": "Seoyeon",
-        "text": "Yesterday you headed toward the school store with Dain, and today you came all the way up to my rooftop."
-    },
-    "lunch2_seo_3b_dain": {
-        "name": "{name}",
-        "text": "Yesterday I got dragged off by the wrist by Dain. Today I wanted to walk up here on my own."
-    },
-    "lunch2_seo_4b_dain": {
-        "name": "Seoyeon",
-        "text": "Being dragged somewhere and coming to find someone yourself mean very different things. Yesterday you made do with school-store bread, so eat a proper meal today."
-    },
-    "lunch2_seo_5b_dain": {},
-    "lunch2_seo_6b_dain": {
-        "name": "Seoyeon",
-        "text": "Straight to the point. I like that."
-    },
-    "lunch2_seo_2b_yuna": {
-        "name": "Seoyeon",
-        "text": "Yesterday you headed over to the library, yet today you came all the way up to the rooftop."
-    },
-    "lunch2_seo_3b_yuna": {
-        "name": "{name}",
-        "text": "I was in the quiet library yesterday, so today I got curious about the side you're on."
-    },
-    "lunch2_seo_4b_yuna": {
-        "name": "Seoyeon",
-        "text": "The side where I am, huh? Eating lunch while getting some fresh air isn't bad at all."
-    },
-    "lunch2_seo_5b_yuna": {},
-    "lunch2_seo_6b_yuna": {
-        "name": "Seoyeon",
-        "text": "*She taps the corner of the lunchbox lid with the tip of a wooden chopstick and smiles.* For an excuse, that's pretty convincing."
-    },
-    "lunch2_seo_1": {
-        "name": "{name}",
-        "text": "*Under the same rooftop shade as yesterday, Seoyeon unties the wrapping cloth and sets the lunchboxes out side by side.*"
-    },
-    "lunch2_seo_2": {},
-    "lunch2_seo_3": {
-        "name": "{name}",
-        "text": "Well, yesterday's lunch was really that good."
-    },
-    "lunch2_seo_4": {
-        "name": "Seoyeon",
-        "text": "So you came up purely because the food tasted good?"
-    },
-    "lunch2_seo_5": {
-        "name": "{name}",
-        "text": "The rooftop breeze feels nice. So does the person sitting next to me."
-    },
-    "lunch2_seo_6": {
-        "name": "Seoyeon",
-        "text": "Sounds like you slipped that in under cover of the breeze."
-    },
-    "lunch2_seo_7": {
-        "name": "{name}",
-        "text": "*Just as I open the lunchbox lid and pick up my chopsticks, the half-shut iron rooftop door swings wide open and Dain bursts in, panting.*"
-    },
-    "lunch2_seo_9": {
-        "name": "Dain",
-        "text": "So this is where you've been hiding! Found you at last. Mind if I join your rooftop picnic?"
-    },
-    "lunch2_seo_10": {
-        "name": "Seoyeon",
-        "text": "Rooftop access officially requires student council permission. Besides, I claimed this spot first."
-    },
-    "lunch2_seo_11": {
-        "name": "Dain",
-        "text": "Oh, but the door was already open! I'll take that as an open invitation. Mind if I sit down?"
-    },
-    "lunch2_seo_12": {
-        "name": "Dain",
-        "text": "Oh, nice, there's another folding chair over in the corner! *Dain strides over, grabs the chair leaning against the wall, and unfolds it beside us.*"
-    },
-    "lunch2_seo_13": {
-        "name": "Dain",
-        "text": "Hey, you ate with me yesterday, and you've already switched to the president's lunchbox?"
-    },
-    "lunch2_seo_13b": {
-        "name": "Dain",
-        "text": "I already unfolded a chair anyway, so mind if I squeeze in right next to you guys?"
-    },
-    "lunch2_seo_13b_b": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon pulls the open lunchbox a little closer to me.* You can sit down, but we're finishing our conversation first."
-    },
-    "lunch2_seo_14": {
-        "name": "Seoyeon",
-        "text": "If it's cramped over there, I'll just move in closer here. *Seoyeon pulls her chair right up beside mine. Our arms get close enough for our sleeves to brush.*"
-    },
-    "lunch2_seo_15": {
-        "name": "{name}",
-        "text": "We're all in the same grade anyway. You two already know each other pretty well, right?"
-    },
-    "lunch2_seo_16": {
-        "name": "Seoyeon",
-        "text": "Being in the same grade and giving up my lunchtime are two separate things."
-    },
-    "lunch2_seo_17": {
-        "name": "Dain",
-        "text": "Oh, if you're gonna play it like that, I'm not backing down either! Hey, you are definitely coming down to the gym after school today."
-    },
-    "lunch2_seo_19": {
-        "name": "Seoyeon",
-        "text": "{name}, are you making plans with someone else right in front of me while eating my lunch?"
-    },
-    "lunch2_seo_20": {
-        "name": "Seoyeon",
-        "text": "Answer her later. You've got a grain of rice by your mouth. Hold still a second."
-    },
-    "lunch2_seo_choice": {
-        "name": "{name}",
-        "text": "*Seoyeon's fingers, closed around a wet wipe, come close right before my face.*",
-        "choices": [
-            "Stay still",
-            "I'll wipe it myself",
-            "I can handle this much myself."
-        ]
-    },
-    "lunch2_seo_c1_1": {
-        "name": "Seoyeon",
-        "text": "Yes, I told you to stay still. *Seoyeon's fingertips brush the corner of my lips to pick off a grain of rice, then she neatly folds the wet wipe.*"
-    },
-    "lunch2_seo_c1_2": {},
-    "lunch2_seo_c1_2_b": {
-        "name": "Dain",
-        "text": "Wait a sec, I was just reaching for a sausage. ...It's still okay for me to sit here, right? *With chopsticks frozen, Dain looks back and forth between the two of us.*"
-    },
-    "lunch2_seo_c1_3": {},
-    "lunch2_seo_c1_3_b": {
-        "name": "Seoyeon",
-        "text": "*She folds the wet wipe once more into a small square.* A grain of rice was stuck where it showed. That's all."
-    },
-    "lunch2_seo_c1_4": {},
-    "lunch2_seo_c1_5": {
-        "name": "Seoyeon",
-        "text": "There's nothing more to it than that. Anyway, finish what you were saying. *Seoyeon picks up her water bottle, though she never actually twists the cap open.*"
-    },
-    "lunch2_seo_end_c1": {
-        "name": "Dain",
-        "text": "...Anyway, let's finish eating first before everything gets cold! *Dain clears her throat once and taps the chair leg twice with the tip of her shoe.*"
-    },
-    "lunch2_seo_c2_1": {
-        "name": "{name}",
-        "text": "*Before Seoyeon's fingertips can reach me, I pull my head back a little and wipe the corner of my mouth with the back of my hand.*"
-    },
-    "lunch2_seo_c2_2": {
-        "name": "Seoyeon",
-        "text": "Don't wipe it with your bare hand. Use the wet wipe."
-    },
-    "lunch2_seo_c2_3": {},
-    "lunch2_seo_end_c2": {
-        "name": "{name}",
-        "text": "*As I wipe my mouth with the wet wipe she handed me, Dain stifles a dry cough. Seoyeon gives a light nod and goes back to serving me side dishes from the lunchbox.*"
-    },
-    "lunch2_dain_1_check": {
-        "name": "{name}",
-        "text": "*I match Dain's lively steps and head down toward the school store.*"
-    },
-    "lunch2_dain_1b": {
-        "name": "{name}",
-        "text": "*Dain and I stand side by side in front of the school store. First rock-paper-scissors of the day, with today's lunch on the line.*"
-    },
-    "lunch2_dain_1b_seo": {
-        "name": "{name}",
-        "text": "*Stepping into the school store with Dain—yesterday it was a quiet lunchbox on the roof, and today the sweet, toasty smell of bread hits my nose first.*"
-    },
-    "lunch2_dain_2b_seo": {},
-    "lunch2_dain_3b_seo": {
-        "name": "{name}",
-        "text": "Yesterday the student council president invited me to lunch first, so today I wanted to try the bread from the school store you mentioned."
-    },
-    "lunch2_dain_4b_seo": {
-        "name": "Dain",
-        "text": "Yes! You can't take that back! Come on, one round, soboro bun on the line!"
-    },
-    "lunch2_dain_1b_yuna": {
-        "name": "{name}",
-        "text": "*Shoved along by Dain's shoulder, I step into the noisy crowd at the school store.*"
-    },
-    "lunch2_dain_2b_yuna": {
-        "name": "Dain",
-        "text": "Hey, you were cooped up in the library all day yesterday. Today you're actually going to hang out with me, right?"
-    },
-    "lunch2_dain_3b_yuna": {
-        "name": "{name}",
-        "text": "I saw a quiet place yesterday, so today I should check out the liveliest one too."
-    },
-    "lunch2_dain_4b_yuna": {
-        "name": "Dain",
-        "text": "Oh, nice balance! I respect that! Then no waiting. One round, let's bet!"
-    },
-    "lunch2_dain_1": {
-        "name": "{name}",
-        "text": "*Back in front of the school store with Dain. Insisting she'll pay back yesterday's loss, a rock-paper-scissors rematch begins.*"
-    },
-    "lunch2_dain_2": {
-        "name": "Dain",
-        "text": "Today's rock-paper-scissors showdown! It's your turn to buy no matter what, so get ready to open your wallet!"
-    },
-    "lunch2_dain_3": {
-        "name": "{name}",
-        "text": "Pretty sure you talked just as big when we walked into the store yesterday."
-    },
-    "lunch2_dain_4": {
-        "name": "Dain",
-        "text": "Come on, yesterday was just a light warm-up to go easy on the transfer student!"
-    },
-    "lunch2_dain_5": {
-        "name": "{name}",
-        "text": "*We throw on three with a shout—and once again, Dain loses flat out.*"
-    },
-    "lunch2_dain_3b": {
-        "name": "{name}",
-        "text": "That confident?"
-    },
-    "lunch2_dain_4b": {
-        "name": "Dain",
-        "text": "Obviously. Reflexes are the one thing I was born with!"
-    },
-    "lunch2_dain_5b": {
-        "name": "{name}",
-        "text": "*Even after hyping herself up with a battle cry, Dain loses rock-paper-scissors flat-out.*"
-    },
-    "lunch2_dain_6": {
-        "name": "Dain",
-        "text": "Hey, isn't that cheating?! You looked at my hand and threw late, didn't you!"
-    },
-    "lunch2_dain_7": {
-        "name": "{name}",
-        "text": "How do you even rig one round of rock-paper-scissors?"
-    },
-    "lunch2_dain_8": {
-        "name": "Dain",
-        "text": "Ugh, fine, fine! I lost, okay! Ma'am, two soboro buns and strawberry milk, please!"
-    },
-    "lunch2_dain_9": {
-        "name": "{name}",
-        "text": "Let's eat leaning by this window. *We stand side by side by the glass door with our bread bags, and I spot Seoyeon glancing our way as she walks past down the hall.*"
-    },
-    "lunch2_dain_11": {
-        "name": "Dain",
-        "text": "Hey, what was that with the student council president? Why'd she stare at us like that and walk off?"
-    },
-    "lunch2_dain_12": {
-        "name": "{name}",
-        "text": "I don't know. Maybe she just saw us while she was passing."
-    },
-    "lunch2_dain_13": {
-        "name": "Dain",
-        "text": "Hmm, suspicious. Did you secretly get super close with the president outside of lunch behind my back?"
-    },
-    "lunch2_dain_choice": {
-        "name": "Dain",
-        "text": "{name}, I just asked you. I'm not dropping this until I hear your answer. *She steps half a pace closer and stares up at my face, eyes steady.*",
-        "choices": [
-            "We talked a bit yesterday",
-            "She just showed me around the school?",
-            "Why, does it bother you?"
-        ]
-    },
-    "lunch2_dain_c1_1": {
-        "name": "Dain",
-        "text": "...Oh, so you've had plenty of talks outside of lunch too. Guess there's a lot I don't know about. *With bread in her mouth, she only fiddles with the tip of the empty wrapper.*"
-    },
-    "lunch2_dain_c2_1": {
-        "name": "Dain",
-        "text": "Just a tour of the school... Fine. I'll take it. *She takes a bite of the soboro bun, though she glances toward the glass door where Seoyeon just passed.*"
-    },
-    "lunch2_dain_c3_1": {
-        "name": "Dain",
-        "text": "W-what?! It's not like that! *She pokes a straw into her own strawberry milk and thrusts it right in front of my chest.* Quit talking nonsense and drink this!"
-    },
-    "lunch2_dain_c3_2": {
-        "name": "Dain",
-        "text": "You'll choke eating just bread! Just take it already! *As if hiding her flushed cheeks, she tightly crumples the empty bread bag.*"
-    },
-    "lunch2_dain_end": {
-        "name": "{name}",
-        "text": "*As Dain takes a big bite out of the remaining soboro bun, the warning bell for the end of lunch rings through the hall.*"
-    },
-    "lunch2_dain_end_b": {
-        "name": "{name}",
-        "text": "*During fifth-period PE, I collide hard with a kid from the next class chasing the ball and fall. Drops of blood well up on my scraped elbow.*"
-    },
-    "lunch2_dain_end_c": {
-        "name": "PE Teacher",
-        "text": "Dirt's in that cut. Get to the nurse's office and get it disinfected."
-    },
-    "lunch2_dain_end_d": {
-        "name": "{name}",
-        "text": "*Opening the door, a gentle scent of soap drifts through the antiseptic smell from yesterday.*"
-    },
-    "lunch2_dain_end_e": {
-        "name": "School Nurse",
-        "text": "*Sorting the charts, she looks up, and her eyes soften.* Oh. You're the transfer student from yesterday."
-    },
-    "lunch2_dain_end_ins4_first": {
-        "name": "{name}",
-        "text": "*I carefully open the nurse's office door, and a cool, sharp smell of antiseptic brushes my nose.*"
-    },
-    "lunch2_dain_end_ins5_first": {
-        "name": "School Nurse",
-        "text": "*She closes the chart and looks at me over her glasses.* First time in the nurse's office today, right? You're the new transfer student?"
-    },
-    "lunch2_dain_end_f": {
-        "name": "{name}",
-        "text": "I fell during PE and scraped my elbow a little."
-    },
-    "lunch2_dain_end_g": {
-        "name": "School Nurse",
-        "text": "Two days in a row? Already planning to become a regular in my office?"
-    },
-    "lunch2_dain_end_ins7_first": {
-        "name": "School Nurse",
-        "text": "You can get hurt running on an unfamiliar field. Come here. Let's disinfect it first."
-    },
-    "lunch2_dain_end_i": {
-        "name": "{name}",
-        "text": "You're even putting a towel under my elbow? *Taking a folded clean towel from beside the antiseptic and gauze, she gently props it under my elbow.*"
-    },
-    "lunch2_dain_end_j": {
-        "name": "School Nurse",
-        "text": "The disinfectant will sting a little. Relax your shoulder and your arm."
-    },
-    "lunch2_dain_end_l": {
-        "name": "School Nurse",
-        "text": "*She dabs gently with gauze until the antiseptic dries, then presses a waterproof bandage firmly on.* Hold still for a second. There, all done."
-    },
-    "lunch2_dain_end_m": {
-        "name": "{name}",
-        "text": "It's right on the joint. Won't the bandage peel off when I bend my arm? *She cups my wrist and signals for me to bend my elbow.*"
-    },
-    "lunch2_dain_end_n": {},
-    "lunch2_dain_end_o": {},
-    "lunch2_dain_end_p": {
-        "name": "School Nurse",
-        "text": "*I bend and straighten my arm, and amazingly not a single corner of the bandage lifts.* It's a trick I picked up at the hospital back in the day. On joints that move a lot, you have to tape along the grain so it stays put to the end."
-    },
-    "lunch2_dain_end_q": {},
-    "lunch2_dain_end_r": {},
-    "lunch2_dain_end_s": {
-        "name": "School Nurse",
-        "text": "*She looks down at the closed drawer, then meets my eyes.* Pretend you didn't see that. I'll trade you a secret instead—I like cocoa way more than coffee."
-    },
-    "lunch2_dain_end_t": {
-        "name": "{name}",
-        "text": "*Even after jokingly bringing up cocoa, the school nurse's hand doesn't leave the drawer handle.*"
-    },
-    "lunch2_dain_end_u": {
-        "name": "School Nurse",
-        "text": "*She relaxes her grip on the handle and slips her hand into her coat pocket.* That's enough about an adult's private life. The bandage on your elbow isn't uncomfortable, is it?"
-    },
-    "lunch2_dain_end_v": {},
-    "lunch2_dain_end_w": {
-        "name": "School Nurse",
-        "text": "All patched up. Head back carefully. When you shower tonight, be careful not to get water on it."
-    },
-    "lunch2_dain_end_x": {
-        "name": "{name}",
-        "text": "Do I have to come back tomorrow and change it for a new bandage?"
-    },
-    "lunch2_dain_end_y": {
-        "name": "School Nurse",
-        "text": "You don't need to change it every day. Check it tomorrow morning—if it's peeling, come to me, and if it's holding fine, leave it on. Next time, watch the people around you instead of staring only at the ball."
-    },
-    "lunch2_dain_end_z": {},
-    "lunch2_dain_end_c2": {
-        "name": "School Nurse",
-        "text": "If the cut stings during the rest of PE, don't hold it in—let your teacher know. Otherwise, stop by on a break."
-    },
-    "lunch2_dain_end_nurse_short1": {},
-    "lunch2_yuna_1": {
-        "name": "{name}",
-        "text": "*The deserted old library annex. Leaning by the hallway window bathed in noon sunlight, Yuna reads a book alone.*"
-    },
-    "lunch2_yuna_intro_check": {},
-    "lunch2_yuna_3": {},
-    "lunch2_yuna_4": {
-        "name": "{name}",
-        "text": "I came because I saw the note you left on my desk this morning."
-    },
-    "lunch2_yuna_5": {
-        "name": "Yuna",
-        "text": "You could've just ignored it and not come."
-    },
-    "lunch2_yuna_6": {
-        "name": "{name}",
-        "text": "Why wouldn't I come?"
-    },
-    "lunch2_yuna_7": {
-        "name": "Yuna",
-        "text": "In class you're always hanging around that loud girl. Usually people find that way more fun."
-    },
-    "lunch2_yuna_8": {
-        "name": "{name}",
-        "text": "Sometimes I need a quiet refuge too, just to catch my breath."
-    },
-    "lunch2_yuna_3_seo": {
-        "name": "Yuna",
-        "text": "You actually came."
-    },
-    "lunch2_yuna_4_seo": {
-        "name": "{name}",
-        "text": "I even got a note you wrote yourself."
-    },
-    "lunch2_yuna_5_seo": {
-        "name": "Yuna",
-        "text": "Yesterday you were next to the president."
-    },
-    "lunch2_yuna_6_seo": {
-        "name": "{name}",
-        "text": "Yesterday I couldn't help it. Today you asked for me specifically, so I wanted to come see you even more."
-    },
-    "lunch2_yuna_7_seo": {},
-    "lunch2_yuna_8_seo": {},
-    "lunch2_yuna_3_yuna": {
-        "name": "Yuna",
-        "text": "You came today, too."
-    },
-    "lunch2_yuna_4_yuna": {
-        "name": "{name}",
-        "text": "This time you left a note yourself telling me to come to the annex."
-    },
-    "lunch2_yuna_5_yuna": {
-        "name": "Yuna",
-        "text": "The library was quiet the whole time yesterday. You're not bored today, either?"
-    },
-    "lunch2_yuna_6_yuna": {
-        "name": "{name}",
-        "text": "Yesterday was the easiest I've felt around anyone. So I came again."
-    },
-    "lunch2_yuna_7_yuna": {
-        "name": "Yuna",
-        "text": "Comfortable, huh."
-    },
-    "lunch2_yuna_8_yuna": {
-        "name": "{name}",
-        "text": "Yeah. Even without talking, being next to you didn't feel awkward at all."
-    },
-    "lunch2_yuna_9": {
-        "name": "Yuna",
-        "text": "Follow me. Kids pass through the hall sometimes. *Closing the book she was reading in one hand, she leads the way toward the far corner of the hall.*"
-    },
-    "lunch2_yuna_10": {
-        "name": "Yuna",
-        "text": "The wood floor makes footsteps echo a bit, right? Let's go through this inner door. *At the very end of the hall, she turns the handle of a tucked-away iron door and pulls it open.*"
-    },
-    "lunch2_yuna_11": {
-        "name": "Yuna",
-        "text": "This is my spot. *As the door closes, an old empty concrete room reveals itself, outside noise fading away.*"
-    },
-    "lunch2_yuna_13": {
-        "name": "{name}",
-        "text": "What is this place? Your own secret reading room?"
-    },
-    "lunch2_yuna_14": {
-        "name": "Yuna",
-        "text": "Almost no one at school knows there's a room like this in a corner of the annex."
-    },
-    "lunch2_yuna_15": {
-        "name": "Yuna",
-        "text": "*She leans back against the large worn sofa and leaves the seat beside her open.*"
-    },
-    "lunch2_yuna_16": {
-        "name": "Yuna",
-        "text": "There used to be one other person who knew this room, besides me."
-    },
-    "lunch2_yuna_17": {},
-    "lunch2_yuna_17_b": {
-        "name": "{name}",
-        "text": "There was one other person? *With the book open on her lap, Yuna presses her fingertip firmly against only the corner of the page.*"
-    },
-    "lunch2_yuna_choice": {
-        "name": "{name}",
-        "text": "*Yuna cuts herself off at “used to.” Just past the empty seat on the sofa, her shoulder sits close.*",
-        "choices": [
-            "What happened to them?",
-            "Sit beside her without asking",
-            "I can listen better than that person ever did.",
-            "Then you can just tell me everything from now on."
-        ]
-    },
-    "lunch2_yuna_c1_1": {
-        "name": "Yuna",
-        "text": "She left school. She transferred exactly a year ago."
-    },
-    "lunch2_yuna_c1_2": {},
-    "lunch2_yuna_c1_3": {
-        "name": "Yuna",
-        "text": "*Strength tightens in Yuna's fingertips resting on the paper margin.* They transferred away. Without a single word—just suddenly, one day."
-    },
-    "lunch2_yuna_c1_4": {
-        "name": "{name}",
-        "text": "*Beneath her tense thumb, the corner of the page creases slightly, yet Yuna leaves it as it is.*"
-    },
-    "lunch2_yuna_c1_5": {
-        "name": "{name}",
-        "text": "She never reached out at all, even after she transferred?"
-    },
-    "lunch2_yuna_c1_6": {
-        "name": "Yuna",
-        "text": "Hard to say. Whether she didn't on purpose, or just couldn't. I still don't know."
-    },
-    "lunch2_yuna_c1_7": {
-        "name": "{name}",
-        "text": "If she left without a word, that must've been pretty sudden. *Yuna lifts the cover of her open book until it hides the tip of her nose.*"
-    },
-    "lunch2_yuna_c1_9": {
-        "name": "{name}",
-        "text": "Could it be that person had to leave suddenly too? When things get hectic, people sometimes leave before they get a chance to send word."
-    },
-    "lunch2_yuna_c1_9_b": {
-        "name": "Yuna",
-        "text": "I get that, logically. But you don't know anything, so don't make excuses for her. *She snaps the book shut.*"
-    },
-    "lunch2_yuna_c1_10": {
-        "name": "Yuna",
-        "text": "I only heard much later, from other people, that she'd already gone to another school. Before that, not a word to me."
-    },
-    "lunch2_yuna_c1_11": {
-        "name": "{name}",
-        "text": "That must've felt pretty lonely."
-    },
-    "lunch2_yuna_c1_12": {
-        "name": "Yuna",
-        "text": "...Yeah. Let's just read our own books now. *Reopening the book she had closed, she smooths out the corner she creased earlier with her fingertip.*"
-    },
-    "lunch2_yuna_c2_1": {
-        "name": "{name}",
-        "text": "*After a brief silence, I take a seat at the end of the sofa, and Yuna pulls a book from the stack beside her and slides it toward me.*"
-    },
-    "lunch2_yuna_c2_3": {
-        "name": "Yuna",
-        "text": "Read this."
-    },
-    "lunch2_yuna_c2_4": {
-        "name": "{name}",
-        "text": "*Under pale sunlight slanting through the window, the sound of us turning pages trades back and forth.*"
-    },
-    "lunch2_yuna_c2_6": {
-        "name": "Yuna",
-        "text": "Why I like this little room."
-    },
-    "lunch2_yuna_c2_7": {},
-    "lunch2_yuna_c2_8": {
-        "name": "Yuna",
-        "text": "Originally it was because none of the outside noise gets in here. But today, since I'm not alone, it feels even better."
-    },
-    "lunch2_yuna_c2_9": {
-        "name": "{name}",
-        "text": "*Yuna turns toward the shelves as if to hide a slightly flushed cheek, but the open page doesn't turn for a long time.*"
-    },
-    "lunch2_yuna_end": {
-        "name": "{name}",
-        "text": "*As I leave at the bell signaling the end of lunch and glance back, Yuna is still gazing down at the page she held her finger on.*"
-    },
-    "lunch2_seo_trap_1": {
-        "name": "Seoyeon",
-        "text": "*She draws back the wet wipe she was holding out.* Right. You can handle that yourself."
-    },
-    "lunch2_yuna_trap_compare": {
-        "name": "Yuna",
-        "text": "*Sliding the bookmark deep into the pages, she averts her gaze.* You can't just compare yourself to her like it's nothing. *As if telling me not to pry further, she turns her chin away and stares only at the stack of books.*"
-    },
-    "lunch2_yuna_trap_exclusive": {
-        "name": "Yuna",
-        "text": "*Pulling the book to her chest, she lowers it onto her lap.* I decide who I tell things to, and how much. *Looking out the window with a stiff expression, she lets out a small sigh.*"
-    },
-    "lunch2_seo_2_warm": {
-        "name": "Seoyeon",
-        "text": "You came up again today. Looks like you've already got a taste for my lunch."
-    },
-    "lunch2_seo_2_cool": {
-        "name": "Seoyeon",
-        "text": "You're here. I'll open the lunchbox now, so wait a second."
-    },
-    "lunch2_seo_2_neg": {
-        "name": "Seoyeon",
-        "text": "*Without opening the lunchbox, she only looks past the far railing.* I'm thinking about student council work right now. Don't stay long."
-    },
-    "lunch2_seo_2b_warm": {
-        "name": "Seoyeon",
-        "text": "You came all the way up here yourself today. You've got some initiative."
-    },
-    "lunch2_seo_2b_cool": {
-        "name": "Seoyeon",
-        "text": "The roof is student council permit only. I'll make an exception, just for today."
-    },
-    "lunch2_dain_tone": {},
-    "lunch2_dain_2_cool": {
-        "name": "Dain",
-        "text": "If you're here, get in the back of the line. You're paying for the bread today. You know that."
-    },
-    "lunch2_dain_2_neg": {
-        "name": "Dain",
-        "text": "*She keeps one step of distance in the checkout line and only looks straight ahead.* I'm not in the mood for a bet today. Buy yours and go."
-    },
-    "lunch2_yuna_3_warm": {
-        "name": "Yuna",
-        "text": "I was waiting. You came."
-    },
-    "lunch2_yuna_3_cool": {
-        "name": "{name}",
-        "text": "*Without a word, Yuna only slips in a bookmark, moves her bag, and leaves the seat beside her empty.*"
-    },
-    "lunch2_yuna_3_neg": {
-        "name": "Yuna",
-        "text": "*Without even lifting her eyes from her open book, she coldly turns a single page.* I don't feel like talking to anyone today."
-    },
-    "lunch2_seo_neg_leave": {
-        "name": "{name}",
-        "text": "*In the cold air, I shut the roof door and go down the stairs.*"
-    },
-    "lunch2_dain_neg_leave": {
-        "name": "{name}",
-        "text": "*I step out of the noisy school-store line and stand alone in the hallway.*"
-    },
-    "lunch2_yuna_neg_leave": {
-        "name": "{name}",
-        "text": "*I shut the annex door and go down the stairs, keeping my footsteps light.*"
-    },
-    "lunch2_seo_cool_cont": {
-        "name": "{name}",
-        "text": "*The lunchbox lid clicks open, and only a cool wind passes between us first.*"
-    },
-    "lunch2_dain_cool_cont": {
-        "name": "{name}",
-        "text": "*I grab two soboro buns and finish paying. Dain takes only her share, without a word.*"
-    },
-    "lunch2_dain_cool_leave": {
-        "name": "{name}",
-        "text": "*I finish paying and step into the hallway outside the school store. Dain doesn't look back and goes ahead to her classmates.*"
-    },
-    "lunch2_seo_cool_leave": {
-        "name": "{name}",
-        "text": "*After an awkward silence, I close the lunchbox and step out the iron roof door.*"
-    },
-    "lunch2_yuna_cool_cont": {
-        "name": "{name}",
-        "text": "*Beneath the window's shade, only the sparse rustle of turning pages sounds. Yuna never takes the earphone out of her ear.*"
-    },
-    "lunch2_seo_end_c3": {
-        "name": "{name}",
-        "text": "*While an awkward breeze briefly passes between us, Seoyeon wordlessly closes the lid of her lunchbox and packs away the wrapping cloth.*"
-    },
-    "lunch2_dain_2b_seo_honest": {
-        "name": "Dain",
-        "text": "Ooh, yesterday you went to eat the president's lunchbox, and today you came over to my side?"
-    },
-    "lunch2_dain_2b_seo_lied": {
-        "name": "Dain",
-        "text": "Yesterday you said you wandered around on your own, and today you came over to my side?"
-    },
-    "lunch2_dain_3b_seo_lied": {
-        "name": "{name}",
-        "text": "Yesterday I was busy looking around the school. Today I wanted to try that school-store bread you mentioned."
-    },
-    "lunch2_yuna_trap_bridge": {
-        "name": "{name}",
-        "text": "*With her head turned away, Yuna quietly turns pages for the rest of lunchtime. Unable to strike up more conversation, I can only stare at the desk across from me.*"
-    },
-    "lunch2_dain_end_r_first": {
-        "name": "{name}",
-        "text": "*Inside the drawer opened to put away the scissors, I spot a faded mint-green notebook lying half-open. The moment the words 'To You of That Day—' at the top of the first page catch my eye, the drawer shuts.*"
-    },
-    "lunch2_dain_end_r_known": {
-        "name": "{name}",
-        "text": "*The mint-green notebook I glimpsed yesterday catches my eye again inside the open drawer. The instant the phrase 'To You of That Day—' at the top of the first page flashes past, the drawer shuts.*"
-    }
+  "lunch2_start": {
+    "name": "{name}",
+    "text": "*When the fourth-period bell rings, the classroom doors held shut all morning fly open at once. The hallway turns noisy in an instant.*"
+  },
+  "lunch2_choice": {
+    "name": "{name}",
+    "text": "*Lunchtime on day two. Who do I eat with?*",
+    "choices": [
+      "Follow Yuna's note to the library annex",
+      "Follow Seoyeon to the rooftop",
+      "Go to the school store with Dain"
+    ]
+  },
+  "lunch2_seo_1_check": {
+    "name": "{name}",
+    "text": "*I follow the sunlit stairs up to the rooftop.*"
+  },
+  "lunch2_seo_1b": {
+    "name": "Seoyeon",
+    "text": "First time coming all the way up to the roof, right? *Seated on a folding chair in the shade, Seoyeon sets the lunch bag from her lap down and looks up.*"
+  },
+  "lunch2_seo_2b_check": {},
+  "lunch2_seo_2b": {},
+  "lunch2_seo_2b_dain": {
+    "name": "Seoyeon",
+    "text": "Yesterday you headed toward the school store with Dain, and today you came all the way up to my rooftop."
+  },
+  "lunch2_seo_3b_dain": {
+    "name": "{name}",
+    "text": "Yesterday I got dragged off by the wrist by Dain. Today I wanted to walk up here on my own."
+  },
+  "lunch2_seo_4b_dain": {
+    "name": "Seoyeon",
+    "text": "Being dragged somewhere and coming to find someone yourself mean very different things. Yesterday you made do with school-store bread, so eat a proper meal today."
+  },
+  "lunch2_seo_5b_dain": {},
+  "lunch2_seo_6b_dain": {
+    "name": "Seoyeon",
+    "text": "Straight to the point. I like that."
+  },
+  "lunch2_seo_2b_yuna": {
+    "name": "Seoyeon",
+    "text": "Yesterday you headed over to the library, yet today you came all the way up to the rooftop."
+  },
+  "lunch2_seo_3b_yuna": {
+    "name": "{name}",
+    "text": "I was in the quiet library yesterday, so today I got curious about the side you're on."
+  },
+  "lunch2_seo_4b_yuna": {
+    "name": "Seoyeon",
+    "text": "The side where I am, huh? Eating lunch while getting some fresh air isn't bad at all."
+  },
+  "lunch2_seo_5b_yuna": {},
+  "lunch2_seo_6b_yuna": {
+    "name": "Seoyeon",
+    "text": "*She taps the corner of the lunchbox lid with the tip of a wooden chopstick and smiles.* For an excuse, that's pretty convincing."
+  },
+  "lunch2_seo_1": {
+    "name": "{name}",
+    "text": "*Under the same rooftop shade as yesterday, Seoyeon unties the wrapping cloth and sets the lunchboxes out side by side.*"
+  },
+  "lunch2_seo_2": {},
+  "lunch2_seo_3": {
+    "name": "{name}",
+    "text": "Well, yesterday's lunch was really that good."
+  },
+  "lunch2_seo_4": {
+    "name": "Seoyeon",
+    "text": "So you came up purely because the food tasted good?"
+  },
+  "lunch2_seo_5": {
+    "name": "{name}",
+    "text": "The rooftop breeze feels nice. So does the person sitting next to me."
+  },
+  "lunch2_seo_6": {
+    "name": "Seoyeon",
+    "text": "Sounds like you slipped that in under cover of the breeze."
+  },
+  "lunch2_seo_7": {
+    "name": "{name}",
+    "text": "*Just as I open the lunchbox lid and pick up my chopsticks, the half-shut iron rooftop door swings wide open and Dain bursts in, panting.*"
+  },
+  "lunch2_seo_9": {
+    "name": "Dain",
+    "text": "So this is where you've been hiding! Found you at last. Mind if I join your rooftop picnic?"
+  },
+  "lunch2_seo_10": {
+    "name": "Seoyeon",
+    "text": "Rooftop access officially requires student council permission. Besides, I claimed this spot first."
+  },
+  "lunch2_seo_11": {
+    "name": "Dain",
+    "text": "Oh, but the door was already open! I'll take that as an open invitation. Mind if I sit down?"
+  },
+  "lunch2_seo_12": {
+    "name": "Dain",
+    "text": "Oh, nice, there's another folding chair over in the corner! *Dain strides over, grabs the chair leaning against the wall, and unfolds it beside us.*"
+  },
+  "lunch2_seo_13": {
+    "name": "Dain",
+    "text": "Hey, you ate with me yesterday, and you've already switched to the president's lunchbox?"
+  },
+  "lunch2_seo_13b": {
+    "name": "Dain",
+    "text": "I already unfolded a chair anyway, so mind if I squeeze in right next to you guys?"
+  },
+  "lunch2_seo_13b_b": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon pulls the open lunchbox a little closer to me.* You can sit down, but we're finishing our conversation first."
+  },
+  "lunch2_seo_14": {
+    "name": "Seoyeon",
+    "text": "If it's cramped over there, I'll just move in closer here. *Seoyeon pulls her chair right up beside mine. Our arms get close enough for our sleeves to brush.*"
+  },
+  "lunch2_seo_15": {
+    "name": "{name}",
+    "text": "We're all in the same grade anyway. You two already know each other pretty well, right?"
+  },
+  "lunch2_seo_16": {
+    "name": "Seoyeon",
+    "text": "Being in the same grade and giving up my lunchtime are two separate things."
+  },
+  "lunch2_seo_17": {
+    "name": "Dain",
+    "text": "Oh, if you're gonna play it like that, I'm not backing down either! Hey, you are definitely coming down to the gym after school today."
+  },
+  "lunch2_seo_19": {
+    "name": "Seoyeon",
+    "text": "{name}, are you making plans with someone else right in front of me while eating my lunch?"
+  },
+  "lunch2_seo_20": {
+    "name": "Seoyeon",
+    "text": "Answer her later. You've got a grain of rice by your mouth. Hold still a second."
+  },
+  "lunch2_seo_choice": {
+    "name": "{name}",
+    "text": "*Seoyeon's fingers, closed around a wet wipe, come close right before my face.*",
+    "choices": [
+      "Stay still",
+      "I'll wipe it myself",
+      "I can handle this much myself."
+    ]
+  },
+  "lunch2_seo_c1_1": {
+    "name": "Seoyeon",
+    "text": "Yes, I told you to stay still. *Seoyeon's fingertips brush the corner of my lips to pick off a grain of rice, then she neatly folds the wet wipe.*"
+  },
+  "lunch2_seo_c1_2": {},
+  "lunch2_seo_c1_2_b": {
+    "name": "Dain",
+    "text": "Wait a sec, I was just reaching for a sausage. ...It's still okay for me to sit here, right? *With chopsticks frozen, Dain looks back and forth between the two of us.*"
+  },
+  "lunch2_seo_c1_3": {},
+  "lunch2_seo_c1_3_b": {
+    "name": "Seoyeon",
+    "text": "*She folds the wet wipe once more into a small square.* A grain of rice was stuck where it showed. That's all."
+  },
+  "lunch2_seo_c1_4": {},
+  "lunch2_seo_c1_5": {
+    "name": "Seoyeon",
+    "text": "There's nothing more to it than that. Anyway, finish what you were saying. *Seoyeon picks up her water bottle, though she never actually twists the cap open.*"
+  },
+  "lunch2_seo_end_c1": {
+    "name": "Dain",
+    "text": "...Anyway, let's finish eating first before everything gets cold! *Dain clears her throat once and taps the chair leg twice with the tip of her shoe.*"
+  },
+  "lunch2_seo_c2_1": {
+    "name": "{name}",
+    "text": "*Before Seoyeon's fingertips can reach me, I pull my head back a little and wipe the corner of my mouth with the back of my hand.*"
+  },
+  "lunch2_seo_c2_2": {
+    "name": "Seoyeon",
+    "text": "Don't wipe it with your bare hand. Use the wet wipe."
+  },
+  "lunch2_seo_c2_3": {},
+  "lunch2_seo_end_c2": {
+    "name": "{name}",
+    "text": "*As I wipe my mouth with the wet wipe she handed me, Dain stifles a dry cough. Seoyeon gives a light nod and goes back to serving me side dishes from the lunchbox.*"
+  },
+  "lunch2_dain_1_check": {
+    "name": "{name}",
+    "text": "*I match Dain's lively steps and head down toward the school store.*"
+  },
+  "lunch2_dain_1b": {
+    "name": "{name}",
+    "text": "*Dain and I stand side by side in front of the school store. First rock-paper-scissors of the day, with today's lunch on the line.*"
+  },
+  "lunch2_dain_1b_seo": {
+    "name": "{name}",
+    "text": "*Stepping into the school store with Dain—yesterday it was a quiet lunchbox on the roof, and today the sweet, toasty smell of bread hits my nose first.*"
+  },
+  "lunch2_dain_2b_seo": {},
+  "lunch2_dain_3b_seo": {
+    "name": "{name}",
+    "text": "Yesterday the student council president invited me to lunch first, so today I wanted to try the bread from the school store you mentioned."
+  },
+  "lunch2_dain_4b_seo": {
+    "name": "Dain",
+    "text": "Yes! You can't take that back! Come on, one round, soboro bun on the line!"
+  },
+  "lunch2_dain_1b_yuna": {
+    "name": "{name}",
+    "text": "*Shoved along by Dain's shoulder, I step into the noisy crowd at the school store.*"
+  },
+  "lunch2_dain_2b_yuna": {
+    "name": "Dain",
+    "text": "Hey, you were cooped up in the library all day yesterday. Today you're actually going to hang out with me, right?"
+  },
+  "lunch2_dain_3b_yuna": {
+    "name": "{name}",
+    "text": "I saw a quiet place yesterday, so today I should check out the liveliest one too."
+  },
+  "lunch2_dain_4b_yuna": {
+    "name": "Dain",
+    "text": "Oh, nice balance! I respect that! Then no waiting. One round, let's bet!"
+  },
+  "lunch2_dain_1": {
+    "name": "{name}",
+    "text": "*Back in front of the school store with Dain. Insisting she'll pay back yesterday's loss, a rock-paper-scissors rematch begins.*"
+  },
+  "lunch2_dain_2": {
+    "name": "Dain",
+    "text": "Today's rock-paper-scissors showdown! It's your turn to buy no matter what, so get ready to open your wallet!"
+  },
+  "lunch2_dain_3": {
+    "name": "{name}",
+    "text": "Pretty sure you talked just as big when we walked into the store yesterday."
+  },
+  "lunch2_dain_4": {
+    "name": "Dain",
+    "text": "Come on, yesterday was just a light warm-up to go easy on the transfer student!"
+  },
+  "lunch2_dain_5": {
+    "name": "{name}",
+    "text": "*We throw on three with a shout—and once again, Dain loses flat out.*"
+  },
+  "lunch2_dain_3b": {
+    "name": "{name}",
+    "text": "That confident?"
+  },
+  "lunch2_dain_4b": {
+    "name": "Dain",
+    "text": "Obviously. Reflexes are the one thing I was born with!"
+  },
+  "lunch2_dain_5b": {
+    "name": "{name}",
+    "text": "*Even after hyping herself up with a battle cry, Dain loses rock-paper-scissors flat-out.*"
+  },
+  "lunch2_dain_6": {
+    "name": "Dain",
+    "text": "Hey, isn't that cheating?! You looked at my hand and threw late, didn't you!"
+  },
+  "lunch2_dain_7": {
+    "name": "{name}",
+    "text": "How do you even rig one round of rock-paper-scissors?"
+  },
+  "lunch2_dain_8": {
+    "name": "Dain",
+    "text": "Ugh, fine, fine! I lost, okay! Ma'am, two soboro buns and strawberry milk, please!"
+  },
+  "lunch2_dain_9": {
+    "name": "{name}",
+    "text": "Let's eat leaning by this window. *We stand side by side by the glass door with our bread bags, and I spot Seoyeon glancing our way as she walks past down the hall.*"
+  },
+  "lunch2_dain_11": {
+    "name": "Dain",
+    "text": "Hey, what was that with the student council president? Why'd she stare at us like that and walk off?"
+  },
+  "lunch2_dain_12": {
+    "name": "{name}",
+    "text": "I don't know. Maybe she just saw us while she was passing."
+  },
+  "lunch2_dain_13": {
+    "name": "Dain",
+    "text": "Hmm, suspicious. Did you already get super close with the president behind my back?"
+  },
+  "lunch2_dain_choice": {
+    "name": "Dain",
+    "text": "{name}, I just asked you. I'm not dropping this until I hear your answer. *She steps half a pace closer and stares up at my face, eyes steady.*",
+    "choices": [
+      "We talked a bit yesterday",
+      "She just showed me around the school?",
+      "Why, does it bother you?"
+    ]
+  },
+  "lunch2_dain_c1_1": {
+    "name": "Dain",
+    "text": "...Oh, so you've had plenty of talks outside of lunch too. Guess there's a lot I don't know about. *With bread in her mouth, she only fiddles with the tip of the empty wrapper.*"
+  },
+  "lunch2_dain_c2_1": {
+    "name": "Dain",
+    "text": "Just a tour of the school... Fine. I'll take it. *She takes a bite of the soboro bun, though she glances toward the glass door where Seoyeon just passed.*"
+  },
+  "lunch2_dain_c3_1": {
+    "name": "Dain",
+    "text": "W-what?! It's not like that! *She pokes a straw into her own strawberry milk and thrusts it right in front of my chest.* Quit talking nonsense and drink this!"
+  },
+  "lunch2_dain_c3_2": {
+    "name": "Dain",
+    "text": "You'll choke eating just bread! Just take it already! *As if hiding her flushed cheeks, she tightly crumples the empty bread bag.*"
+  },
+  "lunch2_dain_end": {
+    "name": "{name}",
+    "text": "*As Dain takes a big bite out of the remaining soboro bun, the warning bell for the end of lunch rings through the hall.*"
+  },
+  "lunch2_dain_end_b": {
+    "name": "{name}",
+    "text": "*During fifth-period PE, I collide hard with a kid from the next class chasing the ball and fall. Drops of blood well up on my scraped elbow.*"
+  },
+  "lunch2_dain_end_c": {
+    "name": "PE Teacher",
+    "text": "Dirt's in that cut. Get to the nurse's office and get it disinfected."
+  },
+  "lunch2_dain_end_d": {
+    "name": "{name}",
+    "text": "*Opening the door, a gentle scent of soap drifts through the antiseptic smell from yesterday.*"
+  },
+  "lunch2_dain_end_e": {
+    "name": "School Nurse",
+    "text": "*Sorting the charts, she looks up, and her eyes soften.* Oh. You're the transfer student from yesterday."
+  },
+  "lunch2_dain_end_ins4_first": {
+    "name": "{name}",
+    "text": "*I carefully open the nurse's office door, and a cool, sharp smell of antiseptic brushes my nose.*"
+  },
+  "lunch2_dain_end_ins5_first": {
+    "name": "School Nurse",
+    "text": "*She closes the chart and looks at me over her glasses.* First time in the nurse's office today, right? You're the new transfer student?"
+  },
+  "lunch2_dain_end_f": {
+    "name": "{name}",
+    "text": "I fell during PE and scraped my elbow a little."
+  },
+  "lunch2_dain_end_g": {
+    "name": "School Nurse",
+    "text": "Two days in a row? Already planning to become a regular in my office?"
+  },
+  "lunch2_dain_end_ins7_first": {
+    "name": "School Nurse",
+    "text": "You can get hurt running on an unfamiliar field. Come here. Let's disinfect it first."
+  },
+  "lunch2_dain_end_i": {
+    "name": "{name}",
+    "text": "You're even putting a towel under my elbow? *Taking a folded clean towel from beside the antiseptic and gauze, she gently props it under my elbow.*"
+  },
+  "lunch2_dain_end_j": {
+    "name": "School Nurse",
+    "text": "The disinfectant will sting a little. Relax your shoulder and your arm."
+  },
+  "lunch2_dain_end_l": {
+    "name": "School Nurse",
+    "text": "*She dabs gently with gauze until the antiseptic dries, then presses a waterproof bandage firmly on.* Hold still for a second. There, all done."
+  },
+  "lunch2_dain_end_m": {
+    "name": "{name}",
+    "text": "It's right on the joint. Won't the bandage peel off when I bend my arm? *She cups my wrist and signals for me to bend my elbow.*"
+  },
+  "lunch2_dain_end_n": {},
+  "lunch2_dain_end_o": {},
+  "lunch2_dain_end_p": {
+    "name": "School Nurse",
+    "text": "*I bend and straighten my arm, and amazingly not a single corner of the bandage lifts.* It's a trick I picked up at the hospital back in the day. On joints that move a lot, you have to tape along the grain so it stays put to the end."
+  },
+  "lunch2_dain_end_q": {},
+  "lunch2_dain_end_r": {},
+  "lunch2_dain_end_s": {
+    "name": "School Nurse",
+    "text": "*She looks down at the closed drawer, then meets my eyes.* Pretend you didn't see that. I'll trade you a secret instead—I like cocoa way more than coffee."
+  },
+  "lunch2_dain_end_t": {
+    "name": "{name}",
+    "text": "*Even after jokingly bringing up cocoa, the school nurse's hand doesn't leave the drawer handle.*"
+  },
+  "lunch2_dain_end_u": {
+    "name": "School Nurse",
+    "text": "*She relaxes her grip on the handle and slips her hand into her coat pocket.* That's enough about an adult's private life. The bandage on your elbow isn't uncomfortable, is it?"
+  },
+  "lunch2_dain_end_v": {},
+  "lunch2_dain_end_w": {
+    "name": "School Nurse",
+    "text": "All patched up. Head back carefully. When you shower tonight, be careful not to get water on it."
+  },
+  "lunch2_dain_end_x": {
+    "name": "{name}",
+    "text": "Do I have to come back tomorrow and change it for a new bandage?"
+  },
+  "lunch2_dain_end_y": {
+    "name": "School Nurse",
+    "text": "You don't need to change it every day. Check it tomorrow morning—if it's peeling, come to me, and if it's holding fine, leave it on. Next time, watch the people around you instead of staring only at the ball."
+  },
+  "lunch2_dain_end_z": {},
+  "lunch2_dain_end_c2": {
+    "name": "School Nurse",
+    "text": "If the cut stings during the rest of PE, don't hold it in—let your teacher know. Otherwise, stop by on a break."
+  },
+  "lunch2_dain_end_nurse_short1": {},
+  "lunch2_yuna_1": {
+    "name": "{name}",
+    "text": "*The deserted old library annex. Leaning by the hallway window bathed in noon sunlight, Yuna reads a book alone.*"
+  },
+  "lunch2_yuna_intro_check": {},
+  "lunch2_yuna_3": {},
+  "lunch2_yuna_4": {
+    "name": "{name}",
+    "text": "I came because I saw the note you left on my desk this morning."
+  },
+  "lunch2_yuna_5": {
+    "name": "Yuna",
+    "text": "You could've just ignored it and not come."
+  },
+  "lunch2_yuna_6": {
+    "name": "{name}",
+    "text": "Why wouldn't I come?"
+  },
+  "lunch2_yuna_7": {
+    "name": "Yuna",
+    "text": "In class you're always hanging around that loud girl. Usually people find that way more fun."
+  },
+  "lunch2_yuna_8": {
+    "name": "{name}",
+    "text": "Sometimes I need a quiet refuge too, just to catch my breath."
+  },
+  "lunch2_yuna_3_seo": {
+    "name": "Yuna",
+    "text": "You actually came."
+  },
+  "lunch2_yuna_4_seo": {
+    "name": "{name}",
+    "text": "I even got a note you wrote yourself."
+  },
+  "lunch2_yuna_5_seo": {
+    "name": "Yuna",
+    "text": "Yesterday you were next to the president."
+  },
+  "lunch2_yuna_6_seo": {
+    "name": "{name}",
+    "text": "Yesterday I couldn't help it. Today you asked for me specifically, so I wanted to come see you even more."
+  },
+  "lunch2_yuna_7_seo": {},
+  "lunch2_yuna_8_seo": {},
+  "lunch2_yuna_3_yuna": {
+    "name": "Yuna",
+    "text": "You came today, too."
+  },
+  "lunch2_yuna_4_yuna": {
+    "name": "{name}",
+    "text": "This time you left a note yourself telling me to come to the annex."
+  },
+  "lunch2_yuna_5_yuna": {
+    "name": "Yuna",
+    "text": "The library was quiet the whole time yesterday. You're not bored today, either?"
+  },
+  "lunch2_yuna_6_yuna": {
+    "name": "{name}",
+    "text": "Yesterday was the easiest I've felt around anyone. So I came again."
+  },
+  "lunch2_yuna_7_yuna": {
+    "name": "Yuna",
+    "text": "Comfortable, huh."
+  },
+  "lunch2_yuna_8_yuna": {
+    "name": "{name}",
+    "text": "Yeah. Even without talking, being next to you didn't feel awkward at all."
+  },
+  "lunch2_yuna_9": {
+    "name": "Yuna",
+    "text": "Follow me. Kids pass through the hall sometimes. *Closing the book she was reading in one hand, she leads the way toward the far corner of the hall.*"
+  },
+  "lunch2_yuna_10": {
+    "name": "Yuna",
+    "text": "The wood floor makes footsteps echo a bit, right? Let's go through this inner door. *At the very end of the hall, she turns the handle of a tucked-away iron door and pulls it open.*"
+  },
+  "lunch2_yuna_11": {
+    "name": "Yuna",
+    "text": "This is my spot. *As the door closes, an old empty concrete room reveals itself, outside noise fading away.*"
+  },
+  "lunch2_yuna_13": {
+    "name": "{name}",
+    "text": "What is this place? Your own secret reading room?"
+  },
+  "lunch2_yuna_14": {
+    "name": "Yuna",
+    "text": "Almost no one at school knows there's a room like this in a corner of the annex."
+  },
+  "lunch2_yuna_15": {
+    "name": "Yuna",
+    "text": "*She leans back against the large worn sofa and leaves the seat beside her open.*"
+  },
+  "lunch2_yuna_16": {
+    "name": "Yuna",
+    "text": "There used to be one other person who knew this room, besides me."
+  },
+  "lunch2_yuna_17": {},
+  "lunch2_yuna_17_b": {
+    "name": "{name}",
+    "text": "There was one other person? *With the book open on her lap, Yuna presses her fingertip firmly against only the corner of the page.*"
+  },
+  "lunch2_yuna_choice": {
+    "name": "{name}",
+    "text": "*Yuna cuts herself off at “used to.” Just past the empty seat on the sofa, her shoulder sits close.*",
+    "choices": [
+      "What happened to them?",
+      "Sit beside her without asking",
+      "I can listen better than that person ever did.",
+      "Then you can just tell me everything from now on."
+    ]
+  },
+  "lunch2_yuna_c1_1": {
+    "name": "Yuna",
+    "text": "She left school. She transferred exactly a year ago."
+  },
+  "lunch2_yuna_c1_2": {},
+  "lunch2_yuna_c1_3": {
+    "name": "Yuna",
+    "text": "*Strength tightens in Yuna's fingertips resting on the paper margin.* They transferred away. Without a single word—just suddenly, one day."
+  },
+  "lunch2_yuna_c1_4": {
+    "name": "{name}",
+    "text": "*Beneath her tense thumb, the corner of the page creases slightly, yet Yuna leaves it as it is.*"
+  },
+  "lunch2_yuna_c1_5": {
+    "name": "{name}",
+    "text": "She never reached out at all, even after she transferred?"
+  },
+  "lunch2_yuna_c1_6": {
+    "name": "Yuna",
+    "text": "Hard to say. Whether she didn't on purpose, or just couldn't. I still don't know."
+  },
+  "lunch2_yuna_c1_7": {
+    "name": "{name}",
+    "text": "If she left without a word, that must've been pretty sudden. *Yuna lifts the cover of her open book until it hides the tip of her nose.*"
+  },
+  "lunch2_yuna_c1_9": {
+    "name": "{name}",
+    "text": "Could it be that person had to leave suddenly too? When things get hectic, people sometimes leave before they get a chance to send word."
+  },
+  "lunch2_yuna_c1_9_b": {
+    "name": "Yuna",
+    "text": "I get that, logically. But you don't know anything, so don't make excuses for her. *She snaps the book shut.*"
+  },
+  "lunch2_yuna_c1_10": {
+    "name": "Yuna",
+    "text": "I only heard much later, from other people, that she'd already gone to another school. Before that, not a word to me."
+  },
+  "lunch2_yuna_c1_11": {
+    "name": "{name}",
+    "text": "That must've felt pretty lonely."
+  },
+  "lunch2_yuna_c1_12": {
+    "name": "Yuna",
+    "text": "...Yeah. Let's just read our own books now. *Reopening the book she had closed, she smooths out the corner she creased earlier with her fingertip.*"
+  },
+  "lunch2_yuna_c2_1": {
+    "name": "{name}",
+    "text": "*After a brief silence, I take a seat at the end of the sofa, and Yuna pulls a book from the stack beside her and slides it toward me.*"
+  },
+  "lunch2_yuna_c2_3": {
+    "name": "Yuna",
+    "text": "Read this."
+  },
+  "lunch2_yuna_c2_4": {
+    "name": "{name}",
+    "text": "*Under pale sunlight slanting through the window, the sound of us turning pages trades back and forth.*"
+  },
+  "lunch2_yuna_c2_6": {
+    "name": "Yuna",
+    "text": "Why I like this little room."
+  },
+  "lunch2_yuna_c2_7": {},
+  "lunch2_yuna_c2_8": {
+    "name": "Yuna",
+    "text": "Originally it was because none of the outside noise gets in here. But today, since I'm not alone, it feels even better."
+  },
+  "lunch2_yuna_c2_9": {
+    "name": "{name}",
+    "text": "*Yuna turns toward the shelves as if to hide a slightly flushed cheek, but the open page doesn't turn for a long time.*"
+  },
+  "lunch2_yuna_end": {
+    "name": "{name}",
+    "text": "*As I leave at the bell signaling the end of lunch and glance back, Yuna is still gazing down at the page she held her finger on.*"
+  },
+  "lunch2_seo_trap_1": {
+    "name": "Seoyeon",
+    "text": "*She draws back the wet wipe she was holding out.* Right. You can handle that yourself."
+  },
+  "lunch2_yuna_trap_compare": {
+    "name": "Yuna",
+    "text": "*Sliding the bookmark deep into the pages, she averts her gaze.* You can't just compare yourself to her like it's nothing. *As if telling me not to pry further, she turns her chin away and stares only at the stack of books.*"
+  },
+  "lunch2_yuna_trap_exclusive": {
+    "name": "Yuna",
+    "text": "*Pulling the book to her chest, she lowers it onto her lap.* I decide who I tell things to, and how much. *Looking out the window with a stiff expression, she lets out a small sigh.*"
+  },
+  "lunch2_seo_2_warm": {
+    "name": "Seoyeon",
+    "text": "You came up again today. Looks like you've already got a taste for my lunch."
+  },
+  "lunch2_seo_2_cool": {
+    "name": "Seoyeon",
+    "text": "You're here. I'll open the lunchbox now, so wait a second."
+  },
+  "lunch2_seo_2_neg": {
+    "name": "Seoyeon",
+    "text": "*Without opening the lunchbox, she only looks past the far railing.* I'm thinking about student council work right now. Don't stay long."
+  },
+  "lunch2_seo_2b_warm": {
+    "name": "Seoyeon",
+    "text": "You came all the way up here yourself today. You've got some initiative."
+  },
+  "lunch2_seo_2b_cool": {
+    "name": "Seoyeon",
+    "text": "The roof is student council permit only. I'll make an exception, just for today."
+  },
+  "lunch2_dain_tone": {},
+  "lunch2_dain_2_cool": {
+    "name": "Dain",
+    "text": "If you're here, get in the back of the line. You're paying for the bread today. You know that."
+  },
+  "lunch2_dain_2_neg": {
+    "name": "Dain",
+    "text": "*She keeps one step of distance in the checkout line and only looks straight ahead.* I'm not in the mood for a bet today. Buy yours and go."
+  },
+  "lunch2_yuna_3_warm": {
+    "name": "Yuna",
+    "text": "I was waiting. You came."
+  },
+  "lunch2_yuna_3_cool": {
+    "name": "{name}",
+    "text": "*Without a word, Yuna only slips in a bookmark, moves her bag, and leaves the seat beside her empty.*"
+  },
+  "lunch2_yuna_3_neg": {
+    "name": "Yuna",
+    "text": "*Without even lifting her eyes from her open book, she coldly turns a single page.* I don't feel like talking to anyone today."
+  },
+  "lunch2_seo_neg_leave": {
+    "name": "{name}",
+    "text": "*In the cold air, I shut the roof door and go down the stairs.*"
+  },
+  "lunch2_dain_neg_leave": {
+    "name": "{name}",
+    "text": "*I step out of the noisy school-store line and stand alone in the hallway.*"
+  },
+  "lunch2_yuna_neg_leave": {
+    "name": "{name}",
+    "text": "*I shut the annex door and go down the stairs, keeping my footsteps light.*"
+  },
+  "lunch2_seo_cool_cont": {
+    "name": "{name}",
+    "text": "*The lunchbox lid clicks open, and only a cool wind passes between us first.*"
+  },
+  "lunch2_dain_cool_cont": {
+    "name": "{name}",
+    "text": "*I grab two soboro buns and finish paying. Dain takes only her share, without a word.*"
+  },
+  "lunch2_dain_cool_leave": {
+    "name": "{name}",
+    "text": "*I finish paying and step into the hallway outside the school store. Dain doesn't look back and goes ahead to her classmates.*"
+  },
+  "lunch2_seo_cool_leave": {
+    "name": "{name}",
+    "text": "*After an awkward silence, I close the lunchbox and step out the iron roof door.*"
+  },
+  "lunch2_yuna_cool_cont": {
+    "name": "{name}",
+    "text": "*Beneath the window's shade, only the sparse rustle of turning pages sounds. Yuna never takes the earphone out of her ear.*"
+  },
+  "lunch2_seo_end_c3": {
+    "name": "{name}",
+    "text": "*While an awkward breeze briefly passes between us, Seoyeon wordlessly closes the lid of her lunchbox and packs away the wrapping cloth.*"
+  },
+  "lunch2_dain_2b_seo_honest": {
+    "name": "Dain",
+    "text": "Ooh, yesterday you went to eat the president's lunchbox, and today you came over to my side?"
+  },
+  "lunch2_dain_2b_seo_lied": {
+    "name": "Dain",
+    "text": "Yesterday you said you wandered around on your own, and today you came over to my side?"
+  },
+  "lunch2_dain_3b_seo_lied": {
+    "name": "{name}",
+    "text": "Yesterday I was busy looking around the school. Today I wanted to try that school-store bread you mentioned."
+  },
+  "lunch2_yuna_trap_bridge": {
+    "name": "{name}",
+    "text": "*With her head turned away, Yuna quietly turns pages for the rest of lunchtime. Unable to strike up more conversation, I can only stare at the desk across from me.*"
+  },
+  "lunch2_dain_end_r_first": {
+    "name": "{name}",
+    "text": "*Inside the drawer opened to put away the scissors, I spot a faded mint-green notebook lying half-open. The moment the words 'To You of That Day—' at the top of the first page catch my eye, the drawer shuts.*"
+  },
+  "lunch2_dain_end_r_known": {
+    "name": "{name}",
+    "text": "*The mint-green notebook I glimpsed yesterday catches my eye again inside the open drawer. The instant the phrase 'To You of That Day—' at the top of the first page flashes past, the drawer shuts.*"
+  }
 }

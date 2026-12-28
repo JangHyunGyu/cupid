@@ -1,544 +1,544 @@
 {
-    "after_start": {
-        "name": "{name}",
-        "text": "*The after-school hallway, red sunset seeping in. I take the vibrating phone from my pocket and check the notification from my old school's group chat.*"
-    },
-    "after_kakao_1": {
-        "name": "{name}",
-        "text": "*I stop outside an empty classroom and open the group chat. Familiar names scroll up one after another.*"
-    },
-    "after_kakao_3": {
-        "name": "{name}",
-        "text": "*'That's a relief, haha.' My gaze stops on that short line. I tap the input bar a few times, yet I can't type a single word past the blinking cursor.*"
-    },
-    "after_kakao_5": {},
-    "after_kakao_end": {
-        "name": "{name}",
-        "text": "*Gazing at the bottom of the chat room for a moment, I mute notifications and tap 'Leave' on the old group chat.*"
-    },
-    "after1_jealousy_seo_1": {
-        "name": "Dain",
-        "text": "Hey, I asked you to hit the school store with me at lunch—where'd you slip off to?"
-    },
-    "after1_jealousy_seo_2": {
-        "name": "{name}",
-        "text": "*About to say 'with Seoyeon,' I pause for a second.*"
-    },
-    "after1_jealousy_seo_3": {
-        "name": "Dain",
-        "text": "Earlier by the stairs, I saw someone from behind who looked like you heading up with the student council president. Did the two of you go up to the rooftop?"
-    },
-    "after1_jealousy_seo_choice": {
-        "name": "{name}",
-        "text": "*With Dain narrowing her eyes at me in the middle of the hallway, I tighten my grip on my bag strap.*",
-        "choices": [
-            "I ate on the rooftop with the president.",
-            "I just walked around on my own.",
-            "If I'd known you were looking for me, I would've asked you to join us.",
-            "If I'd known you'd get jealous, I would've told you beforehand."
-        ]
-    },
-    "after1_jealousy_seo_honest": {
-        "name": "{name}",
-        "text": "Yeah, the student council president invited me up to the rooftop for lunch. She'd packed plenty of food, too."
-    },
-    "after1_jealousy_seo_honest_2": {
-        "name": "Dain",
-        "text": "She did? Come on. You could've at least said you were heading off first."
-    },
-    "after1_jealousy_seo_lie": {
-        "name": "{name}",
-        "text": "No. I was just walking around by myself, trying to learn the layout."
-    },
-    "after1_jealousy_seo_lie_2": {
-        "name": "Dain",
-        "text": "You were really alone? Hmm. Then I must've misread whoever that was from behind."
-    },
-    "after1_jealousy_seo_tease": {
-        "name": "Dain",
-        "text": "Who's jealous? Quit messing around and at least tell me before heading off next time. *Puffing her cheeks, she strides off toward the gym.*"
-    },
-    "after1_jealousy_seo_yuna": {
-        "name": "Yuna",
-        "text": "*After Dain leaves, I pull out the folded note that was inside my desk drawer earlier and unfold it. It's Yuna's neat handwriting in pale violet pen.* I saw you coming down from the rooftop at lunch. You looked pretty close with the student council president."
-    },
-    "after1_jealousy_dain_1": {
-        "name": "Seoyeon",
-        "text": "You were with Dain on the school store bench at lunch. Fitting in pretty fast, for day one."
-    },
-    "after1_jealousy_dain_2": {
-        "name": "Seoyeon",
-        "text": "*She squares the clipboard in her arms.* I'll keep a spot open on the rooftop at lunch tomorrow too, so don't come up too late. I still have work left, so I'm heading off first."
-    },
-    "after1_jealousy_yuna_1": {
-        "name": "Dain",
-        "text": "Hey, I heard you went to the library at lunch. Alone with Yuna, too?"
-    },
-    "after1_jealousy_yuna_2": {
-        "name": "Dain",
-        "text": "Huh, weird. She normally really hates anyone coming near her. Anyway, I'm gonna be late for the gym—see you tomorrow!"
-    },
-    "after1_pre_miss": {
-        "name": "{name}",
-        "text": "*Adjusting my bag strap over my shoulder, I walk down the hallway where the late sun casts long shadows.*"
-    },
-    "after_dain_skip": {},
-    "after_miss_dain_1": {
-        "name": "{name}",
-        "text": "*Turning the hallway corner, I hear hurried footsteps scuffing up close behind me.*"
-    },
-    "after_miss_dain_2": {
-        "name": "Dain",
-        "text": "Hey, transfer! Watch out ahead!"
-    },
-    "after_miss_dain_3": {
-        "name": "Dain",
-        "text": "Whew, you got out of the way just in time! *Brushing past my shoulder, she skids to a stop and catches her breath.*"
-    },
-    "after_miss_dain_4": {
-        "name": "Dain",
-        "text": "Nice reflexes just now! You'd actually be a natural at that receive practice I mentioned this morning!"
-    },
-    "after_miss_dain_5": {
-        "name": "{name}",
-        "text": "We almost crashed. Why are you running like that in the hallway?"
-    },
-    "after_miss_dain_6": {
-        "name": "Dain",
-        "text": "I'm late for volleyball club roll call! I have to run down to the gym right now. See you tomorrow!"
-    },
-    "after_miss_dain_6_b": {
-        "name": "{name}",
-        "text": "*After two or three steps, Dain stops short and presses a hand to her right knee. Right away she shakes her hand off and picks up speed again.*"
-    },
-    "after_miss_dain_7": {
-        "name": "Dain",
-        "text": "Let's talk again during break tomorrow! *Sweeping back her bangs, mussed from running from the corner at the end of the hall, she waves.*"
-    },
-    "after_yuna_skip": {},
-    "after_miss_yuna_1": {
-        "name": "{name}",
-        "text": "*Passing the connecting corridor leading to the annex, I run into Yuna coming out with a thick book in her arms. The instant a forearm tattoo flashes beneath her pushed-up sleeve, a slip of paper flutters out from between the pages onto the floor.*"
-    },
-    "after_miss_yuna_1_b": {
-        "name": "{name}",
-        "text": "*Picking up the worn bookmark from the floor, I hand it to her.* Oh, this just fell out from between your book."
-    },
-    "after_miss_yuna_1_c": {},
-    "after_miss_yuna_2": {
-        "name": "Yuna",
-        "text": "Phew, the corner didn't get bent. Thanks for picking it up. *Running pale fingers along the tip of the bookmark, she lets out a quiet breath.*"
-    },
-    "after_miss_yuna_3": {},
-    "after_miss_yuna_3_b": {
-        "name": "{name}",
-        "text": "*Yuna tucks the bookmark deep between the pages, turns without a sound, and walks away.*"
-    },
-    "after_miss_yuna_4": {},
-    "after_miss_seoyeon_1": {
-        "name": "{name}",
-        "text": "*Bag on, I'm heading down to the shoe lockers when I come face to face with Seoyeon in the hall in front of the stairs, papers in her arms.*"
-    },
-    "after_miss_seoyeon_2": {
-        "name": "Seoyeon",
-        "text": "Where were you at lunch earlier?"
-    },
-    "after_miss_seoyeon_3": {
-        "name": "{name}",
-        "text": "At lunch? I was over at the annex library for a bit."
-    },
-    "after_miss_seoyeon_4": {
-        "name": "Seoyeon",
-        "text": "I told you to come up to the rooftop at lunch. Slipping off somewhere else without a word—you've got quite some nerve."
-    },
-    "after_miss_seoyeon_5": {
-        "name": "{name}",
-        "text": "Don't tell me you waited for me up on the roof the whole time."
-    },
-    "after_miss_seoyeon_6": {
-        "name": "Seoyeon",
-        "text": "Who was waiting? I was already eating my lunch. Anyway, next time, let me know ahead of time if you can't make it."
-    },
-    "after_miss_seoyeon_7": {
-        "name": "{name}",
-        "text": "*Seoyeon holds the papers on her clipboard against her chest, lowers her eyes, and clicks her ballpoint pen.*"
-    },
-    "after_miss_seoyeon_8": {
-        "name": "Seoyeon",
-        "text": "Don't sneak off somewhere else at lunch tomorrow."
-    },
-    "after_end": {
-        "name": "{name}",
-        "text": "*As the dismissal announcement ends, the bustling hallway begins to empty out. Adjusting my bag on my shoulder, I pause for a moment.*",
-        "choices": [
-            "Stop by the faculty office",
-            "Head to the nurse's office",
-            "Just go straight home"
-        ]
-    },
-    "after_hidden_homeroom_1": {
-        "name": "{name}",
-        "text": "*I stand at the half-open staff room door and knock carefully.* Excuse me, ma'am—do you have a moment right now?"
-    },
-    "after_hidden_homeroom_cool": {
-        "name": "Homeroom Teacher",
-        "text": "*With papers spread out before her, she only lifts her head toward the door.* Sorry, but I'm wrapping up some paperwork deadlines right now. If it's not urgent, let's talk in the classroom tomorrow."
-    },
-    "after_hidden_homeroom_neg": {
-        "name": "Homeroom Teacher",
-        "text": "*She pulls the clipboard in against her chest, her tone clipped and distant.* Dismissal's already passed. Head home for today. See you tomorrow."
-    },
-    "after_hidden_homeroom_2": {
-        "name": "Homeroom Teacher",
-        "text": "Oh, isn't that {name}? You haven't left yet. What's going on?"
-    },
-    "after_hidden_homeroom_3": {
-        "name": "Homeroom Teacher",
-        "text": "I just happened to have a free moment, so come on in. *Rolling up her sleeves, she gestures toward the front of her desk where the academic calendar lies open.*"
-    },
-    "after_hidden_homeroom_3_b": {
-        "name": "{name}",
-        "text": "Since it's my first day, I had a few questions about how things work around here."
-    },
-    "after_hidden_homeroom_3_c": {
-        "name": "Homeroom Teacher",
-        "text": "Oh, that's what this was? Hold on, let me clear those files. *She moves the stack of folders off the side chair to the corner of her desk, making room.* Have a seat."
-    },
-    "after_hidden_homeroom_4": {
-        "name": "Homeroom Teacher",
-        "text": "You didn't get in trouble, so no need to be that tense. Now that you've spent the day here, how's our class feel?"
-    },
-    "after_hidden_homeroom_choice": {
-        "name": "{name}",
-        "text": "*Setting down the clipboard she was holding, the homeroom teacher rests her chin lightly on her hand and studies my face.*",
-        "choices": [
-            "I'm okay. It still feels unfamiliar, though.",
-            "Honestly? It's a lot.",
-            "You don't need to go out of your way for me just because I'm the transfer student."
-        ]
-    },
-    "after_homeroom_choice_trap": {
-        "name": "Homeroom Teacher",
-        "text": "*She picks the clipboard back up and holds it up.* This isn't special treatment. It's a normal check, as your homeroom teacher. If you're uncomfortable, let's stop here for today."
-    },
-    "after_homeroom_ok": {
-        "name": "Homeroom Teacher",
-        "text": "Really? If it just feels a little unfamiliar, you're doing very well. If a brand-new school felt as comfortable on day one as your old one, that'd actually be the strange part."
-    },
-    "after_homeroom_ok_b": {
-        "name": "{name}",
-        "text": "*The teacher turns the last transfer form around toward me. She says it only needs my signature, and that I can drop by the staff room anytime if I get stuck on something.*"
-    },
-    "after_homeroom_ok_3": {},
-    "after_homeroom_ok_4": {},
-    "after_homeroom_ok_5": {
-        "name": "Homeroom Teacher",
-        "text": "If you try to fit in perfectly from day one, you'll wear yourself out fast. It's okay to take it slow. All right, head home now."
-    },
-    "after_homeroom_ok_6": {
-        "name": "Homeroom Teacher",
-        "text": "Get home safe. *After giving a brief nod, she swivels her chair back toward her desk.*"
-    },
-    "after_homeroom_honest_1": {
-        "name": "Homeroom Teacher",
-        "text": "Well, of course it's a lot. It'd be stranger if you looked relaxed on day one in an unfamiliar classroom."
-    },
-    "after_homeroom_honest_2": {
-        "name": "{name}",
-        "text": "Did you ever transfer, back when you were in school?"
-    },
-    "after_homeroom_honest_3": {
-        "name": "Homeroom Teacher",
-        "text": "Not quite a transfer, but I have been dropped alone into a strange place where I didn't know a soul."
-    },
-    "after_homeroom_honest_3_b": {},
-    "after_homeroom_honest_4": {
-        "name": "Homeroom Teacher",
-        "text": "*Moving her hand toward the canned juice on her desk, she lets out a brief smile.* Oh, it's nothing—you just happened to cross my mind. And I happened to grab one from the vending machine anyway."
-    },
-    "after_homeroom_honest_5": {
-        "name": "{name}",
-        "text": "Then whenever I come by the staff room, I can even get free drinks from you?"
-    },
-    "after_homeroom_honest_6": {
-        "name": "Homeroom Teacher",
-        "text": "Let's call it pure educational concern for the transfer student in my class."
-    },
-    "after_homeroom_honest_6_b": {
-        "name": "{name}",
-        "text": "*With a playful smile, the homeroom teacher pushes the file folders aside on her desk.*"
-    },
-    "after_homeroom_honest_choice2": {
-        "name": "{name}",
-        "text": "*Having slid the can of juice toward me, my homeroom teacher pulls her chair a little closer and meets my eyes.*",
-        "choices": [
-            "If you're worried, you can just say so.",
-            "Then I'll expect juice next time too.",
-            "Can I take that to mean I’m special to you?",
-            "Next time, I’d like whatever you pick for me again."
-        ]
-    },
-    "after_homeroom_honest_choice2a": {
-        "name": "Homeroom Teacher",
-        "text": "Yeah. Honestly, I was a little worried. Did it show that much on my face?"
-    },
-    "after_homeroom_honest_choice2a_b": {
-        "name": "{name}",
-        "text": "*The homeroom teacher gives a self-conscious little cough and squares the notepad on her desk.*"
-    },
-    "after_homeroom_honest_choice2b": {
-        "name": "Homeroom Teacher",
-        "text": "*She points toward the hallway door with the tip of her fountain pen.* Don't get your hopes up—it's just canned juice from the vending machine right outside the door."
-    },
-    "after_homeroom_honest_choice2b_b": {
-        "name": "{name}",
-        "text": "*Closing the folders to tidy up, the homeroom teacher pauses her hands and looks up again.*"
-    },
-    "after_homeroom_honest_choice2c": {
-        "name": "Homeroom Teacher",
-        "text": "*Her teasing gone, she looks straight at me with calm eyes.* Don't cross the line. I'm your homeroom teacher, and you're a student in my class. Looking out equally for any student who needs it is my job."
-    },
-    "after_homeroom_honest_7": {},
-    "after_homeroom_honest_8": {},
-    "after_homeroom_honest_9": {
-        "name": "Homeroom Teacher",
-        "text": "Oh, and {name}—in front of the other kids I'll act a bit more proper like a homeroom teacher should, so don't stiffen up and just relax."
-    },
-    "after_homeroom_honest_9_b": {
-        "name": "{name}",
-        "text": "*Hearing the footsteps of teachers heading home down the hall, the homeroom teacher glances up at the wall clock once.*"
-    },
-    "after_homeroom_honest_10": {
-        "name": "Homeroom Teacher",
-        "text": "I'm heading out anyway—want to finish talking on the way down the hall? *Pulling her cardigan closed, she hugs the attendance book to her chest and steps out the door.*"
-    },
-    "after_homeroom_freetalk": {
-        "name": "Homeroom Teacher",
-        "text": "*Standing side by side in the hall outside the staff room, she adjusts the attendance book in her arms.* Your first day after transferring was pretty long, wasn't it? If you have any questions about the school before heading home, ask away.",
-        "context": "[Medium: in person] Outside the staff room after school on the student’s first day. The student asked for advice about settling in, and the homeroom teacher listened. Continue that conversation, responding to what the student actually said and why they came.",
-        "personality": "The homeroom teacher is an attentive woman in her late twenties with long wavy brown hair and a beige cardigan. She keeps counseling and guidance within formal school procedures. She once hoped to become a novelist and still cares about writing."
-    },
-    "after_hidden_nurse_intro": {
-        "name": "{name}",
-        "text": "*Walking up to the nurse's office, the fatigue built up since morning starts creeping over me. Through the half-open door drifts the smell of antiseptic.*"
-    },
-    "after_hidden_nurse_choice": {
-        "name": "{name}",
-        "text": "*The fatigue of being jostled since morning by unfamiliar eyes and noise hits all at once, stopping my feet outside the nurse's office door.*",
-        "choices": [
-            "Go to the nurse's office",
-            "Just go home",
-            "Say I'm just faking dizziness to rest on a bed",
-            "Say nothing's wrong and I only came to look around"
-        ]
-    },
-    "after_nurse_d1_excuse": {
-        "name": "{name}",
-        "text": "*Cracking the infirmary door open, I step inside and sheepishly admit nothing actually hurts.*"
-    },
-    "after_hidden_nurse_intro_b": {
-        "name": "{name}",
-        "text": "*I steady one short breath, then carefully turn the cool metal handle and open the door.*"
-    },
-    "after_nurse_d1_cool": {
-        "name": "School Nurse",
-        "text": "*She looks up as she closes the chart.* I'm sorting the medicine before I leave. If nothing in particular hurts, just head home."
-    },
-    "after_nurse_d1_neg": {
-        "name": "School Nurse",
-        "text": "*She closes and straightens the infirmary logbook.* The nurse’s office is closed for the day. Head straight home."
-    },
-    "after_nurse_enter_1": {
-        "name": "{name}",
-        "text": "*As I open the door, a faint scent of soap drifts over the smell of antiseptic. A woman in a white coat looks at me from behind her glasses.* Excuse me."
-    },
-    "after_nurse_enter_2": {
-        "name": "School Nurse",
-        "text": "*Pulling over a fresh patient chart, she taps the first line lightly with the tip of her pen.* Well now, the transfer student? Already here to punch your nurse's-office attendance card on day one?"
-    },
-    "after_nurse_enter_2_b": {},
-    "after_nurse_enter_3": {
-        "name": "{name}",
-        "text": "I suddenly feel a little sick to my stomach, and dizzy."
-    },
-    "after_nurse_enter_4": {
-        "name": "School Nurse",
-        "text": "You're the transfer student who came today, right? If you're already at the nurse's office on day one, it must've been a rough day. Come a little closer."
-    },
-    "after_nurse_enter_4_b": {
-        "name": "{name}",
-        "text": "How did you know right away that I'm a transfer student?"
-    },
-    "after_nurse_enter_4_c": {
-        "name": "School Nurse",
-        "text": "For one, you're a new face, and those brand-new creases are still right there on your uniform sleeves. Good guess, right?"
-    },
-    "after_nurse_enter_4_d": {},
-    "after_nurse_enter_5": {
-        "name": "{name}",
-        "text": "*Taking a thermometer from her coat pocket, she places it against my forehead, then deftly wraps the blood pressure cuff around my upper arm and pumps air in.*"
-    },
-    "after_nurse_enter_6": {
-        "name": "School Nurse",
-        "text": "No fever, luckily, though your blood pressure is reading a bit low."
-    },
-    "after_nurse_enter_6_b": {
-        "name": "{name}",
-        "text": "Actually, I was so nervous this morning I barely ate before I left."
-    },
-    "after_nurse_enter_7": {
-        "name": "School Nurse",
-        "text": "You skipped breakfast and stayed tense all day on your first day—no wonder you're dizzy. Come on, go lie down on that bed. Close your eyes and rest for just ten minutes."
-    },
-    "after_nurse_enter_7_b": {
-        "name": "{name}",
-        "text": "*As I lie down on the inner bed, the crisp white sheet rustles coolly against me.*"
-    },
-    "after_nurse_enter_7_c": {
-        "name": "School Nurse",
-        "text": "*She draws the bed curtain halfway to block the sunset light.* Want something to drink? Cold water, or warm tea?"
-    },
-    "after_nurse_enter_7_d": {
-        "name": "{name}",
-        "text": "Just a glass of lukewarm water is enough."
-    },
-    "after_nurse_enter_choice": {
-        "name": "{name}",
-        "text": "*About to go fetch some water, the nurse pauses briefly by her desk to flip through the chart, then takes off her glasses and rubs the corners of her eyes.*",
-        "choices": [
-            "You look more tired than I do, honestly",
-            "The nurse's office is nice and quiet",
-            "It must be nice having this room all to yourself."
-        ]
-    },
-    "after_nurse_enter_choice_a": {
-        "name": "School Nurse",
-        "text": "Oh? You're in no state to worry about other people, and you're quick to notice, too. Still, let's look after how you're feeling first."
-    },
-    "after_nurse_enter_choice_b": {
-        "name": "School Nurse",
-        "text": "Right? I like how quiet this room is best of all. Take away the sharp disinfectant smell, and it's perfect for a nap."
-    },
-    "after_nurse_enter_8": {
-        "name": "School Nurse",
-        "text": "No need to force yourself to talk. When you're dizzy, just breathe steady and rest."
-    },
-    "after_nurse_enter_8_b": {
-        "name": "{name}",
-        "text": "If I lie here like this for just a little while, will it settle soon?"
-    },
-    "after_nurse_enter_8_c": {
-        "name": "School Nurse",
-        "text": "*Stepping through the curtain gap, she hands me a paper cup filled with lukewarm water.* Drink it slowly and catch your breath—you'll feel much better. If you still feel nauseous, let's let your homeroom teacher know too."
-    },
-    "after_nurse_enter_8_d": {},
-    "after_nurse_enter_9_b": {
-        "name": "{name}",
-        "text": "*Holding a sip of water in my mouth, my gaze falls on a small potted plant in the corner by the sunset-lit window.* Do you take care of that little potted plant by the window yourself too?"
-    },
-    "after_nurse_enter_9_c": {
-        "name": "School Nurse",
-        "text": "Yeah, rosemary. I've kept it with me since back when I worked at a university hospital."
-    },
-    "after_nurse_enter_9_d": {
-        "name": "{name}",
-        "text": "You worked at a big hospital before coming here?"
-    },
-    "after_nurse_enter_9_e": {
-        "name": "{name}",
-        "text": "*The school nurse curls her fingers around the handle of the slightly open desk drawer, then lets go without pushing it shut.*"
-    },
-    "after_nurse_enter_10": {
-        "name": "School Nurse",
-        "text": "That's all in the past. I like this school much better. Here, all it takes is the bell, and even the kids who were sick head back to class looking fine."
-    },
-    "after_nurse_enter_10_b": {
-        "name": "School Nurse",
-        "text": "*Once the minute hand on the wall clock passes two numbers, the curtain slides all the way open.* All right, ten minutes are up. How's your stomach feeling? *Inside the half-open desk drawer, a faded light-green notebook peeks briefly into view.*"
-    },
-    "after_nurse_enter_10_c": {
-        "name": "{name}",
-        "text": "My stomach feels a lot better now. Thank you."
-    },
-    "after_nurse_enter_11": {
-        "name": "School Nurse",
-        "text": "That's a relief. If you get dizzy, come by anytime. Just know that if you stubbornly tough it out alone and show up late, you're getting an earful from me."
-    },
-    "after_nurse_enter_11_b": {
-        "name": "{name}",
-        "text": "Wait, you actually lecture your patients?"
-    },
-    "after_nurse_enter_11_c": {
-        "name": "School Nurse",
-        "text": "*Rolling her pen across the chart, she narrows her eyes.* If you hide feeling sick and push yourself until you collapse, you deserve a scolding. Nagging you not to tough it out is literally my job."
-    },
-    "after_nurse_enter_11_d": {
-        "name": "{name}",
-        "text": "*As I rise from the edge of the bed and hand back the empty paper cup, the school nurse takes it and sets it on the desk.*"
-    },
-    "after_nurse_enter_11_e": {},
-    "after_nurse_enter_11_f": {
-        "name": "School Nurse",
-        "text": "Oh, right. You said earlier I looked tired, didn't you? I should leave early today too. Thanks for worrying about me."
-    },
-    "after_nurse_enter_11_g": {
-        "name": "{name}",
-        "text": "*Setting down the pen she used to jot down the treatment time, the school nurse glances at the blank space at the top of the log.*"
-    },
-    "after_nurse_enter_11_h": {
-        "name": "School Nurse",
-        "text": "When the classroom noise gets to be too much, tell your homeroom teacher and come rest in here."
-    },
-    "after_nurse_enter_11_i": {
-        "name": "{name}",
-        "text": "*The school nurse draws the bedside curtain all the way back and hooks it neatly into its tieback.*"
-    },
-    "after_nurse_enter_11_j": {},
-    "after_nurse_enter_11_k": {
-        "name": "School Nurse",
-        "text": "Oh, right. Transfer student."
-    },
-    "after_nurse_enter_11_l": {
-        "name": "School Nurse",
-        "text": "I have to write this on the chart. What's your name?"
-    },
-    "after_nurse_enter_11_m": {
-        "name": "{name}",
-        "text": "I'm {name}, Class 3-2."
-    },
-    "after_nurse_enter_12": {
-        "name": "School Nurse",
-        "text": "I'll note it on your chart. If you feel dizzy again on the way, don't try to put up with it. Come straight back."
-    },
-    "after_nurse_enter_12_b": {},
-    "after_nurse_freetalk": {
-        "name": "School Nurse",
-        "text": "*Slipping the medical sheet into a chart folder, she swivels her rolling chair toward me.* Starting tomorrow, make sure you eat breakfast before coming in. First day must've been hectic—how's the vibe in your class?",
-        "context": "Day 1 after school. The transfer student felt dizzy and visited the nurse's office. The nurse checked the symptoms and let the student rest; the conversation continues as she monitors recovery and school adjustment.",
-        "personality": "The school nurse is observant and easygoing. She moved to the school after experiencing burnout as a hospital nurse and may use light humor when it helps a student relax. She keeps treatment and counseling within professional boundaries."
-    },
-    "after_nurse_skip": {
-        "name": "{name}",
-        "text": "*I take a deep breath and make my way toward the school gate, where the sunset has settled.*"
-    },
-    "after_nurse_enter_trap": {
-        "name": "School Nurse",
-        "text": "When there are no students here, I still have records to update and medicine to restock. Just because it's quiet in here doesn't mean I'm slacking off."
-    },
-    "after1_jealousy_seo_tease_2": {
-        "name": "Dain",
-        "text": "Who said I was looking for you? We sit next to each other, so I was just wondering where you went, that's all! Next time at least say you're heading out first."
-    },
-    "after1_jealousy_seo_knee": {
-        "name": "{name}",
-        "text": "*Walking toward the gym, Dain pauses briefly and places a hand on her right knee. Right away she brushes her hand off and picks up her pace again as if nothing happened.*"
-    },
-    "after1_jealousy_yuna_knee": {
-        "name": "{name}",
-        "text": "*Jogging a few steps toward the gym, Dain pauses briefly and places a hand on her right knee. Right away she brushes her hand off and picks up her pace again.*"
-    },
-    "after_homeroom_honest_choice2d": {
-        "name": "Homeroom Teacher",
-        "text": "*Briefly knitting her brows, she pulls her fingertips back from beside the can.* I grabbed one because it's your first day—picking out drinks for you every time isn't part of my job. Next time get one from the vending machine yourself."
-    }
+  "after_start": {
+    "name": "{name}",
+    "text": "*The after-school hallway, red sunset seeping in. I take the vibrating phone from my pocket and check the notification from my old school's group chat.*"
+  },
+  "after_kakao_1": {
+    "name": "{name}",
+    "text": "*I stop outside an empty classroom and open the group chat. Familiar names scroll up one after another.*"
+  },
+  "after_kakao_3": {
+    "name": "{name}",
+    "text": "*'That's a relief, haha.' My gaze stops on that short line. I tap the input bar a few times, yet I can't type a single word past the blinking cursor.*"
+  },
+  "after_kakao_5": {},
+  "after_kakao_end": {
+    "name": "{name}",
+    "text": "*After saving the new class group chat and contacts, I mute notifications and tap 'Leave' on the old group chat.*"
+  },
+  "after1_jealousy_seo_1": {
+    "name": "Dain",
+    "text": "Hey, I asked you to hit the school store with me at lunch—where'd you slip off to?"
+  },
+  "after1_jealousy_seo_2": {
+    "name": "{name}",
+    "text": "*About to say 'with Seoyeon,' I pause for a second.*"
+  },
+  "after1_jealousy_seo_3": {
+    "name": "Dain",
+    "text": "Earlier by the stairs, I saw someone from behind who looked like you heading up with the student council president. Did the two of you go up to the rooftop?"
+  },
+  "after1_jealousy_seo_choice": {
+    "name": "{name}",
+    "text": "*With Dain narrowing her eyes at me in the middle of the hallway, I tighten my grip on my bag strap.*",
+    "choices": [
+      "I ate on the rooftop with the president.",
+      "I just walked around on my own.",
+      "If I'd known you were looking for me, I would've asked you to join us.",
+      "If I'd known you'd get jealous, I would've told you beforehand."
+    ]
+  },
+  "after1_jealousy_seo_honest": {
+    "name": "{name}",
+    "text": "Yeah, the student council president invited me up to the rooftop for lunch. She'd packed plenty of food, too."
+  },
+  "after1_jealousy_seo_honest_2": {
+    "name": "Dain",
+    "text": "She did? Come on. You could've at least said you were heading off first."
+  },
+  "after1_jealousy_seo_lie": {
+    "name": "{name}",
+    "text": "No. I was just walking around by myself, trying to learn the layout."
+  },
+  "after1_jealousy_seo_lie_2": {
+    "name": "Dain",
+    "text": "You were really alone? Hmm. Then I must've misread whoever that was from behind."
+  },
+  "after1_jealousy_seo_tease": {
+    "name": "Dain",
+    "text": "Who's jealous? Quit messing around and at least tell me before heading off next time. *Puffing her cheeks, she strides off toward the gym.*"
+  },
+  "after1_jealousy_seo_yuna": {
+    "name": "Yuna",
+    "text": "*After Dain leaves, I pull out the folded note that was inside my desk drawer earlier and unfold it. It's Yuna's neat handwriting in pale violet pen.* I saw you coming down from the rooftop at lunch. You looked pretty close with the student council president."
+  },
+  "after1_jealousy_dain_1": {
+    "name": "Seoyeon",
+    "text": "You were with Dain on the school store bench at lunch. Fitting in pretty fast, for day one."
+  },
+  "after1_jealousy_dain_2": {
+    "name": "Seoyeon",
+    "text": "*She squares the clipboard in her arms.* I'll keep a spot open on the rooftop at lunch tomorrow too, so don't come up too late. I still have work left, so I'm heading off first."
+  },
+  "after1_jealousy_yuna_1": {
+    "name": "Dain",
+    "text": "Hey, I heard you went to the library at lunch. Alone with Yuna, too?"
+  },
+  "after1_jealousy_yuna_2": {
+    "name": "Dain",
+    "text": "Huh, weird. She normally really hates anyone coming near her. Anyway, I'm gonna be late for the gym—see you tomorrow!"
+  },
+  "after1_pre_miss": {
+    "name": "{name}",
+    "text": "*Adjusting my bag strap over my shoulder, I walk down the hallway where the late sun casts long shadows.*"
+  },
+  "after_dain_skip": {},
+  "after_miss_dain_1": {
+    "name": "{name}",
+    "text": "*Turning the hallway corner, I hear hurried footsteps scuffing up close behind me.*"
+  },
+  "after_miss_dain_2": {
+    "name": "Dain",
+    "text": "Hey, transfer! Watch out ahead!"
+  },
+  "after_miss_dain_3": {
+    "name": "Dain",
+    "text": "Whew, you got out of the way just in time! *Brushing past my shoulder, she skids to a stop and catches her breath.*"
+  },
+  "after_miss_dain_4": {
+    "name": "Dain",
+    "text": "Nice reflexes just now! You'd actually be a natural at that receive practice I mentioned this morning!"
+  },
+  "after_miss_dain_5": {
+    "name": "{name}",
+    "text": "We almost crashed. Why are you running like that in the hallway?"
+  },
+  "after_miss_dain_6": {
+    "name": "Dain",
+    "text": "I'm late for volleyball club roll call! I have to run down to the gym right now. See you tomorrow!"
+  },
+  "after_miss_dain_6_b": {
+    "name": "{name}",
+    "text": "*After two or three steps, Dain stops short and presses a hand to her right knee. Right away she shakes her hand off and picks up speed again.*"
+  },
+  "after_miss_dain_7": {
+    "name": "Dain",
+    "text": "Let's talk again during break tomorrow! *Sweeping back her bangs, mussed from running from the corner at the end of the hall, she waves.*"
+  },
+  "after_yuna_skip": {},
+  "after_miss_yuna_1": {
+    "name": "{name}",
+    "text": "*Passing the connecting corridor leading to the annex, I run into Yuna coming out with a thick book in her arms. The instant a forearm tattoo flashes beneath her pushed-up sleeve, a slip of paper flutters out from between the pages onto the floor.*"
+  },
+  "after_miss_yuna_1_b": {
+    "name": "{name}",
+    "text": "*Picking up the worn bookmark from the floor, I hand it to her.* Oh, this just fell out from between your book."
+  },
+  "after_miss_yuna_1_c": {},
+  "after_miss_yuna_2": {
+    "name": "Yuna",
+    "text": "Phew, the corner didn't get bent. Thanks for picking it up. *Running pale fingers along the tip of the bookmark, she lets out a quiet breath.*"
+  },
+  "after_miss_yuna_3": {},
+  "after_miss_yuna_3_b": {
+    "name": "{name}",
+    "text": "*Yuna tucks the bookmark deep between the pages, turns without a sound, and walks away.*"
+  },
+  "after_miss_yuna_4": {},
+  "after_miss_seoyeon_1": {
+    "name": "{name}",
+    "text": "*Bag on, I'm heading down to the shoe lockers when I come face to face with Seoyeon in the hall in front of the stairs, papers in her arms.*"
+  },
+  "after_miss_seoyeon_2": {
+    "name": "Seoyeon",
+    "text": "Where were you at lunch earlier?"
+  },
+  "after_miss_seoyeon_3": {
+    "name": "{name}",
+    "text": "At lunch? I was over at the annex library for a bit."
+  },
+  "after_miss_seoyeon_4": {
+    "name": "Seoyeon",
+    "text": "I told you to come up to the rooftop at lunch. Slipping off somewhere else without a word—you've got quite some nerve."
+  },
+  "after_miss_seoyeon_5": {
+    "name": "{name}",
+    "text": "Don't tell me you waited for me up on the roof the whole time."
+  },
+  "after_miss_seoyeon_6": {
+    "name": "Seoyeon",
+    "text": "Who was waiting? I was already eating my lunch. Anyway, next time, let me know ahead of time if you can't make it."
+  },
+  "after_miss_seoyeon_7": {
+    "name": "{name}",
+    "text": "*Seoyeon holds the papers on her clipboard against her chest, lowers her eyes, and clicks her ballpoint pen.*"
+  },
+  "after_miss_seoyeon_8": {
+    "name": "Seoyeon",
+    "text": "Don't sneak off somewhere else at lunch tomorrow."
+  },
+  "after_end": {
+    "name": "{name}",
+    "text": "*As the dismissal announcement ends, the bustling hallway begins to empty out. Adjusting my bag on my shoulder, I pause for a moment.*",
+    "choices": [
+      "Stop by the faculty office",
+      "Head to the nurse's office",
+      "Just go straight home"
+    ]
+  },
+  "after_hidden_homeroom_1": {
+    "name": "{name}",
+    "text": "*I stand at the half-open staff room door and knock carefully.* Excuse me, ma'am—do you have a moment right now?"
+  },
+  "after_hidden_homeroom_cool": {
+    "name": "Homeroom Teacher",
+    "text": "*With papers spread out before her, she only lifts her head toward the door.* Sorry, but I'm wrapping up some paperwork deadlines right now. If it's not urgent, let's talk in the classroom tomorrow."
+  },
+  "after_hidden_homeroom_neg": {
+    "name": "Homeroom Teacher",
+    "text": "*She pulls the clipboard in against her chest, her tone clipped and distant.* Dismissal's already passed. Head home for today. See you tomorrow."
+  },
+  "after_hidden_homeroom_2": {
+    "name": "Homeroom Teacher",
+    "text": "Oh, isn't that {name}? You haven't left yet. What's going on?"
+  },
+  "after_hidden_homeroom_3": {
+    "name": "Homeroom Teacher",
+    "text": "I just happened to have a free moment, so come on in. *Rolling up her sleeves, she gestures toward the front of her desk where the academic calendar lies open.*"
+  },
+  "after_hidden_homeroom_3_b": {
+    "name": "{name}",
+    "text": "Since it's my first day, I had a few questions about how things work around here."
+  },
+  "after_hidden_homeroom_3_c": {
+    "name": "Homeroom Teacher",
+    "text": "Oh, that's what this was? Hold on, let me clear those files. *She moves the stack of folders off the side chair to the corner of her desk, making room.* Have a seat."
+  },
+  "after_hidden_homeroom_4": {
+    "name": "Homeroom Teacher",
+    "text": "You didn't get in trouble, so no need to be that tense. Now that you've spent the day here, how's our class feel?"
+  },
+  "after_hidden_homeroom_choice": {
+    "name": "{name}",
+    "text": "*Setting down the clipboard she was holding, the homeroom teacher rests her chin lightly on her hand and studies my face.*",
+    "choices": [
+      "I'm okay. It still feels unfamiliar, though.",
+      "Honestly? It's a lot.",
+      "You don't need to go out of your way for me just because I'm the transfer student."
+    ]
+  },
+  "after_homeroom_choice_trap": {
+    "name": "Homeroom Teacher",
+    "text": "*She picks the clipboard back up and holds it up.* This isn't special treatment. It's a normal check, as your homeroom teacher. If you're uncomfortable, let's stop here for today."
+  },
+  "after_homeroom_ok": {
+    "name": "Homeroom Teacher",
+    "text": "Really? If it just feels a little unfamiliar, you're doing very well. If a brand-new school felt as comfortable on day one as your old one, that'd actually be the strange part."
+  },
+  "after_homeroom_ok_b": {
+    "name": "{name}",
+    "text": "*The teacher turns the last transfer form around toward me. She says it only needs my signature, and that I can drop by the staff room anytime if I get stuck on something.*"
+  },
+  "after_homeroom_ok_3": {},
+  "after_homeroom_ok_4": {},
+  "after_homeroom_ok_5": {
+    "name": "Homeroom Teacher",
+    "text": "If you try to fit in perfectly from day one, you'll wear yourself out fast. It's okay to take it slow. All right, head home now."
+  },
+  "after_homeroom_ok_6": {
+    "name": "Homeroom Teacher",
+    "text": "Get home safe. *After giving a brief nod, she swivels her chair back toward her desk.*"
+  },
+  "after_homeroom_honest_1": {
+    "name": "Homeroom Teacher",
+    "text": "Well, of course it's a lot. It'd be stranger if you looked relaxed on day one in an unfamiliar classroom."
+  },
+  "after_homeroom_honest_2": {
+    "name": "{name}",
+    "text": "Did you ever transfer, back when you were in school?"
+  },
+  "after_homeroom_honest_3": {
+    "name": "Homeroom Teacher",
+    "text": "Not quite a transfer, but I have been dropped alone into a strange place where I didn't know a soul."
+  },
+  "after_homeroom_honest_3_b": {},
+  "after_homeroom_honest_4": {
+    "name": "Homeroom Teacher",
+    "text": "*Moving her hand toward the canned juice on her desk, she lets out a brief smile.* Oh, it's nothing—you just happened to cross my mind. And I happened to grab one from the vending machine anyway."
+  },
+  "after_homeroom_honest_5": {
+    "name": "{name}",
+    "text": "Then whenever I come by the staff room, I can even get free drinks from you?"
+  },
+  "after_homeroom_honest_6": {
+    "name": "Homeroom Teacher",
+    "text": "Let's call it pure educational concern for the transfer student in my class."
+  },
+  "after_homeroom_honest_6_b": {
+    "name": "{name}",
+    "text": "*With a playful smile, the homeroom teacher pushes the file folders aside on her desk.*"
+  },
+  "after_homeroom_honest_choice2": {
+    "name": "{name}",
+    "text": "*Having slid the can of juice toward me, my homeroom teacher pulls her chair a little closer and meets my eyes.*",
+    "choices": [
+      "If you're worried, you can just say so.",
+      "Then I'll expect juice next time too.",
+      "Can I take that to mean I’m special to you?",
+      "Next time, I’d like whatever you pick for me again."
+    ]
+  },
+  "after_homeroom_honest_choice2a": {
+    "name": "Homeroom Teacher",
+    "text": "Yeah. Honestly, I was a little worried. Did it show that much on my face?"
+  },
+  "after_homeroom_honest_choice2a_b": {
+    "name": "{name}",
+    "text": "*The homeroom teacher gives a self-conscious little cough and squares the notepad on her desk.*"
+  },
+  "after_homeroom_honest_choice2b": {
+    "name": "Homeroom Teacher",
+    "text": "*She points toward the hallway door with the tip of her fountain pen.* Don't get your hopes up—it's just canned juice from the vending machine right outside the door."
+  },
+  "after_homeroom_honest_choice2b_b": {
+    "name": "{name}",
+    "text": "*Closing the folders to tidy up, the homeroom teacher pauses her hands and looks up again.*"
+  },
+  "after_homeroom_honest_choice2c": {
+    "name": "Homeroom Teacher",
+    "text": "*Her teasing gone, she looks straight at me with calm eyes.* Don't cross the line. I'm your homeroom teacher, and you're a student in my class. Looking out equally for any student who needs it is my job."
+  },
+  "after_homeroom_honest_7": {},
+  "after_homeroom_honest_8": {},
+  "after_homeroom_honest_9": {
+    "name": "Homeroom Teacher",
+    "text": "Oh, and {name}—in front of the other kids I'll act a bit more proper like a homeroom teacher should, so don't stiffen up and just relax."
+  },
+  "after_homeroom_honest_9_b": {
+    "name": "{name}",
+    "text": "*Hearing the footsteps of teachers heading home down the hall, the homeroom teacher glances up at the wall clock once.*"
+  },
+  "after_homeroom_honest_10": {
+    "name": "Homeroom Teacher",
+    "text": "I'm heading out anyway—want to finish talking on the way down the hall? *Pulling her cardigan closed, she hugs the attendance book to her chest and steps out the door.*"
+  },
+  "after_homeroom_freetalk": {
+    "name": "Homeroom Teacher",
+    "text": "*Standing side by side in the hall outside the staff room, she adjusts the attendance book in her arms.* Your first day after transferring was pretty long, wasn't it? If you have any questions about the school before heading home, ask away.",
+    "context": "[Medium: in person] Outside the staff room after school on the student’s first day. The student asked for advice about settling in, and the homeroom teacher listened. Continue that conversation, responding to what the student actually said and why they came.",
+    "personality": "The homeroom teacher is an attentive woman in her late twenties with long wavy brown hair and a beige cardigan. She keeps counseling and guidance within formal school procedures. She once hoped to become a novelist and still cares about writing."
+  },
+  "after_hidden_nurse_intro": {
+    "name": "{name}",
+    "text": "*Walking up to the nurse's office, the fatigue built up since morning starts creeping over me. Through the half-open door drifts the smell of antiseptic.*"
+  },
+  "after_hidden_nurse_choice": {
+    "name": "{name}",
+    "text": "*The fatigue of being jostled since morning by unfamiliar eyes and noise hits all at once, stopping my feet outside the nurse's office door.*",
+    "choices": [
+      "Go to the nurse's office",
+      "Just go home",
+      "Say I'm just faking dizziness to rest on a bed",
+      "Say nothing's wrong and I only came to look around"
+    ]
+  },
+  "after_nurse_d1_excuse": {
+    "name": "{name}",
+    "text": "*Cracking the infirmary door open, I step inside and sheepishly admit nothing actually hurts.*"
+  },
+  "after_hidden_nurse_intro_b": {
+    "name": "{name}",
+    "text": "*I steady one short breath, then carefully turn the cool metal handle and open the door.*"
+  },
+  "after_nurse_d1_cool": {
+    "name": "School Nurse",
+    "text": "*She looks up as she closes the chart.* I'm sorting the medicine before I leave. If nothing in particular hurts, just head home."
+  },
+  "after_nurse_d1_neg": {
+    "name": "School Nurse",
+    "text": "*She closes and straightens the infirmary logbook.* The nurse’s office is closed for the day. Head straight home."
+  },
+  "after_nurse_enter_1": {
+    "name": "{name}",
+    "text": "*As I open the door, a faint scent of soap drifts over the smell of antiseptic. A woman in a white coat looks at me from behind her glasses.* Excuse me."
+  },
+  "after_nurse_enter_2": {
+    "name": "School Nurse",
+    "text": "*Pulling over a fresh patient chart, she taps the first line lightly with the tip of her pen.* Well now, the transfer student? Already here to punch your nurse's-office attendance card on day one?"
+  },
+  "after_nurse_enter_2_b": {},
+  "after_nurse_enter_3": {
+    "name": "{name}",
+    "text": "I suddenly feel a little sick to my stomach, and dizzy."
+  },
+  "after_nurse_enter_4": {
+    "name": "School Nurse",
+    "text": "You're the transfer student who came today, right? If you're already at the nurse's office on day one, it must've been a rough day. Come a little closer."
+  },
+  "after_nurse_enter_4_b": {
+    "name": "{name}",
+    "text": "How did you know right away that I'm a transfer student?"
+  },
+  "after_nurse_enter_4_c": {
+    "name": "School Nurse",
+    "text": "For one, you're a new face, and those brand-new creases are still right there on your uniform sleeves. Good guess, right?"
+  },
+  "after_nurse_enter_4_d": {},
+  "after_nurse_enter_5": {
+    "name": "{name}",
+    "text": "*Taking a thermometer from her coat pocket, she places it against my forehead, then deftly wraps the blood pressure cuff around my upper arm and pumps air in.*"
+  },
+  "after_nurse_enter_6": {
+    "name": "School Nurse",
+    "text": "No fever, luckily, though your blood pressure is reading a bit low."
+  },
+  "after_nurse_enter_6_b": {
+    "name": "{name}",
+    "text": "Actually, I was so nervous this morning I barely ate before I left."
+  },
+  "after_nurse_enter_7": {
+    "name": "School Nurse",
+    "text": "You skipped breakfast and stayed tense all day on your first day—no wonder you're dizzy. Come on, go lie down on that bed. Close your eyes and rest for just ten minutes."
+  },
+  "after_nurse_enter_7_b": {
+    "name": "{name}",
+    "text": "*As I lie down on the inner bed, the crisp white sheet rustles coolly against me.*"
+  },
+  "after_nurse_enter_7_c": {
+    "name": "School Nurse",
+    "text": "*She draws the bed curtain halfway to block the sunset light.* Want something to drink? Cold water, or warm tea?"
+  },
+  "after_nurse_enter_7_d": {
+    "name": "{name}",
+    "text": "Just a glass of lukewarm water is enough."
+  },
+  "after_nurse_enter_choice": {
+    "name": "{name}",
+    "text": "*About to go fetch some water, the nurse pauses briefly by her desk to flip through the chart, then takes off her glasses and rubs the corners of her eyes.*",
+    "choices": [
+      "You look more tired than I do, honestly",
+      "The nurse's office is nice and quiet",
+      "It must be nice having this room all to yourself."
+    ]
+  },
+  "after_nurse_enter_choice_a": {
+    "name": "School Nurse",
+    "text": "Oh? You're in no state to worry about other people, and you're quick to notice, too. Still, let's look after how you're feeling first."
+  },
+  "after_nurse_enter_choice_b": {
+    "name": "School Nurse",
+    "text": "Right? I like how quiet this room is best of all. Take away the sharp disinfectant smell, and it's perfect for a nap."
+  },
+  "after_nurse_enter_8": {
+    "name": "School Nurse",
+    "text": "No need to force yourself to talk. When you're dizzy, just breathe steady and rest."
+  },
+  "after_nurse_enter_8_b": {
+    "name": "{name}",
+    "text": "If I lie here like this for just a little while, will it settle soon?"
+  },
+  "after_nurse_enter_8_c": {
+    "name": "School Nurse",
+    "text": "*Stepping through the curtain gap, she hands me a paper cup filled with lukewarm water.* Drink it slowly and catch your breath—you'll feel much better. If you still feel nauseous, let's let your homeroom teacher know too."
+  },
+  "after_nurse_enter_8_d": {},
+  "after_nurse_enter_9_b": {
+    "name": "{name}",
+    "text": "*Holding a sip of water in my mouth, my gaze falls on a small potted plant in the corner by the sunset-lit window.* Do you take care of that little potted plant by the window yourself too?"
+  },
+  "after_nurse_enter_9_c": {
+    "name": "School Nurse",
+    "text": "Yeah, rosemary. I've kept it with me since back when I worked at a university hospital."
+  },
+  "after_nurse_enter_9_d": {
+    "name": "{name}",
+    "text": "You worked at a big hospital before coming here?"
+  },
+  "after_nurse_enter_9_e": {
+    "name": "{name}",
+    "text": "*The school nurse curls her fingers around the handle of the slightly open desk drawer, then lets go without pushing it shut.*"
+  },
+  "after_nurse_enter_10": {
+    "name": "School Nurse",
+    "text": "That's all in the past. I like this school much better. Here, all it takes is the bell, and even the kids who were sick head back to class looking fine."
+  },
+  "after_nurse_enter_10_b": {
+    "name": "School Nurse",
+    "text": "*Once the minute hand on the wall clock passes two numbers, the curtain slides all the way open.* All right, ten minutes are up. How's your stomach feeling? *Inside the half-open desk drawer, a faded light-green notebook peeks briefly into view.*"
+  },
+  "after_nurse_enter_10_c": {
+    "name": "{name}",
+    "text": "My stomach feels a lot better now. Thank you."
+  },
+  "after_nurse_enter_11": {
+    "name": "School Nurse",
+    "text": "That's a relief. If you get dizzy, come by anytime. Just know that if you stubbornly tough it out alone and show up late, you're getting an earful from me."
+  },
+  "after_nurse_enter_11_b": {
+    "name": "{name}",
+    "text": "Wait, you actually lecture your patients?"
+  },
+  "after_nurse_enter_11_c": {
+    "name": "School Nurse",
+    "text": "*Rolling her pen across the chart, she narrows her eyes.* If you hide feeling sick and push yourself until you collapse, you deserve a scolding. Nagging you not to tough it out is literally my job."
+  },
+  "after_nurse_enter_11_d": {
+    "name": "{name}",
+    "text": "*As I rise from the edge of the bed and hand back the empty paper cup, the school nurse takes it and sets it on the desk.*"
+  },
+  "after_nurse_enter_11_e": {},
+  "after_nurse_enter_11_f": {
+    "name": "School Nurse",
+    "text": "Oh, right. You said earlier I looked tired, didn't you? I should leave early today too. Thanks for worrying about me."
+  },
+  "after_nurse_enter_11_g": {
+    "name": "{name}",
+    "text": "*Setting down the pen she used to jot down the treatment time, the school nurse glances at the blank space at the top of the log.*"
+  },
+  "after_nurse_enter_11_h": {
+    "name": "School Nurse",
+    "text": "When the classroom noise gets to be too much, tell your homeroom teacher and come rest in here."
+  },
+  "after_nurse_enter_11_i": {
+    "name": "{name}",
+    "text": "*Stepping beside the open curtain, the school nurse checks my forehead and wrist in turn.*"
+  },
+  "after_nurse_enter_11_j": {},
+  "after_nurse_enter_11_k": {
+    "name": "School Nurse",
+    "text": "Oh, right. Transfer student."
+  },
+  "after_nurse_enter_11_l": {
+    "name": "School Nurse",
+    "text": "I have to write this on the chart. What's your name?"
+  },
+  "after_nurse_enter_11_m": {
+    "name": "{name}",
+    "text": "I'm {name}, Class 3-2."
+  },
+  "after_nurse_enter_12": {
+    "name": "School Nurse",
+    "text": "I'll note it on your chart. If you feel dizzy again on the way, don't try to put up with it. Come straight back."
+  },
+  "after_nurse_enter_12_b": {},
+  "after_nurse_freetalk": {
+    "name": "School Nurse",
+    "text": "*Slipping the medical sheet into a chart folder, she swivels her rolling chair toward me.* Starting tomorrow, make sure you eat breakfast before coming in. First day must've been hectic—how's the vibe in your class?",
+    "context": "Day 1 after school. The transfer student felt dizzy and visited the nurse's office. The nurse checked the symptoms and let the student rest; the conversation continues as she monitors recovery and school adjustment.",
+    "personality": "The school nurse is observant and easygoing. She moved to the school after experiencing burnout as a hospital nurse and may use light humor when it helps a student relax. She keeps treatment and counseling within professional boundaries."
+  },
+  "after_nurse_skip": {
+    "name": "{name}",
+    "text": "*I take a deep breath and make my way toward the school gate, where the sunset has settled.*"
+  },
+  "after_nurse_enter_trap": {
+    "name": "School Nurse",
+    "text": "When there are no students here, I still have records to update and medicine to restock. Just because it's quiet in here doesn't mean I'm slacking off."
+  },
+  "after1_jealousy_seo_tease_2": {
+    "name": "Dain",
+    "text": "Who said I was looking for you? We sit next to each other, so I was just wondering where you went, that's all! Next time at least say you're heading out first."
+  },
+  "after1_jealousy_seo_knee": {
+    "name": "{name}",
+    "text": "*Stopping beside me for a moment, Dain briefly presses a hand to her right knee. Right away she brushes it off and walks on as if nothing happened.*"
+  },
+  "after1_jealousy_yuna_knee": {
+    "name": "{name}",
+    "text": "*Jogging a few steps toward the gym, Dain pauses briefly and places a hand on her right knee. Right away she brushes her hand off and picks up her pace again.*"
+  },
+  "after_homeroom_honest_choice2d": {
+    "name": "Homeroom Teacher",
+    "text": "*Briefly knitting her brows, she pulls her fingertips back from beside the can.* I grabbed one because it's your first day—picking out drinks for you every time isn't part of my job. Next time get one from the vending machine yourself."
+  }
 }

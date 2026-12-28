@@ -256,7 +256,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "next": "ending_last_chance_friend_dain"
             },
             {
-                "next": "day5_ending_friend"
+                "next": "day5_ending_alone"
             }
         ],
         "routeBeforeRender": true
@@ -473,7 +473,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "opacity": 0.35
             }
         },
-        "character": "assets/images/characters/seyoun_soft_smile.png"
+        "character": null
     },
     "friend_4_yuna": {
         "background": "assets/images/background/park.png",
@@ -485,7 +485,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "opacity": 0.35
             }
         },
-        "character": "assets/images/characters/yuna_soft_smile.png"
+        "character": null
     },
     "friend_4_dain": {
         "background": "assets/images/background/park.png",
@@ -497,7 +497,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "opacity": 0.35
             }
         },
-        "character": "assets/images/characters/dain_smile.png"
+        "character": null
     },
     "friend_5": {
         "background": "assets/images/background/park.png",
@@ -2377,7 +2377,9 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "true_epilogue_7": {
         "character": null,
         "next": "day5_main_ending_freetalk_router",
-        "inheritVisualContext": true
+        "inheritVisualContext": true,
+        "background": "assets/images/background/room_my.png",
+        "timeOfDay": "night"
     },
     "day5_ending_good": {
         "background": "assets/images/background/park.png",
@@ -2713,15 +2715,23 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "date_perfect_yuna_book_2": {
         "background": "assets/images/background/bookstore.png",
-        "character": "assets/images/characters/junho_normal.png",
+        "character": null,
         "next": "date_perfect_yuna_book_3",
-        "timeOfDay": "day"
+        "timeOfDay": "day",
+        "characters": {
+            "left": "assets/images/characters/yuna_date_normal.webp",
+            "right": "assets/images/characters/junho_normal.png"
+        }
     },
     "date_perfect_yuna_book_3": {
         "background": "assets/images/background/bookstore.png",
-        "character": "assets/images/characters/junho_awkward.png",
+        "character": null,
         "next": "date_perfect_yuna_book_4",
-        "timeOfDay": "day"
+        "timeOfDay": "day",
+        "characters": {
+            "left": "assets/images/characters/yuna_date_normal.webp",
+            "right": "assets/images/characters/junho_awkward.png"
+        }
     },
     "date_perfect_yuna_book_4": {
         "background": "assets/images/background/bookstore.png",
@@ -2895,7 +2905,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "timeOfDay": "day"
     },
     "date_choice_true_seo": {
-        "background": "assets/images/background/cafe.png",
+        "background": "assets/images/background/school.png",
         "character": "assets/images/characters/seyoun_shy.png",
         "choices": [
             {
@@ -2932,7 +2942,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "timeOfDay": "sunset"
     },
     "date_choice_true_yuna": {
-        "background": "assets/images/background/bookstore.png",
+        "background": "assets/images/background/street.png",
         "character": "assets/images/characters/yuna_smile.png",
         "choices": [
             {
@@ -2946,9 +2956,13 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "date_true_yuna_book_1": {
         "background": "assets/images/background/bookstore.png",
-        "character": "assets/images/characters/junho_normal.png",
+        "character": null,
         "next": "date_true_yuna_book_2",
-        "timeOfDay": "day"
+        "timeOfDay": "day",
+        "characters": {
+            "left": "assets/images/characters/yuna_normal.png",
+            "right": "assets/images/characters/junho_normal.png"
+        }
     },
     "date_true_yuna_book_2": {
         "background": "assets/images/background/bookstore.png",
@@ -3251,7 +3265,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "timeOfDay": "day"
     },
     "day5_yuna_ending_freetalk_bittersweet": {
-        "background": "assets/images/background/library_old.png",
+        "background": "assets/images/background/bookstore.png",
         "character": "assets/images/characters/yuna_sad.png",
         "type": "free_talk",
         "affinityLocked": true,
@@ -3261,7 +3275,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "timeOfDay": "day"
     },
     "day5_yuna_ending_freetalk_late_good": {
-        "background": "assets/images/background/top_school.png",
+        "background": "assets/images/background/school_back.png",
         "character": "assets/images/characters/yuna_smile.png",
         "type": "free_talk",
         "affinityLocked": true,

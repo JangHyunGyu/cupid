@@ -121,7 +121,6 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "background": "assets/images/background/room_school.png",
         "next": "morning2_greet_dain_others",
         "characters": {
-            "left": "assets/images/characters/seyoun_normal.png",
             "center": "assets/images/characters/yuna_normal.png",
             "right": "assets/images/characters/dain_laugh.png"
         }
@@ -177,7 +176,6 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "morning2_greet_yuna_2": {
         "background": "assets/images/background/room_school.png",
         "characters": {
-            "left": "assets/images/characters/seyoun_normal.png",
             "center": "assets/images/characters/yuna_normal.png",
             "right": "assets/images/characters/dain_normal.png"
         },
@@ -257,7 +255,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
         "affinityGuard": {
             "character": "Seoyeon",
             "minAffinity": 0,
-            "fallback": "morning2_minsu_1"
+            "fallback": "morning2_break_transition"
         },
         "branches": [
             {
@@ -415,7 +413,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "hidden_homeroom_d2_3_e": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "hidden_homeroom_d2_3_f"
+        "next": "hidden_homeroom_d2_3_f",
+        "routeBeforeRender": true
     },
     "hidden_homeroom_d2_3_f": {
         "background": "assets/images/background/teacher_office.png",
@@ -475,7 +474,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "hidden_homeroom_d2_5": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "hidden_homeroom_d2_6"
+        "next": "hidden_homeroom_d2_6",
+        "routeBeforeRender": true
     },
     "hidden_homeroom_d2_6": {
         "background": "assets/images/background/teacher_office.png",
@@ -569,7 +569,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "hidden_homeroom_d2_11_cool": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_firm.png",
-        "next": "hidden_homeroom_d2_freetalk"
+        "next": "hidden_homeroom_d2_12"
     },
     "hidden_homeroom_d2_choice2_a": {
         "background": "assets/images/background/teacher_office.png",

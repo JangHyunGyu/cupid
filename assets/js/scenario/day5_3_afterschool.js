@@ -156,7 +156,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "next": "after5_co_tempter_dain_1"
             },
             {
-                "next": "after5_waited_start_branch"
+                "next": "after5_sunset_1"
             }
         ]
     },
@@ -169,7 +169,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "after5_co_tempter_seo_2": {
         "background": "assets/images/background/school_hallway.png",
         "character": "assets/images/characters/seyoun_dry_smile.png",
-        "next": "after5_waited_start_branch",
+        "next": "after5_sunset_1",
         "timeOfDay": "sunset"
     },
     "after5_co_tempter_yuna_1": {
@@ -181,7 +181,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "after5_co_tempter_yuna_2": {
         "background": "assets/images/background/library_old.png",
         "character": "assets/images/characters/yuna_sad.png",
-        "next": "after5_waited_start_branch",
+        "next": "after5_sunset_1",
         "timeOfDay": "sunset"
     },
     "after5_co_tempter_dain_1": {
@@ -193,7 +193,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "after5_co_tempter_dain_2": {
         "background": "assets/images/background/gym.png",
         "character": "assets/images/characters/dain_dry_smile.png",
-        "next": "after5_waited_start_branch",
+        "next": "after5_sunset_1",
         "timeOfDay": "sunset"
     },
     "after5_waited_start_branch": {
@@ -548,6 +548,18 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "next": "after5_hidden_route_choice"
             },
             {
+                "condition": "both_hidden_day5",
+                "next": "ending_start"
+            },
+            {
+                "condition": "homeroom_day5",
+                "next": "after5_hidden_teacher_affinity_check"
+            },
+            {
+                "condition": "nurse_day5",
+                "next": "after5_hidden_nurse_affinity_check"
+            },
+            {
                 "next": "after5_hidden_route_choice"
             }
         ]
@@ -717,7 +729,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "background": "assets/images/background/school_back.png",
         "character": null,
         "next": "ending_start",
-        "timeOfDay": "sunset"
+        "timeOfDay": "sunset",
+        "clearFlags": [
+            "day5_last_chance_path"
+        ]
     },
     "after5_last_chance_seo_history_check": {
         "background": "assets/images/background/school_back.png",
@@ -1405,7 +1420,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "background": "assets/images/background/school_back.png",
         "character": null,
         "next": "after5_harem_commit",
-        "timeOfDay": "sunset"
+        "timeOfDay": "sunset",
+        "bgm": "sunset2.mp3"
     },
     "after5_harem_commit": {
         "background": "assets/images/background/school_back.png",
@@ -1644,6 +1660,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "day5_haeun_route_gate": {
         "routeBeforeRender": true,
         "branches": [
+            {
+                "condition": "day4_counteroffer_penalty_deferred",
+                "next": "after5_original_start"
+            },
             {
                 "condition": "day5_haeun_route_offered",
                 "next": "after5_original_start"
@@ -1987,7 +2007,14 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
             "isDating_Dain",
             "isDating_Teacher",
             "isDating_Nurse",
-            "day4_confession_accepted"
+            "day4_confession_accepted",
+            "day4_waited",
+            "day5_last_chance_path",
+            "hidden_route_chosen_teacher",
+            "hidden_route_chosen_nurse",
+            "both_hidden_day5",
+            "homeroom_day5",
+            "nurse_day5"
         ],
         "next": "ending_start",
         "timeOfDay": "sunset"
@@ -2030,7 +2057,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_leave_seoyeon": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_firm.png",
+        "character": null,
         "next": "day5_haeun_switch_seoyeon_entry",
         "stats": {
             "Haeun": {
@@ -2046,6 +2073,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "rivalry": {
             "chosen": "Haeun",
             "displaced": "Seoyeon"
+        },
+        "characters": {
+            "left": "assets/images/characters/seyoun_worried.png",
+            "right": "assets/images/characters/haeun_firm.png"
         }
     },
     "day5_haeun_offer_yuna": {
@@ -2055,7 +2086,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_leave_yuna": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_firm.png",
+        "character": null,
         "next": "day5_haeun_switch_yuna_entry",
         "stats": {
             "Haeun": {
@@ -2071,6 +2102,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "rivalry": {
             "chosen": "Haeun",
             "displaced": "Yuna"
+        },
+        "characters": {
+            "left": "assets/images/characters/yuna_sad.png",
+            "right": "assets/images/characters/haeun_firm.png"
         }
     },
     "day5_haeun_offer_dain": {
@@ -2080,7 +2115,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_leave_dain": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_firm.png",
+        "character": null,
         "next": "day5_haeun_switch_dain_entry",
         "stats": {
             "Haeun": {
@@ -2096,6 +2131,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "rivalry": {
             "chosen": "Haeun",
             "displaced": "Dain"
+        },
+        "characters": {
+            "left": "assets/images/characters/dain_angry.png",
+            "right": "assets/images/characters/haeun_firm.png"
         }
     },
     "day5_haeun_offer_teacher": {
@@ -2105,7 +2144,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     },
     "day5_haeun_leave_teacher": {
         "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_firm.png",
+        "character": null,
         "next": "day5_haeun_switch_teacher_entry",
         "stats": {
             "Haeun": {
@@ -2121,6 +2160,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "rivalry": {
             "chosen": "Haeun",
             "displaced": "Teacher"
+        },
+        "characters": {
+            "left": "assets/images/characters/teacher_worried.png",
+            "right": "assets/images/characters/haeun_firm.png"
         }
     },
     "day5_haeun_offer_nurse": {
@@ -2129,8 +2172,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "next": "day5_haeun_route_choice"
     },
     "day5_haeun_leave_nurse": {
-        "background": "assets/images/background/school_hallway.png",
-        "character": "assets/images/characters/haeun_firm.png",
+        "background": "assets/images/background/nurse_room.png",
+        "character": null,
         "next": "day5_haeun_switch_nurse_entry",
         "stats": {
             "Haeun": {
@@ -2146,6 +2189,10 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "rivalry": {
             "chosen": "Haeun",
             "displaced": "Nurse"
+        },
+        "characters": {
+            "left": "assets/images/characters/nurse_worried.png",
+            "right": "assets/images/characters/haeun_firm.png"
         }
     },
     "day5_haeun_switch_seoyeon_response": {
@@ -2289,17 +2336,17 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         ]
     },
     "day5_haeun_switch_nurse_response": {
-        "background": "assets/images/background/school_hallway.png",
+        "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_worried.png",
         "next": "day5_haeun_switch_nurse_haeun"
     },
     "day5_haeun_switch_nurse_haeun": {
-        "background": "assets/images/background/school_hallway.png",
+        "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/haeun_firm.png",
         "next": "day5_haeun_switch_nurse_group_talk"
     },
     "day5_haeun_switch_nurse_group_talk": {
-        "background": "assets/images/background/school_hallway.png",
+        "background": "assets/images/background/nurse_room.png",
         "character": null,
         "next": "day5_haeun_private_1",
         "type": "group_free_talk",

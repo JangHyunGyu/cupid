@@ -593,13 +593,19 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     },
     "after2_dain_rival_seo_high": {
         "background": "assets/images/background/snack_shop.webp",
-        "character": "assets/images/characters/seyoun_sad.png",
+        "character": null,
         "stats": {
             "Seoyeon": {
                 "affinity": -5
             }
         },
-        "next": "after2_dain_rival_yuna_check"
+        "next": "after2_dain_rival_yuna_check",
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/seyoun_sad.png",
+                "opacity": 0.35
+            }
+        }
     },
     "after2_dain_rival_seo_mid": {
         "background": "assets/images/background/snack_shop.webp",
@@ -1256,7 +1262,10 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
                 "affinity": 3
             }
         },
-        "next": "after2_yuna_tone"
+        "next": "after2_yuna_tone",
+        "setFlags": [
+            "visited_yuna_hideout"
+        ]
     },
     "after2_yuna_2_b": {
         "background": "assets/images/background/yuna_hideout_day.webp",

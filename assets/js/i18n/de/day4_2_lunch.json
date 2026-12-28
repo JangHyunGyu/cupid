@@ -1,482 +1,482 @@
 {
-    "date_seo_low": {
-        "name": "Seoyeon",
-        "text": "*Die verabredete Bank vor dem Brunnen ist leer. Während ich nur dem Plätschern zuhöre und aufs Handy schaue, trifft eine kurze Nachricht von Seoyeon ein.* Tut mir leid, aber heute sollten wir uns lieber nicht zu zweit treffen. Sehen wir uns morgen bei der Schulveranstaltung."
-    },
-    "date_yuna_low": {
-        "name": "Yuna",
-        "text": "*Unter dem Vordach des Cafés steht Yuna schon. Als sie mich sieht, rückt sie den Taschenriemen zurecht und tritt einen Schritt zurück.* So, wie ich gerade fühle, können wir wohl nicht lange zusammenbleiben. Für heute belassen wir es dabei."
-    },
-    "date_dain_low": {
-        "name": "Dain",
-        "text": "*Vor der Turnhallentreppe zieht Dain mit versteinerter Miene den Reißverschluss ihrer Sporttasche ganz zu.* Tut mir leid, mir ist heute echt nicht danach, fröhlich zusammen rumzuhängen. Sehen wir uns morgen beim Schulfest."
-    },
-    "date_seo_1": {
-        "name": "{name}",
-        "text": "Hast du lange gewartet? Außerhalb der Schule und ohne Klemmbrett wirkst du fast wie ein ganz anderer Mensch. *Vor dem Brunnen steht Seoyeon in einer elfenbeinfarbenen Strickjacke und einem leichten Rock und hält den Riemen ihrer Umhängetasche fest.*"
-    },
-    "date_seo_compliment_choice": {
-        "name": "{name}",
-        "text": "*Im Morgenwind weht ihr Haar und ein zarter Duft nach Blumenseife streift mich. Seoyeon wickelt den Taschenriemen noch einmal um ihre Finger.*",
-        "choices": [
-            "Du siehst heute hübsch aus.",
-            "Du hast dir heute richtig Mühe gegeben.",
-            "Ganz die Schülersprecherin – selbst beim Date makellos."
-        ]
-    },
-    "date_seo_pretty_high": {
-        "name": "Seoyeon",
-        "text": "Wenn du gleich beim Wiedersehen so direkt bist, weiß ich gar nicht, was ich sagen soll. *Ein rosiger Schimmer breitet sich auf ihren Wangen aus, und ihr Blick sinkt leicht nach unten.* Aber es freut mich so sehr, dass ich zuerst lächeln muss."
-    },
-    "date_seo_pretty_high_b": {
-        "name": "Seoyeon",
-        "text": "Sag ehrlich. Den Satz eben hast du vorbereitet, seit du aus dem Haus gegangen bist, oder?"
-    },
-    "date_seo_pretty_high_2": {},
-    "date_seo_pretty_high_3": {
-        "name": "{name}",
-        "text": "Vorbereitet hab ich das nicht. Das ist mir eben vor dem Brunnen rausgerutscht, kaum dass ich dich gesehen habe."
-    },
-    "date_seo_pretty_high_3_b": {
-        "name": "Seoyeon",
-        "text": "*Sie blinzelt ein paarmal rasch und drückt leicht mit der Fingerspitze auf ihre Unterlippe.* Hör genau da auf. Wenn du noch mehr sagst, kann ich dir wirklich nicht mehr ins Gesicht sehen."
-    },
-    "date_seo_pretty_high_4": {
-        "name": "Seoyeon",
-        "text": "*Sie rückt den Taschenriemen zurecht, als wollte sie ihre noch glühenden Wangen verbergen.* Komm, gehen wir jetzt Richtung Seeuferweg?"
-    },
-    "date_seo_pretty_low": {
-        "name": "Seoyeon",
-        "text": "Was, so plötzlich. So etwas sagst du mit Ansage, damit ich mich wenigstens drauf einstellen kann."
-    },
-    "date_seo_bright": {
-        "name": "Seoyeon",
-        "text": "Sieht man das? Am Wochenende treffe ich mich extra allein mit dir, da hab ich schon morgens ziemlich lange vor dem Spiegel gewählt."
-    },
-    "date_seo_walk": {
-        "name": "{name}",
-        "text": "*Wir gehen im Gleichschritt auf dem Weg am See entlang. Seoyeons Rock streift vorbei, während wir den Enten, die sich am Ufer versammelt haben, Brotstückchen zuwerfen.*"
-    },
-    "date_seo_duck": {
-        "name": "Seoyeon",
-        "text": "Die sind aber echt ehrlich. Sobald man ihnen was zu essen gibt, drängen sie sich heran, und kaum klopft man sich die Hände ab, drehen sie sich kein einziges Mal mehr um und gehen weg."
-    },
-    "date_seo_duck_2": {
-        "name": "{name}",
-        "text": "Kaum sind sie satt, hauen sie gleich woandershin ab – schon ein bisschen undankbar."
-    },
-    "date_seo_duck_3": {
-        "name": "Seoyeon",
-        "text": "Irgendwie beneide ich sie auch. Sie zögern nicht und überlegen sich nicht wie ich jedes einzelne Wort, nur weil sie auf die Stimmung achten. *Sie klopft sich die leeren Hände ab und wirft mir einen Seitenblick zu.*"
-    },
-    "date_seo_duck_4": {
-        "name": "Seoyeon",
-        "text": "Oh, da am Anfang der Gasse ist ein kleiner Blumenladen. Lass uns kurz hingucken. *Seoyeon, die aufs Wasser gesehen hat, wird langsamer und zieht sanft an meinem Ärmel.*"
-    },
-    "date_seo_flower_b": {
-        "name": "Seoyeon",
-        "text": "*Vor der Tür eines Blumenladens voller Topfpflanzen hinter der großen Glasscheibe dreht Seoyeon den Kopf zu mir um.* Wollen wir mal reingehen?"
-    },
-    "date_seo_flower_2": {
-        "name": "Seoyeon",
-        "text": "Wie findest du diesen runden Topf? *Die Tür klingelt und der Duft von Blumen erreicht uns. Im schmalen Gang steht Seoyeon nah genug an mir, um meine Schulter zu berühren, als sie einen Topf Sukkulenten hochhebt.*"
-    },
-    "date_seo_succulent_2": {
-        "name": "Seoyeon",
-        "text": "Eine Sukkulente musst du nicht oft gießen. Wenn genug Sonne drankommt, wächst sie auch allein ganz munter. Am Fenster in deinem Zimmer wäre sie zum ersten Mal genau richtig."
-    },
-    "date_seo_succulent_2_b": {
-        "name": "{name}",
-        "text": "An mein Fenster? Schenkst du mir das?"
-    },
-    "date_seo_succulent_3": {
-        "name": "Seoyeon",
-        "text": "Ja, wenn du dir zutraust, sie nicht umzubringen und gut großzuziehen. Falls du sie doch eingehen lässt, komme ich bis in dein Zimmer und hole sie mir zurück."
-    },
-    "date_seo_end": {
-        "name": "Seoyeon",
-        "text": "*Sie hält mir den dünn eingewickelten Blumentopf mit beiden Händen hin.* Ich habe bezahlt, also nimm ihn auch mit beiden Händen. Das heißt, du sollst oft an mich denken. *Ihre Fingerspitzen berühren kurz meine Handflächen, ehe sie sich lösen.*"
-    },
-    "date_seo_end_b": {
-        "name": "{name}",
-        "text": "*Wir verlassen den Blumenladen und gehen Seite an Seite die Allee vor dem Park entlang. In der einen Hand trage ich den Topf, während meine andere Hand im Gehen fast ihre streift.*"
-    },
-    "date_seo_end_c": {
-        "name": "Seoyeon",
-        "text": "*Als das Packpapier des Topfes in meiner Hand raschelt, wird Seoyeon einen halben Takt langsamer.* Weißt du, heute."
-    },
-    "date_seo_end_d": {
-        "name": "Seoyeon",
-        "text": "Heute nur mit dir unterwegs zu sein, war wirklich schön. *Seoyeon lehnt ihre Schulter leicht an meine und lächelt schüchtern mit den Augen.*"
-    },
-    "date_yuna_1": {
-        "name": "{name}",
-        "text": "*Auf der Café-Terrasse vor dem Bahnhof fällt mir Yuna sofort ins Auge. Über ihrem schwarzen Kleid zeichnen sich die Tattoos an Schlüsselbein und Schulter scharf ab. Wir holen uns jeder einen Eiskaffee und setzen uns am Fenster gegenüber.* Hast du lange gewartet?"
-    },
-    "date_yuna_compliment_choice": {
-        "name": "{name}",
-        "text": "*Über den Rand des Glases hinweg heben sich Yunas rote Augen langsam und halten meinen Blick fest.*",
-        "choices": [
-            "Du siehst heute hübsch aus.",
-            "Du wirkst heute ein bisschen anders.",
-            "Du wirkst viel zugänglicher als sonst."
-        ]
-    },
-    "date_yuna_pretty_high": {
-        "name": "Yuna",
-        "text": "Wenn du das so aus heiterem Himmel sagst, kann ich an nichts anderes mehr denken. *Yuna senkt ihren Blick auf den Rand des Bechers. Silberweiße Haare umrahmen ihre gerötete Wange.*"
-    },
-    "date_yuna_pretty_high_2": {},
-    "date_yuna_pretty_high_3": {},
-    "date_yuna_pretty_high_4": {
-        "name": "Yuna",
-        "text": "Was du gerade gesagt hast – sag es noch einmal so, dass nur ich es höre."
-    },
-    "date_yuna_pretty_high_5": {
-        "name": "{name}",
-        "text": "*Den Blick unter ihrem Pony verborgen, schiebt Yuna ihre Hand über den Tisch, bis ihre Fingerspitzen dicht vor meinem Handrücken innehalten.*"
-    },
-    "date_yuna_pretty_high_5_b": {
-        "name": "{name}",
-        "text": "Du bist heute wirklich hübsch, Yuna. So sehr, dass mein Blick immer wieder hängen bleibt."
-    },
-    "date_yuna_pretty_high_5_c": {
-        "name": "Yuna",
-        "text": "Ja. Jetzt reicht es. *Mit dem Zeigefinger streift sie einen Wassertropfen an der Außenseite des Glases hinunter.*"
-    },
-    "date_yuna_pretty_low": {
-        "name": "Yuna",
-        "text": "So etwas von jemandem zu hören, ist mir noch etwas fremd."
-    },
-    "date_yuna_bright": {
-        "name": "Yuna",
-        "text": "Was ist anders als sonst, wenn du mich in der Schule siehst, und woran?"
-    },
-    "date_yuna_bookstore": {
-        "name": "{name}",
-        "text": "*Wir verlassen das Café und gehen zu der Buchhandlung, in die Yuna oft geht. Zwischen den hohen Regalen, in denen der Papiergeruch liegt, geht Yuna langsam hinein.*"
-    },
-    "date_yuna_bookstore_2": {
-        "name": "Yuna",
-        "text": "Warst du in der Buchhandlung in dieser Gasse schon mal?"
-    },
-    "date_yuna_bookstore_2_b": {
-        "name": "{name}",
-        "text": "Nein, heute bin ich zum ersten Mal mit dir hergekommen."
-    },
-    "date_yuna_bookstore_3": {
-        "name": "Yuna",
-        "text": "Zum Glück. Dieser Ort liegt mir sehr am Herzen, deshalb wollte unbedingt ich ihn dir als Erste zeigen."
-    },
-    "date_yuna_earphone": {
-        "name": "Yuna",
-        "text": "Ich wollte dir nicht nur Bücher zeigen. Ich wollte dieses Lied auch neben dir hören. *Yuna holt Kabelkopfhörer hervor und steckt mir selbst den linken Ohrhörer ins Ohr. Ihre kalten Fingerspitzen streifen mein Ohrläppchen.*"
-    },
-    "date_yuna_earphone_2": {
-        "name": "Yuna",
-        "text": "Hör einfach still zu."
-    },
-    "date_yuna_earphone_2_b": {
-        "name": "{name}",
-        "text": "*Als eine langsame Klavierbegleitung mein eines Ohr füllt, rücken die Schritte in der Buchhandlung weit in den Hintergrund.*"
-    },
-    "date_yuna_earphone_3": {
-        "name": "{name}",
-        "text": "*Damit das Kopfhörerkabel nicht spannt, rückt Yuna dicht neben mich. Zwischen den engen Bücherregalen berührt ihre Schulter meinen Arm, und ihr warmer Atem streift meinen Nacken.*"
-    },
-    "date_yuna_oldbook": {
-        "name": "{name}",
-        "text": "*Yuna ist die innere Ecke mit alten Büchern und die Regale mit gebrauchten Büchern schon etwa zwei Schritte vorbei, da bleibt sie plötzlich stehen, zieht an meinem Ärmel und kehrt um.*"
-    },
-    "date_yuna_oldbook_b": {
-        "name": "Yuna",
-        "text": "Moment. Dieses Fach hier."
-    },
-    "date_yuna_oldbook_c": {
-        "name": "{name}",
-        "text": "*Yuna zieht vorsichtig einen verblichenen Hardcover-Roman heraus und schlägt mit gewohnter Hand die Seiten kurz vor dem Ende auf.*"
-    },
-    "date_yuna_oldbook_2": {
-        "name": "Yuna",
-        "text": "Als ich diesen Roman vor einem Jahr allein gelesen habe, war er so traurig, dass ich nach der letzten Seite noch lange nicht aufstehen konnte."
-    },
-    "date_yuna_oldbook_3": {
-        "name": "{name}",
-        "text": "Und jetzt, wo du ihn noch mal siehst?"
-    },
-    "date_yuna_oldbook_4": {
-        "name": "Yuna",
-        "text": "Komisch, das Ende lese ich jetzt ganz anders. Wohl weil du neben mir stehst."
-    },
-    "date_yuna_end": {
-        "name": "{name}",
-        "text": "*Yuna hebt den Kopf und sieht mir tief in die Augen. Ihre schmalen Finger klappen das aufgeschlagene Buch langsam zu und schieben es behutsam an seinen Platz im Regal zurück.*"
-    },
-    "date_yuna_end_b": {
-        "name": "{name}",
-        "text": "*Kurz vor der Glastür der Buchhandlung öffnet Yuna leicht meine Handfläche, drückt mir einen gefalteten Zettel hinein und schließt meine Finger darum.*"
-    },
-    "date_yuna_end_c": {
-        "name": "{name}",
-        "text": "*Auf der Straße vor dem Buchladen falte ich den Zettel auseinander. »Ich habe heute viel mehr geredet als sonst. Lag wohl daran, dass ich vor dir stand.« Das Ende des letzten Buchstabens in blasslavendelfarbener Tinte ist leicht verwischt.*"
-    },
-    "date_dain_1": {
-        "name": "{name}",
-        "text": "*Vor der Sporthalle. Dain, in einer kurzen Trainingsjacke mit tief ins Gesicht gezogener Kappe, winkt schon von Weitem. Die schwarze Bandage um ihr rechtes Knie zieht den Blick auf sich.*"
-    },
-    "date_dain_2": {
-        "name": "Dain",
-        "text": "Ha, gewonnen habe ich trotzdem. Ich konnte zuhause nicht stillsitzen und war schon zwanzig Minuten früher hier."
-    },
-    "date_dain_3": {},
-    "date_dain_4": {},
-    "date_dain_compliment_choice": {
-        "name": "{name}",
-        "text": "*Dain tritt einen Schritt näher, tippt kurz an den Schirm ihrer Kappe und wartet auf meine nächsten Worte. Aus dem Ärmel ihres Trainingsanzugs weht frischer Weichspülerduft herüber.*",
-        "choices": [
-            "Die Kappe steht dir.",
-            "Sportkleidung ist einfach total dein Ding.",
-            "Schon wieder Sportkleidung, sogar bei einem Date?",
-            "Zieh dich beim nächsten Date etwas schicker an."
-        ]
-    },
-    "date_dain_pretty_high": {
-        "name": "Dain",
-        "text": "Moment mal, du ziehst mich doch nicht auf, oder? Wenn du mich so direkt ansiehst und das sagst, verschlägt es mir glatt die Sprache. *Dain zieht den Kappenschirm tief herunter, um ihr gerötetes Gesicht zu verstecken.*"
-    },
-    "date_dain_pretty_high_2": {
-        "name": "Dain",
-        "text": "Hey, jag mir keinen Schrecken ein – wirf doch sowas nicht ohne Vorwarnung einfach raus."
-    },
-    "date_dain_pretty_high_3": {
-        "name": "{name}",
-        "text": "Das ist kein leeres Gerede. Es steht dir wirklich."
-    },
-    "date_dain_pretty_high_4": {
-        "name": "Dain",
-        "text": "Wenn du das sagst, während du mich direkt ansiehst, werde ich so verlegen, dass ich mich nicht bewegen kann! *Sogar ihr Ohrläppchen, das unter dem Schirm sichtbar ist, ist leuchtend rot. Dain berührt leicht und lässt dann meinen Ärmel los.*"
-    },
-    "date_dain_pretty_low": {
-        "name": "Dain",
-        "text": "Was, auf einmal so ein Kompliment. Ist mir peinlich, aber es fühlt sich gut an."
-    },
-    "date_dain_bright": {
-        "name": "Dain",
-        "text": "*Dain zieht den Schirm ihrer Kappe noch tiefer, während sie weiter lächelt.* Haha, stimmt, oder? Bequeme Sportsachen stehen mir wohl besser, als mich schick zu machen."
-    },
-    "date_dain_trap_rude": {
-        "name": "Dain",
-        "text": "*Mit einem Schlag ist jedes Lächeln aus ihrem Gesicht verschwunden. Dain zieht sich die Kappe tief ins Gesicht und verschränkt die Arme.* Hey, ich hab mir heute für mein Outfit echt Mühe gegeben, klar? Wenn du so was sagst, kommt man sich richtig blöd vor."
-    },
-    "date_dain_to_arcade": {},
-    "date_dain_arcade": {
-        "name": "{name}",
-        "text": "*Dain und ich stehen nebeneinander vor einem Rhythmusspiel-Automaten tief in der Spielhalle im Zentrum. Die schnell blinkenden Lichter scheinen unter den Schirm von Dains Baseballkappe.*"
-    },
-    "date_dain_arcade_2": {
-        "name": "Dain",
-        "text": "Na, hier gehen wir nicht einfach vorbei. Punktewette! Wer verliert, gibt nachher ein kaltes Getränk aus!"
-    },
-    "date_dain_arcade_2_b": {
-        "name": "{name}",
-        "text": "Selbst auf dem Date bist du erst zufrieden, wenn wieder eine Runde entschieden ist?"
-    },
-    "date_dain_arcade_3": {
-        "name": "Dain",
-        "text": "Natürlich. Was macht der Spaß ohne einen Einsatz? Bleib wachsam!"
-    },
-    "date_dain_arcade_3_b": {
-        "name": "Dain",
-        "text": "Beim Refrain bloß keinen Takt verpassen! *Vor dem Spielautomaten drückt sich Dain dicht an meinen Arm und haut die Tasten herunter. Die Kombo hält bis zum letzten Ton.*"
-    },
-    "date_dain_arcade_3_c": {
-        "name": "Dain",
-        "text": "*Als der Ergebnisbildschirm erscheint, packt mich Dain vor Begeisterung mit beiden Händen an der Schulter und jubelt.* Perfekte Kombo! Hast du gesehen, wie schnell meine Hände waren?"
-    },
-    "date_dain_rhythm": {
-        "name": "Dain",
-        "text": "*Mit geröteten Wangen strahlt sie übers ganze Gesicht und tippt auf die Rangliste ganz oben auf dem Bildschirm.* Schau mal da, der 2. Platz in der ewigen Bestenliste an diesem Automaten!"
-    },
-    "date_dain_rhythm_2": {
-        "name": "{name}",
-        "text": "Echt stark. Deine Reflexe sind der Wahnsinn."
-    },
-    "date_dain_rhythm_3": {
-        "name": "Dain",
-        "text": "Hehe, na klar. Bei einem Spiel für die Hände muss ich mein Knie ja nicht benutzen, da ist selbst Platz eins drin."
-    },
-    "date_dain_knee": {
-        "name": "{name}",
-        "text": "*„Ich muss mein Knie ja nicht benutzen.“ Gleich nach den unbedacht dahingesagten Worten erstirbt Dains Lächeln einen halben Takt verzögert, und ihr Blick senkt sich still auf die schwarze Bandage an ihrem rechten Knie.*"
-    },
-    "date_dain_knee_2": {
-        "name": "Dain",
-        "text": "Oh, warte kurz. Schauen wir uns schnell die neuen Volleyballschuhe da drüben an. *Als wollte sie die unangenehme Stimmung abschütteln, tritt Dain aus der Spielhalle und bleibt vor dem Schaufenster eines Sportladens stehen.*"
-    },
-    "date_dain_shop": {
-        "name": "Dain",
-        "text": "Nein, ich kaufe nichts. Ich schau nur. *Dain tritt nah an die Scheibe und kann den Blick nicht von den schneeweißen Volleyballschuhen unter dem Licht des Regals lösen.*"
-    },
-    "date_dain_shop_2": {
-        "name": "{name}",
-        "text": "Dain?"
-    },
-    "date_dain_shop_2_b": {
-        "name": "Dain",
-        "text": "*Als ich sie rufe, zuckt Dain zusammen und reißt den Kopf zur anderen Seite des Schaufensters.* Ach, gar nichts! Ich hab genug gesehen, los, wir gehen!"
-    },
-    "date_dain_shop_3": {
-        "name": "Dain",
-        "text": "*Dain steckt beide Hände tief in die Taschen des Trainingszippers und geht absichtlich mit langen Schritten voraus.* Hey, warum starrst du einem dauernd so ins Gesicht. Schau nicht."
-    },
-    "date_dain_shop_3_b": {
-        "name": "Dain",
-        "text": "*Obwohl sie absichtlich große Schritte macht, bleibt ihre rechte Fußspitze ständig am Boden hängen. Als sie meinen Blick bemerkt, dreht sie den Kopf ruckartig weg.* Lauf mir nicht umsonst hinterher... und wehe, du fragst, ob alles okay ist! Sonst lasse ich dich echt hier stehen und gehe vor."
-    },
-    "date_dain_end": {
-        "name": "{name}",
-        "text": "*Als ich schweigend an ihre Seite trete und mein Tempo drossle, lacht Dain leise auf. Trotzdem blickt sie vor der Gassenbiegung noch einmal zum Schaufenster zurück.*"
-    },
-    "date_dain_end_b": {
-        "name": "Dain",
-        "text": "Hey, hör mal."
-    },
-    "date_dain_end_c": {
-        "name": "Dain",
-        "text": "Das Date mit dir heute hat echt Spaß gemacht. Du weißt ja, dass leere Sprüche nicht mein Ding sind, oder? *Dain bleibt stehen, lehnt ihre Schulter locker an meine und atmet lang durch.*"
-    },
-    "pre_confess_minsu": {
-        "name": "Minsu",
-        "text": "*Kurz darauf vibriert das Handy in meiner Tasche. Auf dem Display erscheint eine Nachricht von Minsu.* Hey, wenn's geht, triff heute noch eine Entscheidung. Wenn du das bis zur Veranstaltung morgen verschleppst, wächst es dir komplett über den Kopf, klar?"
-    },
-    "pre_confess_minsu_2": {
-        "name": "Minsu",
-        "text": "Red dich nicht verlegen irgendwie heraus, sondern sag heute noch ehrlich, was du fühlst."
-    },
-    "pre_confess_callback": {
-        "name": "{name}",
-        "text": "*Als ich das Display ausschalte, feuchtet Schweiß die Handfläche um das Handy. Auf dem schwarzen Glas spiegelt sich vage mein angespanntes Gesicht.* Damals war es genauso. Genau wie an jenem Tag, als ich das eine Wort nicht rechtzeitig herausbrachte und auf morgen verschob."
-    },
-    "date_seo_role_trap": {
-        "name": "Seoyeon",
-        "text": "*Seoyeons Finger lösen sich langsam vom Taschenriemen.* Ich bin heute nicht als Schülerratspräsidentin hier."
-    },
-    "date_yuna_trap": {
-        "name": "Yuna",
-        "text": "In der Schule fiel es dir also so schwer, mich anzusprechen."
-    },
-    "date_seo_tier_check": {},
-    "date_seo_high_1": {
-        "name": "Seoyeon",
-        "text": "Nein, ich bin auch gerade erst gekommen. Heute müssen wir uns gar nicht an den Plan halten, den ich gemacht habe. Lass uns zuerst dorthin gehen, wo du am liebsten hinwolltest."
-    },
-    "date_seo_high_2": {
-        "name": "Seoyeon",
-        "text": "Den Zeitplan stecke ich ganz unten in die Tasche. Wenn ich am Wochenende mit dir allein unterwegs bin, will ich nicht dauernd auf die Uhr schauen. *Sie lächelt leicht und tritt einen halben Schritt näher an mich heran.*"
-    },
-    "date_seo_tentative_1": {
-        "name": "{name}",
-        "text": "*Den ganzen Parkweg entlang meidet Seoyeon jedes persönliche Thema und spricht nur über die Vorbereitungen für das morgige Schulfest. Nahe der Bank am See bleibt sie stehen.*"
-    },
-    "date_seo_tentative_2": {
-        "name": "Seoyeon",
-        "text": "Tut mir leid, aber heute sollten wir lieber keine große Runde mehr drehen und langsam umkehren. Gehen wir noch gemeinsam bis vor die Schule zurück."
-    },
-    "date_seo_tentative_3": {
-        "name": "{name}",
-        "text": "*Ohne den nächsten geplanten Programmpunkt überhaupt ansprechen zu können, gehe ich mit einem halben Schritt Abstand neben ihr Richtung Schule zurück.*"
-    },
-    "date_yuna_tier_check": {},
-    "date_yuna_high_1": {
-        "name": "Yuna",
-        "text": "Ein bisschen. *Yuna holt zwei silberne Lesezeichen aus ihrer Tasche und legt sie nebeneinander auf den Tisch.* Hilf mir beim Aussuchen, wenn wir im Buchladen sind. Die lege ich in das nächste Buch, das ich mit dir lese."
-    },
-    "date_yuna_high_2": {
-        "name": "Yuna",
-        "text": "Das heißt, wir hören nicht nach heute auf. Nächste Woche treffen wir uns wieder allein. Du kannst es schon in deinen Plan schreiben."
-    },
-    "date_yuna_tentative_1": {
-        "name": "Yuna",
-        "text": "Heute kein anderes privates Thema. Wir reden nur kurz über Bücher und gehen dann."
-    },
-    "date_yuna_tentative_2": {
-        "name": "{name}",
-        "text": "*Das Gespräch geht leise weiter, aber Yuna holt den alten Kurzgeschichtenband, den sie in der Tasche hat, am Ende doch nicht heraus. Als im Becher noch etwa die Hälfte Kaffee ist, sieht Yuna auf ihre Armbanduhr.*"
-    },
-    "date_yuna_tentative_3": {
-        "name": "Yuna",
-        "text": "Für den Abstecher in die Buchhandlung ist mir heute der Kopf zu voll. Lass uns im Café aufbrechen und langsam Richtung Schule zurückspazieren."
-    },
-    "date_dain_tier_check": {},
-    "date_dain_high_1": {
-        "name": "Dain",
-        "text": "Oh, du bist schon früh da! Hey, wenn es heute Spaß macht, mit dir abzuhängen, dann halt dir nächstes Wochenende auch schon frei. Ich hol dich nächste Woche nämlich wieder raus."
-    },
-    "date_dain_high_2": {
-        "name": "Dain",
-        "text": "*Sie holt ein neues Schweißband hervor und legt es mir selbst ums Handgelenk. Ihre warmen Fingerspitzen streifen die Innenseite meines Handgelenks.* So, Partner-Set komplett! Heute toben wir uns den ganzen Tag aus."
-    },
-    "date_dain_tentative_1": {
-        "name": "Dain",
-        "text": "Tut mir leid, heute will ich nicht weit weg. Nur kurz bleiben und dann zurück. Das Knie sollte ich auch etwas schonen."
-    },
-    "date_dain_tentative_2": {
-        "name": "{name}",
-        "text": "*Vor dem Automaten neben der Turnhalle ziehen wir jeder eine Dose und trinken. Dain wirft nicht einmal einen Blick zur Turnhalle und nestelt nur an ihrem Taschenriemen.*"
-    },
-    "date_dain_tentative_3": {
-        "name": "Dain",
-        "text": "*Wir gehen vom Getränkeautomaten weg und schlendern langsam die Gasse an der Schulmauer entlang.* Tut mir leid, bis in die Innenstadt zu laufen ist mir wegen des Knies heute noch etwas zu viel. Aber zusammen ein bisschen frische Luft zu schnappen hilft schon."
-    },
-    "day4_caught_fallout_1": {
-        "name": "{name}",
-        "text": "*Die Entschuldigung, die ich in der Nacht davor am Ende doch nicht abgeschickt habe, steht noch im Eingabefeld des Messengers. Gerade als mein zögernder Daumen auf Senden drücken will, kommt zuerst eine Nachricht von Seoyeon.*"
-    },
-    "day4_caught_fallout_2": {
-        "name": "Seoyeon",
-        "text": "Ich lasse das mit unseren sich überschneidenden Verabredungen von gestern nicht durchgehen, als wäre nichts gewesen. Sag zuerst ehrlich, wen du heute treffen willst."
-    },
-    "day4_caught_fallout_3": {
-        "name": "{name}",
-        "text": "*Die Zahl im Gruppenchat sinkt, doch Yuna schickt keinerlei Antwort. Gleich darauf erscheint eine kurze Nachricht von Dain: „Wenn du mich heute treffen willst, leg zuerst eine klare Uhrzeit fest.“ Ich schlucke trocken und blicke wieder auf die doppelten Termine im Kalender.*"
-    },
-    "day4_caught_fallout_4": {
-        "name": "{name}",
-        "text": "*Ich schicke die die ganze Nacht überarbeitete Entschuldigung ab und trete unruhig auf eine Antwort wartend vor die Haustür.*"
-    },
-    "day4_harem_fallout_1": {
-        "name": "Seoyeon",
-        "text": "*Oben im Gruppenchat erscheint Seoyeons Nachricht.* Nur weil wir es gestern vor Ort weggelacht haben, sind die Termine, die du dir doppelt gelegt hast, noch lange nicht aus der Welt."
-    },
-    "day4_harem_fallout_2": {
-        "name": "Seoyeon",
-        "text": "Ich dränge dich nicht, jetzt sofort eine von uns dreien zu wählen. Aber hör auf, jede von uns so vage wie jetzt hoffen zu lassen."
-    },
-    "day4_harem_fallout_3": {
-        "name": "{name}",
-        "text": "*Sofort schreibt Yuna: „Sag mir meine Uhrzeit auch noch mal ganz klar.“ Darunter setzt Dain hinzu: „Wenn sich die Zeiten überschneiden, sag es jetzt sofort ehrlich.“ Mit offenem Kalender tippe ich mit zitternden Fingerspitzen eine Antwort.*"
-    },
-    "day4_harem_fallout_4": {
-        "name": "{name}",
-        "text": "*Im Gruppenchat antworte ich, dass ich die Uhrzeiten für heute noch einmal ordne und Bescheid gebe. Mit schwerem Gefühl und dem Handy noch in der Hand trete ich vor die Haustür.*"
-    },
-    "date_seo_skip": {},
-    "date_yuna_skip": {},
-    "date_dain_skip": {},
-    "date_seo_neg": {
-        "name": "Seoyeon",
-        "text": "*Auch nachdem die verabredete Zeit vorbei ist, bleibt die Bank vor dem Brunnen kalt und leer. Auf dem Handybildschirm kommt eine kurze Zeile an.* Komm heute nicht zum Treffpunkt. Wir sehen uns in der Schule."
-    },
-    "date_yuna_neg": {
-        "name": "Yuna",
-        "text": "*Als ich Yuna in der Gasse vor dem Café begegne, dreht sie sich sofort um, ohne mich auch nur anzusehen.* Tut mir leid, aber heute will ich dir nicht über den Weg laufen."
-    },
-    "date_dain_neg": {
-        "name": "Dain",
-        "text": "*Vor dem fest geschlossenen Rolltor der Turnhalle schultert Dain mit kalt erstarrtem Gesicht die Balltasche neu.* Heute will ich nicht mit dir zusammen sein. Geh einfach zurück."
-    },
-    "day4_night_start_offcampus": {
-        "name": "{name}",
-        "text": "*Als die Sonne ganz untergegangen ist, kehre ich in mein Zimmer zurück. Ich schüttle die Abendluft ab und prüfe das Handy in meiner Tasche.*"
-    }
+  "date_seo_low": {
+    "name": "Seoyeon",
+    "text": "*Die verabredete Bank vor dem Brunnen ist leer. Während ich nur dem Plätschern zuhöre und aufs Handy schaue, trifft eine kurze Nachricht von Seoyeon ein.* Tut mir leid, aber heute sollten wir uns lieber nicht zu zweit treffen. Sehen wir uns morgen bei der Schulveranstaltung."
+  },
+  "date_yuna_low": {
+    "name": "Yuna",
+    "text": "*Unter dem Vordach des Cafés steht Yuna schon. Als sie mich sieht, rückt sie den Taschenriemen zurecht und tritt einen Schritt zurück.* So, wie ich gerade fühle, können wir wohl nicht lange zusammenbleiben. Für heute belassen wir es dabei."
+  },
+  "date_dain_low": {
+    "name": "Dain",
+    "text": "*Vor der Turnhallentreppe zieht Dain mit versteinerter Miene den Reißverschluss ihrer Sporttasche ganz zu.* Tut mir leid, mir ist heute echt nicht danach, fröhlich zusammen rumzuhängen. Sehen wir uns morgen beim Schulfest."
+  },
+  "date_seo_1": {
+    "name": "{name}",
+    "text": "Hast du lange gewartet? Außerhalb der Schule und ohne Klemmbrett wirkst du fast wie ein ganz anderer Mensch. *Vor dem Brunnen steht Seoyeon in einer elfenbeinfarbenen Strickjacke und einem leichten Rock und hält den Riemen ihrer Umhängetasche fest.*"
+  },
+  "date_seo_compliment_choice": {
+    "name": "{name}",
+    "text": "*Im Morgenwind weht ihr Haar und ein zarter Duft nach Blumenseife streift mich. Seoyeon wickelt den Taschenriemen noch einmal um ihre Finger.*",
+    "choices": [
+      "Du siehst heute hübsch aus.",
+      "Du hast dir heute richtig Mühe gegeben.",
+      "Ganz die Schülersprecherin – selbst beim Date makellos."
+    ]
+  },
+  "date_seo_pretty_high": {
+    "name": "Seoyeon",
+    "text": "Wenn du gleich beim Wiedersehen so direkt bist, weiß ich gar nicht, was ich sagen soll. *Ein rosiger Schimmer breitet sich auf ihren Wangen aus, und ihr Blick sinkt leicht nach unten.* Aber es freut mich so sehr, dass ich zuerst lächeln muss."
+  },
+  "date_seo_pretty_high_b": {
+    "name": "Seoyeon",
+    "text": "Sag ehrlich. Den Satz eben hast du vorbereitet, seit du aus dem Haus gegangen bist, oder?"
+  },
+  "date_seo_pretty_high_2": {},
+  "date_seo_pretty_high_3": {
+    "name": "{name}",
+    "text": "Vorbereitet hab ich das nicht. Das ist mir eben vor dem Brunnen rausgerutscht, kaum dass ich dich gesehen habe."
+  },
+  "date_seo_pretty_high_3_b": {
+    "name": "Seoyeon",
+    "text": "*Sie blinzelt ein paarmal rasch und drückt leicht mit der Fingerspitze auf ihre Unterlippe.* Hör genau da auf. Wenn du noch mehr sagst, kann ich dir wirklich nicht mehr ins Gesicht sehen."
+  },
+  "date_seo_pretty_high_4": {
+    "name": "Seoyeon",
+    "text": "*Sie rückt den Taschenriemen zurecht, als wollte sie ihre noch glühenden Wangen verbergen.* Komm, gehen wir jetzt Richtung Seeuferweg?"
+  },
+  "date_seo_pretty_low": {
+    "name": "Seoyeon",
+    "text": "Was, so plötzlich. So etwas sagst du mit Ansage, damit ich mich wenigstens drauf einstellen kann."
+  },
+  "date_seo_bright": {
+    "name": "Seoyeon",
+    "text": "Sieht man das? Am Wochenende treffe ich mich extra allein mit dir, da hab ich schon morgens ziemlich lange vor dem Spiegel gewählt."
+  },
+  "date_seo_walk": {
+    "name": "{name}",
+    "text": "*Wir gehen im Gleichschritt auf dem Weg am See entlang. Seoyeons Rock streift vorbei, während wir den Enten, die sich am Ufer versammelt haben, Brotstückchen zuwerfen.*"
+  },
+  "date_seo_duck": {
+    "name": "Seoyeon",
+    "text": "Die sind aber echt ehrlich. Sobald man ihnen was zu essen gibt, drängen sie sich heran, und kaum klopft man sich die Hände ab, drehen sie sich kein einziges Mal mehr um und gehen weg."
+  },
+  "date_seo_duck_2": {
+    "name": "{name}",
+    "text": "Kaum sind sie satt, hauen sie gleich woandershin ab – schon ein bisschen undankbar."
+  },
+  "date_seo_duck_3": {
+    "name": "Seoyeon",
+    "text": "Irgendwie beneide ich sie auch. Sie zögern nicht und überlegen sich nicht wie ich jedes einzelne Wort, nur weil sie auf die Stimmung achten. *Sie klopft sich die leeren Hände ab und wirft mir einen Seitenblick zu.*"
+  },
+  "date_seo_duck_4": {
+    "name": "Seoyeon",
+    "text": "Oh, da am Anfang der Gasse ist ein kleiner Blumenladen. Lass uns kurz hingucken. *Seoyeon, die aufs Wasser gesehen hat, wird langsamer und zieht sanft an meinem Ärmel.*"
+  },
+  "date_seo_flower_b": {
+    "name": "Seoyeon",
+    "text": "*Vor der Tür eines Blumenladens voller Topfpflanzen hinter der großen Glasscheibe dreht Seoyeon den Kopf zu mir um.* Wollen wir mal reingehen?"
+  },
+  "date_seo_flower_2": {
+    "name": "Seoyeon",
+    "text": "Wie findest du diesen runden Topf? *Die Tür klingelt und der Duft von Blumen erreicht uns. Im schmalen Gang steht Seoyeon nah genug an mir, um meine Schulter zu berühren, als sie einen Topf Sukkulenten hochhebt.*"
+  },
+  "date_seo_succulent_2": {
+    "name": "Seoyeon",
+    "text": "Eine Sukkulente musst du nicht oft gießen. Wenn genug Sonne drankommt, wächst sie auch allein ganz munter. Am Fenster in deinem Zimmer wäre sie zum ersten Mal genau richtig."
+  },
+  "date_seo_succulent_2_b": {
+    "name": "{name}",
+    "text": "An mein Fenster? Schenkst du mir das?"
+  },
+  "date_seo_succulent_3": {
+    "name": "Seoyeon",
+    "text": "Ja, wenn du dir zutraust, sie nicht umzubringen und gut großzuziehen. Falls du sie doch eingehen lässt, komme ich bis in dein Zimmer und hole sie mir zurück."
+  },
+  "date_seo_end": {
+    "name": "Seoyeon",
+    "text": "*Sie hält mir den dünn eingewickelten Blumentopf mit beiden Händen hin.* Ich habe bezahlt, also nimm ihn auch mit beiden Händen. Das heißt, du sollst oft an mich denken. *Ihre Fingerspitzen berühren kurz meine Handflächen, ehe sie sich lösen.*"
+  },
+  "date_seo_end_b": {
+    "name": "{name}",
+    "text": "*Wir verlassen den Blumenladen und gehen Seite an Seite die Allee vor dem Park entlang. In der einen Hand trage ich den Topf, während meine andere Hand im Gehen fast ihre streift.*"
+  },
+  "date_seo_end_c": {
+    "name": "Seoyeon",
+    "text": "*Als das Packpapier des Topfes in meiner Hand raschelt, wird Seoyeon einen halben Takt langsamer.* Weißt du, heute."
+  },
+  "date_seo_end_d": {
+    "name": "Seoyeon",
+    "text": "Heute nur mit dir unterwegs zu sein, war wirklich schön. *Seoyeon lehnt ihre Schulter leicht an meine und lächelt schüchtern mit den Augen.*"
+  },
+  "date_yuna_1": {
+    "name": "{name}",
+    "text": "*Auf der Café-Terrasse vor dem Bahnhof fällt mir Yuna sofort ins Auge. Über ihrem schwarzen Kleid zeichnen sich die Tattoos an Schlüsselbein und Schulter scharf ab. Wir holen uns jeder einen Eiskaffee und setzen uns am Fenster gegenüber.* Hast du lange gewartet?"
+  },
+  "date_yuna_compliment_choice": {
+    "name": "{name}",
+    "text": "*Über den Rand des Glases hinweg heben sich Yunas rote Augen langsam und halten meinen Blick fest.*",
+    "choices": [
+      "Du siehst heute hübsch aus.",
+      "Du wirkst heute ein bisschen anders.",
+      "Du wirkst viel zugänglicher als sonst."
+    ]
+  },
+  "date_yuna_pretty_high": {
+    "name": "Yuna",
+    "text": "Wenn du das so aus heiterem Himmel sagst, kann ich an nichts anderes mehr denken. *Yuna senkt ihren Blick auf den Rand des Bechers. Silberweiße Haare umrahmen ihre gerötete Wange.*"
+  },
+  "date_yuna_pretty_high_2": {},
+  "date_yuna_pretty_high_3": {},
+  "date_yuna_pretty_high_4": {
+    "name": "Yuna",
+    "text": "Was du gerade gesagt hast – sag es noch einmal so, dass nur ich es höre."
+  },
+  "date_yuna_pretty_high_5": {
+    "name": "{name}",
+    "text": "*Den Blick unter ihrem Pony verborgen, schiebt Yuna ihre Hand über den Tisch, bis ihre Fingerspitzen dicht vor meinem Handrücken innehalten.*"
+  },
+  "date_yuna_pretty_high_5_b": {
+    "name": "{name}",
+    "text": "Du bist heute wirklich hübsch, Yuna. So sehr, dass mein Blick immer wieder hängen bleibt."
+  },
+  "date_yuna_pretty_high_5_c": {
+    "name": "Yuna",
+    "text": "Ja. Jetzt reicht es. *Mit dem Zeigefinger streift sie einen Wassertropfen an der Außenseite des Glases hinunter.*"
+  },
+  "date_yuna_pretty_low": {
+    "name": "Yuna",
+    "text": "So etwas von jemandem zu hören, ist mir noch etwas fremd."
+  },
+  "date_yuna_bright": {
+    "name": "Yuna",
+    "text": "Was ist anders als sonst, wenn du mich in der Schule siehst, und woran?"
+  },
+  "date_yuna_bookstore": {
+    "name": "{name}",
+    "text": "*Wir verlassen das Café und gehen zu der Buchhandlung, in die Yuna oft geht. Zwischen den hohen Regalen, in denen der Papiergeruch liegt, geht Yuna langsam hinein.*"
+  },
+  "date_yuna_bookstore_2": {
+    "name": "Yuna",
+    "text": "Warst du in der Buchhandlung in dieser Gasse schon mal?"
+  },
+  "date_yuna_bookstore_2_b": {
+    "name": "{name}",
+    "text": "Nein, heute bin ich zum ersten Mal mit dir hergekommen."
+  },
+  "date_yuna_bookstore_3": {
+    "name": "Yuna",
+    "text": "Zum Glück. Dieser Ort liegt mir sehr am Herzen, deshalb wollte unbedingt ich ihn dir als Erste zeigen."
+  },
+  "date_yuna_earphone": {
+    "name": "Yuna",
+    "text": "Ich wollte dir nicht nur Bücher zeigen. Ich wollte dieses Lied auch neben dir hören. *Yuna holt Kabelkopfhörer hervor und steckt mir selbst den linken Ohrhörer ins Ohr. Ihre kalten Fingerspitzen streifen mein Ohrläppchen.*"
+  },
+  "date_yuna_earphone_2": {
+    "name": "Yuna",
+    "text": "Hör einfach still zu."
+  },
+  "date_yuna_earphone_2_b": {
+    "name": "{name}",
+    "text": "*Als eine langsame Klavierbegleitung mein eines Ohr füllt, rücken die Schritte in der Buchhandlung weit in den Hintergrund.*"
+  },
+  "date_yuna_earphone_3": {
+    "name": "{name}",
+    "text": "*Damit das Kopfhörerkabel nicht spannt, rückt Yuna dicht neben mich. Zwischen den engen Bücherregalen berührt ihre Schulter meinen Arm, und ihr warmer Atem streift meinen Nacken.*"
+  },
+  "date_yuna_oldbook": {
+    "name": "{name}",
+    "text": "*Yuna ist die innere Ecke mit alten Büchern und die Regale mit gebrauchten Büchern schon etwa zwei Schritte vorbei, da bleibt sie plötzlich stehen, zieht an meinem Ärmel und kehrt um.*"
+  },
+  "date_yuna_oldbook_b": {
+    "name": "Yuna",
+    "text": "Moment. Dieses Fach hier."
+  },
+  "date_yuna_oldbook_c": {
+    "name": "{name}",
+    "text": "*Yuna zieht vorsichtig einen verblichenen Hardcover-Roman heraus und schlägt mit gewohnter Hand die Seiten kurz vor dem Ende auf.*"
+  },
+  "date_yuna_oldbook_2": {
+    "name": "Yuna",
+    "text": "Als ich diesen Roman vor einem Jahr allein gelesen habe, war er so traurig, dass ich nach der letzten Seite noch lange nicht aufstehen konnte."
+  },
+  "date_yuna_oldbook_3": {
+    "name": "{name}",
+    "text": "Und jetzt, wo du ihn noch mal siehst?"
+  },
+  "date_yuna_oldbook_4": {
+    "name": "Yuna",
+    "text": "Komisch, das Ende lese ich jetzt ganz anders. Wohl weil du neben mir stehst."
+  },
+  "date_yuna_end": {
+    "name": "{name}",
+    "text": "*Yuna hebt den Kopf und sieht mir tief in die Augen. Ihre schmalen Finger klappen das aufgeschlagene Buch langsam zu und schieben es behutsam an seinen Platz im Regal zurück.*"
+  },
+  "date_yuna_end_b": {
+    "name": "{name}",
+    "text": "*Kurz vor der Glastür der Buchhandlung öffnet Yuna leicht meine Handfläche, drückt mir einen gefalteten Zettel hinein und schließt meine Finger darum.*"
+  },
+  "date_yuna_end_c": {
+    "name": "{name}",
+    "text": "*Auf der Straße vor dem Buchladen falte ich den Zettel auseinander. »Ich habe heute viel mehr geredet als sonst. Lag wohl daran, dass ich vor dir stand.« Das Ende des letzten Buchstabens in blasslavendelfarbener Tinte ist leicht verwischt.*"
+  },
+  "date_dain_1": {
+    "name": "{name}",
+    "text": "*Vor der Sporthalle. Dain, in einer kurzen Trainingsjacke mit tief ins Gesicht gezogener Kappe, winkt schon von Weitem. Die schwarze Bandage um ihr rechtes Knie zieht den Blick auf sich.*"
+  },
+  "date_dain_2": {
+    "name": "Dain",
+    "text": "Hey, ich war heute schon zwanzig Minuten früher da! Du hältst mein Tempo ganz gut mit."
+  },
+  "date_dain_3": {},
+  "date_dain_4": {},
+  "date_dain_compliment_choice": {
+    "name": "{name}",
+    "text": "*Dain tritt einen Schritt näher, tippt kurz an den Schirm ihrer Kappe und wartet auf meine nächsten Worte. Aus dem Ärmel ihres Trainingsanzugs weht frischer Weichspülerduft herüber.*",
+    "choices": [
+      "Die Kappe steht dir.",
+      "Sportkleidung ist einfach total dein Ding.",
+      "Schon wieder Sportkleidung, sogar bei einem Date?",
+      "Zieh dich beim nächsten Date etwas schicker an."
+    ]
+  },
+  "date_dain_pretty_high": {
+    "name": "Dain",
+    "text": "Moment mal, du ziehst mich doch nicht auf, oder? Wenn du mich so direkt ansiehst und das sagst, verschlägt es mir glatt die Sprache. *Dain zieht den Kappenschirm tief herunter, um ihr gerötetes Gesicht zu verstecken.*"
+  },
+  "date_dain_pretty_high_2": {
+    "name": "Dain",
+    "text": "Hey, jag mir keinen Schrecken ein – wirf doch sowas nicht ohne Vorwarnung einfach raus."
+  },
+  "date_dain_pretty_high_3": {
+    "name": "{name}",
+    "text": "Das ist kein leeres Gerede. Es steht dir wirklich."
+  },
+  "date_dain_pretty_high_4": {
+    "name": "Dain",
+    "text": "Wenn du das sagst, während du mich direkt ansiehst, werde ich so verlegen, dass ich mich nicht bewegen kann! *Sogar ihr Ohrläppchen, das unter dem Schirm sichtbar ist, ist leuchtend rot. Dain berührt leicht und lässt dann meinen Ärmel los.*"
+  },
+  "date_dain_pretty_low": {
+    "name": "Dain",
+    "text": "Was, auf einmal so ein Kompliment. Ist mir peinlich, aber es fühlt sich gut an."
+  },
+  "date_dain_bright": {
+    "name": "Dain",
+    "text": "*Dain zieht den Schirm ihrer Kappe noch tiefer, während sie weiter lächelt.* Haha, stimmt, oder? Bequeme Sportsachen stehen mir wohl besser, als mich schick zu machen."
+  },
+  "date_dain_trap_rude": {
+    "name": "Dain",
+    "text": "*Mit einem Schlag ist jedes Lächeln aus ihrem Gesicht verschwunden. Dain zieht sich die Kappe tief ins Gesicht und verschränkt die Arme.* Hey, ich hab mir heute für mein Outfit echt Mühe gegeben, klar? Wenn du so was sagst, kommt man sich richtig blöd vor."
+  },
+  "date_dain_to_arcade": {},
+  "date_dain_arcade": {
+    "name": "{name}",
+    "text": "*Dain und ich stehen nebeneinander vor einem Rhythmusspiel-Automaten tief in der Spielhalle im Zentrum. Die schnell blinkenden Lichter scheinen unter den Schirm von Dains Baseballkappe.*"
+  },
+  "date_dain_arcade_2": {
+    "name": "Dain",
+    "text": "Na, hier gehen wir nicht einfach vorbei. Punktewette! Wer verliert, gibt nachher ein kaltes Getränk aus!"
+  },
+  "date_dain_arcade_2_b": {
+    "name": "{name}",
+    "text": "Selbst auf dem Date bist du erst zufrieden, wenn wieder eine Runde entschieden ist?"
+  },
+  "date_dain_arcade_3": {
+    "name": "Dain",
+    "text": "Natürlich. Was macht der Spaß ohne einen Einsatz? Bleib wachsam!"
+  },
+  "date_dain_arcade_3_b": {
+    "name": "Dain",
+    "text": "Beim Refrain bloß keinen Takt verpassen! *Vor dem Spielautomaten drückt sich Dain dicht an meinen Arm und haut die Tasten herunter. Die Kombo hält bis zum letzten Ton.*"
+  },
+  "date_dain_arcade_3_c": {
+    "name": "Dain",
+    "text": "*Als der Ergebnisbildschirm erscheint, packt mich Dain vor Begeisterung mit beiden Händen an der Schulter und jubelt.* Perfekte Kombo! Hast du gesehen, wie schnell meine Hände waren?"
+  },
+  "date_dain_rhythm": {
+    "name": "Dain",
+    "text": "*Mit geröteten Wangen strahlt sie übers ganze Gesicht und tippt auf die Rangliste ganz oben auf dem Bildschirm.* Schau mal da, der 2. Platz in der ewigen Bestenliste an diesem Automaten!"
+  },
+  "date_dain_rhythm_2": {
+    "name": "{name}",
+    "text": "Echt stark. Deine Reflexe sind der Wahnsinn."
+  },
+  "date_dain_rhythm_3": {
+    "name": "Dain",
+    "text": "Hehe, na klar. Bei einem Spiel für die Hände muss ich mein Knie ja nicht benutzen, da ist selbst Platz eins drin."
+  },
+  "date_dain_knee": {
+    "name": "{name}",
+    "text": "*„Ich muss mein Knie ja nicht benutzen.“ Gleich nach den unbedacht dahingesagten Worten erstirbt Dains Lächeln einen halben Takt verzögert, und ihr Blick senkt sich still auf die schwarze Bandage an ihrem rechten Knie.*"
+  },
+  "date_dain_knee_2": {
+    "name": "Dain",
+    "text": "Oh, warte kurz. Schauen wir uns schnell die neuen Volleyballschuhe da drüben an. *Als wollte sie die unangenehme Stimmung abschütteln, tritt Dain aus der Spielhalle und bleibt vor dem Schaufenster eines Sportladens stehen.*"
+  },
+  "date_dain_shop": {
+    "name": "Dain",
+    "text": "Nein, ich kaufe nichts. Ich schau nur. *Dain tritt nah an die Scheibe und kann den Blick nicht von den schneeweißen Volleyballschuhen unter dem Licht des Regals lösen.*"
+  },
+  "date_dain_shop_2": {
+    "name": "{name}",
+    "text": "Dain?"
+  },
+  "date_dain_shop_2_b": {
+    "name": "Dain",
+    "text": "*Als ich sie rufe, zuckt Dain zusammen und reißt den Kopf zur anderen Seite des Schaufensters.* Ach, gar nichts! Ich hab genug gesehen, los, wir gehen!"
+  },
+  "date_dain_shop_3": {
+    "name": "Dain",
+    "text": "*Dain steckt beide Hände tief in die Taschen des Trainingszippers und geht absichtlich mit langen Schritten voraus.* Hey, warum starrst du einem dauernd so ins Gesicht. Schau nicht."
+  },
+  "date_dain_shop_3_b": {
+    "name": "Dain",
+    "text": "*Obwohl sie absichtlich große Schritte macht, bleibt ihre rechte Fußspitze ständig am Boden hängen. Als sie meinen Blick bemerkt, dreht sie den Kopf ruckartig weg.* Lauf mir nicht umsonst hinterher... und wehe, du fragst, ob alles okay ist! Sonst lasse ich dich echt hier stehen und gehe vor."
+  },
+  "date_dain_end": {
+    "name": "{name}",
+    "text": "*Als ich schweigend an ihre Seite trete und mein Tempo drossle, lacht Dain leise auf. Trotzdem blickt sie vor der Gassenbiegung noch einmal zum Schaufenster zurück.*"
+  },
+  "date_dain_end_b": {
+    "name": "Dain",
+    "text": "Hey, hör mal."
+  },
+  "date_dain_end_c": {
+    "name": "Dain",
+    "text": "Das Date mit dir heute hat echt Spaß gemacht. Du weißt ja, dass leere Sprüche nicht mein Ding sind, oder? *Dain bleibt stehen, lehnt ihre Schulter locker an meine und atmet lang durch.*"
+  },
+  "pre_confess_minsu": {
+    "name": "Minsu",
+    "text": "*Kurz darauf vibriert das Handy in meiner Tasche. Auf dem Display erscheint eine Nachricht von Minsu.* Hey, wenn's geht, triff heute noch eine Entscheidung. Wenn du das bis zur Veranstaltung morgen verschleppst, wächst es dir komplett über den Kopf, klar?"
+  },
+  "pre_confess_minsu_2": {
+    "name": "Minsu",
+    "text": "Red dich nicht verlegen irgendwie heraus, sondern sag heute noch ehrlich, was du fühlst."
+  },
+  "pre_confess_callback": {
+    "name": "{name}",
+    "text": "*Als ich das Display ausschalte, feuchtet Schweiß die Handfläche um das Handy. Auf dem schwarzen Glas spiegelt sich vage mein angespanntes Gesicht.* Damals war es genauso. Genau wie an jenem Tag, als ich das eine Wort nicht rechtzeitig herausbrachte und auf morgen verschob."
+  },
+  "date_seo_role_trap": {
+    "name": "Seoyeon",
+    "text": "*Seoyeons Finger lösen sich langsam vom Taschenriemen.* Ich bin heute nicht als Schülerratspräsidentin hier."
+  },
+  "date_yuna_trap": {
+    "name": "Yuna",
+    "text": "In der Schule fiel es dir also so schwer, mich anzusprechen."
+  },
+  "date_seo_tier_check": {},
+  "date_seo_high_1": {
+    "name": "Seoyeon",
+    "text": "Nein, ich bin auch gerade erst gekommen. Heute müssen wir uns gar nicht an den Plan halten, den ich gemacht habe. Lass uns zuerst dorthin gehen, wo du am liebsten hinwolltest."
+  },
+  "date_seo_high_2": {
+    "name": "Seoyeon",
+    "text": "Den Zeitplan stecke ich ganz unten in die Tasche. Wenn ich am Wochenende mit dir allein unterwegs bin, will ich nicht dauernd auf die Uhr schauen. *Sie lächelt leicht und tritt einen halben Schritt näher an mich heran.*"
+  },
+  "date_seo_tentative_1": {
+    "name": "{name}",
+    "text": "*Den ganzen Parkweg entlang meidet Seoyeon jedes persönliche Thema und spricht nur über die Vorbereitungen für das morgige Schulfest. Nahe der Bank am See bleibt sie stehen.*"
+  },
+  "date_seo_tentative_2": {
+    "name": "Seoyeon",
+    "text": "Tut mir leid, aber heute sollten wir lieber keine große Runde mehr drehen und langsam umkehren. Gehen wir noch gemeinsam bis vor die Schule zurück."
+  },
+  "date_seo_tentative_3": {
+    "name": "{name}",
+    "text": "*Ohne den nächsten geplanten Programmpunkt überhaupt ansprechen zu können, gehe ich mit einem halben Schritt Abstand neben ihr Richtung Schule zurück.*"
+  },
+  "date_yuna_tier_check": {},
+  "date_yuna_high_1": {
+    "name": "Yuna",
+    "text": "Ein bisschen. *Yuna holt zwei silberne Lesezeichen aus ihrer Tasche und legt sie nebeneinander auf den Tisch.* Hilf mir beim Aussuchen, wenn wir im Buchladen sind. Die lege ich in das nächste Buch, das ich mit dir lese."
+  },
+  "date_yuna_high_2": {
+    "name": "Yuna",
+    "text": "Das heißt, wir hören nicht nach heute auf. Nächste Woche treffen wir uns wieder allein. Du kannst es schon in deinen Plan schreiben."
+  },
+  "date_yuna_tentative_1": {
+    "name": "Yuna",
+    "text": "Heute kein anderes privates Thema. Wir reden nur kurz über Bücher und gehen dann."
+  },
+  "date_yuna_tentative_2": {
+    "name": "{name}",
+    "text": "*Das Gespräch geht leise weiter, aber Yuna holt den alten Kurzgeschichtenband, den sie in der Tasche hat, am Ende doch nicht heraus. Als im Becher noch etwa die Hälfte Kaffee ist, sieht Yuna auf ihre Armbanduhr.*"
+  },
+  "date_yuna_tentative_3": {
+    "name": "Yuna",
+    "text": "Für den Abstecher in die Buchhandlung ist mir heute der Kopf zu voll. Lass uns im Café aufbrechen und langsam Richtung Schule zurückspazieren."
+  },
+  "date_dain_tier_check": {},
+  "date_dain_high_1": {
+    "name": "Dain",
+    "text": "Oh, du bist schon früh da! Hey, wenn es heute Spaß macht, mit dir abzuhängen, dann halt dir nächstes Wochenende auch schon frei. Ich hol dich nächste Woche nämlich wieder raus."
+  },
+  "date_dain_high_2": {
+    "name": "Dain",
+    "text": "*Sie holt ein neues Schweißband hervor und legt es mir selbst ums Handgelenk. Ihre warmen Fingerspitzen streifen die Innenseite meines Handgelenks.* So, Partner-Set komplett! Heute toben wir uns den ganzen Tag aus."
+  },
+  "date_dain_tentative_1": {
+    "name": "Dain",
+    "text": "Tut mir leid, heute will ich nicht weit weg. Nur kurz bleiben und dann zurück. Das Knie sollte ich auch etwas schonen."
+  },
+  "date_dain_tentative_2": {
+    "name": "{name}",
+    "text": "*Vor dem Automaten neben der Turnhalle ziehen wir jeder eine Dose und trinken. Dain wirft nicht einmal einen Blick zur Turnhalle und nestelt nur an ihrem Taschenriemen.*"
+  },
+  "date_dain_tentative_3": {
+    "name": "Dain",
+    "text": "*Wir gehen vom Getränkeautomaten weg und schlendern langsam die Gasse an der Schulmauer entlang.* Tut mir leid, bis in die Innenstadt zu laufen ist mir wegen des Knies heute noch etwas zu viel. Aber zusammen ein bisschen frische Luft zu schnappen hilft schon."
+  },
+  "day4_caught_fallout_1": {
+    "name": "{name}",
+    "text": "*Die Entschuldigung, die ich in der Nacht davor am Ende doch nicht abgeschickt habe, steht noch im Eingabefeld des Messengers. Gerade als mein zögernder Daumen auf Senden drücken will, kommt zuerst eine Nachricht von Seoyeon.*"
+  },
+  "day4_caught_fallout_2": {
+    "name": "Seoyeon",
+    "text": "Ich lasse das mit unseren sich überschneidenden Verabredungen von gestern nicht durchgehen, als wäre nichts gewesen. Sag zuerst ehrlich, wen du heute treffen willst."
+  },
+  "day4_caught_fallout_3": {
+    "name": "{name}",
+    "text": "*Die Zahl im Gruppenchat sinkt, doch Yuna schickt keinerlei Antwort. Gleich darauf erscheint eine kurze Nachricht von Dain: „Wenn du mich heute treffen willst, leg zuerst eine klare Uhrzeit fest.“ Ich schlucke trocken und blicke wieder auf die doppelten Termine im Kalender.*"
+  },
+  "day4_caught_fallout_4": {
+    "name": "{name}",
+    "text": "*Ich schicke die die ganze Nacht überarbeitete Entschuldigung ab und trete unruhig auf eine Antwort wartend vor die Haustür.*"
+  },
+  "day4_harem_fallout_1": {
+    "name": "Seoyeon",
+    "text": "*Oben im Gruppenchat erscheint Seoyeons Nachricht.* Nur weil wir es gestern vor Ort weggelacht haben, sind die Termine, die du dir doppelt gelegt hast, noch lange nicht aus der Welt."
+  },
+  "day4_harem_fallout_2": {
+    "name": "Seoyeon",
+    "text": "Ich dränge dich nicht, jetzt sofort eine von uns dreien zu wählen. Aber hör auf, jede von uns so vage wie jetzt hoffen zu lassen."
+  },
+  "day4_harem_fallout_3": {
+    "name": "{name}",
+    "text": "*Sofort schreibt Yuna: „Sag mir meine Uhrzeit auch noch mal ganz klar.“ Darunter setzt Dain hinzu: „Wenn sich die Zeiten überschneiden, sag es jetzt sofort ehrlich.“ Mit offenem Kalender tippe ich mit zitternden Fingerspitzen eine Antwort.*"
+  },
+  "day4_harem_fallout_4": {
+    "name": "{name}",
+    "text": "*Im Gruppenchat antworte ich, dass ich die Uhrzeiten für heute noch einmal ordne und Bescheid gebe. Mit schwerem Gefühl und dem Handy noch in der Hand trete ich vor die Haustür.*"
+  },
+  "date_seo_skip": {},
+  "date_yuna_skip": {},
+  "date_dain_skip": {},
+  "date_seo_neg": {
+    "name": "Seoyeon",
+    "text": "*Auch nachdem die verabredete Zeit vorbei ist, bleibt die Bank vor dem Brunnen kalt und leer. Auf dem Handybildschirm kommt eine kurze Zeile an.* Komm heute nicht zum Treffpunkt. Wir sehen uns in der Schule."
+  },
+  "date_yuna_neg": {
+    "name": "Yuna",
+    "text": "*Als ich Yuna in der Gasse vor dem Café begegne, dreht sie sich sofort um, ohne mich auch nur anzusehen.* Tut mir leid, aber heute will ich dir nicht über den Weg laufen."
+  },
+  "date_dain_neg": {
+    "name": "Dain",
+    "text": "*Vor dem fest geschlossenen Rolltor der Turnhalle schultert Dain mit kalt erstarrtem Gesicht die Balltasche neu.* Heute will ich nicht mit dir zusammen sein. Geh einfach zurück."
+  },
+  "day4_night_start_offcampus": {
+    "name": "{name}",
+    "text": "*Es ist völlig dunkel geworden. Ich nehme mein Handy aus der Tasche und schaue nach Nachrichten.*"
+  }
 }

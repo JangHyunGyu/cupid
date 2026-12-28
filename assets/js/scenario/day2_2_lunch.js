@@ -896,12 +896,14 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_dain_end_n": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "lunch2_dain_end_o"
+        "next": "lunch2_dain_end_o",
+        "routeBeforeRender": true
     },
     "lunch2_dain_end_o": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "lunch2_dain_end_p"
+        "next": "lunch2_dain_end_p",
+        "routeBeforeRender": true
     },
     "lunch2_dain_end_p": {
         "background": "assets/images/background/nurse_room.png",
@@ -971,7 +973,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_dain_end_z": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "lunch2_dain_end_c2"
+        "next": "lunch2_dain_end_c2",
+        "routeBeforeRender": true
     },
     "lunch2_dain_end_c2": {
         "background": "assets/images/background/nurse_room.png",
@@ -989,7 +992,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_dain_end_nurse_short1": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "after2_start"
+        "next": "after2_start",
+        "routeBeforeRender": true
     },
     "lunch2_yuna_1": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
@@ -1115,12 +1119,14 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_yuna_7_seo": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "lunch2_yuna_8_seo"
+        "next": "lunch2_yuna_8_seo",
+        "routeBeforeRender": true
     },
     "lunch2_yuna_8_seo": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "lunch2_yuna_9"
+        "next": "lunch2_yuna_9",
+        "routeBeforeRender": true
     },
     "lunch2_yuna_3_yuna_aff": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
@@ -1195,7 +1201,10 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_yuna_11": {
         "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "lunch2_yuna_13"
+        "next": "lunch2_yuna_13",
+        "setFlags": [
+            "visited_yuna_hideout"
+        ]
     },
     "lunch2_yuna_13": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -1220,7 +1229,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_yuna_17": {
         "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "lunch2_yuna_17_b"
+        "next": "lunch2_yuna_17_b",
+        "routeBeforeRender": true
     },
     "lunch2_yuna_17_b": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -1288,7 +1298,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_yuna_c1_2": {
         "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "lunch2_yuna_c1_3"
+        "next": "lunch2_yuna_c1_3",
+        "routeBeforeRender": true
     },
     "lunch2_yuna_c1_3": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -1363,7 +1374,8 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_yuna_c2_7": {
         "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "lunch2_yuna_c2_8"
+        "next": "lunch2_yuna_c2_8",
+        "routeBeforeRender": true
     },
     "lunch2_yuna_c2_8": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -1378,7 +1390,7 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
     "lunch2_yuna_end": {
         "character": "assets/images/characters/yuna_normal.png",
         "next": "lunch2_dain_end_b",
-        "background": "assets/images/background/yuna_hideout_day.webp"
+        "inheritVisualContext": true
     },
     "lunch2_seo_2_warm": {
         "background": "assets/images/background/top_school.png",

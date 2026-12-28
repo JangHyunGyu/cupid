@@ -27,11 +27,11 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
             },
             {
                 "condition": "chose_yuna_lunch",
-                "next": "night_msg_yuna_1"
+                "next": "night_msg_yuna_route"
             },
             {
                 "condition": "chose_dain_lunch",
-                "next": "night_msg_dain_1"
+                "next": "night_msg_dain_route"
             },
             {
                 "next": "night_hidden_check"
@@ -570,6 +570,28 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "forced_violation_day1_resume": {
         "routeBeforeRender": true,
         "forcedSexualViolationResume": true
+    },
+    "night_msg_yuna_route": {
+        "routeBeforeRender": true,
+        "affinityBranches": [
+            {
+                "char": "Yuna",
+                "minAffinity": 0,
+                "next": "night_msg_yuna_1"
+            }
+        ],
+        "next": "night_hidden_check"
+    },
+    "night_msg_dain_route": {
+        "routeBeforeRender": true,
+        "affinityBranches": [
+            {
+                "char": "Dain",
+                "minAffinity": 0,
+                "next": "night_msg_dain_1"
+            }
+        ],
+        "next": "night_hidden_check"
     }
 };
     for (const scene of Object.values(scenes)) {

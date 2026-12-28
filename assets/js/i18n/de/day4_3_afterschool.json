@@ -1,368 +1,368 @@
 {
-    "confess_seo_low": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon zieht den Dachschlüssel halb aus ihrer Tasche, steckt ihn dann aber wieder weg.* Tut mir leid, lass es uns für heute gut sein lassen. So wie es gerade zwischen uns steht, sollten wir uns nicht noch näher kommen."
-    },
-    "confess_yuna_low": {
-        "name": "Yuna",
-        "text": "*Yuna blickt einen Moment zum Anbau, wo die Dämmerung liegt, und wendet sich dann still ab.* Lass uns heute hier auseinandergehen. So, wie mir gerade zumute ist, fällt es mir schwer, mit dir noch tiefer zu reden."
-    },
-    "confess_dain_low": {
-        "name": "Dain",
-        "text": "*Dain geht auf die dunkle Turnhalle zu, bleibt abrupt stehen und rückt den Riemen der Balltasche zurecht.* Lass uns heute einfach von hier aus reingehen. Wenn wir jetzt noch weiterreden, wird uns beiden nur das Herz schwer."
-    },
-    "confess_seo_1": {},
-    "confess_seo_2": {
-        "name": "Seoyeon",
-        "text": "Wollen wir kurz aufs Dach raufgehen und reden?"
-    },
-    "confess_seo_3": {
-        "name": "{name}",
-        "text": "*Ich folge Seoyeon auf das Schuldach. Unter dem Drahtgeländer verblasst der Sonnenuntergang und die Flutlichter des Feldes gehen eins nach dem anderen an.*"
-    },
-    "confess_seo_3b": {
-        "name": "{name}",
-        "text": "*Als Seoyeon mit einem silbernen Schlüssel aus ihrer Tasche die verschlossene Eisentür zum Dach öffnet, strömt auf einmal der rote Abendwind herein. Unter dem Dachgeländer, das ich zum ersten Mal betrete, liegt der vom Abendrot gefärbte Sportplatz weit vor uns.*"
-    },
-    "confess_seo_4": {
-        "name": "{name}",
-        "text": "*Seoyeon tritt einen halben Schritt vom Geländer zurück und bleibt vor mir stehen. Der Dachschlüsselanhänger in ihrer Hand klirrt leise im Abendwind, und ihr langes Haar streift meine Wange.*"
-    },
-    "confess_seo_4_b": {},
-    "confess_seo_5": {
-        "name": "{name}",
-        "text": "*Ich ziehe die Hand aus der Tasche und atme tief durch. Diesmal laufe ich nicht weg und sehe Seoyeon direkt in die vom Abendrot beschienenen Augen.*"
-    },
-    "confess_seo_choice": {
-        "name": "{name}",
-        "text": "*In der Stille, nah genug, dass sich unser Atem berührt, klirrt nur der Schlüsselbund in Seoyeons Handfläche leise.*",
-        "choices": [
-            "Ihr sagen, dass ich sie mag.",
-            "Noch ein wenig bleiben.",
-            "Ich weiß es selbst noch nicht genau – was denkst du denn, Seoyeon?",
-            "So wie wir zueinanderstehen, wissen wir es doch auch ohne Worte."
-        ]
-    },
-    "confess_seo_yes_1": {
-        "name": "Seoyeon",
-        "text": "*Kaum hört sie meine Worte, weiten sich Seoyeons Augen.* Moment mal. Ich habe mich bei dem, was du gerade gesagt hast, doch nicht verhört, oder? Komm bloß nicht auf die Idee, es jetzt als Scherz abzutun."
-    },
-    "confess_seo_yes_2": {
-        "name": "{name}",
-        "text": "*Ich befeuchte meine trockenen Lippen und trete noch einen halben Schritt näher an Seoyeon heran.*"
-    },
-    "confess_seo_yes_3": {
-        "name": "{name}",
-        "text": "Kein Scherz. Ich mag dich wirklich, Seoyeon. Nicht nur heute – ich will auch in Zukunft an deiner Seite bleiben."
-    },
-    "confess_seo_yes_4": {
-        "name": "{name}",
-        "text": "*Unfähig, gleich ein Wort herauszubringen, beißt sich Seoyeon auf die Unterlippe. Unter ihrem geröteten Hals heben und senken sich ihre Schultern mit heftigen Atemzügen.*"
-    },
-    "confess_seo_yes_5": {
-        "name": "{name}",
-        "text": "Es kam sicher plötzlich, also musst du jetzt nicht sofort antworten."
-    },
-    "confess_seo_yes_6": {
-        "name": "Seoyeon",
-        "text": "Wenn du mir so lieb einen Ausweg lässt, kann ich erst recht an nichts anderes mehr denken."
-    },
-    "confess_seo_yes_7": {
-        "name": "Seoyeon",
-        "text": "Gehen wir noch nicht runter. Lass uns hier noch ein bisschen so stehen bleiben. *Sie zieht sanft am Ende meines Ärmels.*"
-    },
-    "confess_seo_yes_8": {
-        "name": "Seoyeon",
-        "text": "Die Wahrheit ist, seit deinem ersten Tag nach dem Schulwechsel sehe ich nur dich."
-    },
-    "confess_seo_yes_9": {
-        "name": "Seoyeon",
-        "text": "Wo du im Klassenzimmer sitzt, bei wem du lächelst, und sogar, wobei du stiller wirst. Alles."
-    },
-    "confess_seo_yes_10": {
-        "name": "{name}",
-        "text": "Ich hatte keine Ahnung, dass du mich die ganze Zeit so gesehen hast. *Als ich Seoyeons Handrücken umschließe, dreht sie ihre Handfläche herum und drückt meine Hand zurück.*"
-    },
-    "confess_seo_yes_11": {
-        "name": "Seoyeon",
-        "text": "Treffen wir uns morgen Mittag während des Schulfests ganz allein. Ich schließe die Dachtür vorher auf, damit nur du hochkommen kannst."
-    },
-    "confess_seo_yes_11_b": {
-        "name": "{name}",
-        "text": "*Seoyeon lässt das Geländer los und wendet sich der Tür zum Treppenhaus zu.*"
-    },
-    "confess_seo_yes_12": {
-        "name": "Seoyeon",
-        "text": "Fast ein Glück, dass mein Stolz mich davon abgehalten hat, es zuerst zu sagen. Es direkt aus deinem Mund zu hören, lässt mich bis in die Fingerspitzen glühen. *Als sie sich am Treppeneingang umdreht, sind Seoyeons Ohren bis an die Ränder rot.*"
-    },
-    "confess_seo_no_1": {
-        "name": "{name}",
-        "text": "Der Abendwind tut gut – bleiben wir noch einen kleinen Moment hier oben, bevor wir runtergehen."
-    },
-    "confess_seo_no_2": {
-        "name": "{name}",
-        "text": "*Seoyeon sieht einen Moment auf meine Lippen, tritt dann still einen halben Schritt ans Geländer und macht mir Platz.*"
-    },
-    "confess_seo_no_3": {
-        "name": "{name}",
-        "text": "*So nah beieinander, dass sich unsere Schultern fast berühren, schauen wir nebeneinander auf den dunkler werdenden Sportplatz hinab. In der Stille geht unten ein weiteres Flutlicht an.*"
-    },
-    "confess_seo_no_4": {
-        "name": "Seoyeon",
-        "text": "Wenn du morgen Mittag beim Schulfest kurz Zeit findest, komm doch mal aufs Dach hoch."
-    },
-    "confess_seo_no_4_b": {
-        "name": "{name}",
-        "text": "*Während ich Seoyeon die Dachtreppe hinunterfolge, balle ich die Hand in der Tasche fest zusammen und bringe kein einziges Wort heraus.*"
-    },
-    "confess_yuna_1": {
-        "name": "{name}",
-        "text": "*Als an den Café-Schildern entlang der Straße nach und nach orange Lichter angehen, bleibt Yuna stehen und hebt das Kinn leicht zum Anbau der Schule.*"
-    },
-    "confess_yuna_2": {
-        "name": "Yuna",
-        "text": "Bevor wir auseinandergehen, gibt es noch einen letzten Ort, an den ich unbedingt mit dir will."
-    },
-    "confess_yuna_3": {
-        "name": "{name}",
-        "text": "*Der Lesebereich im Anbau, wohin ich Yuna gefolgt bin. Der Sonnenuntergang, der durch das Fenster fällt, setzt sich tief auf die Armlehne des alten Sofas.*"
-    },
-    "confess_yuna_3b": {
-        "name": "{name}",
-        "text": "*Wir biegen um das Ende des kühlen Flurs und treten durch die alte Tür ins Nebengebäude. In die kleine Leseecke, die ich zum ersten Mal betrete, sinkt neben dem Geruch alten Papiers tiefes Abendrot bis auf die Armlehne des Sofas.*"
-    },
-    "confess_yuna_4": {
-        "name": "Yuna",
-        "text": "Komm und setz dich neben mich. Heute müssen wir kein Buch aufschlagen. *Sie lehnt sich aufs Sofa zurück und sieht zu mir auf.*"
-    },
-    "confess_yuna_5": {
-        "name": "{name}",
-        "text": "*Als ich mich neben Yuna setze, gibt das Sofakissen nach, und unsere Schultern berühren sich.*"
-    },
-    "confess_yuna_choice": {
-        "name": "{name}",
-        "text": "*Yuna streicht die geknickte Ecke des Lesezeichens langsam mit dem Daumen glatt und hält meinen Blick, nah genug, dass mein Atem sie erreicht.*",
-        "choices": [
-            "Ihr sagen, dass ich sie mag.",
-            "Die Stimmung hier ist wirklich schön.",
-            "Für mich passt es auch so – fang du doch erst mal an, Yuna.",
-            "Man muss es doch nicht unbedingt aussprechen, um es zu wissen."
-        ]
-    },
-    "confess_yuna_yes_1": {},
-    "confess_yuna_yes_2": {
-        "name": "{name}",
-        "text": "*In dem Augenblick, als ich den Mund öffne, hält Yunas Daumen an der Ecke des Lesezeichens inne.*"
-    },
-    "confess_yuna_yes_3": {
-        "name": "{name}",
-        "text": "Yuna, ich mag dich. Wenn wir zu zweit sind, muss ich mich nicht verstellen oder hinunterschlucken, was ich sagen will. An deiner Seite habe ich mich am wohlsten und besten gefühlt."
-    },
-    "confess_yuna_yes_3_b": {},
-    "confess_yuna_yes_4": {
-        "name": "{name}",
-        "text": "*Yuna legt das Lesezeichen aus ihrer Hand lautlos auf den Sofasitz.*"
-    },
-    "confess_yuna_yes_5": {
-        "name": "{name}",
-        "text": "Auch wenn unser Date heute vorbei ist – morgen und übermorgen möchte ich weiter an deiner Seite sein."
-    },
-    "confess_yuna_yes_6": {
-        "name": "{name}",
-        "text": "Ich will dich nicht unter Druck setzen. Du musst nicht sofort antworten."
-    },
-    "confess_yuna_yes_6_b": {
-        "name": "{name}",
-        "text": "*Mit einem leisen Rascheln des Sofastoffs richtet Yuna sich auf und rückt eine Handbreit näher an mich heran.*"
-    },
-    "confess_yuna_yes_7": {
-        "name": "{name}",
-        "text": "*Auf dem Sofa im Abendlicht suchen Yunas Fingerspitzen statt des Lesezeichens den Saum meines Ärmels.*"
-    },
-    "confess_yuna_yes_8": {
-        "name": "{name}",
-        "text": "*Mit schräg zu den Regalen gesenktem Blick umklammert Yuna fest den Saum meines Hemdsärmels.*"
-    },
-    "confess_yuna_yes_8_b": {},
-    "confess_yuna_yes_8_c": {
-        "name": "Yuna",
-        "text": "Versprich es mir. Wenn du vor meinen Augen verschwinden solltest, sagst du es mir vorher."
-    },
-    "confess_yuna_yes_9": {
-        "name": "Yuna",
-        "text": "Lass mich nicht ohne Abschied allein. Ich will dich auch nicht verlieren."
-    },
-    "confess_yuna_yes_9_b": {
-        "name": "{name}",
-        "text": "*Yunas Griff um meinen Ärmel wird noch fester, und ich lege die andere Hand leise um ihren schmalen Handrücken.*"
-    },
-    "confess_yuna_no_1": {
-        "name": "{name}",
-        "text": "Das Abendlicht ist warm, und hier ist die Stimmung wirklich schön."
-    },
-    "confess_yuna_no_2": {
-        "name": "{name}",
-        "text": "*Wortlos schiebt Yuna das Lesezeichen tief zwischen die geschlossenen Buchseiten und zieht leicht das Kinn ein.*"
-    },
-    "confess_yuna_no_3": {
-        "name": "{name}",
-        "text": "Yuna, hast du das Buch auf deinem Schoß noch nicht zu Ende gelesen? *Yuna öffnet die Seiten nicht, sondern fährt nur mit ihrem Finger über die Titelbuchstaben auf dem Umschlag.*"
-    },
-    "confess_yuna_no_4": {
-        "name": "Yuna",
-        "text": "Ja. Das wichtigste Ende hab ich noch nicht gesehen."
-    },
-    "confess_yuna_no_4_b": {
-        "name": "{name}",
-        "text": "*Als ich aufstehe und mich an der Tür noch einmal umdrehe, folgen mir Yunas dunkelrote Augen still über das geschlossene Buch hinweg.*"
-    },
-    "confess_dain_1": {
-        "name": "{name}",
-        "text": "*Als die Sonne sinkt und die Schatten am Straßenrand länger werden, schlägt Dain den Weg zum Hintertor der Schule ein und geht voraus.*"
-    },
-    "confess_dain_2": {
-        "name": "Dain",
-        "text": "Bevor wir nach Hause gehen, lass uns noch an genau einem letzten Ort vorbeischauen."
-    },
-    "confess_dain_3": {
-        "name": "{name}",
-        "text": "*Ich folge Dain in die leere Turnhalle an diesem Wochenendabend. Unter der hohen Decke brennen nur die Zusatzlichter am Rand des Spielfelds, schwach.*"
-    },
-    "confess_dain_3b": {
-        "name": "{name}",
-        "text": "*Ich folge Dain in die am Wochenende abends völlig leere Sporthalle.*"
-    },
-    "confess_dain_4": {
-        "name": "Dain",
-        "text": "Ich bin um die Uhrzeit nicht zum Trainieren hergekommen. Aber darf ich wenigstens einen Ball festhalten? Mit leeren Händen vor dir zu stehen lässt meine Fingerspitzen zittern. *Sie drückt einen Volleyball fest an ihre Brust.*"
-    },
-    "confess_dain_5": {},
-    "confess_dain_choice": {
-        "name": "{name}",
-        "text": "*Als das Schweigen länger wird, werden Dains Fingerknöchel weiß, während sie den Volleyball fest an ihre Brust drückt.*",
-        "choices": [
-            "Ihr sagen, dass ich sie mag.",
-            "Wollen wir noch etwas auf der Bank sitzen?",
-            "Wenn ich anfange, ist es doch langweilig. Sag zuerst, was du denkst.",
-            "So wie wir zueinanderstehen, wissen wir es doch auch ohne Worte."
-        ]
-    },
-    "confess_dain_yes_1": {
-        "name": "{name}",
-        "text": "*Als ich Dains Namen rufe, kommt die erste Silbe an der Wand der leeren Turnhalle als tiefer, klarer Hall zurück.*"
-    },
-    "confess_dain_yes_2": {},
-    "confess_dain_yes_3": {
-        "name": "{name}",
-        "text": "Dain. Bevor wir uns heute trennen, muss ich dir unbedingt etwas sagen."
-    },
-    "confess_dain_yes_3_b": {
-        "name": "{name}",
-        "text": "Ich mag dich. Nicht nur so ein Wochenend-Date wie heute. Ich will auch danach weiter neben dir gehen."
-    },
-    "confess_dain_yes_4": {
-        "name": "{name}",
-        "text": "*Dain legt den Volleyball, den sie fest an die Brust gedrückt hat, langsam auf den Holzboden.*"
-    },
-    "confess_dain_yes_5": {},
-    "confess_dain_yes_6": {
-        "name": "{name}",
-        "text": "Wenn deine Gefühle gerade durcheinander sind, musst du nicht sofort antworten. Ich wollte dir nur erst einmal sagen, was ich empfinde."
-    },
-    "confess_dain_yes_7": {
-        "name": "{name}",
-        "text": "*Unter dem orangen Licht der stillen Turnhalle spüre ich Dains Nähe und ihren warmen Atem ganz unmittelbar.*"
-    },
-    "confess_dain_yes_8": {
-        "name": "Dain",
-        "text": "Ach, was soll ich tun. Ich möchte dir eine gute Antwort geben, aber schau mir jetzt nicht in die Augen! *Dain steht auf der weißen Linienmarkierung und bedeckt ihr leuchtend rotes Gesicht mit beiden Handflächen.*"
-    },
-    "confess_dain_yes_8_b": {
-        "name": "{name}",
-        "text": "*Der Volleyball auf dem Boden stößt an meinen Hallenschuh und rollt zur Seite, aber Dain denkt nicht einmal daran, ihm nachzugehen.*"
-    },
-    "confess_dain_yes_9": {
-        "name": "Dain",
-        "text": "Warte kurz. Mir stockt der Atem, ich kann keinen klaren Gedanken fassen."
-    },
-    "confess_dain_yes_9_b": {
-        "name": "Dain",
-        "text": "Ich muss vor Glück lachen, warum brennen mir dann auch noch die Augenwinkel? *Sie sieht mich lachend durch ihre Finger an und wischt sich mit dem Handrücken über die Augen.*"
-    },
-    "confess_dain_yes_10": {
-        "name": "Dain",
-        "text": "Ich mag dich auch. Seit du mich an deinem ersten Tag hier im Klassenzimmer angelächelt hast, gehst du mir nicht mehr aus dem Kopf. Ab heute sind wir richtig zusammen, oder?"
-    },
-    "confess_dain_yes_10_b": {
-        "name": "Dain",
-        "text": "*Statt den Ball vom Boden aufzuheben, packt sie einmal fest mein Hemd, lässt wieder los und lächelt mich mit zu schmalen Halbmonden geschlossenen Augen strahlend an.* Bleib morgen beim Schulfest auch unbedingt an meiner Seite."
-    },
-    "confess_dain_no_1": {
-        "name": "{name}",
-        "text": "Wir sind weit gelaufen. Wollen wir uns da noch ein bisschen auf die Bank setzen und dann gehen?"
-    },
-    "confess_dain_no_2": {
-        "name": "{name}",
-        "text": "*Ich setze mich neben Dain auf die Bank in der Ecke des Spielfelds. Das Geständnis, das mir bis zum Hals stand, kommt am Ende nicht über die Lippen.*"
-    },
-    "confess_dain_no_3": {
-        "name": "{name}",
-        "text": "*Im Sitzen lässt Dain den Volleyball zweimal auf dem Boden aufprellen. Beim dritten Mal entgleitet er ihrer Hand und rollt in eine dunkle Ecke außerhalb des Feldes.*"
-    },
-    "confess_dain_no_4": {
-        "name": "Dain",
-        "text": "Wenn wir das nächste Mal allein hier sind, sag mir unbedingt das, was du gerade heruntergeschluckt hast."
-    },
-    "confess_dain_no_4_b": {
-        "name": "{name}",
-        "text": "*Mit gesenktem Kopf reißt Dain den Klettverschluss der Handgelenkbandage lang auf.*"
-    },
-    "confess_seo_yes_mid_1": {
-        "name": "Seoyeon",
-        "text": "*Sie atmet kurz durch und stützt sich auf das Dachgeländer.* So plötzlich wie du das gesagt hast, war mein Kopf kurz leer. ...Mir ist das auch überhaupt nicht unrecht."
-    },
-    "confess_seo_yes_low_1": {
-        "name": "Seoyeon",
-        "text": "*Sie steckt den Dachschlüssel still tief in ihre Tasche.* Lassen wir es für heute dabei. Was du gerade gesagt hast, kann mein Herz noch nicht annehmen."
-    },
-    "confess_yuna_yes_mid_1": {
-        "name": "Yuna",
-        "text": "*Sie dreht den Kopf leicht zur Seite, als wollte sie ihre geröteten Wangen hinter dem Pony verbergen.* Wenn du das so plötzlich sagst, bekomme ich nicht gleich eine Antwort heraus. ...Aber verschwinde bloß nicht von meiner Seite. Mir ist es nämlich auch nicht unangenehm."
-    },
-    "confess_yuna_yes_low_1": {
-        "name": "Yuna",
-        "text": "*Sie schiebt das Lesezeichen tief zwischen die Seiten des Buchs auf ihrem Schoß.* Tut mir leid. Heute kann ich diese Gefühle von dir nicht annehmen."
-    },
-    "confess_dain_yes_mid_1": {
-        "name": "Dain",
-        "text": "*Überrumpelt schlägt sie die Hände vors Gesicht und lässt sie wieder sinken.* Warte mal, wie kannst du mich so überfallen, ohne mir Zeit zum Sortieren zu lassen! ...Schon gut, ich mag dich auch. Aber dafür läufst du mir ab jetzt nie mehr weg, abgemacht?"
-    },
-    "confess_dain_yes_low_1": {
-        "name": "Dain",
-        "text": "*Mit erstarrter Miene stößt Dain mit der Schuhspitze leicht gegen den Boden.* Das nehme ich noch nicht an. Geh für heute."
-    },
-    "confess_seo_yes_neg": {
-        "name": "Seoyeon",
-        "text": "*Mit kaltem Blick steckt Seoyeon den Schlüssel in die Tasche.* So weit sind wir gerade nicht, dass wir uns so ein Geständnis sagen."
-    },
-    "confess_yuna_yes_neg": {
-        "name": "Yuna",
-        "text": "*Yuna schiebt das Lesezeichen kalt zwischen die Seiten.* Das eben hab ich nicht gehört. Ich nehme es nicht an."
-    },
-    "confess_dain_yes_neg": {
-        "name": "Dain",
-        "text": "*Dain weicht mit erstarrtem Gesicht einen Schritt zurück.* Tut mir leid, aber das will ich jetzt gerade nicht von dir hören."
-    },
-    "confess_seo_no_evade": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon nimmt die Hand vom Geländer und tritt einen Schritt zurück.* Wälz das nicht so auf mich ab. Wenn du es nicht sagen willst, musst du dich nicht zwingen. Bis morgen bei der Veranstaltung."
-    },
-    "confess_yuna_no_evade": {
-        "name": "Yuna",
-        "text": "*Yuna schiebt das Lesezeichen tief ins Buch.* Wenn du es nicht aussprichst, weiß ich gar nichts. Lass uns für heute Schluss machen."
-    },
-    "confess_dain_no_evade": {
-        "name": "Dain",
-        "text": "*Dains Miene kühlt augenblicklich ab.* Hey, wenn du das als Spaß abtun willst, sag lieber gar nichts. ...Ich gehe heute einfach schon mal vor."
-    }
+  "confess_seo_low": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon zieht den Dachschlüssel halb aus ihrer Tasche, steckt ihn dann aber wieder weg.* Tut mir leid, lass es uns für heute gut sein lassen. So wie es gerade zwischen uns steht, sollten wir uns nicht noch näher kommen."
+  },
+  "confess_yuna_low": {
+    "name": "Yuna",
+    "text": "*Yuna blickt einen Moment zum Anbau, wo die Dämmerung liegt, und wendet sich dann still ab.* Lass uns heute hier auseinandergehen. So, wie mir gerade zumute ist, fällt es mir schwer, mit dir noch tiefer zu reden."
+  },
+  "confess_dain_low": {
+    "name": "Dain",
+    "text": "*Dain geht auf die dunkle Turnhalle zu, bleibt abrupt stehen und rückt den Riemen der Balltasche zurecht.* Lass uns heute einfach von hier aus reingehen. Wenn wir jetzt noch weiterreden, wird uns beiden nur das Herz schwer."
+  },
+  "confess_seo_1": {},
+  "confess_seo_2": {
+    "name": "Seoyeon",
+    "text": "Wollen wir kurz aufs Dach raufgehen und reden?"
+  },
+  "confess_seo_3": {
+    "name": "{name}",
+    "text": "*Ich folge Seoyeon auf das Schuldach. Unter dem Drahtgeländer verblasst der Sonnenuntergang und die Flutlichter des Feldes gehen eins nach dem anderen an.*"
+  },
+  "confess_seo_3b": {
+    "name": "{name}",
+    "text": "*Als Seoyeon mit einem silbernen Schlüssel aus ihrer Tasche die verschlossene Eisentür zum Dach öffnet, strömt auf einmal der rote Abendwind herein. Unter dem Dachgeländer, das ich zum ersten Mal betrete, liegt der vom Abendrot gefärbte Sportplatz weit vor uns.*"
+  },
+  "confess_seo_4": {
+    "name": "{name}",
+    "text": "*Seoyeon tritt einen halben Schritt vom Geländer zurück und bleibt vor mir stehen. Der Dachschlüsselanhänger in ihrer Hand klirrt leise im Abendwind, und ihr langes Haar streift meine Wange.*"
+  },
+  "confess_seo_4_b": {},
+  "confess_seo_5": {
+    "name": "{name}",
+    "text": "*Ich ziehe die Hand aus der Tasche und atme tief durch. Diesmal laufe ich nicht weg und sehe Seoyeon direkt in die vom Abendrot beschienenen Augen.*"
+  },
+  "confess_seo_choice": {
+    "name": "{name}",
+    "text": "*In der Stille, nah genug, dass sich unser Atem berührt, klirrt nur der Schlüsselbund in Seoyeons Handfläche leise.*",
+    "choices": [
+      "Ihr sagen, dass ich sie mag.",
+      "Noch ein wenig bleiben.",
+      "Ich weiß es selbst noch nicht genau – was denkst du denn, Seoyeon?",
+      "So wie wir zueinanderstehen, wissen wir es doch auch ohne Worte."
+    ]
+  },
+  "confess_seo_yes_1": {
+    "name": "Seoyeon",
+    "text": "*Kaum hört sie meine Worte, weiten sich Seoyeons Augen.* Moment mal. Ich habe mich bei dem, was du gerade gesagt hast, doch nicht verhört, oder? Komm bloß nicht auf die Idee, es jetzt als Scherz abzutun."
+  },
+  "confess_seo_yes_2": {
+    "name": "{name}",
+    "text": "*Ich befeuchte meine trockenen Lippen und trete noch einen halben Schritt näher an Seoyeon heran.*"
+  },
+  "confess_seo_yes_3": {
+    "name": "{name}",
+    "text": "Kein Scherz. Ich mag dich wirklich, Seoyeon. Nicht nur heute – ich will auch in Zukunft an deiner Seite bleiben."
+  },
+  "confess_seo_yes_4": {
+    "name": "{name}",
+    "text": "*Unfähig, gleich ein Wort herauszubringen, beißt sich Seoyeon auf die Unterlippe. Unter ihrem geröteten Hals heben und senken sich ihre Schultern mit heftigen Atemzügen.*"
+  },
+  "confess_seo_yes_5": {
+    "name": "{name}",
+    "text": "Es kam sicher plötzlich, also musst du jetzt nicht sofort antworten."
+  },
+  "confess_seo_yes_6": {
+    "name": "Seoyeon",
+    "text": "Wenn du mir so lieb einen Ausweg lässt, kann ich erst recht an nichts anderes mehr denken."
+  },
+  "confess_seo_yes_7": {
+    "name": "Seoyeon",
+    "text": "Gehen wir noch nicht runter. Lass uns hier noch ein bisschen so stehen bleiben. *Sie zieht sanft am Ende meines Ärmels.*"
+  },
+  "confess_seo_yes_8": {
+    "name": "Seoyeon",
+    "text": "Die Wahrheit ist, seit deinem ersten Tag nach dem Schulwechsel sehe ich nur dich."
+  },
+  "confess_seo_yes_9": {
+    "name": "Seoyeon",
+    "text": "Wo du im Klassenzimmer sitzt, bei wem du lächelst, und sogar, wobei du stiller wirst. Alles."
+  },
+  "confess_seo_yes_10": {
+    "name": "{name}",
+    "text": "Ich hatte keine Ahnung, dass du mich die ganze Zeit so gesehen hast. *Als ich Seoyeons Handrücken umschließe, dreht sie ihre Handfläche herum und drückt meine Hand zurück.*"
+  },
+  "confess_seo_yes_11": {
+    "name": "Seoyeon",
+    "text": "Treffen wir uns morgen Mittag während des Schulfests ganz allein. Ich schließe die Dachtür vorher auf, damit nur du hochkommen kannst."
+  },
+  "confess_seo_yes_11_b": {
+    "name": "{name}",
+    "text": "*Seoyeon lässt das Geländer los und wendet sich der Tür zum Treppenhaus zu.*"
+  },
+  "confess_seo_yes_12": {
+    "name": "Seoyeon",
+    "text": "Fast ein Glück, dass mein Stolz mich davon abgehalten hat, es zuerst zu sagen. Es direkt aus deinem Mund zu hören, lässt mich bis in die Fingerspitzen glühen. *Als sie sich am Treppeneingang umdreht, sind Seoyeons Ohren bis an die Ränder rot.*"
+  },
+  "confess_seo_no_1": {
+    "name": "{name}",
+    "text": "Der Abendwind tut gut – bleiben wir noch einen kleinen Moment hier oben, bevor wir runtergehen."
+  },
+  "confess_seo_no_2": {
+    "name": "{name}",
+    "text": "*Seoyeon sieht einen Moment auf meine Lippen, tritt dann still einen halben Schritt ans Geländer und macht mir Platz.*"
+  },
+  "confess_seo_no_3": {
+    "name": "{name}",
+    "text": "*So nah beieinander, dass sich unsere Schultern fast berühren, schauen wir nebeneinander auf den dunkler werdenden Sportplatz hinab. In der Stille geht unten ein weiteres Flutlicht an.*"
+  },
+  "confess_seo_no_4": {
+    "name": "Seoyeon",
+    "text": "Wenn du morgen Mittag beim Schulfest kurz Zeit findest, komm doch mal aufs Dach hoch."
+  },
+  "confess_seo_no_4_b": {
+    "name": "{name}",
+    "text": "*Während ich Seoyeon die Dachtreppe hinunterfolge, balle ich die Hand in der Tasche fest zusammen und bringe kein einziges Wort heraus.*"
+  },
+  "confess_yuna_1": {
+    "name": "{name}",
+    "text": "*Als an den Café-Schildern entlang der Straße nach und nach orange Lichter angehen, bleibt Yuna stehen und hebt das Kinn leicht zum Anbau der Schule.*"
+  },
+  "confess_yuna_2": {
+    "name": "Yuna",
+    "text": "Bevor wir auseinandergehen, gibt es noch einen letzten Ort, an den ich unbedingt mit dir will."
+  },
+  "confess_yuna_3": {
+    "name": "{name}",
+    "text": "*Der Lesebereich im Anbau, wohin ich Yuna gefolgt bin. Der Sonnenuntergang, der durch das Fenster fällt, setzt sich tief auf die Armlehne des alten Sofas.*"
+  },
+  "confess_yuna_3b": {
+    "name": "{name}",
+    "text": "*Am Ende des kühlen Flurs trete ich durch die alte Tür des Anbaus. In diesem inzwischen vertrauten Leseraum fällt das Abendlicht auf das Sofa, begleitet vom Duft alten Papiers.*"
+  },
+  "confess_yuna_4": {
+    "name": "Yuna",
+    "text": "Komm und setz dich neben mich. Heute müssen wir kein Buch aufschlagen. *Sie lehnt sich aufs Sofa zurück und sieht zu mir auf.*"
+  },
+  "confess_yuna_5": {
+    "name": "{name}",
+    "text": "*Als ich mich neben Yuna setze, gibt das Sofakissen nach, und unsere Schultern berühren sich.*"
+  },
+  "confess_yuna_choice": {
+    "name": "{name}",
+    "text": "*Yuna streicht die geknickte Ecke des Lesezeichens langsam mit dem Daumen glatt und hält meinen Blick, nah genug, dass mein Atem sie erreicht.*",
+    "choices": [
+      "Ihr sagen, dass ich sie mag.",
+      "Die Stimmung hier ist wirklich schön.",
+      "Für mich passt es auch so – fang du doch erst mal an, Yuna.",
+      "Man muss es doch nicht unbedingt aussprechen, um es zu wissen."
+    ]
+  },
+  "confess_yuna_yes_1": {},
+  "confess_yuna_yes_2": {
+    "name": "{name}",
+    "text": "*In dem Augenblick, als ich den Mund öffne, hält Yunas Daumen an der Ecke des Lesezeichens inne.*"
+  },
+  "confess_yuna_yes_3": {
+    "name": "{name}",
+    "text": "Yuna, ich mag dich. Wenn wir zu zweit sind, muss ich mich nicht verstellen oder hinunterschlucken, was ich sagen will. An deiner Seite habe ich mich am wohlsten und besten gefühlt."
+  },
+  "confess_yuna_yes_3_b": {},
+  "confess_yuna_yes_4": {
+    "name": "{name}",
+    "text": "*Yuna legt das Lesezeichen aus ihrer Hand lautlos auf den Sofasitz.*"
+  },
+  "confess_yuna_yes_5": {
+    "name": "{name}",
+    "text": "Auch wenn unser Date heute vorbei ist – morgen und übermorgen möchte ich weiter an deiner Seite sein."
+  },
+  "confess_yuna_yes_6": {
+    "name": "{name}",
+    "text": "Ich will dich nicht unter Druck setzen. Du musst nicht sofort antworten."
+  },
+  "confess_yuna_yes_6_b": {
+    "name": "{name}",
+    "text": "*Mit einem leisen Rascheln des Sofastoffs richtet Yuna sich auf und rückt eine Handbreit näher an mich heran.*"
+  },
+  "confess_yuna_yes_7": {
+    "name": "{name}",
+    "text": "*Auf dem Sofa im Abendlicht suchen Yunas Fingerspitzen statt des Lesezeichens den Saum meines Ärmels.*"
+  },
+  "confess_yuna_yes_8": {
+    "name": "{name}",
+    "text": "*Mit schräg zu den Regalen gesenktem Blick umklammert Yuna fest den Saum meines Hemdsärmels.*"
+  },
+  "confess_yuna_yes_8_b": {},
+  "confess_yuna_yes_8_c": {
+    "name": "Yuna",
+    "text": "Versprich es mir. Wenn du vor meinen Augen verschwinden solltest, sagst du es mir vorher."
+  },
+  "confess_yuna_yes_9": {
+    "name": "Yuna",
+    "text": "Lass mich nicht ohne Abschied allein. Ich will dich auch nicht verlieren."
+  },
+  "confess_yuna_yes_9_b": {
+    "name": "{name}",
+    "text": "*Yunas Griff um meinen Ärmel wird noch fester, und ich lege die andere Hand leise um ihren schmalen Handrücken.*"
+  },
+  "confess_yuna_no_1": {
+    "name": "{name}",
+    "text": "Das Abendlicht ist warm, und hier ist die Stimmung wirklich schön."
+  },
+  "confess_yuna_no_2": {
+    "name": "{name}",
+    "text": "*Wortlos schiebt Yuna das Lesezeichen tief zwischen die geschlossenen Buchseiten und zieht leicht das Kinn ein.*"
+  },
+  "confess_yuna_no_3": {
+    "name": "{name}",
+    "text": "Yuna, hast du das Buch auf deinem Schoß noch nicht zu Ende gelesen? *Yuna öffnet die Seiten nicht, sondern fährt nur mit ihrem Finger über die Titelbuchstaben auf dem Umschlag.*"
+  },
+  "confess_yuna_no_4": {
+    "name": "Yuna",
+    "text": "Ja. Das wichtigste Ende hab ich noch nicht gesehen."
+  },
+  "confess_yuna_no_4_b": {
+    "name": "{name}",
+    "text": "*Als ich aufstehe und mich an der Tür noch einmal umdrehe, folgen mir Yunas dunkelrote Augen still über das geschlossene Buch hinweg.*"
+  },
+  "confess_dain_1": {
+    "name": "{name}",
+    "text": "*Als die Sonne sinkt und die Schatten am Straßenrand länger werden, schlägt Dain den Weg zum Hintertor der Schule ein und geht voraus.*"
+  },
+  "confess_dain_2": {
+    "name": "Dain",
+    "text": "Bevor wir nach Hause gehen, lass uns noch an genau einem letzten Ort vorbeischauen."
+  },
+  "confess_dain_3": {
+    "name": "{name}",
+    "text": "*Ich folge Dain in die leere Turnhalle an diesem Wochenendabend. Unter der hohen Decke brennen nur die Zusatzlichter am Rand des Spielfelds, schwach.*"
+  },
+  "confess_dain_3b": {
+    "name": "{name}",
+    "text": "*Ich folge Dain in die am Wochenende abends völlig leere Sporthalle.*"
+  },
+  "confess_dain_4": {
+    "name": "Dain",
+    "text": "Ich bin um die Uhrzeit nicht zum Trainieren hergekommen. Aber darf ich wenigstens einen Ball festhalten? Mit leeren Händen vor dir zu stehen lässt meine Fingerspitzen zittern. *Sie drückt einen Volleyball fest an ihre Brust.*"
+  },
+  "confess_dain_5": {},
+  "confess_dain_choice": {
+    "name": "{name}",
+    "text": "*Als das Schweigen länger wird, werden Dains Fingerknöchel weiß, während sie den Volleyball fest an ihre Brust drückt.*",
+    "choices": [
+      "Ihr sagen, dass ich sie mag.",
+      "Wollen wir noch etwas auf der Bank sitzen?",
+      "Wenn ich anfange, ist es doch langweilig. Sag zuerst, was du denkst.",
+      "So wie wir zueinanderstehen, wissen wir es doch auch ohne Worte."
+    ]
+  },
+  "confess_dain_yes_1": {
+    "name": "{name}",
+    "text": "*Als ich Dains Namen rufe, kommt die erste Silbe an der Wand der leeren Turnhalle als tiefer, klarer Hall zurück.*"
+  },
+  "confess_dain_yes_2": {},
+  "confess_dain_yes_3": {
+    "name": "{name}",
+    "text": "Dain. Bevor wir uns heute trennen, muss ich dir unbedingt etwas sagen."
+  },
+  "confess_dain_yes_3_b": {
+    "name": "{name}",
+    "text": "Ich mag dich. Nicht nur so ein Wochenend-Date wie heute. Ich will auch danach weiter neben dir gehen."
+  },
+  "confess_dain_yes_4": {
+    "name": "{name}",
+    "text": "*Dain legt den Volleyball, den sie fest an die Brust gedrückt hat, langsam auf den Holzboden.*"
+  },
+  "confess_dain_yes_5": {},
+  "confess_dain_yes_6": {
+    "name": "{name}",
+    "text": "Wenn deine Gefühle gerade durcheinander sind, musst du nicht sofort antworten. Ich wollte dir nur erst einmal sagen, was ich empfinde."
+  },
+  "confess_dain_yes_7": {
+    "name": "{name}",
+    "text": "*Unter dem orangen Licht der stillen Turnhalle spüre ich Dains Nähe und ihren warmen Atem ganz unmittelbar.*"
+  },
+  "confess_dain_yes_8": {
+    "name": "Dain",
+    "text": "Ach, was soll ich tun. Ich möchte dir eine gute Antwort geben, aber schau mir jetzt nicht in die Augen! *Dain steht auf der weißen Linienmarkierung und bedeckt ihr leuchtend rotes Gesicht mit beiden Handflächen.*"
+  },
+  "confess_dain_yes_8_b": {
+    "name": "{name}",
+    "text": "*Der Volleyball auf dem Boden stößt an meinen Hallenschuh und rollt zur Seite, aber Dain denkt nicht einmal daran, ihm nachzugehen.*"
+  },
+  "confess_dain_yes_9": {
+    "name": "Dain",
+    "text": "Warte kurz. Mir stockt der Atem, ich kann keinen klaren Gedanken fassen."
+  },
+  "confess_dain_yes_9_b": {
+    "name": "Dain",
+    "text": "Ich muss vor Glück lachen, warum brennen mir dann auch noch die Augenwinkel? *Sie sieht mich lachend durch ihre Finger an und wischt sich mit dem Handrücken über die Augen.*"
+  },
+  "confess_dain_yes_10": {
+    "name": "Dain",
+    "text": "Ich mag dich auch. Seit du mich an deinem ersten Tag hier im Klassenzimmer angelächelt hast, gehst du mir nicht mehr aus dem Kopf. Ab heute sind wir richtig zusammen, oder?"
+  },
+  "confess_dain_yes_10_b": {
+    "name": "Dain",
+    "text": "*Statt den Ball vom Boden aufzuheben, packt sie einmal fest mein Hemd, lässt wieder los und lächelt mich mit zu schmalen Halbmonden geschlossenen Augen strahlend an.* Bleib morgen beim Schulfest auch unbedingt an meiner Seite."
+  },
+  "confess_dain_no_1": {
+    "name": "{name}",
+    "text": "Wir sind weit gelaufen. Wollen wir uns da noch ein bisschen auf die Bank setzen und dann gehen?"
+  },
+  "confess_dain_no_2": {
+    "name": "{name}",
+    "text": "*Ich setze mich neben Dain auf die Bank in der Ecke des Spielfelds. Das Geständnis, das mir bis zum Hals stand, kommt am Ende nicht über die Lippen.*"
+  },
+  "confess_dain_no_3": {
+    "name": "{name}",
+    "text": "*Im Sitzen lässt Dain den Volleyball zweimal auf dem Boden aufprellen. Beim dritten Mal entgleitet er ihrer Hand und rollt in eine dunkle Ecke außerhalb des Feldes.*"
+  },
+  "confess_dain_no_4": {
+    "name": "Dain",
+    "text": "Wenn wir das nächste Mal allein hier sind, sag mir unbedingt das, was du gerade heruntergeschluckt hast."
+  },
+  "confess_dain_no_4_b": {
+    "name": "{name}",
+    "text": "*Mit gesenktem Kopf reißt Dain den Klettverschluss der Handgelenkbandage lang auf.*"
+  },
+  "confess_seo_yes_mid_1": {
+    "name": "Seoyeon",
+    "text": "*Sie atmet kurz durch und stützt sich auf das Dachgeländer.* So plötzlich wie du das gesagt hast, war mein Kopf kurz leer. ...Mir ist das auch überhaupt nicht unrecht."
+  },
+  "confess_seo_yes_low_1": {
+    "name": "Seoyeon",
+    "text": "*Sie steckt den Dachschlüssel still tief in ihre Tasche.* Lassen wir es für heute dabei. Was du gerade gesagt hast, kann mein Herz noch nicht annehmen."
+  },
+  "confess_yuna_yes_mid_1": {
+    "name": "Yuna",
+    "text": "*Sie dreht den Kopf leicht zur Seite, als wollte sie ihre geröteten Wangen hinter dem Pony verbergen.* Wenn du das so plötzlich sagst, bekomme ich nicht gleich eine Antwort heraus. ...Aber verschwinde bloß nicht von meiner Seite. Mir ist es nämlich auch nicht unangenehm."
+  },
+  "confess_yuna_yes_low_1": {
+    "name": "Yuna",
+    "text": "*Sie schiebt das Lesezeichen tief zwischen die Seiten des Buchs auf ihrem Schoß.* Tut mir leid. Heute kann ich diese Gefühle von dir nicht annehmen."
+  },
+  "confess_dain_yes_mid_1": {
+    "name": "Dain",
+    "text": "*Überrumpelt schlägt sie die Hände vors Gesicht und lässt sie wieder sinken.* Warte mal, wie kannst du mich so überfallen, ohne mir Zeit zum Sortieren zu lassen! ...Schon gut, ich mag dich auch. Aber dafür läufst du mir ab jetzt nie mehr weg, abgemacht?"
+  },
+  "confess_dain_yes_low_1": {
+    "name": "Dain",
+    "text": "*Mit erstarrter Miene stößt Dain mit der Schuhspitze leicht gegen den Boden.* Das nehme ich noch nicht an. Geh für heute."
+  },
+  "confess_seo_yes_neg": {
+    "name": "Seoyeon",
+    "text": "*Mit kaltem Blick steckt Seoyeon den Schlüssel in die Tasche.* So weit sind wir gerade nicht, dass wir uns so ein Geständnis sagen."
+  },
+  "confess_yuna_yes_neg": {
+    "name": "Yuna",
+    "text": "*Yuna schiebt das Lesezeichen kalt zwischen die Seiten.* Das eben hab ich nicht gehört. Ich nehme es nicht an."
+  },
+  "confess_dain_yes_neg": {
+    "name": "Dain",
+    "text": "*Dain weicht mit erstarrtem Gesicht einen Schritt zurück.* Tut mir leid, aber das will ich jetzt gerade nicht von dir hören."
+  },
+  "confess_seo_no_evade": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon nimmt die Hand vom Geländer und tritt einen Schritt zurück.* Wälz das nicht so auf mich ab. Wenn du es nicht sagen willst, musst du dich nicht zwingen. Bis morgen bei der Veranstaltung."
+  },
+  "confess_yuna_no_evade": {
+    "name": "Yuna",
+    "text": "*Yuna schiebt das Lesezeichen tief ins Buch.* Wenn du es nicht aussprichst, weiß ich gar nichts. Lass uns für heute Schluss machen."
+  },
+  "confess_dain_no_evade": {
+    "name": "Dain",
+    "text": "*Dains Miene kühlt augenblicklich ab.* Hey, wenn du das als Spaß abtun willst, sag lieber gar nichts. ...Ich gehe heute einfach schon mal vor."
+  }
 }

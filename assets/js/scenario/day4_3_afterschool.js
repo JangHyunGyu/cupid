@@ -383,7 +383,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "character": "assets/images/characters/yuna_date_normal.webp",
         "next": "confess_yuna_yes_2",
         "framing": "close",
-        "ambient": "none"
+        "ambient": "none",
+        "routeBeforeRender": true
     },
     "confess_yuna_yes_2": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -404,7 +405,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_date_normal.webp",
         "next": "confess_yuna_yes_4",
-        "framing": "close"
+        "framing": "close",
+        "routeBeforeRender": true
     },
     "confess_yuna_yes_4": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -468,7 +470,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/yuna_hideout_day.webp",
         "character": "assets/images/characters/yuna_date_shy.webp",
         "next": "confess_yuna_yes_8_c",
-        "framing": "intimate"
+        "framing": "intimate",
+        "routeBeforeRender": true
     },
     "confess_yuna_yes_8_c": {
         "background": "assets/images/background/yuna_hideout_day.webp",
@@ -635,7 +638,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "character": "assets/images/characters/dain_date_normal.webp",
         "next": "confess_dain_yes_3",
         "framing": "close",
-        "ambient": "none"
+        "ambient": "none",
+        "routeBeforeRender": true
     },
     "confess_dain_yes_3": {
         "background": "assets/images/background/gym.png",
@@ -665,7 +669,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "backgroundVariant": "lights-off",
         "character": "assets/images/characters/dain_date_normal.webp",
         "next": "confess_dain_yes_6",
-        "framing": "close"
+        "framing": "close",
+        "routeBeforeRender": true
     },
     "confess_dain_yes_6": {
         "background": "assets/images/background/gym.png",

@@ -1,807 +1,807 @@
 {
-    "hidden_homeroom_d3_low": {
-        "name": "Homeroom Teacher",
-        "text": "*At the empty classroom door, the homeroom teacher stops and points down the hall instead of toward the desks inside.* Let's stick to class talk today. Get back to the classroom."
-    },
-    "hidden_homeroom_d3_neg": {
-        "name": "Homeroom Teacher",
-        "text": "*She blocks the gap in the door with the attendance book and only points toward the hall.* Personal talk ends here. Go back to your seat."
-    },
-    "hidden_nurse_d3_low": {
-        "name": "School Nurse",
-        "text": "*The school nurse stands by the door without pulling out the counseling chair.* I can't keep a private session going right now. If you need something, come during official counseling hours."
-    },
-    "hidden_nurse_d3_neg": {
-        "name": "School Nurse",
-        "text": "*Closing the chart binder without even looking at the chair.* If you need counseling, book an appointment during regular hours. Go back to class."
-    },
-    "morning3_date_seo_low": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon wakes her phone screen, turns it right back off, and drops her gaze to her clipboard.* I'll post the weekend schedule in the group chat. *After saying goodbye, I return to the classroom alone.*"
-    },
-    "morning3_date_dain_low": {
-        "name": "Dain",
-        "text": "*Dain glances this way, then zips her bag all the way up.* This weekend I'm just going to practice on my own."
-    },
-    "morning3_date_yuna_low": {
-        "name": "Yuna",
-        "text": "*Yuna fidgets with the edge of a folded note, then slips it back between the pages.* I'd rather just be alone this weekend."
-    },
-    "morning3_start": {
-        "name": "{name}",
-        "text": "*Friday morning, my third day at the new school. I stayed up watching the blinking message window, turned off my alarm three times and overslept.*"
-    },
-    "morning3_start_2": {
-        "name": "{name}",
-        "text": "*Adjusting my grip on my bag strap, I sprint until my breath reaches my throat. Right before the warning bell rings, I push through into the school gate.*"
-    },
-    "morning3_gate_branch": {},
-    "morning3_seo_gate_1": {
-        "name": "{name}",
-        "text": "*Seoyeon is standing beside the inner gate pillar. The warning bell is almost here, yet it looks like she hasn't gone up to the classroom yet.*"
-    },
-    "morning3_seo_gate_warm_1": {
-        "name": "{name}",
-        "text": "*Standing by the gate pillar, Seoyeon lets out a short breath and turns her eyes toward me.*"
-    },
-    "morning3_seo_gate_warm_2": {
-        "name": "Seoyeon",
-        "text": "I was out for a student council check. I happened to see you running over from way off, too."
-    },
-    "morning3_seo_gate_warm_3": {
-        "name": "{name}",
-        "text": "*A quick glance down: Seoyeon's hands are empty. The approval papers she always carries, and her clipboard, are nowhere in sight.*"
-    },
-    "morning3_seo_gate_warm_4": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon slows her pace to match my steps. A faint scent of soap rises from the cuff of her brushing sleeve.*"
-    },
-    "morning3_seo_gate_2": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon checks her wristwatch once, then looks up.* You cut it pretty close today."
-    },
-    "morning3_seo_gate_3": {
-        "name": "{name}",
-        "text": "And why are you still at the gate, Seoyeon?"
-    },
-    "morning3_seo_gate_4": {
-        "name": "Seoyeon",
-        "text": "So what if we're a little late sometimes. Better we go in together than you stay back and take the demerit alone."
-    },
-    "morning3_seo_gate_5": {
-        "name": "{name}",
-        "text": "The student council president isn't supposed to say that, is she?"
-    },
-    "morning3_seo_gate_6": {
-        "name": "Seoyeon",
-        "text": "*The corner of Seoyeon's mouth curves, soft.* I'm joking. I'll explain why we were both late."
-    },
-    "morning3_seo_gate_6_b": {
-        "name": "{name}",
-        "text": "*Seoyeon walks up to the teacher on gate duty, relays the student council notice she brought beforehand, and gets it confirmed.*"
-    },
-    "morning3_seo_gate_7": {
-        "name": "Seoyeon",
-        "text": "I told them you were late because you were helping with student council work. Come on, let's head in together. *Folding away the schedule, Seoyeon starts walking beside me.*"
-    },
-    "morning3_seo_gate_cold_1": {
-        "name": "{name}",
-        "text": "*As I step closer to call her name, Seoyeon walks on, casting only a cold glance toward my uniform name tag.*"
-    },
-    "morning3_seo_gate_cold_2": {
-        "name": "Seoyeon",
-        "text": "Transfer student. Cutting it close again today."
-    },
-    "morning3_seo_gate_cold_3": {
-        "name": "{name}",
-        "text": "*She doesn't even say my name. Only the neat click of her heels fades quickly.*"
-    },
-    "morning3_yuna_gate_1": {
-        "name": "{name}",
-        "text": "*In the shade of the zelkova tree beside the gate, Yuna stands with lowered lashes, looking down at the tips of her shoes.*"
-    },
-    "morning3_yuna_gate_warm_1": {
-        "name": "{name}",
-        "text": "*Standing beneath the zelkova tree, Yuna hears my footsteps and lifts her head.*"
-    },
-    "morning3_yuna_gate_warm_2": {
-        "name": "Yuna",
-        "text": "Can I walk to class with you?"
-    },
-    "morning3_yuna_gate_warm_3": {
-        "name": "{name}",
-        "text": "*Unfolding the note Yuna slipped into my palm as her fingers brushed mine, a single line is written in pale violet ink: 'I waited until you got here.'*"
-    },
-    "morning3_yuna_gate_warm_4": {
-        "name": "{name}",
-        "text": "Thanks for waiting since morning. *As we begin walking side by side, Yuna steps half a pace closer. Her trembling fingertips brush against the end of my sleeve.*"
-    },
-    "morning3_yuna_gate_2": {
-        "name": "{name}",
-        "text": "Yuna? Did you oversleep today, too?"
-    },
-    "morning3_yuna_gate_3": {
-        "name": "Yuna",
-        "text": "*Yuna blinks slowly, sleep still in her eyes.* I read all night and didn't notice the sun come up."
-    },
-    "morning3_yuna_gate_4": {
-        "name": "{name}",
-        "text": "You stayed up the whole night?"
-    },
-    "morning3_yuna_gate_5": {
-        "name": "Yuna",
-        "text": "I wanted to see how it ended. Once I start caring, I can't close it halfway."
-    },
-    "morning3_yuna_gate_6": {
-        "name": "Yuna",
-        "text": "Have half. This much is enough for me. *Yuna splits the bread she just opened and holds half out. Through the clear bag, the corner of a pale lavender note shows.*"
-    },
-    "morning3_yuna_gate_6_b": {
-        "name": "{name}",
-        "text": "*The note tucked under the bag has “You skipped breakfast again” written neatly in pale lavender ink.*"
-    },
-    "morning3_yuna_gate_7": {
-        "name": "Yuna",
-        "text": "Eat slowly while we walk. *Watching the side of my face as I eat the bread she shared, Yuna folds up the empty wrapper she was holding and tucks it away.*"
-    },
-    "morning3_yuna_gate_cold_1": {
-        "name": "{name}",
-        "text": "*When our eyes meet, Yuna pulls the book in her arms tight up to her chest and goes through the gate first.*"
-    },
-    "morning3_yuna_gate_cold_2": {
-        "name": "{name}",
-        "text": "*Yuna lengthens her stride and slips in among the students ahead. There's not even a gap left to call her name.*"
-    },
-    "morning3_dain_gate_1": {
-        "name": "{name}",
-        "text": "*From beyond the corner of the school gate, Dain sprints at full speed, her short brown hair bouncing in the wind.*"
-    },
-    "morning3_dain_gate_warm_1": {
-        "name": "{name}",
-        "text": "*Dain skids to a stop right beside me, breathing hard. Beads of sweat cling to her brightly flushed cheeks.*"
-    },
-    "morning3_dain_gate_warm_2": {
-        "name": "Dain",
-        "text": "Hey, that was really close! I'm not letting you run alone, so let's go together."
-    },
-    "morning3_dain_gate_warm_3": {
-        "name": "Dain",
-        "text": "{name}, grab on here. At this pace you won't lose your breath, right? *Dain slips her arm lightly through mine and matches my stride. As if she briefly missed a step, her right knee gives slightly, though she immediately recovers her pace.*"
-    },
-    "morning3_dain_gate_2": {
-        "name": "Dain",
-        "text": "Hey, the bell's about to ring! Hurry up and run!"
-    },
-    "morning3_dain_gate_3": {
-        "name": "Dain",
-        "text": "Here, grab my hand! It's only fun if we cross the gate together before the bell! *Dain holds out her palm and lowers her stance like she's set on a track.*"
-    },
-    "morning3_dain_gate_4": {
-        "name": "{name}",
-        "text": "We'll trip if we hold hands. Let's run side by side."
-    },
-    "morning3_dain_gate_4_b": {
-        "name": "Dain",
-        "text": "Fine. Then not even one step behind!"
-    },
-    "morning3_dain_gate_5": {
-        "name": "{name}",
-        "text": "*I run toward the school gate side by side with Dain. The iron gate, about to shut, looms right in front of us.*"
-    },
-    "morning3_dain_gate_5_b": {
-        "name": "Dain",
-        "text": "Ugh, wait. No, it's nothing. Let's hurry in! *For a second, Dain's right knee gives a little, and her step comes half a beat late.*"
-    },
-    "morning3_dain_gate_cold_1": {
-        "name": "{name}",
-        "text": "*Before I even have time to catch my breath, her volleyball teammates who arrived earlier call out, and Dain runs over to join their group.*"
-    },
-    "morning3_dain_gate_cold_2": {
-        "name": "Dain",
-        "text": "Oh, you're here? Going in first!"
-    },
-    "morning3_classroom_1": {
-        "name": "{name}",
-        "text": "*I open the classroom's back door just as the warning bell ends and step inside. As I set my bag down at my seat, a few classmates' eyes flick quietly over toward me.*"
-    },
-    "morning3_react_seo_1": {
-        "name": "Dain",
-        "text": "Oh? What's this? Coming to school side by side with the student council president, first thing in the morning?"
-    },
-    "morning3_react_seo_2": {
-        "name": "{name}",
-        "text": "*Yuna had been looking outside. She catches my reflection in the glass, Seoyeon right beside me, and silently pushes her bookmark in deep.*"
-    },
-    "morning3_react_yuna_1": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon adjusts her grip on the clipboard and looks back and forth between the two of us.* So you walked to school together this morning. You two look pretty close."
-    },
-    "morning3_react_yuna_1_b": {},
-    "morning3_react_yuna_2": {
-        "name": "Dain",
-        "text": "*Dain hooks an arm over the back of her chair and turns around to look this way.* Whoa, I'm jealous. I wish someone waited for me at the gate every morning too."
-    },
-    "morning3_react_yuna_2_b": {
-        "name": "{name}",
-        "text": "*Without a word, Seoyeon walks toward the front door of the classroom and gathers the student council notices.*"
-    },
-    "morning3_react_dain_1": {
-        "name": "Seoyeon",
-        "text": "You two ran in out of breath first thing this morning. If that took a lot out of you, should I share my lunchbox at lunch?"
-    },
-    "morning3_react_dain_2": {
-        "name": "{name}",
-        "text": "*Head down, Yuna draws one short, heavy line in the corner of her notebook.*"
-    },
-    "morning3_hidden_check": {},
-    "morning3_date_intro_b": {
-        "name": "{name}",
-        "text": "*Stepping out into the hallway during break to catch my breath, I spot Seoyeon standing by the window.*"
-    },
-    "hidden_homeroom_d3_1": {
-        "name": "{name}",
-        "text": "*During break after the first class, I slide open the door to the neighboring classroom—left empty for a moving class—to grab a handout I left behind.* Ma'am, you were in here by yourself? *Filling in manuscript paper on the lectern, the homeroom teacher's fountain pen halts mid-stroke.*"
-    },
-    "hidden_homeroom_d3_3": {
-        "name": "{name}",
-        "text": "*From the nib she didn't lift in time, a dot of black ink spreads across the paper.*"
-    },
-    "hidden_homeroom_d3_3_b": {
-        "name": "{name}",
-        "text": "*The homeroom teacher covers the paper with her palm, then hastily pushes the stack of manuscript sheets to one side.*"
-    },
-    "hidden_homeroom_d3_4": {
-        "name": "Homeroom Teacher",
-        "text": "It's nothing. I was just sorting school paperwork."
-    },
-    "hidden_homeroom_d3_4_b": {
-        "name": "{name}",
-        "text": "*Across the pushed-aside manuscript sheets, endlessly revised handwriting and red editing marks show faintly through.*"
-    },
-    "hidden_homeroom_d3_4_c": {
-        "name": "{name}",
-        "text": "*She pulls the attendance book over to cover them, though the corners of the manuscript pages sticking out remain unhidden.*"
-    },
-    "hidden_homeroom_d3_4_d": {
-        "name": "Homeroom Teacher",
-        "text": "*Her voice drops half a tone.* Why come all the way to this empty classroom during break instead of spending time with your friends?"
-    },
-    "hidden_homeroom_d3_4_g": {
-        "name": "{name}",
-        "text": "*On the corner of the top manuscript page peeking out from under the attendance book, two words written in red pen—'On hold'—are plainly visible. The moment my eyes fall on them, the back of the teacher's hand tenses.*"
-    },
-    "hidden_homeroom_d3_choice": {
-        "name": "{name}",
-        "text": "*We face each other across the desk. She holds the edge of the manuscript and waits for me to speak.*",
-        "choices": [
-            "I saw the manuscript paper. Are you writing a novel?",
-            "Sorry, I didn't see anything.",
-            "Let me be the first to read it when it’s finished.",
-            "I’ll read it and point out what needs fixing first."
-        ]
-    },
-    "hidden_homeroom_d3_reveal_1": {
-        "name": "Homeroom Teacher",
-        "text": "*The tension leaves the homeroom teacher's shoulders.* Too embarrassing to call it a novel, and I've held onto it too long to call it just a draft. It's been seven years already."
-    },
-    "hidden_homeroom_d3_reveal_1_b": {
-        "name": "{name}",
-        "text": "Seven years?"
-    },
-    "hidden_homeroom_d3_reveal_1_c": {
-        "name": "Homeroom Teacher",
-        "text": "Yeah, seven years. I wrote the first line back when I was in creative writing in college."
-    },
-    "hidden_homeroom_d3_reveal_1_d": {},
-    "hidden_homeroom_d3_reveal_1_e": {
-        "name": "Homeroom Teacher",
-        "text": "Around graduation I sent it to the spring literary contest and a few other calls. All rejected. After that, filing a teacher-exam application felt more realistic."
-    },
-    "hidden_homeroom_d3_reveal_1_f": {
-        "name": "{name}",
-        "text": "*She lifts a sheet of the manuscript she had turned over. The handwriting is dense.*"
-    },
-    "hidden_homeroom_d3_reveal_2": {
-        "name": "Homeroom Teacher",
-        "text": "The day I was waiting for the result of my last submission, no reply ever came. That night, I started preparing to become a teacher."
-    },
-    "hidden_homeroom_d3_reveal_2_b": {
-        "name": "Homeroom Teacher",
-        "text": "I thought I'd forget it once I settled in at school. But every time I moved desks, this stack always came along."
-    },
-    "hidden_homeroom_d3_reveal_2_c": {
-        "name": "{name}",
-        "text": "You couldn't bring yourself to throw it away, so you brought it all the way here."
-    },
-    "hidden_homeroom_d3_reveal_2_d": {
-        "name": "{name}",
-        "text": "*Setting the stack of manuscript sheets neatly beside the attendance book, the homeroom teacher lets out a small sigh.*"
-    },
-    "hidden_homeroom_d3_reveal_2_e": {
-        "name": "Homeroom Teacher",
-        "text": "Calling it regret hurts. If I think of it as a stack of paper that's just a waste to throw out, it's a little easier."
-    },
-    "hidden_homeroom_d3_reveal_2_f": {},
-    "hidden_homeroom_d3_reveal_3": {
-        "name": "Homeroom Teacher",
-        "text": "That's how I became a language arts teacher, teaching other people's writing. I still can't finish even one sentence of my own."
-    },
-    "hidden_homeroom_d3_reveal_3_b": {
-        "name": "{name}",
-        "text": "Did you really give it up?"
-    },
-    "hidden_homeroom_d3_reveal_3_c": {
-        "name": "{name}",
-        "text": "*Her fingers, resting on the manuscript, tremble slightly, then come away a beat late.*"
-    },
-    "hidden_homeroom_d3_reveal_4": {
-        "name": "Homeroom Teacher",
-        "text": "I thought I'd given up, but every free period I hide in an empty classroom and revise the same sentences."
-    },
-    "hidden_homeroom_d3_reveal_4_b": {
-        "name": "{name}",
-        "text": "*The worn, finger-marked edge of the manuscript paper. The homeroom teacher's fingertip stops over the last square where a sentence broke off.*"
-    },
-    "hidden_homeroom_d3_reveal_4_c": {
-        "name": "Homeroom Teacher",
-        "text": "*She sets the stack of manuscript pages aside next to the attendance book.* This is just my personal writing. It has nothing to do with class or grading, so you don't need to feel awkward about it."
-    },
-    "hidden_homeroom_d3_reveal_4_d": {
-        "name": "{name}",
-        "text": "Could I read it once, too?"
-    },
-    "hidden_homeroom_d3_reveal_4_e": {
-        "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher looks me straight in the eye.* I'm thinking of entering it anonymously in the writing club's next open critique. Will you read it properly then?"
-    },
-    "hidden_homeroom_d3_reveal_4_f": {
-        "name": "{name}",
-        "text": "*Even after finishing evenly, the tension lingers—the homeroom teacher fiddles with a cardigan button with her thumb.*"
-    },
-    "hidden_homeroom_d3_reveal_4_g": {
-        "name": "{name}",
-        "text": "Yes. When it's out on critique day, I'll read it before anyone else."
-    },
-    "hidden_homeroom_d3_reveal_choice": {
-        "name": "{name}",
-        "text": "*Morning sunlight slants across the worn corners of seven years' worth of manuscript pages.*",
-        "choices": [
-            "Seven years isn't giving up — that's persistence",
-            "Why do you always write here?",
-            "After seven years, isn't it time to let it go?"
-        ]
-    },
-    "hidden_homeroom_d3_reveal_choice_trap": {
-        "name": "Homeroom Teacher",
-        "text": "*Her face turns cold and hard as she closes the manuscript.* I've heard that advice enough over the past seven years."
-    },
-    "hidden_homeroom_d3_reveal_trap_end": {
-        "name": "Homeroom Teacher",
-        "text": "*She pushes the stack of manuscripts deep into the drawer and turns the lock. Looking toward the window, she speaks quietly.* Break's almost over. Head back to the classroom now."
-    },
-    "hidden_homeroom_d3_reveal_choice_a": {
-        "name": "Homeroom Teacher",
-        "text": "*Keeping her head down for a moment, she lifts her eyes, her gaze softening.* Calling it persistence suddenly makes it feel less pathetic."
-    },
-    "hidden_homeroom_d3_reveal_choice_b": {
-        "name": "Homeroom Teacher",
-        "text": "Once the kids are gone, an empty classroom is much quieter than the staff room. A pretty ironic hideout for a teacher."
-    },
-    "hidden_homeroom_d3_reveal_5": {
-        "name": "Homeroom Teacher",
-        "text": "Sometime next week, I plan to show it to the other language arts teachers first. If I keep it locked in a drawer forever, I'll never put a period on it."
-    },
-    "hidden_homeroom_d3_reveal_6": {
-        "name": "{name}",
-        "text": "*My homeroom teacher presses her lower lip between her teeth for a moment, yet she doesn't hide the manuscript pages away in the drawer.*"
-    },
-    "hidden_homeroom_d3_reveal_6_b": {
-        "name": "Homeroom Teacher",
-        "text": "Until now, every night, I revised it alone and erased it alone. This time I'll actually be judged in front of other people."
-    },
-    "hidden_homeroom_d3_reveal_6_c": {
-        "name": "{name}",
-        "text": "*My homeroom teacher clears her throat softly and gathers the scattered papers together. In the quiet classroom, only the ticking of the wall clock rings clear.*"
-    },
-    "hidden_homeroom_d3_reveal_6_d": {
-        "name": "Homeroom Teacher",
-        "text": "Thank you. If you hadn't asked first today, I might have gotten scared again and put it at the very bottom of the drawer."
-    },
-    "hidden_homeroom_d3_reveal_6_e": {},
-    "hidden_homeroom_d3_reveal_6_f": {},
-    "hidden_homeroom_d3_reveal_6_g": {
-        "name": "Homeroom Teacher",
-        "text": "Let's hear your proper thoughts on the day of the literature club's critique meeting. I ought to put the rest of the pages into the document folder. *Her hand gathering the manuscript pauses over the final blank page.*"
-    },
-    "hidden_homeroom_d3_pushback": {
-        "name": "Homeroom Teacher",
-        "text": "*She slides the attendance book over the manuscript pages to hide them.* I have no intention of showing a student a teacher's personal papers ahead of time or having them judged. Let's leave curiosity at that."
-    },
-    "hidden_homeroom_d3_hide_1": {
-        "name": "Homeroom Teacher",
-        "text": "*Stacking the attendance book over the manuscript sheets, she offers a quiet smile.* Yes, they're nothing important, so don't worry about it. I'll head back to the teachers' office, so you go back to your classroom."
-    },
-    "hidden_homeroom_d3_end": {
-        "name": "{name}",
-        "text": "*The homeroom teacher closes the document folder and opens the window. A cool breeze drifts in, changing the air in the classroom.*"
-    },
-    "hidden_homeroom_d3_freetalk": {
-        "name": "Homeroom Teacher",
-        "text": "*The homeroom teacher slips the manuscript neatly into a file folder, leans lightly on the lectern, and looks my way.* You caught a side of me I didn't mean to show. We can talk a little more until the bell.",
-        "context": "Day 3 morning. In an empty classroom, a student found the homeroom teacher's personal novel manuscript. She does not ask the student to keep it secret or give private feedback; she is considering submitting it for an open critique at the literature club.",
-        "personality": "The homeroom teacher once hoped to become a novelist. She never stopped writing after becoming a teacher, but she tries to keep her private creative work separate from her role in teaching and evaluating students."
-    },
-    "hidden_nurse_d3_check": {},
-    "hidden_nurse_d3_1": {
-        "name": "{name}",
-        "text": "*During break after class ends, I open the infirmary door. Amid the antiseptic scent, yesterday's waterproof elbow bandage brushes inside my shirt sleeve.*"
-    },
-    "hidden_nurse_d3_1_b": {
-        "name": "School Nurse",
-        "text": "*The school nurse looks up from the charts she was sorting, straightens her white coat, and stands.* Oh, back again? Where are you hurt today?"
-    },
-    "hidden_nurse_d3_1_c": {
-        "name": "{name}",
-        "text": "I didn't come because I'm hurt."
-    },
-    "hidden_nurse_d3_1_d": {
-        "name": "School Nurse",
-        "text": "*She takes half a step toward me and raises an eyebrow a little.* Nothing's hurt. So why the nurse's office?"
-    },
-    "hidden_nurse_d3_1_e": {
-        "name": "{name}",
-        "text": "The air in the classroom felt a little stuffy. Would it be okay if I rested here for just a moment?"
-    },
-    "hidden_nurse_d3_2": {
-        "name": "School Nurse",
-        "text": "No fever or dizziness? Your expression looks awfully weighed down."
-    },
-    "hidden_nurse_d3_2_b": {},
-    "hidden_nurse_d3_2_c": {},
-    "hidden_nurse_d3_2_d": {},
-    "hidden_nurse_d3_2_e": {},
-    "hidden_nurse_d3_3": {
-        "name": "{name}",
-        "text": "I just wanted a quiet place to catch my breath. It's only been a few days since I transferred here, and my head already feels pretty tangled."
-    },
-    "hidden_nurse_d3_3_b": {
-        "name": "{name}",
-        "text": "*The school nurse sets the mug she was holding down on the desk without a sound.*"
-    },
-    "hidden_nurse_d3_3_c": {},
-    "hidden_nurse_d3_3_d": {},
-    "hidden_nurse_d3_4": {
-        "name": "School Nurse",
-        "text": "*The school nurse draws the bedside curtain halfway and hands me a paper cup of warm water.* Come sit down. You don't have to keep up a front in here, so take your time."
-    },
-    "hidden_nurse_d3_5_b": {},
-    "hidden_nurse_d3_5_c": {},
-    "hidden_nurse_d3_5_d": {
-        "name": "{name}",
-        "text": "*As she hands me the cup, the school nurse's warm fingertips brush the back of my hand and lightly press the rim of the paper cup.*"
-    },
-    "hidden_nurse_d3_5_e": {
-        "name": "{name}",
-        "text": "Things that are hard to bring up with my classmates keep piling up."
-    },
-    "hidden_nurse_d3_5_f": {},
-    "hidden_nurse_d3_5_g": {
-        "name": "{name}",
-        "text": "Everyone at the new school treats me so well, so out of fear of falling short of their expectations, I keep putting off what I actually need to say."
-    },
-    "hidden_nurse_d3_5_h": {
-        "name": "{name}",
-        "text": "*The school nurse traces her fingers along the handle of her mug resting at the corner of the desk.*"
-    },
-    "hidden_nurse_d3_5_i": {
-        "name": "School Nurse",
-        "text": "From what I'm hearing, this sounds like relationship trouble."
-    },
-    "hidden_nurse_d3_5_j": {
-        "name": "{name}",
-        "text": "Ah, it's not exactly something that big."
-    },
-    "hidden_nurse_d3_5_k": {
-        "name": "School Nurse",
-        "text": "*She lets out a small laugh.* It's written all over your face—you can't deny it."
-    },
-    "hidden_nurse_d3_5_m": {
-        "name": "School Nurse",
-        "text": "Since it's nothing going into an official medical chart, you can speak freely. I'll make sure to keep it confidential."
-    },
-    "hidden_nurse_d3_5_n": {
-        "name": "{name}",
-        "text": "Have you ever felt overwhelmed trying to live up to the expectations of everyone around you?"
-    },
-    "hidden_nurse_d3_5_o": {
-        "name": "School Nurse",
-        "text": "*Her gaze shifts toward the window, her thumb tightening around the handle of her mug.* Hearing you ask it like that brings back old memories."
-    },
-    "hidden_nurse_d3_5_p": {
-        "name": "School Nurse",
-        "text": "There was. Before I came to this school, when I worked on a ward at the university hospital."
-    },
-    "hidden_nurse_d3_5_q": {
-        "name": "{name}",
-        "text": "You worked at a university hospital?"
-    },
-    "hidden_nurse_d3_choice1": {
-        "name": "{name}",
-        "text": "*Her profile, hands slipped into the pockets of her white coat, is unusually still.*",
-        "choices": [
-            "What happened back then?",
-            "You don't have to tell me if it's hard to talk about.",
-            "Did you come to the school because you hated the hospital?"
-        ]
-    },
-    "hidden_nurse_d3_choice1_a": {
-        "name": "School Nurse",
-        "text": "I think it's all right to tell you once. It's a story I need to sort out for myself, too."
-    },
-    "hidden_nurse_d3_choice1_b": {
-        "name": "School Nurse",
-        "text": "Thanks for being considerate. I'll keep it short, only as much as I can handle."
-    },
-    "hidden_nurse_d3_choice1_c": {
-        "name": "School Nurse",
-        "text": "*She shakes her head, bitter.* I didn't run away just because I hated the work. It wasn't that light a reason, either."
-    },
-    "hidden_nurse_d3_6": {
-        "name": "School Nurse",
-        "text": "On the university hospital ward, when call bells rang all around, I had to keep weighing which room to run to first. I couldn't even hear my patients out."
-    },
-    "hidden_nurse_d3_6_b": {
-        "name": "{name}",
-        "text": "*When she shifts her cooling mug aside, a round ring of moisture stays behind on the glass desktop.*"
-    },
-    "hidden_nurse_d3_6_c": {
-        "name": "School Nurse",
-        "text": "I wanted to be a good nurse to everyone, and spreading myself that thin just wore me down first."
-    },
-    "hidden_nurse_d3_6_d": {
-        "name": "{name}",
-        "text": "So is that why you ended up quitting the hospital? *She touches the drawer handle, then draws her hand back.*"
-    },
-    "hidden_nurse_d3_6_e": {
-        "name": "School Nurse",
-        "text": "A seventeen-year-old patient, right around your age. Every night, that kid filled notebook after notebook talking about going back to school the next month. When things turned critical during a night shift, I got held up by a call bell in another room and arrived one step too late. I had to let that kid go without even holding their hand at the end."
-    },
-    "hidden_nurse_d3_6_f": {
-        "name": "{name}",
-        "text": "*The faded pale-green notebook I once glimpsed through the infirmary drawer comes back to me, along with the first line inside: 'To you, from that day—'*"
-    },
-    "hidden_nurse_d3_7": {
-        "name": "School Nurse",
-        "text": "The day I got back from the funeral, I handed in my resignation at the ward. Here, where kids the same age walk around in school uniforms, I wanted to see the student right in front of me through to the end without being chased by call bells."
-    },
-    "hidden_nurse_d3_7_b": {},
-    "hidden_nurse_d3_8": {
-        "name": "School Nurse",
-        "text": "So start by being honest about the feelings you can handle. Don't suffer alone trying to stay a good person in everyone's eyes."
-    },
-    "hidden_nurse_d3_8_c": {
-        "name": "{name}",
-        "text": "Thank you for telling me that, ma'am."
-    },
-    "hidden_nurse_d3_8_d": {
-        "name": "School Nurse",
-        "text": "If it's too much to sort out alone, tell me anytime. If you need it, I'll connect you with the counseling center myself."
-    },
-    "hidden_nurse_d3_8_e": {
-        "name": "{name}",
-        "text": "*I fold the counseling card she handed me in half and put it in my uniform pocket.*"
-    },
-    "hidden_nurse_d3_8_f": {
-        "name": "{name}",
-        "text": "*I take hold of the nurse's office door handle. When I hear a drawer open behind me, I think of the pale-green notebook again.*"
-    },
-    "hidden_nurse_d3_8_h": {
-        "name": "{name}",
-        "text": "Ma'am, wait a second. *I can't bring myself to open the door, and I turn. The rustle of paper inside the drawer stops.*"
-    },
-    "hidden_nurse_d3_choice2": {
-        "name": "{name}",
-        "text": "*The school nurse pushes the drawer all the way shut and looks up at me. Steeped in the scent of antiseptic, the infirmary grows quieter still.*",
-        "choices": [
-            "Do you still think about that patient a lot?",
-            "Are you okay talking more about it?",
-            "Wouldn't you feel better if you told me everything?"
-        ]
-    },
-    "hidden_nurse_d3_choice2_a": {
-        "name": "School Nurse",
-        "text": "Yeah, it comes to mind sometimes—especially when I see kids your age pushing yourselves to hold on. Back then, if I'd forced myself to stay on the ward, my hands would've shaken in front of other patients too."
-    },
-    "hidden_nurse_d3_choice2_b": {
-        "name": "School Nurse",
-        "text": "Thank you for caring. Still, I think stopping right here is just right for today. Talking helped me feel a bit lighter."
-    },
-    "hidden_nurse_d3_choice2_c": {
-        "name": "School Nurse",
-        "text": "*Her gaze settles, calm.* Whether opening up makes it easier or not is for the person who lived it to decide. Nobody beside them gets to rush that."
-    },
-    "hidden_nurse_d3_choice2_c_2": {
-        "name": "School Nurse",
-        "text": "*Catching her breath for a second, she adjusts her glasses and softens her tone.* ...Well, I know you didn't mean anything bad by it. Anyway, that's enough about me."
-    },
-    "hidden_nurse_d3_9": {
-        "name": "School Nurse",
-        "text": "You're welcome to stop by whenever your chest feels heavy. Just remember that I can't make your choices for you."
-    },
-    "hidden_nurse_d3_9_b": {
-        "name": "{name}",
-        "text": "*Taking half a step toward the desk, I pull the counseling guide card from my pocket and fidget with its corner.*"
-    },
-    "hidden_nurse_d3_9_c": {
-        "name": "School Nurse",
-        "text": "And if something ever gets too heavy to carry on your own, I won't leave it at just me—I'll team up with your homeroom teacher or the counselor to help you."
-    },
-    "hidden_nurse_d3_9_d": {
-        "name": "School Nurse",
-        "text": "Of course, don't worry—I won't tell anyone else first without your permission. *The nurse turns the counseling booking sheet on the desk toward me.*"
-    },
-    "hidden_nurse_d3_9_f": {
-        "name": "{name}",
-        "text": "*Open time slots for the infirmary and the counseling room are listed side by side on the sheet. I pick up a pen and circle one of the blank slots.*"
-    },
-    "hidden_nurse_d3_11": {
-        "name": "School Nurse",
-        "text": "*She tidies the counseling booking sheet beside the drawer.* That's all I'll write down for the chart today."
-    },
-    "hidden_nurse_d3_freetalk": {
-        "name": "School Nurse",
-        "text": "*Adjusting her glasses, she glances between the appointment sheet on her desk and my face.* There are a few minutes left before the break bell rings. Want to tell me a bit more of what you couldn't finish saying?",
-        "context": "Day 3. The student came to the infirmary for formal counseling after relationships became complicated, and the school nurse shared her experience of burnout at a university hospital. She keeps the student's worries separate from her own experience.",
-        "personality": "The school nurse is an experienced medical professional with an easygoing sense of humor. She can discuss her burnout without making the student responsible for her recovery and maintains professional boundaries."
-    },
-    "morning3_date_seo_1": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon steps half a pace closer by the corridor window and lowers her voice.* Can you keep some time free this weekend? I want to go to the park, just the two of us. No council work."
-    },
-    "morning3_date_seo_choice": {
-        "name": "Seoyeon",
-        "text": "*Waiting for my answer, Seoyeon doesn't take her eyes off me.*",
-        "choices": [
-            "Sure. What time should we meet?",
-            "I'm kind of busy",
-            "If the student council president asks, of course I have to go",
-            "If nobody else is coming, I'll clear my schedule"
-        ]
-    },
-    "morning3_date_seo_accept": {
-        "name": "{name}",
-        "text": "Sounds good, see you at the park this weekend. *At my answer, Seoyeon's cheeks color faintly. Once our talk finishes, we walk back inside the classroom.*"
-    },
-    "morning3_date_seo_accept_cool": {
-        "name": "Seoyeon",
-        "text": "*Pulling the clipboard back against her chest, her eyes harden.* ...It wasn't about work, and it wasn't a plan made with conditions attached either. Whatever—fine. I'll send you the time for the park this weekend separately later. *Finishing the talk, we head back to the classroom.*"
-    },
-    "morning3_date_seo_decline": {
-        "name": "{name}",
-        "text": "This weekend looks a bit tough for me. *When I shake my head, Seoyeon quietly lowers her gaze. From the hallway, I return to the classroom alone.*"
-    },
-    "morning3_date_dain_1": {
-        "name": "Dain",
-        "text": "*Standing by my desk inside the classroom, Dain gives her bag strap a light pat and beams.* Want to go to the arcade with me this weekend? Staying cooped up at home all day would be such a waste."
-    },
-    "morning3_date_dain_2": {
-        "name": "Dain",
-        "text": "I don't beat around the bush—I just ask straight out. Pretty nice, right? *She taps the corner of my desk with her fingertips and leans down.*"
-    },
-    "morning3_date_dain_choice": {
-        "name": "Dain",
-        "text": "If you don't hate arcades, make some time for me. Let's make plans together first this weekend, okay? *Leaning right up close, she presses me for an answer.*",
-        "choices": [
-            "Sure, let's do it",
-            "This weekend might be tough.",
-            "Since you're asking so nicely, I'll go.",
-            "Make it fun, and you've got a deal."
-        ]
-    },
-    "morning3_date_dain_accept": {
-        "name": "{name}",
-        "text": "Great, see you at the arcade this weekend. *Dain smiles so brightly her eyes curve into crescents. At the front desk, Seoyeon snaps her clipboard shut with a sharp sound.*"
-    },
-    "morning3_date_dain_accept_cool": {
-        "name": "Dain",
-        "text": "*Her smile pauses for a moment, and she shrugs.* You sound pretty half-hearted about it? Still, you said you'd come, so see you this weekend."
-    },
-    "morning3_date_dain_decline": {
-        "name": "Dain",
-        "text": "Oh, really? Can't help it if you already have plans for the weekend! Next time I'll call dibs early, so no backing out, okay?"
-    },
-    "morning3_date_dain_decline_narr": {
-        "name": "Dain",
-        "text": "Let's get ready for next class before the bell! *Giving a bright smile, she heads back to her seat and tightly grips the water bottle in the side pocket of her bag.*"
-    },
-    "morning3_date_yuna_1": {
-        "name": "{name}",
-        "text": "*Right before lunchtime, Yuna walks over without a sound and places a squarely folded note on top of my desk. Both Seoyeon's and Dain's gazes lock onto that note at once.*"
-    },
-    "morning3_date_yuna_1_b": {
-        "name": "Seoyeon",
-        "text": "Yuna. If you only ask through notes, the rest of us can't hear what you're saying."
-    },
-    "morning3_date_yuna_2": {
-        "name": "{name}",
-        "text": "*The unfolded note is written neatly in pale violet ink: 'This weekend, the used bookshop in the alley. Even if you have other plans, come if you want to spend it with me. I'll wait.'*"
-    },
-    "morning3_date_yuna_choice": {
-        "name": "Yuna",
-        "text": "If saying it out loud makes it fair, I'll say it now. I want your answer, not anyone else's. *Yuna looks at Seoyeon and Dain in turn, then meets my eyes without hiding behind her book.*",
-        "choices": [
-            "Write “I'll go” on the back of the note",
-            "Write “I can't this weekend” on the back of the note",
-            "Write on the note, “If you don’t want to go alone, I’ll come with you.”",
-            "Write on the note, “I’ll go if we keep it secret from everyone else.”"
-        ]
-    },
-    "morning3_date_yuna_accept": {
-        "name": "{name}",
-        "text": "*I write my answer on the back and hand it over. Yuna reads it to the end, carefully folds the paper, and slips it between the pages of her book.*"
-    },
-    "morning3_date_yuna_accept_cool": {
-        "name": "Yuna",
-        "text": "*After reading the reply, her fingertips pause at the edge of the paper. Folding the note into her pocket, Yuna murmurs low enough for only my ears to catch.* ...That wasn't what I meant when I invited you. Anyway, I'll be waiting this weekend."
-    },
-    "morning3_date_yuna_decline": {
-        "name": "{name}",
-        "text": "*I write the refusal on the back of the note and set it on the book. Yuna slips her bookmark in first, and only then looks down at that short sentence.*"
-    },
-    "morning3_check_multiple": {},
-    "morning3_multi_from_seo": {},
-    "morning3_multi_from_dain": {},
-    "morning3_set_multiple": {
-        "name": "{name}",
-        "text": "*Overlapping plans all on the same weekend. I can't bring myself to decide who to let down first, so I close the calendar on my phone.*"
-    },
-    "morning3_multi_from_yuna": {},
-    "morning3_end": {
-        "name": "{name}",
-        "text": "*The bell marking the end of fourth period rings long. With the scraping sound of chairs, lunchtime has begun.*"
-    },
-    "morning3_end_b": {},
-    "morning3_gate_none_1": {
-        "name": "{name}",
-        "text": "*Panting, I make it through the school gate. With nobody waiting for me, the final bell rings long overhead.*"
-    },
-    "morning3_seo_gate_neg_1": {
-        "name": "{name}",
-        "text": "*Seoyeon doesn't so much as glance at my name tag as she brushes past.*"
-    },
-    "morning3_seo_gate_neg_2": {
-        "name": "{name}",
-        "text": "*The steady click of Seoyeon's heels fades quickly inside the gate.*"
-    },
-    "morning3_yuna_gate_neg_1": {
-        "name": "{name}",
-        "text": "*Before our eyes can meet, Yuna turns her head and goes through the gate. No note, either.*"
-    },
-    "morning3_dain_gate_neg_1": {
-        "name": "{name}",
-        "text": "*Dain runs into the middle of her sports-club friends and doesn't look this way.*"
-    },
-    "morning3_dain_gate_neg_2": {
-        "name": "{name}",
-        "text": "*No greeting, not until the volleyball key chain on the end of Dain's bag turns the corner of the main building.*"
-    },
-    "morning3_date_seo_skip": {},
-    "morning3_date_dain_skip": {},
-    "morning3_date_yuna_skip": {},
-    "morning3_date_seo_neg": {
-        "name": "Seoyeon",
-        "text": "*Holding the clipboard in front of her chest, she brushes past.* I'll only post the weekend schedule in the class group chat. Don't ask me privately. *With a bitter feeling, I head back into the classroom alone.*"
-    },
-    "morning3_date_dain_neg": {
-        "name": "Dain",
-        "text": "*She zips her bag all the way up, loud.* Don't call me out this weekend. I'll be practicing alone in the gym."
-    },
-    "morning3_date_yuna_neg": {
-        "name": "Yuna",
-        "text": "*She starts to take a note from her pocket, then shoves it deep between the pages again.* Don't look for me this weekend."
-    },
-    "hidden_homeroom_d3_end_closed": {
-        "name": "{name}",
-        "text": "*The homeroom teacher gathers her document folder and steps out the classroom door. I grab my handout and head out into the hallway too.*"
-    }
+  "hidden_homeroom_d3_low": {
+    "name": "Homeroom Teacher",
+    "text": "*At the empty classroom door, the homeroom teacher stops and points down the hall instead of toward the desks inside.* Let's stick to class talk today. Get back to the classroom."
+  },
+  "hidden_homeroom_d3_neg": {
+    "name": "Homeroom Teacher",
+    "text": "*She blocks the gap in the door with the attendance book and only points toward the hall.* Personal talk ends here. Go back to your seat."
+  },
+  "hidden_nurse_d3_low": {
+    "name": "School Nurse",
+    "text": "*The school nurse stands by the door without pulling out the counseling chair.* I can't keep a private session going right now. If you need something, come during official counseling hours."
+  },
+  "hidden_nurse_d3_neg": {
+    "name": "School Nurse",
+    "text": "*Closing the chart binder without even looking at the chair.* If you need counseling, book an appointment during regular hours. Go back to class."
+  },
+  "morning3_date_seo_low": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon wakes her phone screen, turns it right back off, and drops her gaze to her clipboard.* I'll post the weekend schedule in the group chat. *After saying goodbye, I return to the classroom alone.*"
+  },
+  "morning3_date_dain_low": {
+    "name": "Dain",
+    "text": "*Dain glances this way, then zips her bag all the way up.* This weekend I'm just going to practice on my own."
+  },
+  "morning3_date_yuna_low": {
+    "name": "Yuna",
+    "text": "*Yuna fidgets with the edge of a folded note, then slips it back between the pages.* I'd rather just be alone this weekend."
+  },
+  "morning3_start": {
+    "name": "{name}",
+    "text": "*Friday morning, my third day at the new school. I stayed up watching the blinking message window, turned off my alarm three times and overslept.*"
+  },
+  "morning3_start_2": {
+    "name": "{name}",
+    "text": "*Adjusting my grip on my bag strap, I sprint until my breath reaches my throat. Right before the warning bell rings, I push through into the school gate.*"
+  },
+  "morning3_gate_branch": {},
+  "morning3_seo_gate_1": {
+    "name": "{name}",
+    "text": "*Seoyeon is standing beside the inner gate pillar. The warning bell is almost here, yet it looks like she hasn't gone up to the classroom yet.*"
+  },
+  "morning3_seo_gate_warm_1": {
+    "name": "{name}",
+    "text": "*Standing by the gate pillar, Seoyeon lets out a short breath and turns her eyes toward me.*"
+  },
+  "morning3_seo_gate_warm_2": {
+    "name": "Seoyeon",
+    "text": "I was out for a student council check. I happened to see you running over from way off, too."
+  },
+  "morning3_seo_gate_warm_3": {
+    "name": "{name}",
+    "text": "*A quick glance down: Seoyeon's hands are empty. The approval papers she always carries, and her clipboard, are nowhere in sight.*"
+  },
+  "morning3_seo_gate_warm_4": {
+    "name": "{name}",
+    "text": "*Seoyeon slows her pace to match my steps. A faint scent of soap rises from the cuff of her brushing sleeve.*"
+  },
+  "morning3_seo_gate_2": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon checks her wristwatch once, then looks up.* You cut it pretty close today."
+  },
+  "morning3_seo_gate_3": {
+    "name": "{name}",
+    "text": "And why are you still at the gate, Seoyeon?"
+  },
+  "morning3_seo_gate_4": {
+    "name": "Seoyeon",
+    "text": "So what if we're a little late sometimes. Better we go in together than you stay back and take the demerit alone."
+  },
+  "morning3_seo_gate_5": {
+    "name": "{name}",
+    "text": "The student council president isn't supposed to say that, is she?"
+  },
+  "morning3_seo_gate_6": {
+    "name": "Seoyeon",
+    "text": "*The corner of Seoyeon's mouth curves, soft.* I'm joking. I'll explain why we were both late."
+  },
+  "morning3_seo_gate_6_b": {
+    "name": "{name}",
+    "text": "*Seoyeon walks up to the teacher on gate duty, relays the student council notice she brought beforehand, and gets it confirmed.*"
+  },
+  "morning3_seo_gate_7": {
+    "name": "Seoyeon",
+    "text": "I told them you were late because you were helping with student council work. Come on, let's head in together. *Folding away the schedule, Seoyeon starts walking beside me.*"
+  },
+  "morning3_seo_gate_cold_1": {
+    "name": "{name}",
+    "text": "*As I step closer to call her name, Seoyeon walks on, casting only a cold glance toward my uniform name tag.*"
+  },
+  "morning3_seo_gate_cold_2": {
+    "name": "Seoyeon",
+    "text": "Transfer student. Cutting it close again today."
+  },
+  "morning3_seo_gate_cold_3": {
+    "name": "{name}",
+    "text": "*She doesn't even say my name. Only the neat click of her heels fades quickly.*"
+  },
+  "morning3_yuna_gate_1": {
+    "name": "{name}",
+    "text": "*In the shade of the zelkova tree beside the gate, Yuna stands with lowered lashes, looking down at the tips of her shoes.*"
+  },
+  "morning3_yuna_gate_warm_1": {
+    "name": "{name}",
+    "text": "*Standing beneath the zelkova tree, Yuna hears my footsteps and lifts her head.*"
+  },
+  "morning3_yuna_gate_warm_2": {
+    "name": "Yuna",
+    "text": "Can I walk to class with you?"
+  },
+  "morning3_yuna_gate_warm_3": {
+    "name": "{name}",
+    "text": "*Unfolding the note Yuna slipped into my palm as her fingers brushed mine, a single line is written in pale violet ink: 'I waited until you got here.'*"
+  },
+  "morning3_yuna_gate_warm_4": {
+    "name": "{name}",
+    "text": "Thanks for waiting since morning. *As we begin walking side by side, Yuna steps half a pace closer. Her trembling fingertips brush against the end of my sleeve.*"
+  },
+  "morning3_yuna_gate_2": {
+    "name": "{name}",
+    "text": "Yuna? Did you oversleep today, too?"
+  },
+  "morning3_yuna_gate_3": {
+    "name": "Yuna",
+    "text": "*Yuna blinks slowly, sleep still in her eyes.* I read all night and didn't notice the sun come up."
+  },
+  "morning3_yuna_gate_4": {
+    "name": "{name}",
+    "text": "You stayed up the whole night?"
+  },
+  "morning3_yuna_gate_5": {
+    "name": "Yuna",
+    "text": "I wanted to see how it ended. Once I start caring, I can't close it halfway."
+  },
+  "morning3_yuna_gate_6": {
+    "name": "Yuna",
+    "text": "Have half. This much is enough for me. *Yuna splits the bread she just opened and holds half out. Through the clear bag, the corner of a pale lavender note shows.*"
+  },
+  "morning3_yuna_gate_6_b": {
+    "name": "{name}",
+    "text": "*The note tucked under the bag has “You skipped breakfast again” written neatly in pale lavender ink.*"
+  },
+  "morning3_yuna_gate_7": {
+    "name": "Yuna",
+    "text": "Eat slowly while we walk. *Watching the side of my face as I eat the bread she shared, Yuna folds up the empty wrapper she was holding and tucks it away.*"
+  },
+  "morning3_yuna_gate_cold_1": {
+    "name": "{name}",
+    "text": "*When our eyes meet, Yuna pulls the book in her arms tight up to her chest and goes through the gate first.*"
+  },
+  "morning3_yuna_gate_cold_2": {
+    "name": "{name}",
+    "text": "*Yuna lengthens her stride and slips in among the students ahead. There's not even a gap left to call her name.*"
+  },
+  "morning3_dain_gate_1": {
+    "name": "{name}",
+    "text": "*From beyond the corner of the school gate, Dain sprints at full speed, her short brown hair bouncing in the wind.*"
+  },
+  "morning3_dain_gate_warm_1": {
+    "name": "{name}",
+    "text": "*Dain skids to a stop right beside me, breathing hard. Beads of sweat cling to her brightly flushed cheeks.*"
+  },
+  "morning3_dain_gate_warm_2": {
+    "name": "Dain",
+    "text": "Hey, that was really close! I'm not letting you run alone, so let's go together."
+  },
+  "morning3_dain_gate_warm_3": {
+    "name": "Dain",
+    "text": "{name}, grab on here. At this pace you won't lose your breath, right? *Dain slips her arm lightly through mine and matches my stride. As if she briefly missed a step, her right knee gives slightly, though she immediately recovers her pace.*"
+  },
+  "morning3_dain_gate_2": {
+    "name": "Dain",
+    "text": "Hey, the bell's about to ring! Hurry up and run!"
+  },
+  "morning3_dain_gate_3": {
+    "name": "Dain",
+    "text": "Here, grab my hand! It's only fun if we cross the gate together before the bell! *Dain holds out her palm and lowers her stance like she's set on a track.*"
+  },
+  "morning3_dain_gate_4": {
+    "name": "{name}",
+    "text": "We'll trip if we hold hands. Let's run side by side."
+  },
+  "morning3_dain_gate_4_b": {
+    "name": "Dain",
+    "text": "Fine. Then not even one step behind!"
+  },
+  "morning3_dain_gate_5": {
+    "name": "{name}",
+    "text": "*I run toward the school gate side by side with Dain. The iron gate, about to shut, looms right in front of us.*"
+  },
+  "morning3_dain_gate_5_b": {
+    "name": "Dain",
+    "text": "Ugh, wait. No, it's nothing. Let's hurry in! *For a second, Dain's right knee gives a little, and her step comes half a beat late.*"
+  },
+  "morning3_dain_gate_cold_1": {
+    "name": "{name}",
+    "text": "*Before I even have time to catch my breath, her volleyball teammates who arrived earlier call out, and Dain runs over to join their group.*"
+  },
+  "morning3_dain_gate_cold_2": {
+    "name": "Dain",
+    "text": "Oh, you're here? Going in first!"
+  },
+  "morning3_classroom_1": {
+    "name": "{name}",
+    "text": "*I open the classroom's back door just as the warning bell ends and step inside. As I set my bag down at my seat, a few classmates' eyes flick quietly over toward me.*"
+  },
+  "morning3_react_seo_1": {
+    "name": "Dain",
+    "text": "Oh? What's this? Coming to school side by side with the student council president, first thing in the morning?"
+  },
+  "morning3_react_seo_2": {
+    "name": "{name}",
+    "text": "*Yuna had been looking outside. She catches my reflection in the glass, Seoyeon right beside me, and silently pushes her bookmark in deep.*"
+  },
+  "morning3_react_yuna_1": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon adjusts her grip on the clipboard and looks back and forth between the two of us.* So you walked to school together this morning. You two look pretty close."
+  },
+  "morning3_react_yuna_1_b": {},
+  "morning3_react_yuna_2": {
+    "name": "Dain",
+    "text": "*Dain hooks an arm over the back of her chair and turns around to look this way.* Whoa, I'm jealous. I wish someone waited for me at the gate every morning too."
+  },
+  "morning3_react_yuna_2_b": {
+    "name": "{name}",
+    "text": "*Without a word, Seoyeon walks toward the front door of the classroom and gathers the student council notices.*"
+  },
+  "morning3_react_dain_1": {
+    "name": "Seoyeon",
+    "text": "You two ran in out of breath first thing this morning. If that took a lot out of you, should I share my lunchbox at lunch?"
+  },
+  "morning3_react_dain_2": {
+    "name": "{name}",
+    "text": "*Head down, Yuna draws one short, heavy line in the corner of her notebook.*"
+  },
+  "morning3_hidden_check": {},
+  "morning3_date_intro_b": {
+    "name": "{name}",
+    "text": "*Stepping out into the hallway during break to catch my breath, I spot Seoyeon standing by the window.*"
+  },
+  "hidden_homeroom_d3_1": {
+    "name": "{name}",
+    "text": "*During break after the first class, I slide open the door to the neighboring classroom—left empty for a moving class—to grab a handout I left behind.* Ma'am, you were in here by yourself? *Filling in manuscript paper on the lectern, the homeroom teacher's fountain pen halts mid-stroke.*"
+  },
+  "hidden_homeroom_d3_3": {
+    "name": "{name}",
+    "text": "*From the nib she didn't lift in time, a dot of black ink spreads across the paper.*"
+  },
+  "hidden_homeroom_d3_3_b": {
+    "name": "{name}",
+    "text": "*The homeroom teacher covers the paper with her palm, then hastily pushes the stack of manuscript sheets to one side.*"
+  },
+  "hidden_homeroom_d3_4": {
+    "name": "Homeroom Teacher",
+    "text": "It's nothing. I was just sorting school paperwork."
+  },
+  "hidden_homeroom_d3_4_b": {
+    "name": "{name}",
+    "text": "*Across the pushed-aside manuscript sheets, endlessly revised handwriting and red editing marks show faintly through.*"
+  },
+  "hidden_homeroom_d3_4_c": {
+    "name": "{name}",
+    "text": "*She pulls the attendance book over to cover them, though the corners of the manuscript pages sticking out remain unhidden.*"
+  },
+  "hidden_homeroom_d3_4_d": {
+    "name": "Homeroom Teacher",
+    "text": "*Her voice drops half a tone.* Why come all the way to this empty classroom during break instead of spending time with your friends?"
+  },
+  "hidden_homeroom_d3_4_g": {
+    "name": "{name}",
+    "text": "*On the corner of the top manuscript page peeking out from under the attendance book, two words written in red pen—'On hold'—are plainly visible. The moment my eyes fall on them, the back of the teacher's hand tenses.*"
+  },
+  "hidden_homeroom_d3_choice": {
+    "name": "{name}",
+    "text": "*We face each other across the desk. She holds the edge of the manuscript and waits for me to speak.*",
+    "choices": [
+      "I saw the manuscript paper. Are you writing a novel?",
+      "Sorry, I didn't see anything.",
+      "Let me be the first to read it when it’s finished.",
+      "I’ll read it and point out what needs fixing first."
+    ]
+  },
+  "hidden_homeroom_d3_reveal_1": {
+    "name": "Homeroom Teacher",
+    "text": "*The tension leaves the homeroom teacher's shoulders.* Too embarrassing to call it a novel, and I've held onto it too long to call it just a draft. It's been seven years already."
+  },
+  "hidden_homeroom_d3_reveal_1_b": {
+    "name": "{name}",
+    "text": "Seven years?"
+  },
+  "hidden_homeroom_d3_reveal_1_c": {
+    "name": "Homeroom Teacher",
+    "text": "Yeah, seven years. I wrote the first line back when I was in creative writing in college."
+  },
+  "hidden_homeroom_d3_reveal_1_d": {},
+  "hidden_homeroom_d3_reveal_1_e": {
+    "name": "Homeroom Teacher",
+    "text": "Around graduation I sent it to the spring literary contest and a few other calls. All rejected. After that, filing a teacher-exam application felt more realistic."
+  },
+  "hidden_homeroom_d3_reveal_1_f": {
+    "name": "{name}",
+    "text": "*She lifts a sheet of the manuscript she had turned over. The handwriting is dense.*"
+  },
+  "hidden_homeroom_d3_reveal_2": {
+    "name": "Homeroom Teacher",
+    "text": "The day I was waiting for the result of my last submission, no reply ever came. That night, I started preparing to become a teacher."
+  },
+  "hidden_homeroom_d3_reveal_2_b": {
+    "name": "Homeroom Teacher",
+    "text": "I thought I'd forget it once I settled in at school. But every time I moved desks, this stack always came along."
+  },
+  "hidden_homeroom_d3_reveal_2_c": {
+    "name": "{name}",
+    "text": "You couldn't bring yourself to throw it away, so you brought it all the way here."
+  },
+  "hidden_homeroom_d3_reveal_2_d": {
+    "name": "{name}",
+    "text": "*Setting the stack of manuscript sheets neatly beside the attendance book, the homeroom teacher lets out a small sigh.*"
+  },
+  "hidden_homeroom_d3_reveal_2_e": {
+    "name": "Homeroom Teacher",
+    "text": "Calling it regret hurts. If I think of it as a stack of paper that's just a waste to throw out, it's a little easier."
+  },
+  "hidden_homeroom_d3_reveal_2_f": {},
+  "hidden_homeroom_d3_reveal_3": {
+    "name": "Homeroom Teacher",
+    "text": "That's how I became a language arts teacher, teaching other people's writing. I still can't finish even one sentence of my own."
+  },
+  "hidden_homeroom_d3_reveal_3_b": {
+    "name": "{name}",
+    "text": "Did you really give it up?"
+  },
+  "hidden_homeroom_d3_reveal_3_c": {
+    "name": "{name}",
+    "text": "*Her fingers, resting on the manuscript, tremble slightly, then come away a beat late.*"
+  },
+  "hidden_homeroom_d3_reveal_4": {
+    "name": "Homeroom Teacher",
+    "text": "I thought I'd given up, but every free period I hide in an empty classroom and revise the same sentences."
+  },
+  "hidden_homeroom_d3_reveal_4_b": {
+    "name": "{name}",
+    "text": "*The worn, finger-marked edge of the manuscript paper. The homeroom teacher's fingertip stops over the last square where a sentence broke off.*"
+  },
+  "hidden_homeroom_d3_reveal_4_c": {
+    "name": "Homeroom Teacher",
+    "text": "*She sets the stack of manuscript pages aside next to the attendance book.* This is just my personal writing. It has nothing to do with class or grading, so you don't need to feel awkward about it."
+  },
+  "hidden_homeroom_d3_reveal_4_d": {
+    "name": "{name}",
+    "text": "Could I read it once, too?"
+  },
+  "hidden_homeroom_d3_reveal_4_e": {
+    "name": "Homeroom Teacher",
+    "text": "*The homeroom teacher looks me straight in the eye.* I'm thinking of entering it anonymously in the writing club's next open critique. Will you read it properly then?"
+  },
+  "hidden_homeroom_d3_reveal_4_f": {
+    "name": "{name}",
+    "text": "*Even after finishing evenly, the tension lingers—the homeroom teacher fiddles with a cardigan button with her thumb.*"
+  },
+  "hidden_homeroom_d3_reveal_4_g": {
+    "name": "{name}",
+    "text": "Yes. When it's out on critique day, I'll read it before anyone else."
+  },
+  "hidden_homeroom_d3_reveal_choice": {
+    "name": "{name}",
+    "text": "*Morning sunlight slants across the worn corners of seven years' worth of manuscript pages.*",
+    "choices": [
+      "Seven years isn't giving up — that's persistence",
+      "Why do you always write here?",
+      "After seven years, isn't it time to let it go?"
+    ]
+  },
+  "hidden_homeroom_d3_reveal_choice_trap": {
+    "name": "Homeroom Teacher",
+    "text": "*Her face turns cold and hard as she closes the manuscript.* I've heard that advice enough over the past seven years."
+  },
+  "hidden_homeroom_d3_reveal_trap_end": {
+    "name": "Homeroom Teacher",
+    "text": "*She pushes the stack of manuscripts deep into the drawer and turns the lock. Looking toward the window, she speaks quietly.* Break's almost over. Head back to the classroom now."
+  },
+  "hidden_homeroom_d3_reveal_choice_a": {
+    "name": "Homeroom Teacher",
+    "text": "*Keeping her head down for a moment, she lifts her eyes, her gaze softening.* Calling it persistence suddenly makes it feel less pathetic."
+  },
+  "hidden_homeroom_d3_reveal_choice_b": {
+    "name": "Homeroom Teacher",
+    "text": "Once the kids are gone, an empty classroom is much quieter than the staff room. A pretty ironic hideout for a teacher."
+  },
+  "hidden_homeroom_d3_reveal_5": {
+    "name": "Homeroom Teacher",
+    "text": "Sometime next week, I plan to show it to the other language arts teachers first. If I keep it locked in a drawer forever, I'll never put a period on it."
+  },
+  "hidden_homeroom_d3_reveal_6": {
+    "name": "{name}",
+    "text": "*My homeroom teacher presses her lower lip between her teeth for a moment, yet she doesn't hide the manuscript pages away in the drawer.*"
+  },
+  "hidden_homeroom_d3_reveal_6_b": {
+    "name": "Homeroom Teacher",
+    "text": "Until now, every night, I revised it alone and erased it alone. This time I'll actually be judged in front of other people."
+  },
+  "hidden_homeroom_d3_reveal_6_c": {
+    "name": "{name}",
+    "text": "*My homeroom teacher clears her throat softly and gathers the scattered papers together. In the quiet classroom, only the ticking of the wall clock rings clear.*"
+  },
+  "hidden_homeroom_d3_reveal_6_d": {
+    "name": "Homeroom Teacher",
+    "text": "Thank you. If you hadn't asked first today, I might have gotten scared again and put it at the very bottom of the drawer."
+  },
+  "hidden_homeroom_d3_reveal_6_e": {},
+  "hidden_homeroom_d3_reveal_6_f": {},
+  "hidden_homeroom_d3_reveal_6_g": {
+    "name": "Homeroom Teacher",
+    "text": "Let's hear your proper thoughts on the day of the literature club's critique meeting. I ought to put the rest of the pages into the document folder. *Her hand gathering the manuscript pauses over the final blank page.*"
+  },
+  "hidden_homeroom_d3_pushback": {
+    "name": "Homeroom Teacher",
+    "text": "*She slides the attendance book over the manuscript pages to hide them.* I have no intention of showing a student a teacher's personal papers ahead of time or having them judged. Let's leave curiosity at that."
+  },
+  "hidden_homeroom_d3_hide_1": {
+    "name": "Homeroom Teacher",
+    "text": "*Stacking the attendance book over the manuscript sheets, she offers a quiet smile.* Yes, they're nothing important, so don't worry about it. I'll head back to the teachers' office, so you go back to your classroom."
+  },
+  "hidden_homeroom_d3_end": {
+    "name": "{name}",
+    "text": "*The homeroom teacher closes the document folder and opens the window. A cool breeze drifts in, changing the air in the classroom.*"
+  },
+  "hidden_homeroom_d3_freetalk": {
+    "name": "Homeroom Teacher",
+    "text": "*The homeroom teacher slips the manuscript neatly into a file folder, leans lightly on the lectern, and looks my way.* You caught a side of me I didn't mean to show. We can talk a little more until the bell.",
+    "context": "Day 3 morning. In an empty classroom, a student found the homeroom teacher's personal novel manuscript. She does not ask the student to keep it secret or give private feedback; she is considering submitting it for an open critique at the literature club.",
+    "personality": "The homeroom teacher once hoped to become a novelist. She never stopped writing after becoming a teacher, but she tries to keep her private creative work separate from her role in teaching and evaluating students."
+  },
+  "hidden_nurse_d3_check": {},
+  "hidden_nurse_d3_1": {
+    "name": "{name}",
+    "text": "*During break after class ends, I open the infirmary door. Amid the antiseptic scent, yesterday's waterproof elbow bandage brushes inside my shirt sleeve.*"
+  },
+  "hidden_nurse_d3_1_b": {
+    "name": "School Nurse",
+    "text": "*The school nurse looks up from the charts she was sorting, straightens her white coat, and stands.* Oh, back again? Where are you hurt today?"
+  },
+  "hidden_nurse_d3_1_c": {
+    "name": "{name}",
+    "text": "I didn't come because I'm hurt."
+  },
+  "hidden_nurse_d3_1_d": {
+    "name": "School Nurse",
+    "text": "*She takes half a step toward me and raises an eyebrow a little.* Nothing's hurt. So why the nurse's office?"
+  },
+  "hidden_nurse_d3_1_e": {
+    "name": "{name}",
+    "text": "The air in the classroom felt a little stuffy. Would it be okay if I rested here for just a moment?"
+  },
+  "hidden_nurse_d3_2": {
+    "name": "School Nurse",
+    "text": "No fever or dizziness? Your expression looks awfully weighed down."
+  },
+  "hidden_nurse_d3_2_b": {},
+  "hidden_nurse_d3_2_c": {},
+  "hidden_nurse_d3_2_d": {},
+  "hidden_nurse_d3_2_e": {},
+  "hidden_nurse_d3_3": {
+    "name": "{name}",
+    "text": "I just wanted a quiet place to catch my breath. It's only been a few days since I transferred here, and my head already feels pretty tangled."
+  },
+  "hidden_nurse_d3_3_b": {
+    "name": "{name}",
+    "text": "*The school nurse sets the mug she was holding down on the desk without a sound.*"
+  },
+  "hidden_nurse_d3_3_c": {},
+  "hidden_nurse_d3_3_d": {},
+  "hidden_nurse_d3_4": {
+    "name": "School Nurse",
+    "text": "*The school nurse draws the bedside curtain halfway and hands me a paper cup of warm water.* Come sit down. You don't have to keep up a front in here, so take your time."
+  },
+  "hidden_nurse_d3_5_b": {},
+  "hidden_nurse_d3_5_c": {},
+  "hidden_nurse_d3_5_d": {
+    "name": "{name}",
+    "text": "*As she hands me the cup, the school nurse's warm fingertips brush the back of my hand and lightly press the rim of the paper cup.*"
+  },
+  "hidden_nurse_d3_5_e": {
+    "name": "{name}",
+    "text": "Things that are hard to bring up with my classmates keep piling up."
+  },
+  "hidden_nurse_d3_5_f": {},
+  "hidden_nurse_d3_5_g": {
+    "name": "{name}",
+    "text": "Everyone at the new school treats me so well, so out of fear of falling short of their expectations, I keep putting off what I actually need to say."
+  },
+  "hidden_nurse_d3_5_h": {
+    "name": "{name}",
+    "text": "*The school nurse traces her fingers along the handle of her mug resting at the corner of the desk.*"
+  },
+  "hidden_nurse_d3_5_i": {
+    "name": "School Nurse",
+    "text": "From what I'm hearing, this sounds like relationship trouble."
+  },
+  "hidden_nurse_d3_5_j": {
+    "name": "{name}",
+    "text": "Ah, it's not exactly something that big."
+  },
+  "hidden_nurse_d3_5_k": {
+    "name": "School Nurse",
+    "text": "*She lets out a small laugh.* It's written all over your face—you can't deny it."
+  },
+  "hidden_nurse_d3_5_m": {
+    "name": "School Nurse",
+    "text": "Since it's nothing going into an official medical chart, you can speak freely. I'll make sure to keep it confidential."
+  },
+  "hidden_nurse_d3_5_n": {
+    "name": "{name}",
+    "text": "Have you ever felt overwhelmed trying to live up to the expectations of everyone around you?"
+  },
+  "hidden_nurse_d3_5_o": {
+    "name": "School Nurse",
+    "text": "*Her gaze shifts toward the window, her thumb tightening around the handle of her mug.* Hearing you ask it like that brings back old memories."
+  },
+  "hidden_nurse_d3_5_p": {
+    "name": "School Nurse",
+    "text": "There was. Before I came to this school, when I worked on a ward at the university hospital."
+  },
+  "hidden_nurse_d3_5_q": {
+    "name": "{name}",
+    "text": "You worked at a university hospital?"
+  },
+  "hidden_nurse_d3_choice1": {
+    "name": "{name}",
+    "text": "*Her profile, hands slipped into the pockets of her white coat, is unusually still.*",
+    "choices": [
+      "What happened back then?",
+      "You don't have to tell me if it's hard to talk about.",
+      "Did you come to the school because you hated the hospital?"
+    ]
+  },
+  "hidden_nurse_d3_choice1_a": {
+    "name": "School Nurse",
+    "text": "I think it's all right to tell you once. It's a story I need to sort out for myself, too."
+  },
+  "hidden_nurse_d3_choice1_b": {
+    "name": "School Nurse",
+    "text": "Thanks for being considerate. I'll keep it short, only as much as I can handle."
+  },
+  "hidden_nurse_d3_choice1_c": {
+    "name": "School Nurse",
+    "text": "*She shakes her head, bitter.* I didn't run away just because I hated the work. It wasn't that light a reason, either."
+  },
+  "hidden_nurse_d3_6": {
+    "name": "School Nurse",
+    "text": "On the university hospital ward, when call bells rang all around, I had to keep weighing which room to run to first. I couldn't even hear my patients out."
+  },
+  "hidden_nurse_d3_6_b": {
+    "name": "{name}",
+    "text": "*When she shifts her cooling mug aside, a round ring of moisture stays behind on the glass desktop.*"
+  },
+  "hidden_nurse_d3_6_c": {
+    "name": "School Nurse",
+    "text": "I wanted to be a good nurse to everyone, and spreading myself that thin just wore me down first."
+  },
+  "hidden_nurse_d3_6_d": {
+    "name": "{name}",
+    "text": "So is that why you ended up quitting the hospital? *She touches the drawer handle, then draws her hand back.*"
+  },
+  "hidden_nurse_d3_6_e": {
+    "name": "School Nurse",
+    "text": "A seventeen-year-old patient, right around your age. Every night, that kid filled notebook after notebook talking about going back to school the next month. When things turned critical during a night shift, I got held up by a call bell in another room and arrived one step too late. I had to let that kid go without even holding their hand at the end."
+  },
+  "hidden_nurse_d3_6_f": {
+    "name": "{name}",
+    "text": "*The faded pale-green notebook I once glimpsed through the infirmary drawer comes back to me, along with the first line inside: 'To you, from that day—'*"
+  },
+  "hidden_nurse_d3_7": {
+    "name": "School Nurse",
+    "text": "The day I got back from the funeral, I handed in my resignation at the ward. Here, where kids the same age walk around in school uniforms, I wanted to see the student right in front of me through to the end without being chased by call bells."
+  },
+  "hidden_nurse_d3_7_b": {},
+  "hidden_nurse_d3_8": {
+    "name": "School Nurse",
+    "text": "So start by being honest about the feelings you can handle. Don't suffer alone trying to stay a good person in everyone's eyes."
+  },
+  "hidden_nurse_d3_8_c": {
+    "name": "{name}",
+    "text": "Thank you for telling me that, ma'am."
+  },
+  "hidden_nurse_d3_8_d": {
+    "name": "School Nurse",
+    "text": "If it's too much to sort out alone, tell me anytime. If you need it, I'll connect you with the counseling center myself."
+  },
+  "hidden_nurse_d3_8_e": {
+    "name": "{name}",
+    "text": "*I fold the counseling card she handed me in half and put it in my uniform pocket.*"
+  },
+  "hidden_nurse_d3_8_f": {
+    "name": "{name}",
+    "text": "*I take hold of the nurse's office door handle. When I hear a drawer open behind me, I think of the pale-green notebook again.*"
+  },
+  "hidden_nurse_d3_8_h": {
+    "name": "{name}",
+    "text": "Ma'am, wait a second. *I can't bring myself to open the door, and I turn. The rustle of paper inside the drawer stops.*"
+  },
+  "hidden_nurse_d3_choice2": {
+    "name": "{name}",
+    "text": "*The school nurse pushes the drawer all the way shut and looks up at me. Steeped in the scent of antiseptic, the infirmary grows quieter still.*",
+    "choices": [
+      "Do you still think about that patient a lot?",
+      "Are you okay talking more about it?",
+      "Wouldn't you feel better if you told me everything?"
+    ]
+  },
+  "hidden_nurse_d3_choice2_a": {
+    "name": "School Nurse",
+    "text": "Yeah, it comes to mind sometimes—especially when I see kids your age pushing yourselves to hold on. Back then, if I'd forced myself to stay on the ward, my hands would've shaken in front of other patients too."
+  },
+  "hidden_nurse_d3_choice2_b": {
+    "name": "School Nurse",
+    "text": "Thank you for caring. Still, I think stopping right here is just right for today. Talking helped me feel a bit lighter."
+  },
+  "hidden_nurse_d3_choice2_c": {
+    "name": "School Nurse",
+    "text": "*Her gaze settles, calm.* Whether opening up makes it easier or not is for the person who lived it to decide. Nobody beside them gets to rush that."
+  },
+  "hidden_nurse_d3_choice2_c_2": {
+    "name": "School Nurse",
+    "text": "*Catching her breath for a second, she adjusts her glasses and softens her tone.* ...Well, I know you didn't mean anything bad by it. Anyway, that's enough about me."
+  },
+  "hidden_nurse_d3_9": {
+    "name": "School Nurse",
+    "text": "You're welcome to stop by whenever your chest feels heavy. Just remember that I can't make your choices for you."
+  },
+  "hidden_nurse_d3_9_b": {
+    "name": "{name}",
+    "text": "*Taking half a step toward the desk, I pull the counseling guide card from my pocket and fidget with its corner.*"
+  },
+  "hidden_nurse_d3_9_c": {
+    "name": "School Nurse",
+    "text": "And if something ever gets too heavy to carry on your own, I won't leave it at just me—I'll team up with your homeroom teacher or the counselor to help you."
+  },
+  "hidden_nurse_d3_9_d": {
+    "name": "School Nurse",
+    "text": "Of course, don't worry—I won't tell anyone else first without your permission. *The nurse turns the counseling booking sheet on the desk toward me.*"
+  },
+  "hidden_nurse_d3_9_f": {
+    "name": "{name}",
+    "text": "*Open time slots for the infirmary and the counseling room are listed side by side on the sheet. I pick up a pen and circle one of the blank slots.*"
+  },
+  "hidden_nurse_d3_11": {
+    "name": "School Nurse",
+    "text": "*She tidies the counseling booking sheet beside the drawer.* That's all I'll write down on the schedule sheet today."
+  },
+  "hidden_nurse_d3_freetalk": {
+    "name": "School Nurse",
+    "text": "*Adjusting her glasses, she glances between the appointment sheet on her desk and my face.* There are a few minutes left before the break bell rings. Want to tell me a bit more of what you couldn't finish saying?",
+    "context": "Day 3. The student came to the infirmary for formal counseling after relationships became complicated, and the school nurse shared her experience of burnout at a university hospital. She keeps the student's worries separate from her own experience.",
+    "personality": "The school nurse is an experienced medical professional with an easygoing sense of humor. She can discuss her burnout without making the student responsible for her recovery and maintains professional boundaries."
+  },
+  "morning3_date_seo_1": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon steps half a pace closer by the corridor window and lowers her voice.* Can you keep some time free this weekend? I want to go to the park, just the two of us. No council work."
+  },
+  "morning3_date_seo_choice": {
+    "name": "Seoyeon",
+    "text": "*Waiting for my answer, Seoyeon doesn't take her eyes off me.*",
+    "choices": [
+      "Sure. What time should we meet?",
+      "I'm kind of busy",
+      "If the student council president asks, of course I have to go",
+      "If nobody else is coming, I'll clear my schedule"
+    ]
+  },
+  "morning3_date_seo_accept": {
+    "name": "{name}",
+    "text": "Sounds good, see you at the park this weekend. *At my answer, Seoyeon's cheeks color faintly. Once our talk finishes, we walk back inside the classroom.*"
+  },
+  "morning3_date_seo_accept_cool": {
+    "name": "Seoyeon",
+    "text": "*Pulling the clipboard back against her chest, her eyes harden.* ...It wasn't about work, and it wasn't a plan made with conditions attached either. Whatever—fine. I'll send you the time for the park this weekend separately later. *Finishing the talk, we head back to the classroom.*"
+  },
+  "morning3_date_seo_decline": {
+    "name": "{name}",
+    "text": "This weekend looks a bit tough for me. *When I shake my head, Seoyeon quietly lowers her gaze. From the hallway, I return to the classroom alone.*"
+  },
+  "morning3_date_dain_1": {
+    "name": "Dain",
+    "text": "*Standing by my desk inside the classroom, Dain gives her bag strap a light pat and beams.* Want to go to the arcade with me this weekend? Staying cooped up at home all day would be such a waste."
+  },
+  "morning3_date_dain_2": {
+    "name": "Dain",
+    "text": "I don't beat around the bush—I just ask straight out. Pretty nice, right? *She taps the corner of my desk with her fingertips and leans down.*"
+  },
+  "morning3_date_dain_choice": {
+    "name": "Dain",
+    "text": "If you don't hate arcades, make some time for me. Let's make plans together first this weekend, okay? *Leaning right up close, she presses me for an answer.*",
+    "choices": [
+      "Sure, let's do it",
+      "This weekend might be tough.",
+      "Since you're asking so nicely, I'll go.",
+      "Make it fun, and you've got a deal."
+    ]
+  },
+  "morning3_date_dain_accept": {
+    "name": "{name}",
+    "text": "Great, see you at the arcade this weekend. *Dain smiles so brightly her eyes curve into crescents. At the front desk, Seoyeon snaps her clipboard shut with a sharp sound.*"
+  },
+  "morning3_date_dain_accept_cool": {
+    "name": "Dain",
+    "text": "*Her smile pauses for a moment, and she shrugs.* You sound pretty half-hearted about it? Still, you said you'd come, so see you this weekend."
+  },
+  "morning3_date_dain_decline": {
+    "name": "Dain",
+    "text": "Oh, really? Can't help it if you already have plans for the weekend! Next time I'll call dibs early, so no backing out, okay?"
+  },
+  "morning3_date_dain_decline_narr": {
+    "name": "Dain",
+    "text": "Let's get ready for next class before the bell! *Giving a bright smile, she heads back to her seat and tightly grips the water bottle in the side pocket of her bag.*"
+  },
+  "morning3_date_yuna_1": {
+    "name": "{name}",
+    "text": "*Right before lunchtime, Yuna walks over without a sound and places a squarely folded note on top of my desk. Both Seoyeon's and Dain's gazes lock onto that note at once.*"
+  },
+  "morning3_date_yuna_1_b": {
+    "name": "Seoyeon",
+    "text": "Yuna. If you only ask through notes, the rest of us can't hear what you're saying."
+  },
+  "morning3_date_yuna_2": {
+    "name": "{name}",
+    "text": "*The unfolded note is written neatly in pale violet ink: 'This weekend, the used bookshop in the alley. Even if you have other plans, come if you want to spend it with me. I'll wait.'*"
+  },
+  "morning3_date_yuna_choice": {
+    "name": "Yuna",
+    "text": "If saying it out loud makes it fair, I'll say it now. I want your answer, not anyone else's. *Yuna looks at Seoyeon and Dain in turn, then meets my eyes without hiding behind her book.*",
+    "choices": [
+      "Write “I'll go” on the back of the note",
+      "Write “I can't this weekend” on the back of the note",
+      "Write on the note, “If you don’t want to go alone, I’ll come with you.”",
+      "Write on the note, “I’ll go if we keep it secret from everyone else.”"
+    ]
+  },
+  "morning3_date_yuna_accept": {
+    "name": "{name}",
+    "text": "*I write my answer on the back and hand it over. Yuna reads it to the end, carefully folds the paper, and slips it between the pages of her book.*"
+  },
+  "morning3_date_yuna_accept_cool": {
+    "name": "Yuna",
+    "text": "*After reading the reply, her fingertips pause at the edge of the paper. Folding the note into her pocket, Yuna murmurs low enough for only my ears to catch.* ...That wasn't what I meant when I invited you. Anyway, I'll be waiting this weekend."
+  },
+  "morning3_date_yuna_decline": {
+    "name": "{name}",
+    "text": "*I write the refusal on the back of the note and set it on the book. Yuna slips her bookmark in first, and only then looks down at that short sentence.*"
+  },
+  "morning3_check_multiple": {},
+  "morning3_multi_from_seo": {},
+  "morning3_multi_from_dain": {},
+  "morning3_set_multiple": {
+    "name": "{name}",
+    "text": "*Overlapping plans all on the same weekend. I can't bring myself to decide who to let down first, so I close the calendar on my phone.*"
+  },
+  "morning3_multi_from_yuna": {},
+  "morning3_end": {
+    "name": "{name}",
+    "text": "*The bell marking the end of fourth period rings long. With the scraping sound of chairs, lunchtime has begun.*"
+  },
+  "morning3_end_b": {},
+  "morning3_gate_none_1": {
+    "name": "{name}",
+    "text": "*Panting, I make it through the school gate. With nobody waiting for me, the final bell rings long overhead.*"
+  },
+  "morning3_seo_gate_neg_1": {
+    "name": "{name}",
+    "text": "*Seoyeon doesn't so much as glance at my name tag as she brushes past.*"
+  },
+  "morning3_seo_gate_neg_2": {
+    "name": "{name}",
+    "text": "*The steady click of Seoyeon's heels fades quickly inside the gate.*"
+  },
+  "morning3_yuna_gate_neg_1": {
+    "name": "{name}",
+    "text": "*Before our eyes can meet, Yuna turns her head and goes through the gate. No note, either.*"
+  },
+  "morning3_dain_gate_neg_1": {
+    "name": "{name}",
+    "text": "*Dain runs into the middle of her sports-club friends and doesn't look this way.*"
+  },
+  "morning3_dain_gate_neg_2": {
+    "name": "{name}",
+    "text": "*No greeting, not until the volleyball key chain on the end of Dain's bag turns the corner of the main building.*"
+  },
+  "morning3_date_seo_skip": {},
+  "morning3_date_dain_skip": {},
+  "morning3_date_yuna_skip": {},
+  "morning3_date_seo_neg": {
+    "name": "Seoyeon",
+    "text": "*Holding the clipboard in front of her chest, she brushes past.* I'll only post the weekend schedule in the class group chat. Don't ask me privately. *With a bitter feeling, I head back into the classroom alone.*"
+  },
+  "morning3_date_dain_neg": {
+    "name": "Dain",
+    "text": "*She zips her bag all the way up, loud.* Don't call me out this weekend. I'll be practicing alone in the gym."
+  },
+  "morning3_date_yuna_neg": {
+    "name": "Yuna",
+    "text": "*She starts to take a note from her pocket, then shoves it deep between the pages again.* Don't look for me this weekend."
+  },
+  "hidden_homeroom_d3_end_closed": {
+    "name": "{name}",
+    "text": "*The homeroom teacher gathers her document folder and steps out the classroom door. I grab my handout and head out into the hallway too.*"
+  }
 }

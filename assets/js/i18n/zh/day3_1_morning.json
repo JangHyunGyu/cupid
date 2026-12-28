@@ -1,807 +1,807 @@
 {
-    "hidden_homeroom_d3_low": {
-        "name": "班主任",
-        "text": "*在空教室门口，班主任停下脚步，不指里面的课桌，而是指向走廊。* 今天就只谈课业。快回教室去。"
-    },
-    "hidden_homeroom_d3_neg": {
-        "name": "班主任",
-        "text": "*她用点名册挡住门缝，只朝走廊那边指。* 私人谈话到此为止。回到座位上去。"
-    },
-    "hidden_nurse_d3_low": {
-        "name": "保健老师",
-        "text": "*保健老师没有把咨询用的椅子拉出来，站在门边。* 现在不方便单独接着谈。有事的话，按正式咨询时间来。"
-    },
-    "hidden_nurse_d3_neg": {
-        "name": "保健老师",
-        "text": "*她合上病历夹，看也没看椅子那边。* 需要咨询的话按正常时间预约再来。现在回教室去。"
-    },
-    "morning3_date_seo_low": {
-        "name": "书妍",
-        "text": "*书妍点亮手机屏幕又立刻关掉，视线垂回写字夹上。* 周末的日程会在群里通知。*道别后，我独自回到了教室。*"
-    },
-    "morning3_date_dain_low": {
-        "name": "多因",
-        "text": "*多因朝我这边瞥了一眼，把包的拉链拉到头。* 这个周末我就自己练。"
-    },
-    "morning3_date_yuna_low": {
-        "name": "由娜",
-        "text": "*由娜捏着折好的纸条边，又把它塞回书页之间。* 周末我就想一个人待着。"
-    },
-    "morning3_start": {
-        "name": "{name}",
-        "text": "*转学第三天，星期五早晨。昨晚盯着闪烁的消息窗口看到很晚，结果把闹钟关了三次，还是睡过了头。*"
-    },
-    "morning3_start_2": {
-        "name": "{name}",
-        "text": "*抓紧书包带，跑到气喘吁吁嗓子发紧。就在预备铃响起前一刻，我一头扎进了校门里。*"
-    },
-    "morning3_gate_branch": {},
-    "morning3_seo_gate_1": {
-        "name": "{name}",
-        "text": "*校门内侧的柱子旁站着书妍。眼看就要打预备铃了，她似乎还没回教室。*"
-    },
-    "morning3_seo_gate_warm_1": {
-        "name": "{name}",
-        "text": "*站在校门柱旁的书妍轻轻吐出一口气，把视线转向了我这边。*"
-    },
-    "morning3_seo_gate_warm_2": {
-        "name": "书妍",
-        "text": "我出来是因为学生会检查。远远地也刚好看见你跑过来。"
-    },
-    "morning3_seo_gate_warm_3": {
-        "name": "{name}",
-        "text": "*我悄悄往下一看，书妍两手空着。她平时总抱在怀里的审批文件和文件夹，都不见了。*"
-    },
-    "morning3_seo_gate_warm_4": {
-        "name": "书妍",
-        "text": "*书妍放慢脚步配合着我的步幅。擦过的袖口处飘来淡淡的肥皂清香。*"
-    },
-    "morning3_seo_gate_2": {
-        "name": "书妍",
-        "text": "*书妍看了一眼手表，抬起头。* 今天卡得挺紧的。"
-    },
-    "morning3_seo_gate_3": {
-        "name": "{name}",
-        "text": "书妍你才是，怎么还在校门口？"
-    },
-    "morning3_seo_gate_4": {
-        "name": "书妍",
-        "text": "偶尔迟到一下又怎样。总比你一个人留下扣分，两个人一起进去更好吧。"
-    },
-    "morning3_seo_gate_5": {
-        "name": "{name}",
-        "text": "学生会长这么说，不太好吧？"
-    },
-    "morning3_seo_gate_6": {
-        "name": "书妍",
-        "text": "*书妍的嘴角轻轻弯了起来。* 开玩笑的。我们一起迟到的理由，我来解释。"
-    },
-    "morning3_seo_gate_6_b": {
-        "name": "{name}",
-        "text": "*书妍走到负责守校门的老师面前，转达了提前备好的学生会通知事项并得到确认。*"
-    },
-    "morning3_seo_gate_7": {
-        "name": "书妍",
-        "text": "我已经跟老师说是帮学生会干活才迟到的。走吧，一起进去。*书妍收好日程表，与我并肩向前走去。*"
-    },
-    "morning3_seo_gate_cold_1": {
-        "name": "{name}",
-        "text": "*我刚走近想叫她的名字，书妍便迈步走开，只冷冷地瞥了一眼我的名牌。*"
-    },
-    "morning3_seo_gate_cold_2": {
-        "name": "书妍",
-        "text": "转学生。今天也卡得这么紧。"
-    },
-    "morning3_seo_gate_cold_3": {
-        "name": "{name}",
-        "text": "*连名字都不叫的声音过后，只剩整齐的鞋跟声迅速远去。*"
-    },
-    "morning3_yuna_gate_1": {
-        "name": "{name}",
-        "text": "*校门旁的榉树树荫下，由娜垂着眼睫，静静低头看着自己的鞋尖。*"
-    },
-    "morning3_yuna_gate_warm_1": {
-        "name": "{name}",
-        "text": "*站在榉树下的由娜听见我的脚步声，抬起了头。*"
-    },
-    "morning3_yuna_gate_warm_2": {
-        "name": "由娜",
-        "text": "可以一起走到教室吗？"
-    },
-    "morning3_yuna_gate_warm_3": {
-        "name": "{name}",
-        "text": "*由娜的手指擦过我的掌心递来一张纸条，展开一看，淡紫色墨水只写着一行字：“我一直在等你。”*"
-    },
-    "morning3_yuna_gate_warm_4": {
-        "name": "{name}",
-        "text": "谢谢你一大早就等在这里。*刚一并肩走起来，由娜就靠前半步。微微颤抖的指尖碰到了我的袖口。*"
-    },
-    "morning3_yuna_gate_2": {
-        "name": "{name}",
-        "text": "由娜？你今天也睡过头了？"
-    },
-    "morning3_yuna_gate_3": {
-        "name": "由娜",
-        "text": "*由娜慢慢眨了眨眼，睡意还没散。* 熬夜看书，连太阳出来了都没发觉。"
-    },
-    "morning3_yuna_gate_4": {
-        "name": "{name}",
-        "text": "你整晚都没睡？"
-    },
-    "morning3_yuna_gate_5": {
-        "name": "由娜",
-        "text": "我想知道结局怎样。一旦放在心上，就没法中途合上。"
-    },
-    "morning3_yuna_gate_6": {
-        "name": "由娜",
-        "text": "吃一半。我有这些就够了。 *由娜把刚撕开的面包掰成两半递过来。透明袋子底下，露出淡紫色纸条的一角。*"
-    },
-    "morning3_yuna_gate_6_b": {
-        "name": "{name}",
-        "text": "*塞在袋子底下的纸条上，用淡紫色墨水工整地写着“早饭又没吃吧”。*"
-    },
-    "morning3_yuna_gate_7": {
-        "name": "由娜",
-        "text": "边走边慢慢吃吧。*由娜一边打量着正吃着她分来的面包的我的侧脸，一边把手里的空包装袋叠好收起来。*"
-    },
-    "morning3_yuna_gate_cold_1": {
-        "name": "{name}",
-        "text": "*由娜和我对上视线，就把怀里的书往胸口拢得更紧，先走进了校门。*"
-    },
-    "morning3_yuna_gate_cold_2": {
-        "name": "{name}",
-        "text": "*由娜拉开步子，混进前面的学生中间。连喊名字的空隙都没有了。*"
-    },
-    "morning3_dain_gate_1": {
-        "name": "{name}",
-        "text": "*校门拐角另一头，多因一头利落的棕色短发随风轻扬，正全力朝这边飞奔而来。*"
-    },
-    "morning3_dain_gate_warm_1": {
-        "name": "{name}",
-        "text": "*多因紧挨着我停下脚步，大口喘着粗气。渗着汗珠的脸颊涨得通红。*"
-    },
-    "morning3_dain_gate_warm_2": {
-        "name": "多因",
-        "text": "喂，真的好险吧！不能让你一个人跑，一起走。"
-    },
-    "morning3_dain_gate_warm_3": {
-        "name": "多因",
-        "text": "{name}，挽着我这儿。这个速度不会喘不上气吧？*多因顺势挽住我的胳膊配合起我的步幅。她右膝像是微微踩空似地弯了一下，但立刻就重新跟上了步调。*"
-    },
-    "morning3_dain_gate_2": {
-        "name": "多因",
-        "text": "喂，马上就要打铃了！快跑！"
-    },
-    "morning3_dain_gate_3": {
-        "name": "多因",
-        "text": "快牵住我手！要在打铃前一起冲线才带劲嘛！ *她伸出手掌，压低身子做出起跑的姿势。*"
-    },
-    "morning3_dain_gate_4": {
-        "name": "{name}",
-        "text": "拉着手会摔倒的。并排跑吧。"
-    },
-    "morning3_dain_gate_4_b": {
-        "name": "多因",
-        "text": "好，不过一步都不许掉队！"
-    },
-    "morning3_dain_gate_5": {
-        "name": "{name}",
-        "text": "*我和多因并肩朝校门冲去。眼看就要关上的铁门已经近在咫尺。*"
-    },
-    "morning3_dain_gate_5_b": {
-        "name": "多因",
-        "text": "呃，等一下。不，没什么，快进去！ *一瞬间，多因的右膝微微一弯，脚步慢了半拍才跟上。*"
-    },
-    "morning3_dain_gate_cold_1": {
-        "name": "{name}",
-        "text": "*连喘口气的时间都没有，先到的排球部朋友们一叫，多因就朝那边跑过去了。*"
-    },
-    "morning3_dain_gate_cold_2": {
-        "name": "多因",
-        "text": "哦，来了？我先进去了！"
-    },
-    "morning3_classroom_1": {
-        "name": "{name}",
-        "text": "*预备铃快结束时，我推开教室后门走了进去。在座位上放下书包时，有几个同学的视线悄悄朝这边飘了过来。*"
-    },
-    "morning3_react_seo_1": {
-        "name": "多因",
-        "text": "哟，什么情况？一大早是跟学生会长并排来上学的？"
-    },
-    "morning3_react_seo_2": {
-        "name": "{name}",
-        "text": "*望着窗外的由娜确认了玻璃上映出的我和旁边的书妍，把书签无声地往深处推了进去。*"
-    },
-    "morning3_react_yuna_1": {
-        "name": "书妍",
-        "text": "*书妍重新握好文件夹，视线在我们两人之间来回看。* 一早就一起上学了啊。你们俩看起来挺亲近的。"
-    },
-    "morning3_react_yuna_1_b": {},
-    "morning3_react_yuna_2": {
-        "name": "多因",
-        "text": "*多因把胳膊搭在椅背上转过身看着这边。* 哇，真让人羡慕。要是我每天早上也有人在校门口等就好了。"
-    },
-    "morning3_react_yuna_2_b": {
-        "name": "{name}",
-        "text": "*书妍一言不发地走到教室前门那边，整理起学生会的传达文件。*"
-    },
-    "morning3_react_dain_1": {
-        "name": "书妍",
-        "text": "你们俩一大早就跑得气喘吁吁。体力要是耗得厉害，午饭我分一点便当？"
-    },
-    "morning3_react_dain_2": {
-        "name": "{name}",
-        "text": "*由娜低着头，在笔记本角落画了一条又短又深的直线。*"
-    },
-    "morning3_hidden_check": {},
-    "morning3_date_intro_b": {
-        "name": "{name}",
-        "text": "*课间休息时，我走出教室到走廊透口气，正巧看见站在窗边的书妍。*"
-    },
-    "hidden_homeroom_d3_1": {
-        "name": "{name}",
-        "text": "*第一节课下课后的休息时间，我推开因走班教学而空着的隔壁教室门去拿落下的讲义。* 老师，您一个人在这儿啊？*正在讲桌上往稿纸里填字的班主任钢笔尖猛地一顿。*"
-    },
-    "hidden_homeroom_d3_3": {
-        "name": "{name}",
-        "text": "*因为来不及收笔，笔尖在纸上洇开了一小点黑墨水。*"
-    },
-    "hidden_homeroom_d3_3_b": {
-        "name": "{name}",
-        "text": "*班主任用手掌盖住纸面，随后急忙把一叠稿纸推到一旁。*"
-    },
-    "hidden_homeroom_d3_4": {
-        "name": "班主任",
-        "text": "没什么。我只是在整理学校的文件。"
-    },
-    "hidden_homeroom_d3_4_b": {
-        "name": "{name}",
-        "text": "*被推到一旁的稿纸上，透出无数次修改的手写字迹和红色的校对符号。*"
-    },
-    "hidden_homeroom_d3_4_c": {
-        "name": "{name}",
-        "text": "*她拉过点名册盖上去，可探出边缘的稿纸角却没能遮住。*"
-    },
-    "hidden_homeroom_d3_4_d": {
-        "name": "班主任",
-        "text": "*声音低了半个调。* 为什么在休息时间跑到这间空教室来，而不是和朋友在一起？"
-    },
-    "hidden_homeroom_d3_4_g": {
-        "name": "{name}",
-        "text": "*露出点名册外的最上面那张稿纸一角，赫然写着红笔批注的“暂缓”两个字。我的视线一落上去，班主任的手背便僵住了。*"
-    },
-    "hidden_homeroom_d3_choice": {
-        "name": "{name}",
-        "text": "*我们隔着讲台面对面站着。班主任握着稿子边缘，等我开口。*",
-        "choices": [
-            "我看到稿纸了。您在写小说吗？",
-            "对不起，我什么都没看见。",
-            "写完之后，让我做第一个读者吧。",
-            "我会读，并且先指出哪里需要改。"
-        ]
-    },
-    "hidden_homeroom_d3_reveal_1": {
-        "name": "班主任",
-        "text": "*班主任紧绷的肩膀松了下来。* 说是小说吧挺羞人的，说是习作吧又捏在手里改了太久。一晃都七年了。"
-    },
-    "hidden_homeroom_d3_reveal_1_b": {
-        "name": "{name}",
-        "text": "都7年了吗？"
-    },
-    "hidden_homeroom_d3_reveal_1_c": {
-        "name": "班主任",
-        "text": "嗯，七年了。第一行是我上大学创意写作专业的时候写下的。"
-    },
-    "hidden_homeroom_d3_reveal_1_d": {},
-    "hidden_homeroom_d3_reveal_1_e": {
-        "name": "班主任",
-        "text": "毕业那会儿我投过几次文学新人奖和征文比赛，结果全落选了。后来想着，考教师编制终归还是更现实一点。"
-    },
-    "hidden_homeroom_d3_reveal_1_f": {
-        "name": "{name}",
-        "text": "*班主任拿起翻放在桌上的那一页稿纸，上面密密麻麻全是手写字迹。*"
-    },
-    "hidden_homeroom_d3_reveal_2": {
-        "name": "班主任",
-        "text": "等最后一次投稿结果的那天，一直到最后都没等来消息。那天晚上起，我就开始准备当老师了。"
-    },
-    "hidden_homeroom_d3_reveal_2_b": {
-        "name": "班主任",
-        "text": "本以为来学校安顿下来后慢慢就会忘掉，结果每次换办公桌收拾抽屉，这摞稿纸总会跟着一起过来。"
-    },
-    "hidden_homeroom_d3_reveal_2_c": {
-        "name": "{name}",
-        "text": "所以是不忍心扔掉，一路带到这儿来的。"
-    },
-    "hidden_homeroom_d3_reveal_2_d": {
-        "name": "{name}",
-        "text": "*班主任把一叠稿纸整整齐齐放到点名册旁，轻轻叹了口气。*"
-    },
-    "hidden_homeroom_d3_reveal_2_e": {
-        "name": "班主任",
-        "text": "要是叫它执念，会疼。当成舍不得扔的一沓纸，心里就好过一点。"
-    },
-    "hidden_homeroom_d3_reveal_2_f": {},
-    "hidden_homeroom_d3_reveal_3": {
-        "name": "班主任",
-        "text": "就这样成了一名教别人作文的语文老师——到头来，连自己的一句话都没能写完。"
-    },
-    "hidden_homeroom_d3_reveal_3_b": {
-        "name": "{name}",
-        "text": "您是真的放弃了吗？"
-    },
-    "hidden_homeroom_d3_reveal_3_c": {
-        "name": "{name}",
-        "text": "*搭在稿纸上的班主任的手指微微发颤，慢了一拍才移开。*"
-    },
-    "hidden_homeroom_d3_reveal_4": {
-        "name": "班主任",
-        "text": "我以为自己早死心了，结果一到没课的空档，还是躲进空教室里反复改同一句话。"
-    },
-    "hidden_homeroom_d3_reveal_4_b": {
-        "name": "{name}",
-        "text": "*沾染了手泽显得陈旧的稿纸边缘。班主任的指尖停在句子中断的最后一个方格上。*"
-    },
-    "hidden_homeroom_d3_reveal_4_c": {
-        "name": "班主任",
-        "text": "*她把那叠稿纸挪到点名册旁边。* 这是我个人的稿子，和上课、考评都没关系，你不用放在心上。"
-    },
-    "hidden_homeroom_d3_reveal_4_d": {
-        "name": "{name}",
-        "text": "我也看一看，不行吗？"
-    },
-    "hidden_homeroom_d3_reveal_4_e": {
-        "name": "班主任",
-        "text": "*班主任直视着我的眼睛。* 我打算匿名交到下次文艺部的公开合评会上。到时候，愿意正式读一读吗？"
-    },
-    "hidden_homeroom_d3_reveal_4_f": {
-        "name": "{name}",
-        "text": "*话说得很平静，紧张却好像还没散，班主任用拇指慢慢摩挲着开衫的扣子。*"
-    },
-    "hidden_homeroom_d3_reveal_4_g": {
-        "name": "{name}",
-        "text": "好，合评会那天一公开，我会比谁都先读。"
-    },
-    "hidden_homeroom_d3_reveal_choice": {
-        "name": "{name}",
-        "text": "*清晨的阳光斜斜落在边角磨损的七年手稿上。*",
-        "choices": [
-            "七年不是放弃——那是坚持",
-            "您为什么总在这里写？",
-            "七年了，不是该放下了吗？"
-        ]
-    },
-    "hidden_homeroom_d3_reveal_choice_trap": {
-        "name": "班主任",
-        "text": "*脸色冷了下来，盖上了稿纸。* 那种劝告，过去这7年我听得够多了。"
-    },
-    "hidden_homeroom_d3_reveal_trap_end": {
-        "name": "班主任",
-        "text": "*她把一摞稿纸推进抽屉深处并锁上锁扣，目光转向窗外低声说道。* 课间快结束了，现在回教室去吧。"
-    },
-    "hidden_homeroom_d3_reveal_choice_a": {
-        "name": "班主任",
-        "text": "*一直低着头的她缓缓抬起视线，眉眼柔和地舒展开。* 被你说成是坚持，好像一下子就没那么寒酸了。"
-    },
-    "hidden_homeroom_d3_reveal_choice_b": {
-        "name": "班主任",
-        "text": "学生们走后，空教室比办公室安静得多。对老师来说，算是个挺微妙的躲藏处吧。"
-    },
-    "hidden_homeroom_d3_reveal_5": {
-        "name": "班主任",
-        "text": "下周内我打算先拿给语文组里的同事们看看。老是关在抽屉里，总觉得一辈子都画不上句号。"
-    },
-    "hidden_homeroom_d3_reveal_6": {
-        "name": "{name}",
-        "text": "*班主任轻轻咬了一下下唇又松开，却没有把稿纸藏进抽屉里。*"
-    },
-    "hidden_homeroom_d3_reveal_6_b": {
-        "name": "班主任",
-        "text": "到现在为止，我都是夜里一个人改、一个人删。这次看来要在别人面前被正经评一评了。"
-    },
-    "hidden_homeroom_d3_reveal_6_c": {
-        "name": "{name}",
-        "text": "*班主任轻轻清了清嗓子，把散乱的文件拢到一起。安静的教室里，只有墙上挂钟的秒针声清晰回响。*"
-    },
-    "hidden_homeroom_d3_reveal_6_d": {
-        "name": "班主任",
-        "text": "谢谢。今天要不是你先问，我说不定又会害怕，把它塞进抽屉最底下。"
-    },
-    "hidden_homeroom_d3_reveal_6_e": {},
-    "hidden_homeroom_d3_reveal_6_f": {},
-    "hidden_homeroom_d3_reveal_6_g": {
-        "name": "班主任",
-        "text": "详细的感想等文艺部评稿会那天再正式听你说吧。剩下的部分得收进文件夹里了。*她收拾稿件的手停在了最后一张空白页上。*"
-    },
-    "hidden_homeroom_d3_pushback": {
-        "name": "班主任",
-        "text": "*她把点名册盖在稿纸上遮住。* 我可没打算把教师的私人文稿提前拿给学生看，更不想被评价。好奇心就到此为止吧。"
-    },
-    "hidden_homeroom_d3_hide_1": {
-        "name": "班主任",
-        "text": "*她把点名册叠盖在稿纸上，淡淡地笑了笑。* 嗯，不是什么重要的文件，别放在心上。我要回教务室了，你也回教室去吧。"
-    },
-    "hidden_homeroom_d3_end": {
-        "name": "{name}",
-        "text": "*班主任合上文件夹，推开窗户。凉爽的风吹进来，教室里的空气随之焕然一新。*"
-    },
-    "hidden_homeroom_d3_freetalk": {
-        "name": "班主任",
-        "text": "*班主任把稿子整齐地夹进文件夹，微微靠在讲台上，看向我。* 没想到这副样子会被撞见。打铃之前，再聊一会儿也没关系。",
-        "context": "第三天上午。在一间空教室里，学生发现了班主任私人写的小说稿。她没有要求学生保密，也没有请学生私下给意见；她正在考虑把它拿到文艺部的公开合评会上。",
-        "personality": "班主任曾经梦想成为小说家。当了老师之后，她也从未停止写作，但她努力把私人创作与自己教学、评价学生的角色分开。"
-    },
-    "hidden_nurse_d3_check": {},
-    "hidden_nurse_d3_1": {
-        "name": "{name}",
-        "text": "*下课后的课间，我推开保健室的门。在消毒水的气味中，昨天贴在手肘上的防水创可贴轻擦过衬衫袖口内侧。*"
-    },
-    "hidden_nurse_d3_1_b": {
-        "name": "保健老师",
-        "text": "*正在整理诊疗记录的保健老师抬起头，拢了拢白大褂的衣襟，站了起来。* 咦，又来了？今天哪儿受伤了？"
-    },
-    "hidden_nurse_d3_1_c": {
-        "name": "{name}",
-        "text": "我不是因为受伤才来的。"
-    },
-    "hidden_nurse_d3_1_d": {
-        "name": "保健老师",
-        "text": "*老师朝我走近半步，眉毛微微抬起。* 没受伤，来保健室做什么？"
-    },
-    "hidden_nurse_d3_1_e": {
-        "name": "{name}",
-        "text": "教室里的气氛有点闷。我可以在这儿稍微歇一会儿再走吗？"
-    },
-    "hidden_nurse_d3_2": {
-        "name": "保健老师",
-        "text": "没有发烧或者头晕吧？看你脸色挺沉重的。"
-    },
-    "hidden_nurse_d3_2_b": {},
-    "hidden_nurse_d3_2_c": {},
-    "hidden_nurse_d3_2_d": {},
-    "hidden_nurse_d3_2_e": {},
-    "hidden_nurse_d3_3": {
-        "name": "{name}",
-        "text": "就是想安静地喘口气。才转学过来没几天，心里就已经乱糟糟的了。"
-    },
-    "hidden_nurse_d3_3_b": {
-        "name": "{name}",
-        "text": "*保健老师把手里的马克杯无声地放回桌上。*"
-    },
-    "hidden_nurse_d3_3_c": {},
-    "hidden_nurse_d3_3_d": {},
-    "hidden_nurse_d3_4": {
-        "name": "保健老师",
-        "text": "*保健老师把床边的帘子拉上一半，倒了一纸杯温水递给我。* 过来坐吧。在这儿不用硬撑表情，慢慢说。"
-    },
-    "hidden_nurse_d3_5_b": {},
-    "hidden_nurse_d3_5_c": {},
-    "hidden_nurse_d3_5_d": {
-        "name": "{name}",
-        "text": "*递杯子时，保健老师温热的指尖擦过我的手背，轻轻按了按纸杯边缘。*"
-    },
-    "hidden_nurse_d3_5_e": {
-        "name": "{name}",
-        "text": "有些话很难跟同班的人开口，一直在往上堆。"
-    },
-    "hidden_nurse_d3_5_f": {},
-    "hidden_nurse_d3_5_g": {
-        "name": "{name}",
-        "text": "新学校里大家都对我很好，正因为怕辜负大家的期待，真正该说出口的话反而老是往后拖。"
-    },
-    "hidden_nurse_d3_5_h": {
-        "name": "{name}",
-        "text": "*保健老师静静摩挲着摆在桌角那只马克杯的杯柄。*"
-    },
-    "hidden_nurse_d3_5_i": {
-        "name": "保健老师",
-        "text": "听你这么说，这像是恋爱咨询啊？"
-    },
-    "hidden_nurse_d3_5_j": {
-        "name": "{name}",
-        "text": "啊，也没那么夸张。"
-    },
-    "hidden_nurse_d3_5_k": {
-        "name": "保健老师",
-        "text": "*轻轻笑出了声。* 想否认也没用，你脸上都写着呢。"
-    },
-    "hidden_nurse_d3_5_m": {
-        "name": "保健老师",
-        "text": "这不算要记进正式诊疗记录的事，你放宽心说就行。我保证替你保密。"
-    },
-    "hidden_nurse_d3_5_n": {
-        "name": "{name}",
-        "text": "老师您也有过想满足周围所有人的期待、结果觉得喘不过气的时候吗？"
-    },
-    "hidden_nurse_d3_5_o": {
-        "name": "保健老师",
-        "text": "*老师的目光移向窗外，拢着马克杯杯柄的拇指微微收紧。* 听你这么问，倒让我想起以前的事了。"
-    },
-    "hidden_nurse_d3_5_p": {
-        "name": "保健老师",
-        "text": "有过。来学校之前，在大学医院病房工作的时候。"
-    },
-    "hidden_nurse_d3_5_q": {
-        "name": "{name}",
-        "text": "您在大学医院工作过？"
-    },
-    "hidden_nurse_d3_choice1": {
-        "name": "{name}",
-        "text": "*老师把手放进白大褂口袋，侧脸静得有些不寻常。*",
-        "choices": [
-            "那时候发生了什么？",
-            "要是难开口，不说也没关系",
-            "您是因为讨厌医院才来学校的吗？"
-        ]
-    },
-    "hidden_nurse_d3_choice1_a": {
-        "name": "保健老师",
-        "text": "跟你说一次，应该没关系。这也是我自己心里需要理清的事。"
-    },
-    "hidden_nurse_d3_choice1_b": {
-        "name": "保健老师",
-        "text": "谢谢你这么体贴。我只短短讲我承受得了的部分。"
-    },
-    "hidden_nurse_d3_choice1_c": {
-        "name": "保健老师",
-        "text": "*老师苦涩地摇了摇头。* 不是单纯因为讨厌这份工作才逃走的。理由也没那么轻。"
-    },
-    "hidden_nurse_d3_6": {
-        "name": "保健老师",
-        "text": "以前在大学医院病房，呼叫铃从四面八方一齐响起时，每一刻都得权衡先跑去哪间病房，连病人的话都听不到底。"
-    },
-    "hidden_nurse_d3_6_b": {
-        "name": "{name}",
-        "text": "*老师把渐渐凉掉的马克杯往旁边挪开，玻璃桌面上留下一圈圆圆的水印。*"
-    },
-    "hidden_nurse_d3_6_c": {
-        "name": "保健老师",
-        "text": "以前总想对所有人做一个好护士，结果因为这份执念，反倒先把我自己磨垮了。"
-    },
-    "hidden_nurse_d3_6_d": {
-        "name": "{name}",
-        "text": "所以后来您才从医院辞职的吗？ *老师的手指碰了碰抽屉把手，又轻轻收了回来。*"
-    },
-    "hidden_nurse_d3_6_e": {
-        "name": "保健老师",
-        "text": "那是个跟你差不多大的十七岁患者。每天夜里都在练习本上写得满满当当的，说着下个月一定要回学校上课。夜班时病情突然恶化，我偏偏被别的病房呼叫铃拖住了脚，还是晚了一步。连最后的手都没能好好握一握，就那样送走了。"
-    },
-    "hidden_nurse_d3_6_f": {
-        "name": "{name}",
-        "text": "*脑海里突然浮现出之前从保健室抽屉缝隙瞥见的那本褪色浅绿笔记本，以及首页上写着的那句“献给那天的你——”。*"
-    },
-    "hidden_nurse_d3_7": {
-        "name": "保健老师",
-        "text": "从葬礼回来的那天，我就递交了病房的辞呈。在和那孩子同龄的孩子们穿着校服走来走去的这里，我想不被呼叫铃追着跑，好好看着眼前的学生直到最后。"
-    },
-    "hidden_nurse_d3_7_b": {},
-    "hidden_nurse_d3_8": {
-        "name": "保健老师",
-        "text": "所以你也一样，自己承受得住多少心意，就先坦诚说出来。别为了在所有人眼里当个好人，一个人硬憋在心里受罪。"
-    },
-    "hidden_nurse_d3_8_c": {
-        "name": "{name}",
-        "text": "谢谢您跟我说这些，老师。"
-    },
-    "hidden_nurse_d3_8_d": {
-        "name": "保健老师",
-        "text": "一个人理起来吃力的话，随时再来跟我说。需要的话，专业咨询室我也可以直接帮你联系。"
-    },
-    "hidden_nurse_d3_8_e": {
-        "name": "{name}",
-        "text": "*我把老师递来的咨询室介绍卡对折，放进校服口袋。*"
-    },
-    "hidden_nurse_d3_8_f": {
-        "name": "{name}",
-        "text": "*我握住保健室的门把手。听到身后传来抽屉拉开的声响时，那本淡绿色笔记本又浮现在脑海里。*"
-    },
-    "hidden_nurse_d3_8_h": {
-        "name": "{name}",
-        "text": "老师，请等一下。 *我终究没打开门，转过身。抽屉里面沙沙的纸声停了。*"
-    },
-    "hidden_nurse_d3_choice2": {
-        "name": "{name}",
-        "text": "*保健老师把抽屉彻底推拢，抬头看向我。弥漫着消毒水气息的保健室里越发安静下来。*",
-        "choices": [
-            "到现在还是常常会想起那位病人吗？",
-            "那时的事情，方便再多说一点吗？",
-            "全都说出来不会轻松一点吗？"
-        ]
-    },
-    "hidden_nurse_d3_choice2_a": {
-        "name": "保健老师",
-        "text": "嗯，偶尔还是会想起。特别是看到像你们这么大的孩子硬撑的时候更会这样。那时候要是勉强留在病房里，我在别的病人面前手也会发抖的。"
-    },
-    "hidden_nurse_d3_choice2_b": {
-        "name": "保健老师",
-        "text": "谢谢你这么关心我。不过今天说到这里就刚刚好了。多亏了你，心里轻松了些。"
-    },
-    "hidden_nurse_d3_choice2_c": {
-        "name": "保健老师",
-        "text": "*眼神沉静下来。* 说出来心里会不会好受，得由亲历的人自己决定。旁人没资格去催。"
-    },
-    "hidden_nurse_d3_choice2_c_2": {
-        "name": "保健老师",
-        "text": "*她缓了口气，扶正眼镜放低了声音。* ……算了，我知道你不是出于恶意。不过我的事就说到这儿吧。"
-    },
-    "hidden_nurse_d3_9": {
-        "name": "保健老师",
-        "text": "心里闷的时候随时欢迎你过来。不过，我没法替你做决定。"
-    },
-    "hidden_nurse_d3_9_b": {
-        "name": "{name}",
-        "text": "*我朝办公桌前半步，从口袋里拿出咨询引导卡，手指摩挲着卡片的一角。*"
-    },
-    "hidden_nurse_d3_9_c": {
-        "name": "保健老师",
-        "text": "要是遇到你一个人扛不住的事，到时我会和班主任或心理咨询室的老师一起帮你。"
-    },
-    "hidden_nurse_d3_9_d": {
-        "name": "保健老师",
-        "text": "当然了，没有你的允许我不会先告诉别人，放心吧。*老师把桌上的咨询预约表转向了我这边。*"
-    },
-    "hidden_nurse_d3_9_f": {
-        "name": "{name}",
-        "text": "*预约表上并排写着保健室和咨询室的空闲时段。我拿起笔，安静地在一个空格上画了个圈。*"
-    },
-    "hidden_nurse_d3_11": {
-        "name": "保健老师",
-        "text": "*她把咨询预约表整理好放在抽屉旁。* 病历记录就先记到这里吧。"
-    },
-    "hidden_nurse_d3_freetalk": {
-        "name": "保健老师",
-        "text": "*扶了扶眼镜，目光在桌上的预约表和我的脸之间来回看了看。* 离上课预备铃还有几分钟。刚才没说完的事，要不要再跟我聊聊？",
-        "context": "第三天。学生因人际关系变得复杂来到保健室接受正式咨询，保健老师分享了自己在大学医院经历倦怠的往事。这是一场将学生自身的烦恼与老师个人经历区分开来的咨询。",
-        "personality": "保健老师是位经验丰富的医护人员，有随和的幽默感。她可以谈论自己的倦怠，却不会让学生对她的恢复负责，并保持专业界限。"
-    },
-    "morning3_date_seo_1": {
-        "name": "书妍",
-        "text": "*走廊窗边，书妍靠近半步，压低了声音。* 这个周末能留点时间吗？不是学生会的事，想跟你两个人去公园。"
-    },
-    "morning3_date_seo_choice": {
-        "name": "书妍",
-        "text": "*书妍等待着我的回答，目光一动不动地看着我。*",
-        "choices": [
-            "好啊。几点见？",
-            "我有点忙呢",
-            "学生会长的请求那当然得去啊",
-            "要是没有别人来的话我就空出时间"
-        ]
-    },
-    "morning3_date_seo_accept": {
-        "name": "{name}",
-        "text": "好啊，周末公园见。*听到我的回答，书妍的脸颊微微泛红。聊完后我们回到了教室里。*"
-    },
-    "morning3_date_seo_accept_cool": {
-        "name": "书妍",
-        "text": "*她把手里拿着的写字夹抱回胸前，眼神变得冷硬。* ……既不是谈公事，也不是带着条件定下的约定。算了，随便吧。周末公园的时间我待会儿单独发给你。*谈话结束后，我们回到了教室。*"
-    },
-    "morning3_date_seo_decline": {
-        "name": "{name}",
-        "text": "这个周末恐怕有点不太方便。*我摇摇头，书妍悄然垂下视线。我独自从走廊回到了教室里。*"
-    },
-    "morning3_date_dain_1": {
-        "name": "多因",
-        "text": "*站在我教室课桌前的多因朝书包带轻拍了一下，爽朗笑开。* 这周末要不要跟我一起去游戏厅？一整天窝在家里多可惜啊。"
-    },
-    "morning3_date_dain_2": {
-        "name": "多因",
-        "text": "我向来不爱绕弯子，有话就直说。怎么样，干脆利落吧？ *她用指尖轻轻敲着我的桌角，俯下身来。*"
-    },
-    "morning3_date_dain_choice": {
-        "name": "多因",
-        "text": "只要不是讨厌游戏厅，也给我腾点时间嘛。这周末先跟我约好吧，嗯？ *她凑到面前催着我给个答复。*",
-        "choices": [
-            "行，去吧",
-            "这周末可能有点难",
-            "既然你都这么拜托了，那就陪你去",
-            "好玩的话就一言为定"
-        ]
-    },
-    "morning3_date_dain_accept": {
-        "name": "{name}",
-        "text": "好，周末游戏厅见。 *多因笑得眼睛弯成月牙。前排的书妍则把拿在手里的文件夹“啪”地合上。*"
-    },
-    "morning3_date_dain_accept_cool": {
-        "name": "多因",
-        "text": "*笑意微微一顿，她耸了耸肩膀。* 听起来怎么有气无力的啊？行吧，反正答应好了要来，那就周末见。"
-    },
-    "morning3_date_dain_decline": {
-        "name": "多因",
-        "text": "啊，这样啊？周末另外有事的话那也没办法！下次我可要提前占好约，到时候不许推辞哦？"
-    },
-    "morning3_date_dain_decline_narr": {
-        "name": "多因",
-        "text": "趁还没打铃，赶紧准备下节课吧！ *她爽朗地笑着回到自己座位，随即一把攥紧了书包侧袋里的水瓶。*"
-    },
-    "morning3_date_yuna_1": {
-        "name": "{name}",
-        "text": "*临近午休时，由娜悄无声息地走过来，把一张叠成方块的小纸条放在我桌上。书妍和多因的视线瞬间齐刷刷钉在了那张纸条上。*"
-    },
-    "morning3_date_yuna_1_b": {
-        "name": "书妍",
-        "text": "由娜，你只用纸条问，旁边的人不就不知道你说了什么吗。"
-    },
-    "morning3_date_yuna_2": {
-        "name": "{name}",
-        "text": "*展开的纸条上，淡紫色墨水写着娟秀工整的字迹：“这周末，巷子里的旧书店。就算已经另有安排，只要你想来我这边，就来吧。我等你。”*"
-    },
-    "morning3_date_yuna_choice": {
-        "name": "由娜",
-        "text": "要说出声让大家听见才公平的话，我现在就说。我想听的是你的回答，不是别人的。 *由娜依次看过书妍和多因，没有像平时那样用书遮住脸，而是直视着我的眼睛。*",
-        "choices": [
-            "在纸条背面写上“我去”",
-            "在纸条背面写上“这个周末我去不了”",
-            "在纸条上写：“如果你不想一个人去，我陪你。”",
-            "在纸条上写：“只要对其他人保密，我就去。”"
-        ]
-    },
-    "morning3_date_yuna_accept": {
-        "name": "{name}",
-        "text": "*我在纸条背面写下回答递回去。由娜读到最后，珍重地把纸折好，夹进书页之间。*"
-    },
-    "morning3_date_yuna_accept_cool": {
-        "name": "由娜",
-        "text": "*看完回信后，她的指尖停在纸边。由娜把纸条折好塞进口袋，用只有我听得见的微小声音嘀咕道。* ……我叫你可不是那个意思。不管怎样，周末我等你。"
-    },
-    "morning3_date_yuna_decline": {
-        "name": "{name}",
-        "text": "*我在纸条背面写下拒绝的答复，放在书上。由娜先把书签夹进去，才静静低头看那句短话。*"
-    },
-    "morning3_check_multiple": {},
-    "morning3_multi_from_seo": {},
-    "morning3_multi_from_dain": {},
-    "morning3_set_multiple": {
-        "name": "{name}",
-        "text": "*同一个周末撞在一起的约会。该先找谁开口解释，我一时毫无头绪，只好先合上了手机日历界面。*"
-    },
-    "morning3_multi_from_yuna": {},
-    "morning3_end": {
-        "name": "{name}",
-        "text": "*宣告第四节课结束的铃声拖长响起。随着拉开椅子的声响，午休时间开始了。*"
-    },
-    "morning3_end_b": {},
-    "morning3_gate_none_1": {
-        "name": "{name}",
-        "text": "*喘着粗气穿过校门。没有人在等我，头顶上的正课铃声拖长了音调响起。*"
-    },
-    "morning3_seo_gate_neg_1": {
-        "name": "{name}",
-        "text": "*书妍连看都不看我的名牌一眼，径直从身旁擦肩而过。*"
-    },
-    "morning3_seo_gate_neg_2": {
-        "name": "{name}",
-        "text": "*书妍的皮鞋声间隔均匀，很快消失在校门里面。*"
-    },
-    "morning3_yuna_gate_neg_1": {
-        "name": "{name}",
-        "text": "*由娜在跟我对上视线之前就转过头，走进校门。也没有递来的纸条。*"
-    },
-    "morning3_dain_gate_neg_1": {
-        "name": "{name}",
-        "text": "*多因朝运动部朋友们中间跑去，连回头也没往这边看一眼。*"
-    },
-    "morning3_dain_gate_neg_2": {
-        "name": "{name}",
-        "text": "*直到多因书包上的排球钥匙扣转过主楼拐角，也没听见一声招呼。*"
-    },
-    "morning3_date_seo_skip": {},
-    "morning3_date_dain_skip": {},
-    "morning3_date_yuna_skip": {},
-    "morning3_date_seo_neg": {
-        "name": "书妍",
-        "text": "*她把写字夹护在胸前与我擦肩而过。* 周末的日程我只发在班级群里，别私下来问我。*怀着酸涩的心情，我独自回到了教室。*"
-    },
-    "morning3_date_dain_neg": {
-        "name": "多因",
-        "text": "*她把书包拉链哗地一声拉到顶。* 周末别单独叫我。我要在体育馆一个人练。"
-    },
-    "morning3_date_yuna_neg": {
-        "name": "由娜",
-        "text": "*她刚要从口袋里抽出纸条，又深深插回书页之间。* 这个周末，别来找我。"
-    },
-    "hidden_homeroom_d3_end_closed": {
-        "name": "{name}",
-        "text": "*班主任收好文件夹走出了教室门。我也拿上讲义走出走廊。*"
-    }
+  "hidden_homeroom_d3_low": {
+    "name": "班主任",
+    "text": "*在空教室门口，班主任停下脚步，不指里面的课桌，而是指向走廊。* 今天就只谈课业。快回教室去。"
+  },
+  "hidden_homeroom_d3_neg": {
+    "name": "班主任",
+    "text": "*她用点名册挡住门缝，只朝走廊那边指。* 私人谈话到此为止。回到座位上去。"
+  },
+  "hidden_nurse_d3_low": {
+    "name": "保健老师",
+    "text": "*保健老师没有把咨询用的椅子拉出来，站在门边。* 现在不方便单独接着谈。有事的话，按正式咨询时间来。"
+  },
+  "hidden_nurse_d3_neg": {
+    "name": "保健老师",
+    "text": "*她合上病历夹，看也没看椅子那边。* 需要咨询的话按正常时间预约再来。现在回教室去。"
+  },
+  "morning3_date_seo_low": {
+    "name": "书妍",
+    "text": "*书妍点亮手机屏幕又立刻关掉，视线垂回写字夹上。* 周末的日程会在群里通知。*道别后，我独自回到了教室。*"
+  },
+  "morning3_date_dain_low": {
+    "name": "多因",
+    "text": "*多因朝我这边瞥了一眼，把包的拉链拉到头。* 这个周末我就自己练。"
+  },
+  "morning3_date_yuna_low": {
+    "name": "由娜",
+    "text": "*由娜捏着折好的纸条边，又把它塞回书页之间。* 周末我就想一个人待着。"
+  },
+  "morning3_start": {
+    "name": "{name}",
+    "text": "*转学第三天，星期五早晨。昨晚盯着闪烁的消息窗口看到很晚，结果把闹钟关了三次，还是睡过了头。*"
+  },
+  "morning3_start_2": {
+    "name": "{name}",
+    "text": "*抓紧书包带，跑到气喘吁吁嗓子发紧。就在预备铃响起前一刻，我一头扎进了校门里。*"
+  },
+  "morning3_gate_branch": {},
+  "morning3_seo_gate_1": {
+    "name": "{name}",
+    "text": "*校门内侧的柱子旁站着书妍。眼看就要打预备铃了，她似乎还没回教室。*"
+  },
+  "morning3_seo_gate_warm_1": {
+    "name": "{name}",
+    "text": "*站在校门柱旁的书妍轻轻吐出一口气，把视线转向了我这边。*"
+  },
+  "morning3_seo_gate_warm_2": {
+    "name": "书妍",
+    "text": "我出来是因为学生会检查。远远地也刚好看见你跑过来。"
+  },
+  "morning3_seo_gate_warm_3": {
+    "name": "{name}",
+    "text": "*我悄悄往下一看，书妍两手空着。她平时总抱在怀里的审批文件和文件夹，都不见了。*"
+  },
+  "morning3_seo_gate_warm_4": {
+    "name": "{name}",
+    "text": "*书妍放慢脚步配合着我的步幅。擦过的袖口处飘来淡淡的肥皂清香。*"
+  },
+  "morning3_seo_gate_2": {
+    "name": "书妍",
+    "text": "*书妍看了一眼手表，抬起头。* 今天卡得挺紧的。"
+  },
+  "morning3_seo_gate_3": {
+    "name": "{name}",
+    "text": "书妍你才是，怎么还在校门口？"
+  },
+  "morning3_seo_gate_4": {
+    "name": "书妍",
+    "text": "偶尔迟到一下又怎样。总比你一个人留下扣分，两个人一起进去更好吧。"
+  },
+  "morning3_seo_gate_5": {
+    "name": "{name}",
+    "text": "学生会长这么说，不太好吧？"
+  },
+  "morning3_seo_gate_6": {
+    "name": "书妍",
+    "text": "*书妍的嘴角轻轻弯了起来。* 开玩笑的。我们一起迟到的理由，我来解释。"
+  },
+  "morning3_seo_gate_6_b": {
+    "name": "{name}",
+    "text": "*书妍走到负责守校门的老师面前，转达了提前备好的学生会通知事项并得到确认。*"
+  },
+  "morning3_seo_gate_7": {
+    "name": "书妍",
+    "text": "我已经跟老师说是帮学生会干活才迟到的。走吧，一起进去。*书妍收好日程表，与我并肩向前走去。*"
+  },
+  "morning3_seo_gate_cold_1": {
+    "name": "{name}",
+    "text": "*我刚走近想叫她的名字，书妍便迈步走开，只冷冷地瞥了一眼我的名牌。*"
+  },
+  "morning3_seo_gate_cold_2": {
+    "name": "书妍",
+    "text": "转学生。今天也卡得这么紧。"
+  },
+  "morning3_seo_gate_cold_3": {
+    "name": "{name}",
+    "text": "*连名字都不叫的声音过后，只剩整齐的鞋跟声迅速远去。*"
+  },
+  "morning3_yuna_gate_1": {
+    "name": "{name}",
+    "text": "*校门旁的榉树树荫下，由娜垂着眼睫，静静低头看着自己的鞋尖。*"
+  },
+  "morning3_yuna_gate_warm_1": {
+    "name": "{name}",
+    "text": "*站在榉树下的由娜听见我的脚步声，抬起了头。*"
+  },
+  "morning3_yuna_gate_warm_2": {
+    "name": "由娜",
+    "text": "可以一起走到教室吗？"
+  },
+  "morning3_yuna_gate_warm_3": {
+    "name": "{name}",
+    "text": "*由娜的手指擦过我的掌心递来一张纸条，展开一看，淡紫色墨水只写着一行字：“我一直在等你。”*"
+  },
+  "morning3_yuna_gate_warm_4": {
+    "name": "{name}",
+    "text": "谢谢你一大早就等在这里。*刚一并肩走起来，由娜就靠前半步。微微颤抖的指尖碰到了我的袖口。*"
+  },
+  "morning3_yuna_gate_2": {
+    "name": "{name}",
+    "text": "由娜？你今天也睡过头了？"
+  },
+  "morning3_yuna_gate_3": {
+    "name": "由娜",
+    "text": "*由娜慢慢眨了眨眼，睡意还没散。* 熬夜看书，连太阳出来了都没发觉。"
+  },
+  "morning3_yuna_gate_4": {
+    "name": "{name}",
+    "text": "你整晚都没睡？"
+  },
+  "morning3_yuna_gate_5": {
+    "name": "由娜",
+    "text": "我想知道结局怎样。一旦放在心上，就没法中途合上。"
+  },
+  "morning3_yuna_gate_6": {
+    "name": "由娜",
+    "text": "吃一半。我有这些就够了。 *由娜把刚撕开的面包掰成两半递过来。透明袋子底下，露出淡紫色纸条的一角。*"
+  },
+  "morning3_yuna_gate_6_b": {
+    "name": "{name}",
+    "text": "*塞在袋子底下的纸条上，用淡紫色墨水工整地写着“早饭又没吃吧”。*"
+  },
+  "morning3_yuna_gate_7": {
+    "name": "由娜",
+    "text": "边走边慢慢吃吧。*由娜一边打量着正吃着她分来的面包的我的侧脸，一边把手里的空包装袋叠好收起来。*"
+  },
+  "morning3_yuna_gate_cold_1": {
+    "name": "{name}",
+    "text": "*由娜和我对上视线，就把怀里的书往胸口拢得更紧，先走进了校门。*"
+  },
+  "morning3_yuna_gate_cold_2": {
+    "name": "{name}",
+    "text": "*由娜拉开步子，混进前面的学生中间。连喊名字的空隙都没有了。*"
+  },
+  "morning3_dain_gate_1": {
+    "name": "{name}",
+    "text": "*校门拐角另一头，多因一头利落的棕色短发随风轻扬，正全力朝这边飞奔而来。*"
+  },
+  "morning3_dain_gate_warm_1": {
+    "name": "{name}",
+    "text": "*多因紧挨着我停下脚步，大口喘着粗气。渗着汗珠的脸颊涨得通红。*"
+  },
+  "morning3_dain_gate_warm_2": {
+    "name": "多因",
+    "text": "喂，真的好险吧！不能让你一个人跑，一起走。"
+  },
+  "morning3_dain_gate_warm_3": {
+    "name": "多因",
+    "text": "{name}，挽着我这儿。这个速度不会喘不上气吧？*多因顺势挽住我的胳膊配合起我的步幅。她右膝像是微微踩空似地弯了一下，但立刻就重新跟上了步调。*"
+  },
+  "morning3_dain_gate_2": {
+    "name": "多因",
+    "text": "喂，马上就要打铃了！快跑！"
+  },
+  "morning3_dain_gate_3": {
+    "name": "多因",
+    "text": "快牵住我手！要在打铃前一起冲线才带劲嘛！ *她伸出手掌，压低身子做出起跑的姿势。*"
+  },
+  "morning3_dain_gate_4": {
+    "name": "{name}",
+    "text": "拉着手会摔倒的。并排跑吧。"
+  },
+  "morning3_dain_gate_4_b": {
+    "name": "多因",
+    "text": "好，不过一步都不许掉队！"
+  },
+  "morning3_dain_gate_5": {
+    "name": "{name}",
+    "text": "*我和多因并肩朝校门冲去。眼看就要关上的铁门已经近在咫尺。*"
+  },
+  "morning3_dain_gate_5_b": {
+    "name": "多因",
+    "text": "呃，等一下。不，没什么，快进去！ *一瞬间，多因的右膝微微一弯，脚步慢了半拍才跟上。*"
+  },
+  "morning3_dain_gate_cold_1": {
+    "name": "{name}",
+    "text": "*连喘口气的时间都没有，先到的排球部朋友们一叫，多因就朝那边跑过去了。*"
+  },
+  "morning3_dain_gate_cold_2": {
+    "name": "多因",
+    "text": "哦，来了？我先进去了！"
+  },
+  "morning3_classroom_1": {
+    "name": "{name}",
+    "text": "*预备铃快结束时，我推开教室后门走了进去。在座位上放下书包时，有几个同学的视线悄悄朝这边飘了过来。*"
+  },
+  "morning3_react_seo_1": {
+    "name": "多因",
+    "text": "哟，什么情况？一大早是跟学生会长并排来上学的？"
+  },
+  "morning3_react_seo_2": {
+    "name": "{name}",
+    "text": "*望着窗外的由娜确认了玻璃上映出的我和旁边的书妍，把书签无声地往深处推了进去。*"
+  },
+  "morning3_react_yuna_1": {
+    "name": "书妍",
+    "text": "*书妍重新握好文件夹，视线在我们两人之间来回看。* 一早就一起上学了啊。你们俩看起来挺亲近的。"
+  },
+  "morning3_react_yuna_1_b": {},
+  "morning3_react_yuna_2": {
+    "name": "多因",
+    "text": "*多因把胳膊搭在椅背上转过身看着这边。* 哇，真让人羡慕。要是我每天早上也有人在校门口等就好了。"
+  },
+  "morning3_react_yuna_2_b": {
+    "name": "{name}",
+    "text": "*书妍一言不发地走到教室前门那边，整理起学生会的传达文件。*"
+  },
+  "morning3_react_dain_1": {
+    "name": "书妍",
+    "text": "你们俩一大早就跑得气喘吁吁。体力要是耗得厉害，午饭我分一点便当？"
+  },
+  "morning3_react_dain_2": {
+    "name": "{name}",
+    "text": "*由娜低着头，在笔记本角落画了一条又短又深的直线。*"
+  },
+  "morning3_hidden_check": {},
+  "morning3_date_intro_b": {
+    "name": "{name}",
+    "text": "*课间休息时，我走出教室到走廊透口气，正巧看见站在窗边的书妍。*"
+  },
+  "hidden_homeroom_d3_1": {
+    "name": "{name}",
+    "text": "*第一节课下课后的休息时间，我推开因走班教学而空着的隔壁教室门去拿落下的讲义。* 老师，您一个人在这儿啊？*正在讲桌上往稿纸里填字的班主任钢笔尖猛地一顿。*"
+  },
+  "hidden_homeroom_d3_3": {
+    "name": "{name}",
+    "text": "*因为来不及收笔，笔尖在纸上洇开了一小点黑墨水。*"
+  },
+  "hidden_homeroom_d3_3_b": {
+    "name": "{name}",
+    "text": "*班主任用手掌盖住纸面，随后急忙把一叠稿纸推到一旁。*"
+  },
+  "hidden_homeroom_d3_4": {
+    "name": "班主任",
+    "text": "没什么。我只是在整理学校的文件。"
+  },
+  "hidden_homeroom_d3_4_b": {
+    "name": "{name}",
+    "text": "*被推到一旁的稿纸上，透出无数次修改的手写字迹和红色的校对符号。*"
+  },
+  "hidden_homeroom_d3_4_c": {
+    "name": "{name}",
+    "text": "*她拉过点名册盖上去，可探出边缘的稿纸角却没能遮住。*"
+  },
+  "hidden_homeroom_d3_4_d": {
+    "name": "班主任",
+    "text": "*声音低了半个调。* 为什么在休息时间跑到这间空教室来，而不是和朋友在一起？"
+  },
+  "hidden_homeroom_d3_4_g": {
+    "name": "{name}",
+    "text": "*露出点名册外的最上面那张稿纸一角，赫然写着红笔批注的“暂缓”两个字。我的视线一落上去，班主任的手背便僵住了。*"
+  },
+  "hidden_homeroom_d3_choice": {
+    "name": "{name}",
+    "text": "*我们隔着讲台面对面站着。班主任握着稿子边缘，等我开口。*",
+    "choices": [
+      "我看到稿纸了。您在写小说吗？",
+      "对不起，我什么都没看见。",
+      "写完之后，让我做第一个读者吧。",
+      "我会读，并且先指出哪里需要改。"
+    ]
+  },
+  "hidden_homeroom_d3_reveal_1": {
+    "name": "班主任",
+    "text": "*班主任紧绷的肩膀松了下来。* 说是小说吧挺羞人的，说是习作吧又捏在手里改了太久。一晃都七年了。"
+  },
+  "hidden_homeroom_d3_reveal_1_b": {
+    "name": "{name}",
+    "text": "都7年了吗？"
+  },
+  "hidden_homeroom_d3_reveal_1_c": {
+    "name": "班主任",
+    "text": "嗯，七年了。第一行是我上大学创意写作专业的时候写下的。"
+  },
+  "hidden_homeroom_d3_reveal_1_d": {},
+  "hidden_homeroom_d3_reveal_1_e": {
+    "name": "班主任",
+    "text": "毕业那会儿我投过几次文学新人奖和征文比赛，结果全落选了。后来想着，考教师编制终归还是更现实一点。"
+  },
+  "hidden_homeroom_d3_reveal_1_f": {
+    "name": "{name}",
+    "text": "*班主任拿起翻放在桌上的那一页稿纸，上面密密麻麻全是手写字迹。*"
+  },
+  "hidden_homeroom_d3_reveal_2": {
+    "name": "班主任",
+    "text": "等最后一次投稿结果的那天，一直到最后都没等来消息。那天晚上起，我就开始准备当老师了。"
+  },
+  "hidden_homeroom_d3_reveal_2_b": {
+    "name": "班主任",
+    "text": "本以为来学校安顿下来后慢慢就会忘掉，结果每次换办公桌收拾抽屉，这摞稿纸总会跟着一起过来。"
+  },
+  "hidden_homeroom_d3_reveal_2_c": {
+    "name": "{name}",
+    "text": "所以是不忍心扔掉，一路带到这儿来的。"
+  },
+  "hidden_homeroom_d3_reveal_2_d": {
+    "name": "{name}",
+    "text": "*班主任把一叠稿纸整整齐齐放到点名册旁，轻轻叹了口气。*"
+  },
+  "hidden_homeroom_d3_reveal_2_e": {
+    "name": "班主任",
+    "text": "要是叫它执念，会疼。当成舍不得扔的一沓纸，心里就好过一点。"
+  },
+  "hidden_homeroom_d3_reveal_2_f": {},
+  "hidden_homeroom_d3_reveal_3": {
+    "name": "班主任",
+    "text": "就这样成了一名教别人作文的语文老师——到头来，连自己的一句话都没能写完。"
+  },
+  "hidden_homeroom_d3_reveal_3_b": {
+    "name": "{name}",
+    "text": "您是真的放弃了吗？"
+  },
+  "hidden_homeroom_d3_reveal_3_c": {
+    "name": "{name}",
+    "text": "*搭在稿纸上的班主任的手指微微发颤，慢了一拍才移开。*"
+  },
+  "hidden_homeroom_d3_reveal_4": {
+    "name": "班主任",
+    "text": "我以为自己早死心了，结果一到没课的空档，还是躲进空教室里反复改同一句话。"
+  },
+  "hidden_homeroom_d3_reveal_4_b": {
+    "name": "{name}",
+    "text": "*沾染了手泽显得陈旧的稿纸边缘。班主任的指尖停在句子中断的最后一个方格上。*"
+  },
+  "hidden_homeroom_d3_reveal_4_c": {
+    "name": "班主任",
+    "text": "*她把那叠稿纸挪到点名册旁边。* 这是我个人的稿子，和上课、考评都没关系，你不用放在心上。"
+  },
+  "hidden_homeroom_d3_reveal_4_d": {
+    "name": "{name}",
+    "text": "我也看一看，不行吗？"
+  },
+  "hidden_homeroom_d3_reveal_4_e": {
+    "name": "班主任",
+    "text": "*班主任直视着我的眼睛。* 我打算匿名交到下次文艺部的公开合评会上。到时候，愿意正式读一读吗？"
+  },
+  "hidden_homeroom_d3_reveal_4_f": {
+    "name": "{name}",
+    "text": "*话说得很平静，紧张却好像还没散，班主任用拇指慢慢摩挲着开衫的扣子。*"
+  },
+  "hidden_homeroom_d3_reveal_4_g": {
+    "name": "{name}",
+    "text": "好，合评会那天一公开，我会比谁都先读。"
+  },
+  "hidden_homeroom_d3_reveal_choice": {
+    "name": "{name}",
+    "text": "*清晨的阳光斜斜落在边角磨损的七年手稿上。*",
+    "choices": [
+      "七年不是放弃——那是坚持",
+      "您为什么总在这里写？",
+      "七年了，不是该放下了吗？"
+    ]
+  },
+  "hidden_homeroom_d3_reveal_choice_trap": {
+    "name": "班主任",
+    "text": "*脸色冷了下来，盖上了稿纸。* 那种劝告，过去这7年我听得够多了。"
+  },
+  "hidden_homeroom_d3_reveal_trap_end": {
+    "name": "班主任",
+    "text": "*她把一摞稿纸推进抽屉深处并锁上锁扣，目光转向窗外低声说道。* 课间快结束了，现在回教室去吧。"
+  },
+  "hidden_homeroom_d3_reveal_choice_a": {
+    "name": "班主任",
+    "text": "*一直低着头的她缓缓抬起视线，眉眼柔和地舒展开。* 被你说成是坚持，好像一下子就没那么寒酸了。"
+  },
+  "hidden_homeroom_d3_reveal_choice_b": {
+    "name": "班主任",
+    "text": "学生们走后，空教室比办公室安静得多。对老师来说，算是个挺微妙的躲藏处吧。"
+  },
+  "hidden_homeroom_d3_reveal_5": {
+    "name": "班主任",
+    "text": "下周内我打算先拿给语文组里的同事们看看。老是关在抽屉里，总觉得一辈子都画不上句号。"
+  },
+  "hidden_homeroom_d3_reveal_6": {
+    "name": "{name}",
+    "text": "*班主任轻轻咬了一下下唇又松开，却没有把稿纸藏进抽屉里。*"
+  },
+  "hidden_homeroom_d3_reveal_6_b": {
+    "name": "班主任",
+    "text": "到现在为止，我都是夜里一个人改、一个人删。这次看来要在别人面前被正经评一评了。"
+  },
+  "hidden_homeroom_d3_reveal_6_c": {
+    "name": "{name}",
+    "text": "*班主任轻轻清了清嗓子，把散乱的文件拢到一起。安静的教室里，只有墙上挂钟的秒针声清晰回响。*"
+  },
+  "hidden_homeroom_d3_reveal_6_d": {
+    "name": "班主任",
+    "text": "谢谢。今天要不是你先问，我说不定又会害怕，把它塞进抽屉最底下。"
+  },
+  "hidden_homeroom_d3_reveal_6_e": {},
+  "hidden_homeroom_d3_reveal_6_f": {},
+  "hidden_homeroom_d3_reveal_6_g": {
+    "name": "班主任",
+    "text": "详细的感想等文艺部评稿会那天再正式听你说吧。剩下的部分得收进文件夹里了。*她收拾稿件的手停在了最后一张空白页上。*"
+  },
+  "hidden_homeroom_d3_pushback": {
+    "name": "班主任",
+    "text": "*她把点名册盖在稿纸上遮住。* 我可没打算把教师的私人文稿提前拿给学生看，更不想被评价。好奇心就到此为止吧。"
+  },
+  "hidden_homeroom_d3_hide_1": {
+    "name": "班主任",
+    "text": "*她把点名册叠盖在稿纸上，淡淡地笑了笑。* 嗯，不是什么重要的文件，别放在心上。我要回教务室了，你也回教室去吧。"
+  },
+  "hidden_homeroom_d3_end": {
+    "name": "{name}",
+    "text": "*班主任合上文件夹，推开窗户。凉爽的风吹进来，教室里的空气随之焕然一新。*"
+  },
+  "hidden_homeroom_d3_freetalk": {
+    "name": "班主任",
+    "text": "*班主任把稿子整齐地夹进文件夹，微微靠在讲台上，看向我。* 没想到这副样子会被撞见。打铃之前，再聊一会儿也没关系。",
+    "context": "第三天上午。在一间空教室里，学生发现了班主任私人写的小说稿。她没有要求学生保密，也没有请学生私下给意见；她正在考虑把它拿到文艺部的公开合评会上。",
+    "personality": "班主任曾经梦想成为小说家。当了老师之后，她也从未停止写作，但她努力把私人创作与自己教学、评价学生的角色分开。"
+  },
+  "hidden_nurse_d3_check": {},
+  "hidden_nurse_d3_1": {
+    "name": "{name}",
+    "text": "*下课后的课间，我推开保健室的门。在消毒水的气味中，昨天贴在手肘上的防水创可贴轻擦过衬衫袖口内侧。*"
+  },
+  "hidden_nurse_d3_1_b": {
+    "name": "保健老师",
+    "text": "*正在整理诊疗记录的保健老师抬起头，拢了拢白大褂的衣襟，站了起来。* 咦，又来了？今天哪儿受伤了？"
+  },
+  "hidden_nurse_d3_1_c": {
+    "name": "{name}",
+    "text": "我不是因为受伤才来的。"
+  },
+  "hidden_nurse_d3_1_d": {
+    "name": "保健老师",
+    "text": "*老师朝我走近半步，眉毛微微抬起。* 没受伤，来保健室做什么？"
+  },
+  "hidden_nurse_d3_1_e": {
+    "name": "{name}",
+    "text": "教室里的气氛有点闷。我可以在这儿稍微歇一会儿再走吗？"
+  },
+  "hidden_nurse_d3_2": {
+    "name": "保健老师",
+    "text": "没有发烧或者头晕吧？看你脸色挺沉重的。"
+  },
+  "hidden_nurse_d3_2_b": {},
+  "hidden_nurse_d3_2_c": {},
+  "hidden_nurse_d3_2_d": {},
+  "hidden_nurse_d3_2_e": {},
+  "hidden_nurse_d3_3": {
+    "name": "{name}",
+    "text": "就是想安静地喘口气。才转学过来没几天，心里就已经乱糟糟的了。"
+  },
+  "hidden_nurse_d3_3_b": {
+    "name": "{name}",
+    "text": "*保健老师把手里的马克杯无声地放回桌上。*"
+  },
+  "hidden_nurse_d3_3_c": {},
+  "hidden_nurse_d3_3_d": {},
+  "hidden_nurse_d3_4": {
+    "name": "保健老师",
+    "text": "*保健老师把床边的帘子拉上一半，倒了一纸杯温水递给我。* 过来坐吧。在这儿不用硬撑表情，慢慢说。"
+  },
+  "hidden_nurse_d3_5_b": {},
+  "hidden_nurse_d3_5_c": {},
+  "hidden_nurse_d3_5_d": {
+    "name": "{name}",
+    "text": "*递杯子时，保健老师温热的指尖擦过我的手背，轻轻按了按纸杯边缘。*"
+  },
+  "hidden_nurse_d3_5_e": {
+    "name": "{name}",
+    "text": "有些话很难跟同班的人开口，一直在往上堆。"
+  },
+  "hidden_nurse_d3_5_f": {},
+  "hidden_nurse_d3_5_g": {
+    "name": "{name}",
+    "text": "新学校里大家都对我很好，正因为怕辜负大家的期待，真正该说出口的话反而老是往后拖。"
+  },
+  "hidden_nurse_d3_5_h": {
+    "name": "{name}",
+    "text": "*保健老师静静摩挲着摆在桌角那只马克杯的杯柄。*"
+  },
+  "hidden_nurse_d3_5_i": {
+    "name": "保健老师",
+    "text": "听你这么说，这像是恋爱咨询啊？"
+  },
+  "hidden_nurse_d3_5_j": {
+    "name": "{name}",
+    "text": "啊，也没那么夸张。"
+  },
+  "hidden_nurse_d3_5_k": {
+    "name": "保健老师",
+    "text": "*轻轻笑出了声。* 想否认也没用，你脸上都写着呢。"
+  },
+  "hidden_nurse_d3_5_m": {
+    "name": "保健老师",
+    "text": "这不算要记进正式诊疗记录的事，你放宽心说就行。我保证替你保密。"
+  },
+  "hidden_nurse_d3_5_n": {
+    "name": "{name}",
+    "text": "老师您也有过想满足周围所有人的期待、结果觉得喘不过气的时候吗？"
+  },
+  "hidden_nurse_d3_5_o": {
+    "name": "保健老师",
+    "text": "*老师的目光移向窗外，拢着马克杯杯柄的拇指微微收紧。* 听你这么问，倒让我想起以前的事了。"
+  },
+  "hidden_nurse_d3_5_p": {
+    "name": "保健老师",
+    "text": "有过。来学校之前，在大学医院病房工作的时候。"
+  },
+  "hidden_nurse_d3_5_q": {
+    "name": "{name}",
+    "text": "您在大学医院工作过？"
+  },
+  "hidden_nurse_d3_choice1": {
+    "name": "{name}",
+    "text": "*老师把手放进白大褂口袋，侧脸静得有些不寻常。*",
+    "choices": [
+      "那时候发生了什么？",
+      "要是难开口，不说也没关系",
+      "您是因为讨厌医院才来学校的吗？"
+    ]
+  },
+  "hidden_nurse_d3_choice1_a": {
+    "name": "保健老师",
+    "text": "跟你说一次，应该没关系。这也是我自己心里需要理清的事。"
+  },
+  "hidden_nurse_d3_choice1_b": {
+    "name": "保健老师",
+    "text": "谢谢你这么体贴。我只短短讲我承受得了的部分。"
+  },
+  "hidden_nurse_d3_choice1_c": {
+    "name": "保健老师",
+    "text": "*老师苦涩地摇了摇头。* 不是单纯因为讨厌这份工作才逃走的。理由也没那么轻。"
+  },
+  "hidden_nurse_d3_6": {
+    "name": "保健老师",
+    "text": "以前在大学医院病房，呼叫铃从四面八方一齐响起时，每一刻都得权衡先跑去哪间病房，连病人的话都听不到底。"
+  },
+  "hidden_nurse_d3_6_b": {
+    "name": "{name}",
+    "text": "*老师把渐渐凉掉的马克杯往旁边挪开，玻璃桌面上留下一圈圆圆的水印。*"
+  },
+  "hidden_nurse_d3_6_c": {
+    "name": "保健老师",
+    "text": "以前总想对所有人做一个好护士，结果因为这份执念，反倒先把我自己磨垮了。"
+  },
+  "hidden_nurse_d3_6_d": {
+    "name": "{name}",
+    "text": "所以后来您才从医院辞职的吗？ *老师的手指碰了碰抽屉把手，又轻轻收了回来。*"
+  },
+  "hidden_nurse_d3_6_e": {
+    "name": "保健老师",
+    "text": "那是个跟你差不多大的十七岁患者。每天夜里都在练习本上写得满满当当的，说着下个月一定要回学校上课。夜班时病情突然恶化，我偏偏被别的病房呼叫铃拖住了脚，还是晚了一步。连最后的手都没能好好握一握，就那样送走了。"
+  },
+  "hidden_nurse_d3_6_f": {
+    "name": "{name}",
+    "text": "*脑海里突然浮现出之前从保健室抽屉缝隙瞥见的那本褪色浅绿笔记本，以及首页上写着的那句“献给那天的你——”。*"
+  },
+  "hidden_nurse_d3_7": {
+    "name": "保健老师",
+    "text": "从葬礼回来的那天，我就递交了病房的辞呈。在和那孩子同龄的孩子们穿着校服走来走去的这里，我想不被呼叫铃追着跑，好好看着眼前的学生直到最后。"
+  },
+  "hidden_nurse_d3_7_b": {},
+  "hidden_nurse_d3_8": {
+    "name": "保健老师",
+    "text": "所以你也一样，自己承受得住多少心意，就先坦诚说出来。别为了在所有人眼里当个好人，一个人硬憋在心里受罪。"
+  },
+  "hidden_nurse_d3_8_c": {
+    "name": "{name}",
+    "text": "谢谢您跟我说这些，老师。"
+  },
+  "hidden_nurse_d3_8_d": {
+    "name": "保健老师",
+    "text": "一个人理起来吃力的话，随时再来跟我说。需要的话，专业咨询室我也可以直接帮你联系。"
+  },
+  "hidden_nurse_d3_8_e": {
+    "name": "{name}",
+    "text": "*我把老师递来的咨询室介绍卡对折，放进校服口袋。*"
+  },
+  "hidden_nurse_d3_8_f": {
+    "name": "{name}",
+    "text": "*我握住保健室的门把手。听到身后传来抽屉拉开的声响时，那本淡绿色笔记本又浮现在脑海里。*"
+  },
+  "hidden_nurse_d3_8_h": {
+    "name": "{name}",
+    "text": "老师，请等一下。 *我终究没打开门，转过身。抽屉里面沙沙的纸声停了。*"
+  },
+  "hidden_nurse_d3_choice2": {
+    "name": "{name}",
+    "text": "*保健老师把抽屉彻底推拢，抬头看向我。弥漫着消毒水气息的保健室里越发安静下来。*",
+    "choices": [
+      "到现在还是常常会想起那位病人吗？",
+      "那时的事情，方便再多说一点吗？",
+      "全都说出来不会轻松一点吗？"
+    ]
+  },
+  "hidden_nurse_d3_choice2_a": {
+    "name": "保健老师",
+    "text": "嗯，偶尔还是会想起。特别是看到像你们这么大的孩子硬撑的时候更会这样。那时候要是勉强留在病房里，我在别的病人面前手也会发抖的。"
+  },
+  "hidden_nurse_d3_choice2_b": {
+    "name": "保健老师",
+    "text": "谢谢你这么关心我。不过今天说到这里就刚刚好了。多亏了你，心里轻松了些。"
+  },
+  "hidden_nurse_d3_choice2_c": {
+    "name": "保健老师",
+    "text": "*眼神沉静下来。* 说出来心里会不会好受，得由亲历的人自己决定。旁人没资格去催。"
+  },
+  "hidden_nurse_d3_choice2_c_2": {
+    "name": "保健老师",
+    "text": "*她缓了口气，扶正眼镜放低了声音。* ……算了，我知道你不是出于恶意。不过我的事就说到这儿吧。"
+  },
+  "hidden_nurse_d3_9": {
+    "name": "保健老师",
+    "text": "心里闷的时候随时欢迎你过来。不过，我没法替你做决定。"
+  },
+  "hidden_nurse_d3_9_b": {
+    "name": "{name}",
+    "text": "*我朝办公桌前半步，从口袋里拿出咨询引导卡，手指摩挲着卡片的一角。*"
+  },
+  "hidden_nurse_d3_9_c": {
+    "name": "保健老师",
+    "text": "要是遇到你一个人扛不住的事，到时我会和班主任或心理咨询室的老师一起帮你。"
+  },
+  "hidden_nurse_d3_9_d": {
+    "name": "保健老师",
+    "text": "当然了，没有你的允许我不会先告诉别人，放心吧。*老师把桌上的咨询预约表转向了我这边。*"
+  },
+  "hidden_nurse_d3_9_f": {
+    "name": "{name}",
+    "text": "*预约表上并排写着保健室和咨询室的空闲时段。我拿起笔，安静地在一个空格上画了个圈。*"
+  },
+  "hidden_nurse_d3_11": {
+    "name": "保健老师",
+    "text": "*她把咨询预约表整理好放在抽屉旁。* 预约表就先整理到这里吧。"
+  },
+  "hidden_nurse_d3_freetalk": {
+    "name": "保健老师",
+    "text": "*扶了扶眼镜，目光在桌上的预约表和我的脸之间来回看了看。* 离上课预备铃还有几分钟。刚才没说完的事，要不要再跟我聊聊？",
+    "context": "第三天。学生因人际关系变得复杂来到保健室接受正式咨询，保健老师分享了自己在大学医院经历倦怠的往事。这是一场将学生自身的烦恼与老师个人经历区分开来的咨询。",
+    "personality": "保健老师是位经验丰富的医护人员，有随和的幽默感。她可以谈论自己的倦怠，却不会让学生对她的恢复负责，并保持专业界限。"
+  },
+  "morning3_date_seo_1": {
+    "name": "书妍",
+    "text": "*走廊窗边，书妍靠近半步，压低了声音。* 这个周末能留点时间吗？不是学生会的事，想跟你两个人去公园。"
+  },
+  "morning3_date_seo_choice": {
+    "name": "书妍",
+    "text": "*书妍等待着我的回答，目光一动不动地看着我。*",
+    "choices": [
+      "好啊。几点见？",
+      "我有点忙呢",
+      "学生会长的请求那当然得去啊",
+      "要是没有别人来的话我就空出时间"
+    ]
+  },
+  "morning3_date_seo_accept": {
+    "name": "{name}",
+    "text": "好啊，周末公园见。*听到我的回答，书妍的脸颊微微泛红。聊完后我们回到了教室里。*"
+  },
+  "morning3_date_seo_accept_cool": {
+    "name": "书妍",
+    "text": "*她把手里拿着的写字夹抱回胸前，眼神变得冷硬。* ……既不是谈公事，也不是带着条件定下的约定。算了，随便吧。周末公园的时间我待会儿单独发给你。*谈话结束后，我们回到了教室。*"
+  },
+  "morning3_date_seo_decline": {
+    "name": "{name}",
+    "text": "这个周末恐怕有点不太方便。*我摇摇头，书妍悄然垂下视线。我独自从走廊回到了教室里。*"
+  },
+  "morning3_date_dain_1": {
+    "name": "多因",
+    "text": "*站在我教室课桌前的多因朝书包带轻拍了一下，爽朗笑开。* 这周末要不要跟我一起去游戏厅？一整天窝在家里多可惜啊。"
+  },
+  "morning3_date_dain_2": {
+    "name": "多因",
+    "text": "我向来不爱绕弯子，有话就直说。怎么样，干脆利落吧？ *她用指尖轻轻敲着我的桌角，俯下身来。*"
+  },
+  "morning3_date_dain_choice": {
+    "name": "多因",
+    "text": "只要不是讨厌游戏厅，也给我腾点时间嘛。这周末先跟我约好吧，嗯？ *她凑到面前催着我给个答复。*",
+    "choices": [
+      "行，去吧",
+      "这周末可能有点难",
+      "既然你都这么拜托了，那就陪你去",
+      "好玩的话就一言为定"
+    ]
+  },
+  "morning3_date_dain_accept": {
+    "name": "{name}",
+    "text": "好，周末游戏厅见。 *多因笑得眼睛弯成月牙。前排的书妍则把拿在手里的文件夹“啪”地合上。*"
+  },
+  "morning3_date_dain_accept_cool": {
+    "name": "多因",
+    "text": "*笑意微微一顿，她耸了耸肩膀。* 听起来怎么有气无力的啊？行吧，反正答应好了要来，那就周末见。"
+  },
+  "morning3_date_dain_decline": {
+    "name": "多因",
+    "text": "啊，这样啊？周末另外有事的话那也没办法！下次我可要提前占好约，到时候不许推辞哦？"
+  },
+  "morning3_date_dain_decline_narr": {
+    "name": "多因",
+    "text": "趁还没打铃，赶紧准备下节课吧！ *她爽朗地笑着回到自己座位，随即一把攥紧了书包侧袋里的水瓶。*"
+  },
+  "morning3_date_yuna_1": {
+    "name": "{name}",
+    "text": "*临近午休时，由娜悄无声息地走过来，把一张叠成方块的小纸条放在我桌上。书妍和多因的视线瞬间齐刷刷钉在了那张纸条上。*"
+  },
+  "morning3_date_yuna_1_b": {
+    "name": "书妍",
+    "text": "由娜，你只用纸条问，旁边的人不就不知道你说了什么吗。"
+  },
+  "morning3_date_yuna_2": {
+    "name": "{name}",
+    "text": "*展开的纸条上，淡紫色墨水写着娟秀工整的字迹：“这周末，巷子里的旧书店。就算已经另有安排，只要你想来我这边，就来吧。我等你。”*"
+  },
+  "morning3_date_yuna_choice": {
+    "name": "由娜",
+    "text": "要说出声让大家听见才公平的话，我现在就说。我想听的是你的回答，不是别人的。 *由娜依次看过书妍和多因，没有像平时那样用书遮住脸，而是直视着我的眼睛。*",
+    "choices": [
+      "在纸条背面写上“我去”",
+      "在纸条背面写上“这个周末我去不了”",
+      "在纸条上写：“如果你不想一个人去，我陪你。”",
+      "在纸条上写：“只要对其他人保密，我就去。”"
+    ]
+  },
+  "morning3_date_yuna_accept": {
+    "name": "{name}",
+    "text": "*我在纸条背面写下回答递回去。由娜读到最后，珍重地把纸折好，夹进书页之间。*"
+  },
+  "morning3_date_yuna_accept_cool": {
+    "name": "由娜",
+    "text": "*看完回信后，她的指尖停在纸边。由娜把纸条折好塞进口袋，用只有我听得见的微小声音嘀咕道。* ……我叫你可不是那个意思。不管怎样，周末我等你。"
+  },
+  "morning3_date_yuna_decline": {
+    "name": "{name}",
+    "text": "*我在纸条背面写下拒绝的答复，放在书上。由娜先把书签夹进去，才静静低头看那句短话。*"
+  },
+  "morning3_check_multiple": {},
+  "morning3_multi_from_seo": {},
+  "morning3_multi_from_dain": {},
+  "morning3_set_multiple": {
+    "name": "{name}",
+    "text": "*同一个周末撞在一起的约会。该先找谁开口解释，我一时毫无头绪，只好先合上了手机日历界面。*"
+  },
+  "morning3_multi_from_yuna": {},
+  "morning3_end": {
+    "name": "{name}",
+    "text": "*宣告第四节课结束的铃声拖长响起。随着拉开椅子的声响，午休时间开始了。*"
+  },
+  "morning3_end_b": {},
+  "morning3_gate_none_1": {
+    "name": "{name}",
+    "text": "*喘着粗气穿过校门。没有人在等我，头顶上的正课铃声拖长了音调响起。*"
+  },
+  "morning3_seo_gate_neg_1": {
+    "name": "{name}",
+    "text": "*书妍连看都不看我的名牌一眼，径直从身旁擦肩而过。*"
+  },
+  "morning3_seo_gate_neg_2": {
+    "name": "{name}",
+    "text": "*书妍的皮鞋声间隔均匀，很快消失在校门里面。*"
+  },
+  "morning3_yuna_gate_neg_1": {
+    "name": "{name}",
+    "text": "*由娜在跟我对上视线之前就转过头，走进校门。也没有递来的纸条。*"
+  },
+  "morning3_dain_gate_neg_1": {
+    "name": "{name}",
+    "text": "*多因朝运动部朋友们中间跑去，连回头也没往这边看一眼。*"
+  },
+  "morning3_dain_gate_neg_2": {
+    "name": "{name}",
+    "text": "*直到多因书包上的排球钥匙扣转过主楼拐角，也没听见一声招呼。*"
+  },
+  "morning3_date_seo_skip": {},
+  "morning3_date_dain_skip": {},
+  "morning3_date_yuna_skip": {},
+  "morning3_date_seo_neg": {
+    "name": "书妍",
+    "text": "*她把写字夹护在胸前与我擦肩而过。* 周末的日程我只发在班级群里，别私下来问我。*怀着酸涩的心情，我独自回到了教室。*"
+  },
+  "morning3_date_dain_neg": {
+    "name": "多因",
+    "text": "*她把书包拉链哗地一声拉到顶。* 周末别单独叫我。我要在体育馆一个人练。"
+  },
+  "morning3_date_yuna_neg": {
+    "name": "由娜",
+    "text": "*她刚要从口袋里抽出纸条，又深深插回书页之间。* 这个周末，别来找我。"
+  },
+  "hidden_homeroom_d3_end_closed": {
+    "name": "{name}",
+    "text": "*班主任收好文件夹走出了教室门。我也拿上讲义走出走廊。*"
+  }
 }

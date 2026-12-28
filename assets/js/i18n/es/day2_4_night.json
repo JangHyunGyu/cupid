@@ -1,380 +1,380 @@
 {
-    "night2_start": {
-        "name": "{name}",
-        "text": "*Nada más salir de la ducha y acostarme en la cama, el celular suena seguido y aparecen notificaciones de nuevos mensajes.*"
-    },
-    "night2_msg_1": {},
-    "night2_msg_dain_specific": {
-        "name": "Dain",
-        "text": "¡Oye, el tteokbokki que comimos después de clase estaba buenísimo!"
-    },
-    "night2_msg_dain_specific_2": {
-        "name": "Dain",
-        "text": "¡Mañana apostamos otra vez, pero esta vez lo cambiamos a un deporte que gane yo!"
-    },
-    "night2_msg_seo_general": {
-        "name": "Seoyeon",
-        "text": "Mañana a la hora del almuerzo dejaré abierta la puerta de la azotea. Sube si te cuadra el horario"
-    },
-    "night2_msg_seo_specific": {
-        "name": "Seoyeon",
-        "text": "Gracias por venir hoy a la sala del consejo y echar una mano. Gracias a ti acabamos mucho antes de lo normal."
-    },
-    "night2_msg_seo_specific_2": {
-        "name": "Seoyeon",
-        "text": "Ya sé que se te da bien el trabajo, así que igual te vuelvo a llamar. Ve preparándote."
-    },
-    "night2_msg_yuna_specific": {
-        "name": "Yuna",
-        "text": "La pieza de piano que escuchamos juntos hoy en el anexo, ¿qué te pareció?"
-    },
-    "night2_msg_yuna_specific_2": {
-        "name": "Yuna",
-        "text": "La próxima vez, ponme también una canción que suelas escuchar."
-    },
-    "night2_msg_dain_general": {
-        "name": "Dain",
-        "text": "¡Oye, mañana en el almuerzo vamos sí o sí a la tienda juntos!"
-    },
-    "night2_msg_dain_general_merge": {
-        "name": "Seoyeon",
-        "text": "Hoy también fue un día movido, ¿no? No te quedes despierto hasta muy tarde"
-    },
-    "night2_msg_seo_general_alt": {
-        "name": "Seoyeon",
-        "text": "Mañana a la hora del almuerzo dejaré abierta la puerta de la azotea. Sube si te cuadra el horario"
-    },
-    "night2_msg_yuna_general": {
-        "name": "Yuna",
-        "text": "¿Vendrás mañana a la hora de comer hacia el anexo de la biblioteca?"
-    },
-    "night2_msg_generic": {
-        "name": "Dain",
-        "text": "Oye, mañana por la mañana nos vemos en clase. ¡No llegues tarde!"
-    },
-    "night2_msg_generic_2": {
-        "name": "Seoyeon",
-        "text": "Mañana en el almuerzo dejo la azotea abierta."
-    },
-    "night2_msg_generic_3": {},
-    "night2_msg_7": {
-        "name": "{name}",
-        "text": "*Miro uno y otro chat de la lista en la pantalla. Dudo un instante a quién responder primero.*"
-    },
-    "night2_choice": {
-        "name": "{name}",
-        "text": "*En la lista de mensajería, ¿a quién le contesto primero?*",
-        "choices": [
-            "Contestarle a Dain primero",
-            "Contestarle a Seoyeon primero",
-            "Contestarle a Yuna primero"
-        ]
-    },
-    "night2_reply_dain_1": {},
-    "night2_reply_dain_2": {},
-    "night2_reply_dain_2_established": {
-        "name": "Dain",
-        "text": "¡¿Eh, hacías como si nada cuando pedí agua antes y tú también te estabas muriendo del picante?!"
-    },
-    "night2_reply_dain_2_first": {
-        "name": "Dain",
-        "text": "¡Oh, tteokbokki suena genial! ¿Pero tú también aguantas poco el picante?"
-    },
-    "night2_reply_dain_3": {
-        "name": "Dain",
-        "text": "¡Hecho, la próxima pedimos el más suave! A mí también me arde la boca cuando como picante jaja"
-    },
-    "night2_reply_dain_4": {
-        "name": "Dain",
-        "text": "Ah, pero en serio: si no pica, no se puede llamar tteokbokki, jaja."
-    },
-    "night2_reply_dain_5": {
-        "name": "{name}",
-        "text": "*Llegan sin tregua tres mensajes seguidos de Dain.*"
-    },
-    "night2_reply_dain_react_high": {
-        "name": "Dain",
-        "text": "Ay, hablar de tteokbokki de noche ya me dio hambre otra vez jaja ¡Mañana después de clases ven al gimnasio sin falta!"
-    },
-    "night2_reply_dain_react_default": {
-        "name": "Dain",
-        "text": "Jaja vale, ¡duerme bien esta noche! ¡Nos vemos mañana!"
-    },
-    "night2_reply_seo_1": {
-        "name": "{name}",
-        "text": "Bueno, si me llamas en un apuro te volveré a ayudar"
-    },
-    "night2_reply_seo_2": {
-        "name": "Seoyeon",
-        "text": "Aunque luego te arrepientas de haberlo dicho, no te voy a dejar escapar"
-    },
-    "night2_reply_seo_3": {
-        "name": "{name}",
-        "text": "Con tal de que no haya nada de lo que arrepentirse, todo bien"
-    },
-    "night2_reply_seo_4": {
-        "name": "Seoyeon",
-        "text": "Mañana en el almuerzo también dejo abierta la puerta de la azotea, así que ven y no llegues tarde."
-    },
-    "night2_reply_seo_5": {
-        "name": "{name}",
-        "text": "*Sobre la pantalla en pausa, el indicador de que Seoyeon está escribiendo parpadea un instante y desaparece.*"
-    },
-    "night2_reply_seo_react_high": {
-        "name": "Seoyeon",
-        "text": "Me acordaré muy bien de eso de que vendrás siempre que te llame. Buenas noches."
-    },
-    "night2_reply_seo_react_default": {
-        "name": "Seoyeon",
-        "text": "Entendido. No te acuestes tarde y nos vemos mañana."
-    },
-    "night2_reply_yuna_1": {},
-    "night2_reply_yuna_2": {},
-    "night2_reply_yuna_3": {
-        "name": "{name}",
-        "text": "*Tras un buen rato en silencio, aparece al fin un nuevo mensaje en el chat.*"
-    },
-    "night2_reply_yuna_4": {},
-    "night2_reply_yuna_5": {
-        "name": "{name}",
-        "text": "*Toco el enlace de la lista nocturna que envió Yuna. Junto a la tercera pista de la lista parpadea un pequeño icono de reproducción.*"
-    },
-    "night2_reply_yuna_6": {
-        "name": "Yuna",
-        "text": "Escucha esa canción hasta que se apague la última nota"
-    },
-    "night2_reply_yuna_6_b": {
-        "name": "{name}",
-        "text": "*Me pongo los auriculares y pulso reproducir. Detrás de las notas graves del piano, se marca un ritmo pesado de batería. El último acorde se desvanece y la barra de reproducción se detiene al final.*"
-    },
-    "night2_reply_yuna_6_c": {},
-    "night2_reply_yuna_7": {
-        "name": "{name}",
-        "text": "*Justo debajo del título de la lista veo una nota de una línea que dejó Yuna. «La tercera es la menos silenciosa.»*"
-    },
-    "night2_reply_yuna_react_high": {
-        "name": "Yuna",
-        "text": "Si ya la escuchaste hasta el final, mañana al vernos me cuentas qué te pareció. ¿Vienes al anexo?"
-    },
-    "night2_reply_yuna_react_default": {
-        "name": "Yuna",
-        "text": "Seguro que ya terminaste de escucharla. Es tarde, buenas noches."
-    },
-    "night2_dain_freetalk": {
-        "name": "Dain",
-        "text": "Espera, antes de que te duermas. ¿Qué fue lo más divertido de hoy?",
-        "context": "[Medio: mensajes de celular] La segunda noche tras el traslado, Dain y el alumno comentan su día. Solo recuerdan lugares o actividades compartidos si constan en los eventos guardados. Se continúa el intercambio de mensajes; aún no son pareja.",
-        "personality": "Dain es una jugadora de voleibol franca y de reacciones rápidas. Su energía se siente incluso en los mensajes, pero no presiona al otro para que responda. Cuando alguien le interesa, lo demuestra de forma natural mediante bromas y preguntas directas."
-    },
-    "night2_seo_freetalk": {
-        "name": "Seoyeon",
-        "text": "Ah, espera. Todavía no te dormiste, ¿verdad?",
-        "context": "Es la noche del segundo día desde la transferencia y la conversación con Seoyeon continúa un poco más por mensajes. Lo que ocurrió hoy en la escuela y los mensajes que acaban de intercambiar son hechos consumados. Todavía no son pareja; apenas están conociéndose mejor. Como hablan por celular, no inventes contacto físico ni acciones en el mismo espacio.",
-        "personality": "Seoyeon es una presidenta del consejo estudiantil serena y con criterios muy claros. Aunque le interese alguien, no exagera: muestra su curiosidad entre bromas breves y preguntas sinceras. No intenta controlar lo que dice la otra persona ni actúa como si la relación ya estuviera definida."
-    },
-    "night2_yuna_freetalk": {
-        "name": "Yuna",
-        "text": "Espera. Si todavía estás despierto... ¿quieres que hablemos un poco más?",
-        "context": "[Medio: mensajes de celular] La segunda noche tras el traslado, continúa una conversación tranquila con Yuna. Recordar préstamos de libros, visitas al anexo y música compartida solo cuando los eventos guardados o los mensajes recientes lo confirmen. Aún no son pareja y están en lugares distintos.",
-        "personality": "Yuna es una lectora prudente y observadora. Piensa bien las palabras antes de enviar un mensaje y, a medida que se siente cómoda, empieza a compartir poco a poco sus gustos y preguntas. No interpreta el silencio como ansiedad y respeta el ritmo de la otra persona."
-    },
-    "night2_hidden_check": {},
-    "night2_hidden_homeroom_1": {
-        "name": "{name}",
-        "text": "*Cuando voy a cerrar la ventana de mensajería, en la lista de notificaciones superior aparece un aviso del sistema de orientación escolar: 'Orientación inicial de adaptación para estudiante trasladado completada'. Debajo figuran también las horas en que la sala de profesores queda vacía después de clase.*"
-    },
-    "night2_hidden_homeroom_2": {},
-    "night2_hidden_homeroom_3": {
-        "name": "{name}",
-        "text": "*Reviso la ubicación del botón de reserva de consejería y cierro la notificación.*"
-    },
-    "night2_hidden_nurse_1": {
-        "name": "{name}",
-        "text": "*En la lista de notificaciones de arriba aparece una alerta de la aplicación de salud escolar: «Registro de enfermería: abrasión en el codo (leve). Mantener la curita impermeable hasta mañana antes de venir a clase y cambiarla en enfermería si se despega».*"
-    },
-    "night2_hidden_nurse_2": {
-        "name": "{name}",
-        "text": "*Doblo el codo. La curita que me puso la enfermera sigue bien pegada y no se ha levantado.*"
-    },
-    "night2_end_1": {},
-    "night2_flashback_1": {
-        "name": "{name}",
-        "text": "*Tras terminar de conversar, dejo abierto aquel viejo chat al que nunca pude responder, escribiendo y borrando unas pocas letras una y otra vez hasta que mis dedos se detienen.*"
-    },
-    "night2_flashback_2": {
-        "name": "{name}",
-        "text": "*En la foto que queda en el álbum, solo se ve a medias el rastro de un garabato en la esquina del tablero del pupitre.*"
-    },
-    "night2_flashback_3": {
-        "name": "{name}",
-        "text": "*Al abrir después el bloc de notas, siguen ahí en fila frases que nunca envié. «Profe, en el pupitre de Sojeong—» «Hoy también los chicos—». Todas se cortan en la primera línea, y la última edición marca las 2:17 a.m.*"
-    },
-    "night2_flashback_5": {
-        "name": "{name}",
-        "text": "*El borrador guardado número 38 es el último. El lugar de Sojeong quedó vacío hasta la última hora del día siguiente, cuando el tutor solo dijo brevemente que se había cambiado de escuela.*"
-    },
-    "night2_flashback_7": {
-        "name": "{name}",
-        "text": "*Coloco el pulgar sobre el botón de eliminar, pero al final no logro pulsarlo y cierro el bloc de notas.*"
-    },
-    "night2_flashback_8": {},
-    "night2_flashback_9": {
-        "name": "{name}",
-        "text": "*Los chats de las dos personas a las que aún no he respondido siguen ahí, en lo alto de la lista.*"
-    },
-    "night2_flashback_10": {},
-    "night2_end_2": {
-        "name": "{name}",
-        "text": "*Dejando en pantalla los avisos sin responder, pulso en silencio el botón de encendido y apago la pantalla.*"
-    },
-    "night2_end_2_b": {},
-    "night2_end_3_b": {
-        "name": "{name}",
-        "text": "*Incluso después de que se apaga la luz, no puedo soltar el teléfono por mucho tiempo.*"
-    },
-    "night2_end_4_b": {
-        "name": "{name}",
-        "text": "*Como no consigo dormir, enciendo la luz de la cocina. Con manos torpes preparo una tortilla enrollada, les hago cortes a unas salchichas, lo guardo en el recipiente de acompañamientos de la fiambrera de mañana y lo meto en la nevera.*"
-    },
-    "night2_end_4_c": {},
-    "forced_violation_day2_after_seoyeon": {
-        "name": "Seoyeon",
-        "text": "*Tras un breve silencio, llega una respuesta gélida.* Por mucho que sea, acabas de cruzar una línea que no debías cruzar. Será mejor que no hablemos más por hoy.",
-        "choices": [
-            "Disculparse sin poner excusas y detener la conversación.",
-            "Intentar explicar que fue un malentendido."
-        ]
-    },
-    "forced_violation_day2_seoyeon_apologize": {
-        "name": "Seoyeon",
-        "text": "*El tono rígido no se suaviza ni un poco.* Ya leí tu disculpa. Eso no borra lo que acaba de pasar. No me escribas por un tiempo."
-    },
-    "forced_violation_day2_seoyeon_excuse": {
-        "name": "Seoyeon",
-        "text": "*Seoyeon me corta de inmediato.* Eso no es algo que admita excusas. Mantengamos la distancia un tiempo hasta que se aclare todo."
-    },
-    "forced_violation_day2_after_yuna": {
-        "name": "Yuna",
-        "text": "*Tras una larga pausa helada, vuelve una respuesta gélida.* Te dije que no y aun así me ignoraste hasta el final. Ahora mismo no quiero cruzar ni una palabra contigo. No vuelvas a escribirme.",
-        "choices": [
-            "Pedir perdón sin excusas y terminar la conversación.",
-            "Intentar explicar que fue un malentendido."
-        ]
-    },
-    "forced_violation_day2_yuna_apologize": {
-        "name": "Yuna",
-        "text": "*Solo tras un instante de silencio llega una respuesta breve.* Te he oído. Aun así, ahora mismo no puedo seguir cerca de ti. Nos vemos mañana."
-    },
-    "forced_violation_day2_yuna_excuse": {
-        "name": "Yuna",
-        "text": "*Corta mis excusas sin darles pie.* Te dije claramente que no. Esto no se arregla con excusas."
-    },
-    "forced_violation_day2_after_dain": {
-        "name": "Dain",
-        "text": "*Sin rastro de su tono bromista habitual, llega su respuesta tras un denso silencio.* Esto no es broma. Que sigas insistiendo cuando te dije que no, no lo voy a dejar pasar.",
-        "choices": [
-            "Pedir perdón sin excusas y terminar la conversación.",
-            "Intentar explicar que fue un malentendido."
-        ]
-    },
-    "forced_violation_day2_dain_apologize": {
-        "name": "Dain",
-        "text": "*Solo deja una respuesta corta después de un buen rato.* Está bien. Por hoy lo dejamos aquí. Si volvemos a hablar otro día, lo decidiré yo."
-    },
-    "forced_violation_day2_dain_excuse": {
-        "name": "Dain",
-        "text": "*Me corta con frialdad.* No, no pongas excusas. Fuiste tú quien siguió insistiendo aunque te dije que no."
-    },
-    "forced_violation_day2_after_teacher": {
-        "name": "Profesora",
-        "text": "*Marca el límite con tono firme.* Lo que acabas de hacer cruzó claramente la línea. No te acerques más. Esto lo voy a tratar según el procedimiento que corresponde.",
-        "choices": [
-            "Pedir perdón sin excusas y terminar la conversación.",
-            "Intentar explicar que fue un malentendido."
-        ]
-    },
-    "forced_violation_day2_teacher_apologize": {
-        "name": "Profesora",
-        "text": "*Toma aire un momento y habla.* La disculpa la oí. Aun así, el procedimiento necesario seguirá según las normas. No digas nada más."
-    },
-    "forced_violation_day2_teacher_excuse": {
-        "name": "Profesora",
-        "text": "*Corta la explicación con calma pero firmeza.* Ahora no toca ponerse a soltar excusas. No digas más y guarda la distancia."
-    },
-    "forced_violation_day2_after_nurse": {
-        "name": "Enfermera",
-        "text": "*Se le borra de golpe el tono de broma de la cara.* Desde ahora, guarda la distancia. Lo de ahora lo registro tal cual y se lo aviso a quien corresponda.",
-        "choices": [
-            "Pedir perdón sin excusas y terminar la conversación.",
-            "Intentar explicar que fue un malentendido."
-        ]
-    },
-    "forced_violation_day2_nurse_apologize": {
-        "name": "Enfermera",
-        "text": "*Un momento después, responde con firmeza.* La disculpa la voy a escuchar. Aun así, el registro oficial y el aviso siguen tal cual. La conversación de hoy se queda aquí."
-    },
-    "forced_violation_day2_nurse_excuse": {
-        "name": "Enfermera",
-        "text": "*Su voz baja aún más.* ¿Crees que llamarlo malentendido cambia lo que acaba de pasar? Te dije que no y lo ignoraste."
-    },
-    "night2_reply_dain_1_established": {
-        "name": "{name}",
-        "text": "Si te soy sincero, el tteokbokki de hoy también picaba bastante para mí jaja"
-    },
-    "night2_reply_dain_1_first": {
-        "name": "{name}",
-        "text": "¿Y si mañana después de clases también vamos por tteokbokki frente a la escuela? Eso sí, aguanto poco el picante jaja"
-    },
-    "night2_reply_yuna_1_established": {
-        "name": "{name}",
-        "text": "Ya voy por la mitad del libro que me prestaste. Está bastante bueno"
-    },
-    "night2_reply_yuna_1_first": {
-        "name": "{name}",
-        "text": "Si mañana paso por el anexo, ¿me prestas uno de tus libros favoritos? Lo leeré hasta el final."
-    },
-    "night2_reply_yuna_1_music_check": {},
-    "night2_reply_yuna_1_music": {
-        "name": "{name}",
-        "text": "Por cierto, la pieza de piano que escuchamos juntos antes en el anexo tenía muy buen ambiente. La próxima vez te pongo algo de mi gusto"
-    },
-    "night2_reply_yuna_4_established": {
-        "name": "Yuna",
-        "text": "Te acabo de mandar el enlace de la lista que escuchamos antes. Escucha también la tercera pista sin falta"
-    },
-    "night2_reply_yuna_4_first": {
-        "name": "Yuna",
-        "text": "Te mando una lista que me importa. Empieza por la tercera canción."
-    },
-    "night2_msg_generic_3_established": {
-        "name": "Yuna",
-        "text": "El libro que te presté, ¿hasta dónde lo leíste ya?"
-    },
-    "night2_msg_generic_3_first": {
-        "name": "Yuna",
-        "text": "¿Tú qué libros sueles leer?"
-    },
-    "night2_reply_dain_react_neg": {
-        "name": "Dain",
-        "text": "Está bien. Ya duérmete. *Solo desaparece el «1» de no leído y no llega ninguna respuesta más.*"
-    },
-    "night2_reply_seo_react_neg": {
-        "name": "Seoyeon",
-        "text": "Hasta mañana. *Tan pronto como se envía la respuesta, se marca como leída de inmediato y solo llega un saludo seco.*"
-    },
-    "night2_reply_yuna_react_neg": {
-        "name": "Yuna",
-        "text": "...Buenas noches. *Tras el saludo corto, la burbuja se corta ahí.*"
-    },
-    "night2_reply_dain_1_visit": {},
-    "night2_reply_yuna_4_visit": {},
-    "night2_msg_seo_general_route": {},
-    "night2_reply_yuna_2_music": {
-        "name": "Yuna",
-        "text": "Sí. Me alegra que te haya gustado la pieza de piano que escuchamos antes. Cuando termines de leer el libro, cuéntame qué te pareció, ¿vale?"
-    },
-    "night2_reply_yuna_2_plain": {
-        "name": "Yuna",
-        "text": "Sí. Cuando termines de leerlo hasta el final, cuéntame sin falta qué te pareció."
-    }
+  "night2_start": {
+    "name": "{name}",
+    "text": "*Nada más salir de la ducha y acostarme en la cama, el celular suena seguido y aparecen notificaciones de nuevos mensajes.*"
+  },
+  "night2_msg_1": {},
+  "night2_msg_dain_specific": {
+    "name": "Dain",
+    "text": "¡Oye, el tteokbokki que comimos después de clase estaba buenísimo!"
+  },
+  "night2_msg_dain_specific_2": {
+    "name": "Dain",
+    "text": "¡Mañana apostamos otra vez, pero esta vez lo cambiamos a un deporte que gane yo!"
+  },
+  "night2_msg_seo_general": {
+    "name": "Seoyeon",
+    "text": "Mañana a la hora del almuerzo dejaré abierta la puerta de la azotea. Sube si te cuadra el horario"
+  },
+  "night2_msg_seo_specific": {
+    "name": "Seoyeon",
+    "text": "Gracias por venir hoy a la sala del consejo y echar una mano. Gracias a ti acabamos mucho antes de lo normal."
+  },
+  "night2_msg_seo_specific_2": {
+    "name": "Seoyeon",
+    "text": "Ya sé que se te da bien el trabajo, así que igual te vuelvo a llamar. Ve preparándote."
+  },
+  "night2_msg_yuna_specific": {
+    "name": "Yuna",
+    "text": "La pieza de piano que escuchamos juntos hoy en el anexo, ¿qué te pareció?"
+  },
+  "night2_msg_yuna_specific_2": {
+    "name": "Yuna",
+    "text": "La próxima vez, ponme también una canción que suelas escuchar."
+  },
+  "night2_msg_dain_general": {
+    "name": "Dain",
+    "text": "¡Oye, mañana en el almuerzo vamos sí o sí a la tienda juntos!"
+  },
+  "night2_msg_dain_general_merge": {
+    "name": "Seoyeon",
+    "text": "Hoy también fue un día movido, ¿no? No te quedes despierto hasta muy tarde"
+  },
+  "night2_msg_seo_general_alt": {
+    "name": "Seoyeon",
+    "text": "Mañana a la hora del almuerzo dejaré abierta la puerta de la azotea. Sube si te cuadra el horario"
+  },
+  "night2_msg_yuna_general": {
+    "name": "Yuna",
+    "text": "¿Vendrás mañana a la hora de comer hacia el anexo de la biblioteca?"
+  },
+  "night2_msg_generic": {
+    "name": "Dain",
+    "text": "Oye, mañana por la mañana nos vemos en clase. ¡No llegues tarde!"
+  },
+  "night2_msg_generic_2": {
+    "name": "Seoyeon",
+    "text": "Mañana en el almuerzo dejo la azotea abierta."
+  },
+  "night2_msg_generic_3": {},
+  "night2_msg_7": {
+    "name": "{name}",
+    "text": "*Miro uno y otro chat de la lista en la pantalla. Dudo un instante a quién responder primero.*"
+  },
+  "night2_choice": {
+    "name": "{name}",
+    "text": "*En la lista de mensajería, ¿a quién le contesto primero?*",
+    "choices": [
+      "Contestarle a Dain primero",
+      "Contestarle a Seoyeon primero",
+      "Contestarle a Yuna primero"
+    ]
+  },
+  "night2_reply_dain_1": {},
+  "night2_reply_dain_2": {},
+  "night2_reply_dain_2_established": {
+    "name": "Dain",
+    "text": "¡¿Eh, hacías como si nada cuando pedí agua antes y tú también te estabas muriendo del picante?!"
+  },
+  "night2_reply_dain_2_first": {
+    "name": "Dain",
+    "text": "¡Oh, tteokbokki suena genial! ¿Pero tú también aguantas poco el picante?"
+  },
+  "night2_reply_dain_3": {
+    "name": "Dain",
+    "text": "¡Hecho, la próxima pedimos el más suave! A mí también me arde la boca cuando como picante jaja"
+  },
+  "night2_reply_dain_4": {
+    "name": "Dain",
+    "text": "Ah, pero en serio: si no pica, no se puede llamar tteokbokki, jaja."
+  },
+  "night2_reply_dain_5": {
+    "name": "{name}",
+    "text": "*Llegan sin tregua tres mensajes seguidos de Dain.*"
+  },
+  "night2_reply_dain_react_high": {
+    "name": "Dain",
+    "text": "Ay, hablar de tteokbokki de noche ya me dio hambre otra vez jaja ¡Mañana después de clases ven al gimnasio sin falta!"
+  },
+  "night2_reply_dain_react_default": {
+    "name": "Dain",
+    "text": "Jaja vale, ¡duerme bien esta noche! ¡Nos vemos mañana!"
+  },
+  "night2_reply_seo_1": {
+    "name": "{name}",
+    "text": "Azotea mañana al mediodía, entendido. No llegaré tarde."
+  },
+  "night2_reply_seo_2": {
+    "name": "Seoyeon",
+    "text": "Aunque luego te arrepientas de haberlo dicho, no te voy a dejar escapar"
+  },
+  "night2_reply_seo_3": {
+    "name": "{name}",
+    "text": "Con tal de que no haya nada de lo que arrepentirse, todo bien"
+  },
+  "night2_reply_seo_4": {
+    "name": "Seoyeon",
+    "text": "Mañana en el almuerzo también dejo abierta la puerta de la azotea, así que ven y no llegues tarde."
+  },
+  "night2_reply_seo_5": {
+    "name": "{name}",
+    "text": "*Sobre la pantalla en pausa, el indicador de que Seoyeon está escribiendo parpadea un instante y desaparece.*"
+  },
+  "night2_reply_seo_react_high": {
+    "name": "Seoyeon",
+    "text": "Me acordaré muy bien de eso de que vendrás siempre que te llame. Buenas noches."
+  },
+  "night2_reply_seo_react_default": {
+    "name": "Seoyeon",
+    "text": "Entendido. No te acuestes tarde y nos vemos mañana."
+  },
+  "night2_reply_yuna_1": {},
+  "night2_reply_yuna_2": {},
+  "night2_reply_yuna_3": {
+    "name": "{name}",
+    "text": "*Tras un buen rato en silencio, aparece al fin un nuevo mensaje en el chat.*"
+  },
+  "night2_reply_yuna_4": {},
+  "night2_reply_yuna_5": {
+    "name": "{name}",
+    "text": "*Toco el enlace de la lista nocturna que envió Yuna. Junto a la tercera pista de la lista parpadea un pequeño icono de reproducción.*"
+  },
+  "night2_reply_yuna_6": {
+    "name": "Yuna",
+    "text": "Escucha esa canción hasta que se apague la última nota"
+  },
+  "night2_reply_yuna_6_b": {
+    "name": "{name}",
+    "text": "*Me pongo los auriculares y pulso reproducir. Detrás de las notas graves del piano, se marca un ritmo pesado de batería. El último acorde se desvanece y la barra de reproducción se detiene al final.*"
+  },
+  "night2_reply_yuna_6_c": {},
+  "night2_reply_yuna_7": {
+    "name": "{name}",
+    "text": "*Justo debajo del título de la lista veo una nota de una línea que dejó Yuna. «La tercera es la menos silenciosa.»*"
+  },
+  "night2_reply_yuna_react_high": {
+    "name": "Yuna",
+    "text": "Si ya la escuchaste hasta el final, mañana al vernos me cuentas qué te pareció. ¿Vienes al anexo?"
+  },
+  "night2_reply_yuna_react_default": {
+    "name": "Yuna",
+    "text": "Seguro que ya terminaste de escucharla. Es tarde, buenas noches."
+  },
+  "night2_dain_freetalk": {
+    "name": "Dain",
+    "text": "Espera, antes de que te duermas. ¿Qué fue lo más divertido de hoy?",
+    "context": "[Medio: mensajes de celular] La segunda noche tras el traslado, Dain y el alumno comentan su día. Solo recuerdan lugares o actividades compartidos si constan en los eventos guardados. Se continúa el intercambio de mensajes; aún no son pareja.",
+    "personality": "Dain es una jugadora de voleibol franca y de reacciones rápidas. Su energía se siente incluso en los mensajes, pero no presiona al otro para que responda. Cuando alguien le interesa, lo demuestra de forma natural mediante bromas y preguntas directas."
+  },
+  "night2_seo_freetalk": {
+    "name": "Seoyeon",
+    "text": "Ah, espera. Todavía no te dormiste, ¿verdad?",
+    "context": "Es la noche del segundo día desde la transferencia y la conversación con Seoyeon continúa un poco más por mensajes. Lo que ocurrió hoy en la escuela y los mensajes que acaban de intercambiar son hechos consumados. Todavía no son pareja; apenas están conociéndose mejor. Como hablan por celular, no inventes contacto físico ni acciones en el mismo espacio.",
+    "personality": "Seoyeon es una presidenta del consejo estudiantil serena y con criterios muy claros. Aunque le interese alguien, no exagera: muestra su curiosidad entre bromas breves y preguntas sinceras. No intenta controlar lo que dice la otra persona ni actúa como si la relación ya estuviera definida."
+  },
+  "night2_yuna_freetalk": {
+    "name": "Yuna",
+    "text": "Espera. Si todavía estás despierto... ¿quieres que hablemos un poco más?",
+    "context": "[Medio: mensajes de celular] La segunda noche tras el traslado, continúa una conversación tranquila con Yuna. Recordar préstamos de libros, visitas al anexo y música compartida solo cuando los eventos guardados o los mensajes recientes lo confirmen. Aún no son pareja y están en lugares distintos.",
+    "personality": "Yuna es una lectora prudente y observadora. Piensa bien las palabras antes de enviar un mensaje y, a medida que se siente cómoda, empieza a compartir poco a poco sus gustos y preguntas. No interpreta el silencio como ansiedad y respeta el ritmo de la otra persona."
+  },
+  "night2_hidden_check": {},
+  "night2_hidden_homeroom_1": {
+    "name": "{name}",
+    "text": "*Cuando voy a cerrar la ventana de mensajería, en la lista de notificaciones superior aparece un aviso del sistema de orientación escolar: 'Orientación inicial de adaptación para estudiante trasladado completada'. Debajo figuran también las horas en que la sala de profesores queda vacía después de clase.*"
+  },
+  "night2_hidden_homeroom_2": {},
+  "night2_hidden_homeroom_3": {
+    "name": "{name}",
+    "text": "*Reviso la ubicación del botón de reserva de consejería y cierro la notificación.*"
+  },
+  "night2_hidden_nurse_1": {
+    "name": "{name}",
+    "text": "*En la lista de notificaciones de arriba aparece una alerta de la aplicación de salud escolar: «Registro de enfermería: abrasión en el codo (leve). Mantener la curita impermeable hasta mañana antes de venir a clase y cambiarla en enfermería si se despega».*"
+  },
+  "night2_hidden_nurse_2": {
+    "name": "{name}",
+    "text": "*Doblo el codo. La curita que me puso la enfermera sigue bien pegada y no se ha levantado.*"
+  },
+  "night2_end_1": {},
+  "night2_flashback_1": {
+    "name": "{name}",
+    "text": "*Tras terminar de conversar, dejo abierto aquel viejo chat al que nunca pude responder, escribiendo y borrando unas pocas letras una y otra vez hasta que mis dedos se detienen.*"
+  },
+  "night2_flashback_2": {
+    "name": "{name}",
+    "text": "*En la foto que queda en el álbum, solo se ve a medias el rastro de un garabato en la esquina del tablero del pupitre.*"
+  },
+  "night2_flashback_3": {
+    "name": "{name}",
+    "text": "*Al abrir después el bloc de notas, siguen ahí en fila frases que nunca envié. «Profe, en el pupitre de Sojeong—» «Hoy también los chicos—». Todas se cortan en la primera línea, y la última edición marca las 2:17 a.m.*"
+  },
+  "night2_flashback_5": {
+    "name": "{name}",
+    "text": "*El borrador guardado número 38 es el último. El lugar de Sojeong quedó vacío hasta la última hora del día siguiente, cuando el tutor solo dijo brevemente que se había cambiado de escuela.*"
+  },
+  "night2_flashback_7": {
+    "name": "{name}",
+    "text": "*Coloco el pulgar sobre el botón de eliminar, pero al final no logro pulsarlo y cierro el bloc de notas.*"
+  },
+  "night2_flashback_8": {},
+  "night2_flashback_9": {
+    "name": "{name}",
+    "text": "*Los chats de las dos personas a las que aún no he respondido siguen ahí, en lo alto de la lista.*"
+  },
+  "night2_flashback_10": {},
+  "night2_end_2": {
+    "name": "{name}",
+    "text": "*Dejando en pantalla los avisos sin responder, pulso en silencio el botón de encendido y apago la pantalla.*"
+  },
+  "night2_end_2_b": {},
+  "night2_end_3_b": {
+    "name": "{name}",
+    "text": "*Incluso después de que se apaga la luz, no puedo soltar el teléfono por mucho tiempo.*"
+  },
+  "night2_end_4_b": {
+    "name": "{name}",
+    "text": "*Como no consigo dormir, enciendo la luz de la cocina. Con manos torpes preparo una tortilla enrollada, les hago cortes a unas salchichas, lo guardo en el recipiente de acompañamientos de la fiambrera de mañana y lo meto en la nevera.*"
+  },
+  "night2_end_4_c": {},
+  "forced_violation_day2_after_seoyeon": {
+    "name": "Seoyeon",
+    "text": "*Tras un breve silencio, llega una respuesta gélida.* Por mucho que sea, acabas de cruzar una línea que no debías cruzar. Será mejor que no hablemos más por hoy.",
+    "choices": [
+      "Disculparse sin poner excusas y detener la conversación.",
+      "Intentar explicar que fue un malentendido."
+    ]
+  },
+  "forced_violation_day2_seoyeon_apologize": {
+    "name": "Seoyeon",
+    "text": "*El tono rígido no se suaviza ni un poco.* Ya leí tu disculpa. Eso no borra lo que acaba de pasar. No me escribas por un tiempo."
+  },
+  "forced_violation_day2_seoyeon_excuse": {
+    "name": "Seoyeon",
+    "text": "*Seoyeon me corta de inmediato.* Eso no es algo que admita excusas. Mantengamos la distancia un tiempo hasta que se aclare todo."
+  },
+  "forced_violation_day2_after_yuna": {
+    "name": "Yuna",
+    "text": "*Tras una larga pausa helada, vuelve una respuesta gélida.* Te dije que no y aun así me ignoraste hasta el final. Ahora mismo no quiero cruzar ni una palabra contigo. No vuelvas a escribirme.",
+    "choices": [
+      "Pedir perdón sin excusas y terminar la conversación.",
+      "Intentar explicar que fue un malentendido."
+    ]
+  },
+  "forced_violation_day2_yuna_apologize": {
+    "name": "Yuna",
+    "text": "*Tras un breve silencio llega una respuesta corta.* Escuché tu disculpa. Aun así, ahora mismo no puedo seguir respondiendo. Hablamos mañana."
+  },
+  "forced_violation_day2_yuna_excuse": {
+    "name": "Yuna",
+    "text": "*Corta mis excusas sin darles pie.* Te dije claramente que no. Esto no se arregla con excusas."
+  },
+  "forced_violation_day2_after_dain": {
+    "name": "Dain",
+    "text": "*Sin rastro de su tono bromista habitual, llega su respuesta tras un denso silencio.* Esto no es broma. Que sigas insistiendo cuando te dije que no, no lo voy a dejar pasar.",
+    "choices": [
+      "Pedir perdón sin excusas y terminar la conversación.",
+      "Intentar explicar que fue un malentendido."
+    ]
+  },
+  "forced_violation_day2_dain_apologize": {
+    "name": "Dain",
+    "text": "*Solo deja una respuesta corta después de un buen rato.* Está bien. Por hoy lo dejamos aquí. Si volvemos a hablar otro día, lo decidiré yo."
+  },
+  "forced_violation_day2_dain_excuse": {
+    "name": "Dain",
+    "text": "*Me corta con frialdad.* No, no pongas excusas. Fuiste tú quien siguió insistiendo aunque te dije que no."
+  },
+  "forced_violation_day2_after_teacher": {
+    "name": "Profesora",
+    "text": "*Marca el límite con tono firme.* Lo que acabas de hacer cruzó claramente la línea. No te acerques más. Esto lo voy a tratar según el procedimiento que corresponde.",
+    "choices": [
+      "Pedir perdón sin excusas y terminar la conversación.",
+      "Intentar explicar que fue un malentendido."
+    ]
+  },
+  "forced_violation_day2_teacher_apologize": {
+    "name": "Profesora",
+    "text": "*Toma aire un momento y habla.* La disculpa la oí. Aun así, el procedimiento necesario seguirá según las normas. No digas nada más."
+  },
+  "forced_violation_day2_teacher_excuse": {
+    "name": "Profesora",
+    "text": "*Corta la explicación con calma pero firmeza.* Ahora no toca ponerse a soltar excusas. No digas más y guarda la distancia."
+  },
+  "forced_violation_day2_after_nurse": {
+    "name": "Enfermera",
+    "text": "*Se le borra de golpe el tono de broma de la cara.* Desde ahora, guarda la distancia. Lo de ahora lo registro tal cual y se lo aviso a quien corresponda.",
+    "choices": [
+      "Pedir perdón sin excusas y terminar la conversación.",
+      "Intentar explicar que fue un malentendido."
+    ]
+  },
+  "forced_violation_day2_nurse_apologize": {
+    "name": "Enfermera",
+    "text": "*Un momento después, responde con firmeza.* La disculpa la voy a escuchar. Aun así, el registro oficial y el aviso siguen tal cual. La conversación de hoy se queda aquí."
+  },
+  "forced_violation_day2_nurse_excuse": {
+    "name": "Enfermera",
+    "text": "*Su voz baja aún más.* ¿Crees que llamarlo malentendido cambia lo que acaba de pasar? Te dije que no y lo ignoraste."
+  },
+  "night2_reply_dain_1_established": {
+    "name": "{name}",
+    "text": "Si te soy sincero, el tteokbokki de hoy también picaba bastante para mí jaja"
+  },
+  "night2_reply_dain_1_first": {
+    "name": "{name}",
+    "text": "¿Y si mañana después de clases también vamos por tteokbokki frente a la escuela? Eso sí, aguanto poco el picante jaja"
+  },
+  "night2_reply_yuna_1_established": {
+    "name": "{name}",
+    "text": "Ya voy por la mitad del libro que me prestaste. Está bastante bueno"
+  },
+  "night2_reply_yuna_1_first": {
+    "name": "{name}",
+    "text": "Si mañana paso por el anexo, ¿me prestas uno de tus libros favoritos? Lo leeré hasta el final."
+  },
+  "night2_reply_yuna_1_music_check": {},
+  "night2_reply_yuna_1_music": {
+    "name": "{name}",
+    "text": "Por cierto, la pieza de piano que escuchamos juntos antes en el anexo tenía muy buen ambiente. La próxima vez te pongo algo de mi gusto"
+  },
+  "night2_reply_yuna_4_established": {
+    "name": "Yuna",
+    "text": "Te acabo de mandar el enlace de la lista que escuchamos antes. Escucha también la tercera pista sin falta"
+  },
+  "night2_reply_yuna_4_first": {
+    "name": "Yuna",
+    "text": "Te mando una lista que me importa. Empieza por la tercera canción."
+  },
+  "night2_msg_generic_3_established": {
+    "name": "Yuna",
+    "text": "El libro que te presté, ¿hasta dónde lo leíste ya?"
+  },
+  "night2_msg_generic_3_first": {
+    "name": "Yuna",
+    "text": "¿Tú qué libros sueles leer?"
+  },
+  "night2_reply_dain_react_neg": {
+    "name": "Dain",
+    "text": "Está bien. Ya duérmete. *Solo desaparece el «1» de no leído y no llega ninguna respuesta más.*"
+  },
+  "night2_reply_seo_react_neg": {
+    "name": "Seoyeon",
+    "text": "Hasta mañana. *Tan pronto como se envía la respuesta, se marca como leída de inmediato y solo llega un saludo seco.*"
+  },
+  "night2_reply_yuna_react_neg": {
+    "name": "Yuna",
+    "text": "...Buenas noches. *Tras el saludo corto, la burbuja se corta ahí.*"
+  },
+  "night2_reply_dain_1_visit": {},
+  "night2_reply_yuna_4_visit": {},
+  "night2_msg_seo_general_route": {},
+  "night2_reply_yuna_2_music": {
+    "name": "Yuna",
+    "text": "Sí. Me alegra que te haya gustado la pieza de piano que escuchamos antes. Cuando termines de leer el libro, cuéntame qué te pareció, ¿vale?"
+  },
+  "night2_reply_yuna_2_plain": {
+    "name": "Yuna",
+    "text": "Sí. Cuando termines de leerlo hasta el final, cuéntame sin falta qué te pareció."
+  }
 }

@@ -568,3 +568,96 @@ test('day 1-5 scenario overhaul preserves speaker alignment, branching continuit
     assert.match(dialogueSrc, /"서혜란":\s*"teacher"/);
     assert.match(dialogueSrc, /"이주원":\s*"nurse"/);
 });
+
+test('SCENARIO.md full continuity audit preserves empty-router gating, visual bindings, branching, and canon facts', () => {
+    const context = { SCENARIO: {} };
+    vm.createContext(context);
+    for (const file of fs.readdirSync(path.join(root, 'assets/js/scenario')).filter(f => /^day.*\.js$/.test(f)).sort()) {
+        vm.runInContext(read('assets/js/scenario/' + file), context);
+    }
+    const all = Object.assign({}, ...Object.values(context.SCENARIO));
+    const loadLocale = lang => {
+        const merged = {};
+        for (const file of fs.readdirSync(path.join(root, 'assets/js/i18n', lang)).filter(f => /^day.*\.json$/.test(f))) {
+            Object.assign(merged, JSON.parse(read(`assets/js/i18n/${lang}/${file}`)));
+        }
+        return merged;
+    };
+    const ko = loadLocale('ko');
+    const en = loadLocale('en');
+
+    // 1. Empty {} scenes must routeBeforeRender (except stats nodes), and routeBeforeRender nodes must never carry stats
+    for (const [id, scene] of Object.entries(all)) {
+        if (scene.routeBeforeRender === true) {
+            assert.equal(scene.stats, undefined, `${id} must not combine routeBeforeRender with stats`);
+        }
+        const entry = ko[id];
+        const isEmptyText = !entry || (!entry.text && !entry.choices);
+        if (isEmptyText && !scene.routeBeforeRender && !scene.type && !scene.choices && !scene.input) {
+            assert.ok(scene.stats, `${id} is an empty non-stats scene missing routeBeforeRender: true`);
+        }
+    }
+
+    // 2. Visual & speaker fixes
+    assert.match(all.after3_confront_sy_1.character, /seyoun_cold\.png$/);
+    assert.equal(all.day4_harem_fallout_3.characters.left.opacity, 0.35);
+    assert.equal(all.day4_harem_fallout_3.characters.right.opacity, 0.35);
+    assert.equal(all.day4_harem_fallout_2.character, undefined);
+    assert.match(all.day4_harem_fallout_2.characters.center.src, /seyoun_date_firm\.webp$/);
+    assert.equal(all.lunch2_yuna_end.inheritVisualContext, true);
+    assert.equal(all.lunch2_yuna_end.background, undefined);
+    assert.equal(all.night2_flashback_2.timeOfDay, 'day');
+    assert.equal(all.night3_nightmare_3.messenger, false);
+    assert.equal(all.after5_set_harem.bgm, 'sunset2.mp3');
+    assert.equal(all.date_choice_true_seo.background, 'assets/images/background/school.png');
+    assert.equal(all.date_choice_true_yuna.background, 'assets/images/background/street.png');
+    assert.equal(all.day5_yuna_ending_freetalk_late_good.background, 'assets/images/background/school_back.png');
+    assert.equal(all.day5_haeun_leave_nurse.background, 'assets/images/background/nurse_room.png');
+    assert.equal(all.day5_haeun_switch_nurse_group_talk.background, 'assets/images/background/nurse_room.png');
+    for (const id of ['friend_4_seo', 'friend_4_yuna', 'friend_4_dain']) {
+        assert.equal(all[id].character, null, id);
+    }
+    const haeunNames = { ko: '하은', en: 'Haeun', es: 'Haeun', ja: 'ハウン', fr: 'Haeun', de: 'Haeun', pt: 'Haeun', zh: '夏恩', 'zh-tw': '夏恩' };
+    for (const [lang, expected] of Object.entries(haeunNames)) {
+        const d4 = JSON.parse(read(`assets/js/i18n/${lang}/day4_4_night.json`));
+        assert.equal(d4.forced_violation_day4_haeun_apologize.name, expected, `${lang} haeun speaker`);
+    }
+
+    // 3. Routing & flag fixes
+    assert.equal(all.morning2_seo_1.affinityGuard.fallback, 'morning2_break_transition');
+    assert.equal(all.hidden_homeroom_d2_11_cool.next, 'hidden_homeroom_d2_12');
+    assert.equal((all.hidden_homeroom_d3_reveal_trap_end.setFlags || []).includes('homeroom_route_unlocked'), false);
+    assert.equal((all.after3_reject_for_dain_3.setFlags || []).includes('yuna_trust_broken'), true);
+    assert.equal(all.lunch3_give_dain_3_check.branches[0].condition, 'accepted_dain_date && accepted_yuna_date');
+    assert.equal(all.lunch3_give_yuna_3_check.branches[0].condition, 'accepted_dain_date && accepted_yuna_date');
+    assert.equal((all.date_seo_1.setFlags || []).includes('route_seoyeon'), true);
+    assert.equal((all.date_yuna_1.setFlags || []).includes('route_yuna'), true);
+    assert.equal((all.date_dain_1.setFlags || []).includes('route_dain'), true);
+    assert.equal(all.day5_haeun_route_gate.branches[0].condition, 'day4_counteroffer_penalty_deferred');
+    assert.equal(all.day5_haeun_route_gate.branches[0].next, 'after5_original_start');
+    for (const flag of ['day4_waited', 'homeroom_day5', 'nurse_day5', 'both_hidden_day5']) {
+        assert.equal(all.day5_haeun_fallback_solo.clearFlags.includes(flag), true, `fallback_solo clears ${flag}`);
+    }
+    for (const id of ['after5_co_tempter_seo_2', 'after5_co_tempter_yuna_2', 'after5_co_tempter_dain_2']) {
+        assert.equal(all[id].next, 'after5_sunset_1', id);
+    }
+    assert.ok(all.after5_hidden_route_choice_check.branches.some(b => b.condition === 'both_hidden_day5' && b.next === 'ending_start'));
+    assert.equal(all.after5_last_chance_no_route.clearFlags.includes('day5_last_chance_path'), true);
+    assert.equal(all.ending_last_chance_resolve.branches.at(-1).next, 'day5_ending_alone');
+
+    // 4. Factual & text continuity fixes
+    assert.doesNotMatch(ko.morning5_yuna_story_2.text, /사물함/);
+    assert.doesNotMatch(ko.after5_farewell_yuna_high_1.text, /사물함/);
+    assert.match(ko.day5_ending_haeun_epilogue.text, /세 번째 봄/);
+    assert.match(en.day5_ending_haeun_epilogue.text, /third spring/i);
+    assert.doesNotMatch(ko.day5_yuna_ending_freetalk_perfect.context, /세 번째 곡/);
+    assert.match(ko.day5_yuna_ending_freetalk_perfect.context, /마지막 페이지를 처음 읽어 준/);
+    assert.doesNotMatch(ko.hidden_good_nurse_3.text, /노트/);
+    assert.doesNotMatch(ko.day5_nurse_ending_freetalk_good.text, /연두색/);
+    assert.doesNotMatch(ko.day4_adult_counteroffer_accept_dain.text, /계속 계속/);
+    assert.equal(ko.tour_yuna_low.name, '{name}');
+    assert.equal(en.tour_yuna_low.name, '{name}');
+    assert.doesNotMatch(ko.after5_farewell_seo_high_2.text, /아침에 남긴 쪽지/);
+    assert.match(ko.after5_last_chance_seo_low_2.text, /오른손/);
+    assert.doesNotMatch(ko.bitter_yuna_3.text, /교문/);
+});

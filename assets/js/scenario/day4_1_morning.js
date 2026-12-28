@@ -135,11 +135,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "day4_haeun_concern_seoyeon_arrival": {
         "background": "assets/images/background/school.png",
         "characters": {
-            "left": "assets/images/characters/seyoun_pout.png",
+            "left": "assets/images/characters/seyoun_date_firm.webp",
             "right": "assets/images/characters/haeun_worried.png"
         },
-        "next": "day4_haeun_concern_choice",
-        "character": "assets/images/characters/seyoun_date_firm.webp"
+        "next": "day4_haeun_concern_choice"
     },
     "day4_haeun_concern_seoyeon_check": {
         "routeBeforeRender": true,
@@ -212,11 +211,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "day4_haeun_concern_yuna_arrival": {
         "background": "assets/images/background/school.png",
         "characters": {
-            "left": "assets/images/characters/yuna_sad.png",
+            "left": "assets/images/characters/yuna_date_sad.webp",
             "right": "assets/images/characters/haeun_worried.png"
         },
-        "next": "day4_haeun_concern_choice",
-        "character": "assets/images/characters/yuna_date_sad.webp"
+        "next": "day4_haeun_concern_choice"
     },
     "day4_haeun_concern_yuna_check": {
         "routeBeforeRender": true,
@@ -289,11 +287,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "day4_haeun_concern_dain_arrival": {
         "background": "assets/images/background/school.png",
         "characters": {
-            "left": "assets/images/characters/dain_angry.png",
+            "left": "assets/images/characters/dain_date_angry.webp",
             "right": "assets/images/characters/haeun_worried.png"
         },
-        "next": "day4_haeun_concern_choice",
-        "character": "assets/images/characters/dain_date_angry.webp"
+        "next": "day4_haeun_concern_choice"
     },
     "day4_haeun_concern_dain_check": {
         "routeBeforeRender": true,
@@ -656,25 +653,23 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/room_my_day.webp",
         "characters": {
             "center": {
-                "src": "assets/images/characters/minsu_smirk.png",
+                "src": "assets/images/characters/minsu_normal.png",
                 "opacity": 0.35
             }
         },
         "next": "minsu_cheer_1_d",
-        "timeOfDay": "day",
-        "character": "assets/images/characters/minsu_normal.png"
+        "timeOfDay": "day"
     },
     "minsu_cheer_1_d": {
         "background": "assets/images/background/room_my_day.webp",
         "characters": {
             "center": {
-                "src": "assets/images/characters/minsu_smirk.png",
+                "src": "assets/images/characters/minsu_laugh.png",
                 "opacity": 0.35
             }
         },
         "next": "minsu_cheer_2",
-        "timeOfDay": "day",
-        "character": "assets/images/characters/minsu_laugh.png"
+        "timeOfDay": "day"
     },
     "minsu_cheer_2": {
         "routeBeforeRender": true,
@@ -684,13 +679,12 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "background": "assets/images/background/room_my_day.webp",
         "characters": {
             "center": {
-                "src": "assets/images/characters/minsu_smirk.png",
+                "src": "assets/images/characters/minsu_smile.png",
                 "opacity": 0.35
             }
         },
         "next": "minsu_cheer_4_branch",
-        "timeOfDay": "day",
-        "character": "assets/images/characters/minsu_smile.png"
+        "timeOfDay": "day"
     },
     "minsu_cheer_4_branch": {
         "branches": [
@@ -759,16 +753,16 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
                 "next": "morning4_dain_msg_1"
             },
             {
-                "condition": "accepted_seoyeon_date",
-                "next": "morning4_seo_msg_1"
+                "condition": "accepted_dain_date",
+                "next": "morning4_dain_msg_1"
             },
             {
                 "condition": "accepted_yuna_date",
                 "next": "morning4_yuna_msg_1"
             },
             {
-                "condition": "accepted_dain_date",
-                "next": "morning4_dain_msg_1"
+                "condition": "accepted_seoyeon_date",
+                "next": "morning4_seo_msg_1"
             },
             {
                 "next": "morning4_fallback_msg"

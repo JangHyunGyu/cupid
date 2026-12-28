@@ -1,544 +1,544 @@
 {
-    "after_start": {
-        "name": "{name}",
-        "text": "*夕阳的红光渗进放学后的走廊。我从口袋里掏出正在震动的手机，查看以前学校群聊的通知。*"
-    },
-    "after_kakao_1": {
-        "name": "{name}",
-        "text": "*我在一间空教室门前停下，点开群聊。熟悉的名字接连跳了出来。*"
-    },
-    "after_kakao_3": {
-        "name": "{name}",
-        "text": "*“那就好哈哈”——视线停在那短短一行字上。我点了好几次输入框，闪烁的光标后却一个字也打不出来。*"
-    },
-    "after_kakao_5": {},
-    "after_kakao_end": {
-        "name": "{name}",
-        "text": "*我盯着聊天窗口最下方看了一会儿，关掉提醒后，在旧群聊里按下了“退出”。*"
-    },
-    "after1_jealousy_seo_1": {
-        "name": "多因",
-        "text": "喂，刚才午休说好一起去小卖部的，你怎么一下就没影了？"
-    },
-    "after1_jealousy_seo_2": {
-        "name": "{name}",
-        "text": "*刚想脱口而出“和书妍一起”，话到嘴边却顿了一下。*"
-    },
-    "after1_jealousy_seo_3": {
-        "name": "多因",
-        "text": "刚才在楼梯那边，我看到有个背影很像你的人跟在学生会长旁边上楼。你们俩该不会一起去天台了吧？"
-    },
-    "after1_jealousy_seo_choice": {
-        "name": "{name}",
-        "text": "*走廊正中间，迎着多因眯起眼打量我的视线，我重新握紧了书包带。*",
-        "choices": [
-            "和学生会长在天台吃了。",
-            "就自己一个人随便逛了逛。",
-            "早知道你会这么找我，就叫上你一起吃了",
-            "早知道你会吃醋，我就提前告诉你了"
-        ]
-    },
-    "after1_jealousy_seo_honest": {
-        "name": "{name}",
-        "text": "嗯，学生会长叫我上天台一起吃午饭，便当也带得很足。"
-    },
-    "after1_jealousy_seo_honest_2": {
-        "name": "多因",
-        "text": "是吗？啧，要先走的话，好歹跟我说一声啊。"
-    },
-    "after1_jealousy_seo_lie": {
-        "name": "{name}",
-        "text": "没有，我想熟悉一下学校布局，就一个人到处转了转。"
-    },
-    "after1_jealousy_seo_lie_2": {
-        "name": "多因",
-        "text": "真的是一个人？嗯……那大概是我把背影看错了。"
-    },
-    "after1_jealousy_seo_tease": {
-        "name": "多因",
-        "text": "谁吃醋了？别拿这种无聊话打趣人，下次要早走好歹先打声招呼嘛。 *她鼓着腮帮子，大步朝体育馆方向走去。*"
-    },
-    "after1_jealousy_seo_yuna": {
-        "name": "由娜",
-        "text": "*多因离开后，我从口袋里拿出刚才放在课桌抽屉里的折叠纸条展开。上面是用淡紫色水笔写下的由娜工整的字迹。* 午休的时候我看到你从天台下来了。你跟学生会长看起来挺熟的嘛。"
-    },
-    "after1_jealousy_dain_1": {
-        "name": "书妍",
-        "text": "刚才午饭的时候，你和多因一起在小卖部的长椅上。第一天就适应得挺快嘛。"
-    },
-    "after1_jealousy_dain_2": {
-        "name": "书妍",
-        "text": "*她把抱在怀里的文件夹摆正。* 明天午休天台的位置也会空出来，别来太晚。我还有事要忙，先走了。"
-    },
-    "after1_jealousy_yuna_1": {
-        "name": "多因",
-        "text": "喂，听说你午休去了图书馆？还是和由娜两个人？"
-    },
-    "after1_jealousy_yuna_2": {
-        "name": "多因",
-        "text": "真稀奇啊，她平时最讨厌有人凑到她旁边了。我也快赶不上体育馆训练了，明天见！"
-    },
-    "after1_pre_miss": {
-        "name": "{name}",
-        "text": "*我把书包带往肩上提了提，沿着斜阳拉长影子的走廊往前走。*"
-    },
-    "after_dain_skip": {},
-    "after_miss_dain_1": {
-        "name": "{name}",
-        "text": "*刚拐过走廊拐角，身后突然传来一阵急促的运动鞋脚步声朝我逼近。*"
-    },
-    "after_miss_dain_2": {
-        "name": "多因",
-        "text": "喂，转学生！前面小心！"
-    },
-    "after_miss_dain_3": {
-        "name": "多因",
-        "text": "呼，好险，刚好让开了！ *她擦过我的肩膀停下脚步，喘着气顺了顺呼吸。*"
-    },
-    "after_miss_dain_4": {
-        "name": "多因",
-        "text": "刚才那下反应挺快嘛！早上说的接球练习，你肯定很有天赋！"
-    },
-    "after_miss_dain_5": {
-        "name": "{name}",
-        "text": "差点就撞上了，你在走廊上干嘛跑这么急？"
-    },
-    "after_miss_dain_6": {
-        "name": "多因",
-        "text": "排球部集合迟到了！我现在必须马上赶去体育馆。明天见啦！"
-    },
-    "after_miss_dain_6_b": {
-        "name": "{name}",
-        "text": "*刚迈出两三步，多因停下来扶了下右膝，随即甩甩手又加快了脚步。*"
-    },
-    "after_miss_dain_7": {
-        "name": "多因",
-        "text": "明天课间再聊！*她一边把从走廊尽头拐角跑过来而凌乱的刘海拨开，一边挥手告别。*"
-    },
-    "after_yuna_skip": {},
-    "after_miss_yuna_1": {
-        "name": "{name}",
-        "text": "*走过通往别馆的连接走廊前时，正好迎面撞上抱着厚书走出来的由娜。挽起的袖口下露出小臂纹身的瞬间，一张纸片从书页间滑落到地上。*"
-    },
-    "after_miss_yuna_1_b": {
-        "name": "{name}",
-        "text": "*我捡起掉在地上的旧书签递过去。* 啊，刚才这东西从你书里掉出来了。"
-    },
-    "after_miss_yuna_1_c": {},
-    "after_miss_yuna_2": {
-        "name": "由娜",
-        "text": "太好了，边角没折到。谢谢你帮我捡起来。*她用白皙的手指轻抚着书签末端，轻轻舒了口气。*"
-    },
-    "after_miss_yuna_3": {},
-    "after_miss_yuna_3_b": {
-        "name": "{name}",
-        "text": "*由娜把书签深深塞回书页里，一声不响地转身走远了。*"
-    },
-    "after_miss_yuna_4": {},
-    "after_miss_seoyeon_1": {
-        "name": "{name}",
-        "text": "*我背着书包正要下楼去鞋柜，在楼梯前的走廊里，和抱着文件走来的书妍迎面碰上。*"
-    },
-    "after_miss_seoyeon_2": {
-        "name": "书妍",
-        "text": "你刚才午休的时候去哪儿了？"
-    },
-    "after_miss_seoyeon_3": {
-        "name": "{name}",
-        "text": "午休时间？我去别馆图书馆待了一会儿。"
-    },
-    "after_miss_seoyeon_4": {
-        "name": "书妍",
-        "text": "我不是说了午休让你上天台吗。连声招呼都不打就跑去别处，你胆子倒挺大嘛。"
-    },
-    "after_miss_seoyeon_5": {
-        "name": "{name}",
-        "text": "难道你一直在天台上等我？"
-    },
-    "after_miss_seoyeon_6": {
-        "name": "书妍",
-        "text": "谁等你了，我先吃自己的便当了。总之，下次来不了，提前说一声。"
-    },
-    "after_miss_seoyeon_7": {
-        "name": "{name}",
-        "text": "*书妍把文件夹里的文件抱在胸前，垂下视线，轻轻按响了圆珠笔。*"
-    },
-    "after_miss_seoyeon_8": {
-        "name": "书妍",
-        "text": "明天午饭别再溜去别处。"
-    },
-    "after_end": {
-        "name": "{name}",
-        "text": "*放学广播结束后，方才熙攘的走廊渐渐空了下来。我重新背好书包，暂且停住了脚步。*",
-        "choices": [
-            "去教师办公室看看",
-            "去保健室看看",
-            "直接回家"
-        ]
-    },
-    "after_hidden_homeroom_1": {
-        "name": "{name}",
-        "text": "*我站在半开的办公室门口，小心敲了敲门。* 老师，您现在方便吗？"
-    },
-    "after_hidden_homeroom_cool": {
-        "name": "班主任",
-        "text": "*她摊开着手里的文件，只朝门口抬了抬眼。* 抱歉，我现在正赶行政收尾工作。不是急事的话，明天在教室说吧。"
-    },
-    "after_hidden_homeroom_neg": {
-        "name": "班主任",
-        "text": "*她把文件夹抱回怀里，态度疏离。* 放学时间早就过了。今天就到这儿，明天见。"
-    },
-    "after_hidden_homeroom_2": {
-        "name": "班主任",
-        "text": "咦，这不是{name}吗？还没走，有什么事？"
-    },
-    "after_hidden_homeroom_3": {
-        "name": "班主任",
-        "text": "正好这会儿空闲，进来吧。 *她挽起袖子，指向摊放着校历的办公桌前。*"
-    },
-    "after_hidden_homeroom_3_b": {
-        "name": "{name}",
-        "text": "第一天过来，关于学校生活有些事想向您请教。"
-    },
-    "after_hidden_homeroom_3_c": {
-        "name": "班主任",
-        "text": "啊，那件事呀？等一下，我把这儿的文件挪挪。 *她把副椅上堆着的文件夹移到桌角，腾出位置。* 随便坐吧。"
-    },
-    "after_hidden_homeroom_4": {
-        "name": "班主任",
-        "text": "又不是闯了祸，不用那么紧张。今天过下来，我们班的气氛怎么样？"
-    },
-    "after_hidden_homeroom_choice": {
-        "name": "{name}",
-        "text": "*班主任把手里的文件夹放到桌上，单手轻轻托着下巴，静静看着我的脸。*",
-        "choices": [
-            "还好，只是还不太习惯。",
-            "说实话，有点顾不过来。",
-            "您不用因为我是转学生就特意费心。"
-        ]
-    },
-    "after_homeroom_choice_trap": {
-        "name": "班主任",
-        "text": "*她把放下的文件夹重新竖抱起来。* 这可不是特殊关照，只是作为班主任分内的确认。你要是觉得不自在，今天就到这儿吧。"
-    },
-    "after_homeroom_ok": {
-        "name": "班主任",
-        "text": "是吗？只是觉得稍微有点陌生的话就已经很顺利了。转学第一天就跟待在原来学校一样自在，那反倒不正常呢。"
-    },
-    "after_homeroom_ok_b": {
-        "name": "{name}",
-        "text": "*老师把剩下的那张转学文件转向我这边。她说只差确认签名了，要是遇到什么难处，随时可以去教务处找她。*"
-    },
-    "after_homeroom_ok_3": {},
-    "after_homeroom_ok_4": {},
-    "after_homeroom_ok_5": {
-        "name": "班主任",
-        "text": "第一天就逼自己事事适应周全，很快就会累垮的。慢慢来就好，现在赶紧回去吧。"
-    },
-    "after_homeroom_ok_6": {
-        "name": "班主任",
-        "text": "路上小心。*她简短地点点头，随即把椅子转回自己的办公桌。*"
-    },
-    "after_homeroom_honest_1": {
-        "name": "班主任",
-        "text": "也是，晕头转向才正常。陌生的教室里，第一天就特别从容，那才更稀奇。"
-    },
-    "after_homeroom_honest_2": {
-        "name": "{name}",
-        "text": "老师，您学生时代也转过学吗？"
-    },
-    "after_homeroom_honest_3": {
-        "name": "班主任",
-        "text": "和转学不太一样，不过我也曾经孤身一人，被丢进一个完全没有熟人的陌生地方。"
-    },
-    "after_homeroom_honest_3_b": {},
-    "after_homeroom_honest_4": {
-        "name": "班主任",
-        "text": "*她伸手摸向桌上的罐装果汁，浅笑了一下。* 哪有什么，顺眼就多关照一下而已。正好刚才在自动售货机买了一罐。"
-    },
-    "after_homeroom_honest_5": {
-        "name": "{name}",
-        "text": "那只要来教务处，还能顺便蹭到老师请的饮料吗？"
-    },
-    "after_homeroom_honest_6": {
-        "name": "班主任",
-        "text": "就先当成对班里转学生纯粹的“教育关怀”吧。"
-    },
-    "after_homeroom_honest_6_b": {
-        "name": "{name}",
-        "text": "*老师带着点玩笑似的笑容，把桌上的文件夹拨到一旁。*"
-    },
-    "after_homeroom_honest_choice2": {
-        "name": "{name}",
-        "text": "*把易拉罐果汁推到我面前的班主任稍稍拉近椅子坐好，目光与我对视。*",
-        "choices": [
-            "您要是担心，直说不就好了",
-            "那下次也拜托您挑果汁了，老师。",
-            "我可以当成是老师只对我这么特别照顾吗？",
-            "下次还请老师选您喜欢的那款给我就好"
-        ]
-    },
-    "after_homeroom_honest_choice2a": {
-        "name": "班主任",
-        "text": "嗯，说实话，是有点担心。我脸上就那么明显吗？"
-    },
-    "after_homeroom_honest_choice2a_b": {
-        "name": "{name}",
-        "text": "*老师不自在地轻咳了一声，把桌上的便签纸摆得整整齐齐。*"
-    },
-    "after_homeroom_honest_choice2b": {
-        "name": "班主任",
-        "text": "*她用钢笔尾端指了指走廊门的方向。* 别抱太高期待哦，就是门口售货机里买的罐装果汁。"
-    },
-    "after_homeroom_honest_choice2b_b": {
-        "name": "{name}",
-        "text": "*正合上文件准备整理的老师手上动作一顿，又抬起头来。*"
-    },
-    "after_homeroom_honest_choice2c": {
-        "name": "班主任",
-        "text": "*收起玩笑的神色，她用沉静的目光直视着我。* 别越线。我是班主任，你是班上的学生。不管哪个学生，有需要时一视同仁地关照就是我的职责。"
-    },
-    "after_homeroom_honest_7": {},
-    "after_homeroom_honest_8": {},
-    "after_homeroom_honest_9": {
-        "name": "班主任",
-        "text": "对了，{name}。在其他同学面前我还是会端出班主任的样子认真点对你，所以你也别太拘束，放轻松就行。"
-    },
-    "after_homeroom_honest_9_b": {
-        "name": "{name}",
-        "text": "*走廊那边传来其他下班老师的脚步声，班主任抬头看了一眼墙上的挂钟。*"
-    },
-    "after_homeroom_honest_10": {
-        "name": "班主任",
-        "text": "反正顺路出去，边走边把话说完吧？ *她拢了拢开衫衣襟，把点名册抱进怀里走出门去。*"
-    },
-    "after_homeroom_freetalk": {
-        "name": "班主任",
-        "text": "*并排站在教务处前的走廊上，她重新抱好点名册。* 转学第一天挺漫长的吧？回家前如果对学校还有什么想问的，尽管问吧。",
-        "context": "[媒介：当面交谈] 转学生第一天放学后，在办公室外面。学生来请教如何适应新环境，班主任认真倾听了。请接着这段对话继续，回应学生实际说的话，以及学生主动来找老师的原因。",
-        "personality": "班主任是一位表面淡然、实则细心的二十八九岁女老师，留着棕色长卷发，常穿米色开衫。她把咨询和指导都控制在学校的正规流程之内。她曾梦想成为小说家，至今仍对写作怀有热情。"
-    },
-    "after_hidden_nurse_intro": {
-        "name": "{name}",
-        "text": "*走到保健室门前，从早上起累积的疲惫渐渐涌了上来。半敞的门后飘出消毒水的气味。*"
-    },
-    "after_hidden_nurse_choice": {
-        "name": "{name}",
-        "text": "*从早上起被陌生视线和嘈杂包围的疲惫一下子涌上来，让我在保健室门前停住了脚步。*",
-        "choices": [
-            "走进保健室",
-            "直接回家",
-            "说头晕只是借口想在床上躺着休息会儿",
-            "说没别的事只是来参观一下保健室"
-        ]
-    },
-    "after_nurse_d1_excuse": {
-        "name": "{name}",
-        "text": "*我轻轻推开保健室的门走进去，略显局促地开口，坦言自己其实并不是哪里不舒服。*"
-    },
-    "after_hidden_nurse_intro_b": {
-        "name": "{name}",
-        "text": "*我把急促的呼吸缓了一缓，小心转动冰凉的金属门把手，把门打开。*"
-    },
-    "after_nurse_d1_cool": {
-        "name": "保健老师",
-        "text": "*她合上病历，抬起视线。* 我正在做下班前的药品整理。没有特别不舒服的地方，就回去吧。"
-    },
-    "after_nurse_d1_neg": {
-        "name": "保健老师",
-        "text": "*她合上诊疗记录本整理好。* 今天的保健室已经结束了，直接回家吧。"
-    },
-    "after_nurse_enter_1": {
-        "name": "{name}",
-        "text": "*推开门，消毒水的气味上浮着一缕淡淡的皂香。身穿白大褂的老师透过眼镜望向我。* 打扰了。"
-    },
-    "after_nurse_enter_2": {
-        "name": "保健老师",
-        "text": "*她拉过一张新的诊疗记录表，用圆珠笔尖轻点着第一行。* 哟，转学生？第一天就来保健室打卡报到了吗？"
-    },
-    "after_nurse_enter_2_b": {},
-    "after_nurse_enter_3": {
-        "name": "{name}",
-        "text": "我忽然有点恶心，还头晕。"
-    },
-    "after_nurse_enter_4": {
-        "name": "保健老师",
-        "text": "你就是今天来的转学生吧？第一天就找到保健室，看来今天够折腾的。来，走近点让我看看。"
-    },
-    "after_nurse_enter_4_b": {
-        "name": "{name}",
-        "text": "您怎么一下子就知道我是转学生？"
-    },
-    "after_nurse_enter_4_c": {
-        "name": "保健老师",
-        "text": "一来是张没见过的生面孔，二来校服袖子上的新衣服折痕都还在呢。我猜对了吧？"
-    },
-    "after_nurse_enter_4_d": {},
-    "after_nurse_enter_5": {
-        "name": "{name}",
-        "text": "*她从白大褂口袋里拿出体温计贴在我额头上，接着熟练地把血压计袖带缠上我的手臂开始充气。*"
-    },
-    "after_nurse_enter_6": {
-        "name": "保健老师",
-        "text": "幸好没有发烧，不过血压稍微偏低呢。"
-    },
-    "after_nurse_enter_6_b": {
-        "name": "{name}",
-        "text": "其实今天早上太紧张，饭几乎没吃就出门了。"
-    },
-    "after_nurse_enter_7": {
-        "name": "保健老师",
-        "text": "早饭都没吃，第一天又绷着神经紧张到现在，不晕才怪。来，去那边床上躺下，闭眼歇十分钟。"
-    },
-    "after_nurse_enter_7_b": {
-        "name": "{name}",
-        "text": "*躺上里侧的病床时，浆洗得干净挺括的白床单沙沙作响，触感微凉。*"
-    },
-    "after_nurse_enter_7_c": {
-        "name": "保健老师",
-        "text": "*她把病床隔帘拉上一半，挡住夕阳余晖。* 要喝点什么吗？凉水还是热茶？"
-    },
-    "after_nurse_enter_7_d": {
-        "name": "{name}",
-        "text": "一杯温水就够了。"
-    },
-    "after_nurse_enter_choice": {
-        "name": "{name}",
-        "text": "*正要去倒水的老师在桌前停下翻了翻记录表，随后摘下眼镜轻轻按了按眼角。*",
-        "choices": [
-            "老师看起来比我还累呢",
-            "保健室好安静啊",
-            "这里只有老师您一个人，应该挺自在的吧。"
-        ]
-    },
-    "after_nurse_enter_choice_a": {
-        "name": "保健老师",
-        "text": "哟，自己都还没缓过来呢，眼色倒挺快。不过眼下还是先顾好你自己的身体吧。"
-    },
-    "after_nurse_enter_choice_b": {
-        "name": "保健老师",
-        "text": "对吧？我也最喜欢这间屋子的清静。除了这股刺鼻的消毒水味，睡午觉简直完美。"
-    },
-    "after_nurse_enter_8": {
-        "name": "保健老师",
-        "text": "用不着勉强多说话。头晕的时候，就放慢呼吸好好歇着。"
-    },
-    "after_nurse_enter_8_b": {
-        "name": "{name}",
-        "text": "就这样躺一小会儿，很快就会平复吗？"
-    },
-    "after_nurse_enter_8_c": {
-        "name": "保健老师",
-        "text": "*她从帘子缝隙走过来，递上一只装着温水的纸杯。* 慢慢喝完缓口气就会舒服很多的。要是还一直反胃，咱们也跟班主任说一声。"
-    },
-    "after_nurse_enter_8_d": {},
-    "after_nurse_enter_9_b": {
-        "name": "{name}",
-        "text": "*我含了一口水，目光落在晚霞映照下的窗边角落那盆小绿植上。* 窗边那个小花盆也是老师您自己养的吗？"
-    },
-    "after_nurse_enter_9_c": {
-        "name": "保健老师",
-        "text": "嗯，迷迭香。我以前在大学医院上班的时候就开始带着它，一直带到现在。"
-    },
-    "after_nurse_enter_9_d": {
-        "name": "{name}",
-        "text": "您来学校之前，是在大医院吗？"
-    },
-    "after_nurse_enter_9_e": {
-        "name": "{name}",
-        "text": "*保健老师握住半开着的书桌抽屉把手，停顿片刻终究没关上便松开了手。*"
-    },
-    "after_nurse_enter_10": {
-        "name": "保健老师",
-        "text": "那都是陈年旧事了。我更喜欢这所学校。在这儿，只要上课铃一响，生病的孩子也能打起精神走回教室。"
-    },
-    "after_nurse_enter_10_b": {
-        "name": "保健老师",
-        "text": "*挂钟分针走过两格后，帘子被完全拉开。* 好啦，十分钟到了。胃里感觉好点了吗？*半开的书桌抽屉里隐约露出一本褪色的淡绿色笔记本。*"
-    },
-    "after_nurse_enter_10_c": {
-        "name": "{name}",
-        "text": "多亏您，已经平复很多了。谢谢您。"
-    },
-    "after_nurse_enter_11": {
-        "name": "保健老师",
-        "text": "那就好。头晕了随时过来。不过要是傻乎乎地一个人硬扛到撑不住才来，我可是要训人的。"
-    },
-    "after_nurse_enter_11_b": {
-        "name": "{name}",
-        "text": "您也会训病人吗？"
-    },
-    "after_nurse_enter_11_c": {
-        "name": "保健老师",
-        "text": "*她在记录纸上滚着圆珠笔，微微眯起眼睛。* 要是瞒着身体不舒服硬撑到晕倒，那可是要挨训的。唠叨着不让你们硬扛，就是我的工作啊。"
-    },
-    "after_nurse_enter_11_d": {
-        "name": "{name}",
-        "text": "*我从床沿起身把空纸杯递过去，保健老师接过放回桌上。*"
-    },
-    "after_nurse_enter_11_e": {},
-    "after_nurse_enter_11_f": {
-        "name": "保健老师",
-        "text": "哦，对了。你之前说我看起来很累，对吧？我今天也该早点下班了。谢谢你的关心。"
-    },
-    "after_nurse_enter_11_g": {
-        "name": "{name}",
-        "text": "*保健老师把写完处置时间的圆珠笔放下，朝记录单上方的空白处瞥了一眼。*"
-    },
-    "after_nurse_enter_11_h": {
-        "name": "保健老师",
-        "text": "教室里要是太吵得受不了，就跟班主任打声招呼，来这边歇会儿。"
-    },
-    "after_nurse_enter_11_i": {
-        "name": "{name}",
-        "text": "*保健老师把病床旁的隔帘拉到尽头，整齐地挂回固定扣上。*"
-    },
-    "after_nurse_enter_11_j": {},
-    "after_nurse_enter_11_k": {
-        "name": "保健老师",
-        "text": "啊，对了，转学生。"
-    },
-    "after_nurse_enter_11_l": {
-        "name": "保健老师",
-        "text": "得写在病历上，你叫什么名字？"
-    },
-    "after_nurse_enter_11_m": {
-        "name": "{name}",
-        "text": "我是高三2班的{name}。"
-    },
-    "after_nurse_enter_12": {
-        "name": "保健老师",
-        "text": "我记进档案里了。回去路上要是再头晕，别硬扛，马上回来。"
-    },
-    "after_nurse_enter_12_b": {},
-    "after_nurse_freetalk": {
-        "name": "保健老师",
-        "text": "*把诊疗记录表夹进病历夹后，她把转椅转到我这边。* 明天开始一定要吃过早饭再来啊。第一天肯定忙坏了吧？班里的气氛怎么样？",
-        "context": "第一天放学后。转学生感到头晕，来到保健室。保健老师检查了症状，让学生休息；她一边观察恢复情况和适应情况，一边继续与学生交谈。",
-        "personality": "保健老师观察力敏锐，性格随和。她曾在医院当护士，因为倦怠而调到学校，必要时会用轻松的幽默让学生放松。她把治疗和咨询都控制在专业的界限之内。"
-    },
-    "after_nurse_skip": {
-        "name": "{name}",
-        "text": "*我深深吸了一口气，慢慢朝晚霞沉落的校门走去。*"
-    },
-    "after_nurse_enter_trap": {
-        "name": "保健老师",
-        "text": "没有学生的时候，我也得整理日志、核对药品库存。屋里清净，可不代表我整天都在闲着啊。"
-    },
-    "after1_jealousy_seo_tease_2": {
-        "name": "多因",
-        "text": "谁说在找你了？反正坐同桌，我只是好奇你去哪儿了而已！下次要走好歹提前打声招呼啊。"
-    },
-    "after1_jealousy_seo_knee": {
-        "name": "{name}",
-        "text": "*正往体育馆走去的多因忽然停下脚步，按了按右膝。紧接着她拍拍手，像没事一样重新加快了步伐。*"
-    },
-    "after1_jealousy_yuna_knee": {
-        "name": "{name}",
-        "text": "*朝体育馆跑出几步的多因忽然停下来，手按住右膝。随即她拍了拍手，再次加快了速度。*"
-    },
-    "after_homeroom_honest_choice2d": {
-        "name": "班主任",
-        "text": "*她微微蹙眉，从易拉罐旁收回指尖。* 今天只是看你转学第一天顺手给你拿一罐，每次还替你挑饮料可不是我的本职工作。下次自己去自动售货机买着喝吧。"
-    }
+  "after_start": {
+    "name": "{name}",
+    "text": "*夕阳的红光渗进放学后的走廊。我从口袋里掏出正在震动的手机，查看以前学校群聊的通知。*"
+  },
+  "after_kakao_1": {
+    "name": "{name}",
+    "text": "*我在一间空教室门前停下，点开群聊。熟悉的名字接连跳了出来。*"
+  },
+  "after_kakao_3": {
+    "name": "{name}",
+    "text": "*“那就好哈哈”——视线停在那短短一行字上。我点了好几次输入框，闪烁的光标后却一个字也打不出来。*"
+  },
+  "after_kakao_5": {},
+  "after_kakao_end": {
+    "name": "{name}",
+    "text": "*存好新班级的群聊和联系方式后，我关掉旧群的通知，安静地按下了“退出”。*"
+  },
+  "after1_jealousy_seo_1": {
+    "name": "多因",
+    "text": "喂，刚才午休说好一起去小卖部的，你怎么一下就没影了？"
+  },
+  "after1_jealousy_seo_2": {
+    "name": "{name}",
+    "text": "*刚想脱口而出“和书妍一起”，话到嘴边却顿了一下。*"
+  },
+  "after1_jealousy_seo_3": {
+    "name": "多因",
+    "text": "刚才在楼梯那边，我看到有个背影很像你的人跟在学生会长旁边上楼。你们俩该不会一起去天台了吧？"
+  },
+  "after1_jealousy_seo_choice": {
+    "name": "{name}",
+    "text": "*走廊正中间，迎着多因眯起眼打量我的视线，我重新握紧了书包带。*",
+    "choices": [
+      "和学生会长在天台吃了。",
+      "就自己一个人随便逛了逛。",
+      "早知道你会这么找我，就叫上你一起吃了",
+      "早知道你会吃醋，我就提前告诉你了"
+    ]
+  },
+  "after1_jealousy_seo_honest": {
+    "name": "{name}",
+    "text": "嗯，学生会长叫我上天台一起吃午饭，便当也带得很足。"
+  },
+  "after1_jealousy_seo_honest_2": {
+    "name": "多因",
+    "text": "是吗？啧，要先走的话，好歹跟我说一声啊。"
+  },
+  "after1_jealousy_seo_lie": {
+    "name": "{name}",
+    "text": "没有，我想熟悉一下学校布局，就一个人到处转了转。"
+  },
+  "after1_jealousy_seo_lie_2": {
+    "name": "多因",
+    "text": "真的是一个人？嗯……那大概是我把背影看错了。"
+  },
+  "after1_jealousy_seo_tease": {
+    "name": "多因",
+    "text": "谁吃醋了？别拿这种无聊话打趣人，下次要早走好歹先打声招呼嘛。 *她鼓着腮帮子，大步朝体育馆方向走去。*"
+  },
+  "after1_jealousy_seo_yuna": {
+    "name": "由娜",
+    "text": "*多因离开后，我从口袋里拿出刚才放在课桌抽屉里的折叠纸条展开。上面是用淡紫色水笔写下的由娜工整的字迹。* 午休的时候我看到你从天台下来了。你跟学生会长看起来挺熟的嘛。"
+  },
+  "after1_jealousy_dain_1": {
+    "name": "书妍",
+    "text": "刚才午饭的时候，你和多因一起在小卖部的长椅上。第一天就适应得挺快嘛。"
+  },
+  "after1_jealousy_dain_2": {
+    "name": "书妍",
+    "text": "*她把抱在怀里的文件夹摆正。* 明天午休天台的位置也会空出来，别来太晚。我还有事要忙，先走了。"
+  },
+  "after1_jealousy_yuna_1": {
+    "name": "多因",
+    "text": "喂，听说你午休去了图书馆？还是和由娜两个人？"
+  },
+  "after1_jealousy_yuna_2": {
+    "name": "多因",
+    "text": "真稀奇啊，她平时最讨厌有人凑到她旁边了。我也快赶不上体育馆训练了，明天见！"
+  },
+  "after1_pre_miss": {
+    "name": "{name}",
+    "text": "*我把书包带往肩上提了提，沿着斜阳拉长影子的走廊往前走。*"
+  },
+  "after_dain_skip": {},
+  "after_miss_dain_1": {
+    "name": "{name}",
+    "text": "*刚拐过走廊拐角，身后突然传来一阵急促的运动鞋脚步声朝我逼近。*"
+  },
+  "after_miss_dain_2": {
+    "name": "多因",
+    "text": "喂，转学生！前面小心！"
+  },
+  "after_miss_dain_3": {
+    "name": "多因",
+    "text": "呼，好险，刚好让开了！ *她擦过我的肩膀停下脚步，喘着气顺了顺呼吸。*"
+  },
+  "after_miss_dain_4": {
+    "name": "多因",
+    "text": "刚才那下反应挺快嘛！早上说的接球练习，你肯定很有天赋！"
+  },
+  "after_miss_dain_5": {
+    "name": "{name}",
+    "text": "差点就撞上了，你在走廊上干嘛跑这么急？"
+  },
+  "after_miss_dain_6": {
+    "name": "多因",
+    "text": "排球部集合迟到了！我现在必须马上赶去体育馆。明天见啦！"
+  },
+  "after_miss_dain_6_b": {
+    "name": "{name}",
+    "text": "*刚迈出两三步，多因停下来扶了下右膝，随即甩甩手又加快了脚步。*"
+  },
+  "after_miss_dain_7": {
+    "name": "多因",
+    "text": "明天课间再聊！*她一边把从走廊尽头拐角跑过来而凌乱的刘海拨开，一边挥手告别。*"
+  },
+  "after_yuna_skip": {},
+  "after_miss_yuna_1": {
+    "name": "{name}",
+    "text": "*走过通往别馆的连接走廊前时，正好迎面撞上抱着厚书走出来的由娜。挽起的袖口下露出小臂纹身的瞬间，一张纸片从书页间滑落到地上。*"
+  },
+  "after_miss_yuna_1_b": {
+    "name": "{name}",
+    "text": "*我捡起掉在地上的旧书签递过去。* 啊，刚才这东西从你书里掉出来了。"
+  },
+  "after_miss_yuna_1_c": {},
+  "after_miss_yuna_2": {
+    "name": "由娜",
+    "text": "太好了，边角没折到。谢谢你帮我捡起来。*她用白皙的手指轻抚着书签末端，轻轻舒了口气。*"
+  },
+  "after_miss_yuna_3": {},
+  "after_miss_yuna_3_b": {
+    "name": "{name}",
+    "text": "*由娜把书签深深塞回书页里，一声不响地转身走远了。*"
+  },
+  "after_miss_yuna_4": {},
+  "after_miss_seoyeon_1": {
+    "name": "{name}",
+    "text": "*我背着书包正要下楼去鞋柜，在楼梯前的走廊里，和抱着文件走来的书妍迎面碰上。*"
+  },
+  "after_miss_seoyeon_2": {
+    "name": "书妍",
+    "text": "你刚才午休的时候去哪儿了？"
+  },
+  "after_miss_seoyeon_3": {
+    "name": "{name}",
+    "text": "午休时间？我去别馆图书馆待了一会儿。"
+  },
+  "after_miss_seoyeon_4": {
+    "name": "书妍",
+    "text": "我不是说了午休让你上天台吗。连声招呼都不打就跑去别处，你胆子倒挺大嘛。"
+  },
+  "after_miss_seoyeon_5": {
+    "name": "{name}",
+    "text": "难道你一直在天台上等我？"
+  },
+  "after_miss_seoyeon_6": {
+    "name": "书妍",
+    "text": "谁等你了，我先吃自己的便当了。总之，下次来不了，提前说一声。"
+  },
+  "after_miss_seoyeon_7": {
+    "name": "{name}",
+    "text": "*书妍把文件夹里的文件抱在胸前，垂下视线，轻轻按响了圆珠笔。*"
+  },
+  "after_miss_seoyeon_8": {
+    "name": "书妍",
+    "text": "明天午饭别再溜去别处。"
+  },
+  "after_end": {
+    "name": "{name}",
+    "text": "*放学广播结束后，方才熙攘的走廊渐渐空了下来。我重新背好书包，暂且停住了脚步。*",
+    "choices": [
+      "去教师办公室看看",
+      "去保健室看看",
+      "直接回家"
+    ]
+  },
+  "after_hidden_homeroom_1": {
+    "name": "{name}",
+    "text": "*我站在半开的办公室门口，小心敲了敲门。* 老师，您现在方便吗？"
+  },
+  "after_hidden_homeroom_cool": {
+    "name": "班主任",
+    "text": "*她摊开着手里的文件，只朝门口抬了抬眼。* 抱歉，我现在正赶行政收尾工作。不是急事的话，明天在教室说吧。"
+  },
+  "after_hidden_homeroom_neg": {
+    "name": "班主任",
+    "text": "*她把文件夹抱回怀里，态度疏离。* 放学时间早就过了。今天就到这儿，明天见。"
+  },
+  "after_hidden_homeroom_2": {
+    "name": "班主任",
+    "text": "咦，这不是{name}吗？还没走，有什么事？"
+  },
+  "after_hidden_homeroom_3": {
+    "name": "班主任",
+    "text": "正好这会儿空闲，进来吧。 *她挽起袖子，指向摊放着校历的办公桌前。*"
+  },
+  "after_hidden_homeroom_3_b": {
+    "name": "{name}",
+    "text": "第一天过来，关于学校生活有些事想向您请教。"
+  },
+  "after_hidden_homeroom_3_c": {
+    "name": "班主任",
+    "text": "啊，那件事呀？等一下，我把这儿的文件挪挪。 *她把副椅上堆着的文件夹移到桌角，腾出位置。* 随便坐吧。"
+  },
+  "after_hidden_homeroom_4": {
+    "name": "班主任",
+    "text": "又不是闯了祸，不用那么紧张。今天过下来，我们班的气氛怎么样？"
+  },
+  "after_hidden_homeroom_choice": {
+    "name": "{name}",
+    "text": "*班主任把手里的文件夹放到桌上，单手轻轻托着下巴，静静看着我的脸。*",
+    "choices": [
+      "还好，只是还不太习惯。",
+      "说实话，有点顾不过来。",
+      "您不用因为我是转学生就特意费心。"
+    ]
+  },
+  "after_homeroom_choice_trap": {
+    "name": "班主任",
+    "text": "*她把放下的文件夹重新竖抱起来。* 这可不是特殊关照，只是作为班主任分内的确认。你要是觉得不自在，今天就到这儿吧。"
+  },
+  "after_homeroom_ok": {
+    "name": "班主任",
+    "text": "是吗？只是觉得稍微有点陌生的话就已经很顺利了。转学第一天就跟待在原来学校一样自在，那反倒不正常呢。"
+  },
+  "after_homeroom_ok_b": {
+    "name": "{name}",
+    "text": "*老师把剩下的那张转学文件转向我这边。她说只差确认签名了，要是遇到什么难处，随时可以去教务处找她。*"
+  },
+  "after_homeroom_ok_3": {},
+  "after_homeroom_ok_4": {},
+  "after_homeroom_ok_5": {
+    "name": "班主任",
+    "text": "第一天就逼自己事事适应周全，很快就会累垮的。慢慢来就好，现在赶紧回去吧。"
+  },
+  "after_homeroom_ok_6": {
+    "name": "班主任",
+    "text": "路上小心。*她简短地点点头，随即把椅子转回自己的办公桌。*"
+  },
+  "after_homeroom_honest_1": {
+    "name": "班主任",
+    "text": "也是，晕头转向才正常。陌生的教室里，第一天就特别从容，那才更稀奇。"
+  },
+  "after_homeroom_honest_2": {
+    "name": "{name}",
+    "text": "老师，您学生时代也转过学吗？"
+  },
+  "after_homeroom_honest_3": {
+    "name": "班主任",
+    "text": "和转学不太一样，不过我也曾经孤身一人，被丢进一个完全没有熟人的陌生地方。"
+  },
+  "after_homeroom_honest_3_b": {},
+  "after_homeroom_honest_4": {
+    "name": "班主任",
+    "text": "*她伸手摸向桌上的罐装果汁，浅笑了一下。* 哪有什么，顺眼就多关照一下而已。正好刚才在自动售货机买了一罐。"
+  },
+  "after_homeroom_honest_5": {
+    "name": "{name}",
+    "text": "那只要来教务处，还能顺便蹭到老师请的饮料吗？"
+  },
+  "after_homeroom_honest_6": {
+    "name": "班主任",
+    "text": "就先当成对班里转学生纯粹的“教育关怀”吧。"
+  },
+  "after_homeroom_honest_6_b": {
+    "name": "{name}",
+    "text": "*老师带着点玩笑似的笑容，把桌上的文件夹拨到一旁。*"
+  },
+  "after_homeroom_honest_choice2": {
+    "name": "{name}",
+    "text": "*把易拉罐果汁推到我面前的班主任稍稍拉近椅子坐好，目光与我对视。*",
+    "choices": [
+      "您要是担心，直说不就好了",
+      "那下次也拜托您挑果汁了，老师。",
+      "我可以当成是老师只对我这么特别照顾吗？",
+      "下次还请老师选您喜欢的那款给我就好"
+    ]
+  },
+  "after_homeroom_honest_choice2a": {
+    "name": "班主任",
+    "text": "嗯，说实话，是有点担心。我脸上就那么明显吗？"
+  },
+  "after_homeroom_honest_choice2a_b": {
+    "name": "{name}",
+    "text": "*老师不自在地轻咳了一声，把桌上的便签纸摆得整整齐齐。*"
+  },
+  "after_homeroom_honest_choice2b": {
+    "name": "班主任",
+    "text": "*她用钢笔尾端指了指走廊门的方向。* 别抱太高期待哦，就是门口售货机里买的罐装果汁。"
+  },
+  "after_homeroom_honest_choice2b_b": {
+    "name": "{name}",
+    "text": "*正合上文件准备整理的老师手上动作一顿，又抬起头来。*"
+  },
+  "after_homeroom_honest_choice2c": {
+    "name": "班主任",
+    "text": "*收起玩笑的神色，她用沉静的目光直视着我。* 别越线。我是班主任，你是班上的学生。不管哪个学生，有需要时一视同仁地关照就是我的职责。"
+  },
+  "after_homeroom_honest_7": {},
+  "after_homeroom_honest_8": {},
+  "after_homeroom_honest_9": {
+    "name": "班主任",
+    "text": "对了，{name}。在其他同学面前我还是会端出班主任的样子认真点对你，所以你也别太拘束，放轻松就行。"
+  },
+  "after_homeroom_honest_9_b": {
+    "name": "{name}",
+    "text": "*走廊那边传来其他下班老师的脚步声，班主任抬头看了一眼墙上的挂钟。*"
+  },
+  "after_homeroom_honest_10": {
+    "name": "班主任",
+    "text": "反正顺路出去，边走边把话说完吧？ *她拢了拢开衫衣襟，把点名册抱进怀里走出门去。*"
+  },
+  "after_homeroom_freetalk": {
+    "name": "班主任",
+    "text": "*并排站在教务处前的走廊上，她重新抱好点名册。* 转学第一天挺漫长的吧？回家前如果对学校还有什么想问的，尽管问吧。",
+    "context": "[媒介：当面交谈] 转学生第一天放学后，在办公室外面。学生来请教如何适应新环境，班主任认真倾听了。请接着这段对话继续，回应学生实际说的话，以及学生主动来找老师的原因。",
+    "personality": "班主任是一位表面淡然、实则细心的二十八九岁女老师，留着棕色长卷发，常穿米色开衫。她把咨询和指导都控制在学校的正规流程之内。她曾梦想成为小说家，至今仍对写作怀有热情。"
+  },
+  "after_hidden_nurse_intro": {
+    "name": "{name}",
+    "text": "*走到保健室门前，从早上起累积的疲惫渐渐涌了上来。半敞的门后飘出消毒水的气味。*"
+  },
+  "after_hidden_nurse_choice": {
+    "name": "{name}",
+    "text": "*从早上起被陌生视线和嘈杂包围的疲惫一下子涌上来，让我在保健室门前停住了脚步。*",
+    "choices": [
+      "走进保健室",
+      "直接回家",
+      "说头晕只是借口想在床上躺着休息会儿",
+      "说没别的事只是来参观一下保健室"
+    ]
+  },
+  "after_nurse_d1_excuse": {
+    "name": "{name}",
+    "text": "*我轻轻推开保健室的门走进去，略显局促地开口，坦言自己其实并不是哪里不舒服。*"
+  },
+  "after_hidden_nurse_intro_b": {
+    "name": "{name}",
+    "text": "*我把急促的呼吸缓了一缓，小心转动冰凉的金属门把手，把门打开。*"
+  },
+  "after_nurse_d1_cool": {
+    "name": "保健老师",
+    "text": "*她合上病历，抬起视线。* 我正在做下班前的药品整理。没有特别不舒服的地方，就回去吧。"
+  },
+  "after_nurse_d1_neg": {
+    "name": "保健老师",
+    "text": "*她合上诊疗记录本整理好。* 今天的保健室已经结束了，直接回家吧。"
+  },
+  "after_nurse_enter_1": {
+    "name": "{name}",
+    "text": "*推开门，消毒水的气味上浮着一缕淡淡的皂香。身穿白大褂的老师透过眼镜望向我。* 打扰了。"
+  },
+  "after_nurse_enter_2": {
+    "name": "保健老师",
+    "text": "*她拉过一张新的诊疗记录表，用圆珠笔尖轻点着第一行。* 哟，转学生？第一天就来保健室打卡报到了吗？"
+  },
+  "after_nurse_enter_2_b": {},
+  "after_nurse_enter_3": {
+    "name": "{name}",
+    "text": "我忽然有点恶心，还头晕。"
+  },
+  "after_nurse_enter_4": {
+    "name": "保健老师",
+    "text": "你就是今天来的转学生吧？第一天就找到保健室，看来今天够折腾的。来，走近点让我看看。"
+  },
+  "after_nurse_enter_4_b": {
+    "name": "{name}",
+    "text": "您怎么一下子就知道我是转学生？"
+  },
+  "after_nurse_enter_4_c": {
+    "name": "保健老师",
+    "text": "一来是张没见过的生面孔，二来校服袖子上的新衣服折痕都还在呢。我猜对了吧？"
+  },
+  "after_nurse_enter_4_d": {},
+  "after_nurse_enter_5": {
+    "name": "{name}",
+    "text": "*她从白大褂口袋里拿出体温计贴在我额头上，接着熟练地把血压计袖带缠上我的手臂开始充气。*"
+  },
+  "after_nurse_enter_6": {
+    "name": "保健老师",
+    "text": "幸好没有发烧，不过血压稍微偏低呢。"
+  },
+  "after_nurse_enter_6_b": {
+    "name": "{name}",
+    "text": "其实今天早上太紧张，饭几乎没吃就出门了。"
+  },
+  "after_nurse_enter_7": {
+    "name": "保健老师",
+    "text": "早饭都没吃，第一天又绷着神经紧张到现在，不晕才怪。来，去那边床上躺下，闭眼歇十分钟。"
+  },
+  "after_nurse_enter_7_b": {
+    "name": "{name}",
+    "text": "*躺上里侧的病床时，浆洗得干净挺括的白床单沙沙作响，触感微凉。*"
+  },
+  "after_nurse_enter_7_c": {
+    "name": "保健老师",
+    "text": "*她把病床隔帘拉上一半，挡住夕阳余晖。* 要喝点什么吗？凉水还是热茶？"
+  },
+  "after_nurse_enter_7_d": {
+    "name": "{name}",
+    "text": "一杯温水就够了。"
+  },
+  "after_nurse_enter_choice": {
+    "name": "{name}",
+    "text": "*正要去倒水的老师在桌前停下翻了翻记录表，随后摘下眼镜轻轻按了按眼角。*",
+    "choices": [
+      "老师看起来比我还累呢",
+      "保健室好安静啊",
+      "这里只有老师您一个人，应该挺自在的吧。"
+    ]
+  },
+  "after_nurse_enter_choice_a": {
+    "name": "保健老师",
+    "text": "哟，自己都还没缓过来呢，眼色倒挺快。不过眼下还是先顾好你自己的身体吧。"
+  },
+  "after_nurse_enter_choice_b": {
+    "name": "保健老师",
+    "text": "对吧？我也最喜欢这间屋子的清静。除了这股刺鼻的消毒水味，睡午觉简直完美。"
+  },
+  "after_nurse_enter_8": {
+    "name": "保健老师",
+    "text": "用不着勉强多说话。头晕的时候，就放慢呼吸好好歇着。"
+  },
+  "after_nurse_enter_8_b": {
+    "name": "{name}",
+    "text": "就这样躺一小会儿，很快就会平复吗？"
+  },
+  "after_nurse_enter_8_c": {
+    "name": "保健老师",
+    "text": "*她从帘子缝隙走过来，递上一只装着温水的纸杯。* 慢慢喝完缓口气就会舒服很多的。要是还一直反胃，咱们也跟班主任说一声。"
+  },
+  "after_nurse_enter_8_d": {},
+  "after_nurse_enter_9_b": {
+    "name": "{name}",
+    "text": "*我含了一口水，目光落在晚霞映照下的窗边角落那盆小绿植上。* 窗边那个小花盆也是老师您自己养的吗？"
+  },
+  "after_nurse_enter_9_c": {
+    "name": "保健老师",
+    "text": "嗯，迷迭香。我以前在大学医院上班的时候就开始带着它，一直带到现在。"
+  },
+  "after_nurse_enter_9_d": {
+    "name": "{name}",
+    "text": "您来学校之前，是在大医院吗？"
+  },
+  "after_nurse_enter_9_e": {
+    "name": "{name}",
+    "text": "*保健老师握住半开着的书桌抽屉把手，停顿片刻终究没关上便松开了手。*"
+  },
+  "after_nurse_enter_10": {
+    "name": "保健老师",
+    "text": "那都是陈年旧事了。我更喜欢这所学校。在这儿，只要上课铃一响，生病的孩子也能打起精神走回教室。"
+  },
+  "after_nurse_enter_10_b": {
+    "name": "保健老师",
+    "text": "*墙上挂钟的分针走过两格，帘子哗啦一声拉开。* 好，十分钟到了，现在感觉怎么样？ *半开的抽屉里，一角褪色的浅绿色笔记本一闪而过。*"
+  },
+  "after_nurse_enter_10_c": {
+    "name": "{name}",
+    "text": "多亏您，已经平复很多了。谢谢您。"
+  },
+  "after_nurse_enter_11": {
+    "name": "保健老师",
+    "text": "那就好。头晕了随时过来。不过要是傻乎乎地一个人硬扛到撑不住才来，我可是要训人的。"
+  },
+  "after_nurse_enter_11_b": {
+    "name": "{name}",
+    "text": "您也会训病人吗？"
+  },
+  "after_nurse_enter_11_c": {
+    "name": "保健老师",
+    "text": "*她在记录纸上滚着圆珠笔，微微眯起眼睛。* 要是瞒着身体不舒服硬撑到晕倒，那可是要挨训的。唠叨着不让你们硬扛，就是我的工作啊。"
+  },
+  "after_nurse_enter_11_d": {
+    "name": "{name}",
+    "text": "*我从床沿起身把空纸杯递过去，保健老师接过放回桌上。*"
+  },
+  "after_nurse_enter_11_e": {},
+  "after_nurse_enter_11_f": {
+    "name": "保健老师",
+    "text": "哦，对了。你之前说我看起来很累，对吧？我今天也该早点下班了。谢谢你的关心。"
+  },
+  "after_nurse_enter_11_g": {
+    "name": "{name}",
+    "text": "*保健老师把写完处置时间的圆珠笔放下，朝记录单上方的空白处瞥了一眼。*"
+  },
+  "after_nurse_enter_11_h": {
+    "name": "保健老师",
+    "text": "教室里要是太吵得受不了，就跟班主任打声招呼，来这边歇会儿。"
+  },
+  "after_nurse_enter_11_i": {
+    "name": "{name}",
+    "text": "*保健老师走到拉开的帘子旁，依次摸了摸我的额头和手腕。*"
+  },
+  "after_nurse_enter_11_j": {},
+  "after_nurse_enter_11_k": {
+    "name": "保健老师",
+    "text": "啊，对了，转学生。"
+  },
+  "after_nurse_enter_11_l": {
+    "name": "保健老师",
+    "text": "得写在病历上，你叫什么名字？"
+  },
+  "after_nurse_enter_11_m": {
+    "name": "{name}",
+    "text": "我是高三2班的{name}。"
+  },
+  "after_nurse_enter_12": {
+    "name": "保健老师",
+    "text": "我记进档案里了。回去路上要是再头晕，别硬扛，马上回来。"
+  },
+  "after_nurse_enter_12_b": {},
+  "after_nurse_freetalk": {
+    "name": "保健老师",
+    "text": "*把诊疗记录表夹进病历夹后，她把转椅转到我这边。* 明天开始一定要吃过早饭再来啊。第一天肯定忙坏了吧？班里的气氛怎么样？",
+    "context": "第一天放学后。转学生感到头晕，来到保健室。保健老师检查了症状，让学生休息；她一边观察恢复情况和适应情况，一边继续与学生交谈。",
+    "personality": "保健老师观察力敏锐，性格随和。她曾在医院当护士，因为倦怠而调到学校，必要时会用轻松的幽默让学生放松。她把治疗和咨询都控制在专业的界限之内。"
+  },
+  "after_nurse_skip": {
+    "name": "{name}",
+    "text": "*我深深吸了一口气，慢慢朝晚霞沉落的校门走去。*"
+  },
+  "after_nurse_enter_trap": {
+    "name": "保健老师",
+    "text": "没有学生的时候，我也得整理日志、核对药品库存。屋里清净，可不代表我整天都在闲着啊。"
+  },
+  "after1_jealousy_seo_tease_2": {
+    "name": "多因",
+    "text": "谁说在找你了？反正坐同桌，我只是好奇你去哪儿了而已！下次要走好歹提前打声招呼啊。"
+  },
+  "after1_jealousy_seo_knee": {
+    "name": "{name}",
+    "text": "*在旁边停下脚步的多因轻轻按了一下右膝，随即松开手，像没事一样继续往前走。*"
+  },
+  "after1_jealousy_yuna_knee": {
+    "name": "{name}",
+    "text": "*朝体育馆跑出几步的多因忽然停下来，手按住右膝。随即她拍了拍手，再次加快了速度。*"
+  },
+  "after_homeroom_honest_choice2d": {
+    "name": "班主任",
+    "text": "*她微微蹙眉，从易拉罐旁收回指尖。* 今天只是看你转学第一天顺手给你拿一罐，每次还替你挑饮料可不是我的本职工作。下次自己去自动售货机买着喝吧。"
+  }
 }

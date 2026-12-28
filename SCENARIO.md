@@ -1125,7 +1125,7 @@
 - 성격: "서연은 침착하고 자기 기준이 분명한 학생회장이다. 관심이 생겨도 성급히 드러내기보다 상황을 살피며 말과 행동 모두 솔직한 편이다."
 
 - 캐릭터: `seyoun_soft_smile.png`
-**서연**: *접이식 의자에 도로 앉으며 나를 본다.* 여기 바람 꽤 선선한데, 춥진 않지?
+**서연**: *접이식 의자를 반 뼘쯤 당겨 앉으며 나를 본다.* 여기 바람 꽤 선선한데, 춥진 않지?
 
 ---
 
@@ -1796,7 +1796,7 @@
 - 성격: "유나는 말수가 적고 조심성이 많은 독서가다. 먼저 관찰하고 생각한 뒤 말하며 신뢰가 쌓일수록 자기 생각을 조금씩 드러낸다."
 
 - 캐릭터: `yuna_normal.png`
-**유나**: *덮은 책 위에 두 손을 포갠다.* 이렇게 조용히 있는 거, 지루하진 않았어?
+**유나**: *무릎 위 책 표지에 조용히 손을 얹는다.* 이렇게 조용히 있는 거, 지루하진 않았어?
 
 ---
 
@@ -1855,7 +1855,7 @@
   - [기본] → `after1_pre_miss`
 
 - 캐릭터: `없음`
-**{name}**: *채팅방 맨 아래를 잠시 보다가 알림을 끄고 예전 단체방 '나가기'를 누른다.*
+**{name}**: *새 반 단톡방과 연락처를 저장해 둔 뒤, 예전 단체방 알림을 끄고 조용히 '나가기'를 누른다.*
 
 ---
 
@@ -1959,7 +1959,7 @@
 - 다음: `after1_jealousy_seo_yuna`
 
 - 캐릭터: `dain_pain.png`
-**{name}**: *체육관 쪽으로 가던 다인이 잠깐 멈춰 오른쪽 무릎을 짚는다. 금세 손을 떼고 아무 일 없다는 듯 다시 속도를 낸다.*
+**{name}**: *옆에서 발을 멈춘 다인이 오른쪽 무릎을 잠깐 짚는다. 금세 손을 떼고 아무 일 없다는 듯 다시 걸음을 옮긴다.*
 
 ---
 
@@ -2184,7 +2184,7 @@
 - 배경: `annex_exhibit_hallway.png`
 - 다음: `after_miss_yuna_4`
 
-- 캐릭터: `yuna_normal.png`
+- 캐릭터: `없음`
 **{name}**: *유나가 책갈피를 책 사이에 깊숙이 끼우고 소리 없이 돌아서 간다.*
 
 ---
@@ -2681,7 +2681,7 @@
 - 배경: `nurse_room.png`
 - 다음: `after_nurse_d1_cool`
 
-- 캐릭터: `없음`
+- 캐릭터: `nurse_normal.png`
 **{name}**: *보건실 문을 살짝 열고 들어가 솔직히 아픈 데는 없다고 멋쩍게 말한다.*
 
 ---
@@ -2989,7 +2989,7 @@
 - 다음: `after_nurse_enter_10_c`
 
 - 캐릭터: `nurse_soft_smile.png`
-**보건선생님**: *벽시계를 확인한 선생님이 커튼을 활짝 걷는다.* 자, 10분 지났네. 속은 좀 어때? *반쯤 열린 책상 서랍 안에 빛바랜 연두색 노트 한 권이 얼핏 보인다.*
+**보건선생님**: *벽시계 분침이 두 칸쯤 지나자 커튼이 활짝 걷힌다.* 자, 10분 지났네. 속은 좀 어때? *반쯤 열린 책상 서랍 안에 빛바랜 연두색 노트 한 권이 얼핏 보인다.*
 
 ---
 
@@ -3080,7 +3080,7 @@
 - 다음: `after_nurse_enter_11_j`
 
 - 캐릭터: `nurse_normal.png`
-**{name}**: *보건선생님이 침대 옆 커튼을 끝까지 걷어 고정 고리에 단정히 걸어 둔다.*
+**{name}**: *열려 있는 커튼 옆으로 다가온 보건선생님이 내 이마와 손목을 차례로 짚어 본다.*
 
 ---
 
@@ -3177,8 +3177,8 @@
 - 시간대: `night`
 - 분기:
   - [`chose_seoyeon_lunch`] → `night_msg_seo_route`
-  - [`chose_yuna_lunch`] → `night_msg_yuna_1`
-  - [`chose_dain_lunch`] → `night_msg_dain_1`
+  - [`chose_yuna_lunch`] → `night_msg_yuna_route`
+  - [`chose_dain_lunch`] → `night_msg_dain_route`
   - [기본] → `night_hidden_check`
 
 - 캐릭터: `없음`
@@ -3255,6 +3255,13 @@
 
 ---
 
+### `night_msg_yuna_route`
+- 호감분기:
+  - [Yuna 0+] → `night_msg_yuna_1`
+- 다음: `night_hidden_check`
+
+---
+
 ### `night_msg_yuna_1`
 - 배경: `room_my.png`
 - 시간대: `night`
@@ -3282,6 +3289,13 @@
 
 - 캐릭터: `yuna_shy.png` @ 0.35
 **{name}**: *'내 옆자리 비워 놓을게'라는 짧은 문장을 한 번 더 들여다본다.*
+
+---
+
+### `night_msg_dain_route`
+- 호감분기:
+  - [Dain 0+] → `night_msg_dain_1`
+- 다음: `night_hidden_check`
 
 ---
 
@@ -3782,7 +3796,7 @@
 - 배경: `room_school.png`
 - 다음: `morning2_greet_dain_others`
 
-- 캐릭터: left: `seyoun_normal.png`, `yuna_normal.png`, right: `dain_laugh.png`
+- 캐릭터: `yuna_normal.png`, right: `dain_laugh.png`
 **다인**: 아직 잠 덜 깼어? 대답이 왜 이렇게 느려! *옆까지 바짝 다가서며 내 어깨를 가볍게 툭 친다.*
 
 ---
@@ -3836,7 +3850,7 @@
 - 배경: `room_school.png`
 - 다음: `morning2_greet_yuna_others`
 
-- 캐릭터: left: `seyoun_normal.png`, `yuna_normal.png`, right: `dain_normal.png`
+- 캐릭터: `yuna_normal.png`, right: `dain_normal.png`
 **{name}**: *자리에 앉으려는데 책상 위에 접힌 쪽지가 놓여 있다. 펼쳐 보자 연보라색 잉크로 '점심에 도서관 별관으로. — 유나'라고 적혀 있다.*
 
 ---
@@ -4199,7 +4213,7 @@
 - 다음: `hidden_homeroom_d2_3_g`
 
 - 캐릭터: `teacher_normal.png`
-**{name}**: 읽는 건 좋아해도 직접 쓰는 건 아직 엄두가 안 나서요.
+**{name}**: 읽는 건 괜찮은데 막상 직접 써 보려니 아직 어렵더라고요.
 
 ---
 
@@ -4220,7 +4234,7 @@
   3. "선생님은 어려운 책만 읽으시죠?" → `hidden_homeroom_d2_choice1_trap` | Teacher -3
 
 - 캐릭터: `teacher_normal.png`
-**{name}**: *서랍을 닫고 고개를 든 담임이 책상 너머로 내 대답을 기다린다.*
+**{name}**: *서랍을 닫은 담임이 "읽는 것도, 직접 써 보는 것도 관심 있니?"라며 책상 너머로 대답을 기다린다.*
 
 ---
 
@@ -4381,10 +4395,10 @@
 
 ### `hidden_homeroom_d2_11_cool`
 - 배경: `teacher_office.png`
-- 다음: `hidden_homeroom_d2_freetalk`
+- 다음: `hidden_homeroom_d2_12`
 
 - 캐릭터: `teacher_firm.png`
-**담임선생님**: *짧게 숨을 고르고 서류철을 덮는다.* 상담 필요한 일 있으면 공식 면담 시간에 신청해. 괜한 오해 사지 말고.
+**담임선생님**: *펜을 내려놓고 서류철 위에 손을 올린다.* 공식 면담 시간에 신청하는 게 원칙이야. 그래도 온 김에 짧게 할 말 있으면 들어 줄게.
 
 ---
 
@@ -5481,7 +5495,7 @@
 - 다음: `lunch2_dain_choice`
 
 - 캐릭터: `dain_suspicious.png`
-**다인**: 흐음, 수상한데. 너 혹시 점심 말고도 나 몰래 회장님이랑 엄청 친해졌어?
+**다인**: 흐음, 수상한데. 너 혹시 벌써 나 몰래 회장님이랑 엄청 친해졌어?
 
 ---
 
@@ -5835,6 +5849,7 @@
 
 ### `lunch2_yuna_11`
 - 배경: `yuna_hideout_day.webp`
+- 플래그: `visited_yuna_hideout`
 - 다음: `lunch2_yuna_13`
 
 - 캐릭터: `yuna_normal.png`
@@ -6130,7 +6145,6 @@
 ---
 
 ### `lunch2_yuna_end`
-- 배경: `yuna_hideout_day.webp`
 - 다음: `lunch2_dain_end_b`
 
 - 캐릭터: `yuna_normal.png`
@@ -6471,7 +6485,7 @@
   - [기본] → `after2_choice`
 
 - 캐릭터: `yuna_normal.png` @ 0.35
-**{name}**: *유나에게서는 따로 온 메시지가 없다. 대신 아침에 받은 쪽지가 주머니에 있다. '도서관 별관' 다섯 글자가 적힌 쪽지다.*
+**{name}**: *유나에게서는 따로 온 메시지가 없다. 대신 아침에 받은 쪽지가 주머니에 있다. '점심에 도서관 별관으로. — 유나'라고 적힌 쪽지다.*
 
 ---
 
@@ -7141,7 +7155,7 @@
 - 스탯: Seoyeon -5
 - 다음: `after2_dain_rival_yuna_check`
 
-- 캐릭터: `seyoun_sad.png`
+- 캐릭터: `seyoun_sad.png` @ 0.35
 **서연**: *분식집 유리창 밖을 지나던 서연이 걸음을 멈춘다. 마주 놓인 떡볶이 컵 두 개를 보더니 곧바로 메시지를 보낸다.* 오늘 방과후엔 체육관으로 갔네. 다음엔 학생회실에도 잊지 말고 들러 줘.
 
 ---
@@ -7710,7 +7724,7 @@
 - 다음: `after2_seo_leave`
 
 - 캐릭터: `seyoun_pout.png`
-**서연**: *남은 서류 더미를 자기 품 쪽으로 휙 끌어당긴다.* 그래, 어차피 처음부터 내 일이었으니까 들어가 봐.
+**서연**: *남은 서류 더미를 자기 품 쪽으로 끌어당긴다.* 그래, 어차피 내 일이니까 얼른 마무리하고 나갈게.
 
 ---
 
@@ -7959,11 +7973,12 @@
 
 ### `after2_yuna_2`
 - 배경: `yuna_hideout_day.webp`
+- 플래그: `visited_yuna_hideout`
 - 스탯: Yuna +3
 - 다음: `after2_yuna_tone`
 
 - 캐릭터: `yuna_normal.png`
-**{name}**: *별관 안쪽에도 이런 빈방이 있었네. 문을 밀자 경첩이 삐걱거린다. 소파에 기대앉아 책을 읽던 유나가 고개를 든다.*
+**{name}**: *유나를 따라 별관 복도 끝 문을 밀어 연다. 경첩이 작게 삐걱거린다. 안쪽 소파에 기대앉은 유나가 책 위로 고개를 든다.*
 
 ---
 
@@ -8854,7 +8869,7 @@
 - 다음: `night2_reply_seo_2`
 
 - 캐릭터: `seyoun_normal.png` @ 0.35
-**{name}**: 뭐, 급할 때 부르면 또 도와줄게
+**{name}**: 내일 점심 옥상, 알겠어. 늦지 않게 올라갈게.
 
 ---
 
@@ -9274,6 +9289,7 @@
 
 ### `night2_flashback_2`
 - 배경: `sojeong_flashback.png`
+- 시간대: `day`
 - 다음: `night2_flashback_3`
 
 - 캐릭터: `없음`
@@ -9398,7 +9414,7 @@
   1. "변명하지 않고 사과한 뒤 대화를 멈춘다." → `forced_violation_day2_seoyeon_apologize`
   2. "오해였다고 해명하려 든다." → `forced_violation_day2_seoyeon_excuse`
 
-- 캐릭터: `seyoun_cold.png`
+- 캐릭터: `seyoun_cold.png` @ 0.35
 **서연**: *잠시 말이 없다가 차가운 대답이 돌아온다.* 방금 그건 아무리 그래도 선 넘은 거야. 오늘은 여기까지만 하는 게 좋겠어.
 
 ---
@@ -9406,7 +9422,7 @@
 ### `forced_violation_day2_seoyeon_apologize`
 - 다음: `forced_violation_day2_resume`
 
-- 캐릭터: `seyoun_cold.png`
+- 캐릭터: `seyoun_cold.png` @ 0.35
 **서연**: *굳은 말투가 조금도 누그러지지 않는다.* 사과한 건 알겠어. 그렇다고 방금 일이 없던 일이 되진 않아. 당분간 연락하지 마.
 
 ---
@@ -9414,7 +9430,7 @@
 ### `forced_violation_day2_seoyeon_excuse`
 - 다음: `forced_violation_day2_resume`
 
-- 캐릭터: `seyoun_angry.png`
+- 캐릭터: `seyoun_angry.png` @ 0.35
 **서연**: *서연이 곧바로 말을 끊는다.* 변명할 일 아니잖아. 정리될 때까지 당분간 거리 두자.
 
 ---
@@ -9424,7 +9440,7 @@
   1. "변명하지 않고 사과한 뒤 대화를 멈춘다." → `forced_violation_day2_yuna_apologize`
   2. "오해였다고 해명하려 든다." → `forced_violation_day2_yuna_excuse`
 
-- 캐릭터: `yuna_cold.png`
+- 캐릭터: `yuna_cold.png` @ 0.35
 **유나**: *긴 침묵 끝에 싸늘한 대답이 돌아온다.* 싫다고 했는데도 끝까지 무시했잖아. 지금은 너랑 말도 섞기 싫어. 다신 연락하지 마.
 
 ---
@@ -9432,15 +9448,15 @@
 ### `forced_violation_day2_yuna_apologize`
 - 다음: `forced_violation_day2_resume`
 
-- 캐릭터: `yuna_cold.png`
-**유나**: *잠시 침묵이 흐른 뒤에야 짧은 대답이 돌아온다.* 사과는 들었어. 그래도 지금은 너랑 더 못 있겠어. 내일 다시 보자.
+- 캐릭터: `yuna_cold.png` @ 0.35
+**유나**: *잠시 침묵이 흐른 뒤에야 짧은 답장이 돌아온다.* 사과는 들었어. 그래도 지금은 더 답장 못 하겠어. 내일 다시 보자.
 
 ---
 
 ### `forced_violation_day2_yuna_excuse`
 - 다음: `forced_violation_day2_resume`
 
-- 캐릭터: `yuna_angry.png`
+- 캐릭터: `yuna_angry.png` @ 0.35
 **유나**: *변명에는 더 대꾸하지 않고 선을 긋는다.* 분명히 싫다고 했어. 변명 받아 줄 생각 없어.
 
 ---
@@ -9450,7 +9466,7 @@
   1. "변명하지 않고 사과한 뒤 대화를 멈춘다." → `forced_violation_day2_dain_apologize`
   2. "오해였다고 해명하려 든다." → `forced_violation_day2_dain_excuse`
 
-- 캐릭터: `dain_betrayed.png`
+- 캐릭터: `dain_betrayed.png` @ 0.35
 **다인**: *한참 말이 없더니 장난기가 싹 사라진 대답이 돌아온다.* 이거 장난 아니야. 내가 싫다는데도 막무가내로 구는 거, 절대 그냥 안 넘어가.
 
 ---
@@ -9458,7 +9474,7 @@
 ### `forced_violation_day2_dain_apologize`
 - 다음: `forced_violation_day2_resume`
 
-- 캐릭터: `dain_betrayed.png`
+- 캐릭터: `dain_betrayed.png` @ 0.35
 **다인**: *한참 뒤에야 짧게 답을 남긴다.* 알았어. 오늘은 여기까지야. 다음에 다시 얘기할지는 내가 정할게.
 
 ---
@@ -9466,7 +9482,7 @@
 ### `forced_violation_day2_dain_excuse`
 - 다음: `forced_violation_day2_resume`
 
-- 캐릭터: `dain_angry.png`
+- 캐릭터: `dain_angry.png` @ 0.35
 **다인**: *싸늘하게 말을 자른다.* 아니, 핑계 대지 마. 내가 싫다고 했는데도 밀어붙인 건 너잖아.
 
 ---
@@ -9608,7 +9624,7 @@
 - 다음: `morning3_classroom_1`
 
 - 캐릭터: `seyoun_laugh.png`
-**서연**: *서연이 내 걸음에 맞춰 속도를 늦춘다. 옷소매가 스칠 때 옅은 비누 향이 난다.*
+**{name}**: *서연이 내 걸음에 맞춰 속도를 늦춘다. 옷소매가 스칠 때 옅은 비누 향이 난다.*
 
 ---
 
@@ -9849,7 +9865,7 @@
 - 배경: `school.png`
 - 다음: `morning3_classroom_1`
 
-- 캐릭터: `yuna_cold.png`
+- 캐릭터: `없음`
 **{name}**: *유나는 보폭을 넓혀 앞서가는 학생들 사이로 들어가 버린다. 이름을 부를 새도 없었다.*
 
 ---
@@ -10440,7 +10456,7 @@
 ### `hidden_homeroom_d3_reveal_trap_end`
 - 배경: `room_school.png`
 - 배경톤: `empty`
-- 플래그: `homeroom_day3`, `homeroom_route_unlocked`
+- 플래그: `homeroom_day3`
 - 다음: `hidden_nurse_d3_check`
 
 - 캐릭터: `teacher_cold.png`
@@ -10601,7 +10617,7 @@
 - 플래그: `homeroom_day3`
 - 다음: `hidden_nurse_d3_check`
 
-- 캐릭터: `teacher_dry_smile.png`
+- 캐릭터: `없음`
 **{name}**: *담임선생님이 서류 파일을 들고 교실을 나간다. 나도 프린트를 챙겨 복도로 나온다.*
 
 ---
@@ -11162,7 +11178,7 @@
 - 다음: `hidden_nurse_d3_freetalk`
 
 - 캐릭터: `nurse_normal.png`
-**보건선생님**: *상담 예약표를 서랍 옆에 정리해 둔다.* 차트 기록은 여기까지 해 둘게.
+**보건선생님**: *상담 예약표를 서랍 옆에 정리해 둔다.* 예약표 정리는 여기까지 해 둘게.
 
 ---
 
@@ -11898,7 +11914,7 @@
 - 배경: `room_school.png`
 - 다음: `lunch3_give_seo_3_check`
 
-- 캐릭터: `dain_normal.png`
+- 캐릭터: `없음`
 **{name}**: *다인은 물병만 들고 복도로 나간다. 인사도 없다.*
 
 ---
@@ -12095,20 +12111,27 @@
 - 배경: `room_school.png`
 - 다음: `lunch3_give_dain_3_check`
 
-- 캐릭터: `seyoun_cold.png`
+- 캐릭터: `없음`
 **{name}**: *서연은 도시락 뚜껑을 닫고 클립보드만 챙겨 교실 밖으로 나간다.*
 
 ---
 
 ### `lunch3_give_dain_3_check`
+- 분기:
+  - [`accepted_dain_date && accepted_yuna_date`] → `lunch3_dain_witness_1`
+  - [기본] → `lunch3_give_dain_3_aff_check`
+
+<!-- i18n -->
+
+---
+
+### `lunch3_give_dain_3_aff_check`
 - 호감분기: Yuna
   - [35+] → `lunch3_dain_witness_1`
   - [15+] → `lunch3_give_dain_yuna_mid`
   - [0+] → `lunch3_give_dain_yuna_low`
   - [-19 이상] → `lunch3_give_dain_yuna_low`
   - [기본] → `lunch3_give_dain_yuna_neg`
-
-<!-- i18n -->
 
 ---
 
@@ -12325,20 +12348,27 @@
 - 배경: `room_school.png`
 - 다음: `lunch3_give_yuna_3_check`
 
-- 캐릭터: `seyoun_cold.png`
+- 캐릭터: `없음`
 **{name}**: *서연이 교실 뒷문으로 나간다. 내 쪽으로는 눈길 한 번 주지 않는다.*
 
 ---
 
 ### `lunch3_give_yuna_3_check`
+- 분기:
+  - [`accepted_dain_date && accepted_yuna_date`] → `lunch3_give_yuna_3`
+  - [기본] → `lunch3_give_yuna_3_aff_check`
+
+<!-- i18n -->
+
+---
+
+### `lunch3_give_yuna_3_aff_check`
 - 호감분기: Dain
   - [35+] → `lunch3_give_yuna_3`
   - [15+] → `lunch3_give_yuna_dain_mid`
   - [0+] → `lunch3_give_yuna_dain_low`
   - [-19 이상] → `lunch3_give_yuna_dain_low`
   - [기본] → `lunch3_give_yuna_dain_neg`
-
-<!-- i18n -->
 
 ---
 
@@ -12378,7 +12408,7 @@
 - 배경: `room_school.png`
 - 다음: `lunch3_end`
 
-- 캐릭터: `dain_cold.png`
+- 캐릭터: `없음`
 **{name}**: *다인은 배구공만 옆구리에 끼고 뒷문으로 나가 버린다. 한 번도 돌아보지 않는다.*
 
 ---
@@ -12776,7 +12806,7 @@
 - 다음: `lunch3_expose_honest_6`
 
 - 캐릭터: left: `seyoun_angry.png`, `yuna_cold.png`, right: `dain_sad.png`
-**서연**: *서연이 도시락 뚜껑을 딱 소리 나게 덮는다.* 난 여럿 중 하나로 애매하게 끼어 있는 거 싫어. 그럴 바엔 내가 먼저 빠질게.
+**서연**: *서연이 도시락 뚜껑을 딱 소리 나게 덮는다.* 난 여럿 중 하나로 애매하게 끼어 있는 거 싫어. 확실히 정리하기 전엔 믿기 어렵네.
 
 ---
 
@@ -13348,6 +13378,7 @@
 ### `after3_reject_for_dain_3`
 - 배경: `library_old.png`
 - 배경톤: `empty`
+- 플래그: `yuna_trust_broken`
 - 다음: `after3_rival_yuna_done`
 
 - 캐릭터: `yuna_normal.png` @ 0.35
@@ -13427,7 +13458,7 @@
 
 ### `after3_seo_partial_1`
 - 배경: `student_room.png`
-- 시간대: `day`
+- 시간대: `sunset`
 - 다음: `after3_seo_partial_2`
 
 - 캐릭터: `seyoun_worried.png`
@@ -13437,7 +13468,7 @@
 
 ### `after3_seo_partial_2`
 - 배경: `student_room.png`
-- 시간대: `day`
+- 시간대: `sunset`
 - 플래그: `seoyeon_day3_partial`
 - 다음: `after3_seo_end`
 
@@ -13801,7 +13832,7 @@
 - 다음: `after3_confront_2`
 
 - 캐릭터: `seyoun_sad.png`
-**{name}**: *학생회실 앞 복도를 벗어나기도 전에 뒤따라 나온 서연이 나를 붙잡는다. '아까 일은 아까 일이야. 점심때 하다 만 얘기는 마저 하고 가.'*
+**서연**: *학생회실 앞 복도를 벗어나기도 전에 뒤따라 나온 서연이 나를 붙잡는다.* 아까 일은 아까 일이야. 점심때 하다 만 얘기는 마저 하고 가.
 
 ---
 
@@ -14206,7 +14237,7 @@
 - 다음: `after3_dain_departed_end`
 
 - 캐릭터: `dain_normal.png`
-**다인**: 조금만 앉아서 쉬면 금방 나아. 오늘은 신경 쓰지 말고 먼저 가. 내일 푹 쉬고 모레 학교 행사 때 보자.
+**다인**: 조금만 앉아서 쉬면 금방 나아. 오늘은 신경 쓰지 말고 먼저 가. 무리하지 말고 다음에 얼굴 보고 얘기하자.
 
 ---
 
@@ -14432,7 +14463,7 @@
 - 다음: `after3_dain_correct_4`
 
 - 캐릭터: `dain_awkward.png`
-**{name}**: *다인이 잠시 나를 돌아본다.* ...응, 듣고 있어.
+**{name}**: *다인 옆에 걸터앉아 다음 말을 조용히 기다린다.*
 
 ---
 
@@ -14589,7 +14620,7 @@
 - 다음: `after3_dain_dilemma_tell_8`
 
 - 캐릭터: `dain_angry.png`
-**다인**: *풀린 운동화 끈을 고쳐 매려고 몸을 숙이지만 손이 떨려 번번이 놓친다. 결국 끈을 놓고 내 어깨에 고개를 푹 기댄다.*
+**{name}**: *풀린 운동화 끈을 고쳐 매려고 몸을 숙이지만 손이 떨려 번번이 놓친다. 결국 끈을 놓고 내 어깨에 고개를 푹 기댄다.*
 
 ---
 
@@ -14632,7 +14663,7 @@
 - 시간대: `day`
 - 다음: `after3_dain_tell_confirm_3`
 
-- 캐릭터: `dain_angry.png`
+- 캐릭터: `없음`
 **{name}**: *다인은 스포츠 가방을 거칠게 둘러메고 한 번도 돌아보지 않고 나간다. 체육관 철문이 귀가 먹먹할 만큼 쾅 닫힌다.*
 
 ---
@@ -14760,7 +14791,7 @@
   - [기본] → `after3_final`
 
 - 캐릭터: `dain_shy.png`
-**{name}**: *다인이 평소처럼 주먹을 쥐어 내 어깨에 툭 갖다 댄다. 어제는 툭 밀고 바로 뺐는데 오늘은 잠깐 그대로 대고 있다.*
+**{name}**: *다인이 평소처럼 주먹을 쥐어 내 어깨에 툭 갖다 댄다. 전에는 툭 밀고 바로 뺐는데 오늘은 잠깐 그대로 대고 있다.*
 
 ---
 
@@ -14997,8 +15028,7 @@
 - 배경: `school_stairwell.png`
 - 다음: `after3_confront_end`
 
-- 캐릭터: left: `seyoun_angry.png`, right: `dain_sad.png`
-
+- 캐릭터: `seyoun_angry.png`
 **{name}**: *다인이 짧게 혀를 차며 먼저 계단 아래로 내려간다. 서연은 입술을 깨물고 클립보드를 가슴 쪽으로 끌어안는다.*
 
 ---
@@ -15038,7 +15068,7 @@
 - 다음: `after3_confront_lie_2_b`
 
 - 캐릭터: `seyoun_cold.png`
-**서연**: *다인이 사라진 계단 쪽을 잠깐 바라보던 서연이 입을 연다.* ...방금 그 말, 내 앞이라서 진심인 척한 거면 더 못 믿겠어. 내일 아침에 다시 얘기하자.
+**서연**: *다인이 사라진 계단 쪽을 잠깐 바라보던 서연이 입을 연다.* ...방금 그 말, 내 앞이라서 진심인 척한 거면 더 못 믿겠어. 주말 지나고 다시 얘기하자.
 
 ---
 
@@ -15066,7 +15096,7 @@
 - 플래그: `day3_caught_multiple_dates`
 - 다음: `after3_confront_sy_2`
 
-- 캐릭터: `yuna_cold.png`
+- 캐릭터: `seyoun_cold.png`
 **{name}**: *복도로 나오자 창가에서 기다리고 있던 서연과 마주친다. 서연이 아무 말 없이 계단참 쪽을 가리킨다.*
 
 ---
@@ -15176,7 +15206,7 @@
 
 ### `after3_seo_skip`
 - 배경: `student_room.png`
-- 시간대: `day`
+- 시간대: `sunset`
 - 호감분기: Seoyeon
   - [0+] → `after3_seo_low_1`
   - [-19 이상] → `after3_seo_low_1`
@@ -15191,7 +15221,7 @@
 
 ### `after3_seo_low_1`
 - 배경: `student_room.png`
-- 시간대: `day`
+- 시간대: `sunset`
 - 플래그: `day3_kept_distance`
 - 다음: `after3_final`
 
@@ -15202,7 +15232,7 @@
 
 ### `after3_seo_neg_1`
 - 배경: `student_room.png`
-- 시간대: `day`
+- 시간대: `sunset`
 - 플래그: `day3_kept_distance`
 - 다음: `after3_final`
 
@@ -15803,7 +15833,7 @@
 - 다음: `night3_start`
 
 - 캐릭터: `minsu_soft_smile.png`
-**민수**: *민수가 빨대 포장지를 주머니에 구겨 넣고 가방을 고쳐 멘다.* ...내일 아침엔 좀 편하게 얼굴 보고 얘기할 수 있으면 좋겠다. 잘 들어가라.
+**민수**: *민수가 가방끈을 고쳐 멘다.* ...다음에 얼굴 볼 땐 좀 편하게 얘기할 수 있으면 좋겠다. 잘 들어가라.
 
 ---
 
@@ -16244,7 +16274,7 @@
   - [기본] → `night3_nightmare_1`
 
 - 캐릭터: `yuna_cold.png` @ 0.35
-**유나**: 읽고도 답장 안 하는 거 다 알아. 내일 아침엔 제일 먼저 네 대답부터 들을 거야. *어두운 방에서 유나의 메시지를 한참 들여다본다.*
+**유나**: 읽고도 답장 안 하는 거 다 알아. 주말엔 제일 먼저 네 대답부터 들을 거야. *어두운 방에서 유나의 메시지를 한참 들여다본다.*
 
 ---
 
@@ -16285,6 +16315,7 @@
 ### `night3_nightmare_3`
 - 배경: `room_my.png`
 - 시간대: `night`
+- 연출: `메신저 제외(통화)`
 - 분기:
   - [`accepted_yuna_date`] → `night3_nightmare_3_b`
   - [기본] → `night3_nightmare_4_b`
@@ -16487,7 +16518,7 @@
 - 다음: `night3_cheat_reflect_3_d`
 
 - 캐릭터: `없음`
-**{name}**: *메시지 목록을 훑어본다. 읽음 표시만 남은 대화방마다 오늘 내가 보낸 말들이 그대로 떠 있다.*
+**{name}**: *메시지 목록을 훑어본다. 답을 못 보낸 대화방마다 오늘 낮에 엇갈린 약속을 묻는 말들이 그대로 떠 있다.*
 
 ---
 
@@ -16496,7 +16527,7 @@
 - 시간대: `night`
 - 다음: `night3_cheat_reflect_3_e`
 
-- 캐릭터: `없음`
+- 캐릭터: `minsu_normal.png` @ 0.35
 **민수**: *그때 화면 위쪽에 민수의 짧은 메시지가 뜬다.* 겁난다고 미뤄 봤자 저절로 없어지는 일 아님
 
 ---
@@ -16807,7 +16838,7 @@
 - 시간대: `day`
 - 다음: `minsu_cheer_1_d`
 
-- 캐릭터: `minsu_normal.png`, `minsu_smirk.png` @ 0.35
+- 캐릭터: `minsu_normal.png` @ 0.35
 **{name}**: 그걸 네가 어떻게 알았어?
 
 ---
@@ -16817,7 +16848,7 @@
 - 시간대: `day`
 - 다음: `minsu_cheer_2`
 
-- 캐릭터: `minsu_laugh.png`, `minsu_smirk.png` @ 0.35
+- 캐릭터: `minsu_laugh.png` @ 0.35
 **민수**: 금요일 내내 주말 약속 잡느라 정신없더니 내가 모를 줄 알았냐ㅋㅋ 옷 제대로 챙겨 입고 분위기 망치지 말고 잘하고 와ㅋㅋ
 
 ---
@@ -16834,7 +16865,7 @@
 - 시간대: `day`
 - 다음: `minsu_cheer_4_branch`
 
-- 캐릭터: `minsu_smile.png`, `minsu_smirk.png` @ 0.35
+- 캐릭터: `minsu_smile.png` @ 0.35
 **{name}**: 알아서 할게.
 
 ---
@@ -16891,9 +16922,9 @@
   - [`route_seoyeon`] → `morning4_seo_msg_1`
   - [`route_yuna`] → `morning4_yuna_msg_1`
   - [`route_dain`] → `morning4_dain_msg_1`
-  - [`accepted_seoyeon_date`] → `morning4_seo_msg_1`
-  - [`accepted_yuna_date`] → `morning4_yuna_msg_1`
   - [`accepted_dain_date`] → `morning4_dain_msg_1`
+  - [`accepted_yuna_date`] → `morning4_yuna_msg_1`
+  - [`accepted_seoyeon_date`] → `morning4_seo_msg_1`
   - [기본] → `morning4_fallback_msg`
 
 - 캐릭터: `없음`
@@ -17012,7 +17043,7 @@
 - 다음: `hidden_homeroom_d4_1_b`
 
 - 캐릭터: `teacher_normal.png`
-**{name}**: *약속 시간보다 일찍 나와 학교 앞을 지나다 열린 정문 안쪽을 기웃거린다. 그때 두툼한 갈색 봉투를 안고 나오던 담임선생님과 눈이 마주친다.*
+**{name}**: *토요일 아침, 학교 근처 정문 앞을 지나다 열린 안쪽을 기웃거린다. 그때 두툼한 갈색 봉투를 안고 나오던 담임선생님과 눈이 마주친다.*
 
 ---
 
@@ -17955,7 +17986,7 @@
 - 다음: `hidden_nurse_d4_choice`
 
 - 캐릭터: `nurse_normal.png`
-**{name}**: *선생님이 봉사 활동 확인서에 시작 시각과 종료 시각을 반듯한 글씨로 적는다.*
+**{name}**: *선생님이 봉사 활동 확인서에 오전 보조 시작 시각과 확인 서명을 반듯한 글씨로 적는다.*
 
 ---
 
@@ -18126,7 +18157,7 @@
 - 성격: "보건선생님은 현실적이고 세심하며 피곤한 순간에도 유머를 잃지 않는다. 자기 과거를 과장해 털어놓기보다 필요한 만큼만 솔직하게 말하고 학생의 건강과 선택을 존중한다."
 
 - 캐릭터: `nurse_soft_smile.png`
-**보건선생님**: *책상 위 정리 메모를 덮고 맞은편 빈 의자를 가리킨다.* 일손 돕느라 고생 많았어. 가기 전에 잠깐 쉬었다 가도 괜찮지?
+**보건선생님**: *책상 위 정리 메모를 덮고 맞은편 빈 의자를 가리킨다.* 일손 돕느라 고생 많았어. 숨 좀 돌리고 잠깐 얘기할래?
 
 ---
 
@@ -18205,7 +18236,8 @@
 - 배경: `school.png`
 - 다음: `day4_haeun_concern_choice`
 
-- 캐릭터: `seyoun_date_firm.webp`, left: `seyoun_pout.png`, right: `haeun_worried.png`
+- 캐릭터: left: `seyoun_date_firm.webp`, right: `haeun_worried.png`
+
 **서연**: *품에 안고 있던 학생회 서류철을 내린다.* 방금 하은이 얘기 들으니까 그냥 넘길 수가 없네. 잠깐 얘기 좀 하고 가.
 
 ---
@@ -18223,7 +18255,8 @@
 - 배경: `school.png`
 - 다음: `day4_haeun_concern_choice`
 
-- 캐릭터: `yuna_date_sad.webp`, left: `yuna_sad.png`, right: `haeun_worried.png`
+- 캐릭터: left: `yuna_date_sad.webp`, right: `haeun_worried.png`
+
 **유나**: *하은과 얘기하던 유나가 고개를 돌려 나를 똑바로 본다.* 하은이 얘기 듣고 그냥 지나칠 수가 없어서 기다렸어.
 
 ---
@@ -18241,7 +18274,8 @@
 - 배경: `school.png`
 - 다음: `day4_haeun_concern_choice`
 
-- 캐릭터: `dain_date_angry.webp`, left: `dain_angry.png`, right: `haeun_worried.png`
+- 캐릭터: left: `dain_date_angry.webp`, right: `haeun_worried.png`
+
 **다인**: 너 오는 거 보더니 하은이가 말을 멈추더라. *평소의 장난기가 싹 빠진 얼굴로 내 앞에 선다.* 그냥 넘어갈 일이 아닌 것 같아서 붙잡았어.
 
 ---
@@ -18587,7 +18621,7 @@
 - 다음: `day4_haeun_personal`
 
 - 캐릭터: `haeun_relieved.png`
-**하은**: *뺨이 살짝 붉어진다.* 그냥 넘기지 않고 먼저 물어봐 줘서 고마워요. 선배 덕분에 좀 편해졌어요.
+**하은**: *뺨이 살짝 붉어진다.* 그냥 넘기지 않고 제 얘기 들어 주셔서 고마워요. 선배 덕분에 좀 편해졌어요.
 
 ---
 
@@ -18622,7 +18656,7 @@
   - [기본] → `day4_date_branch`
 
 - 캐릭터: `없음`
-**{name}**: *집에서 외출 준비를 마치고 현관으로 향한다. 겉옷 주머니에 휴대폰을 챙겨 넣고 문을 연다.*
+**{name}**: *토요일 외출 채비를 마치고 책상 위 휴대폰을 챙겨 든다. 잠시 화면을 내려다보며 오늘 일정을 정리한다.*
 
 ---
 
@@ -18646,6 +18680,7 @@
 - 배경: `park.png`
 - BGM: `date.mp3`
 - 조건: `route_seoyeon`
+- 플래그: `route_seoyeon`
 - 다음: `date_seo_tier_check`
 
 - 캐릭터: `seyoun_date_normal.webp`
@@ -18944,6 +18979,7 @@
 - 배경: `cafe.png`
 - BGM: `date.mp3`
 - 조건: `route_yuna`
+- 플래그: `route_yuna`
 - 다음: `date_yuna_tier_check`
 
 - 캐릭터: `yuna_date_normal.webp`
@@ -19274,6 +19310,7 @@
 - 배경: `school_back.png`
 - BGM: `daily2.mp3`
 - 조건: `route_dain`
+- 플래그: `route_dain`
 - 다음: `date_dain_tier_check`
 
 - 캐릭터: `dain_date_laugh.webp`
@@ -19319,7 +19356,7 @@
 - 다음: `date_dain_3`
 
 - 캐릭터: `dain_date_laugh.webp`
-**다인**: 야, 그래도 내가 이겼네. 나는 집에서 가만히 못 있겠어서 20분 전에 와 있었거든.
+**다인**: 야, 오늘은 내가 20분 전에 와 있었거든? 내 페이스대로 잘 따라오네.
 
 ---
 
@@ -19717,7 +19754,7 @@
 - 시간대: `day`
 - 다음: `day4_harem_fallout_3`
 
-- 캐릭터: `seyoun_date_firm.webp`, `seyoun_date_normal.webp` @ 0.35
+- 캐릭터: `seyoun_date_firm.webp` @ 0.35
 **서연**: 당장 셋 중에 한 명만 고르라고 다그치지는 않을게. 대신 지금처럼 애매하게 굴어서 다들 헛기대하게 하진 마.
 
 ---
@@ -19727,7 +19764,7 @@
 - 시간대: `day`
 - 다음: `day4_harem_fallout_4`
 
-- 캐릭터: left: `yuna_date_cold.webp`, right: `dain_date_pout.webp`
+- 캐릭터: left: `yuna_date_cold.webp` @ 0.35, right: `dain_date_pout.webp` @ 0.35
 
 **{name}**: *곧이어 유나가 '내 약속 시간도 다시 확실하게 말해 줘'라고 올리고 다인이 그 아래에 '시간 겹치면 지금 당장 솔직히 말해'라고 덧붙인다. 캘린더를 열어 놓고 떨리는 손으로 답장을 적는다.*
 
@@ -19819,7 +19856,7 @@
 - 다음: `day4_night_branch`
 
 - 캐릭터: `없음`
-**{name}**: *해가 완전히 저물고서야 방으로 돌아온다. 주머니에서 휴대폰을 꺼내 화면을 확인한다.*
+**{name}**: *해가 완전히 저물었다. 주머니에서 휴대폰을 꺼내 놓친 연락이 없는지 화면을 확인한다.*
 
 ---
 
@@ -20240,7 +20277,7 @@
 - 다음: `confess_yuna_4`
 
 - 캐릭터: `yuna_date_normal.webp`
-**{name}**: *서늘한 복도 끝을 돌아 낡은 별관 문 안쪽으로 들어선다. 처음 와 본 작은 독서 공간에서 오래된 종이 냄새가 난다. 노을빛이 소파 팔걸이까지 비친다.*
+**{name}**: *서늘한 복도 끝을 돌아 낡은 별관 문 안쪽으로 들어선다. 익숙해진 작은 독서 공간에서 오래된 종이 냄새가 난다. 노을빛이 소파 팔걸이까지 비친다.*
 
 ---
 
@@ -21110,7 +21147,7 @@
 - 다음: `day4_temptation_dain_freetalk`
 
 - 캐릭터: `없음`
-**다인**: *체육관 바닥에 내려둔 휴대폰이 계속 계속 울리는데도 다인은 내 눈에서 시선을 떼지 않는다. 이어진 알림음에 다인이 숨을 몰아쉬며 내 목을 끌어안고 땀 젖은 유니폼 자락 안으로 내 손을 밀어 넣는다.* 오늘 밤엔 아무 데도 보내기 싫어. 내 숨이랑 얼마나 뜨거운지, 네가 직접 만져 봐.
+**다인**: *체육관 바닥에 내려둔 휴대폰이 계속 울리는데도 다인은 내 눈에서 시선을 떼지 않는다. 이어진 알림음에 다인이 숨을 몰아쉬며 내 목을 끌어안고 땀 젖은 유니폼 자락 안으로 내 손을 밀어 넣는다.* 오늘 밤엔 아무 데도 보내기 싫어. 내 숨이랑 얼마나 뜨거운지, 네가 직접 만져 봐.
 
 ---
 
@@ -21160,7 +21197,7 @@
   - [기본] → `day4_night_reflect`
 
 - 캐릭터: `없음`
-**{name}**: *집으로 돌아와 침대맡에 가방을 내려놓는다. 어두운 방 안에서 휴대폰에 충전 케이블을 꽂고 숨을 고른다.*
+**{name}**: *조용한 방 안, 침대맡에 앉아 휴대폰에 충전 케이블을 꽂고 숨을 고른다.*
 
 ---
 
@@ -21247,7 +21284,7 @@
 - 다음: `day4_night_regret_msg_branch`
 
 - 캐릭터: `없음`
-**{name}**: *늦은 밤, 방으로 돌아와 침대에 걸터앉는다. 낮에 어긋난 분위기가 떠올라 한참 동안 휴대폰만 내려다본다.*
+**{name}**: *늦은 밤, 침대에 걸터앉아 낮에 어긋난 분위기를 떠올리며 한참 동안 휴대폰만 내려다본다.*
 
 ---
 
@@ -21849,7 +21886,7 @@
 - 다음: `wall_seo_skin60_2`
 
 - 캐릭터: `seyoun_date_shy.webp`
-**{name}**: *가로등 불빛 아래 벤치에 나란히 앉는다. 서연이 한 뼘 남은 틈을 좁히고 내 어깨에 머리를 기댄다.*
+**{name}**: *서연이 가로등 불빛 아래 벤치에서 한 뼘 남은 틈을 조용히 좁히고 내 어깨에 머리를 기댄다.*
 
 ---
 
@@ -22024,7 +22061,7 @@
   4. "미안, 오늘은 급한 약속이라 이만 가 봐야 할 것 같아." → `wall_dain_4` | Dain -5, Yuna -10 | 플래그: `day4_held_route_dain`
 
 - 캐릭터: `yuna_date_sad.webp` @ 0.35
-**유나**: *밤 10시 약속으로 발걸음을 옮기려던 참에 유나에게서 먼저 메시지가 온다.* 창밖에서 네 뒷모습 봤어. 오늘 밤 또 나만 혼자 남게 되면 끝없이 기다리기만 하게 될 것 같아. 낮에 다인이랑 있었어도 상관없으니까 아직 불 켜 둔 별관으로 잠깐만 올라와 줘.
+**유나**: *화면을 열자 유나의 메시지가 눈에 들어온다.* 창밖에서 네 뒷모습 봤어. 오늘 밤 또 나만 혼자 남게 되면 끝없이 기다리기만 하게 될 것 같아. 낮에 다인이랑 있었어도 상관없으니까 아직 불 켜 둔 별관으로 잠깐만 올라와 줘.
 
 ---
 
@@ -22394,7 +22431,7 @@
   3. "공부터 정리하자. 내일 병원도 예약하고." → `wall_dain_lastspike_1` | Dain -4
 
 - 캐릭터: `dain_cry.png`
-**{name}**: *다인이 배구공을 끌어안고 내 품 쪽으로 고개를 떨군다. 참아 왔던 울음에 어깨가 들썩인다.*
+**{name}**: *구석에 배구공을 내려놓은 다인이 고개를 떨구고 어깨를 들썩인다.*
 
 ---
 
@@ -22483,7 +22520,7 @@
 - 다음: `wall_dain_cry_2`
 
 - 캐릭터: `없음`
-**{name}**: *내 말이 끝나기가 무섭게 다인이 몸을 숙여 배구공을 껴안고 오열하기 시작한다.*
+**{name}**: *내 말이 끝나기가 무섭게 다인이 무릎을 안고 주저앉아 오열하기 시작한다.*
 
 ---
 
@@ -22741,11 +22778,11 @@
 - 배경: `school_back.png`
 - 타입: `free_talk`
 - 다음: `day4_student_return_home`
-- 컨텍스트: "4일차 밤, 다인이 무릎 부상과 멈춰 버린 꿈 이야기를 털어놓은 뒤 학교 뒤편을 걷는 중이다. 주인공의 고백 수락 또는 보류 상태와 방금 있었던 위로는 확정된 사실이다. 부상이 갑자기 낫거나 진로가 이미 결정되었다고 만들지 않고 현재 관계 상태를 유지한다."
+- 컨텍스트: "4일차 밤, 다인이 무릎 부상과 멈춰 버린 꿈 이야기를 털어놓은 뒤 체육관 벤치에 나란히 앉아 쉬고 있다. 주인공의 고백 수락 또는 보류 상태와 방금 있었던 위로는 확정된 사실이다. 부상이 갑자기 낫거나 진로가 이미 결정되었다고 만들지 않고 현재 관계 상태를 유지한다."
 - 성격: "다인은 솔직하고 몸이 먼저 움직이는 사람답게 감정도 숨기지 않으려 한다. 지금은 평소보다 차분하지만 활기를 잃은 사람이 아니며 불안을 인정하면서도 상대와 함께 다음 말을 찾아간다."
 
 - 캐릭터: `dain_relieved.png`
-**다인**: *울음을 그친 다인이 긴 숨을 내쉬며 내 걸음에 보폭을 맞춘다.* 오늘 밤은 바로 안 들어가고 그냥 너랑 같이 좀 걷자. 무슨 얘기든 다 좋으니까.
+**다인**: *울음을 그친 다인이 벤치에 앉아 긴 숨을 내쉰다.* 오늘 밤은 바로 안 들어가고 그냥 여기서 너랑 조금만 더 앉아 있자. 무슨 얘기든 다 좋으니까.
 
 ---
 
@@ -22837,7 +22874,7 @@
 - 다음: `wall_yuna_glimpse_2`
 
 - 캐릭터: `없음`
-**{name}**: *학교를 막 나서려는데 본관 계단 앞 가로등 아래 서연이 혼자 서 있다.*
+**{name}**: *학교 후문 쪽으로 다가가는데 본관 계단 앞 가로등 아래 서연이 혼자 서 있다.*
 
 ---
 
@@ -22975,7 +23012,7 @@
 - 배경: `yuna_hideout.png`
 - 다음: `wall_yuna_10`
 
-- 캐릭터: `yuna_sad.png`
+- 캐릭터: `yuna_date_sad.webp`
 
 <!-- i18n -->
 
@@ -23003,7 +23040,7 @@
 - 배경: `yuna_hideout.png`
 - 다음: `wall_yuna_13`
 
-- 캐릭터: `yuna_sad.png`
+- 캐릭터: `yuna_date_sad.webp`
 
 <!-- i18n -->
 
@@ -23105,7 +23142,7 @@
 - 다음: `wall_yuna_16_b`
 
 - 캐릭터: `yuna_date_touched.webp`
-**유나**: 그런데 너는 내가 밀어내도 매일같이 다시 찾아왔어. 재촉도 안 하고 내가 말을 꺼낼 때까지 옆에 있어 줬고.
+**유나**: 그런데 너는 내가 밀어내도 틈날 때마다 이 별관에 다시 왔어. 재촉도 안 하고 내가 말을 꺼낼 때까지 옆에 있어 줬고.
 
 ---
 
@@ -23114,7 +23151,7 @@
 - 다음: `wall_yuna_choice`
 
 - 캐릭터: `yuna_date_pleading.webp`
-**유나**: 네가 올까 봐 무서웠는데 솔직히 매일 밤 네 발소리가 들리길 기다렸어. *유나가 아랫입술을 잘게 깨물었다 놓는다.*
+**유나**: 네가 올까 봐 무서웠는데 솔직히 문밖에서 네 발소리가 들리길 기다렸어. *유나가 아랫입술을 잘게 깨물었다 놓는다.*
 
 ---
 
@@ -23308,7 +23345,7 @@
 - 배경: `yuna_hideout.png`
 - 타입: `free_talk`
 - 다음: `day4_student_return_home`
-- 컨텍스트: "늦은 밤 학교 도서관 별관 앞. 유나가 떠나간 선배가 남긴 편지와 그날의 상처를 털어놓은 뒤다. 편지는 다시 정리해 두었고 둘은 아직 함께 있다."
+- 컨텍스트: "늦은 밤 학교 도서관 별관 독서 공간 안. 유나가 떠나간 선배가 남긴 편지와 그날의 상처를 털어놓은 뒤다. 편지는 다시 정리해 두었고 둘은 아직 함께 있다."
 - 성격: "유나는 조용하고 생각이 깊지만 이제 중요한 질문을 미루거나 돌리지 않는다. 비유 뒤에 숨기보다 필요한 순간에는 직접 말하며 상대의 대답을 자기 두려움에 맞춰 왜곡하지 않고 끝까지 듣는다."
 
 - 캐릭터: `yuna_date_soft_smile.webp`
@@ -23595,7 +23632,7 @@
   1. "변명하지 않고 사과한 뒤 대화를 멈춘다." → `forced_violation_day4_seoyeon_apologize`
   2. "오해였다고 해명하려 든다." → `forced_violation_day4_seoyeon_excuse`
 
-- 캐릭터: `seyoun_cold.png`
+- 캐릭터: `seyoun_date_cold.webp`
 **서연**: *잠시 말을 잃었던 서연이 낮고 단단한 목소리로 말한다.* 방금 네가 선 넘은 거, 아무 일 없던 것처럼 덮을 생각 하지 마. 당분간 내 눈앞에 나타나지도 말고 연락도 하지 마.
 
 ---
@@ -23603,7 +23640,7 @@
 ### `forced_violation_day4_seoyeon_apologize`
 - 다음: `forced_violation_day4_resume`
 
-- 캐릭터: `seyoun_cold.png`
+- 캐릭터: `seyoun_date_cold.webp`
 **서연**: *서연은 굳은 표정을 조금도 풀지 않는다.* 사과는 들었어. 그렇다고 네가 한 짓이 없던 일이 되진 않아. 말한 대로 당분간 연락하지 마.
 
 ---
@@ -23611,7 +23648,7 @@
 ### `forced_violation_day4_seoyeon_excuse`
 - 다음: `forced_violation_day4_resume`
 
-- 캐릭터: `seyoun_angry.png`
+- 캐릭터: `seyoun_date_cold.webp`
 **서연**: *서연이 곧바로 말을 끊는다.* 오해? 내가 분명히 싫다고 했는데 오해할 게 뭐가 있어. 더는 변명하지 마.
 
 ---
@@ -23621,7 +23658,7 @@
   1. "변명하지 않고 사과한 뒤 대화를 멈춘다." → `forced_violation_day4_yuna_apologize`
   2. "오해였다고 해명하려 든다." → `forced_violation_day4_yuna_excuse`
 
-- 캐릭터: `yuna_cold.png`
+- 캐릭터: `yuna_date_cold.webp`
 **유나**: *유나가 한 걸음 물러서며 날 선 눈빛으로 숨을 고른다.* 내가 싫다고 했는데도 끝까지 무시했잖아. 지금은 네 얼굴도 보기 싫어. 다시는 연락하지 마.
 
 ---
@@ -23629,7 +23666,7 @@
 ### `forced_violation_day4_yuna_apologize`
 - 다음: `forced_violation_day4_resume`
 
-- 캐릭터: `yuna_cold.png`
+- 캐릭터: `yuna_date_cold.webp`
 **유나**: *유나가 한참 만에 싸늘하게 답한다.* 사과했다고 방금 일이 없어지진 않아. 이제 그만 가.
 
 ---
@@ -23637,7 +23674,7 @@
 ### `forced_violation_day4_yuna_excuse`
 - 다음: `forced_violation_day4_resume`
 
-- 캐릭터: `yuna_angry.png`
+- 캐릭터: `yuna_date_angry.webp`
 **유나**: *유나는 내 변명을 끝까지 듣지도 않고 고개를 돌린다.* 분명히 싫다고 말했어. 말로 포장할 수 있는 일이 아니야.
 
 ---
@@ -23734,7 +23771,7 @@
 - 다음: `forced_violation_day4_resume`
 
 - 캐릭터: `haeun_firm.png`
-**{name}**: *하은은 고개도 끄덕이지 않고 본관 쪽으로 뒷걸음질 치며 짧게 말한다.* 사과는 들었어요. 그래도 선배랑 가까이 지낼 마음은 없어요. 당분간 말 걸지 말아 주세요.
+**하은**: *하은은 고개도 끄덕이지 않고 본관 쪽으로 뒷걸음질 치며 짧게 말한다.* 사과는 들었어요. 그래도 선배랑 가까이 지낼 마음은 없어요. 당분간 말 걸지 말아 주세요.
 
 ---
 
@@ -24147,7 +24184,7 @@
 - 다음: `morning5_counteroffer_gather_join`
 
 - 캐릭터: `없음`
-**{name}**: *잠시 뒤 교실 앞 복도에서 선생님과 마주친다. 어젯밤 함께 남았던 학생도 마침 걸음을 멈춘다. 선생님이 먼저 어젯밤 귀가 확인이 빠진 경위를 짚기 시작한다.*
+**{name}**: *선생님이 어젯밤 함께 남았던 학생까지 조용히 빈 교실 창가로 불러 세 사람만 마주 선다.*
 
 ---
 
@@ -24173,7 +24210,7 @@
 - 타입: `group_free_talk`
 - 다음: `morning5_counteroffer_choice`
 
-**두 사람**: *축제 안내 방송을 앞둔 어수선한 교실. 어젯밤 일로 두 사람과 마주 섰다. 한동안 아무도 먼저 입을 열지 않는다.*
+**두 사람**: *아직 반 아이들이 들어오기 전, 조용한 아침 교실 창가. 어젯밤 일로 두 사람과 마주 섰다. 한동안 아무도 먼저 입을 열지 않는다.*
 "...어젯밤 일, 이제 어떻게 정리할 거야?"
 
 ---
@@ -24431,7 +24468,7 @@
 - 다음: `morning5_seo_note_1_b`
 
 - 캐릭터: `seyoun_normal.png` @ 0.35
-**서연**: *내 책상 한가운데, 모서리를 반듯하게 맞춘 쪽지 한 장이 놓여 있다. 낯익은 서연의 단정한 글씨다. 종이에서 핸드크림 향이 은은하게 난다.* 오후에 잠깐 시간 비워 둬. 옥상 문 열어 놓을게. — 서연
+**서연**: *내 책상 한가운데, 모서리를 반듯하게 맞춘 쪽지 한 장이 놓여 있다. 낯익은 서연의 단정한 글씨다. 종이에서 핸드크림 향이 은은하게 난다.* 오늘 축제 돌다가 옥상 쪽 지나가면 잠깐 들러. — 서연
 
 ---
 
@@ -24464,7 +24501,12 @@
 
 ### `morning5_seo_note_1_c`
 - 배경: `school_hallway.png`
-- 다음: `morning5_yuna_story_1`
+- 분기:
+  - [`chose_yuna_lunch`] → `morning5_yuna_story_1`
+  - [`chose_yuna_lunch2`] → `morning5_yuna_story_1`
+  - [`chose_yuna_after2`] → `morning5_yuna_story_1`
+  - [`route_yuna`] → `morning5_yuna_story_1`
+  - [기본] → `morning5_dain_check`
 
 - 캐릭터: `없음`
 **{name}**: *문예부 게시판에 단편 원고 몇 장이 고정돼 있다. 제목은 '도서관에서 만난 사람에게'. 눈에 익은 연보라색 잉크다. 접힌 모서리에는 작은 빵 부스러기가 묻어 있다.*
@@ -24476,7 +24518,7 @@
 - 다음: `morning5_yuna_story_2`
 
 - 캐릭터: `yuna_normal.png` @ 0.35
-**{name}**: *원고 속 화자는 도서관 책상에 엎드려 잠든 누군가에게 다가가 카디건을 덮어 준다. 숨소리를 죽이고 곁을 지키는 대목에서 유나의 눈빛이 떠오른다.*
+**{name}**: *원고 속 화자는 도서관 책상에 앉아 조용히 잠든 누군가의 곁을 숨소리까지 죽여 가며 지켜 준다. 짧은 문장 사이에서 유나의 눈빛이 떠오른다.*
 
 ---
 
@@ -24485,7 +24527,7 @@
 - 다음: `morning5_yuna_story_4`
 
 - 캐릭터: `없음`
-**{name}**: *원고의 마지막 문장을 읽는다. '그 사람이 눈을 떴을 때, 나는 자리에 없었다. 쪽지만 남겼다. — 다음에도 여기 있을게.' 첫날 사물함 쪽지와 똑같은 연보라색 잉크다.*
+**{name}**: *원고의 마지막 문장을 읽는다. '그 사람이 눈을 떴을 때, 나는 자리에 없었다. 쪽지만 남겼다. — 다음에도 여기 있을게.' 첫날 책상 위 쪽지와 똑같은 연보라색 잉크다.*
 
 ---
 
@@ -24530,7 +24572,7 @@
 - 다음: `morning5_dain_1_b`
 
 - 캐릭터: `dain_smile.png`
-**다인**: *내 어깨를 가볍게 툭 치며 장난스럽게 웃는다.* 야, 어디 갔다 이제 와! 오늘 체육 이벤트 파트너 칸에 네 이름 딱 적어 놨거든?
+**다인**: *내 어깨를 가볍게 툭 치며 장난스럽게 웃는다.* 야, 어디 갔다 이제 와! 오늘 체육관 이벤트 지나가면 응원하러 꼭 들러!
 
 ---
 
@@ -24548,7 +24590,7 @@
 - 다음: `hidden_homeroom_d5_check`
 
 - 캐릭터: `dain_pout.png`
-**다인**: *고개를 휙 젖히며 볼에 바람을 넣는다.* 흥, 싫다는 말은 안 했네? 늦으면 진짜 화낸다, 알았지?
+**다인**: *고개를 휙 젖히며 볼에 바람을 넣는다.* 흥, 들른다고 했으니까 기다린다? 알았지?
 
 ---
 
@@ -25519,7 +25561,8 @@
 - 스탯: Nurse +10
 - 다음: `hidden_nurse_d5_freetalk`
 
-<!-- i18n -->
+- 캐릭터: `nurse_soft_smile.png`
+**{name}**: *보건선생님이 정리한 차트를 서류철에 가지런히 끼워 넣고 잔잔히 웃는다.*
 
 ---
 
@@ -25529,7 +25572,8 @@
 - 스탯: Nurse +10
 - 다음: `hidden_nurse_d5_freetalk`
 
-<!-- i18n -->
+- 캐릭터: `nurse_soft_smile.png`
+**{name}**: *보건선생님이 정리한 차트를 서류철에 가지런히 끼워 넣고 잔잔히 웃는다.*
 
 ---
 
@@ -25854,7 +25898,7 @@
 - 다음: `day5_haeun_seoyeon_group_talk`
 
 - 캐릭터: `seyoun_cold.png`
-**서연**: *서연이 차가운 눈으로 내 앞을 막아선다.* 이따가 따로 말하겠다는 건 답이 안 돼. 하은이 말 말고 네 입으로 지금 말해. 둘이 언제부터 이렇게 가까웠어?
+**서연**: *서연이 차가운 눈으로 내 앞을 막아선다.* 이따가 따로 말하겠다는 건 답이 안 돼. 나중에가 아니라 지금 바로 네 입으로 말해. 둘이 언제부터 이렇게 가까웠어?
 
 ---
 
@@ -26631,7 +26675,7 @@
 - 다음: `tour_co_dain_3`
 
 - 캐릭터: `dain_sad.png`
-**다인**: 가위바위보는... 다음에 하자. 미안, 오늘은 그냥 혼자 좀 쉬고 싶어.
+**다인**: 시합 구경은... 다음에 하자. 미안, 오늘은 그냥 혼자 좀 쉬고 싶어.
 
 ---
 
@@ -26879,7 +26923,7 @@
 - 다음: `tour_yuna_affinity_check`
 
 - 캐릭터: `yuna_normal.png`
-**{name}**: *창가로 햇살이 길게 들어온다. 낡은 벨벳 소파도, 오래된 종이 냄새도 첫날 그대로다.*
+**{name}**: *창가로 햇살이 길게 들어온다. 낡은 벨벳 소파와 별관 특유의 오래된 종이 냄새가 마음을 차분하게 가라앉힌다.*
 
 ---
 
@@ -26888,7 +26932,7 @@
 - 다음: `tour_yuna_affinity_check`
 
 - 캐릭터: `yuna_normal.png`
-**{name}**: *둘이 나란히 앉아 책을 읽던 낡은 소파에 햇살이 비친다.*
+**{name}**: *별관 안쪽 작은 방의 낡은 벨벳 소파 위로 오후 햇살이 비친다.*
 
 ---
 
@@ -27119,7 +27163,7 @@
 - 다음: `tour_dain_affinity_check`
 
 - 캐릭터: `없음`
-**{name}**: *첫날 다인과 내기를 했던 코트의 흰 선 옆에 배구공 보관함이 놓여 있다. 체육관 조명이 전부 켜져 코트 바닥이 환하다.*
+**{name}**: *체육관 조명이 전부 켜져 코트 바닥이 환하다. 흰 라인 옆에는 배구공 보관함이 가지런히 놓여 있다.*
 
 ---
 
@@ -27229,7 +27273,7 @@
 - 다음: `tour_dain_5`
 
 - 캐릭터: `dain_normal.png`
-**{name}**: 나한테 또 질 거면서 무슨 자신감이야.
+**{name}**: 나한테 질지도 모르는데 무슨 자신감이야.
 
 ---
 
@@ -27256,7 +27300,7 @@
 - 다음: `tour_dain_8`
 
 - 캐릭터: `dain_pout.png`
-**다인**: ...아, 진짜 왜 맨날 너한테만 지냐고!
+**다인**: ...아, 진짜 중요한 순간에 왜 너한테 지냐고!
 
 ---
 
@@ -27393,7 +27437,7 @@
 - 다음: `after5_start`
 
 - 캐릭터: `yuna_sad.png` @ 0.35
-**유나**: *별관 문은 잠겨 있다. 문 앞에 멈춰 선 지 얼마 안 돼 유나에게서 짧은 메시지가 온다.* 오늘은 혼자 있고 싶어. *답장은 하지 않고 차가운 문손잡이만 한 번 내려다보다 복도로 돌아선다.*
+**{name}**: *별관 문은 잠겨 있다. 문 앞에 멈춰 선 지 얼마 안 돼 유나에게서 짧은 메시지가 온다.* 오늘은 혼자 있고 싶어. *답장은 하지 않고 차가운 문손잡이만 한 번 내려다보다 복도로 돌아선다.*
 
 ---
 
@@ -27514,6 +27558,7 @@
 
 ### `day5_haeun_route_gate`
 - 분기:
+  - [`day4_counteroffer_penalty_deferred`] → `after5_original_start`
   - [`day5_haeun_route_offered`] → `after5_original_start`
   - [`messaged_day5_haeun_personal`] → `day5_haeun_route_affinity`
   - [기본] → `after5_original_start`
@@ -27569,7 +27614,7 @@
 - 다음: `day5_haeun_route_choice`
 
 - 캐릭터: `haeun_worried.png`
-**하은**: 선배, 담임선생님께 합평본 말씀 마저 드리러 가시려던 거 아니셨어요? 저랑 더 같이 있고 싶다는 게 무슨 뜻이에요? 솔직히 그동안은 선배가 선생님과 약속한 일부터 챙기시길 바랐는데... 지금은 저도 자꾸 같이 있고 싶어서 마음이 흔들려요.
+**하은**: 선배, 담임선생님께 마저 인사드리러 가시려던 거 아니셨어요? 솔직히 그동안은 선배가 선생님과 한 일부터 잘 마무리하시길 바랐는데... 지금은 제가 자꾸 붙잡고 싶어서 마음이 흔들려요.
 
 ---
 
@@ -27578,7 +27623,7 @@
 - 다음: `day5_haeun_route_choice`
 
 - 캐릭터: `haeun_worried.png`
-**하은**: 선배, 보건선생님께 마저 인사드리러 가시려던 거 아니셨어요? 저랑 더 같이 있고 싶다는 게 무슨 뜻이에요? 솔직히 그동안은 선배가 보건선생님 말씀 잘 챙기시게 응원해야 한다고 생각했는데... 자꾸 붙잡고 싶어서 마음이 흔들려요.
+**하은**: 선배, 보건선생님께 마저 인사드리러 가시려던 거 아니셨어요? 솔직히 그동안은 선배가 보건선생님 말씀 잘 챙기시게 응원해야 한다고 생각했는데... 자꾸 같이 있고 싶어서 마음이 흔들려요.
 
 ---
 
@@ -27610,7 +27655,7 @@
 - 스탯: Haeun +20, Seoyeon -30
 - 다음: `day5_haeun_switch_seoyeon_entry`
 
-- 캐릭터: `haeun_firm.png`
+- 캐릭터: left: `seyoun_worried.png`, right: `haeun_firm.png`
 **{name}**: *잠시 뒤 복도 한쪽에서 만난 서연에게 조심스레 입을 연다.* 미안해, 서연아. 나, 요즘 자꾸 하은이한테 마음이 가. 오늘은 하은이랑 같이 가려고. 다른 사람 입으로 듣게 하기 싫어서 직접 말하러 왔어.
 
 ---
@@ -27656,7 +27701,7 @@
 - 스탯: Haeun +20, Yuna -30
 - 다음: `day5_haeun_switch_yuna_entry`
 
-- 캐릭터: `haeun_firm.png`
+- 캐릭터: left: `yuna_sad.png`, right: `haeun_firm.png`
 **{name}**: *도서관 앞 복도에서 마주친 유나에게 차분히 말을 꺼낸다.* 미안해, 유나야. 나, 이제 하은이한테 마음이 더 가. 오늘은 하은이랑 같이 가려고. 괜히 말 돌리기 싫어서 직접 말하러 왔어.
 
 ---
@@ -27702,7 +27747,7 @@
 - 스탯: Haeun +20, Dain -30
 - 다음: `day5_haeun_switch_dain_entry`
 
-- 캐릭터: `haeun_firm.png`
+- 캐릭터: left: `dain_angry.png`, right: `haeun_firm.png`
 **{name}**: *체육관 앞에서 기다리던 다인 앞에 멈춰 서서 바로 말한다.* 미안해, 다인아. 나, 이제 하은이한테 마음이 더 가. 오늘은 하은이랑 같이 가려고. 다른 데서 듣게 하기 싫어서 직접 말하러 왔어.
 
 ---
@@ -27748,7 +27793,7 @@
 - 스탯: Haeun +20, Teacher -30
 - 다음: `day5_haeun_switch_teacher_entry`
 
-- 캐릭터: `haeun_firm.png`
+- 캐릭터: left: `teacher_worried.png`, right: `haeun_firm.png`
 **{name}**: *교무실 앞 복도에서 정리 중이던 담임선생님께 다가가 인사한다.* 선생님, 그동안 제 얘기 들어주시고 챙겨 주셔서 감사해요. 오늘은 하은이랑 같이 하교하려고 미리 인사드리러 왔어요.
 
 ---
@@ -27789,12 +27834,12 @@
 ---
 
 ### `day5_haeun_leave_nurse`
-- 배경: `school_hallway.png`
+- 배경: `nurse_room.png`
 - 플래그: `haeun_switch_declared`
 - 스탯: Haeun +20, Nurse -30
 - 다음: `day5_haeun_switch_nurse_entry`
 
-- 캐릭터: `haeun_firm.png`
+- 캐릭터: left: `nurse_worried.png`, right: `haeun_firm.png`
 **{name}**: *보건실 문을 두드리고 들어가 정리를 마친 보건선생님께 인사한다.* 선생님, 이번 주 내내 신경 써 주셔서 감사했어요. 오늘은 하은이랑 같이 가기로 해서 인사드리러 왔어요.
 
 ---
@@ -27807,7 +27852,7 @@
 ---
 
 ### `day5_haeun_switch_nurse_response`
-- 배경: `school_hallway.png`
+- 배경: `nurse_room.png`
 - 다음: `day5_haeun_switch_nurse_haeun`
 
 - 캐릭터: `nurse_worried.png`
@@ -27816,7 +27861,7 @@
 ---
 
 ### `day5_haeun_switch_nurse_haeun`
-- 배경: `school_hallway.png`
+- 배경: `nurse_room.png`
 - 다음: `day5_haeun_switch_nurse_group_talk`
 
 - 캐릭터: `haeun_firm.png`
@@ -27825,7 +27870,7 @@
 ---
 
 ### `day5_haeun_switch_nurse_group_talk`
-- 배경: `school_hallway.png`
+- 배경: `nurse_room.png`
 - 타입: `group_free_talk`
 - 다음: `day5_haeun_private_1`
 
@@ -27924,7 +27969,7 @@
 - 다음: `day5_haeun_romance_check`
 
 - 캐릭터: `haeun_smile.png`
-**하은**: *하은이 공원 가로수 너머 학교 쪽을 잠깐 돌아본다.* 오늘 행사 끝나고 정신이 없어서 담임선생님께 제대로 인사를 못 드린 게 마음에 걸려요. 내일 등교하면 제가 따로 찾아뵙고 인사드릴게요.
+**하은**: *하은이 공원 가로수 너머 학교 쪽을 잠깐 돌아본다.* 아까 급하게 인사드리고 나온 게 조금 마음에 걸려요. 내일 등교하면 담임선생님께 다시 찾아뵙고 인사드릴게요.
 
 ---
 
@@ -27934,7 +27979,7 @@
 - 다음: `day5_haeun_romance_check`
 
 - 캐릭터: `haeun_smile.png`
-**하은**: *하은이 공원 벤치 옆에서 가방끈을 고쳐 멘다.* 보건선생님께는 오늘 제대로 말씀 못 드리고 나온 것 같아요. 내일 학교에 가면 다시 찾아뵙고 인사드릴게요.
+**하은**: *하은이 공원 벤치 옆에서 가방끈을 고쳐 멘다.* 아까 보건선생님께 너무 급하게 말씀드리고 나온 것 같아요. 내일 학교에 가면 다시 찾아뵙고 인사드릴게요.
 
 ---
 
@@ -28158,7 +28203,7 @@
   - [`day4_took_seoyeon_counteroffer`] → `after5_co_tempter_seo_1`
   - [`day4_took_yuna_counteroffer`] → `after5_co_tempter_yuna_1`
   - [`day4_took_dain_counteroffer`] → `after5_co_tempter_dain_1`
-  - [기본] → `after5_waited_start_branch`
+  - [기본] → `after5_sunset_1`
 
 - 캐릭터: `없음`
 
@@ -28179,7 +28224,7 @@
 ### `after5_co_tempter_seo_2`
 - 배경: `school_hallway.png`
 - 시간대: `sunset`
-- 다음: `after5_waited_start_branch`
+- 다음: `after5_sunset_1`
 
 - 캐릭터: `seyoun_dry_smile.png`
 **서연**: 그래도 오늘은 내가 먼저 널 붙잡지 않을게.
@@ -28199,7 +28244,7 @@
 ### `after5_co_tempter_yuna_2`
 - 배경: `library_old.png`
 - 시간대: `sunset`
-- 다음: `after5_waited_start_branch`
+- 다음: `after5_sunset_1`
 
 - 캐릭터: `yuna_sad.png`
 **유나**: 지금은 누구든 억지로 따라가지 마. 그거면 돼.
@@ -28219,10 +28264,32 @@
 ### `after5_co_tempter_dain_2`
 - 배경: `gym.png`
 - 시간대: `sunset`
-- 다음: `after5_waited_start_branch`
+- 다음: `after5_sunset_1`
 
 - 캐릭터: `dain_dry_smile.png`
 **다인**: ...그러니까 오늘은 내가 먼저 네 이름 부르지 않을게.
+
+---
+
+### `day5_ending_haeun`
+- 배경: `ending_perfect_haeun.png`
+- 시간대: `sunset`
+- BGM: `ending.mp3`
+- 플래그: `route_haeun`, `isDating_Haeun`, `ending_perfect`
+- 다음: `day5_ending_haeun_epilogue`
+
+- 캐릭터: `없음`
+**하은**: *내가 먼저 마음을 꺼내자 하은이 붉어진 눈으로 바짝 다가앉아 맞잡은 손을 꼭 쥔다.* 저도 며칠 전부터 계속 선배만 기다렸어요. 내일 아침엔 서류 상자 핑계 안 대고 그냥 보고 싶었다고 말 걸어도 되죠?
+
+---
+
+### `day5_ending_haeun_epilogue`
+- 배경: `ending_epilogue_haeun.webp`
+- 시간대: `day`
+- 다음: `day5_credits`
+
+- 캐릭터: `없음`
+**하은**: *하은까지 고등학교를 졸업하고 맞은 세 번째 봄. 유리문을 열고 카페에 들어서자 햇살 드는 창가에 앉은 하은이 메뉴판에서 고개를 든다. 손목에는 얇은 은팔찌를 차고 있다. 하은이 활짝 웃으며 손을 흔든다.* 선배, 여기예요!
 
 ---
 
@@ -28271,7 +28338,7 @@
 - 다음: `after5_farewell_seo_6_b`
 
 - 캐릭터: `seyoun_sad.png`
-**서연**: *서연이 교복 주머니 속 열쇠를 만지작거리다 손을 뺀다.* 내가 먼저 알아봤다고 생각했는데 마지막에 네 옆에 선 건 다른 사람이네. *서연이 눈가가 붉어진 얼굴로 웃는다.* 아침에 남긴 쪽지는 접어 둬도 돼. 대신 네가 고른 사람 옆에서 또 혼자 다 떠안고 버티진 마.
+**서연**: *서연이 교복 주머니 속 열쇠를 만지작거리다 손을 뺀다.* 내가 먼저 알아봤다고 생각했는데 마지막에 네 옆에 선 건 다른 사람이네. *서연이 눈가가 붉어진 얼굴로 웃는다.* 옥상 열쇠는 이제 학생회실에 도로 걸어 둘게. 대신 네가 고른 사람 옆에서 또 혼자 다 떠안고 버티진 마.
 
 ---
 
@@ -28347,28 +28414,6 @@
 
 ---
 
-### `day5_ending_haeun`
-- 배경: `ending_perfect_haeun.png`
-- 시간대: `sunset`
-- BGM: `ending.mp3`
-- 플래그: `route_haeun`, `isDating_Haeun`, `ending_perfect`
-- 다음: `day5_ending_haeun_epilogue`
-
-- 캐릭터: `없음`
-**하은**: *내가 먼저 마음을 꺼내자 하은이 붉어진 눈으로 바짝 다가앉아 맞잡은 손을 꼭 쥔다.* 저도 며칠 전부터 계속 선배만 기다렸어요. 내일 아침엔 서류 상자 핑계 안 대고 그냥 보고 싶었다고 말 걸어도 되죠?
-
----
-
-### `day5_ending_haeun_epilogue`
-- 배경: `ending_epilogue_haeun.webp`
-- 시간대: `day`
-- 다음: `day5_credits`
-
-- 캐릭터: `없음`
-**하은**: *하은까지 고등학교를 졸업하고 맞은 두 번째 봄. 유리문을 열고 카페에 들어서자 햇살 드는 창가에 앉은 하은이 메뉴판에서 고개를 든다. 손목에는 얇은 은팔찌를 차고 있다. 하은이 활짝 웃으며 손을 흔든다.* 선배, 여기예요!
-
----
-
 ### `after5_farewell_seo_skip`
 - 배경: `school_hallway.png`
 - 호감분기: Seoyeon
@@ -28420,7 +28465,7 @@
 - 다음: `after5_farewell_yuna_affinity_check`
 
 - 캐릭터: `yuna_normal.png`
-**{name}**: *도서관 앞을 지날 때 문가에서 기다리던 유나가 다가와 얇은 책 한 권을 건넨다.*
+**{name}**: *도서관 앞을 지날 때 문가에서 기다리던 유나가 조용히 나를 불러 세운다.*
 
 ---
 
@@ -28440,7 +28485,7 @@
 - 다음: `after5_farewell_yuna_high_2`
 
 - 캐릭터: `yuna_soft_smile.png`
-**유나**: *도서관 문가에 기대 서 있던 유나가 얇은 책 한 권을 건넨다. 책장 사이에는 연보라색 잉크로 오늘 날짜를 적은 책갈피가 꽂혀 있다.* 약속했던 마지막 장이야. 첫날 사물함 앞에서처럼 이번에도 네가 먼저 읽어 줬으면 했거든.
+**유나**: *유나가 얇은 책 한 권을 건넨다. 책장 사이에는 연보라색 잉크로 오늘 날짜를 적은 책갈피가 꽂혀 있다.* 첫날 네 책상에 쪽지를 남겼을 때처럼 이번에도 네가 먼저 펼쳐 줬으면 했어.
 
 ---
 
@@ -28494,7 +28539,7 @@
 - 다음: `after5_farewell_yuna_5b`
 
 - 캐릭터: `yuna_smile.png` @ 0.35
-**유나**: *유나가 떠난 뒤 책갈피의 문장을 다시 내려다본다. 마지막 글자 아래로 연보라색 잉크가 둥글게 번져 있다.* ...네가 내 이야기를 읽어 줘서 정말 기뻤어.
+**유나**: *유나가 떠난 뒤 책갈피의 문장을 다시 내려다본다. 마지막 글자 아래로 연보라색 잉크가 둥글게 번져 있다.* ...조용한 시간을 함께해 줘서 정말 기뻤어.
 
 ---
 
@@ -28577,7 +28622,7 @@
 - 다음: `after5_farewell_dain_high_2`
 
 - 캐릭터: `dain_dry_smile.png`
-**다인**: *다인이 배구공 솔기를 엄지로 꾹 누르며 내 앞에 멈춰 선다.* 첫날 여기서 가위바위보로 시작했을 땐 금요일까진 몰라도 일요일쯤엔 내가 이길 줄 알았는데. 오늘은 내가 완패네.
+**다인**: *다인이 배구공 솔기를 엄지로 꾹 누르며 내 앞에 멈춰 선다.* 처음 매점이랑 코트에서 마주쳤을 땐 내가 완승할 줄 알았는데. 오늘은 내 완패네.
 
 ---
 
@@ -28587,7 +28632,7 @@
 - 다음: `after5_farewell_dain_4_d`
 
 - 캐릭터: `dain_sad.png`
-**다인**: *다인이 한 손으로 공을 끼고 평소처럼 장난스럽게 주먹을 쥐어 내 어깨에 툭 댄다.* 그래도 너랑 같이 코트 밖에서 할 일 찾아본 건 하나도 후회 안 해. 먼저 간다, 우리 코트 1호 관객!
+**다인**: *다인이 한 손으로 공을 끼고 평소처럼 주먹을 쥐어 내 어깨에 툭 댄다.* 그래도 네가 코트 옆에서 진심으로 응원해 줬던 건 하나도 후회 안 해. 먼저 간다, 우리 코트 1호 관객!
 
 ---
 
@@ -28658,7 +28703,7 @@
 - 다음: `after5_farewell_dain_5b`
 
 - 캐릭터: `dain_sad.png`
-**{name}**: *다인은 떨리는 손으로 무릎 보호대 벨크로를 한 번 더 꾹 누른다. 그러고는 뒤돌아보지 않고 코트 저편 비품실로 들어간다.*
+**{name}**: *다인은 떨리는 손으로 체육복 가방끈을 한 번 더 꽉 고쳐 쥔다. 그러고는 뒤돌아보지 않고 코트 저편 비품실로 들어간다.*
 
 ---
 
@@ -28734,6 +28779,9 @@
 - 분기:
   - [`day4_confession_accepted`] → `ending_start`
   - [`day4_waited`] → `after5_hidden_route_choice`
+  - [`both_hidden_day5`] → `ending_start`
+  - [`homeroom_day5`] → `after5_hidden_teacher_affinity_check`
+  - [`nurse_day5`] → `after5_hidden_nurse_affinity_check`
   - [기본] → `after5_hidden_route_choice`
 
 - 캐릭터: `없음`
@@ -28745,12 +28793,12 @@
 ### `after5_hidden_route_choice`
 - 배경: `school_back.png`
 - 선택지:
-  1. "학교 뒤편 갈림길로 간다" → `after5_last_chance_1`
+  1. "학교 뒤편에 남아 기다린다" → `after5_last_chance_1`
   2. "담임선생님께 들러 학급 행사 정리를 돕고 인사한다" → `after5_hidden_teacher_affinity_check` | 플래그: `hidden_route_chosen_teacher`
   3. "보건선생님께 들러 구급함 정리를 돕고 인사한다" → `after5_hidden_nurse_affinity_check` | 플래그: `hidden_route_chosen_nurse`
 
 - 캐릭터: `없음`
-**{name}**: *교문 밖 가로수길과 교사동으로 돌아가는 복도 앞에서 걸음을 멈춘다. 해가 완전히 지기 전에 오늘 하루를 누구와 마무리할지 정해야 한다.*
+**{name}**: *학교 뒤편 갈림길에서 걸음을 멈춘다. 교사동으로 돌아갈지, 이대로 학교 뒤편에 남을지 해가 완전히 지기 전에 정해야 한다.*
 
 ---
 
@@ -29066,7 +29114,7 @@
 - 다음: `after5_last_chance_choice`
 
 - 캐릭터: `seyoun_sad.png`
-**서연**: *서연이 고개만 반쯤 돌려 나를 본다. 발끝은 여전히 교문 쪽을 향해 있다.* ...왜 불러.
+**서연**: *발끝을 멈춘 서연이 고개를 돌려 나를 보며 망설이듯 오른손을 반쯤 내민다.* ...왜 불러.
 
 ---
 
@@ -29401,7 +29449,7 @@
 - 다음: `after5_last_chance_choice`
 
 - 캐릭터: `yuna_cold.png`
-**유나**: *유나가 걸음을 멈추고 차가운 눈으로 돌아본다. 책을 안은 팔에 힘이 들어간다.* ...왜.
+**유나**: *걸음을 멈춘 유나가 가슴에 안고 있던 책을 조금 내리며 나를 돌아본다.* ...왜 불러?
 
 ---
 
@@ -29529,7 +29577,7 @@
 - 다음: `ending_start`
 
 - 캐릭터: `없음`
-**{name}**: *고백은 끝내 하지 못했다. 멀어지는 발소리를 등지고 혼자 집으로 향했다.*
+**{name}**: *고백은 끝내 하지 못했다. 멀어지는 발소리를 등지고 어둑해진 공원 쪽으로 발길을 옮겼다.*
 
 ---
 
@@ -29856,6 +29904,7 @@
 ### `after5_set_harem`
 - 배경: `school_back.png`
 - 시간대: `sunset`
+- BGM: `sunset2.mp3`
 - 다음: `after5_harem_commit`
 
 - 캐릭터: `없음`
@@ -29961,7 +30010,7 @@
 - 다음: `ending_counteroffer_bitter_route`
 
 - 캐릭터: `없음`
-**{name}**: *염치없이 둘 다 붙잡지는 않겠다고 말하자 교실 안의 누구도 대답하지 않았다.*
+**{name}**: *아침 교실에서 염치없이 어느 쪽도 붙잡지 않겠다고 말한 뒤, 해 질 녘 공원에 서기까지 누구에게서도 연락은 오지 않았다.*
 
 ---
 
@@ -30142,7 +30191,7 @@
   - [`route_seoyeon`] → `ending_last_chance_friend_seo`
   - [`route_yuna`] → `ending_last_chance_friend_yuna`
   - [`route_dain`] → `ending_last_chance_friend_dain`
-  - [기본] → `day5_ending_friend`
+  - [기본] → `day5_ending_alone`
 
 **시스템**: ‹빈›
 
@@ -30218,7 +30267,7 @@
   - [기본] → `confess_fail_cg_seo`
 
 - 캐릭터: `없음`
-**{name}**: *학교 뒤편을 나와 저녁 공원을 지나는 동안에도 둘 다 말이 없다. 가로등 아래에서 마지막으로 마주 본 얼굴이 또렷하다.*
+**{name}**: *학교 뒤편을 나와 저녁 공원을 혼자 걷는다. 가로등 아래에서 마지막으로 마주 본 얼굴과 거절의 말이 아직 귓가에 선명하다.*
 
 ---
 
@@ -30227,7 +30276,7 @@
 - 다음: `confess_fail_1`
 
 - 캐릭터: `없음`
-**서연**: *교복 주머니에 손을 넣고 걷던 서연이 멈춰 서서 고개를 젓는다.* ...고마운데 난 아직 그런 마음까지는 아니야. 오늘은 이만 들어가.
+**서연**: *머릿속에 방금 전 교복 주머니에 손을 넣고 고개를 젓던 서연이 떠오른다.* ...고마운데 난 아직 그런 마음까지는 아니야. 오늘은 이만 들어가.
 
 ---
 
@@ -30236,7 +30285,7 @@
 - 다음: `confess_fail_1`
 
 - 캐릭터: `없음`
-**유나**: *공원 입구 가로등 아래에서 유나가 한 걸음 물러선다.* ...미안해. 난 너랑 같은 마음이 아니야.
+**유나**: *머릿속에 한 걸음 물러서던 유나의 낮은 목소리가 다시 울린다.* ...미안해. 난 너랑 같은 마음이 아니야.
 
 ---
 
@@ -30245,7 +30294,7 @@
 - 다음: `confess_fail_1`
 
 - 캐릭터: `없음`
-**다인**: *다인이 손등으로 눈가를 훔치며 애써 웃어 보이지만 목소리가 갈라진다.* ...미안, 진짜 미안해. 난 너랑 지금처럼 친구로 지내고 싶어.
+**다인**: *눈가를 훔치며 애써 웃던 다인의 갈라진 목소리가 잊히지 않는다.* ...미안, 진짜 미안해. 난 너랑 지금처럼 친구로 지내고 싶어.
 
 ---
 
@@ -30362,7 +30411,7 @@
 - 시간대: `sunset`
 - 다음: `friend_5`
 
-- 캐릭터: `seyoun_soft_smile.png`, `seyoun_soft_smile.png` @ 0.35
+- 캐릭터: `seyoun_soft_smile.png` @ 0.35
 **서연**: *서연에게서 온 답장.* 그래, 무슨 뜻인지 알겠어. 이번엔 안 삼키고 끝까지 다 말했네. 내일 학교에서 봐.
 
 ---
@@ -30372,7 +30421,7 @@
 - 시간대: `sunset`
 - 다음: `friend_5`
 
-- 캐릭터: `yuna_soft_smile.png`, `yuna_soft_smile.png` @ 0.35
+- 캐릭터: `yuna_soft_smile.png` @ 0.35
 **유나**: *유나에게서 온 답장.* 보내 준 거 끝까지 읽었어. ...내일 도서관에서 보자.
 
 ---
@@ -30382,7 +30431,7 @@
 - 시간대: `sunset`
 - 다음: `friend_5`
 
-- 캐릭터: `dain_smile.png`, `dain_smile.png` @ 0.35
+- 캐릭터: `dain_smile.png` @ 0.35
 **다인**: *다인에게서 온 답장.* 응, 접수! 그럼 내일 아침엔 평소처럼 교실로 와. 지각하지 말고!
 
 ---
@@ -30528,7 +30577,7 @@
 - 다음: `harem_1`
 
 - 캐릭터: `없음`
-**{name}**: *공원 옆 작은 카페에 넷이 마주 앉았다. 한 사람을 고르는 대신 세 사람의 이름을 차례로 부르자 모두 말을 멈춘다. 테이블 위에는 휴대폰 세 대가 놓여 있다.*
+**{name}**: *공원 옆 작은 카페에 넷이 마주 앉았다. 학교 뒤편에서 이어진 무거운 침묵 끝에 다시 세 사람의 이름을 차례로 부르자 정적이 한층 무거워진다. 테이블 위에는 휴대폰 세 대가 놓여 있다.*
 
 ---
 
@@ -30951,7 +31000,7 @@
 - 다음: `day5_teacher_ending_freetalk_intro`
 
 - 캐릭터: `없음`
-**{name}**: *공유 달력에는 서로의 마감 날짜와 주말 여행 약속이 빼곡하다. 교실에서 쓰던 옛 호칭은 이제 4년 전 졸업앨범에나 남아 있다.*
+**{name}**: *공유 달력에는 서로의 마감 날짜와 주말 여행 약속이 빼곡하다. 교실에서 쓰던 옛 호칭은 이제 몇 해 전 졸업앨범에나 남아 있다.*
 
 ---
 
@@ -30975,7 +31024,7 @@
 - 다음: `hidden_true_homeroom_2_b`
 
 - 캐릭터: `teacher_surprised.png`
-**{name}**: *북토크가 끝나고 독자들이 빠져나가자 사인대 앞이 비었다. 베이지색 카디건을 입고 남은 책을 정리하던 작가가 내 발소리에 고개를 든다.*
+**{name}**: *북토크가 끝나고 독자들이 빠져나가자 사인대 앞이 비었다. 단정한 셔츠 차림으로 남은 책을 정리하던 작가가 내 발소리에 고개를 든다.*
 
 ---
 
@@ -31151,7 +31200,7 @@
 - 다음: `hidden_true_homeroom_6_b`
 
 - 캐릭터: `teacher_smile.png`
-**담임선생님**: *그제야 긴장이 풀린 듯 환하게 웃는다.* 좋아. 그럼 일단 커피부터 마시러 가자. 못다 한 얘기는 앉아서 하고.
+**서혜란**: *그제야 긴장이 풀린 듯 환하게 웃는다.* 좋아. 그럼 일단 커피부터 마시러 가자. 못다 한 얘기는 앉아서 하고.
 
 ---
 
@@ -31183,7 +31232,7 @@
 - 다음: `hidden_true_homeroom_7_c`
 
 - 캐릭터: `teacher_shy.png`
-**담임선생님**: 이거 내 개인 번호야. ...지금 바로 저장해도 돼. *뺨을 살짝 붉히며 번호가 적힌 휴대폰 화면을 내 앞으로 내민다.*
+**서혜란**: 이거 내 개인 번호야. ...지금 바로 저장해도 돼. *뺨을 살짝 붉히며 번호가 적힌 휴대폰 화면을 내 앞으로 내민다.*
 
 ---
 
@@ -31864,7 +31913,7 @@
 - 다음: `hidden_true_nurse_2_d`
 
 - 캐릭터: `nurse_home_smile.webp`
-**보건선생님**: *가운 대신 입은 봄 블라우스 소매를 정돈하고 반갑게 나를 본다.* 정말 오랜만이네. 그동안 어디 아픈 데 없이 잘 지냈어?
+**이주원**: *가운 대신 입은 봄 블라우스 소매를 정돈하고 반갑게 나를 본다.* 정말 오랜만이네. 그동안 어디 아픈 데 없이 잘 지냈어?
 
 ---
 
@@ -31886,7 +31935,7 @@
 - 다음: `hidden_true_nurse_3_b`
 
 - 캐릭터: `nurse_home_soft_smile.webp`
-**보건선생님**: *주원이 찻잔을 두 손으로 감싸고 작게 웃는다.* 호칭부터 어렵네. 다 큰 성인한테 계속 선생님이라고 부르라고 하기도 어색하고.
+**이주원**: *주원이 찻잔을 두 손으로 감싸고 작게 웃는다.* 호칭부터 어렵네. 다 큰 성인한테 계속 선생님이라고 부르라고 하기도 어색하고.
 
 ---
 
@@ -31908,7 +31957,7 @@
 - 다음: `hidden_true_nurse_5`
 
 - 캐릭터: `nurse_home_soft_smile.webp`
-**보건선생님**: 하긴 그러네. 너 열여덟 살 때 보건실 문 열고 들어오면서 늘 괜찮다는 말부터 하던 거, 지금도 생생하게 기억나.
+**이주원**: 하긴 그러네. 너 열여덟 살 때 보건실 문 열고 들어오면서 늘 괜찮다는 말부터 하던 거, 지금도 생생하게 기억나.
 
 ---
 
@@ -31919,7 +31968,7 @@
 - 다음: `hidden_true_nurse_5_b`
 
 - 캐릭터: `nurse_home_firm.webp`
-**보건선생님**: 그땐 내가 널 지켜야 하는 보건교사였고 넌 학생이었으니까. 딱 그 선까지만 마음을 두는 게 맞았지.
+**이주원**: 그땐 내가 널 지켜야 하는 보건교사였고 넌 학생이었으니까. 딱 그 선까지만 마음을 두는 게 맞았지.
 
 ---
 
@@ -31941,7 +31990,7 @@
 - 다음: `hidden_true_nurse_5_d`
 
 - 캐릭터: `nurse_home_shy.webp`
-**보건선생님**: 그런데 4년이 지나서 이렇게 어른 대 어른으로 우연히 마주쳤네.
+**이주원**: 그런데 4년이 지나서 이렇게 어른 대 어른으로 우연히 마주쳤네.
 
 ---
 
@@ -31952,7 +32001,7 @@
 - 다음: `hidden_true_nurse_5_e`
 
 - 캐릭터: `nurse_home_shy.webp`
-**보건선생님**: 그래서 용기 내서 물어볼게. ...우리 다음 주에도 또 만날래?
+**이주원**: 그래서 용기 내서 물어볼게. ...우리 다음 주에도 또 만날래?
 
 ---
 
@@ -31974,7 +32023,7 @@
 - 다음: `hidden_true_nurse_6`
 
 - 캐릭터: `nurse_home_shy.webp`
-**보건선생님**: *찻잔 테두리를 톡톡 두드리다가 뺨을 붉히며 웃는다.* 응. 다음번엔 상담 시계 안 쳐다보고 밤늦도록 우리 얘기만 하자.
+**이주원**: *찻잔 테두리를 톡톡 두드리다가 뺨을 붉히며 웃는다.* 응. 다음번엔 상담 시계 안 쳐다보고 밤늦도록 우리 얘기만 하자.
 
 ---
 
@@ -31985,7 +32034,7 @@
 - 다음: `hidden_true_nurse_7`
 
 - 캐릭터: `nurse_home_worried.webp`
-**보건선생님**: 부담 주려는 건 아니야. 나 혼자 들떴나 싶어서 그래. 너도 같은 마음이면 좋겠거든.
+**이주원**: 부담 주려는 건 아니야. 나 혼자 들떴나 싶어서 그래. 너도 같은 마음이면 좋겠거든.
 
 ---
 
@@ -32005,7 +32054,7 @@
 - 다음: `hidden_true_nurse_7_c`
 
 - 캐릭터: `nurse_home_soft_smile.webp`
-**보건선생님**: 다음 주말이 어렵거나 일정 겹치면 집에 가서 편하게 알려 줘.
+**이주원**: 다음 주말이 어렵거나 일정 겹치면 집에 가서 편하게 알려 줘.
 
 ---
 
@@ -32225,7 +32274,7 @@
 - 다음: `hidden_good_nurse_3`
 
 - 캐릭터: `nurse_normal.png`
-**{name}**: *선생님이 책상 서랍에서 손때 묻은 연두색 노트를 꺼내 맨 마지막 페이지를 펼친다.*
+**{name}**: *선생님이 책상 서랍에서 내 상담 기록 카드를 꺼내 맨 마지막 칸을 펼친다.*
 
 ---
 
@@ -32235,7 +32284,7 @@
 - 다음: `hidden_good_nurse_3_b`
 
 - 캐릭터: `nurse_normal.png`
-**{name}**: *선생님은 오늘 날짜 옆에 또박또박 '졸업, 이상 없음'이라고 적고 노트를 덮는다. 이번에는 일회용 밴드도 개인 연락처도 건네지 않는다.*
+**{name}**: *선생님은 오늘 날짜 옆에 또박또박 '졸업, 이상 없음'이라고 적고 카드를 덮는다. 이번에는 일회용 밴드도 개인 연락처도 건네지 않는다.*
 
 ---
 
@@ -32410,7 +32459,7 @@
 - 성격: "주원은 현실적이고 다정한 보건교사로서 마지막 인사를 듣되 보건교사로서의 선을 분명하게 지킨다. 건강과 졸업 뒤 생활을 챙겨 주면서도 의존이나 비밀 관계를 만들지 않고 졸업생의 자립을 응원한다."
 
 - 캐릭터: `nurse_soft_smile.png`
-**보건선생님**: *보건선생님이 연두색 상담 노트 마지막 줄에 '졸업, 이상 없음'이라고 적고 표지를 덮는다.* 오늘로 보건실 진료는 진짜 끝이야. 졸업 인사는 다 듣고 배웅해 줄게.
+**보건선생님**: *보건선생님이 상담 기록 카드 마지막 줄에 '졸업, 이상 없음'이라고 적고 표지를 덮는다.* 오늘로 보건실 진료는 진짜 끝이야. 졸업 인사는 다 듣고 배웅해 줄게.
 
 ---
 
@@ -32747,7 +32796,7 @@
 - 다음: `true_seo_4`
 
 - 캐릭터: `seyoun_shy.png`
-**서연**: *교복 재킷을 걸어 둔 서연이 조금 긴장한 목소리로 말한다.* 편하게 앉아. 의자는 저쪽 책상 앞에 있어.
+**서연**: *가방을 책상 옆에 내려놓은 서연이 조금 긴장한 목소리로 말한다.* 편하게 앉아. 의자는 저쪽 책상 앞에 있어.
 
 ---
 
@@ -32854,14 +32903,14 @@
 ---
 
 ### `date_choice_true_seo`
-- 배경: `cafe.png`
+- 배경: `school.png`
 - 시간대: `sunset`
 - 선택지:
   1. "카페" → `date_true_seo_1`
   2. "옥상" → `date_true_seo_alt_1`
 
 - 캐릭터: `seyoun_shy.png`
-**서연**: *축제 뒷정리도 다 끝난 며칠 뒤 방과 후. 교문 앞에서 가방을 고쳐 멘 서연이 나를 돌아본다.* 집에 가기 전에 우리 잠깐 어디 들렀다 갈래?
+**서연**: *축제 뒷정리도 다 끝난 다음 날 방과 후. 교문 앞에서 가방을 고쳐 멘 서연이 나를 돌아본다.* 집에 가기 전에 우리 잠깐 어디 들렀다 갈래?
 
 ---
 
@@ -33064,7 +33113,7 @@
 - 시간대: `day`
 - 다음: `date_perfect_yuna_book_3`
 
-- 캐릭터: `junho_normal.png`
+- 캐릭터: left: `yuna_date_normal.webp`, right: `junho_normal.png`
 **낯선 남자**: *서가 사이에서 마주친 남자가 유나를 보고 멈춰 선다.* ...유나야? 네가 여기 올 줄은 몰랐는데. 나 준호야. 그때 말없이 떠났던 건...
 
 ---
@@ -33074,7 +33123,7 @@
 - 시간대: `day`
 - 다음: `date_perfect_yuna_book_4`
 
-- 캐릭터: `junho_awkward.png`
+- 캐릭터: left: `yuna_date_normal.webp`, right: `junho_awkward.png`
 **이준호**: *유나가 아무 말 없이 내 소매를 붙잡자 이준호가 멋쩍게 고개를 젓는다.* ...아니, 이제 와서 변명해도 소용없겠지. 미안, 둘이 있는데 방해했네.
 
 ---
@@ -33095,7 +33144,7 @@
 - 다음: `date_perfect_yuna_roof_2`
 
 - 캐릭터: `yuna_date_smile.webp`
-**{name}**: *오랜만에 비밀 옥상에 올라왔다. 유나가 먼저 다가와 하얀 이어폰 한쪽을 내 귀에 꽂아 준다.*
+**{name}**: *별이 잘 보이는 옥상 테라스에 나란히 선다. 유나가 먼저 다가와 하얀 이어폰 한쪽을 내 귀에 꽂아 준다.*
 
 ---
 
@@ -33105,7 +33154,7 @@
 - 다음: `date_perfect_yuna_roof_3`
 
 - 캐릭터: `yuna_date_smile.webp`
-**유나**: 꼭 들려주고 싶었던 세 번째 곡이야. 이번에는 첫 음부터 끝까지 같이 듣자.
+**유나**: 아껴 두었던 플레이리스트 세 번째 곡이야. 첫 음부터 끝까지 같이 듣자.
 
 ---
 
@@ -33176,7 +33225,7 @@
 - 다음: `bitter_epilogue_1`
 
 - 캐릭터: `없음`
-**{name}**: *비를 맞으며 혼자 교문을 나온다. 주머니에서 마지막 쪽지를 꺼내 보지만 아래쪽 연보라색 글씨는 빗물에 번져 읽을 수가 없다.*
+**{name}**: *비를 맞으며 혼자 거리를 걷는다. 주머니에서 마지막 쪽지를 꺼내 보지만 아래쪽 연보라색 글씨는 빗물에 번져 읽을 수가 없다.*
 
 ---
 
@@ -33358,7 +33407,7 @@
 ---
 
 ### `date_choice_true_yuna`
-- 배경: `bookstore.png`
+- 배경: `street.png`
 - 시간대: `day`
 - 선택지:
   1. "헌책방" → `date_true_yuna_book_1`
@@ -33374,7 +33423,7 @@
 - 시간대: `day`
 - 다음: `date_true_yuna_book_2`
 
-- 캐릭터: `junho_normal.png`
+- 캐릭터: left: `yuna_normal.png`, right: `junho_normal.png`
 **낯선 남자**: *오래된 책 냄새가 밴 헌책방. 서가 사이로 걸어오던 남자가 유나를 보고 멈춰 선다.* 오랜만이네, 유나야. 나 준호야. 여기서 널 볼 줄은 몰랐어.
 
 ---
@@ -33927,7 +33976,7 @@
 - 다음: `true_epilogue_4`
 
 - 캐릭터: `없음`
-**{name}**: *집으로 돌아와 책상 앞에 앉는다. 전학 온 수요일부터 정신없이 지나간 첫 주였다. 달력 맨 아래 칸에 내일 약속을 또박또박 적어 넣는다.*
+**{name}**: *집으로 돌아와 책상 앞에 앉는다. 전학 온 수요일부터 정신없이 지나간 첫 주를 돌아보며 달력에 다음 약속을 또박또박 적어 넣는다.*
 
 ---
 
@@ -33970,6 +34019,8 @@
 ---
 
 ### `true_epilogue_7`
+- 배경: `room_my.png`
+- 시간대: `night`
 - 다음: `day5_main_ending_freetalk_router`
 
 - 캐릭터: `없음`
@@ -34007,7 +34058,7 @@
 - 다음: `good_1b`
 
 - 캐릭터: `없음`
-**{name}**: *저녁 공원을 나란히 걷는 게 아직은 조금 서툴고 조심스럽다. 손등이 스칠 때마다 괜히 딴 데를 보면서도 걸음은 자꾸 서로에게 맞추게 된다.*
+**{name}**: *일정이 끝나자 약속이나 한 듯 같은 복도를 지나 교문 밖 저녁 공원 쪽으로 나란히 나왔다.*
 
 ---
 
@@ -34017,7 +34068,7 @@
 - 다음: `good_1c`
 
 - 캐릭터: `없음`
-**{name}**: *하교 종이 울리자 약속이나 한 듯 같은 복도를 지나 교문 밖으로 나왔다.*
+**{name}**: *저녁 공원을 나란히 걷는 게 아직은 조금 서툴고 조심스럽다. 손등이 스칠 때마다 괜히 딴 데를 보면서도 걸음은 자꾸 서로에게 맞추게 된다.*
 
 ---
 
@@ -34217,7 +34268,7 @@
 - 타입: `free_talk`
 - 호감도 변동: `없음`
 - 다음: `day5_credits`
-- 컨텍스트: "서연 BITTERSWEET END(또는 다른 사람의 제안을 받아들였다가 어긋난 결말) 이후의 보너스 대화다. 고백 뒤 조심하다 멀어졌거나 4일차 밤 다른 선택 때문에 신뢰가 흔들려 각자의 자리로 돌아갔고 졸업 뒤 연락이 뜸해졌다. 지금은 어긋난 관계를 인정한 채 마주한 짧은 대화이며 자동으로 재결합하거나 연애로 되돌리지 않는다."
+- 컨텍스트: "서연 BITTERSWEET END(또는 다른 사람의 제안을 받아들였다가 어긋난 결말) 이후의 보너스 대화다. 고백 뒤 조심하다 멀어졌거나 4일차 밤 다른 선택 때문에 신뢰가 흔들려 각자의 자리로 돌아갔고 졸업을 앞두고 연락이 뜸해지기 전이다. 지금은 어긋난 관계를 인정한 채 마주한 짧은 대화이며 자동으로 재결합하거나 연애로 되돌리지 않는다."
 - 성격: "서연은 아쉬움도 담담히 인정하며 사실대로 말하지만 상대를 몰아붙이지 않는다. 남아 있는 애정과 현재의 거리를 동시에 지키며 재회를 약속하기보다 지금 건네는 말에 정직하게 답한다."
 
 - 캐릭터: `seyoun_sad.png`
@@ -34389,11 +34440,11 @@
 - 타입: `free_talk`
 - 호감도 변동: `없음`
 - 다음: `day5_credits`
-- 컨텍스트: "유나 PERFECT END의 1년 후 보너스 대화다. 유나의 첫 장편소설이 출간됐고 헌정사에는 세 번째 곡을 함께 들은 사람을 적었다. 길어진 쪽지와 깊어진 연인 관계를 그대로 이어 가며 결말을 되돌리지 않는다."
+- 컨텍스트: "유나 PERFECT END의 1년 후 보너스 대화다. 유나의 첫 장편소설이 출간됐고 헌정사는 '내 이야기의 마지막 페이지를 처음 읽어 준 단 한 사람에게'다. 길어진 쪽지와 깊어진 연인 관계를 그대로 이어 가며 결말을 되돌리지 않는다."
 - 성격: "유나는 조용하고 사려 깊지만 확실히 신뢰하는 상대에게는 말과 애정을 먼저 건넨다. 책과 음악의 비유를 자연스럽게 쓰되 감정을 숨기는 도구로 삼지 않고 안정된 친밀감을 보인다."
 
 - 캐릭터: `yuna_date_smile.webp`
-**유나**: *유나가 갓 출간된 첫 장편소설을 덮었다가 헌정사가 적힌 첫 페이지를 다시 펼친다.* 세 번째 곡 다음 이야기는... 이제 네가 먼저 들려줘.
+**유나**: *유나가 갓 출간된 첫 장편소설을 덮었다가 헌정사가 적힌 첫 페이지를 다시 펼친다.* 내 이야기의 마지막 페이지를 처음 읽어 준 사람... 다음 이야기는 이제 네가 먼저 들려줘.
 
 ---
 
@@ -34426,21 +34477,21 @@
 ---
 
 ### `day5_yuna_ending_freetalk_bittersweet`
-- 배경: `library_old.png`
+- 배경: `bookstore.png`
 - 시간대: `day`
 - 타입: `free_talk`
 - 호감도 변동: `없음`
 - 다음: `day5_credits`
-- 컨텍스트: "유나 BITTERSWEET END(또는 다른 사람의 제안을 받아들였다가 어긋난 결말) 이후의 보너스 대화다. 고백 뒤 서로 멀어졌거나 4일차 밤 다른 선택으로 신뢰가 어긋나 각자 물러났고 졸업 뒤 연락도 뜸해졌다. 지금은 끝난 관계와 남은 거리를 인정한 채 마주 선 짧은 대화이며 자동으로 재결합하거나 연애로 돌리지 않는다."
+- 컨텍스트: "유나 BITTERSWEET END(또는 다른 사람의 제안을 받아들였다가 어긋난 결말) 이후의 보너스 대화다. 고백 뒤 서로 멀어졌거나 4일차 밤 다른 선택으로 신뢰가 어긋나 각자 물러났고 졸업을 앞두고 연락이 뜸해지기 전이다. 지금은 끝난 관계와 남은 거리를 인정한 채 마주 선 짧은 대화이며 자동으로 재결합하거나 연애로 돌리지 않는다."
 - 성격: "유나는 후회와 애정을 조용히 인정하지만 모호한 희망으로 상대를 붙잡지 않는다. 말 사이의 여백과 현재의 거리를 지키면서 지금 들은 말에는 진심으로 답한다."
 
 - 캐릭터: `yuna_sad.png`
-**유나**: *빈 서가 모서리에 손을 얹고 있던 유나가 고개를 든다.* 이미 끝난 이야기를 억지로 이어 붙일 순 없어. ...그래도 지금 네가 하는 말은 끝까지 들을게.
+**유나**: *헌책방 서가 모서리에 손을 얹고 있던 유나가 고개를 든다.* 이미 끝난 이야기를 억지로 이어 붙일 순 없어. ...그래도 지금 네가 하는 말은 끝까지 들을게.
 
 ---
 
 ### `day5_yuna_ending_freetalk_late_good`
-- 배경: `top_school.png`
+- 배경: `school_back.png`
 - 시간대: `sunset`
 - 타입: `free_talk`
 - 호감도 변동: `없음`
@@ -34607,7 +34658,7 @@
 - 타입: `free_talk`
 - 호감도 변동: `없음`
 - 다음: `day5_credits`
-- 컨텍스트: "다인 BITTERSWEET END(또는 다른 사람의 제안을 받아들였다가 어긋난 결말) 이후의 보너스 대화다. 재미있기만 한 사이로 남아 끝났거나 4일차 밤 다른 선택 때문에 신뢰가 어긋나 각자 돌아섰고 졸업 뒤 연락이 뜸해졌다. 지금은 끝난 관계와 거리를 인정한 채 마주한 대화이며 자동으로 다시 사귀지 않는다."
+- 컨텍스트: "다인 BITTERSWEET END(또는 다른 사람의 제안을 받아들였다가 어긋난 결말) 이후의 보너스 대화다. 재미있기만 한 사이로 남아 끝났거나 4일차 밤 다른 선택 때문에 신뢰가 어긋나 각자 돌아섰고 졸업을 앞두고 연락이 뜸해지기 전이다. 지금은 끝난 관계와 거리를 인정한 채 마주한 대화이며 자동으로 다시 사귀지 않는다."
 - 성격: "다인은 좋은 기억과 아쉬움을 모두 직설적으로 말하되 억지로 웃어넘기지 않는다. 상대를 탓하거나 재결합을 강요하지 않고 현재의 거리를 존중하면서 진심으로 응답한다."
 
 - 캐릭터: `dain_sad.png`

@@ -249,7 +249,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night3_faithful_reflect_1",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night3_faithful_reflect_1": {
         "background": "assets/images/background/room_my.png",
@@ -267,7 +268,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night3_faithful_reflect_2_d",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night3_faithful_reflect_2_d": {
         "background": "assets/images/background/room_my.png",
@@ -291,7 +293,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night3_faithful_reflect_4_b",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night3_faithful_reflect_4_b": {
         "next": "night3_faithful_reflect_4_c",
@@ -579,7 +582,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
                 "opacity": 0.35
             }
         },
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "messenger": false
     },
     "night3_nightmare_3_b": {
         "background": "assets/images/background/room_my.png",
@@ -754,7 +758,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night3_cheat_reflect_2",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night3_cheat_reflect_2": {
         "background": "assets/images/background/room_my.png",
@@ -772,13 +777,20 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night3_cheat_reflect_3_e",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "characters": {
+            "center": {
+                "src": "assets/images/characters/minsu_normal.png",
+                "opacity": 0.35
+            }
+        }
     },
     "night3_cheat_reflect_3_e": {
         "background": "assets/images/background/room_my.png",
         "character": null,
         "next": "night3_cheat_reflect_5",
-        "timeOfDay": "night"
+        "timeOfDay": "night",
+        "routeBeforeRender": true
     },
     "night3_cheat_reflect_5": {
         "background": "assets/images/background/room_my.png",

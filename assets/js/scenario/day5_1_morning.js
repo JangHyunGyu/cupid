@@ -1003,7 +1003,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": null,
         "affinityGuard": {
             "character": "Seoyeon",
-            "minAffinity": 0,
+            "minAffinity": 25,
             "fallback": "morning5_seo_note_1_b"
         },
         "next": "morning5_seo_note_1_b",
@@ -1039,7 +1039,32 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
     "morning5_seo_note_1_c": {
         "background": "assets/images/background/school_hallway.png",
         "character": null,
-        "next": "morning5_yuna_story_1"
+        "affinityGuard": {
+            "character": "Yuna",
+            "minAffinity": 20,
+            "fallback": "morning5_dain_check"
+        },
+        "branches": [
+            {
+                "condition": "chose_yuna_lunch",
+                "next": "morning5_yuna_story_1"
+            },
+            {
+                "condition": "chose_yuna_lunch2",
+                "next": "morning5_yuna_story_1"
+            },
+            {
+                "condition": "chose_yuna_after2",
+                "next": "morning5_yuna_story_1"
+            },
+            {
+                "condition": "route_yuna",
+                "next": "morning5_yuna_story_1"
+            },
+            {
+                "next": "morning5_dain_check"
+            }
+        ]
     },
     "morning5_yuna_story_1": {
         "background": "assets/images/background/school_hallway.png",
@@ -1090,7 +1115,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         "character": "assets/images/characters/dain_smile.png",
         "affinityGuard": {
             "character": "Dain",
-            "minAffinity": 0,
+            "minAffinity": 25,
             "fallback": "morning5_dain_skip"
         },
         "next": "morning5_dain_1"
@@ -1801,7 +1826,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "affinity": 10
             }
         },
-        "next": "hidden_nurse_d5_freetalk"
+        "next": "hidden_nurse_d5_freetalk",
+        "character": "assets/images/characters/nurse_soft_smile.png"
     },
     "hidden_nurse_d5_7_both": {
         "background": "assets/images/background/nurse_room.png",
@@ -1814,7 +1840,8 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
                 "affinity": 10
             }
         },
-        "next": "hidden_nurse_d5_freetalk"
+        "next": "hidden_nurse_d5_freetalk",
+        "character": "assets/images/characters/nurse_soft_smile.png"
     },
     "hidden_nurse_d5_freetalk": {
         "background": "assets/images/background/nurse_room.png",

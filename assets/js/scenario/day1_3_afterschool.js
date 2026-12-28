@@ -291,7 +291,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_miss_yuna_1_c": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
         "character": "assets/images/characters/yuna_normal.png",
-        "next": "after_miss_yuna_2"
+        "next": "after_miss_yuna_2",
+        "routeBeforeRender": true
     },
     "after_miss_yuna_2": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
@@ -303,11 +304,12 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
         "background": "assets/images/background/annex_exhibit_hallway.png",
         "character": "assets/images/characters/yuna_normal.png",
         "excludeCondition": "met_yuna",
-        "next": "after_miss_yuna_3_b"
+        "next": "after_miss_yuna_3_b",
+        "routeBeforeRender": true
     },
     "after_miss_yuna_3_b": {
         "background": "assets/images/background/annex_exhibit_hallway.png",
-        "character": "assets/images/characters/yuna_normal.png",
+        "character": null,
         "next": "after_miss_yuna_4"
     },
     "after_miss_yuna_4": {
@@ -515,12 +517,14 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_homeroom_ok_3": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "after_homeroom_ok_4"
+        "next": "after_homeroom_ok_4",
+        "routeBeforeRender": true
     },
     "after_homeroom_ok_4": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "after_homeroom_ok_5"
+        "next": "after_homeroom_ok_5",
+        "routeBeforeRender": true
     },
     "after_homeroom_ok_5": {
         "background": "assets/images/background/teacher_office.png",
@@ -553,7 +557,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_homeroom_honest_3_b": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "after_homeroom_honest_4"
+        "next": "after_homeroom_honest_4",
+        "routeBeforeRender": true
     },
     "after_homeroom_honest_4": {
         "background": "assets/images/background/teacher_office.png",
@@ -646,12 +651,14 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_homeroom_honest_7": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "after_homeroom_honest_8"
+        "next": "after_homeroom_honest_8",
+        "routeBeforeRender": true
     },
     "after_homeroom_honest_8": {
         "background": "assets/images/background/teacher_office.png",
         "character": "assets/images/characters/teacher_normal.png",
-        "next": "after_homeroom_honest_9"
+        "next": "after_homeroom_honest_9",
+        "routeBeforeRender": true
     },
     "after_homeroom_honest_9": {
         "background": "assets/images/background/teacher_office.png",
@@ -719,7 +726,7 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     },
     "after_nurse_d1_excuse": {
         "background": "assets/images/background/nurse_room.png",
-        "character": null,
+        "character": "assets/images/characters/nurse_normal.png",
         "next": "after_nurse_d1_cool"
     },
     "after_hidden_nurse_intro_b": {
@@ -776,7 +783,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_nurse_enter_2_b": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "after_nurse_enter_3"
+        "next": "after_nurse_enter_3",
+        "routeBeforeRender": true
     },
     "after_nurse_enter_3": {
         "background": "assets/images/background/nurse_room.png",
@@ -801,7 +809,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_nurse_enter_4_d": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_smile.png",
-        "next": "after_nurse_enter_5"
+        "next": "after_nurse_enter_5",
+        "routeBeforeRender": true
     },
     "after_nurse_enter_5": {
         "background": "assets/images/background/nurse_room.png",
@@ -910,7 +919,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_nurse_enter_8_d": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "after_nurse_enter_9_b"
+        "next": "after_nurse_enter_9_b",
+        "routeBeforeRender": true
     },
     "after_nurse_enter_9_b": {
         "background": "assets/images/background/nurse_room.png",
@@ -1034,7 +1044,8 @@ if (!SCENARIO[1]) SCENARIO[1] = {};
     "after_nurse_enter_12_b": {
         "background": "assets/images/background/nurse_room.png",
         "character": "assets/images/characters/nurse_normal.png",
-        "next": "after_nurse_freetalk"
+        "next": "after_nurse_freetalk",
+        "routeBeforeRender": true
     },
     "after_nurse_freetalk": {
         "background": "assets/images/background/nurse_room.png",

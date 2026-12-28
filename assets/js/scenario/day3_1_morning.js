@@ -240,7 +240,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "morning3_yuna_gate_cold_2": {
         "background": "assets/images/background/school.png",
-        "character": "assets/images/characters/yuna_cold.png",
+        "character": null,
         "next": "morning3_classroom_1"
     },
     "morning3_dain_gate_1": {
@@ -526,7 +526,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_normal.png",
         "next": "hidden_homeroom_d3_reveal_1_e",
-        "backgroundVariant": "empty"
+        "backgroundVariant": "empty",
+        "routeBeforeRender": true
     },
     "hidden_homeroom_d3_reveal_1_e": {
         "background": "assets/images/background/room_school.png",
@@ -574,7 +575,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_normal.png",
         "next": "hidden_homeroom_d3_reveal_3",
-        "backgroundVariant": "empty"
+        "backgroundVariant": "empty",
+        "routeBeforeRender": true
     },
     "hidden_homeroom_d3_reveal_3": {
         "background": "assets/images/background/room_school.png",
@@ -677,8 +679,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_cold.png",
         "setFlags": [
-            "homeroom_day3",
-            "homeroom_route_unlocked"
+            "homeroom_day3"
         ],
         "next": "hidden_nurse_d3_check",
         "backgroundVariant": "empty"
@@ -732,13 +733,15 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_smile.png",
         "next": "hidden_homeroom_d3_reveal_6_f",
-        "backgroundVariant": "empty"
+        "backgroundVariant": "empty",
+        "routeBeforeRender": true
     },
     "hidden_homeroom_d3_reveal_6_f": {
         "background": "assets/images/background/room_school.png",
         "character": "assets/images/characters/teacher_normal.png",
         "next": "hidden_homeroom_d3_reveal_6_g",
-        "backgroundVariant": "empty"
+        "backgroundVariant": "empty",
+        "routeBeforeRender": true
     },
     "hidden_homeroom_d3_reveal_6_g": {
         "background": "assets/images/background/room_school.png",
@@ -761,7 +764,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     "hidden_homeroom_d3_end_closed": {
         "background": "assets/images/background/room_school.png",
         "backgroundVariant": "empty",
-        "character": "assets/images/characters/teacher_dry_smile.png",
+        "character": null,
         "setFlags": [
             "homeroom_day3"
         ],

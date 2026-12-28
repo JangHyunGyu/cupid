@@ -19,7 +19,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
             "minAffinity": 30,
             "fallback": "date_seo_skip"
         },
-        "next": "date_seo_tier_check"
+        "next": "date_seo_tier_check",
+        "setFlags": [
+            "route_seoyeon"
+        ]
     },
     "date_seo_tier_check": {
         "affinityChar": "Seoyeon",
@@ -255,7 +258,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
             "minAffinity": 30,
             "fallback": "date_yuna_skip"
         },
-        "next": "date_yuna_tier_check"
+        "next": "date_yuna_tier_check",
+        "setFlags": [
+            "route_yuna"
+        ]
     },
     "date_yuna_tier_check": {
         "affinityChar": "Yuna",
@@ -508,7 +514,10 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
             "minAffinity": 30,
             "fallback": "date_dain_skip"
         },
-        "next": "date_dain_tier_check"
+        "next": "date_dain_tier_check",
+        "setFlags": [
+            "route_dain"
+        ]
     },
     "date_dain_tier_check": {
         "affinityChar": "Dain",
@@ -578,12 +587,14 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "date_dain_3": {
         "background": "assets/images/background/school_back.png",
         "character": "assets/images/characters/dain_date_laugh.webp",
-        "next": "date_dain_4"
+        "next": "date_dain_4",
+        "routeBeforeRender": true
     },
     "date_dain_4": {
         "background": "assets/images/background/school_back.png",
         "character": "assets/images/characters/dain_date_normal.webp",
-        "next": "date_dain_compliment_choice"
+        "next": "date_dain_compliment_choice",
+        "routeBeforeRender": true
     },
     "date_dain_compliment_choice": {
         "background": "assets/images/background/school_back.png",
@@ -676,7 +687,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
     "date_dain_to_arcade": {
         "background": "assets/images/background/arcade.png",
         "character": "assets/images/characters/dain_date_laugh.webp",
-        "next": "date_dain_arcade"
+        "next": "date_dain_arcade",
+        "routeBeforeRender": true
     },
     "date_dain_arcade": {
         "background": "assets/images/background/arcade.png",
@@ -848,18 +860,23 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "day4_harem_fallout_3",
         "characters": {
             "center": {
-                "src": "assets/images/characters/seyoun_date_normal.webp",
+                "src": "assets/images/characters/seyoun_date_firm.webp",
                 "opacity": 0.35
             }
         },
-        "timeOfDay": "day",
-        "character": "assets/images/characters/seyoun_date_firm.webp"
+        "timeOfDay": "day"
     },
     "day4_harem_fallout_3": {
         "background": "assets/images/background/room_my_day.webp",
         "characters": {
-            "left": "assets/images/characters/yuna_date_cold.webp",
-            "right": "assets/images/characters/dain_date_pout.webp"
+            "left": {
+                "src": "assets/images/characters/yuna_date_cold.webp",
+                "opacity": 0.35
+            },
+            "right": {
+                "src": "assets/images/characters/dain_date_pout.webp",
+                "opacity": 0.35
+            }
         },
         "next": "day4_harem_fallout_4",
         "timeOfDay": "day"

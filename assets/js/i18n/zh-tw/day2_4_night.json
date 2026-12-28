@@ -1,380 +1,380 @@
 {
-    "night2_start": {
-        "name": "{name}",
-        "text": "*洗完澡剛躺上床，手機便接連震動起來，螢幕上跳出新訊息通知。*"
-    },
-    "night2_msg_1": {},
-    "night2_msg_dain_specific": {
-        "name": "多因",
-        "text": "喂，今天放學後吃的炒年糕真的超好吃吧！"
-    },
-    "night2_msg_dain_specific_2": {
-        "name": "多因",
-        "text": "明天再跟我賭一把，不過這次換成我能贏的項目！"
-    },
-    "night2_msg_seo_general": {
-        "name": "書妍",
-        "text": "明天午休時我會把天台門開著。有空的話上來吧"
-    },
-    "night2_msg_seo_specific": {
-        "name": "書妍",
-        "text": "今天謝謝你來學生會室幫忙。多虧了你，比平時早結束好多。"
-    },
-    "night2_msg_seo_specific_2": {
-        "name": "書妍",
-        "text": "知道你做事俐落了，下次說不定還會叫你。先做好心理準備。"
-    },
-    "night2_msg_yuna_specific": {
-        "name": "由娜",
-        "text": "今天在別館一起聽的那首鋼琴曲，怎麼樣？"
-    },
-    "night2_msg_yuna_specific_2": {
-        "name": "由娜",
-        "text": "下次也讓我聽聽你平時常聽的歌。"
-    },
-    "night2_msg_dain_general": {
-        "name": "多因",
-        "text": "喂，明天午休一定要一起去福利社！"
-    },
-    "night2_msg_dain_general_merge": {
-        "name": "書妍",
-        "text": "今天一天也很忙亂吧？別熬到太晚哦"
-    },
-    "night2_msg_seo_general_alt": {
-        "name": "書妍",
-        "text": "明天午休時我會把天台門開著。有空的話上來吧"
-    },
-    "night2_msg_yuna_general": {
-        "name": "由娜",
-        "text": "明天中午你會來圖書館別館這邊嗎？"
-    },
-    "night2_msg_generic": {
-        "name": "多因",
-        "text": "喂，明天早上教室見，別遲到！"
-    },
-    "night2_msg_generic_2": {
-        "name": "書妍",
-        "text": "明天午休我會把天台開著。"
-    },
-    "night2_msg_generic_3": {},
-    "night2_msg_7": {
-        "name": "{name}",
-        "text": "*我看著畫面上排開的聊天室清單，不禁猶豫要先回誰的訊息好。*"
-    },
-    "night2_choice": {
-        "name": "{name}",
-        "text": "*在通訊軟體清單上，要先回覆誰呢？*",
-        "choices": [
-            "先回多因",
-            "先回書妍",
-            "先回由娜"
-        ]
-    },
-    "night2_reply_dain_1": {},
-    "night2_reply_dain_2": {},
-    "night2_reply_dain_2_established": {
-        "name": "多因",
-        "text": "蛤？！剛才我在找水的時候你還裝沒事，原來你也被辣到了喔？！"
-    },
-    "night2_reply_dain_2_first": {
-        "name": "多因",
-        "text": "喔，吃炒年糕完全可以啊！不過你原來也不太能吃辣嗎？！"
-    },
-    "night2_reply_dain_3": {
-        "name": "多因",
-        "text": "好啊，下次就點最不辣的口味！我一吃辣嘴巴裡面真的會著火哈哈"
-    },
-    "night2_reply_dain_4": {
-        "name": "多因",
-        "text": "啊，不過說真的，不辣的不該叫炒年糕吧哈哈"
-    },
-    "night2_reply_dain_5": {
-        "name": "{name}",
-        "text": "*多因的訊息一口氣連著發了三條過來。*"
-    },
-    "night2_reply_dain_react_high": {
-        "name": "多因",
-        "text": "啊，這麼晚聊炒年糕又把我說餓了哈哈，明天放學也一定要來體育館喔！"
-    },
-    "night2_reply_dain_react_default": {
-        "name": "多因",
-        "text": "哈哈知道啦，今晚好好睡一覺！明天見！"
-    },
-    "night2_reply_seo_1": {
-        "name": "{name}",
-        "text": "嘛，真急的時候叫我的話我還會再幫你的"
-    },
-    "night2_reply_seo_2": {
-        "name": "書妍",
-        "text": "這句話就算你以後後悔了我也不放過你喔"
-    },
-    "night2_reply_seo_3": {
-        "name": "{name}",
-        "text": "只要沒什麼好後悔的就行了吧"
-    },
-    "night2_reply_seo_4": {
-        "name": "書妍",
-        "text": "明天午休我也會把天台的門開著，別遲到，過來。"
-    },
-    "night2_reply_seo_5": {
-        "name": "{name}",
-        "text": "*停住的聊天介面上，書妍的正在輸入提示短暫閃爍了一下便消失了。*"
-    },
-    "night2_reply_seo_react_high": {
-        "name": "書妍",
-        "text": "那句隨時隨地都會來的話我可記住了。晚安。"
-    },
-    "night2_reply_seo_react_default": {
-        "name": "書妍",
-        "text": "知道了。別睡太晚，明天見。"
-    },
-    "night2_reply_yuna_1": {},
-    "night2_reply_yuna_2": {},
-    "night2_reply_yuna_3": {
-        "name": "{name}",
-        "text": "*安靜了許久的聊天視窗裡，過了一會兒跳出一條新訊息。*"
-    },
-    "night2_reply_yuna_4": {},
-    "night2_reply_yuna_5": {
-        "name": "{name}",
-        "text": "*點開由娜傳來的深夜歌單連結。排列的曲目中，第三首旁邊閃爍著小小的播放圖示。*"
-    },
-    "night2_reply_yuna_6": {
-        "name": "由娜",
-        "text": "那首歌要一直聽到最後一個音符消失哦"
-    },
-    "night2_reply_yuna_6_b": {
-        "name": "{name}",
-        "text": "*戴上耳機按下播放鍵。低沉的鋼琴聲背後鋪開厚重的鼓點。最後一個和弦漸漸消散，進度條停在盡頭。*"
-    },
-    "night2_reply_yuna_6_c": {},
-    "night2_reply_yuna_7": {
-        "name": "{name}",
-        "text": "*歌單標題正下方，由娜寫下的一行說明映進眼裡。「第三首最不安靜。」*"
-    },
-    "night2_reply_yuna_react_high": {
-        "name": "由娜",
-        "text": "如果聽到最後了，明天見面告訴我感想。要來別館嗎？"
-    },
-    "night2_reply_yuna_react_default": {
-        "name": "由娜",
-        "text": "現在應該聽完了吧。時間不早了，晚安。"
-    },
-    "night2_dain_freetalk": {
-        "name": "多因",
-        "text": "等等，你真睡之前。今天最好玩的是哪一部分？",
-        "context": "[媒介：手機訊息] 轉學後的第二個夜晚，多因和學生聊起了今天的事。只有在已儲存的事件確認過的情況下，才能回憶共同去過的地方或一起做過的事。接著剛剛交換的訊息繼續聊；兩人還沒有在交往。",
-        "personality": "多因是個坦率、反應很快的排球選手。她的活力在文字裡也一樣能感受到，但她不會逼對方回覆。有興趣的時候，她會透過開玩笑和直接的提問自然地表現出來。"
-    },
-    "night2_seo_freetalk": {
-        "name": "書妍",
-        "text": "哦，等等。你還沒睡吧？",
-        "context": "現在是第二天的夜晚，書妍繼續用通訊軟體聊了一會。今天學校裡發生的事和已經交換過的訊息，都是既定事實。兩人沒有在交往，仍在互相瞭解。這是手機聊天，所以不要在同一空間裡製造身體接觸或動作。",
-        "personality": "書妍沉穩，作為學生會長有清晰的標準。她不會誇大自己的興趣；好奇心透過簡短的玩笑和坦率的提問表現出來。她不會操控對方的話，也不會表現得好像兩人的關係已經定了。"
-    },
-    "night2_yuna_freetalk": {
-        "name": "由娜",
-        "text": "等等。你還沒睡的話，要不要再聊一下？",
-        "context": "[媒介：手機訊息] 轉學後的第二個夜晚，學生繼續與由娜安靜地聊天。只有在已儲存的事件和剛交換的訊息確認過的情況下，才能回憶借書、去別館和一起聽的音樂。兩人還沒有在交往，且身處不同的地方。",
-        "personality": "由娜思慮周到，善於觀察。她傳送之前會斟酌措辭，隨著越來越自在，會主動說出更多自己的喜好和問題。她不把沉默當作拒絕，並尊重對方的節奏。"
-    },
-    "night2_hidden_check": {},
-    "night2_hidden_homeroom_1": {
-        "name": "{name}",
-        "text": "*正打算整理聊天視窗時，頂部通知欄裡掛著學校學業諮詢系統的提醒：「轉學生初期適應諮詢已完成。」下面還寫著放學後教務室無人的時段。*"
-    },
-    "night2_hidden_homeroom_2": {},
-    "night2_hidden_homeroom_3": {
-        "name": "{name}",
-        "text": "*我查看了諮詢預約按鈕的位置，然後關閉了通知。*"
-    },
-    "night2_hidden_nurse_1": {
-        "name": "{name}",
-        "text": "*頂端通知欄跳出了學校健康管理App通知。「保健室紀錄：手肘擦傷（輕微）。明天上學前請維持貼著防水OK繃，若邊緣翹起請至保健室更換。」*"
-    },
-    "night2_hidden_nurse_2": {
-        "name": "{name}",
-        "text": "*我彎曲了一下手肘。保健老師貼的OK繃貼得非常緊，一點都沒有翹起。*"
-    },
-    "night2_end_1": {},
-    "night2_flashback_1": {
-        "name": "{name}",
-        "text": "*結束對話後，我一直點開著那個沒能回覆的舊聊天視窗，打了幾個字又刪掉，反覆幾遍後手指停了下來。*"
-    },
-    "night2_flashback_2": {
-        "name": "{name}",
-        "text": "*相簿裡留下的照片中，課桌桌面一角只半露著塗鴉的痕跡。*"
-    },
-    "night2_flashback_3": {
-        "name": "{name}",
-        "text": "*接著打開的記事本裡，留著一整排沒能傳出去的句子。「老師，在素晶的書桌上——」「今天同學們也——」全都斷在第一行，最後修改時間是凌晨2點17分。*"
-    },
-    "night2_flashback_5": {
-        "name": "{name}",
-        "text": "*第38則草稿是最後一則。隔天直到放學班會，素晶的座位都空著，班主任只簡短說她轉學走了。*"
-    },
-    "night2_flashback_7": {
-        "name": "{name}",
-        "text": "*我把大拇指懸在刪除鍵上，終究還是沒按下去，關掉了備忘錄。*"
-    },
-    "night2_flashback_8": {},
-    "night2_flashback_9": {
-        "name": "{name}",
-        "text": "*還沒來得及回覆的兩個人的聊天框，原封不動地留在列表上方。*"
-    },
-    "night2_flashback_10": {},
-    "night2_end_2": {
-        "name": "{name}",
-        "text": "*把終究沒能回覆的通知標記留在螢幕上，輕輕按下電源鍵熄滅了螢幕。*"
-    },
-    "night2_end_2_b": {},
-    "night2_end_3_b": {
-        "name": "{name}",
-        "text": "*即使螢幕暗了下來，我也久久沒能放下手機。*"
-    },
-    "night2_end_4_b": {
-        "name": "{name}",
-        "text": "*睡不著，便打開廚房的燈。笨手笨腳地煎好玉子燒，給香腸劃上花刀，裝進明天便當的配菜盒裡放進冰箱。*"
-    },
-    "night2_end_4_c": {},
-    "forced_violation_day2_after_seoyeon": {
-        "name": "書妍",
-        "text": "*片刻沉默後，冰冷的話語傳了回來。* 剛才那件事，無論如何都是不該越過的底線。今天就不要再繼續聊下去了。",
-        "choices": [
-            "不做辯解地道歉並停止對話。",
-            "試圖解釋說那是場誤會。"
-        ]
-    },
-    "forced_violation_day2_seoyeon_apologize": {
-        "name": "書妍",
-        "text": "*緊繃的語氣沒有絲毫緩和。* 道歉我看到了。但這並不代表剛才的事能一筆勾銷。這段時間別聯絡我。"
-    },
-    "forced_violation_day2_seoyeon_excuse": {
-        "name": "書妍",
-        "text": "*書妍立刻打斷了我的話。* 這不是靠辯解就能糊弄過去的事吧。等各自冷靜整理好之前，先保持距離吧。"
-    },
-    "forced_violation_day2_after_yuna": {
-        "name": "由娜",
-        "text": "*漫長的沉默之後，傳來了冰冷的回覆。* 我都說了討厭你還是無視到底。現在我一句話也不想和你說。別再聯絡我。",
-        "choices": [
-            "不找藉口，先道歉，然後結束這段對話。",
-            "試著解釋這是個誤會。"
-        ]
-    },
-    "forced_violation_day2_yuna_apologize": {
-        "name": "由娜",
-        "text": "*沉默了好一會兒，才傳來簡短的回答。* 話我聽到了。但眼下我還是沒辦法靠太近。明天見吧。"
-    },
-    "forced_violation_day2_yuna_excuse": {
-        "name": "由娜",
-        "text": "*她沒有再理會辯解，直接劃清界線。* 我明確說過不要了。這不是能靠藉口敷衍過去的事。"
-    },
-    "forced_violation_day2_after_dain": {
-        "name": "多因",
-        "text": "*平日裡的玩笑氣徹底消失，沉重的沉默後才發來回覆。* 我沒在跟你開玩笑。我都說不要了你還硬來，這事我絕對不會就這麼算了。",
-        "choices": [
-            "不找藉口，先道歉，然後結束這段對話。",
-            "試著解釋這是個誤會。"
-        ]
-    },
-    "forced_violation_day2_dain_apologize": {
-        "name": "多因",
-        "text": "*過了好一會才回了一句簡短的話。* 知道了。今天就到這裡。下次要不要再說話由我決定。"
-    },
-    "forced_violation_day2_dain_excuse": {
-        "name": "多因",
-        "text": "*她冷冷地打斷我的話。* 不，別找藉口。明明我都說了不要，硬要往上逼的人是你吧。"
-    },
-    "forced_violation_day2_after_teacher": {
-        "name": "班主任",
-        "text": "*她用堅定的語氣劃清界線。* 你剛才的行為明顯越線了。別再靠近。這件事會按必要的程序處理。",
-        "choices": [
-            "不找藉口，先道歉，然後結束這段對話。",
-            "試著解釋這是個誤會。"
-        ]
-    },
-    "forced_violation_day2_teacher_apologize": {
-        "name": "班主任",
-        "text": "*她短促地換了口氣說道。* 道歉我聽到了。即便如此，必要的程序仍會按原則進行。別再說了。"
-    },
-    "forced_violation_day2_teacher_excuse": {
-        "name": "班主任",
-        "text": "*她沉穩卻堅決地打斷我的話。* 現在不是一上來就堆砌藉口的時候。別再說了，保持距離。"
-    },
-    "forced_violation_day2_after_nurse": {
-        "name": "保健老師",
-        "text": "*她臉上的玩笑神色瞬間消失無蹤。* 從現在起保持距離。剛才的事我會如實記錄下來，並轉告需要知道的人。",
-        "choices": [
-            "不找藉口，先道歉，然後結束這段對話。",
-            "試著解釋這是個誤會。"
-        ]
-    },
-    "forced_violation_day2_nurse_apologize": {
-        "name": "保健老師",
-        "text": "*過了一會她堅決地回答。* 道歉我會聽。但正式記錄和通知仍會照常進行。今天的話就到此為止。"
-    },
-    "forced_violation_day2_nurse_excuse": {
-        "name": "保健老師",
-        "text": "*聲音又低沉了一分。* 說成是誤會，剛才的事就會不一樣嗎？我都說不願意了你還無視不是嗎。"
-    },
-    "night2_reply_dain_1_established": {
-        "name": "{name}",
-        "text": "說實話今天的炒年糕對我來說也夠辣的哈哈"
-    },
-    "night2_reply_dain_1_first": {
-        "name": "{name}",
-        "text": "明天放學去吃校門口的炒年糕怎麼樣？不過我不太能吃辣哈哈"
-    },
-    "night2_reply_yuna_1_established": {
-        "name": "{name}",
-        "text": "你借給我的書我已經讀了差不多一半啦，還挺好看的"
-    },
-    "night2_reply_yuna_1_first": {
-        "name": "{name}",
-        "text": "明天我去別館的話，能借我一本你喜歡的書嗎？我會讀到最後的。"
-    },
-    "night2_reply_yuna_1_music_check": {},
-    "night2_reply_yuna_1_music": {
-        "name": "{name}",
-        "text": "對了，剛才在別館一起聽的那首鋼琴曲氣氛真的很棒。下次也放我喜歡的歌給你聽"
-    },
-    "night2_reply_yuna_4_established": {
-        "name": "由娜",
-        "text": "把剛才一起聽的歌單連結傳給你了。裡面的第三首也一定要聽聽看"
-    },
-    "night2_reply_yuna_4_first": {
-        "name": "由娜",
-        "text": "我把一份自己珍藏的歌單傳給你。從第三首開始聽。"
-    },
-    "night2_msg_generic_3_established": {
-        "name": "由娜",
-        "text": "我借給你的書，讀到哪裡了？"
-    },
-    "night2_msg_generic_3_first": {
-        "name": "由娜",
-        "text": "你平時主要讀什麼樣的書？"
-    },
-    "night2_reply_dain_react_neg": {
-        "name": "多因",
-        "text": "知道了，你快睡吧。 *未讀數字「1」消失了，之後便再也沒有回訊。*"
-    },
-    "night2_reply_seo_react_neg": {
-        "name": "書妍",
-        "text": "明天見。 *回覆一發送，便立即被標記為已讀，回來的只有一句客套的問候。*"
-    },
-    "night2_reply_yuna_react_neg": {
-        "name": "由娜",
-        "text": "……晚安。 *短短一句招呼之後，氣泡就在那裡斷了。*"
-    },
-    "night2_reply_dain_1_visit": {},
-    "night2_reply_yuna_4_visit": {},
-    "night2_msg_seo_general_route": {},
-    "night2_reply_yuna_2_music": {
-        "name": "由娜",
-        "text": "嗯。剛才一起聽的那首鋼琴曲你喜歡就好。書等全都讀完之後，也一定要告訴我你的感想哦。"
-    },
-    "night2_reply_yuna_2_plain": {
-        "name": "由娜",
-        "text": "嗯。等從頭到尾讀完之後，一定要告訴我你的感想哦。"
-    }
+  "night2_start": {
+    "name": "{name}",
+    "text": "*洗完澡剛躺上床，手機便接連震動起來，螢幕上跳出新訊息通知。*"
+  },
+  "night2_msg_1": {},
+  "night2_msg_dain_specific": {
+    "name": "多因",
+    "text": "喂，今天放學後吃的炒年糕真的超好吃吧！"
+  },
+  "night2_msg_dain_specific_2": {
+    "name": "多因",
+    "text": "明天再跟我賭一把，不過這次換成我能贏的項目！"
+  },
+  "night2_msg_seo_general": {
+    "name": "書妍",
+    "text": "明天午休時我會把天台門開著。有空的話上來吧"
+  },
+  "night2_msg_seo_specific": {
+    "name": "書妍",
+    "text": "今天謝謝你來學生會室幫忙。多虧了你，比平時早結束好多。"
+  },
+  "night2_msg_seo_specific_2": {
+    "name": "書妍",
+    "text": "知道你做事俐落了，下次說不定還會叫你。先做好心理準備。"
+  },
+  "night2_msg_yuna_specific": {
+    "name": "由娜",
+    "text": "今天在別館一起聽的那首鋼琴曲，怎麼樣？"
+  },
+  "night2_msg_yuna_specific_2": {
+    "name": "由娜",
+    "text": "下次也讓我聽聽你平時常聽的歌。"
+  },
+  "night2_msg_dain_general": {
+    "name": "多因",
+    "text": "喂，明天午休一定要一起去福利社！"
+  },
+  "night2_msg_dain_general_merge": {
+    "name": "書妍",
+    "text": "今天一天也很忙亂吧？別熬到太晚哦"
+  },
+  "night2_msg_seo_general_alt": {
+    "name": "書妍",
+    "text": "明天午休時我會把天台門開著。有空的話上來吧"
+  },
+  "night2_msg_yuna_general": {
+    "name": "由娜",
+    "text": "明天中午你會來圖書館別館這邊嗎？"
+  },
+  "night2_msg_generic": {
+    "name": "多因",
+    "text": "喂，明天早上教室見，別遲到！"
+  },
+  "night2_msg_generic_2": {
+    "name": "書妍",
+    "text": "明天午休我會把天台開著。"
+  },
+  "night2_msg_generic_3": {},
+  "night2_msg_7": {
+    "name": "{name}",
+    "text": "*我看著畫面上排開的聊天室清單，不禁猶豫要先回誰的訊息好。*"
+  },
+  "night2_choice": {
+    "name": "{name}",
+    "text": "*在通訊軟體清單上，要先回覆誰呢？*",
+    "choices": [
+      "先回多因",
+      "先回書妍",
+      "先回由娜"
+    ]
+  },
+  "night2_reply_dain_1": {},
+  "night2_reply_dain_2": {},
+  "night2_reply_dain_2_established": {
+    "name": "多因",
+    "text": "蛤？！剛才我在找水的時候你還裝沒事，原來你也被辣到了喔？！"
+  },
+  "night2_reply_dain_2_first": {
+    "name": "多因",
+    "text": "喔，吃炒年糕完全可以啊！不過你原來也不太能吃辣嗎？！"
+  },
+  "night2_reply_dain_3": {
+    "name": "多因",
+    "text": "好啊，下次就點最不辣的口味！我一吃辣嘴巴裡面真的會著火哈哈"
+  },
+  "night2_reply_dain_4": {
+    "name": "多因",
+    "text": "啊，不過說真的，不辣的不該叫炒年糕吧哈哈"
+  },
+  "night2_reply_dain_5": {
+    "name": "{name}",
+    "text": "*多因的訊息一口氣連著發了三條過來。*"
+  },
+  "night2_reply_dain_react_high": {
+    "name": "多因",
+    "text": "啊，這麼晚聊炒年糕又把我說餓了哈哈，明天放學也一定要來體育館喔！"
+  },
+  "night2_reply_dain_react_default": {
+    "name": "多因",
+    "text": "哈哈知道啦，今晚好好睡一覺！明天見！"
+  },
+  "night2_reply_seo_1": {
+    "name": "{name}",
+    "text": "明天午休頂樓是吧，知道了，我不會遲到的。"
+  },
+  "night2_reply_seo_2": {
+    "name": "書妍",
+    "text": "這句話就算你以後後悔了我也不放過你喔"
+  },
+  "night2_reply_seo_3": {
+    "name": "{name}",
+    "text": "只要沒什麼好後悔的就行了吧"
+  },
+  "night2_reply_seo_4": {
+    "name": "書妍",
+    "text": "明天午休我也會把天台的門開著，別遲到，過來。"
+  },
+  "night2_reply_seo_5": {
+    "name": "{name}",
+    "text": "*停住的聊天介面上，書妍的正在輸入提示短暫閃爍了一下便消失了。*"
+  },
+  "night2_reply_seo_react_high": {
+    "name": "書妍",
+    "text": "那句隨時隨地都會來的話我可記住了。晚安。"
+  },
+  "night2_reply_seo_react_default": {
+    "name": "書妍",
+    "text": "知道了。別睡太晚，明天見。"
+  },
+  "night2_reply_yuna_1": {},
+  "night2_reply_yuna_2": {},
+  "night2_reply_yuna_3": {
+    "name": "{name}",
+    "text": "*安靜了許久的聊天視窗裡，過了一會兒跳出一條新訊息。*"
+  },
+  "night2_reply_yuna_4": {},
+  "night2_reply_yuna_5": {
+    "name": "{name}",
+    "text": "*點開由娜傳來的深夜歌單連結。排列的曲目中，第三首旁邊閃爍著小小的播放圖示。*"
+  },
+  "night2_reply_yuna_6": {
+    "name": "由娜",
+    "text": "那首歌要一直聽到最後一個音符消失哦"
+  },
+  "night2_reply_yuna_6_b": {
+    "name": "{name}",
+    "text": "*戴上耳機按下播放鍵。低沉的鋼琴聲背後鋪開厚重的鼓點。最後一個和弦漸漸消散，進度條停在盡頭。*"
+  },
+  "night2_reply_yuna_6_c": {},
+  "night2_reply_yuna_7": {
+    "name": "{name}",
+    "text": "*歌單標題正下方，由娜寫下的一行說明映進眼裡。「第三首最不安靜。」*"
+  },
+  "night2_reply_yuna_react_high": {
+    "name": "由娜",
+    "text": "如果聽到最後了，明天見面告訴我感想。要來別館嗎？"
+  },
+  "night2_reply_yuna_react_default": {
+    "name": "由娜",
+    "text": "現在應該聽完了吧。時間不早了，晚安。"
+  },
+  "night2_dain_freetalk": {
+    "name": "多因",
+    "text": "等等，你真睡之前。今天最好玩的是哪一部分？",
+    "context": "[媒介：手機訊息] 轉學後的第二個夜晚，多因和學生聊起了今天的事。只有在已儲存的事件確認過的情況下，才能回憶共同去過的地方或一起做過的事。接著剛剛交換的訊息繼續聊；兩人還沒有在交往。",
+    "personality": "多因是個坦率、反應很快的排球選手。她的活力在文字裡也一樣能感受到，但她不會逼對方回覆。有興趣的時候，她會透過開玩笑和直接的提問自然地表現出來。"
+  },
+  "night2_seo_freetalk": {
+    "name": "書妍",
+    "text": "哦，等等。你還沒睡吧？",
+    "context": "現在是第二天的夜晚，書妍繼續用通訊軟體聊了一會。今天學校裡發生的事和已經交換過的訊息，都是既定事實。兩人沒有在交往，仍在互相瞭解。這是手機聊天，所以不要在同一空間裡製造身體接觸或動作。",
+    "personality": "書妍沉穩，作為學生會長有清晰的標準。她不會誇大自己的興趣；好奇心透過簡短的玩笑和坦率的提問表現出來。她不會操控對方的話，也不會表現得好像兩人的關係已經定了。"
+  },
+  "night2_yuna_freetalk": {
+    "name": "由娜",
+    "text": "等等。你還沒睡的話，要不要再聊一下？",
+    "context": "[媒介：手機訊息] 轉學後的第二個夜晚，學生繼續與由娜安靜地聊天。只有在已儲存的事件和剛交換的訊息確認過的情況下，才能回憶借書、去別館和一起聽的音樂。兩人還沒有在交往，且身處不同的地方。",
+    "personality": "由娜思慮周到，善於觀察。她傳送之前會斟酌措辭，隨著越來越自在，會主動說出更多自己的喜好和問題。她不把沉默當作拒絕，並尊重對方的節奏。"
+  },
+  "night2_hidden_check": {},
+  "night2_hidden_homeroom_1": {
+    "name": "{name}",
+    "text": "*正打算整理聊天視窗時，頂部通知欄裡掛著學校學業諮詢系統的提醒：「轉學生初期適應諮詢已完成。」下面還寫著放學後教務室無人的時段。*"
+  },
+  "night2_hidden_homeroom_2": {},
+  "night2_hidden_homeroom_3": {
+    "name": "{name}",
+    "text": "*我查看了諮詢預約按鈕的位置，然後關閉了通知。*"
+  },
+  "night2_hidden_nurse_1": {
+    "name": "{name}",
+    "text": "*頂端通知欄跳出了學校健康管理App通知。「保健室紀錄：手肘擦傷（輕微）。明天上學前請維持貼著防水OK繃，若邊緣翹起請至保健室更換。」*"
+  },
+  "night2_hidden_nurse_2": {
+    "name": "{name}",
+    "text": "*我彎曲了一下手肘。保健老師貼的OK繃貼得非常緊，一點都沒有翹起。*"
+  },
+  "night2_end_1": {},
+  "night2_flashback_1": {
+    "name": "{name}",
+    "text": "*結束對話後，我一直點開著那個沒能回覆的舊聊天視窗，打了幾個字又刪掉，反覆幾遍後手指停了下來。*"
+  },
+  "night2_flashback_2": {
+    "name": "{name}",
+    "text": "*相簿裡留下的照片中，課桌桌面一角只半露著塗鴉的痕跡。*"
+  },
+  "night2_flashback_3": {
+    "name": "{name}",
+    "text": "*接著打開的記事本裡，留著一整排沒能傳出去的句子。「老師，在素晶的書桌上——」「今天同學們也——」全都斷在第一行，最後修改時間是凌晨2點17分。*"
+  },
+  "night2_flashback_5": {
+    "name": "{name}",
+    "text": "*第38則草稿是最後一則。隔天直到放學班會，素晶的座位都空著，班主任只簡短說她轉學走了。*"
+  },
+  "night2_flashback_7": {
+    "name": "{name}",
+    "text": "*我把大拇指懸在刪除鍵上，終究還是沒按下去，關掉了備忘錄。*"
+  },
+  "night2_flashback_8": {},
+  "night2_flashback_9": {
+    "name": "{name}",
+    "text": "*還沒來得及回覆的兩個人的聊天框，原封不動地留在列表上方。*"
+  },
+  "night2_flashback_10": {},
+  "night2_end_2": {
+    "name": "{name}",
+    "text": "*把終究沒能回覆的通知標記留在螢幕上，輕輕按下電源鍵熄滅了螢幕。*"
+  },
+  "night2_end_2_b": {},
+  "night2_end_3_b": {
+    "name": "{name}",
+    "text": "*即使螢幕暗了下來，我也久久沒能放下手機。*"
+  },
+  "night2_end_4_b": {
+    "name": "{name}",
+    "text": "*睡不著，便打開廚房的燈。笨手笨腳地煎好玉子燒，給香腸劃上花刀，裝進明天便當的配菜盒裡放進冰箱。*"
+  },
+  "night2_end_4_c": {},
+  "forced_violation_day2_after_seoyeon": {
+    "name": "書妍",
+    "text": "*片刻沉默後，冰冷的話語傳了回來。* 剛才那件事，無論如何都是不該越過的底線。今天就不要再繼續聊下去了。",
+    "choices": [
+      "不做辯解地道歉並停止對話。",
+      "試圖解釋說那是場誤會。"
+    ]
+  },
+  "forced_violation_day2_seoyeon_apologize": {
+    "name": "書妍",
+    "text": "*緊繃的語氣沒有絲毫緩和。* 道歉我看到了。但這並不代表剛才的事能一筆勾銷。這段時間別聯絡我。"
+  },
+  "forced_violation_day2_seoyeon_excuse": {
+    "name": "書妍",
+    "text": "*書妍立刻打斷了我的話。* 這不是靠辯解就能糊弄過去的事吧。等各自冷靜整理好之前，先保持距離吧。"
+  },
+  "forced_violation_day2_after_yuna": {
+    "name": "由娜",
+    "text": "*漫長的沉默之後，傳來了冰冷的回覆。* 我都說了討厭你還是無視到底。現在我一句話也不想和你說。別再聯絡我。",
+    "choices": [
+      "不找藉口，先道歉，然後結束這段對話。",
+      "試著解釋這是個誤會。"
+    ]
+  },
+  "forced_violation_day2_yuna_apologize": {
+    "name": "由娜",
+    "text": "*沉默片刻後才彈回一句簡短的回覆。* 道歉我看到了。不過今晚不想再回了，明天見。"
+  },
+  "forced_violation_day2_yuna_excuse": {
+    "name": "由娜",
+    "text": "*她沒有再理會辯解，直接劃清界線。* 我明確說過不要了。這不是能靠藉口敷衍過去的事。"
+  },
+  "forced_violation_day2_after_dain": {
+    "name": "多因",
+    "text": "*平日裡的玩笑氣徹底消失，沉重的沉默後才發來回覆。* 我沒在跟你開玩笑。我都說不要了你還硬來，這事我絕對不會就這麼算了。",
+    "choices": [
+      "不找藉口，先道歉，然後結束這段對話。",
+      "試著解釋這是個誤會。"
+    ]
+  },
+  "forced_violation_day2_dain_apologize": {
+    "name": "多因",
+    "text": "*過了好一會才回了一句簡短的話。* 知道了。今天就到這裡。下次要不要再說話由我決定。"
+  },
+  "forced_violation_day2_dain_excuse": {
+    "name": "多因",
+    "text": "*她冷冷地打斷我的話。* 不，別找藉口。明明我都說了不要，硬要往上逼的人是你吧。"
+  },
+  "forced_violation_day2_after_teacher": {
+    "name": "班主任",
+    "text": "*她用堅定的語氣劃清界線。* 你剛才的行為明顯越線了。別再靠近。這件事會按必要的程序處理。",
+    "choices": [
+      "不找藉口，先道歉，然後結束這段對話。",
+      "試著解釋這是個誤會。"
+    ]
+  },
+  "forced_violation_day2_teacher_apologize": {
+    "name": "班主任",
+    "text": "*她短促地換了口氣說道。* 道歉我聽到了。即便如此，必要的程序仍會按原則進行。別再說了。"
+  },
+  "forced_violation_day2_teacher_excuse": {
+    "name": "班主任",
+    "text": "*她沉穩卻堅決地打斷我的話。* 現在不是一上來就堆砌藉口的時候。別再說了，保持距離。"
+  },
+  "forced_violation_day2_after_nurse": {
+    "name": "保健老師",
+    "text": "*她臉上的玩笑神色瞬間消失無蹤。* 從現在起保持距離。剛才的事我會如實記錄下來，並轉告需要知道的人。",
+    "choices": [
+      "不找藉口，先道歉，然後結束這段對話。",
+      "試著解釋這是個誤會。"
+    ]
+  },
+  "forced_violation_day2_nurse_apologize": {
+    "name": "保健老師",
+    "text": "*過了一會她堅決地回答。* 道歉我會聽。但正式記錄和通知仍會照常進行。今天的話就到此為止。"
+  },
+  "forced_violation_day2_nurse_excuse": {
+    "name": "保健老師",
+    "text": "*聲音又低沉了一分。* 說成是誤會，剛才的事就會不一樣嗎？我都說不願意了你還無視不是嗎。"
+  },
+  "night2_reply_dain_1_established": {
+    "name": "{name}",
+    "text": "說實話今天的炒年糕對我來說也夠辣的哈哈"
+  },
+  "night2_reply_dain_1_first": {
+    "name": "{name}",
+    "text": "明天放學去吃校門口的炒年糕怎麼樣？不過我不太能吃辣哈哈"
+  },
+  "night2_reply_yuna_1_established": {
+    "name": "{name}",
+    "text": "你借給我的書我已經讀了差不多一半啦，還挺好看的"
+  },
+  "night2_reply_yuna_1_first": {
+    "name": "{name}",
+    "text": "明天我去別館的話，能借我一本你喜歡的書嗎？我會讀到最後的。"
+  },
+  "night2_reply_yuna_1_music_check": {},
+  "night2_reply_yuna_1_music": {
+    "name": "{name}",
+    "text": "對了，剛才在別館一起聽的那首鋼琴曲氣氛真的很棒。下次也放我喜歡的歌給你聽"
+  },
+  "night2_reply_yuna_4_established": {
+    "name": "由娜",
+    "text": "把剛才一起聽的歌單連結傳給你了。裡面的第三首也一定要聽聽看"
+  },
+  "night2_reply_yuna_4_first": {
+    "name": "由娜",
+    "text": "我把一份自己珍藏的歌單傳給你。從第三首開始聽。"
+  },
+  "night2_msg_generic_3_established": {
+    "name": "由娜",
+    "text": "我借給你的書，讀到哪裡了？"
+  },
+  "night2_msg_generic_3_first": {
+    "name": "由娜",
+    "text": "你平時主要讀什麼樣的書？"
+  },
+  "night2_reply_dain_react_neg": {
+    "name": "多因",
+    "text": "知道了，你快睡吧。 *未讀數字「1」消失了，之後便再也沒有回訊。*"
+  },
+  "night2_reply_seo_react_neg": {
+    "name": "書妍",
+    "text": "明天見。 *回覆一發送，便立即被標記為已讀，回來的只有一句客套的問候。*"
+  },
+  "night2_reply_yuna_react_neg": {
+    "name": "由娜",
+    "text": "……晚安。 *短短一句招呼之後，氣泡就在那裡斷了。*"
+  },
+  "night2_reply_dain_1_visit": {},
+  "night2_reply_yuna_4_visit": {},
+  "night2_msg_seo_general_route": {},
+  "night2_reply_yuna_2_music": {
+    "name": "由娜",
+    "text": "嗯。剛才一起聽的那首鋼琴曲你喜歡就好。書等全都讀完之後，也一定要告訴我你的感想哦。"
+  },
+  "night2_reply_yuna_2_plain": {
+    "name": "由娜",
+    "text": "嗯。等從頭到尾讀完之後，一定要告訴我你的感想哦。"
+  }
 }

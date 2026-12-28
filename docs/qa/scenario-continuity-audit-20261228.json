@@ -1,0 +1,23 @@
+{
+  "auditDate": "2026-12-28",
+  "scope": "Cupid SCENARIO.md full plausibility and error audit across Days 1-5 (3,540 scenes, 9 locales)",
+  "baselineCommit": "39f62d6690f797b12daf69c36f83e4b7e969a472",
+  "assetVersion": "2.9.421",
+  "serviceWorkerCacheVersion": "cupid-v3.3.338",
+  "changes": {
+    "emptyPassThroughRouteBeforeRender": 65,
+    "day5StatsNodesPopulated": ["hidden_nurse_d5_7", "hidden_nurse_d5_7_both"],
+    "promptsFlagMemoriesUpdated": ["chose_yuna_lunch", "heard_yuna_third_song", "homeroom_day1", "nurse_day2"],
+    "koreanModifiedFields": 114,
+    "localesSynced": ["ko", "en", "es", "ja", "fr", "de", "pt", "zh", "zh-tw"]
+  },
+  "imNotAiGates": {
+    "changeRate": 0.1779,
+    "changeRateVerdict": "OK",
+    "modalityLostPairs": 0,
+    "modalityVerdict": "OK",
+    "numbersDropped": 0,
+    "expectedQuoteCorrections": 5,
+    "note": "5 quote_altered warnings are intentional fixes aligning day5_haeun_switch_*_group_talk quoted lines with actual day5_haeun_leave_* dialogue"
+  }
+}

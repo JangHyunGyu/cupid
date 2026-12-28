@@ -660,30 +660,16 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         "routeBeforeRender": true
     },
     "lunch3_give_dain_3_check": {
-        "affinityChar": "Yuna",
-        "affinityBranches": [
+        "routeBeforeRender": true,
+        "branches": [
             {
-                "minAffinity": 35,
+                "condition": "accepted_dain_date && accepted_yuna_date",
                 "next": "lunch3_dain_witness_1"
             },
             {
-                "minAffinity": 15,
-                "next": "lunch3_give_dain_yuna_mid"
-            },
-            {
-                "minAffinity": 0,
-                "next": "lunch3_give_dain_yuna_low"
-            },
-            {
-                "minAffinity": -19,
-                "next": "lunch3_give_dain_yuna_low"
-            },
-            {
-                "minAffinity": -100,
-                "next": "lunch3_give_dain_yuna_neg"
+                "next": "lunch3_give_dain_3_aff_check"
             }
-        ],
-        "routeBeforeRender": true
+        ]
     },
     "lunch3_give_dain_yuna_mid": {
         "background": "assets/images/background/room_school.png",
@@ -902,30 +888,16 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
         ]
     },
     "lunch3_give_yuna_3_check": {
-        "affinityChar": "Dain",
-        "affinityBranches": [
+        "routeBeforeRender": true,
+        "branches": [
             {
-                "minAffinity": 35,
+                "condition": "accepted_dain_date && accepted_yuna_date",
                 "next": "lunch3_give_yuna_3"
             },
             {
-                "minAffinity": 15,
-                "next": "lunch3_give_yuna_dain_mid"
-            },
-            {
-                "minAffinity": 0,
-                "next": "lunch3_give_yuna_dain_low"
-            },
-            {
-                "minAffinity": -19,
-                "next": "lunch3_give_yuna_dain_low"
-            },
-            {
-                "minAffinity": -100,
-                "next": "lunch3_give_yuna_dain_neg"
+                "next": "lunch3_give_yuna_3_aff_check"
             }
-        ],
-        "routeBeforeRender": true
+        ]
     },
     "lunch3_give_yuna_dain_mid": {
         "background": "assets/images/background/room_school.png",
@@ -1324,7 +1296,8 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
             "left": "assets/images/characters/seyoun_sad.png",
             "center": "assets/images/characters/yuna_bored.png",
             "right": "assets/images/characters/dain_pout.png"
-        }
+        },
+        "routeBeforeRender": true
     },
     "lunch3_expose_honest_4_b": {
         "next": "lunch3_expose_honest_5",
@@ -1611,7 +1584,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "lunch3_give_seo_dain_neg": {
         "background": "assets/images/background/room_school.png",
-        "character": "assets/images/characters/dain_normal.png",
+        "character": null,
         "next": "lunch3_give_seo_3_check"
     },
     "lunch3_give_seo_yuna_neg": {
@@ -1621,7 +1594,7 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "lunch3_give_dain_seo_neg": {
         "background": "assets/images/background/room_school.png",
-        "character": "assets/images/characters/seyoun_cold.png",
+        "character": null,
         "next": "lunch3_give_dain_3_check"
     },
     "lunch3_give_dain_yuna_neg": {
@@ -1631,13 +1604,65 @@ if (!SCENARIO[3]) SCENARIO[3] = {};
     },
     "lunch3_give_yuna_seo_neg": {
         "background": "assets/images/background/room_school.png",
-        "character": "assets/images/characters/seyoun_cold.png",
+        "character": null,
         "next": "lunch3_give_yuna_3_check"
     },
     "lunch3_give_yuna_dain_neg": {
         "background": "assets/images/background/room_school.png",
-        "character": "assets/images/characters/dain_cold.png",
+        "character": null,
         "next": "lunch3_end"
+    },
+    "lunch3_give_dain_3_aff_check": {
+        "affinityChar": "Yuna",
+        "affinityBranches": [
+            {
+                "minAffinity": 35,
+                "next": "lunch3_dain_witness_1"
+            },
+            {
+                "minAffinity": 15,
+                "next": "lunch3_give_dain_yuna_mid"
+            },
+            {
+                "minAffinity": 0,
+                "next": "lunch3_give_dain_yuna_low"
+            },
+            {
+                "minAffinity": -19,
+                "next": "lunch3_give_dain_yuna_low"
+            },
+            {
+                "minAffinity": -100,
+                "next": "lunch3_give_dain_yuna_neg"
+            }
+        ],
+        "routeBeforeRender": true
+    },
+    "lunch3_give_yuna_3_aff_check": {
+        "affinityChar": "Dain",
+        "affinityBranches": [
+            {
+                "minAffinity": 35,
+                "next": "lunch3_give_yuna_3"
+            },
+            {
+                "minAffinity": 15,
+                "next": "lunch3_give_yuna_dain_mid"
+            },
+            {
+                "minAffinity": 0,
+                "next": "lunch3_give_yuna_dain_low"
+            },
+            {
+                "minAffinity": -19,
+                "next": "lunch3_give_yuna_dain_low"
+            },
+            {
+                "minAffinity": -100,
+                "next": "lunch3_give_yuna_dain_neg"
+            }
+        ],
+        "routeBeforeRender": true
     }
 };
     for (const scene of Object.values(scenes)) {

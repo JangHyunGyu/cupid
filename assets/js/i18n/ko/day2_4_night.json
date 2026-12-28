@@ -102,7 +102,7 @@
   },
   "night2_reply_seo_1": {
     "name": "{name}",
-    "text": "뭐, 급할 때 부르면 또 도와줄게"
+    "text": "내일 점심 옥상, 알겠어. 늦지 않게 올라갈게."
   },
   "night2_reply_seo_2": {
     "name": "서연",
@@ -263,7 +263,7 @@
   },
   "forced_violation_day2_yuna_apologize": {
     "name": "유나",
-    "text": "*잠시 침묵이 흐른 뒤에야 짧은 대답이 돌아온다.* 사과는 들었어. 그래도 지금은 너랑 더 못 있겠어. 내일 다시 보자."
+    "text": "*잠시 침묵이 흐른 뒤에야 짧은 답장이 돌아온다.* 사과는 들었어. 그래도 지금은 더 답장 못 하겠어. 내일 다시 보자."
   },
   "forced_violation_day2_yuna_excuse": {
     "name": "유나",
