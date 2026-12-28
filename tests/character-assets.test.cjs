@@ -75,8 +75,10 @@ test('GalleryFreeTalk and Minsu expose complete base expressions matching CHARAC
  const excluded15Plus = runtime.window.CupidFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSION_SET;
  for (const [galleryId, promptKey] of [['seyoun', 'Seoyeon'], ['yuna', 'Yuna'], ['dain', 'Dain'], ['teacher', 'Teacher'], ['nurse', 'Nurse'], ['haeun', 'Haeun']]) {
   const actual = Array.from(gallery.CHAR_EXPRESSIONS[galleryId]).filter(expr => !excluded.has(expr)).sort();
-  const expectedRuntime = expectedApprovedByChar[promptKey].filter(expr => !excluded15Plus.has(expr));
-  assert.deepEqual(actual, expectedRuntime, `${galleryId} gallery expressions`);
+  const expectedGallery = galleryId === 'haeun'
+   ? expectedApprovedByChar[promptKey].filter(expr => !excluded15Plus.has(expr))
+   : expectedApprovedByChar[promptKey];
+  assert.deepEqual(actual, expectedGallery, `${galleryId} gallery expressions`);
   assert.deepEqual(Object.keys(promptExprs[promptKey]).filter(expr => !excluded.has(expr)).sort(), expectedApprovedByChar[promptKey], `${promptKey} prompt expressions`);
  }
  assert.ok(gallery.CHAR_EXPRESSIONS.nurse.includes('dry_smile'));

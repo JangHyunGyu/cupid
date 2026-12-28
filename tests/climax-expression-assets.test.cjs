@@ -73,11 +73,13 @@ test('archived asset manifest preserves climax sprites while runtime FreeTalk ex
     assert.deepEqual([...core.CUPID_15PLUS_EXCLUDED_EXPRESSIONS], excluded15Plus);
     for (const code of excluded15Plus) {
         assert.equal(core.normalizeAvailableExpression(code, ['normal', 'flushed', code]), '');
+        assert.equal(core.normalizeAvailableExpression(code, ['normal', 'flushed', code], { allowExcluded15Plus: true }), code);
     }
     const gft = new sandbox.window.GalleryFreeTalk('ko', {});
     for (const charId of characterIds) {
         for (const code of excluded15Plus) {
-            assert.equal(gft.CHAR_EXPRESSIONS[charId].includes(code), false, `GalleryFreeTalk ${charId} must exclude ${code}`);
+            const expected = charId !== 'haeun';
+            assert.equal(gft.CHAR_EXPRESSIONS[charId].includes(code), expected, `GalleryFreeTalk ${charId} ${code} expected=${expected}`);
         }
     }
     assert.doesNotMatch(core.buildExpressionAffinityGuidance('ko'), /climax|ahegao|forced_resist|forced_cry/);

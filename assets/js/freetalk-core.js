@@ -570,17 +570,25 @@
     ]);
     const CUPID_15PLUS_EXCLUDED_EXPRESSION_SET = new Set(CUPID_15PLUS_EXCLUDED_EXPRESSIONS);
 
-    function normalizeAvailableExpression(expression, validExpressions = []) {
+    function normalizeAvailableExpression(expression, validExpressions = [], options = {}) {
+        const allowExcluded15Plus = Boolean(options && options.allowExcluded15Plus === true);
         const valid = new Set(
             (Array.isArray(validExpressions) ? validExpressions : Object.keys(validExpressions || {}))
                 .map(value => String(value || '').toLowerCase())
-                .filter(value => value && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(value) && !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(value))
+                .filter(value => value
+                    && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(value)
+                    && (allowExcluded15Plus || !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(value)))
         );
         const requested = String(expression || '').toLowerCase();
         const canonical = requested === 'shy2'
             ? 'very_shy'
             : (requested === 'neutral' && !valid.has('neutral') ? 'normal' : requested);
-        return canonical && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(canonical) && !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(canonical) && valid.has(canonical) ? canonical : '';
+        return canonical
+            && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(canonical)
+            && (allowExcluded15Plus || !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(canonical))
+            && valid.has(canonical)
+            ? canonical
+            : '';
     }
 
     function normalizeNonNegativeInteger(value, fallback = 0) {

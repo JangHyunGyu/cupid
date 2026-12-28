@@ -92,8 +92,11 @@ test('every interlude preserves its CG and localized character voice with a sepa
         for (const character of characters) {
             const id = `day4_temptation_${character.toLowerCase()}_freetalk`;
             const scene = runtime.SCENARIO[4][id];
-            assert.equal(scene.background, `assets/images/background/event_temptation_${character.toLowerCase()}.png`);
-            assert.equal(scene.character, null);
+            const bgMap = { Seoyeon: 'top_school.png', Yuna: 'yuna_hideout.png', Dain: 'gym.png' };
+            const charMap = { Seoyeon: 'seyoun_flushed.png', Yuna: 'yuna_flushed.png', Dain: 'dain_flushed.png' };
+            assert.equal(scene.background, `assets/images/background/${bgMap[character]}`);
+            assert.equal(scene.character, `assets/images/characters/${charMap[character]}`);
+            if (character === 'Dain') assert.equal(scene.backgroundVariant, 'lights-off');
             assert.equal(scene.next, 'day4_temptation_return_home');
             assert.ok(copy[id].name && copy[id].text && copy[id].precedingHistory && copy[id].context && copy[id].personality);
             assert.ok(copy[id].precedingHistory.includes({
