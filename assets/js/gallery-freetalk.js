@@ -16,7 +16,7 @@
  *   - window.GalleryFreeTalk
  */
 
-const GALLERY_FREETALK_PROMPT_VERSION = '2.7.86';
+const GALLERY_FREETALK_PROMPT_VERSION = '2.7.87';
 window.GALLERY_FREETALK_PROMPT_VERSION = GALLERY_FREETALK_PROMPT_VERSION;
 
 function advanceSteadyReveal(shown, total, elapsedMs, carryMs, charMs, frameCap, idleFlushMs) {
@@ -1272,9 +1272,8 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
                 boundaryRule: _latestTurnIntimacyBoundaryRule,
                 galleryFreeScene: true
             });
-            const _durableFactInstruction = (((__oc37 = GalleryFreeTalkCore.buildDurableFactInstruction) === null || __oc37 === void 0 ? void 0 : __oc37.call(GalleryFreeTalkCore, this.lang || 'en'))) || '';
             const _durableFactBlock = (((__oc38 = GalleryFreeTalkCore.buildDurableFactBlock) === null || __oc38 === void 0 ? void 0 : __oc38.call(GalleryFreeTalkCore, _durableFacts, this.lang || 'en'))) || '';
-            const _runtimePromptPatch = `${_latestUserCanonBlock}${_inWorldUserRoleBlock}${_relationshipAftermathBlock}${_durableFactInstruction}${_durableFactBlock}${_dataBankRecallBlock}${_incidentRuntimeBlock}${_postHistoryGuidance}`;
+            const _runtimePromptPatch = `${_latestUserCanonBlock}${_inWorldUserRoleBlock}${_relationshipAftermathBlock}${_durableFactBlock}${_dataBankRecallBlock}${_incidentRuntimeBlock}${_postHistoryGuidance}`;
             if (_runtimePromptPatch && Array.isArray(_optimized) && (((__oc39 = _optimized[0]) === null || __oc39 === void 0 ? void 0 : __oc39.role)) === 'system') {
                 _optimized = [
                     { ..._optimized[0], content: appendGalleryFreeTalkDynamicContext(_optimized[0].content, _runtimePromptPatch) },
@@ -2855,6 +2854,9 @@ window.saveCupidChatLog({
         );
         const livingInitiativeRule = window.buildCupidLivingInitiativeRule(this.lang);
         const thirdPersonAdultCameraRule = buildGalleryThirdPersonAdultCameraRule(this.lang);
+        const durableFactInstruction = window.GalleryFreeTalkCore && typeof window.GalleryFreeTalkCore.buildDurableFactInstruction === 'function'
+            ? window.GalleryFreeTalkCore.buildDurableFactInstruction(this.lang)
+            : '';
         if (isEn) {
             return `${langPrefix}${languageQualityGuard}${nativeAntiTranslationGuard}${livingInitiativeRule}
 ${thirdPersonAdultCameraRule}
@@ -2862,6 +2864,7 @@ ${affinityRelationshipGuard}
 Stay in character; keep others offstage except reactions to mentions.
 Scene facts: Respect user state and established events.
 Perspective: Preserve user choices, consent, and refusal.
+${durableFactInstruction}
 ${nativeStylePolishGuard}Cupid gallery: ${charName} and their post-graduation adult partner; not a school scene.
 [Character Core]
 Character: ${personality}
@@ -2881,6 +2884,7 @@ ${affinityRelationshipGuard}
 다른 인물은 언급 반응으로만 남깁니다.
 장면 사실: 성립한 사건을 잇습니다.
 시점: 사용자 상태·선택을 지킵니다.
+${durableFactInstruction}
 ${nativeStylePolishGuard}한국어로만 답하세요. 졸업 후 독립한 성인 연인 두 사람의 대화입니다. 당신은 ${charName}입니다. 학교 장면이 아닙니다.
 ${koreanBanmalRule}
 [캐릭터 핵심]

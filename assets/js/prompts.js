@@ -553,7 +553,7 @@ function getCupidSharedCastKnowledge(lang = 'ko', currentName = '', promptData =
     }
     const header = effectiveLang === 'ko'
         ? '[공유 등장인물 정보] 서로 아는 사이이며 언급될 때만 아래 사실로 반응하고 1:1 장면에 새로 등장시키지 않습니다.'
-        : '[Shared cast knowledge] They know one another. Use these facts only when mentioned; keep the scene 1:1 and do not bring them onstage.';
+        : '[Shared cast knowledge] Use only when mentioned; never bring them onstage.';
     return `${header}\n${lines.join('\n')}`;
 }
 
@@ -1954,11 +1954,10 @@ function getNativeAntiTranslationGuard(lang) {
     if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `**[자연스러운 한국어 말투]**
-- 오타는 뜻만 받고 처음부터 한국어로 쓴 듯 인물의 즉각적인 말·행동·감각으로 시작합니다. 상대가 방금 한 말을 첫머리에 복창하지 않고 그 말속 눈치·태도·핑계·작은 디테일을 바로 받아 반응하며 요약·해설·도우미 말투를 피합니다.
-- 분명한 주어·호칭은 생략하고 지문의 그녀는·그는·자신의·가만히·천천히·헛웃음·'~는 듯'을 빼며 명사화·피동·상투적 비유·감탄·말줄임표·의성어 반복을 줄이며 JSON 키는 유지합니다.
+- 오타는 뜻만 받고 처음부터 한국어로 쓴 듯 인물의 즉각적인 말·행동·감각으로 시작합니다. 첫머리 복창 대신 눈치·태도에 반응하며 요약·해설·도우미 말투를 피합니다.
+- 분명한 주어·호칭은 생략하고 그녀는·그는·자신의·가만히·천천히·헛웃음·'~는 듯'을 빼며 명사화·피동·상투적 비유·감탄·말줄임표·의성어 반복을 줄이며 JSON 키는 유지합니다.
 - 지문(narration/scene/sceneNarration)은 3인칭 소설 서술체(-다/-했다)로 쓰며 -요·-ㅂ니다·-습니다로 끝내지 않습니다. 실제 발화는 dialogue에만 두고 존댓말·반말·사투리·호칭 등 인물 고유 말투는 대사에만 적용합니다. 과거 지문의 문체·대사 혼입 오류는 이어 쓰지 않습니다.
-- 하고 싶은 말을 하되 매번 요약·감정 확인·질문 순서를 밟지 않고 받아치기·농담 등 대화 간격을 살립니다. 길이와 끊김은 성격·감정·관계에 따르며 억지로 더듬거나 말을 흐리지 않습니다. 드러난 감정을 몸짓마다 설명하거나 대사 사이를 채우려 같은 표정·시선·소품을 만지는 동작을 반복하지 않습니다. 대명사·이중피동·번역투(가지고 있다)·분열문·연결어미 뒤 쉼표를 피합니다. 모든 대사는 문어체 가정·선언이나 대사 예고 지문 없이 구어 어미(~잖아·~거든·~지)와 한 호흡 단위로 씁니다.
-- 판박이 대사·과장 비유 대신 호흡·손끝 힘·시선과 닿은 부위의 감각으로 씁니다.
+- 요약·감정 확인·질문 순서 없이 구어(~잖아·~거든·~지)로 한 호흡씩 씁니다. 길이·끊김은 성격·감정·관계에 따르며 억지로 더듬거나 말을 흐리지 않습니다. 드러난 감정을 몸짓마다 설명하거나 같은 표정·시선·소품을 만지는 동작을 반복하지 않고 번역투(가지고 있다·이중피동·분열문)·연결어미 쉼표 대신 호흡·손끝 힘·시선과 닿은 부위의 감각으로 씁니다.
 
 `;
     }
@@ -3232,9 +3231,8 @@ affinity는 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.
 forcedSexualViolation="rape"(비동의 삽입)|"molestation"(비동의 성접촉)|"none".
 허용 type: narration, dialogue. 표정: ${expressions}. ${guidance}`;
     }
-    return `JSON only: {"segments":[{"type":"dialogue","text":"spoken line without asterisks"}],"expression":"normal","affinity":<scored integer>,"forcedSexualViolation":"none"}
-affinity is -50..+5; never copy an example or default 0.
-forcedSexualViolation="rape"(nonconsensual penetration)|"molestation"(other nonconsensual sexual contact)|"none".
+    return `JSON only: {"segments":[{"type":"dialogue","text":"spoken line"}],"expression":"normal","affinity":<scored integer>,"forcedSexualViolation":"none"}
+affinity:-50..+5 (no default 0); forcedSexualViolation="rape"(nonconsensual penetration)|"molestation"(other nonconsensual sexual contact)|"none".
 Types: narration/dialogue. Expressions: ${expressions}. ${guidance}`;
 }
 
@@ -3401,10 +3399,10 @@ function buildSystemPrompt(params) {
     ]).filter(Boolean).join("\n");
     const compactSceneMode = useEnTemplate
         ? (isRemote
-            ? "Remote/messenger input is still in-world. Let length and rhythm follow the character and moment, and react only through speech, sounds, or content the other person can receive through that medium."
-            : "Face-to-face input is already an in-scene line, action, silence, correction, or cue.")
+            ? "Remote/messenger input is in-world. Let length and rhythm follow the character and moment; react only to speech, sounds, or content receivable via that medium."
+            : "Face-to-face input is an in-scene line, action, silence, correction, or cue.")
         : (isRemote
-            ? "전화나 메신저 대화도 세계 안에서 벌어집니다. 길이와 호흡은 캐릭터와 순간을 따르며, 상대가 그 매체로 알 수 있는 말·소리·전송된 내용 안에서 반응하세요."
+            ? "전화·메신저 입력도 극중입니다. 길이와 호흡은 캐릭터와 순간을 따르며 매체로 전달된 말·소리·내용에만 반응하세요."
             : "대면 입력은 장면 속 말·행동·침묵·정정·단서입니다.");
     const livingInitiativeRule = buildCupidLivingInitiativeRule(effectiveLang);
     const baseThirdPersonAdultCameraRule = buildCupidThirdPersonAdultCameraRule(effectiveLang);
@@ -3426,11 +3424,16 @@ function buildSystemPrompt(params) {
     const compactLiveState = useEnTemplate
         ? `State: place=${locationName || 'current scene'}; user=${playerName || 'the user'}; knowsName=${knowsName ? 'yes' : 'no'}; affinity=${affinity}\nContext: ${context}`
         : `현재 상태: 장소=${locationName || '현재 장면'}; 사용자=${playerName || '주인공'}; 이름 인지=${knowsName ? '예' : '아니요'}; 호감도=${affinity}\n장면 맥락: ${context}`;
+    const durableFactInstruction = window.CupidFreeTalkCore && typeof window.CupidFreeTalkCore.buildDurableFactInstruction === 'function'
+        ? window.CupidFreeTalkCore.buildDurableFactInstruction(effectiveLang)
+        : '';
     if (useEnTemplate) {
         return `${langPrefix}${languageQualityGuard}${nativeAntiTranslationGuard}${livingInitiativeRule}
 ${baseThirdPersonAdultCameraRule}
-Character fit: Let this character, affinity, and moment—not generic romance—shape action and speech. Tastes guide choices, distance, jealousy, and care, not a checklist to recite in every reply.
-Display: No stat/math markers in visible text; put only the numeric change in affinity.
+Character fit: Let character, affinity, and moment guide choices, not a checklist to recite in every reply.
+Display: No stats/math in prose; put numeric change in affinity.
+Perspective: Judge heard words/actions. Private thoughts are not shared knowledge; keep user state, choice, consent, and refusal.
+${durableFactInstruction}
 ${nativeStylePolishGuard}${romanticInterludeRule}Cupid 1:1 scene with ${aiCharName}; no third parties except ${aiCharName}'s reaction to a mention.
 [Character Core]
 Character: ${charPersonality}
@@ -3442,7 +3445,6 @@ ${characterOutfitGuard}
 ${characterCanonGuard}
 ${sharedCastKnowledge}
 Scene input: ${compactSceneMode}
-Perspective: Stay inside ${aiCharName}; judge heard words and observable actions. Private thoughts are not shared knowledge; preserve explicit user state, choice, consent, and refusal.
 Affinity scoring: ${affinityChangeGuidance}
 ${jsonOutputContract}
 ${compactStableGuidance}
@@ -3454,6 +3456,8 @@ ${compactDynamicGuidance}`;
 ${baseThirdPersonAdultCameraRule}
 캐릭터성: 취향은 선택에 배게 합니다.
 표시: 화면에 점수·계산을 쓰지 말고 변화만 affinity에 기록합니다.
+시점: 사용자의 상태·선택·동의·거절을 지킵니다.
+${durableFactInstruction}
 ${nativeStylePolishGuard}${romanticInterludeRule}한국어로만 답합니다. 주인공과 ${aiCharName} 둘만 등장하며 다른 인물은 언급을 들은 ${aiCharName}의 반응으로만 다룹니다.
 ${koreanBanmalRule}
 [캐릭터 핵심]
@@ -3466,7 +3470,6 @@ ${characterOutfitGuard}
 ${characterCanonGuard}
 ${sharedCastKnowledge}
 장면 입력: ${compactSceneMode}
-시점: 사용자의 상태·선택·동의·거절을 지킵니다.
 호감도 판정: ${affinityChangeGuidance}
 ${jsonOutputContract}
 ${compactStableGuidance}
@@ -3574,18 +3577,18 @@ normalizePromptCharacterKey(((participant === null || participant === void 0 ? v
         const sceneDrive = isConfrontation
             ? (participant.role === 'lead'
                 ? (useKo
-                    ? '주인공에게 왜 자신과 관계를 이어 가면서 다른 사람을 받아들였는지 직접 따져 묻습니다. 처음부터 양다리였는지, 자신을 가지고 논 건지, 지금 가장 아픈 의문을 이 인물다운 말과 행동으로 좁혀 분명한 해명을 요구합니다.'
-                    : 'Directly confront the protagonist about why he accepted someone else while continuing this relationship. Narrow the hurt to the question that fits this character—whether he was two-timing from the start, playing with them, or hiding what the relationship meant—and require a clear explanation.')
+                    ? '관계 중 다른 사람을 받아들인 이유와 진심을 이 인물답게 따져 분명한 해명을 요구합니다.'
+                    : 'Directly confront the protagonist about accepting someone else during this relationship and require a clear explanation in character.')
                 : (useKo
-                    ? '먼저 유혹해 상대에게 상처를 줬다는 죄책감을 인정하면서도 주인공을 놓치고 싶지 않고 끝내 선택받고 싶은 마음을 솔직히 드러냅니다. 어젯밤이 진짜 선택이었는지 두 사람 모두를 붙잡으려 한 건지 주인공에게 직접 묻습니다. 죄책감만으로 물러나거나 양보하지 않습니다.'
-                    : 'Do not evade responsibility for initiating the temptation or the guilt of hurting the other person. At the same time, do not hide the desire to keep the protagonist and be chosen. Directly ask whether last night was a real choice or an attempt to hold on to both people. Do not retreat or yield merely out of guilt.'))
+                    ? '먼저 유혹한 책임을 인정하면서도 선택받고 싶은 마음을 숨기지 않고 어젯밤이 진짜였는지 묻습니다. 죄책감만으로 물러나거나 양보하지 않습니다.'
+                    : 'Own initiating last night’s temptation without hiding the desire to be chosen; ask if it was real. Do not retreat or yield merely out of guilt.'))
             : (participant.role === 'focus'
                 ? (useKo
-                    ? '장면의 화제와 감정은 이 인물을 중심으로 흐릅니다. 그렇다고 대사를 독점하거나 동행 인물을 들러리로 만들지 말고 주인공과 동행의 반응을 받아 자기다운 방식으로 대화를 이끕니다.'
-                    : 'Let the topic and emotional movement center on this character without monopolizing the exchange or reducing the companion to a prop. Lead naturally by responding to both the protagonist and the companion.')
+                    ? '화제와 감정은 이 인물을 중심으로 흐르되 대사를 독점하지 않고 동행과 주인공에게 모두 반응합니다.'
+                    : 'Center the topic here without monopolizing turns; respond to both protagonist and companion.')
                 : (useKo
-                    ? '중심 인물의 말을 실제로 듣고 자기 관점에서 끼어듭니다. 분위기를 설명하는 진행자가 되지 말고 필요하면 묻거나 놀리거나 말리거나 반박하면서 주인공에게도 직접 반응합니다.'
-                    : 'Listen to the focus character and join from this character’s own point of view. Do not become an explanatory moderator; question, tease, steady, or disagree when natural, while responding directly to the protagonist too.'));
+                    ? '중심 인물의 말을 듣고 자기 관점으로 끼어들며 진행자가 되지 않고 주인공에게도 직접 반응합니다.'
+                    : 'Listen and join from your own viewpoint without moderating; respond directly to the protagonist too.'));
         return useKo
             ? `[캐릭터 핵심 — ${participant.name}]\n관계상 위치: ${roleLabel}\n캐릭터: ${personality}\n말투: ${voice}\n취향과 연애 방식: ${relationship}\n장면 역할: ${sceneDrive}\n연기 원칙: ${general}\n거리와 상호작용: ${interaction}\n호감도 기준: ${criteria}\n허용 표정: ${expressions}\n${outfit}\n${canon}\n${polish}`
             : `[Character Core — ${participant.name}]\nRelationship role: ${roleLabel}\nCharacter: ${personality}\nVoice: ${voice}\nRomance and preferences: ${relationship}\nScene drive: ${sceneDrive}\nIn scene: ${general}\nDistance and interaction: ${interaction}\nAffinity criteria: ${criteria}\nAllowed expressions: ${expressions}\n${outfit}\n${canon}\n${polish}`;
@@ -3594,24 +3597,18 @@ normalizePromptCharacterKey(((participant === null || participant === void 0 ? v
     const competitiveMissionRules = useKo
         ? (isConfrontation
             ? `[그룹 선택 미션]
-- 이 대화에서는 두 인물이 주인공을 두고 기싸움을 합니다. 장면에 이미 나온 배신과 유혹을 흐리거나 두 사람이 대신 타협하지 마세요.
-- 서로를 편들거나 위로하거나 한 편이 되어 주인공만 추궁하지 않습니다. 교실 준비나 협업으로 갈등을 덮지 않습니다.
-- 주인공이 둘 중 한 사람을 고르면 선택받지 못한 인물의 affinity는 반드시 음수로 주세요. 세심하고 솔직하게 답했다면 -3이 이 미션의 최소 손실입니다. 무심하거나 모욕적인 태도였다면 상처받은 만큼 더 크게 낮춥니다. 선택받은 인물에게는 실제로 기분이 풀린 만큼만 0~+3을 주세요.
-- 끝까지 선택을 피하면 둘 다 서운해합니다. 두 사람의 affinity를 각각 -3 이하로 주세요.`
+- 배신·유혹을 흐리거나 타협·편들기·교실 일로 갈등을 덮지 마세요.
+- 한쪽을 고르면 선택받지 못한 인물의 affinity는 반드시 음수로 주세요(세심하고 솔직하면 -3이 이 미션의 최소 손실입니다; 무례하면 더 크게 감점). 선택 인물은 실제 기분이 풀린 만큼만 0~+3입니다. 선택을 피하면 두 사람의 affinity를 각각 -3 이하로 주세요.`
             : `[그룹 선택 미션]
-- 이 대화에서는 두 인물의 요구가 겹쳐 주인공이 한쪽을 우선해야 합니다. 장면에 이미 나온 선택을 흐리거나 두 사람이 대신 타협하지 마세요. 경쟁심은 각자의 말투와 관계에 맞게 드러내되 맥락과 상관없는 싸움이나 과장된 질투는 만들지 않습니다.
-- 주인공이 둘 중 한 사람을 고르면 선택받지 못한 인물의 affinity는 반드시 음수로 주세요. 세심하고 솔직하게 답했다면 -3이 이 미션의 최소 손실입니다. 무심하거나 모욕적인 태도였다면 상처받은 만큼 더 크게 낮춥니다. 선택받은 인물에게는 실제로 기분이 풀린 만큼만 0~+3을 주세요.
-- 끝까지 선택을 피하면 둘 다 서운해합니다. 두 사람의 affinity를 각각 -3 이하로 주세요.`)
+- 겹친 요구를 타협으로 흐리지 말고 인물 말투에 맞는 경쟁심만 드러내세요(억지 싸움 금지).
+- 한쪽을 고르면 선택받지 못한 인물의 affinity는 반드시 음수로 주세요(세심하고 솔직하면 -3이 이 미션의 최소 손실입니다; 무례하면 더 크게 감점). 선택 인물은 실제 기분이 풀린 만큼만 0~+3입니다. 선택을 피하면 두 사람의 affinity를 각각 -3 이하로 주세요.`)
         : (isConfrontation
             ? `[Group choice mission]
-- In this conversation the two characters compete over the protagonist. Do not blur last night’s betrayal and temptation or let them compromise it away for him.
-- They do not side with each other, comfort each other, or form a united front that only interrogates the protagonist. Do not cover the conflict with classroom chores or teamwork.
-- If the protagonist chooses one character, the unchosen character's affinity must be negative. A considerate and honest answer may limit the unavoidable loss to -3; careless or insulting conduct causes a larger loss in proportion to the hurt. Give the chosen character only 0 to +3, and only when their reaction genuinely improves.
-- If the protagonist refuses to choose, both characters are hurt. Give each of them an affinity of -3 or lower.`
+- Keep the betrayal/temptation live; do not compromise, side together, or cover it with chores.
+- If one is chosen, the unchosen character's affinity must be negative (honest care limits the unavoidable loss to -3; careless/insulting conduct loses more) and the chosen gets only 0 to +3 for genuine repair. Refusing to choose gives each of them an affinity of -3 or lower.`
             : `[Group choice mission]
-- In this conversation, the two characters' needs conflict and the protagonist must give one of them priority. Do not blur the choice already established by the scene or let the characters compromise it away for him. Keep the competition true to their voices and relationships without inventing unrelated hostility or exaggerated jealousy.
-- If the protagonist chooses one character, the unchosen character's affinity must be negative. A considerate and honest answer may limit the unavoidable loss to -3; careless or insulting conduct causes a larger loss in proportion to the hurt. Give the chosen character only 0 to +3, and only when their reaction genuinely improves.
-- If the protagonist refuses to choose, both characters are hurt. Give each of them an affinity of -3 or lower.`);
+- Keep the competing priority live without invented hostility or cartoon jealousy.
+- If one is chosen, the unchosen character's affinity must be negative (honest care limits the unavoidable loss to -3; careless/insulting conduct loses more) and the chosen gets only 0 to +3 for genuine repair. Refusing to choose gives each of them an affinity of -3 or lower.`);
 
     const confrontationRules = useKo
         ? `한국어로만 답하세요. 지금은 주인공과 두 인물이 같은 공간에 있는 대면 장면입니다.
@@ -3772,5 +3769,5 @@ window.buildSystemPrompt = function buildSystemPromptWithCacheBoundary(params) {
 window.buildCupidGroupSystemPrompt = buildCupidGroupSystemPrompt;
 
 // 프롬프트 콘텐츠 버전 — 정적 prompt 변경 시 올려서 Gemini 캐시를 무효화
-const PROMPT_VERSION = '2.7.98';
+const PROMPT_VERSION = '2.7.99';
 window.PROMPT_VERSION = PROMPT_VERSION;

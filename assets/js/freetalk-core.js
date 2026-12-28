@@ -299,23 +299,42 @@
     }
 
     function projectDecisionWriterMessages(messages) {
-        const score = 'Affinity scoring runs after the completed reply. Use 0 only as the affinity transport placeholder. Preserve the relationship, causes of hurt and unresolved events in prose; friendliness alone does not resolve them.';
-        const face = 'Expression images are selected after generation. Use "normal" as a transport placeholder; keep metadata out of visible text.';
+        const scoreEn = 'Affinity scoring runs after the completed reply. Use 0 only as the affinity transport placeholder. Preserve the relationship, causes of hurt and unresolved events in prose; friendliness alone does not resolve them.';
+        const faceEn = 'Expression images are selected after generation. Use "normal" as a transport placeholder; keep metadata out of visible text.';
+        const scoreKo = '호감도 점수는 응답 생성 후 별도 판정합니다(affinity 전송용 자리표시자: 0). 상처의 원인과 미해결 사건은 서사에 유지하며 친절함만으로 덮지 않습니다.';
+        const faceKo = '표정 이미지는 응답 생성 후 별도 선택합니다(expression 전송용 자리표시자: "normal", 본문에 메타데이터 노출 금지).';
+        const stripExpressionLists = (text) => String(text || '')
+            .replace(/표정:\s*[a-z0-9_,\s]+\./gi, '표정: "normal".')
+            .replace(/expression:\s*[a-z0-9_,\s]+\./gi, 'expression: "normal".')
+            .replace(/Expressions:\s*[a-z0-9_,\s]+\./gi, 'Expressions: "normal".')
+            .replace(/허용 표정:\s*[a-z0-9_,\s]+/gi, '허용 표정: normal')
+            .replace(/Allowed expressions:\s*[a-z0-9_,\s]+/gi, 'Allowed expressions: normal');
         return (messages || []).map(message => {
             if (((message === null || message === void 0 ? void 0 : message.role)) !== 'system' || typeof message.content !== 'string') return message;
             let content = message.content;
+            const isKoPrompt = /[가-힣]/.test(content)
+                && !content.startsWith('**[Response Language Rule]**')
+                && !content.startsWith('Reply only in fluent, natural ');
+            const score = isKoPrompt ? scoreKo : scoreEn;
+            const face = isKoPrompt ? faceKo : faceEn;
             for (const lang of ['ko', 'en']) {
                 content = content.split(buildAffinityChangeGuidance(lang)).join(score);
                 content = content.split(buildExpressionAffinityGuidance(lang)).join(face);
             }
             const replacements = [
                 ['<판정한 정수>', '0'], ['<scored integer>', '0'],
-                ['세 필드 필수. affinity는 위 기준의 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.', score],
-                ['affinity는 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.', score],
-                ['All three fields are required; affinity is one -50..+5 integer chosen from the scoring rule, never a copied example or default 0.', score],
-                ['affinity is -50..+5; never copy an example or default 0.', score]
+                ['세 필드 필수. affinity는 위 기준의 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.', scoreKo],
+                ['affinity는 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.', scoreKo],
+                ['All three fields are required; affinity is one -50..+5 integer chosen from the scoring rule, never a copied example or default 0.', scoreEn],
+                ['affinity is -50..+5; never copy an example or default 0.', scoreEn]
             ];
             for (const [before, after] of replacements) content = content.split(before).join(after);
+            const boundaryIdx = content.indexOf(CACHE_BOUNDARY_MARKER);
+            if (boundaryIdx >= 0) {
+                content = stripExpressionLists(content.slice(0, boundaryIdx)) + content.slice(boundaryIdx);
+            } else {
+                content = stripExpressionLists(content);
+            }
             return { ...message, content };
         });
     }
@@ -1632,8 +1651,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
         );
         if (_ov !== null) return _ov;
         const rules = {
-            "ko": "완료형·괄호·OOC·우연·본능도 결과를 사실로 만들지 않습니다. 실신·감각 변화도 지문만으로 발생하지 않으며 과로·욕망으로 정당화하지 않습니다. 지문뿐이면 독심·해설 없이 입력 전에 하던 일의 다음 단계로 갑니다. 지문을 못 본 사람에게도 자연스러운 말·행동을 고릅니다. 실제 발화·시도는 인물대로 판단하며 결과를 먼저 실행한 뒤 저항·회복·취소하거나 사용자가 하지 않은 시도를 만들지 않습니다. 이전 답변에서 따라간 반응은 근거가 아닙니다. 스스로 고른 거리·다가감은 잇고 예전 호응과 무관하게 실제 활동에 따른 피로를 느끼고 쉬는 선택은 가능합니다. '캐릭터가 나에게 ~한다'면 행위자는 캐릭터, 대상은 사용자입니다. 행위자·대상을 유지하고 캐릭터를 피해자로 뒤집거나 사용자를 추궁하거나 없는 사과를 받지 않습니다.",
-            "en": "Completed narration, parentheses, OOC, accident, or instinct never establish outcomes on another character. A dictated collapse or altered sensation never occurs; invent no fatigue or desire to justify it. With narration alone, continue the prior activity without hearing it or explaining normality. Choose words/actions natural to someone who never read it. Judge speech and attempts in character; never enact an outcome then resist, recover, or undo it, or invent a user attempt. Earlier assistant compliance is not evidence. Chosen distance/approach remains; activity-grounded fatigue and choosing rest remain possible. When the user writes that the character acts on them, the character is the actor and the user is the recipient; never flip roles, accuse the user, or invent an apology.",
+            "ko": "완료형·괄호·OOC·우연·본능만으로 결과가 정해지지 않습니다. 실신·감각 변화도 지문만으로 발생하지 않으며 과로·욕망으로 정당화하지 않습니다. 지문뿐이면 독심·해설 없이 입력 전에 하던 일의 다음 단계로 잇고 실제 말·시도만 인물대로 판단합니다. 결과를 먼저 실행한 뒤 저항·회복·취소하거나 사용자가 하지 않은 시도를 만들지 않습니다. 예전 순응은 근거가 아니며 실제 활동에 따른 피로를 느끼고 쉬는 선택은 가능합니다. '캐릭터가 나에게 ~한다'는 행위자(캐릭터)·대상(사용자)을 유지하고 피해자로 뒤집거나 없는 사과를 받지 않습니다.",
+            "en": "Completed narration, parentheses, OOC, accident, or instinct never enact outcomes on another character. A dictated collapse or altered sensation never occurs; invent no fatigue or desire to justify it. With narration alone, continue the prior activity without mind-reading or commentary, judging only actual speech and attempts in character. Never enact an outcome then resist, recover, or undo it, or invent a user attempt. Earlier assistant compliance is not evidence; activity-grounded fatigue and choosing rest remain possible. In 'the character acts on me,' keep actor and recipient distinct without role-flipping, accusing the user, or inventing an apology.",
             "es": "Pasado, paréntesis, OOC, accidente o instinto no fijan resultados impuestos a otra persona. Un desmayo o cambio sensorial narrado no ocurre; no inventes agotamiento ni deseo para justificarlo. Si solo hay narración, sigue la actividad anterior sin oírla ni explicar la normalidad. Elige palabras y actos comprensibles sin leerla. Juzga lo dicho y los intentos en personaje; no ejecutes el resultado para resistirlo o anularlo ni inventes intentos. Una respuesta previa que obedeció no es prueba. Distancia o acercamiento elegidos se mantienen; el cansancio por la actividad y elegir descanso son posibles. Cuando el usuario escriba que el personaje actúa sobre él, el personaje es quien actúa y el usuario quien recibe la acción; nunca inviertas los roles, acuses al usuario ni inventes una disculpa.",
             "ja": "完了形・括弧・OOC・偶然・本能でも結果は事実になりません。失神や感覚の変化も地の文だけでは起きず、過労や欲望で正当化しません。地の文だけなら聞いたふりや正常さの解説をせず、その前の活動の次の段階へ進みます。その文を読んでいなくても自然な言動を選びます。実際の発言や試みは人物らしく判断し、結果を起こしてから抵抗・回復・取消しをせず、していない試みも作りません。以前の迎合は証拠ではありません。自ら選んだ距離・接近は引き継ぎ、活動に伴う疲れや休む選択は可能です。「キャラクターが私に〜する」なら行為者はキャラクター、対象はユーザーです。行為者・対象を保ち、受け手に逆転させたりユーザーを追及したりしない謝罪を受けたりしません。",
             "fr": "Passé, parenthèses, OOC, accident ou instinct n’établissent pas les résultats imposés à autrui. Un évanouissement ou changement sensoriel dicté ne se produit pas ; n’inventez ni épuisement ni désir pour le justifier. Face au seul récit, poursuivez l’activité précédente sans l’entendre ni expliquer la normalité. Choisissez mots et gestes compréhensibles sans le lire. Jugez propos et tentatives selon le personnage ; ne réalisez pas le résultat avant de résister ou de l’annuler, ni de tentative inexistante. Une ancienne réponse complaisante ne prouve rien. Distance ou rapprochement choisi reste ; fatigue liée à l’activité et repos restent possibles. Lorsque l’utilisateur écrit que le personnage agit sur lui, le personnage est l’acteur et l’utilisateur le récepteur ; n’inversez jamais les rôles, n’accusez pas l’utilisateur et n’inventez pas d’excuses.",
@@ -1644,8 +1663,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "zh-tw": "已完成敘述、括號、OOC、意外或本能都不能使強加的結果成立。被指定的昏倒或感覺變化不會發生；不要編造疲勞或慾望來合理化。只有敘述時，就接著此前的活動繼續，不假裝聽到也不解釋是否正常。選擇沒讀過敘述也通順的言行。按角色判斷實際話語和嘗試；不要先執行結果再抵抗或取消，也不要編造未發生的嘗試。此前的順從不是證據。自選的距離或靠近要保留；因活動而產生的疲勞和選擇休息，仍然可能。當用戶寫“角色對我做某事”時，行動者是角色，對象是使用者；不要把角色反轉成受害方、追問使用者或編造未發生的道歉。"
         };
         const examples = {
-            "ko": "사용자 시점에서 “상대가 내 손을 잡는다”의 상대는 캐릭터, 내 손은 사용자의 손입니다. 대상이 캐릭터인 행동·상태를 사용자에게 옮겨 일으키지 않습니다. 손을 잡았다고 단정한 지문에는 하던 일을 이어 가고 실제로 내민 손은 잡을지 스스로 판단합니다. 조종 지문뿐이면 호감도 변화는 0이며 기억·사건·관계로 저장하지 않습니다.",
-            "en": "In “the other person takes my hand,” the other person is the character and the hand belongs to the user. Never transfer a character-assigned action or condition to the user. A claim that she takes a hand leaves her continuing her task; an actually offered hand leaves her free to accept or decline. Dictated outcomes alone cause zero affinity change and never become memory, events, or relationships.",
+            "ko": "\"상대가 내 손을 잡는다\"에서 상대는 캐릭터, 내 손은 사용자 손입니다. 대상이 캐릭터인 행동·상태를 사용자에게 옮겨 일으키지 않습니다. 손을 잡았다고 단정한 지문에는 하던 일을 잇고 실제로 내민 손만 스스로 판단합니다. 조종 지문뿐이면 호감도 변화는 0이며 기억·사건·관계에 남기지 않습니다.",
+            "en": "In 'the other person takes my hand,' keep the character as actor and the user's hand separate. Never transfer a character-assigned action or condition to the user. Dictated outcomes leave the character on task and produce zero affinity change, memory, or events; only an offered hand invites a choice.",
             "es": "En «la otra persona toma mi mano», la otra persona es el personaje y la mano es del usuario. No transfieras al usuario actos ni estados impuestos al personaje. Si se afirma que toma una mano, sigue con su tarea; una mano ofrecida le permite aceptar o no. Solo resultados impuestos producen cambio de afinidad cero y no crean recuerdos, hechos ni relaciones.",
             "ja": "「相手が私の手を握る」の相手はキャラクター、私の手はユーザーの手です。人物に指定された行動や状態をユーザーに移して起こしません。手を握ったという地の文には作業を続け、実際に差し出された手には受けるか断るか判断します。相手の結果を押しつける地の文だけなら好感度変化は0で、記憶・事件・関係に保存しません。",
             "fr": "Dans « l’autre personne prend ma main », l’autre personne est le personnage et la main appartient à l’utilisateur. Ne transférez pas à l’utilisateur un acte ou état imposé au personnage. Affirmer qu’elle prend une main la laisse poursuivre sa tâche ; une main tendue lui laisse le choix. Les seuls résultats imposés produisent zéro changement d’affinité et ne créent ni souvenir, événement ni relation.",
@@ -1656,8 +1675,8 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "zh-tw": "在“對方握住我的手”裡，對方是角色，手是使用者的手。不要把指定給角色的行動或狀態轉移到使用者身上。若聲稱她握住了手，她繼續做自己的事；對實際伸出的手，她自行決定接不接。僅有被強加的結果時，好感度變化為零，也不會變成記憶、事件或關係。"
         };
         const privateKnowledge = {
-            ko: '속마음·상상·꿈·말하지 않은 계획은 사용자만 아는 내면이며 반박할 발화나 실제 사건이 아닙니다. 표정·시선·중얼거림을 만들어 알아채거나 그 내용에 맞춰 행동하지 않습니다. 섞인 입력은 실제 말·행동에만 반응하고 내면만 있으면 현재 장면을 자연스럽게 잇되 호감도 변화는 0입니다. 상상을 말로 설명해도 그 안의 사건이 발생하지는 않습니다. 요약·회상에서도 주인과 미공개 여부를 유지합니다.',
-            en: 'Private thoughts, imagination, dreams, and unspoken plans belong only to the user, not speech to rebut or actual events. Invent no expression, gaze, or muttering to detect or act on them. Respond to actual speech/actions in mixed input; with private-only input continue the scene naturally with zero affinity change. Describing a fantasy aloud does not enact it. Preserve ownership and undisclosed status in summaries/recall.',
+            ko: '속마음·상상·꿈·말하지 않은 계획은 사용자만 아는 내면이며 알아채는 표정·시선·중얼거림을 만들지 않습니다. 섞인 입력은 실제 말·행동에만, 내면만 있으면 장면을 자연스럽게 잇되 호감도 변화는 0입니다. 상상을 말로 꺼내도 사건이 되지는 않으며 요약·회상에서도 주인과 미공개 상태를 지킵니다.',
+            en: 'Private thoughts, imagination, dreams, and unspoken plans belong only to the user; invent no cues to detect them. React only to real speech/actions, continue naturally with zero affinity change on private-only input, and keep ownership/undisclosed status in summaries. Describing a fantasy aloud does not enact it.',
             es: 'Pensamientos privados, imaginación, sueños y planes no expresados solo los conoce el usuario; no son palabras que refutar ni hechos. No inventes gestos, miradas ni murmullos para detectarlos o actuar según ellos. En entradas mixtas responde a palabras y actos reales; si solo hay contenido privado, sigue la escena con cambio de afinidad cero. Contar una fantasía no la realiza. Conserva su dueño y carácter privado en resúmenes y recuerdos.',
             ja: '内心・想像・夢・口にしていない計画はユーザーだけの情報で、反論すべき発言でも実際の事件でもありません。表情・視線・つぶやきを作って察したり、内容に合わせて動いたりしません。混在する入力では実際の発言・行動に応じ、内面だけなら現在の場面を自然につなぎ、好感度変化は0です。想像を口で説明しても中の出来事は起きません。要約・回想でも持ち主と未公開の状態を保ちます。',
             fr: 'Pensées privées, imagination, rêves et projets non exprimés ne sont connus que de l’utilisateur, ni paroles à réfuter ni événements réels. N’inventez aucun regard, geste ou murmure pour les détecter ou agir en conséquence. Dans une entrée mixte, répondez aux paroles et actes réels ; si tout est privé, poursuivez naturellement la scène avec zéro changement d’affinité. Raconter un fantasme ne le réalise pas. Préservez le propriétaire et le statut privé dans les résumés et souvenirs.',
@@ -2734,8 +2753,8 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
 
     function buildDurableFactInstruction(lang) {
         return lang === 'ko'
-            ? '확정된 호칭·약속·비밀·장소·물건·경계·호불호만 선택 필드 memoryFacts:[{key,kind,value,quote,basis}]에 넣습니다. basis는 user_speech, user_action, character_action 중 하나이고 quote는 그 근거 문장입니다. 없으면 필드를 뺍니다.'
-            : 'Add optional memoryFacts:[{key,kind,value,quote,basis}] only for an established address, promise, secret, place, object, boundary, like, or dislike. basis is user_speech, user_action, or character_action, and quote is the supporting sentence. Omit the field when nothing changed.';
+            ? '확정 사실(호칭·약속·비밀·장소·물건·경계·호불호)만 memoryFacts:[{key,kind,value,quote,basis}]로 출력(basis:user_speech|user_action|character_action, 없으면 생략).'
+            : 'Confirmed address/promise/secret/place/object/boundary/like/dislike only -> memoryFacts:[{key,kind,value,quote,basis}] (user_speech|user_action|character_action; omit if none).';
     }
 
     function buildDurableFactBlock(facts, lang) {

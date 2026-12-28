@@ -2140,9 +2140,8 @@ class FreeTalkSystem {
                     ? window.buildCupidTemptationSceneCanonRule(_lang)
                     : ''
             });
-            const _durableFactInstruction = (((__oc110 = CupidFreeTalkCore.buildDurableFactInstruction) === null || __oc110 === void 0 ? void 0 : __oc110.call(CupidFreeTalkCore, _lang))) || '';
             const _durableFactBlock = (((__oc111 = CupidFreeTalkCore.buildDurableFactBlock) === null || __oc111 === void 0 ? void 0 : __oc111.call(CupidFreeTalkCore, _durableFacts, _lang))) || '';
-            const _runtimePromptPatch = `${_inWorldUserRoleBlock}${_affinityIntimacyProgressionPatch}${_relationshipAftermathBlock}${_durableFactInstruction}${_durableFactBlock}${_dataBankRecallBlock}${_postHistoryGuidance}`;
+            const _runtimePromptPatch = `${_inWorldUserRoleBlock}${_affinityIntimacyProgressionPatch}${_relationshipAftermathBlock}${_durableFactBlock}${_dataBankRecallBlock}${_postHistoryGuidance}`;
             if (_runtimePromptPatch && Array.isArray(_optimized) && (((__oc112 = _optimized[0]) === null || __oc112 === void 0 ? void 0 : __oc112.role)) === 'system') {
                 _optimized = [
                     { ..._optimized[0], content: appendFreeTalkDynamicContext(_optimized[0].content, _runtimePromptPatch) },

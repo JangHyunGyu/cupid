@@ -35,10 +35,18 @@ test('decision projection removes only shared judging instructions and preserves
         const projected = core.projectDecisionWriterMessages(original);
         assert.ok(projected[0].content.startsWith(prefix));assert.ok(projected[0].content.endsWith(tail));
         assert.equal(projected[1],original[1]);assert.ok(projected[0].content.length<original[0].content.length);
-        assert.match(projected[0].content,/transport placeholder/);assert.ok(original[0].content.includes(core.buildAffinityChangeGuidance(lang)));
+        assert.match(projected[0].content,/transport placeholder|전송용 자리표시자/);assert.ok(original[0].content.includes(core.buildAffinityChangeGuidance(lang)));
         const next=core.projectDecisionWriterMessages([{...original[0],content:original[0].content.replace('atlas tomorrow','map next week')}]);
         assert.equal(next[0].content.split('===CACHE_BOUNDARY===')[0],projected[0].content.split('===CACHE_BOUNDARY===')[0]);
     }
+    const koFull = core.projectDecisionWriterMessages([{
+        role: 'system',
+        content: `캐릭터 핵심\n${core.buildAffinityChangeGuidance('ko')}\n${core.buildExpressionAffinityGuidance('ko')}\n표정: normal, smile, angry, shy, climax, ahegao.\n===CACHE_BOUNDARY===\n현재 장면`
+    }]);
+    assert.match(koFull[0].content, /전송용 자리표시자/);
+    assert.doesNotMatch(koFull[0].content, /Affinity scoring runs after|Expression images are selected after/);
+    assert.doesNotMatch(koFull[0].content, /climax|ahegao/);
+    assert.match(koFull[0].content, /표정: "normal"\./);
 });
 const composer = require('../assets/js/modules/MessageComposerUtils.js');
 
