@@ -335,7 +335,7 @@ class FreeTalkSystem {
         const copy = {
             ko: {
                 header: '[함께 있었던 대면 대화]',
-                guard: '아래 기록은 이 캐릭터와 주인공, 다른 인물이 한자리에서 실제로 나눈 지난 대화입니다. 누가 한 말인지 구분해 기억하세요. 다른 인물의 말을 이 캐릭터의 말이나 생각으로 바꾸지 말고, 지금 장면에는 현재 함께 있는 인물만 등장시킵니다.',
+                guard: '아래 기록은 이 캐릭터와 주인공, 다른 인물이 한자리에서 실제로 나눈 지난 대화입니다. 누가 한 말인지 구분해 기억하세요. 다른 인물의 말을 이 캐릭터의 말이나 생각으로 바꾸지 말고 지금 장면에는 현재 함께 있는 인물만 등장시킵니다.',
                 player: '주인공', image: '[첨부 이미지]'
             },
             en: {
@@ -1241,7 +1241,7 @@ class FreeTalkSystem {
         const lied = (((__oc44 = (__oc43 = this.stateManager).getFlag) === null || __oc44 === void 0 ? void 0 : __oc44.call(__oc43, 'day5_lied_about_counteroffer')));
         const states = lied
             ? { ko: '알림을 보고도 별일 아니라고 다시 거짓말했다', en: 'he lied again and dismissed the notification', es: 'volvió a mentir y restó importancia a la notificación', ja: '通知を見られても、たいしたことではないと再び嘘をついた', fr: 'il a de nouveau menti en minimisant la notification', de: 'er hat erneut gelogen und die Nachricht heruntergespielt', pt: 'ele mentiu de novo e tentou minimizar a notificação', zh: '看到了通知，却又撒谎说没什么大不了' , 'zh-tw': '看到了通知，卻又撒謊說沒什麼大不了' }
-            : { ko: '숨기지 않고 어젯밤 일을 털어놓았다', en: 'he admitted what happened last night without hiding it', es: 'contó sin ocultarlo lo que ocurrió la noche anterior', ja: '昨夜のことを隠さず打ち明けた', fr: 'il a raconté sans rien cacher ce qui s’était passé la veille', de: 'er hat ohne Ausflüchte erzählt, was in der Nacht geschehen ist', pt: 'ele contou sem esconder o que aconteceu na noite anterior', zh: '毫不隐瞒地说出了昨晚的事' , 'zh-tw': '毫不隱瞞地說出了昨晚的事' };
+            : { ko: '어젯밤 일을 솔직히 털어놓았다', en: 'he admitted what happened last night without hiding it', es: 'contó sin ocultarlo lo que ocurrió la noche anterior', ja: '昨夜のことを隠さず打ち明けた', fr: 'il a raconté sans rien cacher ce qui s’était passé la veille', de: 'er hat ohne Ausflüchte erzählt, was in der Nacht geschehen ist', pt: 'ele contou sem esconder o que aconteceu na noite anterior', zh: '毫不隐瞒地说出了昨晚的事' , 'zh-tw': '毫不隱瞞地說出了昨晚的事' };
         const language = _normFTLang(lang, 'ko');
         const preceding = states[language] || states.en;
         if (((scene === null || scene === void 0 ? void 0 : scene.groupParticipants)) !== 'counteroffer_confrontation') return preceding;
@@ -1249,7 +1249,7 @@ class FreeTalkSystem {
             "ko": [
                 "3일차에 학생들에게 중복 약속이 발각됐다. 그 학생들은 이번 설명을 더 의심할 수 있다. 교직원이 그 일까지 안다고 단정하지 않는다. 이미 반영한 감점을 반복하지 않는다.",
                 "3일차에 중복 약속을 잡고 점심을 모두 나눠 먹었지만 누구를 만날지는 정리하지 않았다. 학생들의 불신에 반영하되, 함께 먹었다는 이유만으로 연애 합의나 이별을 확정하지 않는다.",
-                "기존 상대와 고백 수락이 확인되지 않았다. 학생끼리의 갈등은 약속 위반과 연락 두절에 맞추고, 연인 관계였다고 지어내지 않는다."
+                "기존 상대와 고백 수락이 확인되지 않았다. 학생끼리의 갈등은 약속 위반과 연락 두절에 맞추고 연인 관계였다고 지어내지 않는다."
             ],
             "en": [
                 "On Day 3, the students discovered overlapping date promises. Those students may be more skeptical now. Do not assume staff know that history. Do not repeat penalties already applied.",

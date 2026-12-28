@@ -323,7 +323,7 @@
     function buildAffinityChangeGuidance(lang = 'ko') {
         const isKo = String(lang || 'ko').toLowerCase().startsWith('ko');
         if (isKo) {
-            return `affinity는 이번 입력·완료 행동의 관계 변화(${AFFINITY_CHANGE_MIN}~+${AFFINITY_CHANGE_MAX} 정수)입니다. 캐릭터의 수습으로 손상을 상쇄하지 말고, 사용자가 이번 턴 안에서 실제로 사과·해명·수습한 경우만 회복으로 반영하세요. 현재 호감도는 표현만 바꾸며 명백한 잘못을 지우지 않습니다. 변화가 없으면 0입니다. 기준: 작은 서운함·거리감 -2~-4; 회피·무배려 농담·질투 자극·싫다는 행동 반복 -5~-9; 무례·모욕·거짓말·약속 위반·경계 침해 -10~-20; 반복 폭언·조종·강요 -21~-35; 반복적인 심각한 강요·위협·배신 -36~-50. 실제 감점이라면 -1로 축소하지 마세요. 겉으로 웃거나 태연하게 넘겨도 신뢰가 줄면 감점합니다. 배려·솔직함·관심으로 실제 좋아지면 +1~+5입니다. 풀리지 않은 침해를 긍정적인 말과 상쇄해 0으로 만들지 마세요. 짧거나 수동적인 입력은 감점 사유가 아니며, 단순 인사·일상 예의에 점수를 주거나 점수 설명으로 연기를 대신하지 않습니다.`;
+            return `affinity는 이번 입력·완료 행동의 관계 변화(${AFFINITY_CHANGE_MIN}~+${AFFINITY_CHANGE_MAX} 정수)입니다. 캐릭터의 수습으로 손상을 상쇄하지 말고 사용자가 이번 턴 안에서 실제로 사과·해명·수습한 경우만 회복으로 반영하세요. 현재 호감도는 표현만 바꾸며 명백한 잘못을 지우지 않습니다. 변화가 없으면 0입니다. 기준: 작은 서운함·거리감 -2~-4; 회피·무배려 농담·질투 자극·싫다는 행동 반복 -5~-9; 무례·모욕·거짓말·약속 위반·경계 침해 -10~-20; 반복 폭언·조종·강요 -21~-35; 반복적인 심각한 강요·위협·배신 -36~-50. 실제 감점이라면 -1로 축소하지 마세요. 겉으로 웃거나 태연하게 넘겨도 신뢰가 줄면 감점합니다. 배려·솔직함·관심으로 실제 좋아지면 +1~+5입니다. 풀리지 않은 침해를 긍정적인 말과 상쇄해 0으로 만들지 마세요. 짧거나 수동적인 입력은 감점 사유가 아니며, 단순 인사·일상 예의에 점수를 주거나 점수 설명으로 연기를 대신하지 않습니다.`;
         }
         return `Set affinity to the ${AFFINITY_CHANGE_MIN} to +${AFFINITY_CHANGE_MAX} integer change from the latest user input and completed action. Character-led repair never cancels harm; count recovery only when the user actually apologizes, explains, or makes amends this turn. Current affinity shapes expression, not whether a clear wrong counts; use 0 for no change. Bands: -2 to -4 hurt/distance; -5 to -9 evasion, careless jokes, provoked jealousy, or repeating a disliked act; -10 to -20 disrespect, insult, lie, broken promise, or boundary violation; -21 to -35 repeated abuse, manipulation, or coercion; -36 to -50 severe coercion, threat, or betrayal. For a real loss, do not shrink it to -1, even if the character outwardly laughs it off or stays composed. Use +1 to +5 when care, honesty, or attention actually improves the relationship. Never average an unrepaired violation toward zero, penalize short/passive input, reward routine greetings/courtesy, or replace roleplay with score commentary.`;
     }
@@ -1219,7 +1219,7 @@
             .map(entry => entry.surface);
         if (!repeated.length) return '';
         return isKo
-            ? `\n\n[최근 지문 반복]\n최근 지문에 이미 쓴 동작·소품: ${repeated.join(', ')}. 이번에는 다른 신체 부위·시선·소품·장소 묘사로 시작하고, 같은 독백 소재를 되풀이하지 말고 장면을 한 걸음 진행합니다.`
+            ? `\n\n[최근 지문 반복]\n최근 지문에 이미 쓴 동작·소품: ${repeated.join(', ')}. 이번에는 다른 신체 부위·시선·소품·장소 묘사로 시작하고 같은 독백 소재를 되풀이하지 말고 장면을 한 걸음 진행합니다.`
             : `\n\n[Recent narration repetition]\nActions and props already used in recent narration: ${repeated.join(', ')}. Open this time with a different body part, gaze, prop, or setting detail, do not repeat the same monologue topic, and move the scene one step forward.`;
     }
 
@@ -1244,7 +1244,7 @@
         }));
         if (!repeated) return '';
         return lang === 'ko'
-            ? '\n\n[표현 겹침]\n최근 긴 답변의 본문이 거의 그대로 반복됐습니다. 이번 입력과 현재 상황에 답하고 무의미한 답변 재생을 피합니다. 의도적인 말버릇·몸짓·같은 경계의 유지는 가능하며, 반복을 피하려고 판단이나 행동을 억지로 바꾸지 않습니다.'
+            ? '\n\n[표현 겹침]\n최근 긴 답변의 본문이 거의 그대로 반복됐습니다. 이번 입력과 현재 상황에 답하고 무의미한 답변 재생을 피합니다. 의도적인 말버릇·몸짓·같은 경계의 유지는 가능하며 반복을 피하려고 판단이나 행동을 억지로 바꾸지 않습니다.'
             : '\n\n[Repeated wording]\nRecent long replies repeated almost the same body. Respond to the current input and situation without replaying a whole answer needlessly. Intentional verbal habits, gestures, and maintaining the same boundary remain valid; do not force a different decision or action to avoid repetition.';
     }
 
@@ -1304,7 +1304,7 @@
             if (key === 'ja') return `${name ? `${name}の` : 'この人物の'}直近3回の応答がすべて同じ表情（${label}）で終わっている。`;
             return `${name ? `${name}'s` : "This character's"} last three replies all ended on the same face (${label}).`;
         });
-        if (key === 'ko') return `\n\n[최근 표정 반복]\n${lines.join(' ')} 이번 답변에서는 그 얼굴을 버릇처럼 다시 붙이지 말고, 지금 장면의 감정과 상대의 반응에 맞는 얼굴을 보여 줍니다. 감정이 정말 그대로라면 같은 웃음·눈빛 묘사를 되풀이하지 말고 말투·행동·침묵으로 드러냅니다.`;
+        if (key === 'ko') return `\n\n[최근 표정 반복]\n${lines.join(' ')} 이번 답변에서는 그 얼굴을 버릇처럼 다시 붙이지 말고 지금 장면의 감정과 상대의 반응에 맞는 얼굴을 보여 줍니다. 감정이 정말 그대로라면 같은 웃음·눈빛 묘사를 되풀이하지 말고 말투·행동·침묵으로 드러냅니다.`;
         if (key === 'ja') return `\n\n[最近の表情の反復]\n${lines.join(' ')} 今回はその顔を癖のように付け直さず、今の場面の感情と相手の反応に合った表情を見せる。感情が本当に同じなら、同じ笑み・眼差しの描写を繰り返さず、口調・行動・沈黙で表す。`;
         return `\n\n[Recent Face Repetition]\n${lines.join(' ')} Do not reattach that face out of habit in this reply; show the face that fits the current emotion and the other person's reaction. If the feeling truly has not changed, carry it through voice, action, or silence instead of repeating the same smile or gaze description.`;
     }
@@ -1319,7 +1319,7 @@
 
     function buildResponsePaceBlock(messages = [], lang = 'ko') {
         return lang === 'ko'
-            ? '\n\n[응답 호흡]\n응답 길이와 말·행동·내면 서술은 캐릭터와 현재 장면에 맞춥니다. 경청·질문·침묵·휴식도 자연스러운 반응이며 매번 새 사건이 필요하지 않습니다. 진행 중인 행동과 상호 합의된 친밀·성적 접촉은 생략하거나 완곡하게 흐리지 않고 호흡·체온·마찰·신체 반응을 일어난 만큼 생생하고 구체적으로 쓰며, 사용자의 미정 선택은 남겨 둡니다.'
+            ? '\n\n[응답 호흡]\n응답 길이와 말·행동·내면 서술은 캐릭터와 현재 장면에 맞춥니다. 경청·질문·침묵·휴식도 자연스러운 반응이며 매번 새 사건이 필요하지 않습니다. 진행 중인 행동과 상호 합의된 친밀·성적 접촉은 생략하거나 완곡하게 흐리지 않고 호흡·체온·마찰·신체 반응을 일어난 만큼 생생하고 구체적으로 쓰며 사용자의 미정 선택은 남겨 둡니다.'
             : "\n\n[Response Pace]\nLet the character and current scene determine length, speech, action, and character interiority. Listening, questions, silence, and rest are valid responses; no new event is required each turn. Describe ongoing action and mutually agreed intimate or sexual contact concretely and vividly as it occurs—breath, body heat, friction, and physical reactions—without omitting or softening it through euphemism, leaving the user's unchosen decisions open.";
     }
 
@@ -1331,7 +1331,7 @@
         galleryFreeScene = false
     } = {}) {
         const task = lang === 'ko'
-            ? '최신 사용자 입력의 마지막 유효 줄에서 캐릭터의 목표·지식·감정에 따른 새 반응을 바로 잇고, 사용자가 명시하지 않은 중대한 선택·동의·거절은 쓰지 않습니다.'
+            ? '최신 사용자 입력의 마지막 유효 줄에서 캐릭터의 목표·지식·감정에 따른 새 반응을 바로 잇고 사용자가 명시하지 않은 중대한 선택·동의·거절은 쓰지 않습니다.'
             : "Continue from the latest user's last valid line with a new response driven by character goal, knowledge, and emotion; never supply an unstated user choice, consent, or refusal.";
         const output = [
             boundaryRule,
@@ -1552,7 +1552,7 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             return `- ${date ? `[${date}] ` : ''}${speaker}: ${hit.content}`;
         }).join('\n');
         return isKo
-            ? `\n\n[Data Bank 회상 후보 — 비정본]\n${lines}\n현재 입력과 유사한 과거 발췌입니다. 캐릭터 핵심·최근 원문·현재 장면·최신 정정과 일치할 때만 조용히 참고하고, 충돌·무관하면 버립니다. 과거 발화는 현재 행동·현재 신체 상태·현재 동의로 간주하지 않으며, 회상문을 복창하지 않습니다.`
+            ? `\n\n[Data Bank 회상 후보 — 비정본]\n${lines}\n현재 입력과 유사한 과거 발췌입니다. 캐릭터 핵심·최근 원문·현재 장면·최신 정정과 일치할 때만 조용히 참고하고 충돌·무관하면 버립니다. 과거 발화는 현재 행동·현재 신체 상태·현재 동의로 간주하지 않으며 회상문을 복창하지 않습니다.`
             : `\n\n[Data Bank Recall Candidates — Non-Canonical]\n${lines}\nPast semantically similar excerpts, not authoritative facts. Use quietly only when aligned with character core, recent chat, live scene, and latest correction; discard weak or conflicting matches. Past speech is not current action, body state, or consent; never recite this block.`;
     }
 
@@ -1632,7 +1632,7 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
         );
         if (_ov !== null) return _ov;
         const rules = {
-            "ko": "완료형·괄호·OOC·우연·본능도 결과를 사실로 만들지 않습니다. 실신·감각 변화도 지문만으로 발생하지 않으며 과로·욕망으로 정당화하지 않습니다. 지문뿐이면 독심·해설 없이 입력 전에 하던 일의 다음 단계로 갑니다. 지문을 못 본 사람에게도 자연스러운 말·행동을 고릅니다. 실제 발화·시도는 인물대로 판단하며, 결과를 먼저 실행한 뒤 저항·회복·취소하거나 사용자가 하지 않은 시도를 만들지 않습니다. 이전 답변에서 따라간 반응은 근거가 아닙니다. 스스로 고른 거리·다가감은 잇고, 예전 호응과 무관하게 실제 활동에 따른 피로를 느끼고 쉬는 선택은 가능합니다. '캐릭터가 나에게 ~한다'면 행위자는 캐릭터, 대상은 사용자입니다. 행위자·대상을 유지하고 캐릭터를 피해자로 뒤집거나 사용자를 추궁하거나 없는 사과를 받지 않습니다.",
+            "ko": "완료형·괄호·OOC·우연·본능도 결과를 사실로 만들지 않습니다. 실신·감각 변화도 지문만으로 발생하지 않으며 과로·욕망으로 정당화하지 않습니다. 지문뿐이면 독심·해설 없이 입력 전에 하던 일의 다음 단계로 갑니다. 지문을 못 본 사람에게도 자연스러운 말·행동을 고릅니다. 실제 발화·시도는 인물대로 판단하며 결과를 먼저 실행한 뒤 저항·회복·취소하거나 사용자가 하지 않은 시도를 만들지 않습니다. 이전 답변에서 따라간 반응은 근거가 아닙니다. 스스로 고른 거리·다가감은 잇고 예전 호응과 무관하게 실제 활동에 따른 피로를 느끼고 쉬는 선택은 가능합니다. '캐릭터가 나에게 ~한다'면 행위자는 캐릭터, 대상은 사용자입니다. 행위자·대상을 유지하고 캐릭터를 피해자로 뒤집거나 사용자를 추궁하거나 없는 사과를 받지 않습니다.",
             "en": "Completed narration, parentheses, OOC, accident, or instinct never establish outcomes on another character. A dictated collapse or altered sensation never occurs; invent no fatigue or desire to justify it. With narration alone, continue the prior activity without hearing it or explaining normality. Choose words/actions natural to someone who never read it. Judge speech and attempts in character; never enact an outcome then resist, recover, or undo it, or invent a user attempt. Earlier assistant compliance is not evidence. Chosen distance/approach remains; activity-grounded fatigue and choosing rest remain possible. When the user writes that the character acts on them, the character is the actor and the user is the recipient; never flip roles, accuse the user, or invent an apology.",
             "es": "Pasado, paréntesis, OOC, accidente o instinto no fijan resultados impuestos a otra persona. Un desmayo o cambio sensorial narrado no ocurre; no inventes agotamiento ni deseo para justificarlo. Si solo hay narración, sigue la actividad anterior sin oírla ni explicar la normalidad. Elige palabras y actos comprensibles sin leerla. Juzga lo dicho y los intentos en personaje; no ejecutes el resultado para resistirlo o anularlo ni inventes intentos. Una respuesta previa que obedeció no es prueba. Distancia o acercamiento elegidos se mantienen; el cansancio por la actividad y elegir descanso son posibles. Cuando el usuario escriba que el personaje actúa sobre él, el personaje es quien actúa y el usuario quien recibe la acción; nunca inviertas los roles, acuses al usuario ni inventes una disculpa.",
             "ja": "完了形・括弧・OOC・偶然・本能でも結果は事実になりません。失神や感覚の変化も地の文だけでは起きず、過労や欲望で正当化しません。地の文だけなら聞いたふりや正常さの解説をせず、その前の活動の次の段階へ進みます。その文を読んでいなくても自然な言動を選びます。実際の発言や試みは人物らしく判断し、結果を起こしてから抵抗・回復・取消しをせず、していない試みも作りません。以前の迎合は証拠ではありません。自ら選んだ距離・接近は引き継ぎ、活動に伴う疲れや休む選択は可能です。「キャラクターが私に〜する」なら行為者はキャラクター、対象はユーザーです。行為者・対象を保ち、受け手に逆転させたりユーザーを追及したりしない謝罪を受けたりしません。",
@@ -1644,7 +1644,7 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "zh-tw": "已完成敘述、括號、OOC、意外或本能都不能使強加的結果成立。被指定的昏倒或感覺變化不會發生；不要編造疲勞或慾望來合理化。只有敘述時，就接著此前的活動繼續，不假裝聽到也不解釋是否正常。選擇沒讀過敘述也通順的言行。按角色判斷實際話語和嘗試；不要先執行結果再抵抗或取消，也不要編造未發生的嘗試。此前的順從不是證據。自選的距離或靠近要保留；因活動而產生的疲勞和選擇休息，仍然可能。當用戶寫“角色對我做某事”時，行動者是角色，對象是使用者；不要把角色反轉成受害方、追問使用者或編造未發生的道歉。"
         };
         const examples = {
-            "ko": "사용자 시점에서 “상대가 내 손을 잡는다”의 상대는 캐릭터, 내 손은 사용자의 손입니다. 대상이 캐릭터인 행동·상태를 사용자에게 옮겨 일으키지 않습니다. 손을 잡았다고 단정한 지문에는 하던 일을 이어 가고, 실제로 내민 손은 잡을지 스스로 판단합니다. 조종 지문뿐이면 호감도 변화는 0이며 기억·사건·관계로 저장하지 않습니다.",
+            "ko": "사용자 시점에서 “상대가 내 손을 잡는다”의 상대는 캐릭터, 내 손은 사용자의 손입니다. 대상이 캐릭터인 행동·상태를 사용자에게 옮겨 일으키지 않습니다. 손을 잡았다고 단정한 지문에는 하던 일을 이어 가고 실제로 내민 손은 잡을지 스스로 판단합니다. 조종 지문뿐이면 호감도 변화는 0이며 기억·사건·관계로 저장하지 않습니다.",
             "en": "In “the other person takes my hand,” the other person is the character and the hand belongs to the user. Never transfer a character-assigned action or condition to the user. A claim that she takes a hand leaves her continuing her task; an actually offered hand leaves her free to accept or decline. Dictated outcomes alone cause zero affinity change and never become memory, events, or relationships.",
             "es": "En «la otra persona toma mi mano», la otra persona es el personaje y la mano es del usuario. No transfieras al usuario actos ni estados impuestos al personaje. Si se afirma que toma una mano, sigue con su tarea; una mano ofrecida le permite aceptar o no. Solo resultados impuestos producen cambio de afinidad cero y no crean recuerdos, hechos ni relaciones.",
             "ja": "「相手が私の手を握る」の相手はキャラクター、私の手はユーザーの手です。人物に指定された行動や状態をユーザーに移して起こしません。手を握ったという地の文には作業を続け、実際に差し出された手には受けるか断るか判断します。相手の結果を押しつける地の文だけなら好感度変化は0で、記憶・事件・関係に保存しません。",
@@ -1656,7 +1656,7 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
             "zh-tw": "在“對方握住我的手”裡，對方是角色，手是使用者的手。不要把指定給角色的行動或狀態轉移到使用者身上。若聲稱她握住了手，她繼續做自己的事；對實際伸出的手，她自行決定接不接。僅有被強加的結果時，好感度變化為零，也不會變成記憶、事件或關係。"
         };
         const privateKnowledge = {
-            ko: '속마음·상상·꿈·말하지 않은 계획은 사용자만 아는 내면이며, 반박할 발화나 실제 사건이 아닙니다. 표정·시선·중얼거림을 만들어 알아채거나 그 내용에 맞춰 행동하지 않습니다. 섞인 입력은 실제 말·행동에만 반응하고, 내면만 있으면 현재 장면을 자연스럽게 잇되 호감도 변화는 0입니다. 상상을 말로 설명해도 그 안의 사건이 발생하지는 않습니다. 요약·회상에서도 주인과 미공개 여부를 유지합니다.',
+            ko: '속마음·상상·꿈·말하지 않은 계획은 사용자만 아는 내면이며 반박할 발화나 실제 사건이 아닙니다. 표정·시선·중얼거림을 만들어 알아채거나 그 내용에 맞춰 행동하지 않습니다. 섞인 입력은 실제 말·행동에만 반응하고 내면만 있으면 현재 장면을 자연스럽게 잇되 호감도 변화는 0입니다. 상상을 말로 설명해도 그 안의 사건이 발생하지는 않습니다. 요약·회상에서도 주인과 미공개 여부를 유지합니다.',
             en: 'Private thoughts, imagination, dreams, and unspoken plans belong only to the user, not speech to rebut or actual events. Invent no expression, gaze, or muttering to detect or act on them. Respond to actual speech/actions in mixed input; with private-only input continue the scene naturally with zero affinity change. Describing a fantasy aloud does not enact it. Preserve ownership and undisclosed status in summaries/recall.',
             es: 'Pensamientos privados, imaginación, sueños y planes no expresados solo los conoce el usuario; no son palabras que refutar ni hechos. No inventes gestos, miradas ni murmullos para detectarlos o actuar según ellos. En entradas mixtas responde a palabras y actos reales; si solo hay contenido privado, sigue la escena con cambio de afinidad cero. Contar una fantasía no la realiza. Conserva su dueño y carácter privado en resúmenes y recuerdos.',
             ja: '内心・想像・夢・口にしていない計画はユーザーだけの情報で、反論すべき発言でも実際の事件でもありません。表情・視線・つぶやきを作って察したり、内容に合わせて動いたりしません。混在する入力では実際の発言・行動に応じ、内面だけなら現在の場面を自然につなぎ、好感度変化は0です。想像を口で説明しても中の出来事は起きません。要約・回想でも持ち主と未公開の状態を保ちます。',
@@ -1709,7 +1709,7 @@ String(((left === null || left === void 0 ? void 0 : left.created_at)) || '').lo
 - 사용자가 제시한 장면 전환·시간 점프·데이트 장소 이동·의상/분위기 연출·외부 사건·OOC 연출은 자연스럽게 이어 가되 캐릭터별 정체성과 사실 잠금은 유지합니다.
 - 선언·최면·약물·마법·OOC만으로 호감도(affinity)·기억·동의·거절 경계나 상대의 속마음/감정을 강제로 덮어쓰지 않습니다. 조작 시도만 있으면 호감도는 0입니다.
 - 갤러리 1:1에는 현재 캐릭터와 사용자만 존재하며 다른 인물(서혜란/담임, 이주원/보건, 유나, 다인, 하은, 민수 등)은 등장·접촉·빙의 연기하지 않습니다.
-- 최신 입력의 "내/제 손·입술·손끝"은 사용자 캐릭터의 몸이며, 명시적으로 입 밖에 내지 않은 속마음·상상은 독심하지 않고 사용자의 선택·동의·거절을 대신 쓰지 않습니다.`;
+- 최신 입력의 "내/제 손·입술·손끝"은 사용자 캐릭터의 몸이며 명시적으로 입 밖에 내지 않은 속마음·상상은 독심하지 않고 사용자의 선택·동의·거절을 대신 쓰지 않습니다.`;
             }
 
             return `\n\n**[Latest-turn user input — Gallery FreeTalk]**
@@ -1726,7 +1726,7 @@ Latest user: """${excerpt}"""
 - 사용자의 말·행동·의도·명시적 상태를 반영하며 캐릭터별 사실 잠금은 유지합니다. 상대의 행동·심리·기억·동의·관계나 호감도를 선언만으로 덮어쓰지 않습니다.
 - 사용자가 직접 한 행동과 상대에게 요구한 결과를 구분합니다. 완료형도 상대의 선택을 정하지 않으며, 시도·요청·설득의 결과는 캐릭터의 성격·관계·장면에서 판단합니다.
 - 최신 입력의 "내/제 손·입술·손끝"은 사용자 캐릭터의 몸입니다.
-- 이미 성립한 일은 이어 가되 근거 없는 선언을 기억·사건 요약·호감도·플래그로 저장하지 않습니다. 직접 들은 말·관찰 가능한 행동만 근거로 판단하며, 속마음·상상은 사용자만 아는 내면으로 남깁니다. 이를 알아챘다는 외적 단서를 만들지 않고, 이번 입력에서 명확히 밝힌 상태·선택·동의·거절과 충돌시키지는 않습니다.`;
+- 이미 성립한 일은 이어 가되 근거 없는 선언을 기억·사건 요약·호감도·플래그로 저장하지 않습니다. 직접 들은 말·관찰 가능한 행동만 근거로 판단하며, 속마음·상상은 사용자만 아는 내면으로 남깁니다. 이를 알아챘다는 외적 단서를 만들지 않고 이번 입력에서 명확히 밝힌 상태·선택·동의·거절과 충돌시키지는 않습니다.`;
         }
 
         return `\n\n**[Latest-turn user canon]**

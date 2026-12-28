@@ -580,7 +580,7 @@ typeof value === 'string' ? value : ((value === null || value === void 0 ? void 
                 'zh-tw': '同時站在每一扇門前的代價，只剩下空位與沉默作為最坦誠的回答。'
             },
             unresolved: {
-                ko: '끝내 정하지 못한 대답이 봉투에 담긴 채 세 이름 위에 긴 여백으로 남았다.',
+                ko: '끝내 정하지 못한 대답이 봉투에 담긴 채 세 이름 앞에 빈칸으로 남았다.',
                 en: 'Left sealed without an answer, three names lingered across an unfinished page.',
                 ja: '決めきれない答えは封をされたまま、三つの名前のうえに長い余白を残した。',
                 es: 'Sin una respuesta elegida, tres nombres dejaron un largo silencio sobre la página.',

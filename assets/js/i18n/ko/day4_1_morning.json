@@ -314,7 +314,7 @@
   },
   "hidden_nurse_d4_morning_7": {
     "name": "{name}",
-    "text": "*선생님이 지난 상담 때 꼼꼼히 적어 둔 체크리스트를 하나씩 짚어 내려간다.*"
+    "text": "*선생님이 지난 상담 때 꼼꼼히 적어 둔 점검표를 볼펜 끝으로 하나씩 가리키며 확인한다.*"
   },
   "hidden_nurse_d4_morning_8": {},
   "hidden_nurse_d4_morning_9": {},
@@ -601,7 +601,7 @@
   },
   "day4_haeun_concern_seoyeon_escalation": {
     "name": "서연",
-    "text": "*서류철을 고쳐 안고 나를 본다.* 피하지 않고 먼저 물어보겠다니 다행이야. 하은이가 불편했다니까 양쪽 얘기 다 들어 봐야겠어."
+    "text": "*서류철을 고쳐 안고 나를 본다.* 미루지 않고 먼저 물어보겠다니 다행이야. 하은이가 불편했다니까 양쪽 얘기 다 들어 봐야겠어."
   },
   "day4_haeun_concern_seoyeon_escalation_delay": {
     "name": "서연",
@@ -691,7 +691,7 @@
   },
   "day4_haeun_concern_teacher_escalation": {
     "name": "담임선생님",
-    "text": "*진지한 얼굴로 나를 똑바로 본다.* 네 뜻과 다르게 전달됐을 수도 있겠지만 하은이가 왜 불편했는지는 같이 짚어 봐야 해. 바로 얘기해 보겠다니 다행이다."
+    "text": "*진지한 얼굴로 나를 똑바로 본다.* 네 뜻과 다르게 들렸을 수도 있겠지만 하은이가 왜 불편했는지는 같이 이야기해 봐야 해. 바로 얘기해 보겠다니 다행이다."
   },
   "day4_haeun_concern_teacher_escalation_delay": {
     "name": "담임선생님",

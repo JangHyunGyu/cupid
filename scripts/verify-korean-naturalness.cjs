@@ -11,7 +11,8 @@ const highConfidencePatterns = [
     ['기계적인 요약·결론 문구', /결론적으로|요약하면|정리하자면|종합하면/u],
     ['과장되거나 보고서 같은 문구', /시사하는 바|주목할 만|매우 중요/u],
     ['번역투 문장 틀', /에 있어서|되어진|할 수 있을 것으로 보인다|라는 점에서/u],
-    ['부자연스러운 띄어쓰기', /새게임|30초만에|확인해보세요/u]
+    ['부자연스러운 띄어쓰기', /새게임|30초만에|확인해보세요/u],
+    ['어색한 표현·오타·이중 조사', /먼저 말하라는 용기|티키타카|앞으로의|다는 점을 알아 두세요/u]
 ];
 const connectiveComma = /(?:고|며|지만|면서|아서|어서|는데),/u;
 
@@ -73,6 +74,8 @@ const productionSources = [
     'index.html',
     'game.html',
     'gallery.html',
+    'llms-full.txt',
+    'manifest.json',
     'seo/_generate.js'
 ];
 

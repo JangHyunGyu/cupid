@@ -253,7 +253,7 @@
                 .split('{characterName}').join(characterName || (String(lang || 'ko').toLowerCase().startsWith('ko') ? '상대' : 'the character'));
         }
         if (String(lang || 'ko').toLowerCase().startsWith('ko')) {
-            return `\n\n[오늘 외출]\n장소: ${name}\n${hint}\n- 이 장소의 물건·소리·동선만 쓰고, 다른 장소로 갑자기 옮기지 마세요.\n- ${characterName || '상대'}의 말투와 거리를 유지하세요.${birthday ? `\n- 오늘은 ${characterName || '상대'}의 생일입니다. 파티나 큰 이벤트로 키우지 말고, 그 사람이 받을 법한 작은 표시만 하세요.` : ''}`;
+            return `\n\n[오늘 외출]\n장소: ${name}\n${hint}\n- 이 장소의 물건·소리·동선만 쓰고 다른 장소로 갑자기 옮기지 마세요.\n- ${characterName || '상대'}의 말투와 거리를 유지하세요.${birthday ? `\n- 오늘은 ${characterName || '상대'}의 생일입니다. 파티나 큰 이벤트로 키우지 말고 그 사람이 받을 법한 작은 표시만 하세요.` : ''}`;
         }
         return `\n\n[Today's outing]\nPlace: ${name}\n${hint}\n- Keep the scene in this place; do not jump elsewhere.\n- Stay in ${characterName || 'the character'}'s voice and distance.${birthday ? `\n- Today is ${characterName ? `${characterName}'s` : 'their'} birthday. Keep it small and in character; no elaborate party scene.` : ''}`;
     }
