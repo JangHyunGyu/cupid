@@ -691,37 +691,42 @@ test('all twelve +8 acceptances retain the incident ending even at 100 affinity'
     }
 });
 
-test('rival temptation scenes use ordinary night backgrounds and temptation CGs are retired', () => {
+test('rival temptation CG rewards appear only after accepting the rival offer', () => {
     const acceptanceScenes = {
-        wall_seo_glimpse_4: { bg: 'gym.png', char: 'dain_flushed.png', variant: 'lights-off' },
-        wall_seo_yuna_tempt_accept: { bg: 'yuna_hideout.png', char: 'yuna_flushed.png' },
-        wall_dain_glimpse_4: { bg: 'yuna_hideout.png', char: 'yuna_flushed.png' },
-        wall_dain_seo_tempt_accept: { bg: 'top_school.png', char: 'seyoun_flushed.png' },
-        wall_yuna_glimpse_4: { bg: 'top_school.png', char: 'seyoun_flushed.png' },
-        wall_yuna_dain_tempt_accept: { bg: 'gym.png', char: 'dain_flushed.png', variant: 'lights-off' },
-        day4_adult_counteroffer_accept_seoyeon: { bg: 'top_school.png', char: 'seyoun_flushed.png' },
-        day4_adult_counteroffer_accept_dain: { bg: 'gym.png', char: 'dain_flushed.png', variant: 'lights-off' },
-        day4_adult_counteroffer_accept_yuna: { bg: 'yuna_hideout.png', char: 'yuna_flushed.png' }
+        wall_seo_glimpse_4: 'event_temptation_dain',
+        wall_seo_yuna_tempt_accept: 'event_temptation_yuna',
+        wall_dain_glimpse_4: 'event_temptation_yuna',
+        wall_dain_seo_tempt_accept: 'event_temptation_seoyeon',
+        wall_yuna_glimpse_4: 'event_temptation_seoyeon',
+        wall_yuna_dain_tempt_accept: 'event_temptation_dain',
+        day4_adult_counteroffer_accept_seoyeon: 'event_temptation_seoyeon',
+        day4_adult_counteroffer_accept_dain: 'event_temptation_dain',
+        day4_adult_counteroffer_accept_yuna: 'event_temptation_yuna'
     };
-    const retiredTemptationIds = ['event_temptation_seoyeon', 'event_temptation_yuna', 'event_temptation_dain'];
+    const temptationCgIds = new Set(Object.values(acceptanceScenes));
+    const actualUses = [];
+
     for (const [sceneId, scene] of Object.entries(scenes)) {
-        assert.doesNotMatch(scene.background || '', /event_temptation_/, `${sceneId} must not reference retired temptation CG`);
+        const cgId = path.basename(scene.background || '', path.extname(scene.background || ''));
+        if (temptationCgIds.has(cgId) && scene.type !== 'free_talk') actualUses.push(sceneId);
     }
+
     const gdSource = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'gallery-data.js'), 'utf8');
     const gdCtx = { window: {} };
     vm.runInNewContext(gdSource, gdCtx, { filename: 'gallery-data.js' });
     const configSource = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'modules', 'config.js'), 'utf8');
     const registeredIds = vm.runInNewContext(configSource.match(/const REGISTERED_CG_IDS = new Set\(\[[\s\S]*?\]\);/)[0] + '\n[...REGISTERED_CG_IDS]');
-    for (const cgId of retiredTemptationIds) {
-        assert.equal(gdCtx.window.GalleryData.RETIRED_CG_IDS.includes(cgId), true, `${cgId} must be retired`);
-        assert.equal(gdCtx.window.GalleryData.getAllCGIds().has(cgId), false, `${cgId} must not appear in gallery`);
-        assert.equal(registeredIds.includes(cgId), false, `${cgId} must not be in REGISTERED_CG_IDS`);
+    for (const cgId of temptationCgIds) {
+        assert.equal(gdCtx.window.GalleryData.RETIRED_CG_IDS.includes(cgId), false, `${cgId} must not be retired`);
+        assert.equal(gdCtx.window.GalleryData.getAllCGIds().has(cgId), true, `${cgId} must appear in gallery`);
+        assert.equal(registeredIds.includes(cgId), true, `${cgId} must be in REGISTERED_CG_IDS`);
     }
 
-    for (const [sceneId, expected] of Object.entries(acceptanceScenes)) {
-        assert.equal(scenes[sceneId].background, `assets/images/background/${expected.bg}`);
-        assert.equal(scenes[sceneId].character, `assets/images/characters/${expected.char}`, `${sceneId} must show standing flushed sprite`);
-        if (expected.variant) assert.equal(scenes[sceneId].backgroundVariant, expected.variant);
+    assert.deepEqual(actualUses.sort(), Object.keys(acceptanceScenes).sort());
+    for (const [sceneId, cgId] of Object.entries(acceptanceScenes)) {
+        assert.equal(scenes[sceneId].background, `assets/images/background/${cgId}.png`);
+        assert.equal(scenes[sceneId].character, null, `${sceneId} must display the CG without a sprite overlay`);
+        assert.equal(scenes[sceneId].backgroundVariant, undefined, `${sceneId} CG must not apply a lights-off filter`);
 
         const incomingChoices = Object.values(scenes)
             .flatMap(scene => scene.choices || [])
@@ -812,27 +817,19 @@ test('accepted temptations damage trust in two causal stages when the lead sees 
     assert.equal(rankedRivals.includes('Nurse'), false);
 });
 
-test('bittersweet CGs are localized in every gallery and temptation CGs are retired', () => {
+test('new temptation and bittersweet CGs are registered and localized in every gallery', () => {
     const source = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'gallery-data.js'), 'utf8');
     const context = { window: {} };
     vm.runInNewContext(source, context, { filename: 'gallery-data.js' });
-    const retiredIds = [
+    const cgIds = [
         'event_temptation_seoyeon',
         'event_temptation_yuna',
-        'event_temptation_dain'
-    ];
-    const cgIds = [
+        'event_temptation_dain',
         'ending_bittersweet_teacher',
         'ending_bittersweet_nurse'
     ];
 
-    for (const cgId of retiredIds) {
-        assert.equal(context.window.GalleryData.RETIRED_CG_IDS.includes(cgId), true, `${cgId} must be in RETIRED_CG_IDS`);
-    }
     for (const locale of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw']) {
-        for (const cgId of retiredIds) {
-            assert.equal(Boolean(context.window.GalleryData.getCG(locale, cgId)), false, `${locale}:${cgId} must be hidden from gallery`);
-        }
         for (const cgId of cgIds) {
             const entry = context.window.GalleryData.getCG(locale, cgId);
             assert.ok(entry, `${locale}:${cgId} must be present in the gallery`);
@@ -1502,12 +1499,15 @@ test('every eligible day-four route shows the accepted rival CG at any affinity 
                     const displayedCGs = [...visited]
                         .map(sceneId => scenes[sceneId])
                         .filter(scene => scene.type !== 'free_talk' && /\/event_temptation_/.test(scene.background || ''));
-                    assert.equal(displayedCGs.length, 0, `${label}: retired temptation CG must not appear`);
-                    const rivalTalkId = `day4_temptation_${rival.toLowerCase()}_freetalk`;
-                    const rivalBg = { seoyeon: 'top_school.png', yuna: 'yuna_hideout.png', dain: 'gym.png' }[rival.toLowerCase()];
-                    assert.ok(visited.has(rivalTalkId), label);
-                    assert.equal(scenes[rivalTalkId].background, `assets/images/background/${rivalBg}`, label);
-                    assert.ok(copy[rivalTalkId]?.text?.trim(), `${label}: missing localized interlude scene`);
+                    assert.equal(displayedCGs.length, 1, `${label}: acceptance must show exactly one rival CG`);
+                    assert.equal(displayedCGs[0].background,
+                        `assets/images/background/event_temptation_${rival.toLowerCase()}.png`, label);
+                    assert.ok(visited.has(`day4_temptation_${rival.toLowerCase()}_freetalk`), label);
+                    for (const sceneId of visited) {
+                        if (/\/event_temptation_/.test(scenes[sceneId].background || '')) {
+                            assert.ok(copy[sceneId]?.text?.trim(), `${label}: missing localized CG scene`);
+                        }
+                    }
                     const group = renderer._applyI18n(scenes[id], id);
                     assert.equal(group.type, 'group_free_talk', label);
                     assert.equal(group.groupParticipants, 'counteroffer_confrontation', label);

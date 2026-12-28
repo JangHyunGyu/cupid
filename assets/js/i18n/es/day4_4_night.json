@@ -71,15 +71,15 @@
     },
     "day4_adult_counteroffer_accept_seoyeon": {
         "name": "Seoyeon",
-        "text": "*En cuanto se cierra la puerta metálica, Seoyeon tira de mi muñeca contra su pecho. Por entre los botones desabrochados de la blusa, su aliento caliente me quema la mano. Vibra el celular en el bolsillo, pero no me suelta.* No te vayas a ningún lado, quédate así. ¿Sientes cómo late mi corazón?"
+        "text": "*En cuanto se cierra la puerta metálica, Seoyeon se acerca, sujeta mi brazo y mi muñeca, y apoya mi palma en su mejilla encendida. El móvil vibra en el banco, pero ella mantiene sus manos sobre la mía sin soltarme.* No te vayas a ningún lado, quédate así. ¿Sientes cuánto me tiembla la mano?"
     },
     "day4_adult_counteroffer_accept_dain": {
         "name": "Dain",
-        "text": "*Aunque el móvil dejado en el suelo del gimnasio no deja de sonar, Dain no aparta la vista de mis ojos. Al siguiente aviso, jadea, me rodea el cuello con los brazos y desliza mi mano dentro de su uniforme húmedo de sudor.* Esta noche no quiero dejarte ir a ningún lado. Voy a hacer que sientas cada respiro y todo mi calor con tus propias manos."
+        "text": "*El balón de voleibol rueda por el suelo. Aunque el móvil en el banco del gimnasio no deja de sonar, Dain no aparta la vista de mis ojos. Al siguiente aviso, respira hondo y extiende ambos brazos hacia mis hombros para acercarme.* Esta noche no quiero dejarte ir a ningún lado. Estando tan cerca, ¿de verdad puedes irte?"
     },
     "day4_adult_counteroffer_accept_yuna": {
         "name": "Yuna",
-        "text": "*Yuna se pega a mí apoyándose en la estantería, deja caer la chaqueta y baja el cuello de la prenda. Sus ojos rojos me miran fijos sobre su hombro blanco y el tatuaje oscuro. El teléfono vuelve a vibrar.* Hoy no quiero ni una tela entre nosotros. Quédate esta noche solo conmigo."
+        "text": "*Yuna se acerca apoyando una mano en la estantería para impedir que retroceda. Con la otra sujeta mi muñeca y me mira fija con sus ojos rojos. El teléfono vuelve a vibrar en el escritorio.* Esta noche no dejaré que nadie se interponga entre nosotros. Hoy solo quiero estar contigo."
     },
     "day4_adult_night_regret_target_branch": {},
     "day4_adult_night_regret_teacher": {
@@ -324,7 +324,7 @@
     },
     "wall_seo_glimpse_4": {
         "name": "Dain",
-        "text": "*La puerta del gimnasio oscuro se cierra y, sobre el banco, el móvil no deja de sonar con mensajes de Seoyeon. Apenas los oye, Dain me clava la mirada, agarra la parte delantera de su uniforme empapado en sudor y tira de mi mano.* Sé que alguien te espera allá, pero hoy fui yo quien te atrapó primero. No te quedes solo en palabras y compruébalo con tus propias manos. *Dain guía mi muñeca bajo el uniforme, sobre su piel ardiente.*"
+        "text": "*La puerta del gimnasio oscuro se cierra y, sobre el banco, el móvil no deja de sonar con mensajes de Seoyeon. Apenas los oye, Dain deja caer el balón y extiende ambos brazos hacia mis hombros para acercarme.* Sé que alguien te espera allá, pero hoy fui yo quien te atrapó primero. No te quedes solo en palabras y abrázame."
     },
     "wall_seo_yuna_tempt_1": {
         "name": "Yuna",
@@ -342,7 +342,7 @@
     },
     "wall_seo_yuna_tempt_accept": {
         "name": "Yuna",
-        "text": "*Yuna se acerca apoyada en la estantería, deja deslizar la chamarra y se baja el cuello mirando de reojo el celular. En la pantalla luce el aviso de Seoyeon: «Estoy en la banca del parque».* Hoy no quiero ni una tela entre nosotros. Esta noche, solo tú."
+        "text": "*Yuna se acerca, apoya una mano en la estantería y sujeta mi muñeca en silencio. Mira de reojo el móvil con el aviso de Seoyeon, «Estoy en la banca del parque», y vuelve a clavar sus ojos en los míos.* Esta noche no dejaré que nadie se interponga entre nosotros. Solo tú."
     },
     "wall_dain_1": {},
     "wall_dain_pre_high_1": {
@@ -632,7 +632,7 @@
     },
     "wall_dain_glimpse_4": {
         "name": "Yuna",
-        "text": "*Yuna se pega a mí, deja caer la chamarra y se baja mucho el cuello apartando la cara del celular donde Dain escribió: «Dejé abierta la puerta trasera del gimnasio».* Hoy no quiero ni una tela entre nosotros. Esta noche, solo tú."
+        "text": "*Yuna se acerca, apoya una mano en la estantería y sujeta mi muñeca apartando la vista del móvil donde Dain escribió: «Dejé abierta la puerta trasera del gimnasio».* Esta noche no dejaré que nadie se interponga entre nosotros. Solo tú."
     },
     "wall_dain_glimpse_4_b": {
         "name": "{name}",
@@ -664,7 +664,7 @@
     },
     "wall_dain_seo_tempt_accept": {
         "name": "Seoyeon",
-        "text": "*En la pantalla del móvil dejado en el suelo de la azotea parpadea una notificación de Dain: «Dejé abierta la puerta trasera del gimnasio». Al oír esa vibración tras la puerta metálica cerrada, Seoyeon contiene el aliento y se desabrocha la blusa bajo el cárdigan.* Ni se te ocurra ir con quien te espera abajo. Esta noche, yo tampoco puedo seguir conteniéndome con compostura delante de ti. *Sus labios húmedos rozan mi oído mientras lleva mi mano sobre su pecho.*"
+        "text": "*En la pantalla del móvil sobre el banco de la azotea parpadea una notificación de Dain: «Dejé abierta la puerta trasera del gimnasio». Al oírla, Seoyeon contiene el aliento, sujeta mi brazo y mi muñeca y lleva mi palma a su mejilla encendida.* Ni se te ocurra ir con quien te espera abajo. Esta noche, yo tampoco puedo ceder en silencio. *Sus ojos húmedos tiemblan tras las gafas mientras su aliento tibio roza mi mano.*"
     },
     "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
@@ -862,7 +862,7 @@
     },
     "wall_yuna_glimpse_4": {
         "name": "Seoyeon",
-        "text": "*Cuando la puerta de la azotea se cierra, Seoyeon desabrocha los botones de su blusa y me jala de la muñeca hacia ella. En el momento en que mi palma toca su pecho caliente, otro mensaje de Yuna suena en mi bolsillo.* ¿Sientes cómo late mi corazón?"
+        "text": "*Cuando la puerta de la azotea se cierra, Seoyeon sujeta en silencio mi brazo y mi muñeca y apoya mi palma en su mejilla encendida. En cuanto siento su calor, otro mensaje de Yuna suena en el banco.* ¿Sientes cuánto me tiembla la mano?"
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
@@ -880,7 +880,7 @@
     },
     "wall_yuna_dain_tempt_accept": {
         "name": "Dain",
-        "text": "*Cuando el móvil sobre el armario de material vuelve a vibrar con mensajes de Yuna, los dedos de Dain se tensan.* No vayas al anexo esta noche, quédate conmigo. Si solo te contienes, al final acabas perdiéndolo todo. *Con un aliento tembloroso, Dain me rodea la nuca y tira de mi mano dentro de su uniforme empapado en sudor.*"
+        "text": "*Cuando el móvil sobre el banco vuelve a vibrar con mensajes de Yuna, los dedos de Dain se tensan.* No vayas al anexo esta noche, quédate conmigo. Si solo te contienes, al final acabas perdiéndolo todo. *Con el aliento tembloroso, Dain extiende ambos brazos hacia mis hombros y me acerca.*"
     },
     "day4_night_regret": {
         "name": "{name}",
@@ -1075,24 +1075,24 @@
     },
     "day4_temptation_seoyeon_freetalk": {
         "name": "Seoyeon",
-        "text": "*Sin soltar mi mano de su pecho desnudo, suelta un aliento ardiente.* No apartes la mano. Acabas de elegir esto tú.",
-        "precedingHistory": "*La puerta de la azotea se cierra. Seoyeon desabrocha la blusa sin decir nada, me toma la muñeca y la acerca a ella. En cuanto la palma toca su pecho desnudo entre el cuello abierto, su mano la cubre.* ¿Sientes cómo late mi corazón?",
-        "context": "La cuarta noche, el protagonista aceptó la invitación de Seoyeon. Están a solas en la azotea. Hace un momento Seoyeon le tomó la muñeca, le puso la mano sobre su pecho desnudo, la cubrió y preguntó si sentía latir su corazón. Esa mano sigue ahí. En esta escena Seoyeon confirma en voz baja con la mano sobre su pecho y, si no la apartan, guía esa mano más. Lo que digan y hagan ahora puede fortalecer el cariño o herirlo.",
-        "personality": "Conserva la voz serena con la mano sobre su pecho. Si no la apartan, guía esa mano más. No grites exigencias ni te vuelvas otra persona. No niegues ese contacto."
+        "text": "*Sin soltar mi mano de su mejilla encendida, suelta un aliento tibio.* No apartes la mano. Acabas de elegir esto tú.",
+        "precedingHistory": "*La puerta de la azotea se cierra. Seoyeon sujeta en silencio mi brazo y mi muñeca y apoya mi palma en su mejilla encendida. En cuanto siento su calor, su mano la cubre.* ¿Sientes cuánto me tiembla la mano?",
+        "context": "La cuarta noche, el protagonista aceptó la invitación de Seoyeon. Están a solas en la azotea. Hace un momento Seoyeon sujetó su brazo y su muñeca, apoyó su palma en su mejilla encendida, la cubrió y preguntó si sentía cuánto le temblaba la mano. Esa mano sigue ahí. En esta escena Seoyeon confirma en voz baja con la mano en la mejilla y, si no la apartan, acorta aún más la distancia. Lo que digan y hagan ahora puede fortalecer el cariño o herirlo.",
+        "personality": "Conserva la voz serena con la mano sobre su mejilla. Si no la apartan, se acerca más manteniendo la mirada. No grites exigencias ni te vuelvas otra persona. No niegues ese contacto."
     },
     "day4_temptation_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Sin soltar el cuello bajado, me mira hacia arriba con ojos rojos.* No te quedes callado, dilo tú primero.",
-        "precedingHistory": "*Yuna se acerca del todo y apoya una mano en la estantería. Deja caer la chaqueta de un hombro y baja el cuello interior. Entre el hombro desnudo y el tatuaje, sus ojos rojos quedan a la altura de los míos.* Hoy no quiero ni una tela entre nosotros. Esta noche, solo tú.",
-        "context": "La cuarta noche, el protagonista aceptó la invitación de Yuna. Están a solas en la sala de lectura del anexo. Hace un momento Yuna apoyó una mano en la estantería, dejó caer la chaqueta, bajó el cuello y dijo que no quiere ni una tela entre ellos esta noche. Esa distancia no ha cambiado. En esta escena Yuna habla poco y quita primero la distancia y la tela. Lo que digan y hagan ahora puede fortalecer el cariño o herirlo.",
-        "personality": "Habla poco y quita primero la distancia y la tela. No pidas en voz alta que te toquen; acerca con el silencio y el cuerpo. No niegues ese contacto."
+        "text": "*Sin apartar la mano de la estantería, me mira hacia arriba con ojos rojos.* No te quedes callado, dilo tú primero.",
+        "precedingHistory": "*Yuna se acerca, apoya una mano en la estantería para impedir que retroceda y con la otra sujeta mi muñeca. Sus ojos rojos permanecen fijos en los míos.* Esta noche no dejaré que nadie se interponga entre nosotros. Esta noche, solo tú.",
+        "context": "La cuarta noche, el protagonista aceptó la invitación de Yuna. Están a solas en la sala de lectura del anexo. Hace un momento Yuna apoyó una mano en la estantería, sujetó su muñeca y dijo que esta noche no dejaría que nadie se interpusiera entre ellos. Esa distancia no ha cambiado. En esta escena Yuna habla poco y acorta la distancia con la mirada y la mano. Lo que digan y hagan ahora puede fortalecer el cariño o herirlo.",
+        "personality": "Habla poco y acorta la distancia sosteniendo la muñeca. No pidas en voz alta que te toquen; acerca con el silencio y la mirada. No niegues ese contacto."
     },
     "day4_temptation_dain_freetalk": {
         "name": "Dain",
-        "text": "*Sujetando el borde húmedo de la camiseta, sonríe pegada a mí.* ¿Por qué te quedaste helado? Tú abriste la puerta primero.",
-        "precedingHistory": "*El balón de voleibol se le escapa de la mano y rueda por el suelo. Dain recupera el aliento, agarra el frente de la camiseta y lo tira hacia abajo. Se inclina tan cerca que su aliento caliente me da en la cara.* Mete la mano dentro del uniforme. El sudor entre mis pechos, ¿no quieres sentirlo con los dedos?",
-        "context": "La cuarta noche, el protagonista aceptó la invitación de Dain. Están a solas en el gimnasio. Hace un momento Dain tiró hacia abajo la parte delantera de su camiseta, se inclinó muy cerca y dijo que metiera la mano en el uniforme para sentir el sudor entre sus pechos. Esa distancia no ha cambiado. En esta escena Dain deja que meta la mano en el uniforme con franqueza y en tono de juego y, si responde, avanza más directo. Lo que digan y hagan ahora puede fortalecer el cariño o herirlo.",
-        "personality": "Deja que meta la mano en el uniforme con franqueza y en tono de juego, y si responde, avanza más directo. No oculta que no quiere perder frente a otra promesa. No ignores la rodilla si duele. No niegues ese contacto."
+        "text": "*Con los brazos aún hacia mis hombros, sonríe pegada a mí.* ¿Por qué te quedaste helado? Tú abriste la puerta primero.",
+        "precedingHistory": "*El balón de voleibol se le escapa de la mano y rueda por el suelo. Dain recupera el aliento, da un paso hacia mí y extiende ambos brazos hacia mis hombros. Se acerca tanto que su aliento tibio me roza la cara.* Ya solté el balón. No pienses en allá y abrázame solo a mí esta noche, ¿sí?",
+        "context": "La cuarta noche, el protagonista aceptó la invitación de Dain. Están a solas en el gimnasio. Hace un momento Dain dejó caer el balón y extendió ambos brazos hacia los hombros del protagonista para pedirle que solo la abrazara esa noche. Esa distancia no ha cambiado. En esta escena Dain mantiene los brazos sin soltarlos en tono de juego sincero y se acerca más si responde. Lo que digan y hagan ahora puede fortalecer el cariño o herirlo.",
+        "personality": "Mantente sin soltar los brazos en tono de juego sincero y acércate más si responde. No oculta que no quiere perder frente a otra promesa. No ignores la rodilla si duele. No niegues ese contacto."
     },
     "day4_temptation_return_home": {
         "name": "{name}",

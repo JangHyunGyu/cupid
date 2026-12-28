@@ -594,19 +594,18 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         }
     },
     "day4_adult_counteroffer_accept_seoyeon": {
-        "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_flushed.png",
+        "background": "assets/images/background/event_temptation_seoyeon.png",
+        "character": null,
         "next": "day4_temptation_seoyeon_freetalk"
     },
     "day4_adult_counteroffer_accept_dain": {
-        "background": "assets/images/background/gym.png",
-        "backgroundVariant": "lights-off",
-        "character": "assets/images/characters/dain_flushed.png",
+        "background": "assets/images/background/event_temptation_dain.png",
+        "character": null,
         "next": "day4_temptation_dain_freetalk"
     },
     "day4_adult_counteroffer_accept_yuna": {
-        "background": "assets/images/background/yuna_hideout.png",
-        "character": "assets/images/characters/yuna_flushed.png",
+        "background": "assets/images/background/event_temptation_yuna.png",
+        "character": null,
         "next": "day4_temptation_yuna_freetalk"
     },
     "day4_adult_night_regret_target_branch": {
@@ -1318,9 +1317,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         ]
     },
     "wall_seo_glimpse_4": {
-        "background": "assets/images/background/gym.png",
-        "backgroundVariant": "lights-off",
-        "character": "assets/images/characters/dain_flushed.png",
+        "background": "assets/images/background/event_temptation_dain.png",
+        "character": null,
         "next": "day4_temptation_dain_freetalk"
     },
     "wall_seo_yuna_tempt_1": {
@@ -1405,8 +1403,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         }
     },
     "wall_seo_yuna_tempt_accept": {
-        "background": "assets/images/background/yuna_hideout.png",
-        "character": "assets/images/characters/yuna_flushed.png",
+        "background": "assets/images/background/event_temptation_yuna.png",
+        "character": null,
         "next": "day4_temptation_yuna_freetalk"
     },
     "wall_dain_1": {
@@ -1976,8 +1974,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "wall_dain_glimpse_4_b"
     },
     "wall_dain_glimpse_4": {
-        "background": "assets/images/background/yuna_hideout.png",
-        "character": "assets/images/characters/yuna_flushed.png",
+        "background": "assets/images/background/event_temptation_yuna.png",
+        "character": null,
         "next": "day4_temptation_yuna_freetalk"
     },
     "wall_dain_glimpse_4_b": {
@@ -2129,8 +2127,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         ]
     },
     "wall_dain_seo_tempt_accept": {
-        "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_flushed.png",
+        "background": "assets/images/background/event_temptation_seoyeon.png",
+        "character": null,
         "next": "day4_temptation_seoyeon_freetalk"
     },
     "wall_yuna_1": {
@@ -2560,8 +2558,8 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         ]
     },
     "wall_yuna_glimpse_4": {
-        "background": "assets/images/background/top_school.png",
-        "character": "assets/images/characters/seyoun_flushed.png",
+        "background": "assets/images/background/event_temptation_seoyeon.png",
+        "character": null,
         "next": "day4_temptation_seoyeon_freetalk"
     },
     "wall_yuna_dain_tempt_1": {
@@ -2636,15 +2634,14 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         ]
     },
     "wall_yuna_dain_tempt_accept": {
-        "background": "assets/images/background/gym.png",
-        "backgroundVariant": "lights-off",
-        "character": "assets/images/characters/dain_flushed.png",
+        "background": "assets/images/background/event_temptation_dain.png",
+        "character": null,
         "next": "day4_temptation_dain_freetalk"
     },
     "day4_temptation_seoyeon_freetalk": {
-        "background": "assets/images/background/top_school.png",
+        "background": "assets/images/background/event_temptation_seoyeon.png",
         "name": "Seoyeon",
-        "character": "assets/images/characters/seyoun_flushed.png",
+        "character": null,
         "type": "free_talk",
         "maxTurns": 5,
         "isRemote": false,
@@ -2654,9 +2651,9 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "day4_temptation_return_home"
     },
     "day4_temptation_yuna_freetalk": {
-        "background": "assets/images/background/yuna_hideout.png",
+        "background": "assets/images/background/event_temptation_yuna.png",
         "name": "Yuna",
-        "character": "assets/images/characters/yuna_flushed.png",
+        "character": null,
         "type": "free_talk",
         "maxTurns": 5,
         "isRemote": false,
@@ -2666,10 +2663,9 @@ if (!SCENARIO[4]) SCENARIO[4] = {};
         "next": "day4_temptation_return_home"
     },
     "day4_temptation_dain_freetalk": {
-        "background": "assets/images/background/gym.png",
-        "backgroundVariant": "lights-off",
+        "background": "assets/images/background/event_temptation_dain.png",
         "name": "Dain",
-        "character": "assets/images/characters/dain_flushed.png",
+        "character": null,
         "type": "free_talk",
         "maxTurns": 5,
         "isRemote": false,

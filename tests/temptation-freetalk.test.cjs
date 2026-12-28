@@ -92,18 +92,22 @@ test('every interlude preserves its CG and localized character voice with a sepa
         for (const character of characters) {
             const id = `day4_temptation_${character.toLowerCase()}_freetalk`;
             const scene = runtime.SCENARIO[4][id];
-            const bgMap = { Seoyeon: 'top_school.png', Yuna: 'yuna_hideout.png', Dain: 'gym.png' };
-            const charMap = { Seoyeon: 'seyoun_flushed.png', Yuna: 'yuna_flushed.png', Dain: 'dain_flushed.png' };
-            assert.equal(scene.background, `assets/images/background/${bgMap[character]}`);
-            assert.equal(scene.character, `assets/images/characters/${charMap[character]}`);
-            if (character === 'Dain') assert.equal(scene.backgroundVariant, 'lights-off');
+            assert.equal(scene.background, `assets/images/background/event_temptation_${character.toLowerCase()}.png`);
+            assert.equal(scene.character, null);
+            assert.equal(scene.backgroundVariant, undefined);
             assert.equal(scene.next, 'day4_temptation_return_home');
             assert.ok(copy[id].name && copy[id].text && copy[id].precedingHistory && copy[id].context && copy[id].personality);
             assert.ok(copy[id].precedingHistory.includes({
-                Seoyeon: { ko: '내 심장, 뛰는 거 느껴져', en: 'Can you feel my heart beating', ja: '私の心臓、打つの分かる', es: '¿Sientes cómo late mi corazón', fr: 'Tu sens mon cœur battre', de: 'Spürst du, wie mein Herz schlägt', pt: 'Dá para sentir meu coração batendo', zh: '你能感觉到我的心跳吗', 'zh-tw': '你能感覺到我的心跳嗎' },
-                Yuna: { ko: '천 한 장도 사이에 두고 싶지 않아', en: 'scrap of cloth between us', ja: '布一枚もあいだに置きたくない', es: 'ni una tela entre nosotros', fr: 'même pas un tissu entre nous', de: 'nicht mal einen Stoff zwischen uns', pt: 'nem um pano entre a gente', zh: '哪怕一小块布', 'zh-tw': '哪怕一小塊布' },
-                Dain: { ko: '유니폼 안으로 손 넣어 봐', en: 'Put your hand inside my jersey', ja: 'ユニフォームの中に手を入れて', es: 'Mete la mano dentro del uniforme', fr: 'Glisse ta main dans le maillot', de: 'Steck deine Hand ins Trikot', pt: 'Enfia a mão dentro da camisa', zh: '把手伸进我的球衣里', 'zh-tw': '把手伸進我的球衣裡' }
+                Seoyeon: { ko: '내 손이 얼마나 떨리는지, 느껴져', en: 'feel how much my hand is trembling', ja: '私の手がどれだけ震えてるか', es: 'Sientes cuánto me tiembla la mano', fr: 'sens à quel point ma main tremble', de: 'Spürst du, wie sehr meine Hand zittert', pt: 'sente como a minha mão está tremendo', zh: '感觉到我的手在抖了吗', 'zh-tw': '感覺到我的手在抖了嗎' },
+                Yuna: { ko: '누구도 우리 사이에 끼어들게 두지 않을 거야', en: 'anyone come between us', ja: '誰にも二人の間に入らせない', es: 'nadie se interponga entre nosotros', fr: 'personne s’interposer entre nous', de: 'niemand zwischen uns stehen', pt: 'ninguém ficar entre nós', zh: '不会让任何人插进我们之间', 'zh-tw': '不會讓任何人插進我們之間' },
+                Dain: { ko: '오늘 밤엔 나만 안아 주면 안 돼', en: 'just hold me tonight', ja: '今夜は私だけを抱きしめて', es: 'abrázame solo a mí esta noche', fr: 'serre-moi seulement dans tes bras ce soir', de: 'nimm mich heute Nacht einfach in den Arm', pt: 'só me abraça hoje à noite', zh: '今晚能不能只抱着我', 'zh-tw': '今晚能不能只抱著我' }
             }[character][lang]));
+            for (const banned of ['맨가슴', 'bare chest', 'pecho desnudo', '裸の胸', 'poitrine nue', 'nackte Brust', 'peito nu', '赤裸的胸口', '赤裸的胸', '유니폼 안으로', 'inside my jersey', '천 한 장', 'scrap of cloth', '목깃을 끌어내려', 'pulled her collar down', '가슴 사이', 'between your breasts']) {
+                assert.equal(copy[id].text.includes(banned), false, `${lang}:${id}.text must not include ${banned}`);
+                assert.equal(copy[id].precedingHistory.includes(banned), false, `${lang}:${id}.precedingHistory must not include ${banned}`);
+                assert.equal(copy[id].context.includes(banned), false, `${lang}:${id}.context must not include ${banned}`);
+                assert.equal(copy[id].personality.includes(banned), false, `${lang}:${id}.personality must not include ${banned}`);
+            }
             const params = { lang, sceneName: character, displayName: copy[id].name,
                 locationName: scene.locationKey, context: copy[id].context, extraGuideline: copy[id].personality,
                 affinity: 100, affinityLocked: false, romanticInterlude: true,
@@ -128,9 +132,9 @@ test('every interlude preserves its CG and localized character voice with a sepa
             assert.equal(prototype.processExpressionTags.call({}, '[EXPRESSION:happy]Hello', scene), 'Hello');
             assert.ok(stable.includes(runtime.window.buildCupidTemptationSceneCanonRule(lang)) === false);
             assert.ok(copy[id].context.includes({
-                Seoyeon: { ko: '맨가슴', en: 'bare chest', ja: '裸の胸', es: 'pecho desnudo', fr: 'poitrine nue', de: 'nackte Brust', pt: 'peito nu', zh: '裸露的胸口', 'zh-tw': '裸露的胸口' },
-                Yuna: { ko: '목깃을 끌어내려', en: 'pulled her collar down', ja: '襟を引き下げ', es: 'bajó el cuello', fr: 'baissé son col', de: 'den Kragen heruntergezogen', pt: 'puxou a gola', zh: '把衣领拉低', 'zh-tw': '把衣領拉低' },
-                Dain: { ko: '유니폼 앞자락을 아래로 당긴', en: 'pulled the front of her jersey down', ja: 'ユニフォームの前を下に引っ張り', es: 'tiró hacia abajo la parte delantera', fr: 'tiré le devant de son maillot', de: 'die Vorderseite ihres Trikots nach unten gezogen', pt: 'puxou a frente da camisa para baixo', zh: '把球衣的前襟往下拉', 'zh-tw': '把球衣的前襟往下拉' }
+                Seoyeon: { ko: '붉어진 뺨', en: 'flushed cheek', ja: '赤く染まった頬', es: 'mejilla encendida', fr: 'joue rouge', de: 'gerötete Wange', pt: 'bochecha corada', zh: '泛红的脸颊', 'zh-tw': '泛紅的臉頰' },
+                Yuna: { ko: '손목을 붙잡아', en: 'caught the protagonist’s wrist', ja: '手首を掴んで', es: 'sujetó su muñeca', fr: 'saisi son poignet', de: 'Handgelenk festgehalten', pt: 'segurou seu pulso', zh: '抓住手腕', 'zh-tw': '抓住手腕' },
+                Dain: { ko: '어깨 쪽으로 두 팔을 뻗어', en: 'reached both arms around', ja: '両腕を肩へ伸ばして', es: 'extendió ambos brazos', fr: 'tendu les deux bras', de: 'beide Arme um', pt: 'estendeu os dois braços', zh: '张开双臂环向', 'zh-tw': '張開雙臂環向' }
             }[character][lang]));
             assert.doesNotMatch(copy[id].text, /앉을래|sit beside me|Come sit with me|¿Te sientas a mi lado|Siéntate aquí|Ven, siéntate|Tu t’assieds à côté|Assieds-toi ici|Viens t’asseoir|Setzt du dich neben mich|Setz dich hierher|setz dich zu mir|Senta aqui do meu lado|Senta aqui\.|Vem sentar|隣に座ってくれる|こっちに座って|隣に来て/);
             assert.ok(dynamic.includes(copy[id].context));
@@ -165,7 +169,7 @@ test('every interlude preserves its CG and localized character voice with a sepa
             assert.ok(copy[id].personality.includes({
                 Seoyeon: { ko: '차분한 말투', en: 'calm voice over the hand', ja: '落ち着いた口調', es: 'voz serena', fr: 'voix calme', de: 'ruhige Stimme', pt: 'voz calma', zh: '保持她平静的声音', 'zh-tw': '保持她平靜的聲音' },
                 Yuna: { ko: '말은 짧게', en: 'lines short', ja: '言葉は短く', es: 'Habla poco', fr: 'Parle peu', de: 'Sätze kurz', pt: 'Fale pouco', zh: '台词要简短', 'zh-tw': '台詞要簡短' },
-                Dain: { ko: '유니폼 안으로', en: 'inside the jersey', ja: 'ユニフォームの中', es: 'en el uniforme', fr: 'dans le maillot', de: 'ins Trikot', pt: 'na camisa', zh: '放进球衣里', 'zh-tw': '放進球衣裡' }
+                Dain: { ko: '두 팔을 풀지 않고', en: 'arms loosely around', ja: '両腕をほどかずに', es: 'sin soltar los brazos', fr: 'sans lâcher les bras', de: 'ohne die Arme zu lösen', pt: 'sem soltar os braços', zh: '不松开双臂', 'zh-tw': '不鬆開雙臂' }
             }[character][lang]));
             assert.ok(stable.includes(runtime.window.buildCupidThirdPersonAdultCameraRule(lang)));
         }
@@ -174,7 +178,7 @@ test('every interlude preserves its CG and localized character voice with a sepa
 
 test('interlude post-history keeps the scripted contact after the agency hand-holding example', async () => {
     const canon = runtime.window.buildCupidTemptationSceneCanonRule('ko');
-    const post = core.buildPostHistoryGuidance([{ role: 'user', content: '가슴에 내 손' }], 'ko', {
+    const post = core.buildPostHistoryGuidance([{ role: 'user', content: '뺨에 댄 내 손' }], 'ko', {
         boundaryRule: runtime.window.buildCupidTemptationRomanceGuidance('ko'),
         sceneCanonRule: canon
     });

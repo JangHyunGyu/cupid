@@ -8040,38 +8040,34 @@
       "backupKey": "snapshots/20261030/cupid/part-0016.zip"
     },
     "assets/images/background/event_temptation_dain.png": {
-      "sha256": "7dc11da57ac936b735bac963e0fad5d3ff3d1e85029ee43dc89d4d6b11cdb974",
-      "bytes": 8174126,
-      "backupKey": "objects/sources/7dc11da57ac936b735bac963e0fad5d3ff3d1e85029ee43dc89d4d6b11cdb974.png"
+      "sha256": "ccc1c0e5bc31c67817cce7af526251cb13e25a786eae9817e25476346ceb4145",
+      "bytes": 4179917,
+      "backupKey": "objects/sources/ccc1c0e5bc31c67817cce7af526251cb13e25a786eae9817e25476346ceb4145.png"
     },
     "assets/images/background/event_temptation_dain.webp": {
-      "sha256": "4b66b26bc44edafba0a4f0809e8b8034c179367fc085bc21e60bd8444e746573",
-      "bytes": 960575,
-      "backupKey": "objects/sources/4b66b26bc44edafba0a4f0809e8b8034c179367fc085bc21e60bd8444e746573.webp"
+      "sha256": "18a22bfdf2309e1616c721a7b83618bd5d512f3d99d6bbc4ec20e4b16d322b11",
+      "bytes": 419813,
+      "backupKey": "objects/sources/18a22bfdf2309e1616c721a7b83618bd5d512f3d99d6bbc4ec20e4b16d322b11.webp"
     },
     "assets/images/background/event_temptation_seoyeon.png": {
-      "sha256": "a4d47360b75088f5e191e16f5b93e9da67c84bd756a2353da023f099b8ffa225",
-      "bytes": 3654529,
-      "snapshotPart": "part-0016.zip",
-      "sourceCommit": "0c5a0696cdf7214f71b53c7de96661c70fc35b13",
-      "backupKey": "snapshots/20261030/cupid/part-0016.zip"
+      "sha256": "bd03a800959849a57d4e26fdca7386483161237bf625cadcb052e44c4677068f",
+      "bytes": 4177827,
+      "backupKey": "objects/sources/bd03a800959849a57d4e26fdca7386483161237bf625cadcb052e44c4677068f.png"
     },
     "assets/images/background/event_temptation_seoyeon.webp": {
-      "sha256": "2010afee495d4454b9be2cb6ff25e3c662e0b0e810c957e2842619832b0272b6",
-      "bytes": 303283,
-      "snapshotPart": "part-0016.zip",
-      "sourceCommit": "0c5a0696cdf7214f71b53c7de96661c70fc35b13",
-      "backupKey": "snapshots/20261030/cupid/part-0016.zip"
+      "sha256": "295f64ac00785988b6bd8b77f37b0fc85ab6b5ac3be992df8621ce2523ac7101",
+      "bytes": 405305,
+      "backupKey": "objects/sources/295f64ac00785988b6bd8b77f37b0fc85ab6b5ac3be992df8621ce2523ac7101.webp"
     },
     "assets/images/background/event_temptation_yuna.png": {
-      "sha256": "526a3c37cd36116ffc1e59c94fbe0ab0c5d12270e1b1e7e35cea0a9d8d2aff16",
-      "bytes": 10012366,
-      "backupKey": "objects/sources/526a3c37cd36116ffc1e59c94fbe0ab0c5d12270e1b1e7e35cea0a9d8d2aff16.png"
+      "sha256": "e140e87ef631d7c3197f4f53c3c07ef0135fdf5fc8f170634eb1f711ba74f97a",
+      "bytes": 4449393,
+      "backupKey": "objects/sources/e140e87ef631d7c3197f4f53c3c07ef0135fdf5fc8f170634eb1f711ba74f97a.png"
     },
     "assets/images/background/event_temptation_yuna.webp": {
-      "sha256": "d42bb019d96d27e9af83d80da69546e917228cf3506f1df7982675934654888d",
-      "bytes": 1052713,
-      "backupKey": "objects/sources/d42bb019d96d27e9af83d80da69546e917228cf3506f1df7982675934654888d.webp"
+      "sha256": "eca6e3d6616d196341b0932b547fe7ec1192967a09d781530e4183a88b5da003",
+      "bytes": 460375,
+      "backupKey": "objects/sources/eca6e3d6616d196341b0932b547fe7ec1192967a09d781530e4183a88b5da003.webp"
     },
     "assets/images/background/event_yuna_reading.png": {
       "sha256": "aa4aebc71dc53128e4729bc1f5d7b24ddc5f3cf16fbe4e506a119e2c6d1fcd39",
@@ -9646,24 +9642,34 @@
       "backupKey": "snapshots/20261030/cupid/part-0016.zip"
     },
     "tests/fixtures/corrected-media/assets/images/background/event_temptation_dain.png": {
-      "sha256": "1c82def641a6f0126d4a232b7507033d12865ad62a509fc75817b0f99bc0c27e",
-      "bytes": 8174089,
-      "backupKey": "objects/sources/1c82def641a6f0126d4a232b7507033d12865ad62a509fc75817b0f99bc0c27e.png"
+      "sha256": "353d98f6ac5775339f907325e3c276b275a4ff5108c538b5be9a56e051cd56bc",
+      "bytes": 4179880,
+      "backupKey": "objects/sources/353d98f6ac5775339f907325e3c276b275a4ff5108c538b5be9a56e051cd56bc.png"
     },
     "tests/fixtures/corrected-media/assets/images/background/event_temptation_dain.webp": {
-      "sha256": "10589e42595bc04c7c3e63aad6620a4f09f9f95c4fdb76df6b253d9b79e3933d",
-      "bytes": 960538,
-      "backupKey": "objects/sources/10589e42595bc04c7c3e63aad6620a4f09f9f95c4fdb76df6b253d9b79e3933d.webp"
+      "sha256": "718b148367b9d96ce43665af771ada64d683b2abd8852785313261186c479b4a",
+      "bytes": 419776,
+      "backupKey": "objects/sources/718b148367b9d96ce43665af771ada64d683b2abd8852785313261186c479b4a.webp"
+    },
+    "tests/fixtures/corrected-media/assets/images/background/event_temptation_seoyeon.png": {
+      "sha256": "43fbef529167c526e9421a52c8654f16aa1e164328b2ce294a5e5031dc08a9b8",
+      "bytes": 4177790,
+      "backupKey": "objects/sources/43fbef529167c526e9421a52c8654f16aa1e164328b2ce294a5e5031dc08a9b8.png"
+    },
+    "tests/fixtures/corrected-media/assets/images/background/event_temptation_seoyeon.webp": {
+      "sha256": "02dd15e6d59e5ac3a9477226c06734fbff1da1bd6f6b9715eb8bd6602306f87c",
+      "bytes": 405268,
+      "backupKey": "objects/sources/02dd15e6d59e5ac3a9477226c06734fbff1da1bd6f6b9715eb8bd6602306f87c.webp"
     },
     "tests/fixtures/corrected-media/assets/images/background/event_temptation_yuna.png": {
-      "sha256": "e67acef16a0f08885cae2a08e5973c0be18d69973dabdc74129f1ee3b927d9bf",
-      "bytes": 10012329,
-      "backupKey": "objects/sources/e67acef16a0f08885cae2a08e5973c0be18d69973dabdc74129f1ee3b927d9bf.png"
+      "sha256": "412a89132626ebde0d0ac1af5a884d0423efe1f6c421f65f429afe4dcc21aa0d",
+      "bytes": 4449356,
+      "backupKey": "objects/sources/412a89132626ebde0d0ac1af5a884d0423efe1f6c421f65f429afe4dcc21aa0d.png"
     },
     "tests/fixtures/corrected-media/assets/images/background/event_temptation_yuna.webp": {
-      "sha256": "3f6e77b283e713c45063f6d67de35cfc5fcb5e4fb6a1ca8f827c16efebb4abf8",
-      "bytes": 1052676,
-      "backupKey": "objects/sources/3f6e77b283e713c45063f6d67de35cfc5fcb5e4fb6a1ca8f827c16efebb4abf8.webp"
+      "sha256": "8bd044093ec17fad805536f3a08104d9941e11eb6e56eba2fe9de1df7b97822d",
+      "bytes": 460338,
+      "backupKey": "objects/sources/8bd044093ec17fad805536f3a08104d9941e11eb6e56eba2fe9de1df7b97822d.webp"
     },
     "tests/fixtures/corrected-media/assets/images/background/event_yuna_reading.png": {
       "sha256": "bd7a9215b6bfc453822b68b9d9328a2c7b3b0795e478b141d7a37fca12744af9",

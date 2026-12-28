@@ -590,59 +590,59 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/event_temptation_dain": {
-    "version": "48f2cd86779aa07a38355bc4",
+    "version": "2118b033562348e441ef4fe2",
     "files": [
       {
         "path": "assets/images/background/event_temptation_dain.png",
-        "key": "images/1c82def641a6f0126d4a232b7507033d12865ad62a509fc75817b0f99bc0c27e.png",
-        "sha256": "1c82def641a6f0126d4a232b7507033d12865ad62a509fc75817b0f99bc0c27e",
-        "etag": "b9f1c3d815e92a30442369cbaea01781",
-        "size": 8174089
+        "key": "images/353d98f6ac5775339f907325e3c276b275a4ff5108c538b5be9a56e051cd56bc.png",
+        "sha256": "353d98f6ac5775339f907325e3c276b275a4ff5108c538b5be9a56e051cd56bc",
+        "etag": "b4276bc1b88791e4eec5eabdb5fec2d6",
+        "size": 4179880
       },
       {
         "path": "assets/images/background/event_temptation_dain.webp",
-        "key": "images/10589e42595bc04c7c3e63aad6620a4f09f9f95c4fdb76df6b253d9b79e3933d.webp",
-        "sha256": "10589e42595bc04c7c3e63aad6620a4f09f9f95c4fdb76df6b253d9b79e3933d",
-        "etag": "a6a717fc57cd2d8226e099bd1dafade6",
-        "size": 960538
+        "key": "images/718b148367b9d96ce43665af771ada64d683b2abd8852785313261186c479b4a.webp",
+        "sha256": "718b148367b9d96ce43665af771ada64d683b2abd8852785313261186c479b4a",
+        "etag": "ce22de89f4e47943847856ac572951c8",
+        "size": 419776
       }
     ]
   },
   "background/event_temptation_seoyeon": {
-    "version": "139380703754eeefce44522d",
+    "version": "f69fccc5e8eeeca7a1cf1571",
     "files": [
       {
         "path": "assets/images/background/event_temptation_seoyeon.png",
-        "key": "images/98f89735f7ee7e28c84b3abcaa1e71909dfe1194b90465765d07c524a16351c0.png",
-        "sha256": "98f89735f7ee7e28c84b3abcaa1e71909dfe1194b90465765d07c524a16351c0",
-        "etag": "f773ee99a1befba2f4fc1cd8f6ca2124",
-        "size": 3654492
+        "key": "images/43fbef529167c526e9421a52c8654f16aa1e164328b2ce294a5e5031dc08a9b8.png",
+        "sha256": "43fbef529167c526e9421a52c8654f16aa1e164328b2ce294a5e5031dc08a9b8",
+        "etag": "cdc85a66fbf087f9495a30f004a772e1",
+        "size": 4177790
       },
       {
         "path": "assets/images/background/event_temptation_seoyeon.webp",
-        "key": "images/a5a75dd7050c792f7f3ba78d2c95714cf5e9b467cc9dff1e59562358479a93b2.webp",
-        "sha256": "a5a75dd7050c792f7f3ba78d2c95714cf5e9b467cc9dff1e59562358479a93b2",
-        "etag": "76db9f7b15fa8c1565db0f4842110434",
-        "size": 303246
+        "key": "images/02dd15e6d59e5ac3a9477226c06734fbff1da1bd6f6b9715eb8bd6602306f87c.webp",
+        "sha256": "02dd15e6d59e5ac3a9477226c06734fbff1da1bd6f6b9715eb8bd6602306f87c",
+        "etag": "bf594e0cda4a9df6072fd58e25607db7",
+        "size": 405268
       }
     ]
   },
   "background/event_temptation_yuna": {
-    "version": "6d36adfb5b626a6bf3a16687",
+    "version": "b5f06b3b85393bd09e8be7dd",
     "files": [
       {
         "path": "assets/images/background/event_temptation_yuna.png",
-        "key": "images/e67acef16a0f08885cae2a08e5973c0be18d69973dabdc74129f1ee3b927d9bf.png",
-        "sha256": "e67acef16a0f08885cae2a08e5973c0be18d69973dabdc74129f1ee3b927d9bf",
-        "etag": "28c98abc08f365fb3d7ca26f6a81927c",
-        "size": 10012329
+        "key": "images/412a89132626ebde0d0ac1af5a884d0423efe1f6c421f65f429afe4dcc21aa0d.png",
+        "sha256": "412a89132626ebde0d0ac1af5a884d0423efe1f6c421f65f429afe4dcc21aa0d",
+        "etag": "8aeb245491426bd216ae7f32e4df7f1a",
+        "size": 4449356
       },
       {
         "path": "assets/images/background/event_temptation_yuna.webp",
-        "key": "images/3f6e77b283e713c45063f6d67de35cfc5fcb5e4fb6a1ca8f827c16efebb4abf8.webp",
-        "sha256": "3f6e77b283e713c45063f6d67de35cfc5fcb5e4fb6a1ca8f827c16efebb4abf8",
-        "etag": "709faf6c67f6a10a3e96b22262b46c68",
-        "size": 1052676
+        "key": "images/8bd044093ec17fad805536f3a08104d9941e11eb6e56eba2fe9de1df7b97822d.webp",
+        "sha256": "8bd044093ec17fad805536f3a08104d9941e11eb6e56eba2fe9de1df7b97822d",
+        "etag": "8e41328a14e1148c6da4bfa634b12e3f",
+        "size": 460338
       }
     ]
   },

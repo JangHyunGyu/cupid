@@ -71,15 +71,15 @@
     },
     "day4_adult_counteroffer_accept_seoyeon": {
         "name": "Seoyeon",
-        "text": "*Dès que la porte de fer du toit claque, Seoyeon attire mon poignet sur sa poitrine. Entre les boutons ouverts du chemisier, son souffle brûlant effleure ma main. Mon téléphone vibre, mais elle maintient ses deux mains sur la mienne.* Ne pars pas, reste comme ça. Tu sens mon cœur battre ?"
+        "text": "*Dès que la porte de fer du toit claque, Seoyeon retient mon bras et mon poignet pour garder ma paume contre sa joue rouge. Mon téléphone vibre sur le banc, mais elle garde ses mains sur la mienne sans lâcher.* Ne pars pas, reste comme ça. Tu sens à quel point ma main tremble ?"
     },
     "day4_adult_counteroffer_accept_dain": {
         "name": "Dain",
-        "text": "*Même si le téléphone posé sur le parquet continue de sonner, Dain ne me quitte pas des yeux. À la notification suivante, elle respire fort, me passe les bras autour du cou et glisse ma main sous son maillot humide de sueur.* Je ne veux te laisser partir nulle part ce soir. Je vais te laisser toucher et sentir tout mon souffle et ma chaleur toi-même."
+        "text": "*Le ballon de volley roule sur le parquet. Même si le téléphone sur le banc continue de sonner, Dain ne me quitte pas des yeux. À la notification suivante, elle respire fort et tend les deux bras vers mes épaules pour m’attirer près d’elle.* Je ne veux te laisser partir nulle part ce soir. Si près l’un de l’autre, tu peux vraiment t’en aller ?"
     },
     "day4_adult_counteroffer_accept_yuna": {
         "name": "Yuna",
-        "text": "*Yuna se colle tout contre moi, s’appuyant à l’étagère tandis qu’elle laisse glisser sa veste et abaisse le col de son haut. Ses yeux rouges me fixent au-dessus de son épaule nue tatouée. Le téléphone vibre encore.* Je ne veux même pas un tissu entre nous ce soir. Rien que toi et moi."
+        "text": "*Yuna s’avance tout près, pose une main sur l’étagère pour m’empêcher de reculer et saisit mon poignet de l’autre. Ses yeux rouges ne me lâchent pas. Le téléphone vibre encore sur le bureau.* Cette nuit, je ne laisserai personne s’interposer entre nous. Ce soir, je veux juste être avec toi."
     },
     "day4_adult_night_regret_target_branch": {},
     "day4_adult_night_regret_teacher": {
@@ -324,7 +324,7 @@
     },
     "wall_seo_glimpse_4": {
         "name": "Dain",
-        "text": "*La porte du gymnase sombre se referme, et sur le banc, mon téléphone vibre sans cesse sous les messages de Seoyeon. À ce bruit, Dain plante aussitôt son regard dans le mien, saisit le devant de son maillot trempé de sueur et tire ma main.* Je sais qu'on t'attend là-bas, mais ce soir c'est moi qui t'ai attrapé en premier. Ne te contente pas de parler, vérifie directement de tes propres mains. *Dain attire mon poignet sous son maillot, contre sa peau brûlante.*"
+        "text": "*La porte du gymnase sombre se referme, et sur le banc, mon téléphone vibre sans cesse sous les messages de Seoyeon. À ce bruit, Dain laisse tomber le ballon et tend les deux bras vers mes épaules pour m’attirer près d’elle.* Je sais qu’on t’attend là-bas, mais ce soir c’est moi qui t’ai attrapé en premier. Ne te contente pas de parler, serre-moi dans tes bras."
     },
     "wall_seo_yuna_tempt_1": {
         "name": "Yuna",
@@ -342,7 +342,7 @@
     },
     "wall_seo_yuna_tempt_accept": {
         "name": "Yuna",
-        "text": "*Yuna avance contre moi, prend appui contre la bibliothèque et laisse glisser sa veste en abaissant son col. Sur l’écran brille le message de Seoyeon : « Je suis au banc du parc. »* Je ne veux même pas un tissu entre nous. Ce soir, rien que toi."
+        "text": "*Yuna avance contre moi, pose une main sur l’étagère et saisit doucement mon poignet. Sur l’écran brille le message de Seoyeon : « Je suis au banc du parc. »* Cette nuit, je ne laisserai personne s’interposer entre nous. Ce soir, rien que toi."
     },
     "wall_dain_1": {},
     "wall_dain_pre_high_1": {
@@ -632,7 +632,7 @@
     },
     "wall_dain_glimpse_4": {
         "name": "Yuna",
-        "text": "*Yuna s’avance contre moi, laisse tomber sa veste et abaisse largement son col en détournant les yeux du message de Dain : « Porte arrière du gymnase ouverte. »* Je ne veux même pas un tissu entre nous. Ce soir, rien que toi."
+        "text": "*Yuna s’avance contre moi, pose une main sur l’étagère et saisit mon poignet en détournant les yeux du message de Dain : « Porte arrière du gymnase ouverte. »* Cette nuit, je ne laisserai personne s’interposer entre nous. Ce soir, rien que toi."
     },
     "wall_dain_glimpse_4_b": {
         "name": "{name}",
@@ -664,7 +664,7 @@
     },
     "wall_dain_seo_tempt_accept": {
         "name": "Seoyeon",
-        "text": "*Sur l'écran du téléphone posé par terre sur le toit, une notification de Dain clignote : « J'ai laissé la porte arrière du gymnase ouverte. » En entendant vibrer derrière la porte métallique fermée, Seoyeon retient son souffle et déboutonne son chemisier sous son gilet.* Ne pense même pas à rejoindre celle qui t'attend en bas. Ce soir, moi non plus je ne peux plus me retenir sagement devant toi. *Ses lèvres humides frôlent mon oreille tandis qu'elle attire ma main sur sa poitrine.*"
+        "text": "*Sur l’écran du téléphone posé sur le banc du toit, une notification de Dain clignote : « J’ai laissé la porte arrière du gymnase ouverte. » En entendant vibrer, Seoyeon retient son souffle, attrape mon bras et mon poignet et pose ma paume contre sa joue rouge.* Ne pense même pas à rejoindre celle qui t’attend en bas. Ce soir, moi non plus je ne peux pas céder en silence. *Ses yeux humides tremblent derrière ses lunettes tandis que son souffle tiède effleure ma main.*"
     },
     "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
@@ -862,7 +862,7 @@
     },
     "wall_yuna_glimpse_4": {
         "name": "Seoyeon",
-        "text": "*Alors que la porte du toit se ferme, Seoyeon déboutonne son chemisier et tire mon poignet vers elle. Au moment où ma paume touche sa poitrine chaude, un autre message de Yuna vibre dans ma poche.* Tu sens mon cœur battre ?"
+        "text": "*Alors que la porte du toit se ferme, Seoyeon retient en silence mon bras et mon poignet et pose ma paume sur sa joue rouge. Au moment où je sens sa chaleur, un autre message de Yuna vibre sur le banc.* Tu sens à quel point ma main tremble ?"
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
@@ -880,7 +880,7 @@
     },
     "wall_yuna_dain_tempt_accept": {
         "name": "Dain",
-        "text": "*Alors que le téléphone posé sur le casier à matériel continue de vibrer avec les messages de Yuna, les doigts de Dain se crispent.* Ne va pas à l'annexe ce soir, reste près de moi. À force de te retenir, tu finis par tout rater de toute façon. *D'un souffle tremblant, Dain me passe les bras autour de la nuque et attire ma main sous son maillot trempé de sueur.*"
+        "text": "*Alors que le téléphone posé sur le banc continue de vibrer avec les messages de Yuna, les doigts de Dain se crispent.* Ne va pas à l’annexe ce soir, reste près de moi. À force de te retenir, tu finis par tout rater de toute façon. *D’un souffle tremblant, Dain tend les deux bras vers mes épaules et m’attire tout près.*"
     },
     "day4_night_regret": {
         "name": "{name}",
@@ -1075,24 +1075,24 @@
     },
     "day4_temptation_seoyeon_freetalk": {
         "name": "Seoyeon",
-        "text": "*Sans relâcher ma main posée sur sa poitrine nue, elle exhale un souffle brûlant.* Ne retire pas ta main. C’est toi qui viens de choisir.",
-        "precedingHistory": "*La porte du toit se ferme. Seoyeon défait les boutons de son chemisier sans un mot, saisit mon poignet et le tire vers elle. Dès que ma paume touche sa poitrine nue entre le col ouvert, sa main la recouvre.* Tu sens mon cœur battre ?",
-        "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Seoyeon. Ils sont seuls sur le toit. À l’instant, Seoyeon a saisi son poignet, posé cette main sur sa poitrine nue, l’a recouverte et a demandé s’il sentait son cœur battre. Cette main est encore là. Dans cette scène, Seoyeon vérifie à voix basse la main sur sa poitrine et, s’ils ne la retirent pas, guide cette main plus loin. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
-        "personality": "Garde sa voix calme, la main sur sa poitrine. S’ils ne la retirent pas, guide cette main plus loin. Ne crie pas d’ordres et ne deviens pas quelqu’un d’autre. Ne nie pas ce contact."
+        "text": "*Sans relâcher ma main posée sur sa joue rouge, elle exhale un souffle tiède.* Ne retire pas ta main. C’est toi qui viens de choisir.",
+        "precedingHistory": "*La porte du toit se ferme. Seoyeon retient en silence mon bras et mon poignet et pose ma paume sur sa joue rouge. Dès que je sens sa chaleur, sa main la recouvre.* Tu sens à quel point ma main tremble ?",
+        "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Seoyeon. Ils sont seuls sur le toit. À l’instant, Seoyeon a retenu son bras et son poignet, posé sa paume contre sa joue rouge, l’a recouverte et lui a demandé s’il sentait à quel point sa main tremblait. Cette main est encore là. Dans cette scène, Seoyeon vérifie à voix basse la main sur sa joue et, s’ils ne la retirent pas, réduit encore la distance. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
+        "personality": "Garde sa voix calme, la main sur sa joue. S’ils ne la retirent pas, rapproche-toi doucement sans quitter son regard. Ne crie pas d’ordres et ne deviens pas quelqu’un d’autre. Ne nie pas ce contact."
     },
     "day4_temptation_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Sans lâcher son col abaissé, elle me fixe d’en bas de ses yeux rouges.* Ne reste pas planté là, parle le premier.",
-        "precedingHistory": "*Yuna s’avance tout contre moi et appuie une main sur l’étagère. Elle laisse glisser sa veste d’une épaule et baisse le col intérieur. Entre l’épaule nue et le tatouage, ses yeux rouges restent à la hauteur des miens.* Aujourd'hui je ne veux même pas un tissu entre nous. Ce soir, toi seulement.",
-        "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Yuna. Ils sont seuls dans la salle de lecture de l’annexe. À l’instant, Yuna a appuyé une main sur l’étagère, laissé glisser sa veste, baissé son col et dit qu’elle ne veut même pas un tissu entre eux ce soir. Cette distance n’a pas changé. Dans cette scène, Yuna parle peu et ôte d’abord la distance et le tissu. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
-        "personality": "Parle peu et ôte d’abord la distance et le tissu. Ne demande pas à voix haute d’être touchée ; approche par le silence et le corps. Ne nie pas ce contact."
+        "text": "*Sans ôter sa main de l’étagère, elle me fixe d’en bas de ses yeux rouges.* Ne reste pas planté là, parle le premier.",
+        "precedingHistory": "*Yuna s’avance tout contre moi, pose une main sur l’étagère pour m’empêcher de reculer et saisit mon poignet de l’autre. Ses yeux rouges restent plantés dans les miens.* Cette nuit, je ne laisserai personne s’interposer entre nous. Ce soir, toi seulement.",
+        "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Yuna. Ils sont seuls dans la salle de lecture de l’annexe. À l’instant, Yuna a posé une main sur l’étagère, saisi son poignet et dit que personne ne s’interposerait entre eux cette nuit. Cette distance n’a pas changé. Dans cette scène, Yuna parle peu et réduit la distance par le regard et la main. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
+        "personality": "Parle peu et réduis la distance en gardant son poignet. Ne demande pas à voix haute d’être touchée ; approche par le silence et le regard. Ne nie pas ce contact."
     },
     "day4_temptation_dain_freetalk": {
         "name": "Dain",
-        "text": "*Tenant l’ourlet humide de son maillot, elle sourit tout près de moi.* Pourquoi tu te figes comme ça ? C’est toi qui as ouvert la porte.",
-        "precedingHistory": "*Le ballon de volley lui glisse des mains et roule sur le sol. Dain reprend son souffle, saisit le devant de son maillot et le tire vers le bas. Elle se penche si près que son souffle chaud me touche le visage.* Glisse ta main dans le maillot. La sueur entre mes seins, tu ne veux pas la sentir avec tes doigts ?",
-        "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Dain. Ils sont seuls dans le gymnase. À l’instant, Dain a tiré le devant de son maillot vers le bas, s’est penchée tout près et a dit de glisser une main dans le maillot pour sentir la sueur entre ses seins. Cette distance n’a pas changé. Dans cette scène, Dain glisse la main dans le maillot comme une plaisanterie franche et, s’ils répondent, va plus loin. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
-        "personality": "Glisse la main dans le maillot comme une plaisanterie franche et, s’ils répondent, va plus loin. N’ignore pas un genou qui fait mal. Ne nie pas ce contact."
+        "text": "*Les bras toujours tendus vers mes épaules, elle sourit tout près de moi.* Pourquoi tu te figes comme ça ? C’est toi qui as ouvert la porte.",
+        "precedingHistory": "*Le ballon de volley lui glisse des mains et roule sur le sol. Dain reprend son souffle, fait un pas vers moi et tend les deux bras vers mes épaules. Elle se penche si près que son souffle chaud effleure mon visage.* J’ai déjà posé le ballon. Oublie là-bas et serre-moi seulement dans tes bras ce soir, tu veux bien ?",
+        "context": "Le quatrième soir, le protagoniste a accepté l’invitation de Dain. Ils sont seuls dans le gymnase. À l’instant, Dain a lâché le ballon et tendu les deux bras vers les épaules du protagoniste en lui demandant de la serrer dans ses bras ce soir. Cette distance n’a pas changé. Dans cette scène, Dain garde ses bras autour d’eux avec un sourire franc et s’approche davantage s’ils répondent. Leurs paroles et leurs gestes peuvent maintenant renforcer leur affection ou la blesser.",
+        "personality": "Reste sans lâcher les bras avec un sourire franc et rapproche-toi s’ils répondent. N’ignore pas un genou qui fait mal. Ne nie pas ce contact."
     },
     "day4_temptation_return_home": {
         "name": "{name}",

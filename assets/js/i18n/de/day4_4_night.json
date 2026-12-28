@@ -71,15 +71,15 @@
     },
     "day4_adult_counteroffer_accept_seoyeon": {
         "name": "Seoyeon",
-        "text": "*Kaum fällt die eiserne Dachtür zu, zieht Seoyeon mein Handgelenk fest an ihre Brust. Durch die offenen Blusenknöpfe strömt heißer Atem über meinen Handrücken. In der Tasche vibriert das Handy, doch sie hält meine Hand mit beiden Händen fest.* Geh nirgendwohin, bleib genau so. Spürst du, wie mein Herz schlägt?"
+        "text": "*Kaum fällt die eiserne Dachtür zu, hält Seoyeon meinen Arm und mein Handgelenk fest und legt meine Handfläche an ihre gerötete Wange. Auf der Bank vibriert das Handy, doch sie lässt nicht los.* Geh nirgendwohin, bleib genau so. Spürst du, wie sehr meine Hand zittert?"
     },
     "day4_adult_counteroffer_accept_dain": {
         "name": "Dain",
-        "text": "*Obwohl das Handy auf dem Hallenboden unentwegt klingelt, lässt Dain meinen Blick nicht los. Beim nächsten Benachrichtigungston schlingt sie atemlos die Arme um meinen Hals und schiebt meine Hand unter ihr schweißfeuchtes Trikot.* Heute Nacht lasse ich dich nirgendwo mehr hin. Ich lasse dich meinen Atem und meine ganze Wärme direkt spüren."
+        "text": "*Der Volleyball rollt über den Hallenboden. Obwohl das Handy auf der Bank unentwegt klingelt, lässt Dain meinen Blick nicht los. Beim nächsten Ton streckt sie atemlos beide Arme nach meinen Schultern aus und zieht mich nah.* Heute Nacht lasse ich dich nirgendwo mehr hin. So nah dran – kannst du wirklich gehen?"
     },
     "day4_adult_counteroffer_accept_yuna": {
         "name": "Yuna",
-        "text": "*Yuna tritt dicht heran, stützt sich am Regal ab, lässt die Jacke von den Schultern gleiten und zieht den Kragen tief hinab. Rote Augen blicken mich über der blassen Haut und dem Tattoo an. Das Handy brummt erneut.* Ich will heute Nacht nicht mal einen Stoff zwischen uns. Nur du und ich."
+        "text": "*Yuna tritt dicht heran, stützt eine Hand ans Regal, damit ich nicht zurückweichen kann, und greift mit der anderen nach meinem Handgelenk. Ihre roten Augen halten mich fest. Das Handy brummt erneut auf dem Tisch.* Heute Nacht darf niemand zwischen uns stehen. Heute will ich nur dich."
     },
     "day4_adult_night_regret_target_branch": {},
     "day4_adult_night_regret_teacher": {
@@ -324,7 +324,7 @@
     },
     "wall_seo_glimpse_4": {
         "name": "Dain",
-        "text": "*Die Tür der dunklen Halle fällt zu, und auf der Bank klingelt mein Handy unaufhörlich mit Nachrichten von Seoyeon. Sobald Dain das hört, fixiert sie meine Augen, packt die Vorderseite ihres schweißnassen Trikots und zieht an meiner Hand.* Ich weiß, dass dort jemand wartet, aber heute Abend habe ich dich zuerst geschnappt. Rede nicht nur, überzeug dich mit deinen eigenen Händen. *Dain zieht mein Handgelenk unter ihr Trikot auf ihre heiße Haut.*"
+        "text": "*Die Tür der dunklen Halle fällt zu, und auf der Bank klingelt mein Handy mit Nachrichten von Seoyeon. Sobald Dain das hört, lässt sie den Ball fallen und streckt beide Arme nach meinen Schultern aus.* Ich weiß, dass dort jemand wartet, aber heute Abend habe ich dich zuerst geschnappt. Rede nicht nur, nimm mich einfach in den Arm."
     },
     "wall_seo_yuna_tempt_1": {
         "name": "Yuna",
@@ -342,7 +342,7 @@
     },
     "wall_seo_yuna_tempt_accept": {
         "name": "Yuna",
-        "text": "*Yuna tritt heran, stützt sich am Regal ab, lässt die Jacke herabgleiten und zieht den Kragen tief herunter. Auf dem Bildschirm leuchtet Seoyeons Nachricht: „Ich bin auf der Parkbank.“* Ich will nicht mal einen Stoff zwischen uns. Heute Nacht nur du."
+        "text": "*Yuna tritt heran, stützt eine Hand ans Regal und hält ruhig mein Handgelenk fest. Auf dem Bildschirm leuchtet Seoyeons Nachricht: „Ich bin auf der Parkbank.“* Heute Nacht darf niemand zwischen uns stehen. Nur du."
     },
     "wall_dain_1": {},
     "wall_dain_pre_high_1": {
@@ -632,7 +632,7 @@
     },
     "wall_dain_glimpse_4": {
         "name": "Yuna",
-        "text": "*Yuna tritt ganz nah heran, lässt die Jacke fallen und zieht den Kragen tief herunter, während sie Dains Nachricht ignoriert: „Hintertür der Halle ist offen.“* Ich will nicht mal einen Stoff zwischen uns. Heute Nacht nur du."
+        "text": "*Yuna tritt ganz nah heran, stützt eine Hand ans Regal und hält mein Handgelenk fest, während sie Dains Nachricht ignoriert: „Hintertür der Halle ist offen.“* Heute Nacht darf niemand zwischen uns stehen. Nur du."
     },
     "wall_dain_glimpse_4_b": {
         "name": "{name}",
@@ -664,7 +664,7 @@
     },
     "wall_dain_seo_tempt_accept": {
         "name": "Seoyeon",
-        "text": "*Auf dem Handy am Dachboden blinkt eine Nachricht von Dain auf: „Ich habe die Hintertür der Halle aufgelassen.“ Bei diesem Summen hinter der geschlossenen Eisentür hält Seoyeon den Atem an und knöpft die Bluse unter ihrer Strickjacke auf.* Denk gar nicht erst daran, zu der da unten zu gehen. Heute Nacht halte ich es vor dir auch nicht länger anständig zurück. *Ihre feuchten Lippen streifen mein Ohr, als sie meine Hand auf ihre Brust zieht.*"
+        "text": "*Auf dem Handy auf der Dachbank blinkt eine Nachricht von Dain auf: „Ich habe die Hintertür der Halle aufgelassen.“ Bei diesem Summen hält Seoyeon den Atem an, greift nach meinem Arm und Handgelenk und legt meine Handfläche an ihre gerötete Wange.* Denk gar nicht erst daran, zu der da unten zu gehen. Heute Nacht kann auch ich nicht still nachgeben. *Ihre feuchten Augen zittern hinter der Brille, während warmer Atem meine Hand streift.*"
     },
     "wall_yuna_1": {},
     "wall_yuna_pre_high_1": {
@@ -862,7 +862,7 @@
     },
     "wall_yuna_glimpse_4": {
         "name": "Seoyeon",
-        "text": "*Als die Dachtür sich schließt, öffnet Seoyeon die Knöpfe ihrer Bluse und zieht mein Handgelenk zu sich. In dem Moment, in dem meine Handfläche ihre heiße Brust berührt, ertönt eine weitere Nachricht von Yuna in meiner Tasche.* Spürst du, wie mein Herz schlägt?"
+        "text": "*Als die Dachtür sich schließt, hält Seoyeon wortlos meinen Arm und mein Handgelenk fest und legt meine Handfläche an ihre gerötete Wange. Im selben Moment ertönt eine weitere Nachricht von Yuna auf der Bank.* Spürst du, wie sehr meine Hand zittert?"
     },
     "wall_yuna_dain_tempt_1": {
         "name": "{name}",
@@ -880,7 +880,7 @@
     },
     "wall_yuna_dain_tempt_accept": {
         "name": "Dain",
-        "text": "*Als das Handy auf dem Geräteschrank weiter durch Yunas Nachrichten vibriert, spannen sich Dains Fingerspitzen an.* Geh heute Nacht nicht ins Nebengebäude, bleib bei mir. Wenn man immer nur zurücksteckt, verpasst man am Ende doch alles. *Mit zitterndem Atem schlingt Dain die Arme um meinen Nacken und zieht meine Hand in ihr verschwitztes Trikot.*"
+        "text": "*Als das Handy auf der Bank weiter durch Yunas Nachrichten vibriert, spannen sich Dains Fingerspitzen an.* Geh heute Nacht nicht ins Nebengebäude, bleib bei mir. Wenn man immer nur zurücksteckt, verpasst man am Ende doch alles. *Mit zitterndem Atem streckt Dain beide Arme nach meinen Schultern aus und zieht mich nah.*"
     },
     "day4_night_regret": {
         "name": "{name}",
@@ -1075,24 +1075,24 @@
     },
     "day4_temptation_seoyeon_freetalk": {
         "name": "Seoyeon",
-        "text": "*Ohne meine Hand von ihrer nackten Brust zu lassen, atmet sie heiß aus.* Zieh die Hand nicht weg. Du hast dich doch gerade entschieden.",
-        "precedingHistory": "*Die Dachtür fällt zu. Seoyeon öffnet lautlos die Bluse, nimmt mein Handgelenk und zieht es zu sich. In dem Moment, in dem die Handfläche durch den offenen Kragen ihre nackte Brust berührt, legt sie ihre Hand darüber.* Spürst du, wie mein Herz schlägt?",
-        "context": "Am vierten Abend hat der Protagonist Seoyeons Einladung angenommen. Die beiden sind allein auf dem Dach. Gerade hat Seoyeon das Handgelenk des Protagonisten genommen, die Hand auf ihre nackte Brust gelegt, sie mit der eigenen bedeckt und gefragt, ob er ihr Herz schlagen spürt. Diese Hand liegt noch dort. In dieser Szene prüft Seoyeon mit leiser Stimme die Hand auf ihrer Brust und führt sie weiter, wenn sie nicht weggezogen wird. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
-        "personality": "Bewahre die ruhige Stimme über der Hand auf ihrer Brust. Wird sie nicht weggezogen, führe sie weiter. Schreie keine Forderungen und werde nicht jemand anders. Leugne diesen Kontakt nicht."
+        "text": "*Ohne meine Hand von ihrer geröteten Wange zu lassen, atmet sie warm aus.* Zieh die Hand nicht weg. Du hast dich doch gerade entschieden.",
+        "precedingHistory": "*Die Dachtür fällt zu. Seoyeon hält wortlos meinen Arm und mein Handgelenk fest und legt meine Handfläche an ihre gerötete Wange. Im selben Augenblick legt sie ihre Hand darüber.* Spürst du, wie sehr meine Hand zittert?",
+        "context": "Am vierten Abend hat der Protagonist Seoyeons Einladung angenommen. Die beiden sind allein auf dem Dach. Gerade hat Seoyeon seinen Arm und sein Handgelenk festgehalten, seine Handfläche an ihre gerötete Wange gelegt, sie mit der eigenen bedeckt und gefragt, ob er spürt, wie sehr ihre Hand zittert. Diese Hand liegt noch dort. In dieser Szene prüft Seoyeon mit leiser Stimme die Hand auf ihrer Wange und rückt noch näher, wenn sie nicht weggezogen wird. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
+        "personality": "Bewahre die ruhige Stimme über der Hand an ihrer Wange. Wird sie nicht weggezogen, rücke näher und halte den Blick. Schreie keine Forderungen und werde nicht jemand anders. Leugne diesen Kontakt nicht."
     },
     "day4_temptation_yuna_freetalk": {
         "name": "Yuna",
-        "text": "*Ohne den heruntergezogenen Kragen loszulassen, schaut sie mich aus roten Augen an.* Steh nicht nur stumm da, sag du zuerst etwas.",
-        "precedingHistory": "*Yuna tritt ganz nah und stützt eine Hand am Regal ab. Die Jacke rutscht von einer Schulter, und sie zieht den inneren Kragen herunter. Zwischen bloßer Schulter und Tattoo bleiben ihre roten Augen auf meiner Höhe.* Heute will ich nicht mal einen Stoff zwischen uns. Heute Nacht, nur du.",
-        "context": "Am vierten Abend hat der Protagonist Yunas Einladung angenommen. Die beiden sind allein im Leseraum des Nebengebäudes. Gerade hat Yuna eine Hand ans Regal gelegt, die Jacke rutschen lassen, den Kragen heruntergezogen und gesagt, sie wolle nicht mal einen Stoff zwischen ihnen, heute Nacht. Dieser Abstand ist unverändert. In dieser Szene hält Yuna die Worte knapp und nimmt zuerst Abstand und Stoff weg. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
-        "personality": "Halte die Sätze kurz und nimm zuerst Abstand und Stoff weg. Bitte nicht laut darum, berührt zu werden; nähere dich mit Schweigen und dem Körper. Leugne diesen Kontakt nicht."
+        "text": "*Ohne die Hand vom Regal zu nehmen, schaut sie mich aus roten Augen an.* Steh nicht nur stumm da, sag du zuerst etwas.",
+        "precedingHistory": "*Yuna tritt ganz nah, stützt eine Hand ans Regal, um mich am Zurückweichen zu hindern, und hält mein Handgelenk fest. Ihre roten Augen bleiben auf meiner Höhe.* Heute Nacht darf niemand zwischen uns stehen. Heute Nacht, nur du.",
+        "context": "Am vierten Abend hat der Protagonist Yunas Einladung angenommen. Die beiden sind allein im Leseraum des Nebengebäudes. Gerade hat Yuna eine Hand ans Regal gestützt, das Handgelenk festgehalten und gesagt, dass heute Nacht niemand zwischen ihnen stehen darf. Dieser Abstand ist unverändert. In dieser Szene hält Yuna die Worte knapp und verringert den Abstand mit Blick und Griff. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
+        "personality": "Halte die Sätze kurz und verringere den Abstand, ohne das Handgelenk loszulassen. Bitte nicht laut darum, berührt zu werden; nähere dich mit Schweigen und Blick. Leugne diesen Kontakt nicht."
     },
     "day4_temptation_dain_freetalk": {
         "name": "Dain",
-        "text": "*Das feuchte Trikot noch in der Hand, grinst sie dicht vor mir.* Warum erstarrst du so? Du hast doch zuerst die Tür aufgemacht.",
-        "precedingHistory": "*Der Volleyball rutscht ihr aus der Hand und rollt über den Boden. Dain holt Luft, greift in die Vorderseite ihres Trikots und zieht es nach unten. Sie beugt sich so nah, dass ihr warmer Atem mir ins Gesicht trifft.* Steck deine Hand ins Trikot. Den Schweiß zwischen meinen Brüsten. Willst du ihn nicht mit den Fingern spüren?",
-        "context": "Am vierten Abend hat der Protagonist Dains Einladung angenommen. Die beiden sind allein in der Turnhalle. Gerade hat Dain die Vorderseite ihres Trikots nach unten gezogen, sich ganz nah gebeugt und gesagt, er solle die Hand ins Trikot stecken und den Schweiß zwischen ihren Brüsten spüren. Dieser Abstand ist unverändert. In dieser Szene steckt Dain die Hand wie einen ehrlichen Scherz ins Trikot und geht weiter, wenn er reagiert. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
-        "personality": "Steck die Hand wie einen ehrlichen Scherz ins Trikot und geh weiter, wenn er reagiert. Ignoriere kein schmerzendes Knie. Leugne diesen Kontakt nicht."
+        "text": "*Die Arme noch nach meinen Schultern ausgestreckt, grinst sie dicht vor mir.* Warum erstarrst du so? Du hast doch zuerst die Tür aufgemacht.",
+        "precedingHistory": "*Der Volleyball rutscht ihr aus der Hand und rollt über den Boden. Dain holt Luft, tritt einen Schritt näher und streckt beide Arme nach meinen Schultern aus. Ihr warmer Atem trifft mein Gesicht.* Ich habe den Ball schon hingelegt. Vergiss dort drüben – nimm mich heute Nacht einfach in den Arm, okay?",
+        "context": "Am vierten Abend hat der Protagonist Dains Einladung angenommen. Die beiden sind allein in der Turnhalle. Gerade hat Dain den Ball fallen lassen und beide Arme um seine Schultern gelegt, um ihn zu bitten, sie heute Nacht einfach in den Arm zu nehmen. Dieser Abstand ist unverändert. In dieser Szene bleibt Dain ohne die Arme zu lösen mit einem ehrlichen Grinsen nah und geht noch näher, wenn er reagiert. Ihre Worte und Handlungen können die Zuneigung jetzt vertiefen oder verletzen.",
+        "personality": "Bleib ohne die Arme zu lösen nah und scherze ehrlich; rück näher, wenn er reagiert. Ignoriere kein schmerzendes Knie. Leugne diesen Kontakt nicht."
     },
     "day4_temptation_return_home": {
         "name": "{name}",
