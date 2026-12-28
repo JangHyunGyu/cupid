@@ -9,7 +9,7 @@
   },
   "morning2_start": {
     "name": "{name}",
-    "text": "*Deuxième matin dans mon nouveau lycée. Les plis sur les manches de mon uniforme se sont estompés depuis hier. En repensant à l'emploi du temps noté la veille, je m'arrête devant la porte de devant de ma salle de classe.*"
+    "text": "*Deuxième matin dans ma nouvelle école. Les plis sur les manches de mon uniforme se sont estompés depuis hier. En repensant à l'emploi du temps noté la veille, je m'arrête devant la porte de devant de ma salle de classe.*"
   },
   "morning2_start_2": {},
   "morning2_greet_seo_1": {},
@@ -151,7 +151,7 @@
   },
   "hidden_homeroom_d2_3": {
     "name": "Professeure principale",
-    "text": "Oui, assieds-toi. En regardant le dossier de ton ancien lycée, tes notes de lettres sortent vraiment du lot ; la matière te plaît ?"
+    "text": "Oui, assieds-toi. En regardant le dossier de ton ancienne école, tes notes de lettres sortent vraiment du lot ; la matière te plaît ?"
   },
   "hidden_homeroom_d2_3_b": {
     "name": "{name}",

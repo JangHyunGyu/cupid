@@ -876,11 +876,11 @@ class FreeTalkSystem {
 
         // 🔍 현재 배경 이미지로 장소 유추
         const locNames = {
-            default:        { es: "Escuela", ja: "学校", en: "School", fr: "Lycée", de: "Schule", pt: "Escola", zh: "学校", 'zh-tw': "學校", ko: "학교" },
+            default:        { es: "Escuela", ja: "学校", en: "School", fr: "École", de: "Schule", pt: "Escola", zh: "学校", 'zh-tw': "學校", ko: "학교" },
             room_school:    { es: "Aula", ja: "教室", en: "Classroom", fr: "Salle de classe", de: "Klassenzimmer", pt: "Sala de aula", zh: "教室", 'zh-tw': "教室", ko: "교실" },
             school_hallway: { es: "Pasillo", ja: "廊下", en: "Hallway", fr: "Couloir", de: "Flur", pt: "Corredor", zh: "走廊", 'zh-tw': "走廊", ko: "복도" },
-            'school.png':   { es: "Puerta de la escuela", ja: "校門前", en: "School Gate", fr: "Portail du lycée", de: "Schultor", pt: "Portão da escola", zh: "校门口", 'zh-tw': "校門口", ko: "교문 앞" },
-            top_school:     { es: "Azotea", ja: "屋上", en: "Rooftop", fr: "Toit du lycée", de: "Schuldach", pt: "Terraço", zh: "天台", 'zh-tw': "天台", ko: "학교 옥상" },
+            'school.png':   { es: "Puerta de la escuela", ja: "校門前", en: "School Gate", fr: "Portail de l'école", de: "Schultor", pt: "Portão da escola", zh: "校门口", 'zh-tw': "校門口", ko: "교문 앞" },
+            top_school:     { es: "Azotea", ja: "屋上", en: "Rooftop", fr: "Toit de l'école", de: "Schuldach", pt: "Terraço", zh: "天台", 'zh-tw': "天台", ko: "학교 옥상" },
             playground:     { es: "Patio", ja: "運動場", en: "Playground", fr: "Cour de récréation", de: "Schulhof", pt: "Pátio", zh: "操场", 'zh-tw': "操場", ko: "운동장" },
             gym:            { es: "Gimnasio", ja: "体育館", en: "Gym", fr: "Gymnase", de: "Turnhalle", pt: "Ginásio", zh: "体育馆", 'zh-tw': "體育館", ko: "체육관" },
             nurse_room:     { es: "Enfermería", ja: "保健室", en: "Nurse's Office", fr: "Infirmerie", de: "Krankenzimmer", pt: "Enfermaria", zh: "保健室", 'zh-tw': "保健室", ko: "보건실" },
@@ -893,10 +893,10 @@ class FreeTalkSystem {
             yuna_hideout:   { es: "Sala de lectura del anexo", ja: "別館の読書室", en: "Annex reading room", fr: "Salle de lecture de l’annexe", de: "Leseraum im Anbau", pt: "Sala de leitura do anexo", zh: "别馆阅览室", 'zh-tw': "別館閱覽室", ko: "별관 독서실" },
             cafe:          { es: "Cafetería", ja: "カフェ", en: "Café", fr: "Café", de: "Café", pt: "Café", zh: "咖啡馆", 'zh-tw': "咖啡館", ko: "카페" },
             park:          { es: "Parque", ja: "公園", en: "Park", fr: "Parc", de: "Park", pt: "Parque", zh: "公园", 'zh-tw': "公園", ko: "공원" },
-            school_back:   { es: "Entrada trasera de la escuela", ja: "学校の裏門", en: "School back gate", fr: "Entrée arrière du lycée", de: "Hinteres Schultor", pt: "Portão dos fundos da escola", zh: "学校后门", 'zh-tw': "學校後門", ko: "학교 후문" },
+            school_back:   { es: "Entrada trasera de la escuela", ja: "学校の裏門", en: "School back gate", fr: "Entrée arrière de l'école", de: "Hinteres Schultor", pt: "Portão dos fundos da escola", zh: "学校后门", 'zh-tw': "學校後門", ko: "학교 후문" },
             nurse_house:   { es: "Casa de Juwon", ja: "ジュウォンの家", en: "Juwon’s home", fr: "Chez Juwon", de: "Juwons Zuhause", pt: "Casa de Juwon", zh: "朱媛的家", 'zh-tw': "朱媛的家", ko: "주원의 집" },
             dain_broadcast_booth: { es: "Cabina de retransmisión", ja: "中継ブース", en: "Broadcast booth", fr: "Cabine de commentaire", de: "Kommentatorenkabine", pt: "Cabine de transmissão", zh: "转播间", 'zh-tw': "轉播間", ko: "중계 부스" },
-            store:         { es: "Tienda del instituto", ja: "購買", en: "School store", fr: "Kiosque du lycée", de: "Schulkiosk", pt: "Cantina da escola", zh: "学校小卖部", 'zh-tw': "學校福利社", ko: "학교 매점" },
+            store:         { es: "Tienda de la escuela", ja: "購買", en: "School store", fr: "Boutique de l'école", de: "Schulkiosk", pt: "Cantina da escola", zh: "学校小卖部", 'zh-tw': "學校福利社", ko: "학교 매점" },
             seyoun_room:   { es: "Habitación de Seoyeon", ja: "ソヨンの部屋", en: "Seoyeon's Room", fr: "Chambre de Seoyeon", de: "Seoyeons Zimmer", pt: "Quarto da Seoyeon", zh: "书妍的房间", 'zh-tw': "書妍的房間", ko: "서연의 방" },
             yuna_secret_rooftop: { es: "Azotea secreta", ja: "秘密の屋上", en: "Secret rooftop", fr: "Toit secret", de: "Geheimes Dach", pt: "Terraço secreto", zh: "秘密天台", 'zh-tw': "秘密天台", ko: "비밀 옥상" }
         };

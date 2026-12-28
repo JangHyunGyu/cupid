@@ -1,7 +1,7 @@
 {
   "after_start": {
     "name": "{name}",
-    "text": "*Le couloir d'après les cours est baigné d'une lueur rouge de fin d'après-midi. Je sors le téléphone qui vibre dans ma poche et vérifie la notification du groupe de mon ancien lycée.*"
+    "text": "*Le couloir d'après les cours est baigné d'une lueur rouge de fin d'après-midi. Je sors le téléphone qui vibre dans ma poche et vérifie la notification du groupe de mon ancienne école.*"
   },
   "after_kakao_1": {
     "name": "{name}",
@@ -48,7 +48,7 @@
   },
   "after1_jealousy_seo_lie": {
     "name": "{name}",
-    "text": "Non. Je voulais me repérer un peu dans le lycée, alors j'ai fait le tour tout seul."
+    "text": "Non. Je voulais me repérer un peu dans l'école, alors j'ai fait le tour tout seul."
   },
   "after1_jealousy_seo_lie_2": {
     "name": "Dain",
@@ -198,7 +198,7 @@
   },
   "after_hidden_homeroom_3_b": {
     "name": "{name}",
-    "text": "Comme c'est mon premier jour, je suis passé vous poser quelques questions sur la vie au lycée."
+    "text": "Comme c'est mon premier jour, je suis passé vous poser quelques questions sur la vie à l'école."
   },
   "after_hidden_homeroom_3_c": {
     "name": "Professeure principale",
@@ -223,7 +223,7 @@
   },
   "after_homeroom_ok": {
     "name": "Professeure principale",
-    "text": "Vraiment ? Si tu te sens juste un peu dépaysé, c'est que tout se passe très bien. Ce serait plutôt bizarre de se sentir aussi à l'aise dès le premier jour que dans son ancien lycée."
+    "text": "Vraiment ? Si tu te sens juste un peu dépaysé, c'est que tout se passe très bien. Ce serait plutôt bizarre de se sentir aussi à l'aise dès le premier jour que dans son ancienne école."
   },
   "after_homeroom_ok_b": {
     "name": "{name}",
@@ -245,7 +245,7 @@
   },
   "after_homeroom_honest_2": {
     "name": "{name}",
-    "text": "Vous aussi, madame, vous avez déjà changé de lycée, quand vous étiez élève ?"
+    "text": "Vous aussi, madame, vous avez déjà changé d'école, quand vous étiez élève ?"
   },
   "after_homeroom_honest_3": {
     "name": "Professeure principale",
@@ -314,7 +314,7 @@
   },
   "after_homeroom_freetalk": {
     "name": "Professeure principale",
-    "text": "*Debout côte à côte dans le couloir devant la salle des professeurs, elle réajuste le registre d'appel contre elle.* Cette première journée après ton transfert a été plutôt longue, non ? Si tu as des questions sur le lycée avant de rentrer, n'hésite pas.",
+    "text": "*Debout côte à côte dans le couloir devant la salle des professeurs, elle réajuste le registre d'appel contre elle.* Cette première journée après ton transfert a été plutôt longue, non ? Si tu as des questions sur l'école avant de rentrer, n'hésite pas.",
     "context": "[Mode : en personne] Devant la salle des professeurs, après les cours du premier jour. L'élève a demandé conseil pour s'intégrer et sa professeure principale l'a écouté. Poursuivre cet échange à partir de ses paroles et du motif de sa visite.",
     "personality": "La professeure principale est une femme attentive à la fin de la vingtaine, aux longs cheveux bruns ondulés, vêtue d'un cardigan beige. Elle inscrit l'accompagnement et les conseils dans les procédures de l'école. Elle rêvait autrefois de devenir romancière et tient toujours à l'écriture."
   },
@@ -450,7 +450,7 @@
   },
   "after_nurse_enter_10": {
     "name": "Infirmière",
-    "text": "Tout cela est du passé. J'aime beaucoup plus ce lycée. Ici, il suffit que la cloche sonne pour que même les élèves qui avaient un coup de mou repartent gaillardement en classe."
+    "text": "Tout cela est du passé. J'aime beaucoup plus cette école. Ici, il suffit que la cloche sonne pour que même les élèves qui avaient un coup de mou repartent gaillardement en classe."
   },
   "after_nurse_enter_10_b": {
     "name": "Infirmière",

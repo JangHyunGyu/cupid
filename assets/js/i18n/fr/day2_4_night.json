@@ -169,7 +169,7 @@
   "night2_seo_freetalk": {
     "name": "Seoyeon",
     "text": "Ah, attends. Tu ne dors pas encore, si ?",
-    "context": "Nous sommes au soir du deuxième jour. Seoyeon et le protagoniste poursuivent un peu leur conversation par messagerie. Ce qui s'est passé aujourd'hui au lycée et les messages qu'ils viennent d'échanger sont des faits acquis. Ils ne sortent pas encore ensemble et apprennent toujours à se connaître. Comme ils communiquent par téléphone, n'invente ni contact physique ni action dans un même lieu.",
+    "context": "Nous sommes au soir du deuxième jour. Seoyeon et le protagoniste poursuivent un peu leur conversation par messagerie. Ce qui s'est passé aujourd'hui à l'école et les messages qu'ils viennent d'échanger sont des faits acquis. Ils ne sortent pas encore ensemble et apprennent toujours à se connaître. Comme ils communiquent par téléphone, n'invente ni contact physique ni action dans un même lieu.",
     "personality": "Seoyeon est une présidente du conseil des élèves posée, aux principes bien définis. Même lorsqu'elle est intéressée, elle n'en fait pas trop : sa curiosité transparaît entre de brèves plaisanteries et des questions franches. Elle ne cherche pas à contrôler l'autre et ne se comporte pas comme si leur relation était déjà établie."
   },
   "night2_yuna_freetalk": {
@@ -190,7 +190,7 @@
   },
   "night2_hidden_nurse_1": {
     "name": "{name}",
-    "text": "*Une notification de l'application de santé du lycée s'affiche dans la barre du haut : « Dossier de l'infirmerie : éraflure au coude (légère). Conserver le pansement étanche jusqu'à demain avant les cours ; s'il se décolle, le faire remplacer à l'infirmerie. »*"
+    "text": "*Une notification de l'application de santé de l'école s'affiche dans la barre du haut : « Dossier de l'infirmerie : éraflure au coude (légère). Conserver le pansement étanche jusqu'à demain avant les cours ; s'il se décolle, le faire remplacer à l'infirmerie. »*"
   },
   "night2_hidden_nurse_2": {
     "name": "{name}",
@@ -323,7 +323,7 @@
   },
   "night2_reply_dain_1_first": {
     "name": "{name}",
-    "text": "Et demain après les cours, ça te dit aussi des tteokbokki devant le lycée ? Par contre je crains un peu le piquant haha"
+    "text": "Et demain après les cours, ça te dit aussi des tteokbokki devant l'école ? Par contre je crains un peu le piquant haha"
   },
   "night2_reply_yuna_1_established": {
     "name": "{name}",

@@ -58,7 +58,7 @@
     "night_hidden_check": {},
     "night_hidden_homeroom_1": {
         "name": "{name}",
-        "text": "*Au moment de fermer la messagerie, une notification de l'application du lycée s'affiche. Sous l'annonce de classe figure une note de la professeure principale : « Pensez à apporter le manuel de maths demain en 1re heure. Quant au nouvel élève arrivé aujourd'hui, ne te mets pas la pression et prends le temps de t'adapter. »*"
+        "text": "*Au moment de fermer la messagerie, une notification de l'application de l'école s'affiche. Sous l'annonce de classe figure une note de la professeure principale : « Pensez à apporter le manuel de maths demain en 1re heure. Quant au nouvel élève arrivé aujourd'hui, ne te mets pas la pression et prends le temps de t'adapter. »*"
     },
     "night_hidden_homeroom_2": {
         "name": "{name}",
@@ -79,7 +79,7 @@
     },
     "night_seo_late_1": {
         "name": "Seoyeon",
-        "text": "Demain matin aussi, ne sois pas en retard. On se voit au lycée."
+        "text": "Demain matin aussi, ne sois pas en retard. On se voit à l'école."
     },
     "night_seo_late_2": {
         "name": "Seoyeon",
@@ -183,7 +183,7 @@
     },
     "forced_violation_day1_after_teacher": {
         "name": "Professeure principale",
-        "text": "*Son visage se fige froidement tandis qu'elle recule d'un pas.* Ce que tu viens de faire dépasse les limites en tant qu'élève. N'approche plus. Cette affaire sera traitée selon le règlement du lycée.",
+        "text": "*Son visage se fige froidement tandis qu'elle recule d'un pas.* Ce que tu viens de faire dépasse les limites en tant qu'élève. N'approche plus. Cette affaire sera traitée selon le règlement de l'école.",
         "choices": [
             "S'excuser sans chercher d'excuses et mettre fin à la discussion.",
             "Tenter d'expliquer qu'il s'agit d'un malentendu."

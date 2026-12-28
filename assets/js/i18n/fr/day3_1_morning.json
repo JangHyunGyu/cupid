@@ -29,7 +29,7 @@
   },
   "morning3_start": {
     "name": "{name}",
-    "text": "*Vendredi matin, mon troisième jour au lycée. J'ai regardé la fenêtre de messages clignoter jusque tard dans la nuit, éteint mon réveil trois fois et fini par me lever en retard.*"
+    "text": "*Vendredi matin, mon troisième jour à l'école. J'ai regardé la fenêtre de messages clignoter jusque tard dans la nuit, éteint mon réveil trois fois et fini par me lever en retard.*"
   },
   "morning3_start_2": {
     "name": "{name}",
@@ -206,7 +206,7 @@
   },
   "morning3_react_seo_1": {
     "name": "Dain",
-    "text": "Oh, c'est quoi ? Dès le matin, tu arrives au lycée côte à côte avec la présidente ?"
+    "text": "Oh, c'est quoi ? Dès le matin, tu arrives à l'école côte à côte avec la présidente ?"
   },
   "morning3_react_seo_2": {
     "name": "{name}",
@@ -307,7 +307,7 @@
   },
   "hidden_homeroom_d3_reveal_2_b": {
     "name": "Professeure principale",
-    "text": "Je croyais qu'une fois installée au lycée, je l'oublierais. Mais chaque fois que je déménageais un tiroir, cette liasse suivait toujours."
+    "text": "Je croyais qu'une fois installée à l'école, je l'oublierais. Mais chaque fois que je déménageais un tiroir, cette liasse suivait toujours."
   },
   "hidden_homeroom_d3_reveal_2_c": {
     "name": "{name}",

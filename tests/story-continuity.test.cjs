@@ -648,8 +648,8 @@ test('SCENARIO.md full continuity audit preserves empty-router gating, visual bi
     // 4. Factual & text continuity fixes
     assert.doesNotMatch(ko.morning5_yuna_story_2.text, /사물함/);
     assert.doesNotMatch(ko.after5_farewell_yuna_high_1.text, /사물함/);
-    assert.match(ko.day5_ending_haeun_epilogue.text, /세 번째 봄/);
-    assert.match(en.day5_ending_haeun_epilogue.text, /third spring/i);
+    assert.match(ko.day5_ending_haeun_epilogue.text, /두 번째 봄/);
+    assert.match(en.day5_ending_haeun_epilogue.text, /second spring/i);
     assert.doesNotMatch(ko.day5_yuna_ending_freetalk_perfect.context, /세 번째 곡/);
     assert.match(ko.day5_yuna_ending_freetalk_perfect.context, /마지막 페이지를 처음 읽어 준/);
     assert.doesNotMatch(ko.hidden_good_nurse_3.text, /노트/);

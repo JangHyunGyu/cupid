@@ -200,7 +200,7 @@
   },
   "after2_dain_12": {
     "name": "Dain",
-    "text": "Aïe, j'ai perdu d'un cheveu ! Pari tenu, le tteokbokki devant le lycée est pour moi ! N'empêche, ta gestuelle pour frapper la balle n'a rien d'ordinaire… tu faisais semblant d'être débutant tout à l'heure alors que tu cachais ton niveau ?"
+    "text": "Aïe, j'ai perdu d'un cheveu ! Pari tenu, le tteokbokki devant l'école est pour moi ! N'empêche, ta gestuelle pour frapper la balle n'a rien d'ordinaire… tu faisais semblant d'être débutant tout à l'heure alors que tu cachais ton niveau ?"
   },
   "after2_dain_13": {
     "name": "{name}",
@@ -237,7 +237,7 @@
   "after2_dain_end": {},
   "after2_dain_end_b": {
     "name": "{name}",
-    "text": "*Au snack devant le lycée, une odeur de pâte de piment presque sucrée flotte dans l'air. Dain attrape un tteok bien rouge, pince les lèvres et souffle dessus pour le refroidir.*"
+    "text": "*Au snack devant l'école, une odeur de pâte de piment presque sucrée flotte dans l'air. Dain attrape un tteok bien rouge, pince les lèvres et souffle dessus pour le refroidir.*"
   },
   "after2_dain_end_2": {
     "name": "Dain",
@@ -261,7 +261,7 @@
   },
   "after2_dain_end_3b": {
     "name": "Dain",
-    "text": "Évidemment. À la base, j'avais été recrutée en section sportive volley pour entrer dans ce lycée."
+    "text": "Évidemment. À la base, j'avais été recrutée en section sportive volley pour entrer dans cette école."
   },
   "after2_dain_end_3c": {
     "name": "{name}",
@@ -641,7 +641,7 @@
   },
   "after2_yuna_rival_seo_mid": {
     "name": "Seoyeon",
-    "text": "Tu étais à l'annexe, donc. Le travail urgent du conseil est terminé pour aujourd'hui, alors à demain au lycée."
+    "text": "Tu étais à l'annexe, donc. Le travail urgent du conseil est terminé pour aujourd'hui, alors à demain à l'école."
   },
   "after2_yuna_rival_seo_low": {
     "name": "Seoyeon",
@@ -694,12 +694,12 @@
   },
   "after2_group_return": {
     "name": "{name}",
-    "text": "*Finissant vite de ranger, je réajuste mon sac sur l'épaule et marche vers le portail du lycée. Au-delà du terrain baigné d'un soleil couchant bas, j'aperçois les fenêtres du bâtiment où elles se tenaient toutes les deux.*"
+    "text": "*Finissant vite de ranger, je réajuste mon sac sur l'épaule et marche vers le portail de l'école. Au-delà du terrain baigné d'un soleil couchant bas, j'aperçois les fenêtres du bâtiment où elles se tenaient toutes les deux.*"
   },
   "minsu_warn_gate": {},
   "minsu_warn_1": {
     "name": "{name}",
-    "text": "*Le chemin du retour, au soleil couchant. Je viens de franchir le portail du lycée quand Minsu me rattrape à grandes enjambées par derrière.*"
+    "text": "*Le chemin du retour, au soleil couchant. Je viens de franchir le portail de l'école quand Minsu me rattrape à grandes enjambées par derrière.*"
   },
   "minsu_warn_1_b": {},
   "minsu_warn_2": {

@@ -17,7 +17,7 @@
     },
     "gate_1": {
         "name": "{name}",
-        "text": "*Recupero el aliento y cruzo la puerta del instituto. En la sombra, una chica de pelo largo y ondulado mira su reloj de pulsera; al oír mis pasos, levanta la vista hacia mí.*"
+        "text": "*Recupero el aliento y cruzo la puerta de la escuela. En la sombra, una chica de pelo largo y ondulado mira su reloj de pulsera; al oír mis pasos, levanta la vista hacia mí.*"
     },
     "seoyeon_meet_1": {
         "name": "Seoyeon",
@@ -37,7 +37,7 @@
     },
     "seoyeon_meet_5": {
         "name": "Seoyeon",
-        "text": "Sígueme por aquí. Quedan quince minutos para la reunión de la mañana, así que primero te mostraré cómo está distribuido el instituto."
+        "text": "Sígueme por aquí. Quedan quince minutos para la reunión de la mañana, así que primero te mostraré cómo está distribuido la escuela."
     },
     "seoyeon_meet_6": {
         "name": "{name}",

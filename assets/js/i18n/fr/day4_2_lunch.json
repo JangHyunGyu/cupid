@@ -1,7 +1,7 @@
 {
   "date_seo_low": {
     "name": "Seoyeon",
-    "text": "*Le banc convenu devant la fontaine est vide. Alors que j’écoute le bruit de l’eau, un court message de Seoyeon s’affiche sur mon téléphone.* Désolée, mais il vaut mieux qu’on ne se voie pas tous les deux aujourd’hui. On se voit demain à l’événement du lycée."
+    "text": "*Le banc convenu devant la fontaine est vide. Alors que j’écoute le bruit de l’eau, un court message de Seoyeon s’affiche sur mon téléphone.* Désolée, mais il vaut mieux qu’on ne se voie pas tous les deux aujourd’hui. On se voit demain à l’événement de l'école."
   },
   "date_yuna_low": {
     "name": "Yuna",
@@ -9,11 +9,11 @@
   },
   "date_dain_low": {
     "name": "Dain",
-    "text": "*Debout devant les marches du gymnase, Dain remonte jusqu’au bout la fermeture de son sac de sport, le visage fermé.* Désolée, aujourd’hui je n’ai pas le cœur à rire et traîner ensemble. On se voit demain au lycée pour l’événement."
+    "text": "*Debout devant les marches du gymnase, Dain remonte jusqu’au bout la fermeture de son sac de sport, le visage fermé.* Désolée, aujourd’hui je n’ai pas le cœur à rire et traîner ensemble. On se voit demain à l'école pour l’événement."
   },
   "date_seo_1": {
     "name": "{name}",
-    "text": "Tu attends depuis longtemps ? Te voir hors du lycée sans ton bloc-notes, on dirait presque quelqu'un d'autre. *Devant la fontaine, Seoyeon se tient en gilet en maille ivoire et jupe légère, la main sur la bandoulière de son sac.*"
+    "text": "Tu attends depuis longtemps ? Te voir hors de l'école sans ton bloc-notes, on dirait presque quelqu'un d'autre. *Devant la fontaine, Seoyeon se tient en gilet en maille ivoire et jupe légère, la main sur la bandoulière de son sac.*"
   },
   "date_seo_compliment_choice": {
     "name": "{name}",
@@ -150,7 +150,7 @@
   },
   "date_yuna_bright": {
     "name": "Yuna",
-    "text": "Par rapport à d'habitude, au lycée, c'est différent en quoi ?"
+    "text": "Par rapport à d'habitude, à l'école, c'est différent en quoi ?"
   },
   "date_yuna_bookstore": {
     "name": "{name}",
@@ -363,7 +363,7 @@
   },
   "date_yuna_trap": {
     "name": "Yuna",
-    "text": "Donc, au lycée, tu trouvais ça si difficile de venir me parler."
+    "text": "Donc, à l'école, tu trouvais ça si difficile de venir me parler."
   },
   "date_seo_tier_check": {},
   "date_seo_high_1": {
@@ -376,15 +376,15 @@
   },
   "date_seo_tentative_1": {
     "name": "{name}",
-    "text": "*Tout au long du sentier du parc, Seoyeon évite les sujets personnels et ne parle que des préparatifs de l’événement du lycée prévu demain. Près du banc face au lac, elle s’arrête.*"
+    "text": "*Tout au long du sentier du parc, Seoyeon évite les sujets personnels et ne parle que des préparatifs de l’événement de l'école prévu demain. Près du banc face au lac, elle s’arrête.*"
   },
   "date_seo_tentative_2": {
     "name": "Seoyeon",
-    "text": "Désolée, mais il vaut mieux ne pas aller plus loin aujourd’hui et rentrer doucement. Marchons ensemble jusque devant le lycée."
+    "text": "Désolée, mais il vaut mieux ne pas aller plus loin aujourd’hui et rentrer doucement. Marchons ensemble jusque devant l'école."
   },
   "date_seo_tentative_3": {
     "name": "{name}",
-    "text": "*Sans même pouvoir proposer l’étape suivante que j’avais prévue, je refais la route vers le lycée à un demi-pas d’elle.*"
+    "text": "*Sans même pouvoir proposer l’étape suivante que j’avais prévue, je refais la route vers l'école à un demi-pas d’elle.*"
   },
   "date_yuna_tier_check": {},
   "date_yuna_high_1": {
@@ -405,7 +405,7 @@
   },
   "date_yuna_tentative_3": {
     "name": "Yuna",
-    "text": "J’ai l’esprit un peu trop embrouillé pour passer à la librairie aujourd’hui. Quittons le café maintenant et rentrons tranquillement à pied vers le lycée."
+    "text": "J’ai l’esprit un peu trop embrouillé pour passer à la librairie aujourd’hui. Quittons le café maintenant et rentrons tranquillement à pied vers l'école."
   },
   "date_dain_tier_check": {},
   "date_dain_high_1": {
@@ -426,7 +426,7 @@
   },
   "date_dain_tentative_3": {
     "name": "Dain",
-    "text": "*Nous quittons les distributeurs et marchons tranquillement dans la ruelle le long du mur du lycée.* Désolée, mon genou m'inquiète un peu pour aller jusqu'au centre-ville. Mais prendre l'air avec toi, ça fait déjà du bien."
+    "text": "*Nous quittons les distributeurs et marchons tranquillement dans la ruelle le long du mur de l'école.* Désolée, mon genou m'inquiète un peu pour aller jusqu'au centre-ville. Mais prendre l'air avec toi, ça fait déjà du bien."
   },
   "day4_caught_fallout_1": {
     "name": "{name}",
@@ -465,7 +465,7 @@
   "date_dain_skip": {},
   "date_seo_neg": {
     "name": "Seoyeon",
-    "text": "*Passé l'heure du rendez-vous, le banc devant la fontaine reste froid et vide. Une courte ligne arrive sur l'écran du téléphone.* Ne viens pas au rendez-vous aujourd'hui. On se voit au lycée."
+    "text": "*Passé l'heure du rendez-vous, le banc devant la fontaine reste froid et vide. Une courte ligne arrive sur l'écran du téléphone.* Ne viens pas au rendez-vous aujourd'hui. On se voit à l'école."
   },
   "date_yuna_neg": {
     "name": "Yuna",

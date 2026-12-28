@@ -10,7 +10,7 @@
   "lunch_start_4_b": {},
   "lunch_start_5": {
     "name": "Dain",
-    "text": "*Dain surgit à mes côtés et me donne un petit coup dans le bras.* Hé, t'as pas encore mangé, pas vrai ? On fait la course jusqu'à la supérette du lycée : on parie sur un pain, et celui qui perd paie le repas d'aujourd'hui !"
+    "text": "*Dain surgit à mes côtés et me donne un petit coup dans le bras.* Hé, t'as pas encore mangé, pas vrai ? On fait la course jusqu'à la supérette de l'école : on parie sur un pain, et celui qui perd paie le repas d'aujourd'hui !"
   },
   "lunch_start_6": {
     "name": "Yuna",
@@ -48,7 +48,7 @@
   },
   "lunch_seo_4": {
     "name": "{name}",
-    "text": "Tout le toit du lycée pour toi ? Le privilège de la présidente, c'est pas rien."
+    "text": "Tout le toit de l'école pour toi ? Le privilège de la présidente, c'est pas rien."
   },
   "lunch_seo_5": {
     "name": "Seoyeon",
@@ -97,7 +97,7 @@
   },
   "lunch_seo_19": {
     "name": "Seoyeon",
-    "text": "Après toute la matinée, tu en penses quoi, de notre lycée ?"
+    "text": "Après toute la matinée, tu en penses quoi, de notre école ?"
   },
   "lunch_seo_20": {
     "name": "{name}",
@@ -105,7 +105,7 @@
   },
   "lunch_seo_21": {
     "name": "Seoyeon",
-    "text": "*Elle tapote le séparateur de la boîte du bout de ses baguettes et éclate de rire.* Je te demande comment tu trouves le lycée et tu me réponds en complimentant mon bento."
+    "text": "*Elle tapote le séparateur de la boîte du bout de ses baguettes et éclate de rire.* Je te demande comment tu trouves l'école et tu me réponds en complimentant mon bento."
   },
   "lunch_seo_22": {},
   "lunch_seo_23": {
@@ -188,7 +188,7 @@
   },
   "lunch_dain_1": {
     "name": "Dain",
-    "text": "Ouf, arrivés les premiers ! Voilà la supérette du lycée. Entrons avant que la foule débarque."
+    "text": "Ouf, arrivés les premiers ! Voilà la supérette de l'école. Entrons avant que la foule débarque."
   },
   "lunch_dain_1_aff_default": {
     "name": "Dain",
@@ -313,8 +313,8 @@
   },
   "lunch_dain_freetalk": {
     "name": "Dain",
-    "text": "*Elle plie le sachet vide, le fourre dans sa poche et, tout en restant debout, appuie un bras sur le dossier du banc.* Alors, le nouveau ! Première visite à la supérette du lycée : tu donnes quelle note ?",
-    "context": "Déjeuner du premier jour, juste après un pari à pierre-feuille-ciseaux avec Dain à la supérette du lycée. Elle a perdu et acheté le pain. Ils apprennent tout juste à se connaître.",
+    "text": "*Elle plie le sachet vide, le fourre dans sa poche et, tout en restant debout, appuie un bras sur le dossier du banc.* Alors, le nouveau ! Première visite à la supérette de l'école : tu donnes quelle note ?",
+    "context": "Déjeuner du premier jour, juste après un pari à pierre-feuille-ciseaux avec Dain à la supérette de l'école. Elle a perdu et acheté le pain. Ils apprennent tout juste à se connaître.",
     "personality": "Dain est une volleyeuse énergique qui agit souvent avant de trop réfléchir. Franche et vive dans ses réactions, elle est à la fois compétitive et bienveillante."
   },
   "lunch_yuna_1": {
@@ -441,7 +441,7 @@
   },
   "lunch_end": {
     "name": "{name}",
-    "text": "*La sonnerie de la cinquième heure résonne dans le couloir, marquant la fin de ma première pause déjeuner au lycée.*"
+    "text": "*La sonnerie de la cinquième heure résonne dans le couloir, marquant la fin de ma première pause déjeuner à l'école.*"
   },
   "lunch_dain_trap_1": {
     "name": "Dain",

@@ -2,7 +2,7 @@
 > Free browser-based visual novel (dating sim) — no download, no install. Play instantly on any device.
 
 ## About
-Cupid is a web-based romantic visual novel game set in a Korean high school. Follow a 5-day story where your choices shape relationships with unique characters. Fully playable in the browser with no installation required.
+Cupid is a web-based romantic visual novel game set in a Korean school. Follow a 5-day story where your choices shape relationships with unique characters. Fully playable in the browser with no installation required.
 
 ## Features
 - 100% browser-based — no download or install needed

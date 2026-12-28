@@ -2,7 +2,7 @@
 
 User-approved changes (archerlab, 2026-10-06). Gates, the -50 floor, the +3 turn cap, the stored cap 100
 and the penalty tiers outside skinship are unchanged. Nurse scoring is unchanged by user decision.
-Haeun is a 17-year-old student: every related rule stays non-sexual and age-appropriate.
+Haeun is an 18-year-old 2nd-year adult student (main-story non-romance care route): every related rule stays non-sexual.
 
 ## 1. Face-to-face chat tip
 The in-game tip under the chat box (`FreeTalkSystem`, face-to-face mode, all characters) used
@@ -130,7 +130,7 @@ narrower reconciliation shipped earlier that day, which kept turn 1's penalty.
   Positive scores are untouched; a welcomed act below the allowed tier gains nothing (the cap turns a gain into a loss,
   which is then floored at 0).
 - Resisted reactions (refusal, pushing away, stopping, fear, pain, crying, anger, disgust at the end of the reply),
-  turns without an intimate act, and a missing or tied reaction answer keep the score. Haeun is 17, so nothing is
+  turns without an intimate act, and a missing or tied reaction answer keep the score. Haeun is an 18-year-old 2nd-year adult (main-story non-romance care route), so nothing is
   excused for her at any stage. The forced-violation story branch (`forcedSexualViolation` "rape"/"molestation") is
   unchanged; this rule only concerns affinity.
 - With the rule the three production turns end at 0, 0 and 0 (the teacher ends each reply welcoming the act).

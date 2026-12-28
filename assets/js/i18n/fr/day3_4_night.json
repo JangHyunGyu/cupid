@@ -263,7 +263,7 @@
   },
   "forced_violation_day3_after_teacher": {
     "name": "Professeure principale",
-    "text": "*Elle recule d'un pas, le visage fermé.* Ce que tu viens de faire a clairement franchi la ligne. N'approche plus. Ce sera traité conformément au règlement du lycée.",
+    "text": "*Elle recule d'un pas, le visage fermé.* Ce que tu viens de faire a clairement franchi la ligne. N'approche plus. Ce sera traité conformément au règlement de l'école.",
     "choices": [
       "S'excuser sans chercher d'excuse, puis mettre fin à la conversation.",
       "Essayer d'expliquer qu'il s'agissait d'un malentendu."
@@ -271,7 +271,7 @@
   },
   "forced_violation_day3_teacher_apologize": {
     "name": "Professeure principale",
-    "text": "*Elle reprend brièvement son souffle.* J'ai entendu tes excuses. Malgré tout, je dois suivre la procédure du lycée, alors ne dis plus rien et sors."
+    "text": "*Elle reprend brièvement son souffle.* J'ai entendu tes excuses. Malgré tout, je dois suivre la procédure de l'école, alors ne dis plus rien et sors."
   },
   "forced_violation_day3_teacher_excuse": {
     "name": "Professeure principale",

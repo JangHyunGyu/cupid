@@ -1823,7 +1823,7 @@ test('day 2 through 5 rivalry copy stays synchronized across every supported loc
         "en": "1a375015302c7848a7e0d28a771eb8ca7c2fa8b97ad442bbb412d19d2af39b84",
         "ja": "5d283b559abef87a4cd83e089c07c5c1bb9704f9280dd0fce7857e4905334d40",
         "es": "b246b459156b4f03b89ae0c80313ea4b9897efa9c3a2b067534768b65ed9dc8b",
-        "fr": "3e6c422e6d6637ed1498da843c71012dd6d3270276c5bfda275bdd3587bd6eda",
+        "fr": "05e99b1f08071db03a2c640aa5215c669a680f072f2fb07e166eb1be0bd7e77f",
         "de": "141e5adace8a55d6acc49b6291ba50aa5be46c15712189204d41d7b1c19a049e",
         "pt": "88a2a7675da7af3d00ad72f8418a265bbe8f1fdaa351ed29d5eb68692e9dc3bb",
         "zh": "8000fe2812a1fb2944c9a9ee548d1ae9d2c645f4fb1cc53836cbdaf9b70d3bfd",

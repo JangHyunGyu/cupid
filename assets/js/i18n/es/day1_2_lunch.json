@@ -10,7 +10,7 @@
   "lunch_start_4_b": {},
   "lunch_start_5": {
     "name": "Dain",
-    "text": "*Dain aparece de pronto a mi lado y me da un golpecito en el brazo.* Oye, aún no has almorzado, ¿verdad? Vamos corriendo a la tienda del instituto: apostamos al pan y el que pierda invita el almuerzo hoy."
+    "text": "*Dain aparece de pronto a mi lado y me da un golpecito en el brazo.* Oye, aún no has almorzado, ¿verdad? Vamos corriendo a la tienda de la escuela: apostamos al pan y el que pierda invita el almuerzo hoy."
   },
   "lunch_start_6": {
     "name": "Yuna",
@@ -22,7 +22,7 @@
     "text": "*Las escaleras a la azotea, el camino hacia la tienda, el pasillo hacia la biblioteca del anexo. Primer día a la hora del almuerzo: ¿adónde debería ir?*",
     "choices": [
       "Seguir a Seoyeon hasta la azotea",
-      "Ir a la tienda del instituto con Dain",
+      "Ir a la tienda de la escuela con Dain",
       "Seguir a Yuna hasta la biblioteca"
     ]
   },

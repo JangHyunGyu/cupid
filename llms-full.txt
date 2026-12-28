@@ -145,7 +145,7 @@ Cupid is a free romance visual novel (dating sim) that runs in your browser. Ope
 - Developer: archerlab
 
 ### What is the Cupid game?
-Cupid (full title "Cupid: 5 Days of Love") is a browser visual novel set in a Korean high school. You play a transfer student for five days. Seoyeon, Yuna and Dain are the first characters you meet, and hidden routes open from your choices on Day 1. Scenes read like a messenger chat, so it is easy to play on a phone.
+Cupid (full title "Cupid: 5 Days of Love") is a browser visual novel set in a Korean school. You play a transfer student for five days. Seoyeon, Yuna and Dain are the first characters you meet, and hidden routes open from your choices on Day 1. Scenes read like a messenger chat, so it is easy to play on a phone.
 Korean is the original language. The other eight languages are translations, so some lines may read less smoothly than the Korean text.
 
 ### How to play Cupid game online
@@ -277,7 +277,7 @@ Cupid（キューピッド）は、ブラウザだけで遊べる無料の学園
 - 言語: 日本語を含む9言語。原文は韓国語で、日本語版は翻訳です
 
 ### Cupidはどんなゲームですか
-高校に転校してきた主人公として5日間を過ごす恋愛ビジュアルノベルです。最初にソヨン、ユナ、ダインと出会い、1日目の選択によって隠しルートも開きます。会話はメッセンジャー風に進むので、スマホの縦画面でも読みやすい作りです。
+学校に転校してきた主人公として5日間を過ごす恋愛ビジュアルノベルです。最初にソヨン、ユナ、ダインと出会い、1日目の選択によって隠しルートも開きます。会話はメッセンジャー風に進むので、スマホの縦画面でも読みやすい作りです。
 主人公は男子生徒で、いわゆる乙女ゲームのような女性主人公ではありません。
 
 ### ダウンロードなしで遊べる理由

@@ -217,7 +217,7 @@
   },
   "lunch2_dain_1": {
     "name": "{name}",
-    "text": "*De nouveau devant la supérette du lycée avec Dain. Bien décidée à effacer sa défaite d'hier, elle lance à tout prix une revanche à pierre-papier-ciseaux.*"
+    "text": "*De nouveau devant la supérette de l'école avec Dain. Bien décidée à effacer sa défaite d'hier, elle lance à tout prix une revanche à pierre-papier-ciseaux.*"
   },
   "lunch2_dain_2": {
     "name": "Dain",
@@ -290,7 +290,7 @@
   },
   "lunch2_dain_c2_1": {
     "name": "Dain",
-    "text": "Juste une visite du lycée... D'accord, je te crois. *Elle prend une bouchée de pain soboro, tout en jetant un coup d'œil vers la porte vitrée par où Seoyeon vient de passer.*"
+    "text": "Juste une visite de l'école... D'accord, je te crois. *Elle prend une bouchée de pain soboro, tout en jetant un coup d'œil vers la porte vitrée par où Seoyeon vient de passer.*"
   },
   "lunch2_dain_c3_1": {
     "name": "Dain",
@@ -508,7 +508,7 @@
   },
   "lunch2_yuna_c1_1": {
     "name": "Yuna",
-    "text": "Elle a quitté le lycée. Il y a exactement un an, elle a changé d'école."
+    "text": "Elle a quitté l'école. Il y a exactement un an, elle a changé d'école."
   },
   "lunch2_yuna_c1_2": {},
   "lunch2_yuna_c1_3": {
@@ -679,7 +679,7 @@
   },
   "lunch2_dain_3b_seo_lied": {
     "name": "{name}",
-    "text": "Hier j'étais occupé à faire le tour du lycée. Aujourd'hui j'avais envie de goûter ce pain de la supérette dont tu m'as parlé."
+    "text": "Hier j'étais occupé à faire le tour de l'école. Aujourd'hui j'avais envie de goûter ce pain de la supérette dont tu m'as parlé."
   },
   "lunch2_yuna_trap_bridge": {
     "name": "{name}",

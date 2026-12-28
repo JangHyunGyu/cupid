@@ -183,7 +183,7 @@
     },
     "forced_violation_day1_after_teacher": {
         "name": "Profesora",
-        "text": "*Su rostro se endurece con frialdad y da un paso atrás.* Lo que acabas de hacer ha cruzado la línea como estudiante. No te acerques más. Este asunto se tratará según el reglamento del instituto.",
+        "text": "*Su rostro se endurece con frialdad y da un paso atrás.* Lo que acabas de hacer ha cruzado la línea como estudiante. No te acerques más. Este asunto se tratará según el reglamento de la escuela.",
         "choices": [
             "Disculparse sin poner excusas y detener la conversación.",
             "Intentar explicar que fue un malentendido."

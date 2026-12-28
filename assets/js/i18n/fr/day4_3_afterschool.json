@@ -18,7 +18,7 @@
   },
   "confess_seo_3": {
     "name": "{name}",
-    "text": "*Je suis Seoyeon jusqu'au toit du lycée. Sous le garde-corps, le coucher de soleil s'estompe, et les lumières du terrain s'allument une par une.*"
+    "text": "*Je suis Seoyeon jusqu'au toit de l'école. Sous le garde-corps, le coucher de soleil s'estompe, et les lumières du terrain s'allument une par une.*"
   },
   "confess_seo_3b": {
     "name": "{name}",
@@ -117,7 +117,7 @@
   },
   "confess_yuna_1": {
     "name": "{name}",
-    "text": "*Au moment où les enseignes des cafés, dans la rue, s'allument une à une en orange, Yuna s'arrête et lève un peu le menton vers l'annexe du lycée.*"
+    "text": "*Au moment où les enseignes des cafés, dans la rue, s'allument une à une en orange, Yuna s'arrête et lève un peu le menton vers l'annexe de l'école.*"
   },
   "confess_yuna_2": {
     "name": "Yuna",
@@ -218,7 +218,7 @@
   },
   "confess_dain_1": {
     "name": "{name}",
-    "text": "*Alors que le soleil décline et allonge les ombres le long de la rue, Dain bifurque et marche devant vers le portail arrière du lycée.*"
+    "text": "*Alors que le soleil décline et allonge les ombres le long de la rue, Dain bifurque et marche devant vers le portail arrière de l'école.*"
   },
   "confess_dain_2": {
     "name": "Dain",

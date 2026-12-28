@@ -223,7 +223,7 @@
   },
   "after_homeroom_ok": {
     "name": "Profesora",
-    "text": "¿En serio? Si solo te resulta un poco extraño, vas muy bien. Sería raro que el primer día en un instituto nuevo te sintieras igual de cómodo que en el anterior."
+    "text": "¿En serio? Si solo te resulta un poco extraño, vas muy bien. Sería raro que el primer día en una escuela nueva te sintieras igual de cómodo que en la anterior."
   },
   "after_homeroom_ok_b": {
     "name": "{name}",
@@ -314,7 +314,7 @@
   },
   "after_homeroom_freetalk": {
     "name": "Profesora",
-    "text": "*De pie junto a mí en el pasillo frente a la sala de profesores, se acomoda el libro de asistencia en los brazos.* Se hizo bastante largo el primer día tras el traslado, ¿verdad? Si tienes alguna duda sobre el instituto antes de irte a casa, pregúntame.",
+    "text": "*De pie junto a mí en el pasillo frente a la sala de profesores, se acomoda el libro de asistencia en los brazos.* Se hizo bastante largo el primer día tras el traslado, ¿verdad? Si tienes alguna duda sobre la escuela antes de irte a casa, pregúntame.",
     "context": "[Medio: presencial] Frente a la sala de profesores, al acabar el primer día del alumno. Él pidió consejo para adaptarse y su tutora lo escuchó. Continúa esa conversación a partir de lo que dijo y del motivo de su visita.",
     "personality": "La tutora es una profesora que ronda los treinta y, aunque parece indiferente, no pierde de vista el estado de sus alumnos. Tiene el cabello largo, castaño y ondulado, usa un cárdigan beige y realiza la orientación y el acompañamiento mediante los procedimientos formales de la escuela. Antes soñaba con ser novelista y todavía le interesa la escritura creativa."
   },
