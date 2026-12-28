@@ -645,10 +645,10 @@ test('outward expression remains independent from affinity direction', () => {
     assert.equal(core.normalizeAvailableExpression('', expressions), '');
     assert.match(core.buildExpressionAffinityGuidance('ko'), /기계적으로 같은 방향에 맞추지 마세요/);
     assert.match(core.buildExpressionAffinityGuidance('ko'), /몹시 지치면 exhausted/);
-    assert.match(core.buildExpressionAffinityGuidance('ko'), /flushed, climax, exhausted, shy, pain, cry 가운데/);
-    assert.match(core.buildExpressionAffinityGuidance('ko'), /climax·ahegao는 실제 절정에만 씁니다\(포옹·키스·옷 위 접촉은 flushed·shy\)/);
-    assert.match(core.buildExpressionAffinityGuidance('en'), /among "flushed", "climax", "exhausted", "shy", "pain", and "cry"/);
-    assert.match(core.buildExpressionAffinityGuidance('en'), /\("climax"\/"ahegao"=orgasm only, never hugs\/kisses\/clothed touch\)/);
+    assert.match(core.buildExpressionAffinityGuidance('ko'), /flushed, shy, very_shy, lovestruck, touched, kiss, seductive, smile, exhausted 가운데/);
+    assert.doesNotMatch(core.buildExpressionAffinityGuidance('ko'), /climax|ahegao|forced_resist|forced_cry/);
+    assert.match(core.buildExpressionAffinityGuidance('en'), /among "flushed", "shy", "very_shy", "lovestruck", "touched", "kiss", "seductive", "smile", and "exhausted"/);
+    assert.doesNotMatch(core.buildExpressionAffinityGuidance('en'), /climax|ahegao|forced_resist|forced_cry/);
     assert.match(core.buildExpressionAffinityGuidance('en'), /Do not mechanically force them in the same direction/);
     assert.match(core.buildExpressionAffinityGuidance('en'), /exhausted=very tired/);
     const projected = core.projectDecisionWriterMessages([
@@ -3115,23 +3115,26 @@ test('casual outfit expression choices exclude missing school-only codes and log
         assert.equal(seoDateChoices.includes(schoolOnly), false, `Seoyeon date outfit must exclude ${schoolOnly}`);
         assert.equal(nurseHomeChoices.includes(schoolOnly), false, `Nurse home outfit must exclude ${schoolOnly}`);
     }
-    assert.equal(seoDateChoices.includes('begging_lust'), true);
+    assert.equal(seoDateChoices.includes('begging_lust'), false);
+    assert.equal(seoDateChoices.includes('climax'), false);
+    assert.equal(seoDateChoices.includes('flushed'), true);
     assert.equal(nurseHomeChoices.includes('kiss'), true);
 
     const ft = new runtimeWindow.FreeTalkSystem({}, {}, { charSlots: { center: centerSlot, left: centerSlot } }, {});
     ft.charNameMap = sandbox.CHAR_NAME_MAP;
     ft.currentSceneId = 'day5_seo_ending_freetalk_perfect';
     ft._loadCupidProtectedImage = (el, path) => { el.dataset.cupidAvatarAsset = path; };
-    const ftSel = ft.applyExpression('submissive_lust', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' });
-    assert.equal(ftSel.path, 'assets/images/characters/seyoun_date_begging_lust.webp');
-    assert.equal(ftSel.expression, 'begging_lust');
+    assert.equal(ft.applyExpression('submissive_lust', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' }), undefined);
+    const ftSel = ft.applyExpression('flushed', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' });
+    assert.equal(ftSel.path, 'assets/images/characters/seyoun_date_flushed.webp');
+    assert.equal(ftSel.expression, 'flushed');
     assert.equal(ft.applyExpression('not_a_real_expr', { name: '서연' }), undefined);
 
     const gft = Object.create(runtimeWindow.GalleryFreeTalk.prototype);
-    gft.CHAR_EXPRESSIONS = { nurse: Object.keys(runtimeWindow.CHARACTER_EXPRESSIONS.Nurse) };
+    gft.CHAR_EXPRESSIONS = { nurse: Object.keys(runtimeWindow.CHARACTER_EXPRESSIONS.Nurse).filter(c => !core.CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(c)) };
     gft.lang = 'ko';
     gft._isCasualOutfitPath = (p) => /_(?:date|home)_/.test(String(p || ''));
-    const gftSel = gft._updateExpression('breathless_kiss', 'nurse', 'turn-1');
+    const gftSel = gft._updateExpression('kiss', 'nurse', 'turn-1');
     assert.equal(gftSel.path, 'assets/images/characters/nurse_home_kiss.webp');
     assert.equal(gftSel.expression, 'kiss');
     assert.equal(gft._updateExpression('not_a_real_expr', 'nurse', 'turn-2'), undefined);

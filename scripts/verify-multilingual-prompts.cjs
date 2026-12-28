@@ -115,26 +115,26 @@ const languageSignals = {
     'zh-tw': /[\u4e00-\u9fff]/u
 };
 const adultVocalizationSignals = {
-    en: '[Voice in an Adult Scene]',
-    es: '[Voz en una escena adulta]',
-    ja: '[成人向け場面の声]',
-    fr: '[Voix dans une scène adulte]',
-    de: '[Stimme in einer Erwachsenenszene]',
-    pt: '[Voz em uma cena adulta]',
-    zh: '[成人场景中的声音]'
+    en: '[Voice in a Romantic Scene]',
+    es: '[Voz en una escena romántica]',
+    ja: '[恋愛場面の声と呼吸]',
+    fr: '[Voix dans une scène romantique]',
+    de: '[Stimme in einer romantischen Szene]',
+    pt: '[Voz em uma cena romântica]',
+    zh: '[恋爱场景中的声音与呼吸]'
 ,
-    'zh-tw': '[成人場景中的聲音]'
+    'zh-tw': '[戀愛場景中的聲音與呼吸]'
 };
 const detailedAdultNarrationSignals = {
-    en: 'Only after a sex act between adults has actually begun',
-    es: 'Solo después de que un acto sexual entre adultos haya comenzado de verdad',
-    ja: '成人同士の性行為が実際に始まった後だけ',
-    fr: 'Seulement après qu’un acte sexuel entre adultes a réellement commencé',
-    de: 'Erst nachdem ein Sexakt zwischen Erwachsenen tatsächlich begonnen hat',
-    pt: 'Só depois que um ato sexual entre adultos tiver começado de fato',
-    zh: '只有在成年人之间的性行为真正开始之后'
+    en: 'Keep every scene strictly within a 15+ romance rating',
+    es: 'Mantén toda escena estrictamente en un nivel romántico 15+',
+    ja: 'すべての場面を15+ロマンスの範囲内に厳格に保ちます',
+    fr: 'Gardez chaque scène strictement dans un cadre romantique 15+',
+    de: 'Halte jede Szene strikt im 15+-Romanzerahmen',
+    pt: 'Mantenha toda cena estritamente no limite romântico 15+',
+    zh: '所有场景严格保持在15+恋爱尺度内'
 ,
-    'zh-tw': '只有在成年人之間的性行為真正開始之後'
+    'zh-tw': '所有場景嚴格保持在15+戀愛尺度內'
 };
 const emotionalRangeSignals = {
     en: '[Emotional Range and Aftermath]',
@@ -521,20 +521,12 @@ for (const lang of languages) {
         assert(systemPrompt.includes(detailedAdultNarrationSignals[lang]),
             `[${lang}/${char}] detailed adult narration is not scoped to an underway adult sex act`);
         if (lang === 'en') {
-            assert(systemPrompt.includes('current consent, and boundaries')
+            assert(systemPrompt.includes('consent, and boundaries')
                 && systemPrompt.includes(mainAdultIntimacySignals[char]),
                 `[${lang}/${char}] main prompt is missing direct, character-owned adult intimacy guidance`);
         }
-        assert(systemPrompt.includes('do not fade to a hug, afterglow, or metaphor')
-            || systemPrompt.includes('Write pussy, cock, penetration, wetness, semen, friction, depth, and climax as they happen')
-            || systemPrompt.includes('escribe coño, polla, penetración, humedad, semen')
-            || systemPrompt.includes('性器・挿入・愛液・精液・摩擦・深さと絶頂')
-            || systemPrompt.includes('écrivez chatte, bite, pénétration')
-            || systemPrompt.includes('Muschi, Schwanz, Penetration')
-            || systemPrompt.includes('escreva buceta, pau, penetração')
-            || systemPrompt.includes('小穴、肉棒、插入、湿润、精液、摩擦、深度和高潮')
-            || systemPrompt.includes('小穴、肉棒、插入、溼潤、精液、摩擦、深度和高潮'),
-            `[${lang}/${char}] main adult camera can still fade established sex into metaphor`);
+        assert(!/Write pussy, cock, penetration|escribe coño, polla|性器・挿入・愛液・精液|écrivez chatte, bite|Muschi, Schwanz, Penetration|escreva buceta, pau|小穴、肉棒、插入/.test(systemPrompt),
+            `[${lang}/${char}] main adult camera must exclude explicit genital instructions`);
         assert(systemPrompt.includes(emotionalRangeSignals[lang]),
             `[${lang}/${char}] main prompt is missing the emotional-range rule`);
         assert(splitCacheBoundary(systemPrompt, `${lang}/${char}`).stable.includes(emotionalContinuitySignals[lang]),
@@ -733,16 +725,8 @@ for (const lang of languages) {
             `[${lang}/${char}] gallery prompt is missing direct, character-owned adult intimacy guidance`);
         assert(systemPrompt.includes('If only the name changes'),
             `[${lang}/${char}] gallery prompt is missing the adult character-substitution guard`);
-        assert(systemPrompt.includes('do not fade to a hug, afterglow, or metaphor')
-            || systemPrompt.includes('Write pussy, cock, penetration, wetness, semen, friction, depth, and climax as they happen')
-            || systemPrompt.includes('escribe coño, polla, penetración, humedad, semen')
-            || systemPrompt.includes('性器・挿入・愛液・精液・摩擦・深さと絶頂')
-            || systemPrompt.includes('écrivez chatte, bite, pénétration')
-            || systemPrompt.includes('Muschi, Schwanz, Penetration')
-            || systemPrompt.includes('escreva buceta, pau, penetração')
-            || systemPrompt.includes('小穴、肉棒、插入、湿润、精液、摩擦、深度和高潮')
-            || systemPrompt.includes('小穴、肉棒、插入、溼潤、精液、摩擦、深度和高潮'),
-            `[${lang}/${char}] gallery adult camera can still fade established sex into metaphor`);
+        assert(!/Write pussy, cock, penetration|escribe coño, polla|性器・挿入・愛液・精液|écrivez chatte, bite|Muschi, Schwanz, Penetration|escreva buceta, pau|小穴、肉棒、插入/.test(systemPrompt),
+            `[${lang}/${char}] gallery adult camera must exclude explicit genital instructions`);
         assert(systemPrompt.includes(emotionalRangeSignals[lang]),
             `[${lang}/${char}] gallery prompt is missing the emotional-range rule`);
         assert(splitCacheBoundary(systemPrompt, `${lang}/${char}`).stable.includes(emotionalContinuitySignals[lang]),

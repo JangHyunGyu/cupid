@@ -19,18 +19,28 @@ function readImage(relativePath) {
     return readPlainMedia(path.join(root, relativePath));
 }
 
-test('every romance character exposes the climax expression in every gallery language', () => {
+const excluded15Plus = [
+    'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
+    'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
+    'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
+    'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
+    'forced_resist', 'forced_cry'
+];
+
+test('every romance character excludes the 19 explicit 19+ expressions in every gallery language', () => {
     const sandbox = { window: {} };
     vm.runInNewContext(read('assets/js/gallery-data.js').toString('utf8'), sandbox);
 
     for (const language of languages) {
         for (const charId of characterIds) {
-            assert.ok(
-                sandbox.window.GalleryData.getCharacter(language, charId).expressions.includes('climax'),
-                `${language}/${charId} is missing climax`
-            );
+            const list = sandbox.window.GalleryData.getCharacter(language, charId).expressions;
+            for (const code of excluded15Plus) {
+                assert.equal(list.includes(code), false, `${language}/${charId} must exclude ${code}`);
+            }
+            assert.ok(list.includes('flushed'), `${language}/${charId} must keep flushed`);
+            assert.ok(list.includes('shy'), `${language}/${charId} must keep shy`);
+            assert.ok(list.includes('kiss'), `${language}/${charId} must keep kiss`);
         }
-        assert.notEqual(sandbox.window.GalleryData.getExpressionName(language, 'climax'), 'climax');
     }
 });
 
@@ -49,22 +59,32 @@ test('climax assets are valid transparent PNG and WebP files', () => {
     }
 });
 
-test('main and gallery free talk register climax with a strict actual-climax guard', () => {
+test('archived asset manifest preserves climax sprites while runtime FreeTalk excludes the 19 explicit codes', () => {
     const prompts = read('assets/js/prompts.js').toString('utf8');
-    const gallery = read('assets/js/gallery-freetalk.js').toString('utf8');
-    const core = read('assets/js/freetalk-core.js').toString('utf8');
+    const sandbox = { window: {}, console };
+    vm.runInNewContext(read('assets/js/freetalk-core.js').toString('utf8'), sandbox);
+    vm.runInNewContext(read('assets/js/gallery-data.js').toString('utf8'), sandbox);
+    vm.runInNewContext(read('assets/js/gallery-freetalk.js').toString('utf8'), sandbox);
 
     for (const charId of dedicatedAssetIds) {
         assert.match(prompts, new RegExp(`climax: 'assets/images/characters/${charId}_climax\\.png'`));
     }
-    for (const charId of characterIds) {
-        assert.match(gallery, new RegExp(`${charId}: \\[[^\\]]*'climax'`));
+    const core = sandbox.window.CupidFreeTalkCore;
+    assert.deepEqual([...core.CUPID_15PLUS_EXCLUDED_EXPRESSIONS], excluded15Plus);
+    for (const code of excluded15Plus) {
+        assert.equal(core.normalizeAvailableExpression(code, ['normal', 'flushed', code]), '');
     }
-    assert.match(core, /climax는 성인 간 성행위에서 이번 응답에 절정이 있을 때만/);
-    assert.match(core, /Use climax only for an orgasm in this response during consensual adult sex/);
+    const gft = new sandbox.window.GalleryFreeTalk('ko', {});
+    for (const charId of characterIds) {
+        for (const code of excluded15Plus) {
+            assert.equal(gft.CHAR_EXPRESSIONS[charId].includes(code), false, `GalleryFreeTalk ${charId} must exclude ${code}`);
+        }
+    }
+    assert.doesNotMatch(core.buildExpressionAffinityGuidance('ko'), /climax|ahegao|forced_resist|forced_cry/);
+    assert.doesNotMatch(core.buildExpressionAffinityGuidance('en'), /climax|ahegao|forced_resist|forced_cry/);
 });
 
-test('all 57 multi-variant expression sprites are registered in GalleryData and randomly selected in FreeTalk', () => {
+test('active multi-variant expression sprites remain registered in GalleryData while excluded 19+ variants are filtered out', () => {
     const sandbox = { window: {}, console };
     vm.runInNewContext(read('assets/js/gallery-data.js').toString('utf8'), sandbox);
     vm.runInNewContext(read('assets/js/freetalk-core.js').toString('utf8'), sandbox);
@@ -75,6 +95,7 @@ test('all 57 multi-variant expression sprites are registered in GalleryData and 
         for (const [charId, variantGroups] of Object.entries(GalleryData.EXPRESSION_VARIANTS)) {
             const char = GalleryData.getCharacter(lang, charId);
             for (const [baseExpr, suffixes] of Object.entries(variantGroups)) {
+                assert.equal(excluded15Plus.includes(baseExpr), false, `EXPRESSION_VARIANTS must exclude ${baseExpr}`);
                 const baseReq = GalleryData.getExpressionRequirement(charId, baseExpr);
                 for (const suffix of suffixes) {
                     const variantCode = `${baseExpr}_${suffix}`;
@@ -86,7 +107,7 @@ test('all 57 multi-variant expression sprites are registered in GalleryData and 
         }
     }
 
-    // Each interval selects its registered image; repeated draws remain eligible.
+    // Underlying CHARACTER_EXPRESSION_VARIANTS map remains intact for archived R2 asset parity.
     for (const [charKey, exprMap] of Object.entries(sandbox.window.CHARACTER_EXPRESSION_VARIANTS)) {
         if (!['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse', 'Haeun', 'Minsu'].includes(charKey)) continue;
         for (const [expr, expectedList] of Object.entries(exprMap)) {

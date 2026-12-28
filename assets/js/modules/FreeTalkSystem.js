@@ -43,7 +43,10 @@ function cupidExpressionImageChoices(sceneName, displayName, outfitScene = null)
     const expressionMap = typeof getCharacterExpressionSet === 'function'
         ? getCharacterExpressionSet(sceneName, displayName)
         : null;
-    const excluded = new Set(CupidFreeTalkCore.NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS || ['bikini']);
+    const excluded = new Set([
+        ...(CupidFreeTalkCore.NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS || ['bikini']),
+        ...(CupidFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSIONS || [])
+    ]);
     const galleryData = typeof window !== 'undefined' ? window.GalleryData : null;
     const scenePortrait = String(
         (outfitScene && (outfitScene.character || (outfitScene.characters && outfitScene.characters.center && outfitScene.characters.center.src) || (outfitScene.characters && outfitScene.characters.center))) || ''

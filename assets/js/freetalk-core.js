@@ -554,25 +554,33 @@
     function buildExpressionAffinityGuidance(lang = 'ko') {
         const isKo = String(lang || 'ko').toLowerCase().startsWith('ko');
         if (isKo) {
-            return 'expression은 겉표정, affinity는 관계 변화. 기계적으로 같은 방향에 맞추지 마세요. 화자 코드만 먼저 적고, 성행위 중엔 flushed, climax, exhausted, shy, pain, cry 가운데 고르되 climax·ahegao는 실제 절정에만 씁니다(포옹·키스·옷 위 접촉은 flushed·shy). sexual_refusal·forced_resist·forced_cry는 원치 않거나 강압적인 성접촉에만 쓰고 일상엔 금지. ' + buildExhaustionExpressionGuidance(lang);
+            return 'expression은 겉표정, affinity는 관계 변화. 기계적으로 같은 방향에 맞추지 마세요. 화자 코드만 먼저 적고, 로맨틱·친밀 장면엔 flushed, shy, very_shy, lovestruck, touched, kiss, seductive, smile, exhausted 가운데 가장 맞는 표정을 고릅니다. sexual_refusal은 원치 않거나 강압적인 성접촉을 거절할 때만 쓰고 일상엔 금지. ' + buildExhaustionExpressionGuidance(lang);
         }
-        return 'expression=face; affinity=relationship. Do not mechanically force them in the same direction. Use speaker codes first. During sex, pick among "flushed", "climax", "exhausted", "shy", "pain", and "cry" ("climax"/"ahegao"=orgasm only, never hugs/kisses/clothed touch). Use "sexual_refusal", "forced_resist", and "forced_cry" only during coerced/unwanted sex (never everyday talk). ' + buildExhaustionExpressionGuidance(lang);
+        return 'expression=face; affinity=relationship. Do not mechanically force them in the same direction. Use speaker codes first. During romantic or affectionate scenes, pick among "flushed", "shy", "very_shy", "lovestruck", "touched", "kiss", "seductive", "smile", and "exhausted". Use "sexual_refusal" only when refusing unwanted sexual advances (never everyday talk). ' + buildExhaustionExpressionGuidance(lang);
     }
 
     const NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS = Object.freeze(['bikini']);
     const NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET = new Set(NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS);
+    const CUPID_15PLUS_EXCLUDED_EXPRESSIONS = Object.freeze([
+        'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
+        'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
+        'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
+        'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
+        'forced_resist', 'forced_cry'
+    ]);
+    const CUPID_15PLUS_EXCLUDED_EXPRESSION_SET = new Set(CUPID_15PLUS_EXCLUDED_EXPRESSIONS);
 
     function normalizeAvailableExpression(expression, validExpressions = []) {
         const valid = new Set(
             (Array.isArray(validExpressions) ? validExpressions : Object.keys(validExpressions || {}))
                 .map(value => String(value || '').toLowerCase())
-                .filter(value => value && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(value))
+                .filter(value => value && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(value) && !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(value))
         );
         const requested = String(expression || '').toLowerCase();
         const canonical = requested === 'shy2'
             ? 'very_shy'
             : (requested === 'neutral' && !valid.has('neutral') ? 'normal' : requested);
-        return canonical && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(canonical) && valid.has(canonical) ? canonical : '';
+        return canonical && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(canonical) && !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(canonical) && valid.has(canonical) ? canonical : '';
     }
 
     function normalizeNonNegativeInteger(value, fallback = 0) {
@@ -2802,6 +2810,8 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
         buildExpressionAffinityGuidance,
         buildExhaustionExpressionGuidance,
         NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS,
+        CUPID_15PLUS_EXCLUDED_EXPRESSIONS,
+        CUPID_15PLUS_EXCLUDED_EXPRESSION_SET,
         normalizeAvailableExpression,
         normalizePromptBlockForCache,
         shouldFailOverAiResponse,

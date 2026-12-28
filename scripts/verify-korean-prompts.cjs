@@ -210,11 +210,11 @@ function assertCommonKoreanPrompt(prompt, label) {
         `${label} consensual adult roleplay no longer preserves real stop and safety signals`);
     assert(stablePrompt.includes('포괄 동의가 아닙니다.'),
         `${label} consensual adult roleplay can still become blanket consent`);
-    assert(prompt.includes('[성인 장면의 목소리]'), `${label} is missing the conditional adult vocalization rule`);
-    assert(prompt.includes('몸이 통제를 놓으면 크고 거친 소리도 가능합니다.'),
-        `${label} still suppresses strong character vocalization at high stimulation`);
-    assert(prompt.includes('성격·주도권·수치심·감정에 맞춰 크기와 형태를 고릅니다.'),
-        `${label} does not let character identity control vocalization`);
+    assert(prompt.includes('[로맨스 장면의 호흡과 목소리]'), `${label} is missing the 15+ romance vocalization rule`);
+    assert(prompt.includes('15세 이용가 로맨스 수위 안에서 성격·감정·거리에 맞춰 표현합니다.'),
+        `${label} does not bound vocalization to 15+ romance`);
+    assert(!prompt.includes('몸이 통제를 놓으면 크고 거친 소리도 가능합니다.'),
+        `${label} still contains explicit high-stimulation vocalization wording`);
     assert(prompt.includes('같은 의성어나 횟수·단계 할당량을 반복하지 않습니다.'),
         `${label} can still impose stock sounds or a per-reply quota`);
     assert(!prompt.includes('[현재 진행 상황]') && !prompt.includes('; 턴='),
@@ -375,8 +375,10 @@ function verifyMainAndGalleryPrompts(context) {
         assert(!galleryPrompt.includes('[성적]'), `[gallery/${character.key}] injected the adult example`);
         assert(galleryPrompt.includes('당신은') && galleryPrompt.includes('다른 인물은 언급 반응으로만 남깁니다'), `[gallery/${character.key}] missing the in-world role rule`);
         assert(galleryPrompt.includes('연인 관계:'), `[gallery/${character.key}] missing the relationship label`);
-        assert(['보지', '자지', '삽입', '애액', '정액', '절정'].every(term => galleryPrompt.includes(term)),
-            `[gallery/${character.key}] can still hide established adult sex behind indirect wording`);
+        assert(['보지', '자지', '삽입', '애액', '정액'].every(term => !galleryPrompt.includes(term)),
+            `[gallery/${character.key}] must exclude explicit genital/fluid terms under 15+ romance rating`);
+        assert(galleryPrompt.includes('15세 이용가 로맨스 수위를 엄격히 지킵니다'),
+            `[gallery/${character.key}] is missing the 15+ romance rating camera rule`);
         assert(galleryPrompt.includes(character.intimateGallerySignal || character.intimateSignal),
             `[gallery/${character.key}] is missing its character-owned adult intimacy cadence`);
         assert(galleryPrompt.includes('다른 인물로 바꿔도 그대로 통하는 뻔한 반응은 쓰지 않습니다'),
@@ -395,20 +397,19 @@ function verifyMainAndGalleryPrompts(context) {
             assert(!mainPrompt.includes('이미 성인 연인'),
                 `[main/${character.key}] school-era sex still assumes a post-graduation relationship`);
         }
-        assert(mainPrompt.includes('성인 소설의 본장면') && mainPrompt.includes('묘사 강도와 반응은 이 인물'),
-            `[main/${character.key}] can still hide established adult sex behind indirect wording`);
+        assert(mainPrompt.includes('15세 이용가 로맨스 수위를 엄격히 지킵니다') && !mainPrompt.includes('성인 소설의 본장면'),
+            `[main/${character.key}] must enforce 15+ romance camera without explicit adult-novel wording`);
         assert(mainPrompt.includes(character.intimateSignal),
             `[main/${character.key}] is missing its character-owned adult intimacy cadence`);
-        assert(mainPrompt.includes('완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다'),
-            `[main/${character.key}] adult camera can still fade established sex into metaphor`);
-        assert(galleryPrompt.includes('완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다'),
-            `[gallery/${character.key}] adult camera can still fade established sex into metaphor`);
+        assert(!mainPrompt.includes('보지·자지·삽입·애액·정액') && !mainPrompt.includes('완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다'),
+            `[main/${character.key}] must exclude explicit genital/erotica narration instructions`);
+        assert(!galleryPrompt.includes('보지·자지·삽입·애액·정액') && !galleryPrompt.includes('완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다'),
+            `[gallery/${character.key}] must exclude explicit genital/erotica narration instructions`);
         for (const prompt of [mainPrompt, galleryPrompt]) {
-            assert(prompt.includes('성인 인물 사이의 성행위가 실제로 시작된 뒤에만')
-                && prompt.includes('성인 소설의 본장면처럼 매우 구체적으로')
-                && prompt.includes('접촉 위치와 몸의 움직임')
-                && prompt.includes('행위가 시작되기 전에는 수위를 앞당기지 않습니다'),
-                `[${character.key}] detailed adult narration is not strictly scoped to an underway adult sex act`);
+            assert(prompt.includes('모든 장면은 15세 이용가 로맨스 수위를 엄격히 지킵니다')
+                && prompt.includes('노골적 성행위, 성기·체액·탈의·과도한 신체 노출 묘사는 일절 금지')
+                && !prompt.includes('성인 소설의 본장면'),
+                `[${character.key}] 15+ romance narration boundary is missing or still contains explicit wording`);
         }
 
         const sharedCastKnowledge = context.window.getCupidSharedCastKnowledge(
@@ -693,19 +694,20 @@ function verifyLatestUserCanon(context) {
     assert(warmingAffinity.includes('손잡기나 짧은 포옹까지 가능')
         && warmingAffinity.includes('키스, 성적인 접촉, 성행위는 거절하거나 멈춥니다'),
         '20-39 affinity no longer has a distinct light-touch ceiling');
-    assert(trustingAffinity.includes('손잡기, 포옹, 키스')
-        && trustingAffinity.includes('지금 서로 원하는 흐름이 분명할 때만 시작'),
-        '40-59 affinity no longer separates kissing from sexual escalation');
-    assert(closeAffinity.includes('원치 않는 방식·시점')
-        && closeAffinity.includes('지금 원하는 접근은 반기거나 먼저'),
-        '60-79 affinity no longer requires mutual desire before sex');
-    assert(highAffinity.includes('원하면 먼저 다가갈 수 있고')
-        && highAffinity.includes('높은 호감이 현재 욕망이나 모든 행위의 선호를 뜻하지 않습니다'),
-        '80-100 affinity no longer permits initiative while preserving choice');
+    assert(trustingAffinity.includes('손잡기, 포옹, 가벼운 입맞춤')
+        && trustingAffinity.includes('15세 이용가 로맨스 수위를 지키며')
+        && trustingAffinity.includes('노골적인 성행위·탈의·성적 부위 접촉은 캐릭터답게 거절'),
+        '40-59 affinity no longer enforces 15+ romance bounds');
+    assert(closeAffinity.includes('원치 않는 방식·시점은 거절')
+        && closeAffinity.includes('15세 이용가 로맨스 수위를 지키기 위해 하지 않습니다'),
+        '60-79 affinity no longer enforces 15+ romance bounds');
+    assert(highAffinity.includes('15세 이용가 로맨스 수위를 지키며')
+        && highAffinity.includes('노골적인 성행위·성기·체액·탈의 묘사는 하지 않습니다'),
+        '80-100 affinity no longer enforces 15+ romance bounds');
     assert(lowAffinity.includes('완료형으로 써도')
         && lowAffinity.includes('시도로만 처리합니다')
-        && lowAffinity.includes('이미 진행 중이라면 호감도만 보고 장면을 되감지 않습니다'),
-        'affinity guidance lost attempt handling or underway-scene continuity');
+        && lowAffinity.includes('15세 이용가 로맨스 수위를 넘지 않습니다'),
+        'affinity guidance lost attempt handling or 15+ continuity rule');
     for (const score of [0, 25, 50, 70, 90, 100]) {
         const rule = affinityGuidance(score);
         for (const signal of ['종류·강도·공개성·주도권·위험', '부끄러움·신체 반응·애정은 동의와 별개', '한 행동의 수용은 다음 행동의 승낙이 아니며', '반응을 무작위로 바꾸거나']) {
@@ -891,11 +893,11 @@ function verifyWiringAndScenePrompts() {
 function verifyAdultExamplesOwnUserActions() {
     const source = require('./example-dialogues-ko-data.cjs');
     for (const [character, list] of Object.entries(source.dialogues)) {
-        const example = list.find(item => item.sexual);
-        assert(example, `${character} is missing its adult gallery example`);
-        assert(example.user.includes('*'), `${character} adult example does not establish the user's action`);
-        assert(/젖은 보지|삽입/.test(example.user),
-            `${character} adult example does not establish an already-sexual scene`);
+        const example = list.find(item => item.situation === '친밀/로맨스');
+        assert(example, `${character} is missing its 15+ romance example`);
+        assert(example.user.includes('*'), `${character} romance example does not establish the user's action`);
+        assert(!/젖은 보지|삽입|자지/.test(example.user) && !/젖은 보지|삽입|자지/.test(example.reply),
+            `${character} romance example must exclude explicit sexual anatomy`);
         for (const staleBeat of [
             '네 손이 허벅지 안쪽을 훑자',
             '손가락이 움직이자',

@@ -2839,7 +2839,7 @@ const confusedExpressionLabels = { ko: '어리둥절 (당황)', en: 'Confused', 
 const relievedExpressionLabels = { ko: '안도', en: 'Relieved', ja: '安堵', es: 'Aliviada', fr: 'Soulagée', de: 'Erleichtert', pt: 'Aliviada', zh: '松了口气' , 'zh-tw': '鬆了口氣' };
 const sobExpressionLabels = { ko: '오열 (통곡)', en: 'Sobbing', ja: '号泣', es: 'Sollozando', fr: 'En sanglots', de: 'Schluchzend', pt: 'Soluçando', zh: '痛哭' , 'zh-tw': '痛哭' };
 const screamExpressionLabels = { ko: '비명 (경악)', en: 'Screaming', ja: '悲鳴', es: 'Gritando', fr: 'Hurlant', de: 'Schreiend', pt: 'Gritando', zh: '尖叫' , 'zh-tw': '尖叫' };
-const chokingExpressionLabels = { ko: '질식 (구강 삽입)', en: 'Choking', ja: '窒息', es: 'Ahogándose', fr: 'Étouffant', de: 'Würgend', pt: 'Engasgando', zh: '窒息' , 'zh-tw': '窒息' };
+const chokingExpressionLabels = { ko: '질식', en: 'Choking', ja: '窒息', es: 'Ahogándose', fr: 'Étouffant', de: 'Würgend', pt: 'Engasgando', zh: '窒息' , 'zh-tw': '窒息' };
 const deadExpressionLabels = { ko: '사망 (시체)', en: 'Dead', ja: '死亡', es: 'Muerta', fr: 'Morte', de: 'Tot', pt: 'Morta', zh: '死亡' , 'zh-tw': '死亡' };
 const humiliatedExpressionLabels = { ko: '굴욕 (수치)', en: 'Humiliated', ja: '屈辱', es: 'Humillada', fr: 'Humiliée', de: 'Gedemütigt', pt: 'Humilhada', zh: '屈辱' , 'zh-tw': '屈辱' };
 const dumbfoundedExpressionLabels = { ko: '어이없음 (황당)', en: 'Dumbfounded', ja: '呆れ (ジト目)', es: 'Atónita', fr: 'Sidérée', de: 'Fassungslos', pt: 'Perplexa', zh: '无语' , 'zh-tw': '無語' };
@@ -2999,6 +2999,45 @@ GalleryData.EXPRESSION_VARIANTS = Object.freeze({
         climax: ['02', '03', '04', '05', '06', '07']
     }
 });
+GalleryData.EXCLUDED_15PLUS_EXPRESSIONS = Object.freeze([
+    'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
+    'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
+    'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
+    'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
+    'forced_resist', 'forced_cry'
+]);
+(function filterCupid15PlusGalleryExpressions() {
+    const excludedSet = new Set(GalleryData.EXCLUDED_15PLUS_EXPRESSIONS);
+    const isExcludedExpr = code => {
+        const base = String(code || '').toLowerCase().replace(/^(?:date|home)_/, '').replace(/_[0-9]{2}$/, '');
+        return excludedSet.has(base);
+    };
+    for (const lang of Object.keys(GalleryData.characters || {})) {
+        for (const charObj of Object.values(GalleryData.characters[lang] || {})) {
+            if (Array.isArray(charObj.expressions)) {
+                charObj.expressions = charObj.expressions.filter(code => !isExcludedExpr(code));
+            }
+        }
+    }
+    const filteredOutfits = {};
+    for (const [charId, outfitMap] of Object.entries(GalleryData.OUTFIT_EXPRESSIONS || {})) {
+        filteredOutfits[charId] = {};
+        for (const [outfitKey, list] of Object.entries(outfitMap || {})) {
+            filteredOutfits[charId][outfitKey] = Array.isArray(list) ? list.filter(code => !isExcludedExpr(code)) : list;
+        }
+    }
+    GalleryData.OUTFIT_EXPRESSIONS = Object.freeze(filteredOutfits);
+    const filteredVariants = {};
+    for (const [charId, variantMap] of Object.entries(GalleryData.EXPRESSION_VARIANTS || {})) {
+        filteredVariants[charId] = {};
+        for (const [baseExpr, suffixes] of Object.entries(variantMap || {})) {
+            if (!excludedSet.has(String(baseExpr || '').toLowerCase())) {
+                filteredVariants[charId][baseExpr] = suffixes;
+            }
+        }
+    }
+    GalleryData.EXPRESSION_VARIANTS = Object.freeze(filteredVariants);
+})();
 GalleryData.getExpressionRequirement = function (charId, expression) { var __oc8, __oc9;
     const baseExpressions = ((((__oc8 = this.getCharacter('ko', charId)) === null || __oc8 === void 0 ? void 0 : __oc8.expressions)) || ['normal'])
         .filter(name => name !== 'exhausted' && !/^(date|home)_/.test(name) && !/_[0-9]{2}$/.test(name));

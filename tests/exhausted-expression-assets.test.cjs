@@ -153,7 +153,7 @@ test('casual-outfit FreeTalk keeps date/home sprites across applyExpression, tag
                 charNameMap: { [name]: name }
             });
             const scene = { name, character: `assets/images/characters/${id}_${outfit}_normal.webp` };
-            for (const expr of ['normal', 'angry', 'shy', 'flushed', 'climax', 'ahegao', 'exhausted', 'pain', 'undressed_shy']) {
+            for (const expr of ['normal', 'angry', 'shy', 'flushed', 'kiss', 'seductive', 'exhausted', 'pain']) {
                 const selection = main.applyExpression.call(context, expr, scene);
                 assert.match(selection.path, pattern);
                 assert.match(slotImg.selectedAsset, pattern);
@@ -172,7 +172,7 @@ test('casual-outfit FreeTalk keeps date/home sprites across applyExpression, tag
         const gftImg = { dataset: { cupidAvatarAsset: 'assets/images/characters/nurse_home_smile.webp' } };
         runtime.document.getElementById = id => (id === 'gft-char-img' ? gftImg : image);
         try {
-            for (const expr of ['normal', 'angry', 'climax', 'exhausted', 'pain']) {
+            for (const expr of ['normal', 'angry', 'flushed', 'exhausted', 'pain']) {
                 const sel = gft._updateExpression(expr, 'nurse');
                 assert.match(sel.path, /^assets\/images\/characters\/nurse_home_[a-z0-9_]+\.webp$/);
                 assert.match(gftImg.selectedAsset, /^assets\/images\/characters\/nurse_home_[a-z0-9_]+\.webp$/);
@@ -203,7 +203,7 @@ test('casual-outfit FreeTalk keeps date/home sprites when scene.character and CH
                     shy: `assets/characters/${canonicalFolder}/expressions/shy/01/sprite.png`,
                     angry: `assets/characters/${canonicalFolder}/expressions/angry/01/sprite.png`,
                     flushed: `assets/characters/${canonicalFolder}/expressions/flushed/01/sprite.png`,
-                    climax: `assets/characters/${canonicalFolder}/expressions/climax/01/sprite.png`,
+                    kiss: `assets/characters/${canonicalFolder}/expressions/kiss/01/sprite.png`,
                     exhausted: `assets/characters/${canonicalFolder}/expressions/exhausted/01/sprite.png`
                 }
             };
@@ -216,7 +216,7 @@ test('casual-outfit FreeTalk keeps date/home sprites when scene.character and CH
                 _sessionOutfitPortrait: openingCanonical
             });
             const pattern = new RegExp(`^assets/images/characters/${id}_${outfit}_[a-z0-9_]+\\.webp$`);
-            for (const expr of ['normal', 'shy', 'angry', 'flushed', 'climax', 'exhausted']) {
+            for (const expr of ['normal', 'shy', 'angry', 'flushed', 'kiss', 'exhausted']) {
                 const sel = main.applyExpression.call(context, expr, { name, character: openingCanonical });
                 assert.match(sel.path, pattern);
                 assert.match(slotImg.selectedAsset, pattern);
@@ -240,7 +240,7 @@ test('casual-outfit FreeTalk keeps date/home sprites when scene.character and CH
         try {
             gft._hydratePendingCharacterImage();
             assert.equal(gftImg.selectedAsset, 'assets/images/characters/nurse_home_normal.webp');
-            for (const expr of ['shy', 'angry', 'climax', 'exhausted']) {
+            for (const expr of ['shy', 'angry', 'flushed', 'exhausted']) {
                 const sel = gft._updateExpression(expr, 'nurse');
                 assert.match(sel.path, /^assets\/images\/characters\/nurse_home_[a-z0-9_]+\.webp$/);
                 assert.match(gftImg.selectedAsset, /^assets\/images\/characters\/nurse_home_[a-z0-9_]+\.webp$/);

@@ -659,9 +659,11 @@ try {
         const diskExpressions = sourcePngs
             .map(file => file.slice((charId + '_').length, -'.png'.length))
             .sort();
+        const excluded15PlusSet = new Set(GalleryDataClass.EXCLUDED_15PLUS_EXPRESSIONS || []);
+        const isExcluded15Plus = expr => excluded15PlusSet.has(String(expr || '').toLowerCase().replace(/^(?:date|home)_/, '').replace(/_[0-9]{2}$/, ''));
         for (const lang of galleryLanguages) {
             const galleryExpressions = GalleryDataClass.characters?.[lang]?.[charId]?.expressions || [];
-            const missingFromGallery = diskExpressions.filter(expr => !galleryExpressions.includes(expr));
+            const missingFromGallery = diskExpressions.filter(expr => !isExcluded15Plus(expr) && !galleryExpressions.includes(expr));
             if (missingFromGallery.length > 0) {
                 errors.push('[GALLERY_ASSET] gallery-data.js: ' + lang + '/' + charId
                     + ' missing expressions: ' + missingFromGallery.join(', '));
@@ -2022,26 +2024,19 @@ try {
     const thirdPersonAdultCameraSignals = [
         'function buildCupidThirdPersonAdultCameraRule(',
         'narration은 모두 3인칭으로 쓰고',
-        '성인 인물 사이의 성행위가 실제로 시작된 뒤에만',
-        '성인 소설의 본장면처럼 매우 구체적으로',
-        '보지·자지·삽입·애액·정액·마찰·깊이와 절정을 실제 접촉 그대로 쓰고',
+        '모든 장면은 15세 이용가 로맨스 수위를 엄격히 지킵니다',
+        '노골적 성행위, 성기·체액·탈의·과도한 신체 노출 묘사는 일절 금지',
         'Use third person for all narration',
-        'Only after a sex act between adults has actually begun',
-        'close, sequential specificity of an explicit adult-novel scene',
-        'Write pussy, cock, penetration, wetness, semen, friction, depth, and climax as they happen',
-        'Solo después de que un acto sexual entre adultos haya comenzado de verdad',
-        'escribe coño, polla, penetración, humedad, semen, fricción, profundidad y orgasmo',
-        '成人同士の性行為が実際に始まった後だけ',
-        '性器・挿入・愛液・精液・摩擦・深さと絶頂を実際の接触として描き',
-        'Seulement après qu’un acte sexuel entre adultes a réellement commencé',
-        'écrivez chatte, bite, pénétration, humidité, sperme, frottement, profondeur et orgasme',
-        'Erst nachdem ein Sexakt zwischen Erwachsenen tatsächlich begonnen hat',
-        'Muschi, Schwanz, Penetration, Nässe, Sperma, Reibung, Tiefe und Orgasmus',
-        'Só depois que um ato sexual entre adultos tiver começado de fato',
-        'escreva buceta, pau, penetração, umidade, sêmen, fricção, profundidade e orgasmo'
+        'Keep every scene strictly within a 15+ romance rating',
+        'Never write explicit sex acts, genitals, bodily fluids, undressing, or graphic erotica',
+        'Mantén toda escena estrictamente en un nivel romántico 15+',
+        'すべての場面を15+ロマンスの範囲内に厳格に保ちます',
+        'Gardez chaque scène strictement dans un cadre romantique 15+',
+        'Halte jede Szene strikt im 15+-Romanzerahmen',
+        'Mantenha toda cena estritamente no limite romântico 15+'
     ];
     if (thirdPersonAdultCameraSignals.some(signal => !promptsContent.includes(signal))) {
-        errors.push('[FREETALK_PROMPT] 공용 7언어 3인칭 성인 친밀 장면 카메라 계약 누락');
+        errors.push('[FREETALK_PROMPT] 공용 7언어 3인칭 15세 로맨스 카메라 계약 누락');
     }
     if (!gftContent.includes('window.buildCupidThirdPersonAdultCameraRule(lang)')
         || !gftContent.includes('buildGalleryThirdPersonAdultCameraRule(this.lang)')) {
