@@ -2,6 +2,8 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const { randomBytes } = require('node:crypto');
+const { pathToFileURL } = require('node:url');
 const fs = require('node:fs');
 const path = require('node:path');
 const {
@@ -182,46 +184,141 @@ test('Cupid browser FreeTalk requests keep game and gallery provider surfaces se
 });
 
 test('Cupid Pages proxy forwards the roleplay contract without browser cookies', async () => {
-    const proxySource = fs.readFileSync(path.join(__dirname, '..', 'functions/api/ai.js'), 'utf8');
-    const executableSource = proxySource.replace('export async function onRequestPost', 'async function onRequestPost');
+    const aiModule = await import(pathToFileURL(path.join(__dirname, '..', 'functions/api/ai.js')).href);
+    const sessionModule = await import(pathToFileURL(path.join(__dirname, '..', 'functions/_lib/media-session.js')).href);
+    const env = { CUPID_MEDIA_KEY: randomBytes(32).toString('base64') };
+    const sessionRes = await sessionModule.createMediaSession(new Request('https://cupid.archerlab.dev/api/media-session', {
+        method: 'POST',
+        headers: { Origin: 'https://cupid.archerlab.dev' }
+    }), env);
+    assert.equal(sessionRes.status, 200);
+    const sessionCookie = sessionRes.headers.get('set-cookie').split(';')[0];
+    const { guestId } = await sessionRes.json();
+
     let upstreamCall = null;
-    const upstreamFetch = async (url, init) => {
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = async (url, init) => {
         upstreamCall = { url, init };
         return new Response('streamed response', {
             status: 200,
             headers: { 'Content-Type': 'text/event-stream' }
         });
     };
-    const createHandler = new Function(
-        'Headers',
-        'Response',
-        'fetch',
-        `${executableSource}\nreturn onRequestPost;`
-    );
-    const handler = createHandler(Headers, Response, upstreamFetch);
-    const request = new Request('https://cupid.archerlab.dev/api/ai', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json',
-            Cookie: 'session=private',
-            'x-app-type': 'forged-app',
-            'x-ai-proof': 'single-use-proof',
-            Origin: 'https://cupid.archerlab.dev',
-            'x-roleplay-surface': 'game',
-            'x-cache-key': 'cupid:ctx:test'
-        },
-        body: JSON.stringify({ stream: true })
-    });
 
-    const response = await handler({ request });
-    assert.equal(upstreamCall.url, 'https://openrouter-api.yama5993.workers.dev/');
-    assert.equal(upstreamCall.init.headers.get('x-app-type'), 'cupid');
-    assert.equal(upstreamCall.init.headers.get('x-ai-proof'), 'single-use-proof');
-    assert.equal(upstreamCall.init.headers.get('origin'), 'https://cupid.archerlab.dev');
-    assert.equal(upstreamCall.init.headers.get('x-roleplay-surface'), 'game');
-    assert.equal(upstreamCall.init.headers.get('x-cache-key'), 'cupid:ctx:test');
-    assert.equal(upstreamCall.init.headers.has('cookie'), false);
-    assert.equal(new TextDecoder().decode(upstreamCall.init.body), JSON.stringify({ stream: true }));
-    assert.equal(response.headers.get('Cache-Control'), 'no-store');
-    assert.equal(await response.text(), 'streamed response');
+    try {
+        // 교차 출처 차단 확인
+        const crossOriginRes = await aiModule.onRequestPost({
+            env,
+            request: new Request('https://cupid.archerlab.dev/api/ai', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Cookie: sessionCookie,
+                    Origin: 'https://evil.example'
+                },
+                body: JSON.stringify({ messages: [{ role: 'user', content: '안녕' }] })
+            })
+        });
+        assert.equal(crossOriginRes.status, 403);
+        assert.equal(upstreamCall, null);
+
+        // 미인증 요청 차단 확인
+        const unauthorizedRes = await aiModule.onRequestPost({
+            env,
+            request: new Request('https://cupid.archerlab.dev/api/ai', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Cookie: 'session=private',
+                    Origin: 'https://cupid.archerlab.dev'
+                },
+                body: JSON.stringify({ messages: [{ role: 'user', content: '안녕' }] })
+            })
+        });
+        assert.equal(unauthorizedRes.status, 401);
+        assert.equal(upstreamCall, null);
+
+        // messages 배열 누락 본문 차단 확인
+        const invalidRes = await aiModule.onRequestPost({
+            env,
+            request: new Request('https://cupid.archerlab.dev/api/ai', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Cookie: sessionCookie,
+                    Origin: 'https://cupid.archerlab.dev'
+                },
+                body: JSON.stringify({ stream: true })
+            })
+        });
+        assert.equal(invalidRes.status, 400);
+        assert.equal(upstreamCall, null);
+
+        // 정상 인증 요청: 쿠키 제거 및 위조 필드 덮어쓰기, max_tokens 상한 확인
+        const request = new Request('https://cupid.archerlab.dev/api/ai', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                Cookie: `${sessionCookie}; session=private`,
+                'x-app-type': 'forged-app',
+                'x-roleplay-surface': 'gallery',
+                'x-user-id': 'forged-user',
+                'x-ai-proof': 'single-use-proof',
+                Origin: 'https://cupid.archerlab.dev',
+                'x-cache-key': 'cupid:ctx:test'
+            },
+            body: JSON.stringify({
+                messages: [{ role: 'user', content: '안녕' }],
+                stream: true,
+                appType: 'forged',
+                roleplaySurface: 'forged',
+                unexpectedField: 'drop-me',
+                max_tokens: 9999
+            })
+        });
+
+        const response = await aiModule.onRequestPost({ request, env });
+        assert.equal(response.status, 200);
+        assert.equal(upstreamCall.url, 'https://openrouter-api.yama5993.workers.dev/');
+        assert.equal(upstreamCall.init.headers.get('x-app-type'), 'cupid');
+        assert.equal(upstreamCall.init.headers.get('x-roleplay-surface'), 'game');
+        assert.equal(upstreamCall.init.headers.get('x-user-id'), guestId);
+        assert.equal(upstreamCall.init.headers.get('x-ai-proof'), 'single-use-proof');
+        assert.equal(upstreamCall.init.headers.get('origin'), 'https://cupid.archerlab.dev');
+        assert.equal(upstreamCall.init.headers.get('x-cache-key'), 'cupid:ctx:test');
+        assert.equal(upstreamCall.init.headers.has('cookie'), false);
+        assert.deepEqual(JSON.parse(upstreamCall.init.body), {
+            messages: [{ role: 'user', content: '안녕' }],
+            stream: true,
+            max_tokens: 1200,
+            appType: 'cupid',
+            roleplaySurface: 'game'
+        });
+        assert.equal(response.headers.get('Cache-Control'), 'no-store');
+        assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
+        assert.equal(await response.text(), 'streamed response');
+
+        // 그룹 채팅 max_tokens 상한(1800) 확인
+        const groupRes = await aiModule.onRequestPost({
+            env,
+            request: new Request('https://cupid.archerlab.dev/api/ai', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Cookie: sessionCookie,
+                    Origin: 'https://cupid.archerlab.dev'
+                },
+                body: JSON.stringify({
+                    messages: [{ role: 'user', content: '안녕' }],
+                    chatMode: 'group',
+                    max_tokens: 9999
+                })
+            })
+        });
+        assert.equal(groupRes.status, 200);
+        assert.equal(JSON.parse(upstreamCall.init.body).max_tokens, 1800);
+        assert.equal(await groupRes.text(), 'streamed response');
+    } finally {
+        globalThis.fetch = originalFetch;
+    }
 });

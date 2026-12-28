@@ -2173,7 +2173,7 @@ class FreeTalkSystem {
             const requestExpressionChoices = cupidExpressionImageChoices(charKey, scene.name, effectiveOutfitScene);
             const requestCupidReplyData = async (messages, { resetPreview = false } = {}) => {
                 if (resetPreview) _streamingPreview.reset();
-                if (aiEndpoint === '/api/ai' && typeof window.CupidMedia?.ensureSession === 'function') {
+                if (aiEndpoint === '/api/ai' && window.CupidMedia && typeof window.CupidMedia.ensureSession === 'function') {
                     await window.CupidMedia.ensureSession().catch(() => {});
                 }
                 const buildRequestInit = wantsStream => ({
@@ -3098,7 +3098,7 @@ window.saveCupidChatLog({
             const endpoint = (typeof AI_API_ENDPOINT !== 'undefined' && AI_API_ENDPOINT)
                 ? AI_API_ENDPOINT
                 : '/api/ai';
-            if (endpoint === '/api/ai' && typeof window.CupidMedia?.ensureSession === 'function') {
+            if (endpoint === '/api/ai' && window.CupidMedia && typeof window.CupidMedia.ensureSession === 'function') {
                 await window.CupidMedia.ensureSession().catch(() => {});
             }
             const buildRequestInit = wantsStream => ({

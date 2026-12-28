@@ -55,6 +55,7 @@ function check(fn) { fn(); cases++; }
 (async () => {
   for (const file of files) {
     const code = fs.readFileSync(path.join(root, file), 'utf8');
+    assert.ok(!code.startsWith('\uFEFF'), `${file} must not start with UTF-8 BOM`);
     for (const token of apps) for (const base of [android, ios]) check(() => {
       const env = environment(code, { ua: base + ' ' + token });
       assert.ok(env.panel(), `${file}: ${token} on ${base}`);
@@ -99,13 +100,24 @@ function check(fn) { fn(); cases++; }
       assert.equal(retry.navigations.length, 0); assert.ok(retry.elements.some(e => e.tagName === 'a'));
     });
     check(() => {
+      for (const badHash of ['#Intent;package=com.evil;end', '#join#Intent;package=com.evil;end', '#%23Intent;package=com.evil;end']) {
+        const env = environment(code, { url: 'https://example.com/game?room=abc' + badHash, blockStorage: true, blockNavigation: true });
+        const link = env.elements.find(e => e.tagName === 'a');
+        const [data, extras] = link.href.split('#Intent;');
+        assert.equal(data, 'intent://example.com/game?room=abc');
+        assert.ok(extras.includes('package=com.android.chrome;'));
+        assert.ok(!data.includes('com.evil'));
+        assert.ok(!/package=com\.evil/i.test(extras));
+      }
+    });
+    check(() => {
       const env = environment(code, { ua: ios + ' Line/15.0', url: 'https://example.com/game?room=abc#join' });
       const url = new URL(env.navigations[0]); assert.equal(url.searchParams.get('openExternalBrowser'), '1');
       assert.equal(url.searchParams.get('room'), 'abc'); assert.equal(url.hash, '#join');
       const retry = environment(code, { ua: ios + ' Line/15.0', url: url.href, blockStorage: true });
       assert.equal(retry.navigations.length, 0); assert.ok(retry.panel());
     });
-    for (const lang of ['ko', 'en', 'ja', 'jp', 'es', 'fr', 'de', 'pt', 'zh', 'en-US', 'unknown']) check(() => {
+    for (const lang of ['ko', 'en', 'ja', 'jp', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw', 'zh-TW', 'en-US', 'unknown']) check(() => {
       const env = environment(code, { lang });
       assert.ok(env.panel());
       assert.ok(env.elements.every(e => !/\{app\}|\{browser\}/.test(e.textContent)));

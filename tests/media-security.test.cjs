@@ -54,10 +54,22 @@ async function fixture() {
     } },
     ASSETS: { fetch: async () => { throw new Error('Public storage must never be read'); } },
     DB: {
-      prepare(sql) { return { bind(guest, asset) { return {
-        first: async () => { checks++; return grants.has(guest + ':' + asset) ? { ok: 1 } : null; },
-        all: async () => ({ results: [] }), guest, asset
-      }; } }; },
+      prepare(sql) {
+        const isCount = /COUNT\(\*\)/i.test(String(sql || ''));
+        return { bind(guest, asset) { return {
+          first: async () => {
+            if (isCount) {
+              let c = 0;
+              const prefix = guest + ':';
+              for (const k of grants) if (k.startsWith(prefix)) c++;
+              return { c };
+            }
+            checks++;
+            return grants.has(guest + ':' + asset) ? { ok: 1 } : null;
+          },
+          all: async () => ({ results: [] }), guest, asset
+        }; } };
+      },
       batch: async statements => { for (const row of statements) grants.add(row.guest + ':' + row.asset); }
     }
   };
@@ -309,15 +321,23 @@ test('background/ending_perfect_* requires server verification and fails closed 
     assert.equal((await noDev.json()).error, 'perfect_unlock_unverified');
     assert.equal(f.grants.size, 0);
 
+    // 1b. Valid deviceId without Bearer rt1 proof -> 403 and 0 rows
+    const noProof = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo] });
+    assert.equal(noProof.status, 403);
+    assert.equal((await noProof.json()).error, 'perfect_unlock_unverified');
+    assert.equal(f.grants.size, 0);
+
+    const authHeaders = { Authorization: 'Bearer rt1.test-proof' };
+
     // 2. Valid deviceId with eligible: [] -> 403 and 0 rows
     f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: [] });
-    const inelig = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo] });
+    const inelig = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo] }, authHeaders);
     assert.equal(inelig.status, 403);
     assert.equal(f.grants.size, 0);
 
     // 3. Partial eligible ['Seoyeon'] on [seoyeon, yuna] -> 200 with only seoyeon granted
     f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: ['Seoyeon'] });
-    const partial = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo, perfectYuna] });
+    const partial = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectSeo, perfectYuna] }, authHeaders);
     assert.equal(partial.status, 200);
     const partialJson = await partial.json();
     assert.deepEqual(partialJson.assets, [perfectSeo]);
@@ -327,7 +347,7 @@ test('background/ending_perfect_* requires server verification and fails closed 
 
     // 4. Mixed batch [dain_bikini, ending_perfect_dain] when ineligible -> 200 with only dain_bikini persisted
     f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: [] });
-    const mixed = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [f.id, perfectDain] });
+    const mixed = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [f.id, perfectDain] }, authHeaders);
     assert.equal(mixed.status, 200);
     const mixedJson = await mixed.json();
     assert.deepEqual(mixedJson.assets, [f.id]);
@@ -338,7 +358,7 @@ test('background/ending_perfect_* requires server verification and fails closed 
     // 5. Upstream 500 -> fail-closed 503 on perfect-only batch and 0 new rows
     const beforeSize = f.grants.size;
     f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => new Response('down', { status: 500 });
-    const down = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectDain] });
+    const down = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [perfectDain] }, authHeaders);
     assert.equal(down.status, 503);
     assert.equal((await down.json()).error, 'perfect_unlock_verify_unavailable');
     assert.equal(f.grants.size, beforeSize);
