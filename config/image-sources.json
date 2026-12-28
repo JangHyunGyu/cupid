@@ -223,14 +223,14 @@
       "backupKey": "objects/sources/5bcfd86e66368c09d64a95fe3cec3e12387da6b139033d226aecb0eebdc076dc.webp"
     },
     "assets/characters/dain/expressions/aegyo/01/sprite.png": {
-      "sha256": "3ccc97267487c819cfacd901d2cb59c05e38a7973339a9c3facd2d68444f4a98",
-      "bytes": 1158475,
-      "backupKey": "objects/sources/3ccc97267487c819cfacd901d2cb59c05e38a7973339a9c3facd2d68444f4a98.png"
+      "sha256": "0663592495ef9f4a1415060525b115c2ea77de5c7ee49f55b118f3e52ce5eef0",
+      "bytes": 1162059,
+      "backupKey": "objects/sources/0663592495ef9f4a1415060525b115c2ea77de5c7ee49f55b118f3e52ce5eef0.png"
     },
     "assets/characters/dain/expressions/aegyo/01/sprite.webp": {
-      "sha256": "9966335ee1ea7a95977d1ed5ec21c781112b1fae65fc562e023dde0e8d925fbc",
-      "bytes": 151115,
-      "backupKey": "objects/sources/9966335ee1ea7a95977d1ed5ec21c781112b1fae65fc562e023dde0e8d925fbc.webp"
+      "sha256": "9b0277ff54265609083fa0e839c334de96a5d0aa2bf52b47fb301c4026df8c06",
+      "bytes": 152531,
+      "backupKey": "objects/sources/9b0277ff54265609083fa0e839c334de96a5d0aa2bf52b47fb301c4026df8c06.webp"
     },
     "assets/characters/dain/expressions/afterglow/01/sprite.png": {
       "sha256": "6831cfcefbecac308aad0a3f5bd48fadd20c99e17cff9523dda37087193307a6",
@@ -477,14 +477,14 @@
       "backupKey": "objects/sources/4c8604547d6da5a5f2518fec135b7d303dd2e26f37e88ce2aa27540c4f2415ea.webp"
     },
     "assets/characters/dain/expressions/confused/01/sprite.png": {
-      "sha256": "000dfbac89ef69363ffd99ebb6213167f5f6046746aa4f048f70d2a46c66596f",
-      "bytes": 1163929,
-      "backupKey": "objects/sources/000dfbac89ef69363ffd99ebb6213167f5f6046746aa4f048f70d2a46c66596f.png"
+      "sha256": "60eb873e8259971e83ba2fbd31c1344901b52dc071e3483ff2ebdb4439944adf",
+      "bytes": 1167002,
+      "backupKey": "objects/sources/60eb873e8259971e83ba2fbd31c1344901b52dc071e3483ff2ebdb4439944adf.png"
     },
     "assets/characters/dain/expressions/confused/01/sprite.webp": {
-      "sha256": "37ba0b00bea4f34f18d3b761729bb8d9eb2d6dad535a55f9f28fd16ffde2c232",
-      "bytes": 152089,
-      "backupKey": "objects/sources/37ba0b00bea4f34f18d3b761729bb8d9eb2d6dad535a55f9f28fd16ffde2c232.webp"
+      "sha256": "9aacbc15f7528d26cde4f29c363643007757cc1fa28a4cca1744cb36f398271d",
+      "bytes": 153239,
+      "backupKey": "objects/sources/9aacbc15f7528d26cde4f29c363643007757cc1fa28a4cca1744cb36f398271d.webp"
     },
     "assets/characters/dain/expressions/cry/01/sprite.png": {
       "sha256": "d32e9be650af1273f30394e34d34447e6ee9bd70f98a2bbe5ff4b08b239ab9db",
@@ -497,14 +497,14 @@
       "backupKey": "objects/sources/27f0e3e8d6eec8909a0202debea056ac1f2ec687fed7021f1e8eff556e9e8a96.webp"
     },
     "assets/characters/dain/expressions/dazed/01/sprite.png": {
-      "sha256": "ec5e28412188396460095ae943038a0a973afd3248f68e2424f9edc5bccedf15",
-      "bytes": 1186897,
-      "backupKey": "objects/sources/ec5e28412188396460095ae943038a0a973afd3248f68e2424f9edc5bccedf15.png"
+      "sha256": "d66405189d580477798e763d7ea87302fb6d6a386f172474c8370d49c4f2f44c",
+      "bytes": 1192678,
+      "backupKey": "objects/sources/d66405189d580477798e763d7ea87302fb6d6a386f172474c8370d49c4f2f44c.png"
     },
     "assets/characters/dain/expressions/dazed/01/sprite.webp": {
-      "sha256": "2330a8e6544397e48cfa8381f99dd1cd5ee8543a4e1c6ecf35b410c8707d079f",
-      "bytes": 157343,
-      "backupKey": "objects/sources/2330a8e6544397e48cfa8381f99dd1cd5ee8543a4e1c6ecf35b410c8707d079f.webp"
+      "sha256": "ef7f6f6a62176a431a4b722dd716c1722464282f6a349fa893d09be3cbcd0122",
+      "bytes": 160489,
+      "backupKey": "objects/sources/ef7f6f6a62176a431a4b722dd716c1722464282f6a349fa893d09be3cbcd0122.webp"
     },
     "assets/characters/dain/expressions/dead/01/sprite.png": {
       "sha256": "f4ffdbb095b3d692174092cb7d79e57e85a43b7c47d592c4617082033c2591cb",
@@ -537,24 +537,24 @@
       "backupKey": "objects/sources/c4f775fb1f501f2b8911d25fa1bad5138ba9ccd1e33b78b5946985f5c578c383.webp"
     },
     "assets/characters/dain/expressions/dry_smile/01/sprite.png": {
-      "sha256": "8f3272e898fe04b5770ddba175c5973456c801c6bb2577bbf071b018ab18eda5",
-      "bytes": 1163110,
-      "backupKey": "objects/sources/8f3272e898fe04b5770ddba175c5973456c801c6bb2577bbf071b018ab18eda5.png"
+      "sha256": "7cf9f3cf208594fddca1fb2d452f2d93b776467746bf304831554a6d614538da",
+      "bytes": 1166294,
+      "backupKey": "objects/sources/7cf9f3cf208594fddca1fb2d452f2d93b776467746bf304831554a6d614538da.png"
     },
     "assets/characters/dain/expressions/dry_smile/01/sprite.webp": {
-      "sha256": "58d9cc18c65a78296f443369496a23e1ea23624177a690b7cb292d5e2b226832",
-      "bytes": 152135,
-      "backupKey": "objects/sources/58d9cc18c65a78296f443369496a23e1ea23624177a690b7cb292d5e2b226832.webp"
+      "sha256": "0a37d6d334d54cef9d50c1e25c89d54355b91dad98210248b5873b0b4387707e",
+      "bytes": 153263,
+      "backupKey": "objects/sources/0a37d6d334d54cef9d50c1e25c89d54355b91dad98210248b5873b0b4387707e.webp"
     },
     "assets/characters/dain/expressions/dumbfounded/01/sprite.png": {
-      "sha256": "5cdc5ed0c4429fc3b56620f4a1bb072c71ba87e5d33cd557eadbee03712ea3ec",
-      "bytes": 1162727,
-      "backupKey": "objects/sources/5cdc5ed0c4429fc3b56620f4a1bb072c71ba87e5d33cd557eadbee03712ea3ec.png"
+      "sha256": "addcf16e5e15235022e506484b4ac68240e5103f788cb4067c0c51b09c9dbc0f",
+      "bytes": 1165759,
+      "backupKey": "objects/sources/addcf16e5e15235022e506484b4ac68240e5103f788cb4067c0c51b09c9dbc0f.png"
     },
     "assets/characters/dain/expressions/dumbfounded/01/sprite.webp": {
-      "sha256": "261524a73e9d546319dcb7d929ada37bf989114eead0e23393d20dc4649cb55f",
-      "bytes": 151561,
-      "backupKey": "objects/sources/261524a73e9d546319dcb7d929ada37bf989114eead0e23393d20dc4649cb55f.webp"
+      "sha256": "bf6b3046f6fed22f05a983c88f8a222d69d570bf8c96278a73d02a552ab7f715",
+      "bytes": 152711,
+      "backupKey": "objects/sources/bf6b3046f6fed22f05a983c88f8a222d69d570bf8c96278a73d02a552ab7f715.webp"
     },
     "assets/characters/dain/expressions/enduring/01/sprite.png": {
       "sha256": "35e093f56645f96a00a8fcf8b92035d3fba01c49fd404a6dc9c7f6dffa48ca93",
@@ -567,14 +567,14 @@
       "backupKey": "objects/sources/8457b4299c0ddf17be473f6ec06a4cbc2bfc29253238ed118acb6e4e5d09a5e2.webp"
     },
     "assets/characters/dain/expressions/entranced/01/sprite.png": {
-      "sha256": "034a4cef24d468852d83cb927855bcb7b8aecf996941c986be6d176f5d63cc4d",
-      "bytes": 1165276,
-      "backupKey": "objects/sources/034a4cef24d468852d83cb927855bcb7b8aecf996941c986be6d176f5d63cc4d.png"
+      "sha256": "4fff65886f79b5b328cf248e47942bb57d326789c753aa8bd031f1eb10dc6627",
+      "bytes": 1168370,
+      "backupKey": "objects/sources/4fff65886f79b5b328cf248e47942bb57d326789c753aa8bd031f1eb10dc6627.png"
     },
     "assets/characters/dain/expressions/entranced/01/sprite.webp": {
-      "sha256": "4c25ee4530be10fdde6a97fe5c02e6b0599d75cb359f7be1fe4089e94ca1f195",
-      "bytes": 152517,
-      "backupKey": "objects/sources/4c25ee4530be10fdde6a97fe5c02e6b0599d75cb359f7be1fe4089e94ca1f195.webp"
+      "sha256": "f579dbfbdd173e83398f753e6f2133c2d4ac3f3e68fca5782c9c6bf0c84f793f",
+      "bytes": 153629,
+      "backupKey": "objects/sources/f579dbfbdd173e83398f753e6f2133c2d4ac3f3e68fca5782c9c6bf0c84f793f.webp"
     },
     "assets/characters/dain/expressions/exhausted/01/sprite.png": {
       "sha256": "3df13418b9a86217a588dd8bf894145e04616f67b75d3b862538ccea91b7cba7",
@@ -747,14 +747,14 @@
       "backupKey": "objects/sources/1e7a27292affc47f8634450e3a53975a8a0733a450df172298da862b9a552a14.webp"
     },
     "assets/characters/dain/expressions/normal/01/sprite.png": {
-      "sha256": "4a05f5b82913198b3f05f1f06fd2abc0e2930b547be6de30d74cb17efe9c35c8",
-      "bytes": 1154909,
-      "backupKey": "objects/sources/4a05f5b82913198b3f05f1f06fd2abc0e2930b547be6de30d74cb17efe9c35c8.png"
+      "sha256": "2ed3507490c636f7fd85c828b62dd8a1bb6ee82ee8fcdc396bec155ace23aee7",
+      "bytes": 1158543,
+      "backupKey": "objects/sources/2ed3507490c636f7fd85c828b62dd8a1bb6ee82ee8fcdc396bec155ace23aee7.png"
     },
     "assets/characters/dain/expressions/normal/01/sprite.webp": {
-      "sha256": "21f2af0326cda29799e282324d1a80af0945f6b635022757cfcf0eb0b236ba88",
-      "bytes": 150371,
-      "backupKey": "objects/sources/21f2af0326cda29799e282324d1a80af0945f6b635022757cfcf0eb0b236ba88.webp"
+      "sha256": "937ccf9533aca7db3a382917b3faa19c3fa4164a1c0e286a950a269e51c3d1c6",
+      "bytes": 151885,
+      "backupKey": "objects/sources/937ccf9533aca7db3a382917b3faa19c3fa4164a1c0e286a950a269e51c3d1c6.webp"
     },
     "assets/characters/dain/expressions/obsessed/01/sprite.png": {
       "sha256": "4102b2f5c05bc11deeceee93b1f62d039195785b54805fde33c0e7405093588c",
@@ -797,14 +797,14 @@
       "backupKey": "objects/sources/ba29c4762f9dead46c35187064aed09944a462bfa86d7c8a35488f4530f07e0a.webp"
     },
     "assets/characters/dain/expressions/pleading/01/sprite.png": {
-      "sha256": "f20a13e2d943527adbb2c9282d444886e1611501c12317c380eeefecbd3dbb58",
-      "bytes": 1165348,
-      "backupKey": "objects/sources/f20a13e2d943527adbb2c9282d444886e1611501c12317c380eeefecbd3dbb58.png"
+      "sha256": "eb24ded045fe73123544e6017c79f6f3965256c97ad3a57b0c5ec196b6352cbb",
+      "bytes": 1168584,
+      "backupKey": "objects/sources/eb24ded045fe73123544e6017c79f6f3965256c97ad3a57b0c5ec196b6352cbb.png"
     },
     "assets/characters/dain/expressions/pleading/01/sprite.webp": {
-      "sha256": "9042461b873403a85f55b9c372015640a5bd3cfeb1b01ddd92b002b1d53fe7cc",
-      "bytes": 152631,
-      "backupKey": "objects/sources/9042461b873403a85f55b9c372015640a5bd3cfeb1b01ddd92b002b1d53fe7cc.webp"
+      "sha256": "e8e9838e452a8215b8e3b4de947be32c017ffe0ddaa1f759cf566eca92002fa6",
+      "bytes": 153907,
+      "backupKey": "objects/sources/e8e9838e452a8215b8e3b4de947be32c017ffe0ddaa1f759cf566eca92002fa6.webp"
     },
     "assets/characters/dain/expressions/pout/01/sprite.png": {
       "sha256": "585c036786df9fc1bd2806ccc1734d614bedb1ed349136ca8258db2e3312b4ee",
@@ -827,14 +827,14 @@
       "backupKey": "objects/sources/a3595aaf3038b36436ca995375cdb9f7c209a8a76c9fa01673939f241df84c4f.webp"
     },
     "assets/characters/dain/expressions/relieved/01/sprite.png": {
-      "sha256": "8b3bf689ace791cbd8d0bcca48e38d12b7906cfa0929eaa2e37a5f59fcf71691",
-      "bytes": 1162013,
-      "backupKey": "objects/sources/8b3bf689ace791cbd8d0bcca48e38d12b7906cfa0929eaa2e37a5f59fcf71691.png"
+      "sha256": "403580cd88dae7fc48105a8b170042726b10944f941ae7992cd69ccea34b1d53",
+      "bytes": 1165323,
+      "backupKey": "objects/sources/403580cd88dae7fc48105a8b170042726b10944f941ae7992cd69ccea34b1d53.png"
     },
     "assets/characters/dain/expressions/relieved/01/sprite.webp": {
-      "sha256": "9046f49d15690fa2af474ef23b4be6ae9cda345f1a6a71e083d7ebf413a17028",
-      "bytes": 151905,
-      "backupKey": "objects/sources/9046f49d15690fa2af474ef23b4be6ae9cda345f1a6a71e083d7ebf413a17028.webp"
+      "sha256": "22b454ad006c3efa8ff261a1be0c0d711839d61c5e1eaf9afa38711d12ac4ee1",
+      "bytes": 153175,
+      "backupKey": "objects/sources/22b454ad006c3efa8ff261a1be0c0d711839d61c5e1eaf9afa38711d12ac4ee1.webp"
     },
     "assets/characters/dain/expressions/sad/01/sprite.png": {
       "sha256": "c1d320229aa9d7532833be765bfed90fdeba470e68f5845d2ab2f9760af545af",
@@ -947,14 +947,14 @@
       "backupKey": "objects/sources/a10e9f9c4eeacd6e8edae375f3ed9089659ff45981c8be4e0404c411963b2e74.webp"
     },
     "assets/characters/dain/expressions/smirk/01/sprite.png": {
-      "sha256": "b4ae7729fdd867f26b6fc8410ee5f9e7363dc5656d1b92f8e6b5cb571c611d4f",
-      "bytes": 1162523,
-      "backupKey": "objects/sources/b4ae7729fdd867f26b6fc8410ee5f9e7363dc5656d1b92f8e6b5cb571c611d4f.png"
+      "sha256": "55cbbe9093c1523caa8fbfaf1e473cc40fd7a825d67fdbf67bc872487509f5c8",
+      "bytes": 1165967,
+      "backupKey": "objects/sources/55cbbe9093c1523caa8fbfaf1e473cc40fd7a825d67fdbf67bc872487509f5c8.png"
     },
     "assets/characters/dain/expressions/smirk/01/sprite.webp": {
-      "sha256": "5ea6e4cb2beace39dc52aa07432b4c86fdd4827defbb30f32e267d6f94e65b81",
-      "bytes": 152071,
-      "backupKey": "objects/sources/5ea6e4cb2beace39dc52aa07432b4c86fdd4827defbb30f32e267d6f94e65b81.webp"
+      "sha256": "c4083894146a3c14e90efe6219fc2043a9319badf86a106caf75695d4bd1057a",
+      "bytes": 153263,
+      "backupKey": "objects/sources/c4083894146a3c14e90efe6219fc2043a9319badf86a106caf75695d4bd1057a.webp"
     },
     "assets/characters/dain/expressions/sob/01/sprite.png": {
       "sha256": "c8954074914441dbd545643a180bf2f0e1e8e462ddf893ffa855b955e514799d",
@@ -1037,14 +1037,14 @@
       "backupKey": "objects/sources/6b2b42e06ceefdec52c3ea54661b04f3df13ce02d2aa97022cb67e97955352e8.webp"
     },
     "assets/characters/dain/expressions/tired/01/sprite.png": {
-      "sha256": "014f9cbf47d71063c65e3dd20d95cb90bb91d471ac339e8a9cc725469f084e66",
-      "bytes": 1161633,
-      "backupKey": "objects/sources/014f9cbf47d71063c65e3dd20d95cb90bb91d471ac339e8a9cc725469f084e66.png"
+      "sha256": "11f824bb4f2bddd8368408e94422b33371649fd92bdc173f42b86e2df8fd192a",
+      "bytes": 1164701,
+      "backupKey": "objects/sources/11f824bb4f2bddd8368408e94422b33371649fd92bdc173f42b86e2df8fd192a.png"
     },
     "assets/characters/dain/expressions/tired/01/sprite.webp": {
-      "sha256": "b1bee1c3f42fe12e072efd110dde2411d6ed4c837590530868384cecdf04e022",
-      "bytes": 151373,
-      "backupKey": "objects/sources/b1bee1c3f42fe12e072efd110dde2411d6ed4c837590530868384cecdf04e022.webp"
+      "sha256": "df744958556c9e1bbe3c24c985939f03167bf97008b713e47345ad59f6369bf9",
+      "bytes": 152423,
+      "backupKey": "objects/sources/df744958556c9e1bbe3c24c985939f03167bf97008b713e47345ad59f6369bf9.webp"
     },
     "assets/characters/dain/expressions/touched/01/sprite.png": {
       "sha256": "59c8eef319638341d4d50f248d83b16911d3e91ecd2650edb1e46fa7000e48d6",
@@ -9690,14 +9690,14 @@
       "backupKey": "objects/sources/61c97341826decce77d29b61352dc135a69da273f031e6baf7697c906b6ea2cf.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_aegyo.png": {
-      "sha256": "84559ada08f8cda59c8f67dbcbae46a49c6969430cf912a60106186ac275c1b2",
-      "bytes": 1158438,
-      "backupKey": "objects/sources/84559ada08f8cda59c8f67dbcbae46a49c6969430cf912a60106186ac275c1b2.png"
+      "sha256": "5f823c4ab555d0d32db8a17b58abf6564dcc28baaee2d1aa907134fd07ad3d93",
+      "bytes": 1162022,
+      "backupKey": "objects/sources/5f823c4ab555d0d32db8a17b58abf6564dcc28baaee2d1aa907134fd07ad3d93.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_aegyo.webp": {
-      "sha256": "21fd2f75b6c684549b0c43e946707a0d697a0438ced272675856ed3c80170977",
-      "bytes": 151078,
-      "backupKey": "objects/sources/21fd2f75b6c684549b0c43e946707a0d697a0438ced272675856ed3c80170977.webp"
+      "sha256": "2859342efa6645f9275ef8e4814780dc633b84d4cf30ab75afbd5b18e4a142a6",
+      "bytes": 152494,
+      "backupKey": "objects/sources/2859342efa6645f9275ef8e4814780dc633b84d4cf30ab75afbd5b18e4a142a6.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_afterglow.png": {
       "sha256": "9df127d69218a8a4217f2d763e92093fcc535eca2e64c164d50a46b23828dd3a",
@@ -9930,14 +9930,14 @@
       "backupKey": "objects/sources/23b89c66be38fb4ba044eb1f17ce97a7458a7933b7609c63c7028e53af5cc13a.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_confused.png": {
-      "sha256": "3d538c38a13ceae5139b268ddba7d89d6081f95a2f8d5bcb47466ce64ee2e377",
-      "bytes": 1163892,
-      "backupKey": "objects/sources/3d538c38a13ceae5139b268ddba7d89d6081f95a2f8d5bcb47466ce64ee2e377.png"
+      "sha256": "a92920f382d1215d6e369f6cffc4c20d5e4dbdf78dbf65408e7ae66e170b10b1",
+      "bytes": 1166965,
+      "backupKey": "objects/sources/a92920f382d1215d6e369f6cffc4c20d5e4dbdf78dbf65408e7ae66e170b10b1.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_confused.webp": {
-      "sha256": "52fdab09c67aed4342518fd3a8f1c24ca989f9d28a9986bfadcc31e3de6ca0d9",
-      "bytes": 152052,
-      "backupKey": "objects/sources/52fdab09c67aed4342518fd3a8f1c24ca989f9d28a9986bfadcc31e3de6ca0d9.webp"
+      "sha256": "bb33df77f86f8e11497232daeda21f1f687aa0ca4a3f35a9620b82436cf86641",
+      "bytes": 153202,
+      "backupKey": "objects/sources/bb33df77f86f8e11497232daeda21f1f687aa0ca4a3f35a9620b82436cf86641.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_cry.png": {
       "sha256": "7ef3abe098c58df70fb1376014e3df15742d524e0afc8e9cb6a6b8ef24396bc5",
@@ -10255,14 +10255,14 @@
       "backupKey": "objects/sources/e7297188017ba26a44a8ae20f8679a43429db8ef9addf225ae7de68dd4281c3a.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dazed.png": {
-      "sha256": "0b74005a90fa685bd0c301e2688dc54acd3800a42a0831ea2b6fe75960772b6d",
-      "bytes": 1186860,
-      "backupKey": "objects/sources/0b74005a90fa685bd0c301e2688dc54acd3800a42a0831ea2b6fe75960772b6d.png"
+      "sha256": "28b6e94f2aac4ddb3d053f02a56239cda479a4b42e42c4a22e98113feddd89df",
+      "bytes": 1192641,
+      "backupKey": "objects/sources/28b6e94f2aac4ddb3d053f02a56239cda479a4b42e42c4a22e98113feddd89df.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dazed.webp": {
-      "sha256": "4ba2678839e6176054ee37586ca20daf8c824d11ab565cc377b1a5f3f8e1ac95",
-      "bytes": 157306,
-      "backupKey": "objects/sources/4ba2678839e6176054ee37586ca20daf8c824d11ab565cc377b1a5f3f8e1ac95.webp"
+      "sha256": "115ad4e639c5bb954e13810e11faf8f3edc761ff733e587f77521f1212285cfd",
+      "bytes": 160452,
+      "backupKey": "objects/sources/115ad4e639c5bb954e13810e11faf8f3edc761ff733e587f77521f1212285cfd.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dead.png": {
       "sha256": "4f029c62948fa2ca0ff3f953e26233e6b1f5c97eaba50d9aec6f57ab6f182737",
@@ -10295,24 +10295,24 @@
       "backupKey": "objects/sources/bc8f5d31417295f3ce7691c8bc7eadbd1045b463abc703845998124d536ab6a2.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dry_smile.png": {
-      "sha256": "aa3e89a67b5a99c6b07254debd808bc8df5723d46b08f7fb77c5e2162cfce053",
-      "bytes": 1163073,
-      "backupKey": "objects/sources/aa3e89a67b5a99c6b07254debd808bc8df5723d46b08f7fb77c5e2162cfce053.png"
+      "sha256": "146229682c5e5e40033ffe53e597e92127f752a962b9d0394ceec1ed2c1810b6",
+      "bytes": 1166257,
+      "backupKey": "objects/sources/146229682c5e5e40033ffe53e597e92127f752a962b9d0394ceec1ed2c1810b6.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dry_smile.webp": {
-      "sha256": "c5ea6acbafaa9ccc6707e9ab7fa51ea708ca008d46542362087bd5cf584584c8",
-      "bytes": 152098,
-      "backupKey": "objects/sources/c5ea6acbafaa9ccc6707e9ab7fa51ea708ca008d46542362087bd5cf584584c8.webp"
+      "sha256": "94e16ca0c56599687e35620933653650eac23a2dc82f89f26c9fae0a6e9905d5",
+      "bytes": 153226,
+      "backupKey": "objects/sources/94e16ca0c56599687e35620933653650eac23a2dc82f89f26c9fae0a6e9905d5.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dumbfounded.png": {
-      "sha256": "8952b553797df503c2e80a3382cbf1630f50318cd9db500ecda05071f62aa6e7",
-      "bytes": 1162690,
-      "backupKey": "objects/sources/8952b553797df503c2e80a3382cbf1630f50318cd9db500ecda05071f62aa6e7.png"
+      "sha256": "e314a77170099bb399231845a4aa2bad9e06081ba1e624a3b12cf11342b2e4be",
+      "bytes": 1165722,
+      "backupKey": "objects/sources/e314a77170099bb399231845a4aa2bad9e06081ba1e624a3b12cf11342b2e4be.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_dumbfounded.webp": {
-      "sha256": "a8100bf09f48fd9e740c53390a4c7bcda4d580a3771af90d20b809ab917b5721",
-      "bytes": 151524,
-      "backupKey": "objects/sources/a8100bf09f48fd9e740c53390a4c7bcda4d580a3771af90d20b809ab917b5721.webp"
+      "sha256": "8c4f98d8ef7818e70cd36eda4f4e2a77985a3259cc8f46d99d66d54233ba9e9b",
+      "bytes": 152674,
+      "backupKey": "objects/sources/8c4f98d8ef7818e70cd36eda4f4e2a77985a3259cc8f46d99d66d54233ba9e9b.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_enduring.png": {
       "sha256": "149346849a9977b832bea62c8132b47244fbed6956c8baaf860fccbc1b6db34f",
@@ -10325,14 +10325,14 @@
       "backupKey": "objects/sources/cc8a9ba72bf84a5a2b9c63b60fcced23ea81fb409652f4e11e370e314da7127a.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_entranced.png": {
-      "sha256": "2fffacf108057a6dd1b76ec62418fd835279546d2278603a26e95b4bbe08c1b4",
-      "bytes": 1165239,
-      "backupKey": "objects/sources/2fffacf108057a6dd1b76ec62418fd835279546d2278603a26e95b4bbe08c1b4.png"
+      "sha256": "8e148550744e5df9ebaaa62952bfbdf21cdaaef2a1372dcfc1d7763c5e729f0b",
+      "bytes": 1168333,
+      "backupKey": "objects/sources/8e148550744e5df9ebaaa62952bfbdf21cdaaef2a1372dcfc1d7763c5e729f0b.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_entranced.webp": {
-      "sha256": "7cfe0a378cfcbcd6093856a6e866c4528c03d160d5720808b35b0c54df955c04",
-      "bytes": 152480,
-      "backupKey": "objects/sources/7cfe0a378cfcbcd6093856a6e866c4528c03d160d5720808b35b0c54df955c04.webp"
+      "sha256": "aacf0069cc45e17e3d261b918d903b475c0aa1f5f673b523c07a81f0a4a5f962",
+      "bytes": 153592,
+      "backupKey": "objects/sources/aacf0069cc45e17e3d261b918d903b475c0aa1f5f673b523c07a81f0a4a5f962.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_exhausted.png": {
       "sha256": "823d844bde20e76440bb7ce195eaee36dd97498c3df3b7fe74fc247a4c8cf92c",
@@ -10505,14 +10505,14 @@
       "backupKey": "objects/sources/c9935f3a0f52430bf5b342d534173eac14c57dd318b593b2d01caaeab7d6cdc5.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_normal.png": {
-      "sha256": "6bd87d320fe20dc519db2af68134ea3b706712cbcaba0da93c874a385014a88e",
-      "bytes": 1154872,
-      "backupKey": "objects/sources/6bd87d320fe20dc519db2af68134ea3b706712cbcaba0da93c874a385014a88e.png"
+      "sha256": "d51425cb23fffdcd1ea999d5352b9b34c2f7c02ca710352b4ff5f0ba678ac83d",
+      "bytes": 1158506,
+      "backupKey": "objects/sources/d51425cb23fffdcd1ea999d5352b9b34c2f7c02ca710352b4ff5f0ba678ac83d.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_normal.webp": {
-      "sha256": "dc7b6a0962a8394be197311e1f8751c68b006e8df9f679d1d78140bf690d33d9",
-      "bytes": 150334,
-      "backupKey": "objects/sources/dc7b6a0962a8394be197311e1f8751c68b006e8df9f679d1d78140bf690d33d9.webp"
+      "sha256": "76913ca0060a97e2abbc3b207471c471143555434de31d00242a227ef1890498",
+      "bytes": 151848,
+      "backupKey": "objects/sources/76913ca0060a97e2abbc3b207471c471143555434de31d00242a227ef1890498.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_obsessed.png": {
       "sha256": "748f23f50b5b4d15feb107fdb53dd266ee38f5ee651f002c872277d09d99b64f",
@@ -10555,14 +10555,14 @@
       "backupKey": "objects/sources/01079790a84482a92efa17d92d04d1012ade74b3f360fb6ef66144ec4f4bdeb7.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_pleading.png": {
-      "sha256": "38d3dde41239c3a56d76bdece837163d109fc2aafd38aa55ef592893faa8d51b",
-      "bytes": 1165311,
-      "backupKey": "objects/sources/38d3dde41239c3a56d76bdece837163d109fc2aafd38aa55ef592893faa8d51b.png"
+      "sha256": "c9c9acf4d419d0d2ce3393360f7002ccac9cfe1159b7d9b70eeb5a425dcdad4a",
+      "bytes": 1168547,
+      "backupKey": "objects/sources/c9c9acf4d419d0d2ce3393360f7002ccac9cfe1159b7d9b70eeb5a425dcdad4a.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_pleading.webp": {
-      "sha256": "b68c2bdfa12c61d22bdd1b0bb13d350a2246bc235bd985b2e9c51c8c8da71857",
-      "bytes": 152594,
-      "backupKey": "objects/sources/b68c2bdfa12c61d22bdd1b0bb13d350a2246bc235bd985b2e9c51c8c8da71857.webp"
+      "sha256": "527093982ca5e5fd45d354d9dc2362775133f401774cd97c8d890df8161763a3",
+      "bytes": 153870,
+      "backupKey": "objects/sources/527093982ca5e5fd45d354d9dc2362775133f401774cd97c8d890df8161763a3.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_pout.png": {
       "sha256": "b9ddfdeda6a5350e7381d02615710379c35451ac214b97288ef04f8070162236",
@@ -10585,14 +10585,14 @@
       "backupKey": "objects/sources/1bc39e7f08713bc982aa09f7ffc333f55f03c31a90465bbfc61c67e59ff3bdc7.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_relieved.png": {
-      "sha256": "88e7fcff7d26fc52185bbc559b83424f181f8f476d06f9834dce92326202bb9a",
-      "bytes": 1161976,
-      "backupKey": "objects/sources/88e7fcff7d26fc52185bbc559b83424f181f8f476d06f9834dce92326202bb9a.png"
+      "sha256": "69ee1b74c20d0edf84d11de6a708256b88a18b84b65a0ecf4b537decc3f7e783",
+      "bytes": 1165286,
+      "backupKey": "objects/sources/69ee1b74c20d0edf84d11de6a708256b88a18b84b65a0ecf4b537decc3f7e783.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_relieved.webp": {
-      "sha256": "80f3a22fc285c4f2c595a0061599e5eea3467759193f7fa1781c7fed33203814",
-      "bytes": 151868,
-      "backupKey": "objects/sources/80f3a22fc285c4f2c595a0061599e5eea3467759193f7fa1781c7fed33203814.webp"
+      "sha256": "cf20c96775e9bafd64d5e309119315ec5cf3ba2e9e5a29290220f3a520068916",
+      "bytes": 153138,
+      "backupKey": "objects/sources/cf20c96775e9bafd64d5e309119315ec5cf3ba2e9e5a29290220f3a520068916.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_sad.png": {
       "sha256": "ca5fa728da94818e577366b58194eae73b74d26d3f7d3cbbfdb975984cf65d25",
@@ -10705,14 +10705,14 @@
       "backupKey": "objects/sources/62af50fda4d6f3eca24329f795e6e0db1991e9e25499c0863a4480622bf5f56e.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_smirk.png": {
-      "sha256": "40f0a445c4f5549f5f42fb9632e8fd6ec61a5b4619691c1864c9f0d85f177539",
-      "bytes": 1162486,
-      "backupKey": "objects/sources/40f0a445c4f5549f5f42fb9632e8fd6ec61a5b4619691c1864c9f0d85f177539.png"
+      "sha256": "afa7a62da77bfbd6d103bc713d9634e609b01a5a292ac3876dcf3803531c15bc",
+      "bytes": 1165930,
+      "backupKey": "objects/sources/afa7a62da77bfbd6d103bc713d9634e609b01a5a292ac3876dcf3803531c15bc.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_smirk.webp": {
-      "sha256": "f0384142a16612648ba549d3a19423bacf290aa54352e82de46b22ac6e29c8bc",
-      "bytes": 152034,
-      "backupKey": "objects/sources/f0384142a16612648ba549d3a19423bacf290aa54352e82de46b22ac6e29c8bc.webp"
+      "sha256": "5007a7d8a6b19fe16ec6fd763dee88583733355ffbf06deaeb3baac37b1a8d7c",
+      "bytes": 153226,
+      "backupKey": "objects/sources/5007a7d8a6b19fe16ec6fd763dee88583733355ffbf06deaeb3baac37b1a8d7c.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_sob.png": {
       "sha256": "dcbe8c37334342c39e96361cf8b1f6aad55d266b29ebf5392dac4cbf6b65727d",
@@ -10795,14 +10795,14 @@
       "backupKey": "objects/sources/2c48011e888378d13c0deff1d86590508577c26645bbe0e674591c1fb326835b.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_tired.png": {
-      "sha256": "31aa2e73cb1857446a36ce49176bd3e98c52aa9fec918f6a3ce83f034185e0c7",
-      "bytes": 1161596,
-      "backupKey": "objects/sources/31aa2e73cb1857446a36ce49176bd3e98c52aa9fec918f6a3ce83f034185e0c7.png"
+      "sha256": "76d1e518947f790a35cae346b59a60c1f710cf19ba6a65ea3148195a6210ab07",
+      "bytes": 1164664,
+      "backupKey": "objects/sources/76d1e518947f790a35cae346b59a60c1f710cf19ba6a65ea3148195a6210ab07.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_tired.webp": {
-      "sha256": "43517f3a071fe670208b894e01d65972235f59d870bd80d53bc6c69385c1ee40",
-      "bytes": 151336,
-      "backupKey": "objects/sources/43517f3a071fe670208b894e01d65972235f59d870bd80d53bc6c69385c1ee40.webp"
+      "sha256": "e27de5305269e6dd19cf8c7694e834642304669d24d30ec0a69f6a363f40b6ed",
+      "bytes": 152386,
+      "backupKey": "objects/sources/e27de5305269e6dd19cf8c7694e834642304669d24d30ec0a69f6a363f40b6ed.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/dain_touched.png": {
       "sha256": "5da2d8056ea038ef6b1c1568f60c41b53c414917aacca6e073e314554f3c0942",
