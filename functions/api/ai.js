@@ -24,9 +24,24 @@ const ALLOWED_BODY_KEYS = [
   'requestType',
   'chatMode',
   'responseSchema',
+  'responseSpeakers',
+  'expressionSpeakers',
+  'expressionDecision',
+  'affinityDecision',
+  'previousExpressions',
+  'responseStreaming',
+  'responsePresentation',
   'outputLanguage',
   'expressionChoices',
   'cacheKey',
+  'userId',
+  'turnId',
+  'requestId',
+  'clientMsgId',
+  'latestUserHash',
+  'latestUserLength',
+  'turnIndex',
+  'hasImage',
   'max_tokens',
 ];
 const ALLOWED_RESPONSE_HEADERS = [
@@ -69,8 +84,11 @@ export async function onRequestPost({ request, env }) {
   }
   safeBody.appType = 'cupid';
   safeBody.roleplaySurface = 'game';
+  const cap = body.chatMode === 'group' ? 1800 : 1200;
   const reqMax = Number(body.max_tokens);
-  safeBody.max_tokens = Number.isFinite(reqMax) && reqMax > 0 ? Math.min(Math.floor(reqMax), 1500) : 1200;
+  if (Number.isFinite(reqMax) && reqMax > 0) {
+    safeBody.max_tokens = Math.min(Math.floor(reqMax), cap);
+  }
 
   const headers = new Headers();
   for (const name of FORWARDED_HEADERS) {

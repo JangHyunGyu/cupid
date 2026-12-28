@@ -12,8 +12,8 @@ export async function onRequestGet({ request }) {
     });
   }
   const { shas, revision } = await getHiddenImages();
-  const { ids } = hiddenAssetsFor(MEDIA_MANIFEST, shas);
-  return new Response(JSON.stringify({ ok: true, revision, ids }), {
+  const { ids, paths } = hiddenAssetsFor(MEDIA_MANIFEST, shas);
+  return new Response(JSON.stringify({ ok: true, revision, ids, paths }), {
     status: 200,
     headers: {
       'content-type': 'application/json; charset=utf-8',
