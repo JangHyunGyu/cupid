@@ -9,16 +9,6 @@
     "height": 2880,
     "encoding": "WebP quality 95, method 6; native dimensions and alpha retained"
   },
-  "assets/images/background/ending_harem.webp": {
-    "sourceSha256": "3a2a1d7503be45c33ce4292ab921cd8238d943ee79a15c5100dc7d00fb82bb4b",
-    "key": "images/c07d4ad19b3079640a426bcaef1e017abbed52d2081076ee0b10b33c5e88743c.webp",
-    "sha256": "c07d4ad19b3079640a426bcaef1e017abbed52d2081076ee0b10b33c5e88743c",
-    "etag": "7da537871f0a7bd2689c4cd902883091",
-    "size": 2177652,
-    "width": 4096,
-    "height": 4096,
-    "encoding": "WebP quality 95, method 6; native dimensions and alpha retained"
-  },
   "assets/images/characters/nurse_home_smile.webp": {
     "sourceSha256": "844ec357309cb7786aae98a616e1b72bdff812d3656c0ebc5c57991975793523",
     "key": "images/abae4a2ca274f04a605110ff32b4fa35d197b15fcfbf31518cbef1878f5c485b.webp",

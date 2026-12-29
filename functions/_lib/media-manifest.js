@@ -229,21 +229,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/ending_good_seoyeon": {
-    "version": "9619f8ad7d14301d96d44b24",
+    "version": "c475ab63cb043e8dce1fb538",
     "files": [
       {
         "path": "assets/images/background/ending_good_seoyeon.png",
-        "key": "images/68579d7c49230b24f46f3b674e595314e7a5483a03427edf476780ed7d8889ac.png",
-        "sha256": "68579d7c49230b24f46f3b674e595314e7a5483a03427edf476780ed7d8889ac",
-        "etag": "38ccdba15e6d9ed7b73a58e6b8c0657c",
-        "size": 3639269
+        "key": "images/b491517fd270184b734e9c7c1f5bf2d9846afc7827d6d53229b73e456720c974.png",
+        "sha256": "b491517fd270184b734e9c7c1f5bf2d9846afc7827d6d53229b73e456720c974",
+        "etag": "cfb1a1e5ca73bc60540537ab94e99e23",
+        "size": 5574658
       },
       {
         "path": "assets/images/background/ending_good_seoyeon.webp",
-        "key": "images/c5729e37e6c40dbbf9c5ea58d913a879b21804a8f79031cab7a1f95ca722bf6d.webp",
-        "sha256": "c5729e37e6c40dbbf9c5ea58d913a879b21804a8f79031cab7a1f95ca722bf6d",
-        "etag": "e78a53a639c36940109252a815899240",
-        "size": 260638
+        "key": "images/4bdb98bde12c3c11e130d9420cf714e153b585c7eba569fe972b35c16e6088f2.webp",
+        "sha256": "4bdb98bde12c3c11e130d9420cf714e153b585c7eba569fe972b35c16e6088f2",
+        "etag": "544a5a014a106d82d9a25a70a14476fd",
+        "size": 665950
       }
     ]
   },
@@ -286,40 +286,40 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/ending_harem": {
-    "version": "9eb9ecc38b84cd04e47f9212",
+    "version": "2d2cef88e5a467c29be2c334",
     "files": [
       {
         "path": "assets/images/background/ending_harem.png",
-        "key": "images/c0751aed829648201b6763746561a7f0c95311d814aeb1a36e0b09be827e464e.png",
-        "sha256": "c0751aed829648201b6763746561a7f0c95311d814aeb1a36e0b09be827e464e",
-        "etag": "8dbaa03c829027221dc1d5677d5f4227",
-        "size": 16821504
+        "key": "images/751c323e5822ea1040a97beff3123860b1a613d5ff447a0d1f778afc7c78e5b1.png",
+        "sha256": "751c323e5822ea1040a97beff3123860b1a613d5ff447a0d1f778afc7c78e5b1",
+        "etag": "956e9823fb6cb068d76ef5f3617f9da4",
+        "size": 20070443
       },
       {
         "path": "assets/images/background/ending_harem.webp",
-        "key": "images/c07d4ad19b3079640a426bcaef1e017abbed52d2081076ee0b10b33c5e88743c.webp",
-        "sha256": "c07d4ad19b3079640a426bcaef1e017abbed52d2081076ee0b10b33c5e88743c",
-        "etag": "7da537871f0a7bd2689c4cd902883091",
-        "size": 2177652
+        "key": "images/abc92ca6d5091be8fa496eb1b28e7279e5f0748a54e1f94eb0a08ffcdfe4a969.webp",
+        "sha256": "abc92ca6d5091be8fa496eb1b28e7279e5f0748a54e1f94eb0a08ffcdfe4a969",
+        "etag": "7f51de360ddb4a1268de2938ef953dfb",
+        "size": 2380840
       }
     ]
   },
   "background/ending_mayhem": {
-    "version": "b31310e4d2c9baa17f9de05b",
+    "version": "6cc3df21c9adf23054c4c0c6",
     "files": [
       {
         "path": "assets/images/background/ending_mayhem.png",
-        "key": "images/35346f5537541d23653d19c59fe214347a7de9f91934a0dbc97145c91aa0f442.png",
-        "sha256": "35346f5537541d23653d19c59fe214347a7de9f91934a0dbc97145c91aa0f442",
-        "etag": "faeab8849958ce9d822203c0df3deb76",
-        "size": 1998902
+        "key": "images/48b6189b16eb81cb03c02e3205b053334bed0515a8603748e57f4fabeafe0f25.png",
+        "sha256": "48b6189b16eb81cb03c02e3205b053334bed0515a8603748e57f4fabeafe0f25",
+        "etag": "dad4f0d7f4b8a2c264a4fb26283bd2ab",
+        "size": 5035342
       },
       {
         "path": "assets/images/background/ending_mayhem.webp",
-        "key": "images/364829f0cb5c96ea04190ecb80a02735f4fc90c9e24dd748d5884e9699e91e52.webp",
-        "sha256": "364829f0cb5c96ea04190ecb80a02735f4fc90c9e24dd748d5884e9699e91e52",
-        "etag": "4bae0ecea5404f1c80e4f1a935e9ef7b",
-        "size": 308914
+        "key": "images/5bedfa9fc259a21dd0c7079c6080270a957c645975dbcb85040452e55db5997c.webp",
+        "sha256": "5bedfa9fc259a21dd0c7079c6080270a957c645975dbcb85040452e55db5997c",
+        "etag": "845d13f924f6f836fef1a6e5fb720b62",
+        "size": 531348
       }
     ]
   },
@@ -590,59 +590,59 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "background/event_temptation_dain": {
-    "version": "2118b033562348e441ef4fe2",
+    "version": "daa3968058ff179ae5fd3edd",
     "files": [
       {
         "path": "assets/images/background/event_temptation_dain.png",
-        "key": "images/353d98f6ac5775339f907325e3c276b275a4ff5108c538b5be9a56e051cd56bc.png",
-        "sha256": "353d98f6ac5775339f907325e3c276b275a4ff5108c538b5be9a56e051cd56bc",
-        "etag": "b4276bc1b88791e4eec5eabdb5fec2d6",
-        "size": 4179880
+        "key": "images/f5d63b693e6ab80f07662305429e77886ce04e39131dc327ea7d460eb2624a08.png",
+        "sha256": "f5d63b693e6ab80f07662305429e77886ce04e39131dc327ea7d460eb2624a08",
+        "etag": "0992ed05689e31c525d08f10e4a09a2f",
+        "size": 4649614
       },
       {
         "path": "assets/images/background/event_temptation_dain.webp",
-        "key": "images/718b148367b9d96ce43665af771ada64d683b2abd8852785313261186c479b4a.webp",
-        "sha256": "718b148367b9d96ce43665af771ada64d683b2abd8852785313261186c479b4a",
-        "etag": "ce22de89f4e47943847856ac572951c8",
-        "size": 419776
+        "key": "images/caf85d99025e3798f06d2ce9ac2ed168df37682c7030ec5ba499cd7212b3e792.webp",
+        "sha256": "caf85d99025e3798f06d2ce9ac2ed168df37682c7030ec5ba499cd7212b3e792",
+        "etag": "d79ca2ad0cd5947c401451fb311e5a21",
+        "size": 418298
       }
     ]
   },
   "background/event_temptation_seoyeon": {
-    "version": "f69fccc5e8eeeca7a1cf1571",
+    "version": "38366c695251ba765f866268",
     "files": [
       {
         "path": "assets/images/background/event_temptation_seoyeon.png",
-        "key": "images/43fbef529167c526e9421a52c8654f16aa1e164328b2ce294a5e5031dc08a9b8.png",
-        "sha256": "43fbef529167c526e9421a52c8654f16aa1e164328b2ce294a5e5031dc08a9b8",
-        "etag": "cdc85a66fbf087f9495a30f004a772e1",
-        "size": 4177790
+        "key": "images/15763f6eaebbc6d5b6a2f5674c0ce7d6b3f29046dcc66755578c9cdcb8df1a6c.png",
+        "sha256": "15763f6eaebbc6d5b6a2f5674c0ce7d6b3f29046dcc66755578c9cdcb8df1a6c",
+        "etag": "183981e9a11f5fc729a7220ee6160b56",
+        "size": 4986629
       },
       {
         "path": "assets/images/background/event_temptation_seoyeon.webp",
-        "key": "images/02dd15e6d59e5ac3a9477226c06734fbff1da1bd6f6b9715eb8bd6602306f87c.webp",
-        "sha256": "02dd15e6d59e5ac3a9477226c06734fbff1da1bd6f6b9715eb8bd6602306f87c",
-        "etag": "bf594e0cda4a9df6072fd58e25607db7",
-        "size": 405268
+        "key": "images/cd555f11a8d2415dea66ed1056a3bf1e10ee86d7b5d485ea22d4ef61e41c79b3.webp",
+        "sha256": "cd555f11a8d2415dea66ed1056a3bf1e10ee86d7b5d485ea22d4ef61e41c79b3",
+        "etag": "d10ead986a48a3840df6d5fc923ba915",
+        "size": 518428
       }
     ]
   },
   "background/event_temptation_yuna": {
-    "version": "b5f06b3b85393bd09e8be7dd",
+    "version": "b76a5f86938f5c1b0bbf378e",
     "files": [
       {
         "path": "assets/images/background/event_temptation_yuna.png",
-        "key": "images/412a89132626ebde0d0ac1af5a884d0423efe1f6c421f65f429afe4dcc21aa0d.png",
-        "sha256": "412a89132626ebde0d0ac1af5a884d0423efe1f6c421f65f429afe4dcc21aa0d",
-        "etag": "8aeb245491426bd216ae7f32e4df7f1a",
-        "size": 4449356
+        "key": "images/f304442a388466e76c05cfa756e592c3b2f7c3da36b1a60d2341716a3d5c7a92.png",
+        "sha256": "f304442a388466e76c05cfa756e592c3b2f7c3da36b1a60d2341716a3d5c7a92",
+        "etag": "2d754f90d270e517f89c03c37f166996",
+        "size": 5169517
       },
       {
         "path": "assets/images/background/event_temptation_yuna.webp",
-        "key": "images/8bd044093ec17fad805536f3a08104d9941e11eb6e56eba2fe9de1df7b97822d.webp",
-        "sha256": "8bd044093ec17fad805536f3a08104d9941e11eb6e56eba2fe9de1df7b97822d",
-        "etag": "8e41328a14e1148c6da4bfa634b12e3f",
-        "size": 460338
+        "key": "images/bf00c5bb8be5a9a9a6f3c1831f271596503bdae1ada25bba227842800ee451a0.webp",
+        "sha256": "bf00c5bb8be5a9a9a6f3c1831f271596503bdae1ada25bba227842800ee451a0",
+        "etag": "73b564b22240b5b78bbb83723648e166",
+        "size": 528258
       }
     ]
   },
