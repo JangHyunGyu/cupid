@@ -2180,6 +2180,7 @@ class FreeTalkSystem {
                 }
                 const buildRequestInit = wantsStream => ({
                     method: "POST",
+                    ...(aiEndpoint === '/api/ai' ? { credentials: 'same-origin' } : {}),
                     headers: {
                         "Content-Type": "application/json",
                         "x-app-type": "cupid",
@@ -3105,6 +3106,7 @@ window.saveCupidChatLog({
             }
             const buildRequestInit = wantsStream => ({
                 method: 'POST',
+                ...(endpoint === '/api/ai' ? { credentials: 'same-origin' } : {}),
                 headers: {
                     'Content-Type': 'application/json',
                     'x-app-type': 'cupid',

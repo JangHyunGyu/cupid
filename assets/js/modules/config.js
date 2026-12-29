@@ -420,6 +420,15 @@ function getCurrentCupidConversationDay() { var __oc14, __oc15;
     return normalizeCupidConversationDay((((__oc15 = (__oc14 = window.gameEngine) === null || __oc14 === void 0 ? void 0 : __oc14.stateManager) === null || __oc15 === void 0 ? void 0 : __oc15.currentDay)));
 }
 
+async function resolveCupidRt1Token() {
+    try {
+        if (typeof window !== 'undefined' && window.HaremLogIdentity && typeof window.HaremLogIdentity.resolveProofFor === 'function') {
+            return (await window.HaremLogIdentity.resolveProofFor()) || '';
+        }
+    } catch (_) {}
+    return '';
+}
+
 async function prepareCupidPromptMemoryRecall({ charId = '', value = '', messages = [] } = {}) {
     const core = window.CupidFreeTalkCore;
     if (!charId || typeof fetch !== 'function' || !((core === null || core === void 0 ? void 0 : core.getPromptMemoryRetrievalDecision))) return [];
@@ -431,11 +440,13 @@ async function prepareCupidPromptMemoryRecall({ charId = '', value = '', message
     const controller = typeof AbortController === 'function' ? new AbortController() : null;
     let timer = null;
     try {
+        const rt1 = await resolveCupidRt1Token();
         const request = fetch(`${API_ENDPOINT}search-memory`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
-                'x-app-id': getCupidAppId()
+                'x-app-id': getCupidAppId(),
+                ...(rt1 ? { Authorization: 'Bearer ' + rt1 } : {})
             },
             body: JSON.stringify({
                 userId: getCupidDeviceId(),
@@ -495,9 +506,14 @@ async function postCupidDurable(path, charId, payload, { gallery = false, timeou
     const controller = typeof AbortController === 'function' ? new AbortController() : null;
     const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
     try {
+        const rt1 = await resolveCupidRt1Token();
         const response = await fetch(`${API_ENDPOINT}${path}`, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'x-app-id': getCupidAppId() },
+            headers: {
+                'Content-Type': 'application/json',
+                'x-app-id': getCupidAppId(),
+                ...(rt1 ? { Authorization: 'Bearer ' + rt1 } : {})
+            },
             body: JSON.stringify({
                 userId: getCupidDeviceId(),
                 charId,
@@ -540,9 +556,13 @@ async function uploadImageToR2(base64Image, subPath = 'upload_image', retries = 
     for (let attempt = 0; attempt <= retries; attempt++) {
         try {
             if (attempt > 0) await new Promise(r => setTimeout(r, 1000 * attempt));
+            const rt1 = await resolveCupidRt1Token();
             const res = await fetch(endpoint + 'upload-image', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: {
+                    'Content-Type': 'application/json',
+                    ...(rt1 ? { Authorization: 'Bearer ' + rt1 } : {})
+                },
                 body: JSON.stringify({ image: base64Image, path: 'cupid_image/' + subPath })
             });
             const data = await res.json();

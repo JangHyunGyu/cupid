@@ -368,3 +368,158 @@ test('background/ending_perfect_* requires server verification and fails closed 
     f.restore();
   }
 });
+
+test('/api/ai forwards exact raw JSON bytes to preserve Turnstile cdata digest and rejects bad requests', async () => {
+  const crypto = require('node:crypto');
+  const f = await fixture();
+  const ai = await load('functions/api/ai.js');
+  const origFetch = global.fetch;
+  let captured = null;
+  const aiDigest = (type, body) => crypto.createHash('sha256').update(`${type || ''}\n${body}`).digest('hex');
+  try {
+    global.fetch = async (url, init) => {
+      captured = { url, method: init.method, headers: new Headers(init.headers), body: init.body, redirect: init.redirect };
+      return new Response('data: {"ok":true}\n\n', {
+        status: 200,
+        headers: {
+          'content-type': 'text/event-stream; charset=utf-8',
+          'content-encoding': 'identity',
+          'x-accel-buffering': 'no',
+          'x-roleplay-input-authority': 'jev-typesafe; current=ok',
+        },
+      });
+    };
+
+    const postAi = (rawBody, extraHeaders = {}, overrideOrigin = origin) => ai.onRequestPost({
+      env: f.env,
+      request: new Request(origin + '/api/ai', {
+        method: 'POST',
+        headers: {
+          Origin: overrideOrigin,
+          Cookie: f.cookie,
+          'Content-Type': 'application/json',
+          'x-request-type': 'character',
+          'x-chat-mode': 'single',
+          'x-ai-proof': 'proof-token-123',
+          'x-response-speakers': 'Seoyeon',
+          ...extraHeaders,
+        },
+        body: rawBody,
+      }),
+    });
+
+    // Realistic FreeTalkSystem single payload with non-sorted keys and roleplaySurface: "game"
+    const singleBody = JSON.stringify({
+      messages: [{ role: 'system', content: 'ctx' }, { role: 'user', content: 'hi' }],
+      characterId: 'Seoyeon',
+      affinityContext: { Seoyeon: { score: 20, locked: false } },
+      chatLogContext: { sessionId: 'lunch_seo_freetalk', conversationDay: 1 },
+      roleplaySurface: 'game',
+      requestType: 'character',
+      chatMode: 'single',
+      responseSchema: 'cupid-single-forced-sexual-violation',
+      responseSpeakers: [{ id: 'Seoyeon', key: 'Seoyeon', name: '서연', expressions: ['normal'] }],
+      outputLanguage: 'ko',
+      cacheKey: 'cupid:ctx:ko:Seoyeon:f:s123',
+      stream: true,
+      responsePresentation: 'ellipsis',
+      userId: 'cupid_dev1_abc',
+      turnId: 'turn_abc_123',
+      max_tokens: 1200,
+    });
+    const okSingle = await postAi(singleBody);
+    assert.equal(okSingle.status, 200);
+    assert.equal(captured.body, singleBody);
+    assert.equal(aiDigest('character', captured.body), aiDigest('character', singleBody));
+    assert.equal(captured.headers.get('x-app-type'), 'cupid');
+    assert.equal(captured.headers.get('x-roleplay-surface'), 'game');
+    assert.equal(captured.headers.get('x-user-id'), f.guestId);
+    assert.equal(captured.headers.get('x-ai-proof'), 'proof-token-123');
+    assert.equal(captured.headers.get('x-response-speakers'), 'Seoyeon');
+    assert.equal(captured.redirect, 'manual');
+    assert.equal(okSingle.headers.get('content-encoding'), 'identity');
+    assert.equal(okSingle.headers.get('x-accel-buffering'), 'no');
+    assert.equal(okSingle.headers.get('cache-control'), 'no-store');
+
+    // Realistic group payload with max_tokens: 1800 and custom key ordering
+    const groupBody = '{"stream":true,"chatMode":"group","max_tokens":1800,"appType":"cupid","roleplaySurface":"game","messages":[{"role":"user","content":"hello"}],"responseSpeakers":[{"id":"Yuna","name":"유나"}],"turnId":"turn_grp_1"}';
+    const okGroup = await postAi(groupBody, { 'x-chat-mode': 'group' });
+    assert.equal(okGroup.status, 200);
+    assert.equal(captured.body, groupBody);
+    assert.equal(aiDigest('character', captured.body), aiDigest('character', groupBody));
+
+    // Unauthenticated -> 401
+    const unauth = await postAi(singleBody, { Cookie: '' });
+    assert.equal(unauth.status, 401);
+
+    // Wrong origin -> 403
+    const badOrigin = await postAi(singleBody, {}, 'https://evil.example');
+    assert.equal(badOrigin.status, 403);
+
+    // Unknown key -> 400
+    const unknownKey = await postAi(JSON.stringify({ messages: [{ role: 'user', content: 'hi' }], evilKey: true }));
+    assert.equal(unknownKey.status, 400);
+
+    // Wrong appType / roleplaySurface -> 400
+    const badApp = await postAi(JSON.stringify({ messages: [{ role: 'user', content: 'hi' }], appType: 'harem' }));
+    assert.equal(badApp.status, 400);
+    const badSurface = await postAi(JSON.stringify({ messages: [{ role: 'user', content: 'hi' }], roleplaySurface: 'gallery' }));
+    assert.equal(badSurface.status, 400);
+
+    // max_tokens over cap -> 400
+    const overSingle = await postAi(JSON.stringify({ messages: [{ role: 'user', content: 'hi' }], chatMode: 'single', max_tokens: 1201 }));
+    assert.equal(overSingle.status, 400);
+    const overGroup = await postAi(JSON.stringify({ messages: [{ role: 'user', content: 'hi' }], chatMode: 'group', max_tokens: 1801 }));
+    assert.equal(overGroup.status, 400);
+
+    // Oversized body -> 413
+    const huge = JSON.stringify({ messages: [{ role: 'user', content: 'a'.repeat(270000) }] });
+    const tooLarge = await postAi(huge);
+    assert.equal(tooLarge.status, 413);
+  } finally {
+    global.fetch = origFetch;
+    await Promise.all(f.writes);
+    f.restore();
+  }
+});
+
+test('cupid config.js attaches Authorization Bearer rt1 on search-memory, durable memory, and upload-image', async () => {
+  const fs = require('node:fs');
+  const vm = require('node:vm');
+  const source = fs.readFileSync(path.join(root, 'assets/js/modules/config.js'), 'utf8');
+  const helperStart = source.indexOf('async function resolveCupidRt1Token()');
+  const helperEnd = source.indexOf('function makeCupidMigratedClientMsgId');
+  assert.ok(helperStart >= 0 && helperEnd > helperStart);
+  const calls = [];
+  const ctx = {
+    API_ENDPOINT: 'https://chatbot-api.archerlab.dev/',
+    CUPID_MAIN_MEMORY_EPOCH_KEY: 'cupid:mainMemoryEpoch',
+    CUPID_GALLERY_MEMORY_EPOCH: 'gallery01',
+    CUPID_DURABLE_MEMORY_TIMEOUT_MS: 2000,
+    AbortController, setTimeout, clearTimeout,
+    console: { warn() {} },
+    localStorage: { getItem: () => 'runtestepoch', setItem() {} },
+    getCupidAppId: () => 'cupid',
+    getCupidDeviceId: () => 'cupid_dev1_test',
+    window: {
+      HaremLogIdentity: { resolveProofFor: async () => 'rt1.unit-test-token' },
+      CupidFreeTalkCore: {
+        getPromptMemoryRetrievalDecision: () => ({ retrieve: true }),
+        buildPromptMemoryQuery: () => 'hello',
+        filterPromptMemoryHits: hits => hits || [],
+      },
+    },
+    fetch: async (url, init) => {
+      calls.push({ url, headers: init.headers });
+      return { ok: true, json: async () => ({ ok: true, url: 'https://r2.example/a.png', hits: [], facts: [] }) };
+    },
+  };
+  vm.runInNewContext(source.slice(helperStart, helperEnd), ctx);
+  await ctx.prepareCupidPromptMemoryRecall({ charId: 'Seoyeon', value: 'hello', messages: [] });
+  await ctx.postCupidDurable('memory-facts/query', 'Seoyeon', {});
+  await ctx.uploadImageToR2('data:image/png;base64,AAAA', 'chat', 0);
+  assert.equal(calls.length, 3);
+  for (const call of calls) {
+    assert.equal(call.headers.Authorization, 'Bearer rt1.unit-test-token', `missing rt1 on ${call.url}`);
+  }
+});
