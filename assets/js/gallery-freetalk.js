@@ -1159,9 +1159,10 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             this._streamedExpressionKeys = new Set();
             const expressionChoices = (() => {
                 var __oc_gft0;
+                const adultAllowed = this._isAdultVerified() && requestCharId !== 'haeun';
                 const excluded = new Set([
                     ...(GalleryFreeTalkCore.NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS || ['bikini']),
-                    ...(requestCharId === 'haeun' ? (GalleryFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSIONS || []) : [])
+                    ...(!adultAllowed ? (GalleryFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSIONS || []) : [])
                 ]);
                 const visibleExprMap = typeof window.getCharacterExpressionSet === 'function'
                     ? window.getCharacterExpressionSet(requestCharKey || requestCharId, pendingCharName)
@@ -1179,7 +1180,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
                     : null;
                 const outfitSet = Array.isArray(outfitAllowed) && outfitAllowed.length ? new Set(outfitAllowed) : null;
                 const codes = [];
-                for (const value of this.CHAR_EXPRESSIONS[requestCharId] || []) {
+                for (const value of this._getAllowedExpressions(requestCharId)) {
                     const code = String(value || '').trim().toLowerCase();
                     if (!/^[a-z][a-z0-9_-]{0,31}$/.test(code) || excluded.has(code) || codes.includes(code)) continue;
                     if (visibleExprMap && code !== 'normal' && !Object.hasOwn(visibleExprMap, code)) continue;
@@ -1425,7 +1426,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             if (parsed.expression === 'neutral') {
                 parsed.expression = shownPortrait.expression || (displayFallback ? '' : 'normal');
             }
-            const validatedPreviewExpr = GalleryFreeTalkCore.normalizeAvailableExpression(parsed.expression, expressionChoices, { allowExcluded15Plus: requestCharId !== 'haeun' }) || (shownPortrait.expression || '');
+            const validatedPreviewExpr = GalleryFreeTalkCore.normalizeAvailableExpression(parsed.expression, expressionChoices, { allowExcluded15Plus: this._isAdultVerified() && requestCharId !== 'haeun' }) || (shownPortrait.expression || '');
             (((__oc49 = window.recordCupidVisibleChat) === null || __oc49 === void 0 ? void 0 : __oc49.call(window, { charId: requestCharKey, role: 'assistant', content: displayText,
         sessionId: 'gallery-freetalk', turnId: requestContext.turnMeta.turnId,
         playerName: this.progress.getPlayerName() || '', responseMetadata: data,
@@ -2252,13 +2253,27 @@ window.saveCupidChatLog({
         this._updateExpression('normal');
     }
 
+    _isAdultVerified() {
+        return Boolean(window.archerlabAccount && window.archerlabAccount.adultVerified === true);
+    }
+
+    _getAllowedExpressions(charId) {
+        const list = this.CHAR_EXPRESSIONS[charId] || [];
+        if (this._isAdultVerified() && charId !== 'haeun') return list;
+        const excluded = new Set(GalleryFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSIONS || []);
+        return list.filter(expr => {
+            const code = String(expr || '').toLowerCase();
+            return !excluded.has(code) && !/^undressed(?:_|$)/i.test(code);
+        });
+    }
+
     _updateExpression(expression, charId = this.currentCharId, turn = this._activeChatTurnId || '') { var __oc82, __oc83, __oc84, __oc85, __oc86, __oc87, __oc88, __oc89, __oc90, __oc91, __oc92, __oc93;
         if (!charId) return;
-        const validExprs = this.CHAR_EXPRESSIONS[charId] || [];
+        const validExprs = this._getAllowedExpressions(charId);
         const resolvedExpression = GalleryFreeTalkCore.normalizeAvailableExpression(
             expression,
             validExprs,
-            { allowExcluded15Plus: charId !== 'haeun' }
+            { allowExcluded15Plus: this._isAdultVerified() && charId !== 'haeun' }
         );
         if (!validExprs.includes(resolvedExpression)) return;
 
@@ -2801,11 +2816,12 @@ window.saveCupidChatLog({
         const location = (((__oc108 = this.CHAR_LOCATIONS[charId]) === null || __oc108 === void 0 ? void 0 : __oc108[this.lang])) || '';
         const personality = (((__oc109 = this.CHAR_PERSONALITIES[charId]) === null || __oc109 === void 0 ? void 0 : __oc109[this.lang])) || '';
         const datingPrompt = (((__oc110 = this.CHAR_DATING_PROMPTS[charId]) === null || __oc110 === void 0 ? void 0 : __oc110[this.lang])) || '';
-        const adultIntimacyProfile = getGalleryCharacterAdultIntimacy(charId, this.lang);
+        const adultAllowed = this._isAdultVerified() && charId !== 'haeun';
+        const adultIntimacyProfile = adultAllowed ? getGalleryCharacterAdultIntimacy(charId, this.lang) : '';
         // 이름이 비어 있을 때 애칭을 이름처럼 주입하지 않는다.
         const playerName = String(this.progress.getPlayerName() || '').trim();
 
-        const validExprs = this.CHAR_EXPRESSIONS[charId] || [];
+        const validExprs = this._getAllowedExpressions(charId);
 
         const languageQualityGuard = this._getLanguageQualityGuard();
         const nativeStylePolishGuard = this._getNativeStylePolishGuard(charId);
@@ -2864,7 +2880,9 @@ window.saveCupidChatLog({
             }
         );
         const livingInitiativeRule = window.buildCupidLivingInitiativeRule(this.lang);
-        const thirdPersonAdultCameraRule = buildGalleryThirdPersonAdultCameraRule(this.lang);
+        const thirdPersonAdultCameraRule = adultAllowed
+            ? buildGalleryThirdPersonAdultCameraRule(this.lang)
+            : (typeof window.buildCupidEmotionalRangeRule === 'function' ? window.buildCupidEmotionalRangeRule(this.lang) : '');
         const durableFactInstruction = window.GalleryFreeTalkCore && typeof window.GalleryFreeTalkCore.buildDurableFactInstruction === 'function'
             ? window.GalleryFreeTalkCore.buildDurableFactInstruction(this.lang)
             : '';

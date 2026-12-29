@@ -683,6 +683,15 @@ for (const lang of languages) {
         `[${lang}] main remote prompt still forces terse dialogue and narration`);
 
     const gallery = new context.window.GalleryFreeTalk(lang, progress);
+    // 미인증 상태에서는 성인 갤러리 카메라/프로필 블록이 빠진다.
+    context.window.archerlabAccount = { adultVerified: false };
+    const unverifiedGalleryPrompt = gallery._buildSystemPrompt('seyoun');
+    assert(!unverifiedGalleryPrompt.includes(consensualAdultRoleplaySignals[lang]),
+        `[${lang}] unverified gallery prompt must omit consensual adult roleplay block`);
+    assert(!unverifiedGalleryPrompt.includes('If only the name changes'),
+        `[${lang}] unverified gallery prompt must omit adult intimacy profile`);
+    // 성인인증 통과 상태에서 기존 전체 갤러리 프롬프트 계약을 검증한다.
+    context.window.archerlabAccount = { adultVerified: true };
     for (const id of Object.values(galleryIds)) {
         let stableAtHighAffinity = '';
         for (const score of [70, 90, 100]) {

@@ -293,6 +293,16 @@ function verifyMainAndGalleryPrompts(context) {
         isFreeTalkUnlocked: () => false
     };
     const gallery = new context.window.GalleryFreeTalk('ko', progress);
+    // 미인증 상태에서는 성인 갤러리 카메라/프로필 블록이 주입되지 않아야 한다.
+    const unverifiedGalleryPrompt = gallery._buildSystemPrompt('seyoun');
+    assert(!unverifiedGalleryPrompt.includes('[합의된 성인 역할극]'),
+        'unverified gallery prompt must omit consensual adult roleplay block');
+    assert(!unverifiedGalleryPrompt.includes('다른 인물로 바꿔도 그대로 통하는 뻔한 반응은 쓰지 않습니다'),
+        'unverified gallery prompt must omit adult intimacy profile');
+    assert(!gallery._getAllowedExpressions('seyoun').includes('climax'),
+        'unverified gallery expressions must exclude adult expressions');
+    // 성인인증 통과 상태에서 기존 전체 갤러리 프롬프트 계약을 검증한다.
+    context.window.archerlabAccount = { adultVerified: true };
     for (const character of CHARACTERS) {
         let stableAtHighAffinity = '';
         for (const score of [70, 90, 100]) {

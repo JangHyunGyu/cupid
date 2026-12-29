@@ -14,6 +14,12 @@
   var centralCsrf = '';
   var localCsrf = '';
   var entitlements = [];
+  var EMPTY_ADULT = { verified: false, verifiedAt: null, verifiedUntil: null, method: null };
+  var adult = { verified: false, verifiedAt: null, verifiedUntil: null, method: null };
+  var adultGateEnforced = true;
+  var adultEventPublished = false;
+  var adultCookieSynced = false;
+  var adultSyncPending = null;
   var serviceToken = '';
   var serviceTokenExp = 0;
   var pending = null;
@@ -1127,10 +1133,64 @@
     if (rebuilt || badgeHost.parentNode !== previousParent || currentLook() !== renderedLook) renderBadge();
   }
 
-  function publish(member) {
+  function normalizeAdult(raw) {
+    if (!raw || typeof raw !== 'object') return { verified: false, verifiedAt: null, verifiedUntil: null, method: null };
+    return {
+      verified: Boolean(raw.verified),
+      verifiedAt: raw.verifiedAt == null ? null : Number(raw.verifiedAt),
+      verifiedUntil: raw.verifiedUntil == null ? null : Number(raw.verifiedUntil),
+      method: raw.method ? String(raw.method) : null
+    };
+  }
+
+  function syncAdultMediaSession() {
+    if (key !== 'harem' && key !== 'cupid') return Promise.resolve(false);
+    if (adultSyncPending) return adultSyncPending;
+    var work;
+    if (user && adult.verified) {
+      work = getSessionToken().then(function (tok) {
+        if (!tok) return false;
+        return fetch('/_adult/session', {
+          method: 'POST',
+          credentials: 'same-origin',
+          cache: 'no-store',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ token: tok })
+        }).then(function (res) {
+          if (!res.ok) return false;
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            adultCookieSynced = Boolean(data && data.verified);
+            return adultCookieSynced;
+          });
+        });
+      }).catch(function () { return false; });
+    } else if (adultCookieSynced) {
+      work = fetch('/_adult/session', {
+        method: 'DELETE',
+        credentials: 'same-origin',
+        cache: 'no-store'
+      }).catch(function () {}).then(function () {
+        adultCookieSynced = false;
+        return false;
+      });
+    } else {
+      return Promise.resolve(false);
+    }
+    adultSyncPending = work.then(function (ok) {
+      adultSyncPending = null;
+      return ok;
+    }, function () {
+      adultSyncPending = null;
+      return false;
+    });
+    return adultSyncPending;
+  }
+
+  function publish(member, adultInfo, gateEnforced) {
     initialCheckDone = true;
     var prevId = user ? user.id : '';
     var nextId = member ? member.id : '';
+    var prevVerified = Boolean(adult.verified);
     if (prevId !== nextId) {
       serviceToken = '';
       serviceTokenExp = 0;
@@ -1139,6 +1199,8 @@
       billingLoadedAt = 0;
       editingName = false;
     }
+    if (typeof gateEnforced === 'boolean') adultGateEnforced = gateEnforced;
+    adult = member ? normalizeAdult(adultInfo) : normalizeAdult(EMPTY_ADULT);
     user = member ? Object.freeze({ id: member.id, name: member.name }) : null;
     userEmail = member && member.email ? String(member.email) : '';
     if (member && Array.isArray(member.providers)) userProviders = member.providers.slice();
@@ -1147,6 +1209,25 @@
     mountBadge();
     renderBadge();
     window.dispatchEvent(new CustomEvent('archerlab:session', { detail: user }));
+    var nextVerified = Boolean(adult.verified);
+    var shouldEmitAdult = !adultEventPublished || prevVerified !== nextVerified;
+    adultEventPublished = true;
+    var emitAdult = function () {
+      window.dispatchEvent(new CustomEvent('archerlab:adult', {
+        detail: {
+          verified: nextVerified,
+          adult: Object.freeze({ verified: adult.verified, verifiedAt: adult.verifiedAt, verifiedUntil: adult.verifiedUntil, method: adult.method }),
+          adultGateEnforced: adultGateEnforced
+        }
+      }));
+    };
+    if ((key === 'harem' || key === 'cupid') && ((user && nextVerified) || adultCookieSynced)) {
+      void syncAdultMediaSession().then(function () {
+        if (shouldEmitAdult) emitAdult();
+      });
+    } else if (shouldEmitAdult) {
+      emitAdult();
+    }
   }
 
   function synchronize() {
@@ -1154,10 +1235,12 @@
     var safeReturnPath = rawPath.length <= 1800 ? rawPath : '/';
     return api(account, '/api/status', {}).then(function (central) {
       if (central && central.csrf) centralCsrf = String(central.csrf);
+      var gateEnforced = central && typeof central.adultGateEnforced === 'boolean' ? central.adultGateEnforced : undefined;
       if (!central || !central.user) {
-        publish(null);
+        publish(null, EMPTY_ADULT, gateEnforced);
         return null;
       }
+      var centralAdult = central.adult || EMPTY_ADULT;
       if (Array.isArray(central.user.providers)) userProviders = central.user.providers.slice();
       var fallbackUser = {
         id: central.user.id,
@@ -1167,6 +1250,7 @@
       };
       return api(sessionApi, '/_account/session', {}).then(function (local) {
         if (local && local.csrf) localCsrf = String(local.csrf);
+        var localGate = local && typeof local.adultGateEnforced === 'boolean' ? local.adultGateEnforced : gateEnforced;
         if (local && local.user && local.user.id === central.user.id) {
           var mergedLocal = {
             id: local.user.id,
@@ -1174,7 +1258,7 @@
             email: central.user.email || local.user.email,
             providers: central.user.providers || userProviders
           };
-          publish(mergedLocal);
+          publish(mergedLocal, local.adult || centralAdult, localGate);
           return mergedLocal;
         }
         return api(sessionApi, '/_account/prepare', {
@@ -1190,20 +1274,20 @@
                   email: central.user.email || done.user.email,
                   providers: central.user.providers || userProviders
                 } : fallbackUser;
-                publish(resolvedUser);
+                publish(resolvedUser, (done && done.adult) || centralAdult, (done && typeof done.adultGateEnforced === 'boolean') ? done.adultGateEnforced : localGate);
                 return resolvedUser;
               });
             });
           });
         });
       }).catch(function () {
-        publish(fallbackUser);
+        publish(fallbackUser, centralAdult, gateEnforced);
         return fallbackUser;
       });
     }).catch(function (err) {
       // A network failure, timeout, 429 or 5xx says nothing about the session.
       if (user && (!err || !err.status || err.status === 429 || err.status >= 500)) return user;
-      publish(null);
+      publish(null, EMPTY_ADULT);
       return null;
     }).then(function (resolved) {
       resolveReady(resolved);
@@ -1264,8 +1348,12 @@
       entitlements = [];
       billingState = null;
       billingLoadedAt = 0;
+      if (key === 'harem' || key === 'cupid') {
+        void fetch('/_adult/session', { method: 'DELETE', credentials: 'same-origin', cache: 'no-store' }).catch(function () {});
+        adultCookieSynced = false;
+      }
       writeHint(null);
-      publish(null);
+      publish(null, EMPTY_ADULT);
       return null;
     });
   }
@@ -1312,9 +1400,14 @@
       refresh: refresh,
       logout: logout,
       getSessionToken: getSessionToken,
+      syncAdultMediaSession: syncAdultMediaSession,
       loginUrl: function (ret) { return buildAccountUrl('/', ret); },
       accountUrl: function (ret) { return buildAccountUrl('/account', ret); },
+      adultVerifyUrl: function (ret) { return buildAccountUrl('/account', ret) + '#adult'; },
       get user() { return user; },
+      get adult() { return Object.freeze({ verified: adult.verified, verifiedAt: adult.verifiedAt, verifiedUntil: adult.verifiedUntil, method: adult.method }); },
+      get adultVerified() { return Boolean(adult.verified); },
+      get adultGateEnforced() { return Boolean(adultGateEnforced); },
       get entitlements() { return entitlements.slice(); }
     }),
     configurable: true

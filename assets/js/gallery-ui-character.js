@@ -50,6 +50,30 @@ class CharacterRenderer {
         if (this.modalEl) {
             this.modalEl.addEventListener('click', (e) => this._handleModalClick(e));
         }
+
+        if (!this._adultListenerBound) {
+            this._adultListenerBound = true;
+            const refreshForAdult = async () => {
+                if (this._isAdultVerified() && window.archerlabAccount?.syncAdultMediaSession) {
+                    try { await window.archerlabAccount.syncAdultMediaSession(); } catch (_) {}
+                }
+                if (this.gridEl) this.render();
+                if (this.currentCharacter && this.modalEl && this.modalEl.classList.contains('active')) {
+                    this.openModal(this.currentCharacter);
+                }
+            };
+            window.addEventListener('archerlab:adult', refreshForAdult);
+        }
+    }
+
+    _isAdultVerified() {
+        return Boolean(window.archerlabAccount && window.archerlabAccount.adultVerified === true);
+    }
+
+    _visibleExpressions(char) {
+        const list = Array.isArray(char?.expressions) ? char.expressions : [];
+        if (this._isAdultVerified()) return list;
+        return list.filter(expr => String(expr || '').toLowerCase() !== 'bikini');
     }
 
     /**
@@ -154,7 +178,7 @@ class CharacterRenderer {
 
         Object.values(characters).forEach(char => {
             const met = this.ui.progress.isMet(char.id);
-            const expressionCount = char.expressions.length;
+            const expressionCount = this._visibleExpressions(char).length;
 
             // data 속성으로 ID 전달 (인라인 onclick 제거)
             html += `
@@ -314,10 +338,11 @@ class CharacterRenderer {
         const container = document.getElementById('expression-buttons');
         if (!container) return;
 
-        const totalExpressions = char.expressions.length;
+        const visibleExprs = this._visibleExpressions(char);
+        const totalExpressions = visibleExprs.length;
         let html = '';
 
-        char.expressions.forEach((expr, index) => { var __oc1, __oc2;
+        visibleExprs.forEach((expr, index) => { var __oc1, __oc2;
             const unlocked = this.ui.progress.isExpressionUnlocked(char.id, index, totalExpressions, expr);
             const exprName = GalleryData.getExpressionName(this.ui.lang, expr);
 
@@ -378,6 +403,13 @@ class CharacterRenderer {
         const bustValue = affinity >= 100 ? char.bust :
             `<span class="locked-stat" data-stat-type="bust" data-char-name="${char.name}">${lockText}</span>`;
 
+        const bustItem = this._isAdultVerified()
+            ? `<div class="stat-item">
+                <div class="stat-label">${labels.bust}</div>
+                <div class="stat-value">${bustValue}</div>
+            </div>`
+            : '';
+
         container.innerHTML = `
             <div class="stat-item">
                 <div class="stat-label">${labels.age}</div>
@@ -395,10 +427,7 @@ class CharacterRenderer {
                 <div class="stat-label">${labels.weight}</div>
                 <div class="stat-value">${weightValue}</div>
             </div>
-            <div class="stat-item">
-                <div class="stat-label">${labels.bust}</div>
-                <div class="stat-value">${bustValue}</div>
-            </div>
+            ${bustItem}
             <div class="stat-item">
                 <div class="stat-label">${labels.hobby}</div>
                 <div class="stat-value">${char.hobby}</div>

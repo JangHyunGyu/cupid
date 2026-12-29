@@ -5,6 +5,7 @@ import { readMediaSession, sameOriginRequest } from '../_lib/media-session.js';
 import { readMediaGrant } from '../_lib/media-grant.js';
 import { mediaCacheKey, readMediaObject } from '../_lib/media-storage.js';
 import { getHiddenImages, hiddenShaOf } from '../_lib/hidden-images.js';
+import { isCupidAdultAssetId, isRequestAdultVerified } from '../_lib/adult-session.js';
 
 export async function onRequestGet(context) {
   const { request, env } = context;
@@ -19,6 +20,7 @@ export async function onRequestGet(context) {
   if (!env.MEDIA_BUCKET && !env.PUBLIC_IMAGE_BUCKET) return jsonResponse({ error: 'media_unavailable' }, 503);
 
   const timings = [];
+  const adultAsset = isCupidAdultAssetId(id);
   let started = performance.now();
   if (!publicAsset) {
     if (!env.CUPID_MEDIA_KEY) return jsonResponse({ error: 'media_unavailable' }, 503);
@@ -37,6 +39,9 @@ export async function onRequestGet(context) {
       ).bind(guest, 'characters/seyoun_shy2').first();
     }
     if (!unlocked) return jsonResponse({ error: 'forbidden' }, 403);
+  }
+  if (adultAsset && !(await isRequestAdultVerified(request))) {
+    return jsonResponse({ error: 'adult_verification_required' }, 403);
   }
   timings.push(`authorize;dur=${(performance.now() - started).toFixed(2)}`);
 
@@ -59,19 +64,23 @@ export async function onRequestGet(context) {
   const versioned = url.searchParams.get('v') === entry.version;
   const responseHeaders = {
     'content-type': contentTypeForPath(file.path),
-    'cache-control': versioned
-      ? (publicAsset ? 'public, max-age=31536000, immutable' : 'private, max-age=86400')
-      : (publicAsset ? 'public, max-age=300' : 'private, no-cache'),
+    'cache-control': adultAsset
+      ? 'private, max-age=300'
+      : (versioned
+        ? (publicAsset ? 'public, max-age=31536000, immutable' : 'private, max-age=86400')
+        : (publicAsset ? 'public, max-age=300' : 'private, no-cache')),
     'x-content-type-options': 'nosniff',
     'cross-origin-resource-policy': 'same-origin',
     'x-cupid-asset': id,
     'x-cupid-media-version': entry.version,
     'x-cupid-media-source': 'private-r2',
-    ...(publicAsset ? {} : { vary: 'Cookie' })
+    ...(publicAsset && !adultAsset ? {} : { vary: 'Cookie' })
   };
   started = performance.now();
   let cached;
-  try { cached = await cache?.match(cacheKey); } catch (_) { /* cache is optional */ }
+  if (!adultAsset) {
+    try { cached = await cache?.match(cacheKey); } catch (_) { /* cache is optional */ }
+  }
   timings.push(`edge;dur=${(performance.now() - started).toFixed(2)}`);
   if (cached) return new Response(cached.body, { headers: {
     ...responseHeaders, 'x-cupid-media-cache': 'HIT', 'server-timing': timings.join(', ')
@@ -92,7 +101,7 @@ export async function onRequestGet(context) {
       ...responseHeaders, 'content-length': String(object.size),
       'x-cupid-media-cache': 'MISS', 'server-timing': timings.join(', ')
     } });
-    if (cache) {
+    if (cache && !adultAsset) {
       const cachedResponse = response.clone();
       cachedResponse.headers.set('cache-control', 'public, max-age=86400');
       cachedResponse.headers.delete('vary');

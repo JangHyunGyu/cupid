@@ -78,7 +78,7 @@ function registeredSource(root, relative) {
 }
 function prepareImageRoutes(root, output) {
   const { manifest } = verifyPublished(root);
-  const includes = new Set(manifest.project === 'cupid' ? ['/api/*'] : []);
+  const includes = new Set(manifest.project === 'cupid' ? ['/api/*', '/_adult/*'] : []);
   for (const name of Object.keys(manifest.routes)) includes.add(name.startsWith('assets/') ? '/' + name.split('/').slice(0, 2).join('/') + '/*' : '/' + name);
   // Explicitly intercept unknown/protected image paths so Pages cannot SPA-fallback.
   includes.add('/assets/characters/*'); includes.add('/assets/images/*');

@@ -11,6 +11,8 @@
  *   - GalleryProgress: 해금 상태 확인
  *   - GalleryUI (parent): 팝업 표시 기능
  */
+const ADULT_ONLY_CG_IDS = new Set(['nurse_home_event1', 'ending_perfect_nurse']);
+
 class CGRenderer {
     /**
      * CGRenderer 생성자
@@ -38,6 +40,24 @@ class CGRenderer {
         if (this.gridEl) {
             this.gridEl.addEventListener('click', (e) => this._handleGridClick(e));
         }
+
+        if (!this._adultListenerBound) {
+            this._adultListenerBound = true;
+            window.addEventListener('archerlab:adult', async () => {
+                if (this._isAdultVerified() && window.archerlabAccount?.syncAdultMediaSession) {
+                    try { await window.archerlabAccount.syncAdultMediaSession(); } catch (_) {}
+                }
+                if (this.gridEl) this.render();
+            });
+        }
+    }
+
+    _isAdultVerified() {
+        return Boolean(window.archerlabAccount && window.archerlabAccount.adultVerified === true);
+    }
+
+    _isAdultOnlyCG(cgId) {
+        return ADULT_ONLY_CG_IDS.has(String(cgId || '').trim().toLowerCase());
     }
 
     /**
@@ -51,6 +71,7 @@ class CGRenderer {
 
         const cgId = card.dataset.cgId;
         if (!cgId) return;
+        if (this._isAdultOnlyCG(cgId) && !this._isAdultVerified()) return;
 
         const isLocked = card.classList.contains('locked');
 
@@ -73,7 +94,10 @@ class CGRenderer {
             this.gridEl.addEventListener('click', (e) => this._handleGridClick(e));
         }
 
-        const cgList = GalleryData.getCGList(this.ui.lang);
+        const rawCgList = GalleryData.getCGList(this.ui.lang);
+        const cgList = this._isAdultVerified()
+            ? rawCgList
+            : rawCgList.filter(cg => !this._isAdultOnlyCG(cg.id));
 
         // CG가 없는 경우 빈 상태 표시
         if (cgList.length === 0) {
@@ -144,7 +168,10 @@ class CGRenderer {
         const L = (ko, en, es, ja, fr, de, pt, zh, zhTw) => ({ ko, en, es, ja, fr, de, pt, zh, 'zh-tw': zhTw })[this.ui.lang] || en;
 
         // CG별 해금 힌트 가져오기
-        const cgList = GalleryData.getCGList(this.ui.lang);
+        const rawCgList = GalleryData.getCGList(this.ui.lang);
+        const cgList = this._isAdultVerified()
+            ? rawCgList
+            : rawCgList.filter(cg => !this._isAdultOnlyCG(cg.id));
         const cgData = cgList.find(c => c.id === cgId);
         const hint = (((__oc2 = cgData === null || cgData === void 0 ? void 0 : cgData.unlockHint) !== null && __oc2 !== void 0 ? __oc2 : L('게임에서 그 장면을 보면 열려요.', 'Experience this event in the game!', '¡Experimenta este evento en el juego!', 'ゲーム本編でこのイベントを迎えると解放されます。', 'Vivez cet événement dans le jeu !', 'Erlebe dieses Event im Spiel!', 'Experimente este evento no jogo!', '请在游戏中亲身体验这个事件！', '請在遊戲中親身體驗這個事件！')));
 
@@ -170,6 +197,7 @@ class CGRenderer {
      * @param {string} cgId - 표시할 CG ID
      */
     openModal(cgId) { var __oc3, __oc4;
+        if (this._isAdultOnlyCG(cgId) && !this._isAdultVerified()) return;
         const cg = GalleryData.getCG(this.ui.lang, cgId);
         if (!cg) return;
         if (!(((__oc4 = (__oc3 = this.ui.progress) === null || __oc3 === void 0 ? void 0 : __oc3.isUnlocked) === null || __oc4 === void 0 ? void 0 : __oc4.call(__oc3, 'cg', cgId)))) {
