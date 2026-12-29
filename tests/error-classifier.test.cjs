@@ -80,3 +80,17 @@ for (const relative of ['assets/js/loaders/game-loader.js', 'assets/js/loaders/g
         assert.match(reports[0].message, /^\[app:ReferenceError\]/);
     });
 }
+
+test('classifies GSA iOS injected Ck/Ak stack overflow with source undefined as external while keeping app stacks', () => {
+    const window = {};
+    vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/js/error-classifier.js'), 'utf8'), { window });
+    const cls = window.CupidErrorClassifier.classify;
+    assert.equal(
+        cls('RangeError', '[app:RangeError] RangeError: Maximum call stack size exceeded.', '@\n@\n@\nCk@\nAk@\nCk@\nAk@\nCk@\nAk@', 'undefined'),
+        'external'
+    );
+    assert.equal(
+        cls('RangeError', '[app:RangeError] RangeError: Maximum call stack size exceeded.', 'at recurse (https://cupid.archerlab.dev/assets/js/modules/FreeTalkSystem.js:12:3)', 'https://cupid.archerlab.dev/assets/js/modules/FreeTalkSystem.js'),
+        'app'
+    );
+});

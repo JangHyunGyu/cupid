@@ -76,7 +76,13 @@
             || /\b__XL_CALLBACK_[A-Za-z0-9_]+\b\s+is not defined/i.test(msg)
             || /Client can't handle this message[\s\S]*getElementHidingCountForiOS/i.test(msg)
             || /window\.ethereum|window\.__firefox__|standardSelectors/.test(msg))) return 'noise';
-        if (/^undefined:/.test(src) && !appStack) return 'external';
+        if (!appStack && /Maximum call stack size exceeded/i.test(msg)) {
+            var stackLines = trace.split(/\r?\n/).map(function (line) { return line.trim(); }).filter(Boolean);
+            if (stackLines.length >= 4 && stackLines.every(function (line) { return /^(?:[A-Za-z_$][\w$]{0,1})?@$/.test(line); })) {
+                return 'external';
+            }
+        }
+        if (/^undefined(?::|$)/.test(src) && !appStack) return 'external';
         if (type === 'ResourceError' || /Loading chunk|dynamically imported module|load failed|failed to fetch|network request failed|fetch failed/i.test(msg)) return 'network';
         if (type === 'SecurityPolicyViolation') return 'security';
         return 'app';
