@@ -323,7 +323,7 @@ window.__cupidShowGalleryLoadError = function() {
         const portraitRevision = src === 'modules/config.js' || src === 'gallery-freetalk.js' ? '&portrait=20261030' : '';
         const identityRevision = src === 'modules/config.js' || src === 'gallery-credits.js' ? '&identity=20261208'
             : (src === 'gallery-progress.js' || src === 'gallery-freetalk.js' ? '&sync=20261209' : '');
-        return basePath + src + '?v=' + version + historyRevision + expressionRevision + portraitRevision + identityRevision + (src === 'gallery-freetalk.js' ? '&inputHistory=20261103' : '') + (src === 'gallery-credits.js' ? '&attendance=20261218-topbar' : (src === 'gallery-freetalk.js' ? '&attendance=20261218' : '')) + (attempt ? '&retry=' + Date.now() : '');
+        return basePath + src + '?v=' + version + historyRevision + expressionRevision + portraitRevision + identityRevision + (src === 'gallery-freetalk.js' ? '&inputHistory=20261103' : '') + (src === 'gallery-credits.js' ? '&attendance=20261230-sakura' : (src === 'gallery-freetalk.js' ? '&attendance=20261218' : '')) + (attempt ? '&retry=' + Date.now() : '');
     }
 
     function loadScriptAttempt(src, attempt) {

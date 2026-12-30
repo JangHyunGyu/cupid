@@ -383,6 +383,7 @@
         if (src === 'loaders/i18n-loader.js') query += '&history=20261014-i18n';
         if (src === 'affinity-corrections.js' || src === 'progression-integrity.js' || src === 'modules/StateManager.js' || src === 'modules/RouteTelemetry.js' || src === 'modules/SceneRenderer.js' || src === 'modules/GameEngine.js' || src === 'modules/FreeTalkSystem.js' || src === 'modules/GalleryManager.js' || src === 'gallery-progress.js' || src === 'media-gate.js') query += '&guard=20260926-gallery-slot';
         if (src === 'gallery-credits.js' || src === 'modules/config.js' || src === 'modules/SaveManager.js' || src === 'modules/GameEngine.js') query += '&sync=20261209';
+        if (src === 'gallery-credits.js') query += '&attendance=20261230-sakura';
         if (attempt > 0) {
             query += '&retry=' + Date.now();
         }

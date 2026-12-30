@@ -374,3 +374,10 @@ test('2026-12-18 D1 stat-delta audit: mergeCupidUnsealedGallery preserves negati
  assert.equal(merged.characters.seyoun.currentAffinity,20,'dropped currentAffinity on newer freeTalkCount must not revert to 75');
  assert.equal(merged.characters.yuna.currentAffinity,-40,'negative currentAffinity must not be reset to 0 by Math.max');
 });
+
+test('Cupid gallery-credits.js excludes retired Blind Spot/standing terms across all 9 locales and avoids Harem UI artwork',()=>{
+ const source=fs.readFileSync(path.join(__dirname,'../assets/js/gallery-credits.js'),'utf8');
+ const retired=/사각지대|Blind Spot|死角|Punto Ciego|Angle Mort|Toter Winkel|Ponto Cego|서열|집착|\bstanding\b|\bobsession\b|序列|執着|执着|執著|jerarquía|obsesión|\bposição\b|obsessão|地位|Besessenheit/i;
+ assert.doesNotMatch(source,retired,'cupid gallery-credits.js must not mention retired Blind Spot or standing/obsession');
+ assert.doesNotMatch(source,/harem\.archerlab\.dev\/assets\/images\/ui|rose-velvet/i,'cupid gallery-credits.js must not load Harem UI artwork');
+});
