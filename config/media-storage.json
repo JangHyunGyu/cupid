@@ -3353,18 +3353,18 @@
     "size": 82780
   },
   "assets/images/characters/junho_awkward.png": {
-    "sourceHash": "bdc5735ac4c9c1178c5f50bcb8dc18c4e1072ca76000c81e6139a204874f829a",
-    "key": "images/faf5c0728e4a2a850e7b5000e3c4fa5fbe7e3de369a0b354fd015d532bc96324.png",
-    "sha256": "faf5c0728e4a2a850e7b5000e3c4fa5fbe7e3de369a0b354fd015d532bc96324",
-    "etag": "44b134cf4e1368ad0792e3fc9d61a1c3",
-    "size": 992107
+    "sourceHash": "ddb07a8826511d640adcb253f2d9d02b7bdab54cc804ecc03660a21725d7ede9",
+    "key": "images/815f49ea6af78d53c117dd3c30a2fbb620135432b13022582b862f1dcd764cdb.png",
+    "sha256": "815f49ea6af78d53c117dd3c30a2fbb620135432b13022582b862f1dcd764cdb",
+    "etag": "4932724b088b1f0cd7d304629b878351",
+    "size": 2447868
   },
   "assets/images/characters/junho_normal.png": {
-    "sourceHash": "fbc91e4f25860a3a41f926afa45509f9b1a39d7ac00dc700dcc4ea8356c1f1b2",
-    "key": "images/ddd97d33640be23a36993593e28099b99c95cf12bc5c5d4f8a009ad8c58108d6.png",
-    "sha256": "ddd97d33640be23a36993593e28099b99c95cf12bc5c5d4f8a009ad8c58108d6",
-    "etag": "fbe4fba3dc767863f847a1869fe88759",
-    "size": 1025912
+    "sourceHash": "68fa0b94066aea585ac446fc4ffcc3f940bf7bff6669ce464fbccc1365e454f0",
+    "key": "images/c67481f2bd55129eeaf339a8f3a30521bf41a43811cdc88d00bb24b3999e0c36.png",
+    "sha256": "c67481f2bd55129eeaf339a8f3a30521bf41a43811cdc88d00bb24b3999e0c36",
+    "etag": "a71a028922ddb4ac520e84f09f5208c6",
+    "size": 2684439
   },
   "assets/images/characters/minsu_active.png": {
     "sourceHash": "91260c36d4f51afb59a14ec669cd87072b2c6286180390e72d5c9f7a907772c8",

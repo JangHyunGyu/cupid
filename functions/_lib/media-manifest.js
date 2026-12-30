@@ -4704,26 +4704,26 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/junho_awkward": {
-    "version": "f351665dc821352fcbd96fa1",
+    "version": "02d30d8d15dc800f5c42b128",
     "files": [
       {
         "path": "assets/images/characters/junho_awkward.png",
-        "key": "images/faf5c0728e4a2a850e7b5000e3c4fa5fbe7e3de369a0b354fd015d532bc96324.png",
-        "sha256": "faf5c0728e4a2a850e7b5000e3c4fa5fbe7e3de369a0b354fd015d532bc96324",
-        "etag": "44b134cf4e1368ad0792e3fc9d61a1c3",
-        "size": 992107
+        "key": "images/815f49ea6af78d53c117dd3c30a2fbb620135432b13022582b862f1dcd764cdb.png",
+        "sha256": "815f49ea6af78d53c117dd3c30a2fbb620135432b13022582b862f1dcd764cdb",
+        "etag": "4932724b088b1f0cd7d304629b878351",
+        "size": 2447868
       }
     ]
   },
   "characters/junho_normal": {
-    "version": "9d82250cf28b5304aed19454",
+    "version": "d539eb95bb2dd5cca45e5f91",
     "files": [
       {
         "path": "assets/images/characters/junho_normal.png",
-        "key": "images/ddd97d33640be23a36993593e28099b99c95cf12bc5c5d4f8a009ad8c58108d6.png",
-        "sha256": "ddd97d33640be23a36993593e28099b99c95cf12bc5c5d4f8a009ad8c58108d6",
-        "etag": "fbe4fba3dc767863f847a1869fe88759",
-        "size": 1025912
+        "key": "images/c67481f2bd55129eeaf339a8f3a30521bf41a43811cdc88d00bb24b3999e0c36.png",
+        "sha256": "c67481f2bd55129eeaf339a8f3a30521bf41a43811cdc88d00bb24b3999e0c36",
+        "etag": "a71a028922ddb4ac520e84f09f5208c6",
+        "size": 2684439
       }
     ]
   },

@@ -2252,14 +2252,14 @@
       "backupKey": "objects/sources/25c97d97fa8e08ba9903be274a0db45a41a6d8462f43027990ccda53f6303566.webp"
     },
     "assets/characters/junho/expressions/awkward/01/sprite.png": {
-      "sha256": "bdc5735ac4c9c1178c5f50bcb8dc18c4e1072ca76000c81e6139a204874f829a",
-      "bytes": 992144,
-      "backupKey": "objects/sources/bdc5735ac4c9c1178c5f50bcb8dc18c4e1072ca76000c81e6139a204874f829a.png"
+      "sha256": "ddb07a8826511d640adcb253f2d9d02b7bdab54cc804ecc03660a21725d7ede9",
+      "bytes": 2447905,
+      "backupKey": "objects/sources/ddb07a8826511d640adcb253f2d9d02b7bdab54cc804ecc03660a21725d7ede9.png"
     },
     "assets/characters/junho/expressions/normal/01/sprite.png": {
-      "sha256": "fbc91e4f25860a3a41f926afa45509f9b1a39d7ac00dc700dcc4ea8356c1f1b2",
-      "bytes": 1025949,
-      "backupKey": "objects/sources/fbc91e4f25860a3a41f926afa45509f9b1a39d7ac00dc700dcc4ea8356c1f1b2.png"
+      "sha256": "68fa0b94066aea585ac446fc4ffcc3f940bf7bff6669ce464fbccc1365e454f0",
+      "bytes": 2684476,
+      "backupKey": "objects/sources/68fa0b94066aea585ac446fc4ffcc3f940bf7bff6669ce464fbccc1365e454f0.png"
     },
     "assets/characters/minsu/expressions/active/01/sprite.png": {
       "sha256": "91260c36d4f51afb59a14ec669cd87072b2c6286180390e72d5c9f7a907772c8",
@@ -11723,14 +11723,14 @@
       "backupKey": "objects/sources/b23cecbb4599a5cae4f8ed356f3bbe84a2b3920ac099874f01ac8a483e1d3925.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/junho_awkward.png": {
-      "sha256": "faf5c0728e4a2a850e7b5000e3c4fa5fbe7e3de369a0b354fd015d532bc96324",
-      "bytes": 992107,
-      "backupKey": "objects/sources/faf5c0728e4a2a850e7b5000e3c4fa5fbe7e3de369a0b354fd015d532bc96324.png"
+      "sha256": "815f49ea6af78d53c117dd3c30a2fbb620135432b13022582b862f1dcd764cdb",
+      "bytes": 2447868,
+      "backupKey": "objects/sources/815f49ea6af78d53c117dd3c30a2fbb620135432b13022582b862f1dcd764cdb.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/junho_normal.png": {
-      "sha256": "ddd97d33640be23a36993593e28099b99c95cf12bc5c5d4f8a009ad8c58108d6",
-      "bytes": 1025912,
-      "backupKey": "objects/sources/ddd97d33640be23a36993593e28099b99c95cf12bc5c5d4f8a009ad8c58108d6.png"
+      "sha256": "c67481f2bd55129eeaf339a8f3a30521bf41a43811cdc88d00bb24b3999e0c36",
+      "bytes": 2684439,
+      "backupKey": "objects/sources/c67481f2bd55129eeaf339a8f3a30521bf41a43811cdc88d00bb24b3999e0c36.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/minsu_active.png": {
       "sha256": "abbf742c94276b3a0b59ee2044b1d11e8cd8a04b7e06e43561b76204ad9d30c7",
