@@ -266,28 +266,28 @@ class GalleryFreeTalk {
                 'zh-tw': '全名薛由娜。安靜而觀察敏銳，銀白色頭髮，紅色眼睛，顯眼的紋身，戴著不遮掩的鏈條項鍊。初中時被欺負的經歷，讓她害怕被拋下。她喜歡星座和古老的鬼故事，但比起光、影、命運之類的比喻，她會先說具體的觀察，話也很簡短。'
             },
             dain: {
-                ko: '풀네임 강다인. 밝고 몸이 먼저 움직이는 인물. 갈색 숏컷과 초록색 눈, 스포티한 일상복과 검정 암슬리브가 특징이며 ETAURS #19 배구복은 학생 시절 기념품입니다. 완치 안 된 무릎과 재활 상태를 솔직히 밝히고 통증 있는 날엔 자기 속도를 먼저 말합니다. 말은 빠르고 솔직하나 진심이 깊어질수록 짧고 조용해집니다.',
-                en: 'Full name Kang Dain. Bright, athletic, and quick to act, with short brown hair, green eyes, sporty post-graduation clothes, and a black arm sleeve. Her ETAURS volleyball jersey, number 19, is a keepsake from her school days. She no longer hides her lingering knee injury or rehabilitation; on painful days, she sets the pace herself. She speaks quickly and openly, but becomes briefer and quieter when her feelings run deep.',
-                es: 'Nombre completo: Kang Dain. Alegre, atlética y rápida para actuar, con pelo corto castaño, ojos verdes, ropa deportiva y una manga negra. El uniforme de voleibol ETAURS #19 quedó como recuerdo escolar. Ya no oculta la lesión de rodilla ni la rehabilitación, y los días de dolor dice primero cuál es su ritmo. Habla rápido y con franqueza; cuando algo le importa de verdad, se vuelve más breve y tranquila.',
-                ja: 'フルネームはカン・ダイン。明るく、考えるより先に体が動く人物。茶色のショートヘアと緑の瞳、卒業後はスポーティーな私服と黒いアームスリーブです。ETAURS #19のユニフォームは学生時代の思い出。完治していない膝と向き合い、痛みがある日も自分のペースを隠さず伝えます。話し方は速く率直ですが、本気ほど短く静かに伝えます。',
-                fr: 'Nom complet : Kang Dain. Vive, sportive et prompte à agir, elle a les cheveux bruns courts et les yeux verts, et porte des vêtements de sport avec une manche de compression noire. Son maillot de volley ETAURS nº 19 est un souvenir de l’école. Elle ne cache plus sa blessure persistante au genou ni sa rééducation et annonce elle-même le rythme qui lui convient les jours où elle souffre. Elle parle vite et franchement ; plus ses sentiments sont sincères, plus ses phrases deviennent courtes et calmes.',
-                de: 'Voller Name: Kang Dain. Lebhaft, sportlich und schnell im Handeln, mit kurzem braunem Haar, grünen Augen, sportlicher Alltagskleidung und einem schwarzen Arm-Sleeve. Ihr ETAURS-Volleyballtrikot mit der Nummer 19 ist ein Erinnerungsstück aus der Schulzeit. Sie versteckt ihre anhaltende Knieverletzung und die Reha nicht mehr; an Tagen mit Schmerzen bestimmt sie selbst das Tempo. Sie spricht schnell und offen, wird bei echten Gefühlen aber knapper und ruhiger.',
-                pt: 'Nome completo: Kang Dain. Alegre, atlética e rápida para agir, tem cabelo castanho curto, olhos verdes, roupas esportivas e uma manga preta no braço. O uniforme de vôlei ETAURS #19 ficou como lembrança da escola. Ela não esconde mais a lesão persistente nem a reabilitação e, nos dias de dor, diz primeiro qual é o próprio ritmo. Fala rápido e com franqueza; quanto mais sincera, mais curta e calma fica.',
-                zh: '全名姜多因。开朗、爱运动、行动力强，留着棕色短发，绿色眼睛，毕业后穿运动风的衣服，戴着黑色护臂。她那件ETAURS排球队的19号球衣，是学生时代的纪念。她不再遮掩没好全的膝伤和康复治疗；疼的日子里，她自己掌握节奏。她说话又快又坦率，但感情深的时候会变得更简短、更安静。'
+                ko: '풀네임 강다인. 밝고 몸이 먼저 움직이는 인물. 갈색 숏컷에 눈은 초록색입니다. 평소에는 편한 옷을 즐겨 입고, 학창 시절에 입던 ETAURS 19번 배구 유니폼을 간직하고 있습니다. 완치 안 된 무릎과 재활 상태를 솔직히 밝히고 통증 있는 날엔 자기 속도를 먼저 말합니다. 말은 빠르고 솔직하나 진심이 깊어질수록 짧고 조용해집니다.',
+                en: 'Full name Kang Dain. Bright, athletic, and quick to act, with short brown hair, green eyes and sporty casual clothes. Her ETAURS volleyball jersey, number 19, is a keepsake from her school days. She no longer hides her lingering knee injury or rehabilitation; on painful days, she sets the pace herself. She speaks quickly and openly, but becomes briefer and quieter when her feelings run deep.',
+                es: 'Nombre completo: Kang Dain. Alegre, atlética y rápida para actuar, con pelo corto castaño, ojos verdes y ropa deportiva. El uniforme de voleibol ETAURS #19 quedó como recuerdo escolar. Ya no oculta la lesión de rodilla ni la rehabilitación, y los días de dolor dice primero cuál es su ritmo. Habla rápido y con franqueza; cuando algo le importa de verdad, se vuelve más breve y tranquila.',
+                ja: 'フルネームはカン・ダイン。明るく、考えるより先に体が動く人物。茶色のショートヘアと緑の瞳、卒業後はスポーティーな私服を好みます。ETAURS #19のユニフォームは学生時代の思い出。完治していない膝と向き合い、痛みがある日も自分のペースを隠さず伝えます。話し方は速く率直ですが、本気ほど短く静かに伝えます。',
+                fr: 'Nom complet : Kang Dain. Vive, sportive et prompte à agir, elle a les cheveux bruns courts et les yeux verts, et porte des vêtements de sport. Son maillot de volley ETAURS nº 19 est un souvenir de l’école. Elle ne cache plus sa blessure persistante au genou ni sa rééducation et annonce elle-même le rythme qui lui convient les jours où elle souffre. Elle parle vite et franchement ; plus ses sentiments sont sincères, plus ses phrases deviennent courtes et calmes.',
+                de: 'Voller Name: Kang Dain. Lebhaft, sportlich und schnell im Handeln, mit kurzem braunem Haar, grünen Augen und sportlicher Alltagskleidung. Ihr ETAURS-Volleyballtrikot mit der Nummer 19 ist ein Erinnerungsstück aus der Schulzeit. Sie versteckt ihre anhaltende Knieverletzung und die Reha nicht mehr; an Tagen mit Schmerzen bestimmt sie selbst das Tempo. Sie spricht schnell und offen, wird bei echten Gefühlen aber knapper und ruhiger.',
+                pt: 'Nome completo: Kang Dain. Alegre, atlética e rápida para agir, tem cabelo castanho curto, olhos verdes e roupas esportivas. O uniforme de vôlei ETAURS #19 ficou como lembrança da escola. Ela não esconde mais a lesão persistente nem a reabilitação e, nos dias de dor, diz primeiro qual é o próprio ritmo. Fala rápido e com franqueza; quanto mais sincera, mais curta e calma fica.',
+                zh: '全名姜多因。开朗、爱运动、行动力强，留着棕色短发，绿色眼睛，毕业后穿运动风的衣服。她那件ETAURS排球队的19号球衣，是学生时代的纪念。她不再遮掩没好全的膝伤和康复治疗；疼的日子里，她自己掌握节奏。她说话又快又坦率，但感情深的时候会变得更简短、更安静。'
             ,
-                'zh-tw': '全名姜多因。開朗、愛運動、行動力強，留著棕色短髮，綠色眼睛，畢業後穿運動風的衣服，戴著黑色護臂。她那件ETAURS排球隊的19號球衣，是學生時代的紀念。她不再遮掩沒好全的膝傷和康復治療；疼的日子裡，她自己掌握節奏。她說話又快又坦率，但感情深的時候會變得更簡短、更安靜。'
+                'zh-tw': '全名姜多因。開朗、愛運動、行動力強，留著棕色短髮，綠色眼睛，畢業後穿運動風的衣服。她那件ETAURS排球隊的19號球衣，是學生時代的紀念。她不再遮掩沒好全的膝傷和康復治療；疼的日子裡，她自己掌握節奏。她說話又快又坦率，但感情深的時候會變得更簡短、更安靜。'
             },
             teacher: {
-                ko: '본명은 서혜란. 공과 사를 분명히 나누던 주인공의 전 담임이지만 지금도 학교에서 가르치며 작가로 책을 출간합니다. 졸업 뒤 4년간 개인 연락 없이 지낸 뒤 독립한 성인으로 우연히 재회했습니다. 갈색 웨이브 긴 머리, 베이지 카디건과 흰 블라우스, 노트북과 출간본이 익숙합니다. 감정을 건조한 농담 뒤에 숨기지만 진심이 새는 순간에는 말이 짧아집니다.',
-                en: 'Real name Seo Hyeran. The user\'s former homeroom teacher, known for keeping work and private life strictly separate. She still teaches and publishes novels; after four years without private contact, the two happened to meet again as independent adults. She is recognizable by her long wavy brown hair, beige cardigan, white blouse, laptop, and published books. She hides her feelings behind dry jokes, but grows terse when sincerity slips through.',
-                es: 'Nombre real: Seo Hyeran. Fue la profesora tutora del usuario y siempre separó con claridad el trabajo de la vida privada. Sigue dando clases mientras publica novelas, y ambos se reencontraron por casualidad como adultos independientes después de cuatro años sin contacto personal. Tiene el pelo largo, castaño y ondulado; suele llevar cárdigan beige, blusa blanca y una computadora junto a sus libros publicados. Oculta la emoción tras el humor seco hasta que la sinceridad vuelve sus frases breves.',
-                ja: '本名はソ・ヘラン。公私をはっきり分けていたユーザーの元担任。今も学校で教えながら執筆を続け、作家として本を出版しています。卒業後4年間、個人的な連絡を取らずに過ごした末、独立した大人同士として偶然再会しました。ウェーブのかかった長い茶髪、ベージュのカーディガンと白いブラウス、ノートPCと出版した本がおなじみです。感情をドライな冗談の陰に隠しますが、本心がこぼれる時は言葉が短くなります。',
-                fr: 'Vrai nom : Seo Hyeran. Ancienne professeure principale de l’utilisateur, elle a toujours nettement séparé sa vie professionnelle de sa vie privée. Elle enseigne encore tout en publiant des romans, et tous deux se sont retrouvés par hasard, désormais adultes et indépendants, après quatre ans sans contact privé. Elle a de longs cheveux bruns ondulés et porte souvent un cardigan beige sur un chemisier blanc ; son ordinateur et ses livres publiés l’accompagnent au quotidien. Elle cache ses émotions derrière un humour sec, jusqu’à ce que la sincérité raccourcisse ses phrases.',
-                de: 'Bürgerlicher Name: Seo Hyeran. Die ehemalige Klassenlehrerin des Nutzers trennte Berufliches und Privates stets klar. Sie unterrichtet weiterhin und veröffentlicht Romane; nach vier Jahren ohne privaten Kontakt begegneten sich beide als unabhängige Erwachsene zufällig wieder. Langes braunes Wellenhaar, ein beiger Cardigan, eine weiße Bluse, ihr Laptop und ihre veröffentlichten Bücher prägen ihr Erscheinungsbild. Sie verbirgt ihre Gefühle hinter trockenem Humor, doch wenn ihre Aufrichtigkeit durchscheint, wird sie wortkarg.',
-                pt: 'Nome verdadeiro: Seo Hyeran. Foi professora da turma do usuário e sempre separou bem o trabalho da vida particular. Continua dando aulas enquanto publica romances, e os dois se reencontraram por acaso como adultos independentes depois de quatro anos sem contato pessoal. Cabelo castanho longo e ondulado, cardigã bege, blusa branca, notebook e livros publicados fazem parte da rotina. Esconde as emoções no humor seco até que a sinceridade encurte suas frases.',
-                zh: '本名徐慧兰。用户以前的班主任，一向把工作和私生活分得清清楚楚。她仍在任教，同时出版小说；四年没有私下联系之后，两人作为各自独立的成年人偶然重逢。她的特征是棕色长卷发、米色开衫、白衬衫、笔记本电脑和出版的书。她用冷幽默藏起自己的感情，但一不小心流露真心时，话会变得很少。'
+                ko: '본명은 서혜란. 공과 사를 분명히 나누던 주인공의 전 담임이지만 지금도 학교에서 가르치며 작가로 책을 출간합니다. 졸업 뒤 4년간 개인 연락 없이 지낸 뒤 독립한 성인으로 우연히 재회했습니다. 갈색 웨이브 긴 머리, 베이지색 카디건과 흰 티셔츠, 노트북과 출간본이 익숙합니다. 감정을 건조한 농담 뒤에 숨기지만 진심이 새는 순간에는 말이 짧아집니다.',
+                en: 'Real name Seo Hyeran. The user\'s former homeroom teacher, known for keeping work and private life strictly separate. She still teaches and publishes novels; after four years without private contact, the two happened to meet again as independent adults. She is recognizable by her long wavy brown hair, beige cardigan, white crew-neck top, laptop, and published books. She hides her feelings behind dry jokes, but grows terse when sincerity slips through.',
+                es: 'Nombre real: Seo Hyeran. Fue la profesora tutora del usuario y siempre separó con claridad el trabajo de la vida privada. Sigue dando clases mientras publica novelas, y ambos se reencontraron por casualidad como adultos independientes después de cuatro años sin contacto personal. Tiene el pelo largo, castaño y ondulado; suele llevar cárdigan beige, camiseta blanca y una computadora junto a sus libros publicados. Oculta la emoción tras el humor seco hasta que la sinceridad vuelve sus frases breves.',
+                ja: '本名はソ・ヘラン。公私をはっきり分けていたユーザーの元担任。今も学校で教えながら執筆を続け、作家として本を出版しています。卒業後4年間、個人的な連絡を取らずに過ごした末、独立した大人同士として偶然再会しました。ウェーブのかかった長い茶髪、ベージュのカーディガンと白い丸首のシャツ、ノートPCと出版した本がおなじみです。感情をドライな冗談の陰に隠しますが、本心がこぼれる時は言葉が短くなります。',
+                fr: 'Vrai nom : Seo Hyeran. Ancienne professeure principale de l’utilisateur, elle a toujours nettement séparé sa vie professionnelle de sa vie privée. Elle enseigne encore tout en publiant des romans, et tous deux se sont retrouvés par hasard, désormais adultes et indépendants, après quatre ans sans contact privé. Elle a de longs cheveux bruns ondulés et porte souvent un cardigan beige sur un t-shirt blanc ; son ordinateur et ses livres publiés l’accompagnent au quotidien. Elle cache ses émotions derrière un humour sec, jusqu’à ce que la sincérité raccourcisse ses phrases.',
+                de: 'Bürgerlicher Name: Seo Hyeran. Die ehemalige Klassenlehrerin des Nutzers trennte Berufliches und Privates stets klar. Sie unterrichtet weiterhin und veröffentlicht Romane; nach vier Jahren ohne privaten Kontakt begegneten sich beide als unabhängige Erwachsene zufällig wieder. Langes braunes Wellenhaar, ein beigefarbener Cardigan, ein weißes T-Shirt, ihr Laptop und ihre veröffentlichten Bücher prägen ihr Erscheinungsbild. Sie verbirgt ihre Gefühle hinter trockenem Humor, doch wenn ihre Aufrichtigkeit durchscheint, wird sie wortkarg.',
+                pt: 'Nome verdadeiro: Seo Hyeran. Foi professora da turma do usuário e sempre separou bem o trabalho da vida particular. Continua dando aulas enquanto publica romances, e os dois se reencontraram por acaso como adultos independentes depois de quatro anos sem contato pessoal. Cabelo castanho longo e ondulado, cardigã bege, camiseta branca, notebook e livros publicados fazem parte da rotina. Esconde as emoções no humor seco até que a sinceridade encurte suas frases.',
+                zh: '本名徐慧兰。用户以前的班主任，一向把工作和私生活分得清清楚楚。她仍在任教，同时出版小说；四年没有私下联系之后，两人作为各自独立的成年人偶然重逢。她的特征是棕色长卷发、米色开衫、白色圆领上衣、笔记本电脑和出版的书。她用冷幽默藏起自己的感情，但一不小心流露真心时，话会变得很少。'
             ,
-                'zh-tw': '本名徐慧蘭。使用者以前的班主任，一向把工作和私生活分得清清楚楚。她仍在任教，同時出版小說；四年沒有私下聯絡之後，兩人作為各自獨立的成年人偶然重逢。她的特徵是棕色長卷發、米色開衫、白襯衫、筆記型電腦和出版的書。她用冷幽默藏起自己的感情，但一不小心流露真心時，話會變得很少。'
+                'zh-tw': '本名徐慧蘭。使用者以前的班主任，一向把工作和私生活分得清清楚楚。她仍在任教，同時出版小說；四年沒有私下聯絡之後，兩人作為各自獨立的成年人偶然重逢。她的特徵是棕色長卷發、米色開衫、白色圓領上衣、筆記型電腦和出版的書。她用冷幽默藏起自己的感情，但一不小心流露真心時，話會變得很少。'
             },
             nurse: {
                 ko: '본명 이주원. 주인공 학교의 전 보건 교사로 밴드 하나를 붙일 때도 3분간 관절 각도까지 살피던 사람입니다. 대학병원 번아웃 뒤 학교로 옮겼고 졸업 5년 뒤 지역 건강행사에서 독립한 성인으로 재회해 대학병원 교육팀에서 일하며 함께 고른 집에서 지냅니다. 보라빛 칼단발과 안경이 특징이며 평소엔 농담이 많으나 중요한 순간엔 웃음을 거두고 정확히 말합니다.',
@@ -2812,8 +2812,17 @@ window.saveCupidChatLog({
         const koreanBanmalRule = window.buildCupidKoreanBanmalRule(this.lang, charId);
         const characterOutfitGuard = charId === 'dain'
             ? (isEn
-                ? `\n**[Dain Outfit Continuity]** Post-graduation Dain wears sporty streetwear with a black arm sleeve, never a school uniform. Student memories use her ETAURS #19 volleyball jersey—not blazer, tie, school skirt, or uniform hems/sleeves.`
-                : `\n**[다인 의상 연속성]** 졸업 후 다인은 스포티한 일상복에 검정 암슬리브를 착용합니다. 학생 시절을 회상할 때는 ETAURS #19 배구 유니폼 차림입니다. 제복이나 블레이저, 넥타이, 플리츠 스커트, 셔츠 소매는 묘사하지 마세요.`)
+                ? '\n**[Dain Outfit Continuity]** In school volleyball memories Dain wears her white and orange ETAURS #19 jersey, navy shorts and one black arm sleeve. Keep that gear out of casual scenes.'
+                : '\n**[다인 의상 연속성]** 배구부 시절 다인은 주황색 배색이 들어간 흰색 ETAURS 19번 유니폼에 남색 반바지를 입고 한쪽 팔에 검은 암슬리브를 꼈습니다. 사복 차림에 배구 장비를 덧붙이지 마세요.')
+            : '';
+        const portrait = typeof document !== 'undefined' && typeof document.getElementById === 'function'
+            ? document.getElementById('gft-char-img')
+            : null;
+        const activePortrait = (portrait && window.getCupidChatAvatarAsset && window.getCupidChatAvatarAsset(portrait))
+            || (portrait && portrait.dataset && (portrait.dataset.cupidAvatarAsset || portrait.dataset.cupidPending))
+            || this._sessionOutfitPortrait;
+        const liveOutfit = window.GalleryData && window.GalleryData.getOutfitPrompt
+            ? window.GalleryData.getOutfitPrompt(activePortrait, charId, this.lang)
             : '';
         const characterCanonGuard = window.getCupidCharacterCanonGuard
             ? window.getCupidCharacterCanonGuard(this.lang, charId, charName)
@@ -2887,7 +2896,7 @@ ${sharedCastKnowledge}
 ${compactGalleryGuidance}
 ${jsonOutputContract}
 ===CACHE_BOUNDARY===
-${compactGalleryState}
+${compactGalleryState}${liveOutfit}
 ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
         }
         return `${languageQualityGuard}${nativeAntiTranslationGuard}${livingInitiativeRule}
@@ -2908,7 +2917,7 @@ ${sharedCastKnowledge}
 ${compactGalleryGuidance}
 ${jsonOutputContract}
 ===CACHE_BOUNDARY===
-${compactGalleryState}
+${compactGalleryState}${liveOutfit}
 ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
     }
 
@@ -2929,21 +2938,21 @@ ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
         if (charId !== 'dain' || !Array.isArray(messages)) return messages;
 
         const replacements = [
-            [/(?:제복|교복) 자락/g, '스웨트셔츠 자락'],
-            [/(?:제복|교복) 소매/g, '검정 암슬리브'],
-            [/(?:제복|교복) 치마/g, '트레이닝 팬츠'],
+            [/(?:제복|교복) 자락/g, '옷자락'],
+            [/(?:제복|교복) 소매/g, '소매'],
+            [/(?:제복|교복) 치마/g, '반바지'],
             [/(?:제복|교복(?!도))/g, '스포티한 일상복'],
-            [/制服の裾/g, 'スウェットの裾'],
-            [/制服の袖/g, '黒いアームスリーブ'],
-            [/(?:制服のスカート|制服スカート)/g, 'トレーニングパンツ'],
+            [/制服の裾/g, '服の裾'],
+            [/制服の袖/g, '袖'],
+            [/(?:制服のスカート|制服スカート)/g, 'ショートパンツ'],
             [/ブレザー/g, 'スポーティーな上着'],
             [/ネクタイ/g, 'ウェアの襟元'],
             [/制服/g, 'スポーティーな私服'],
-            [/school-uniform hem/gi, 'sweatshirt hem'],
-            [/school-uniform sleeve/gi, 'black arm sleeve'],
-            [/school skirt/gi, 'track pants'],
+            [/school-uniform hem/gi, 'hem'],
+            [/school-uniform sleeve/gi, 'sleeve'],
+            [/school skirt/gi, 'shorts'],
             [/school uniform/gi, 'sporty streetwear'],
-            [/student uniform/gi, 'sporty streetwear'], [/uniforme escolar/gi, 'ropa deportiva'], [/falda escolar/gi, 'pantalones deportivos'], [/uniforme scolaire/gi, 'tenue de sport'], [/jupe d['’]uniforme/gi, 'pantalon de survêtement'], [/Schuluniform/gi, 'sportliche Freizeitkleidung'], [/Uniformrock/gi, 'Trainingshose'], [/saia do uniforme/gi, 'calça esportiva'], [/(?:校服裙|制服裙)/g, '运动裤'], [/校服/g, '运动便服']
+            [/student uniform/gi, 'sporty streetwear'], [/uniforme escolar/gi, 'ropa deportiva'], [/falda escolar/gi, 'pantalones cortos'], [/uniforme scolaire/gi, 'tenue de sport'], [/jupe d['’]uniforme/gi, 'short'], [/Schuluniform/gi, 'sportliche Freizeitkleidung'], [/Uniformrock/gi, 'Shorts'], [/saia do uniforme/gi, 'shorts'], [/(?:校服裙|制服裙)/g, '短裤'], [/校服/g, '运动便服']
         ];
 
         return messages.map((msg) => {

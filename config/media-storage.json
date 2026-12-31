@@ -10345,20 +10345,6 @@
     "etag": "81b3b2aaba9738a4822fee14f520b252",
     "size": 168064
   },
-  "assets/images/characters/yuna_gallery_bikini_sexy_20260813.png": {
-    "sourceHash": "f2ddf9f909cb0bd7c35f7e6f912e02b2db2fc74aac649427b4586e92f609457e",
-    "key": "images/96c3fdf5ec160556a0980bd5548a6b0cd6605712a0782ac94c35bb64107762e4.png",
-    "sha256": "96c3fdf5ec160556a0980bd5548a6b0cd6605712a0782ac94c35bb64107762e4",
-    "size": 593784,
-    "etag": "f9bdc153c8851dad9a0df19f00be536d"
-  },
-  "assets/images/characters/yuna_gallery_bikini_sexy_20260813.webp": {
-    "sourceHash": "2776ac9a319fcedb11f846d7faa690d305cf53871ca4f8a8f88b92a53b783cce",
-    "key": "images/c248ef1d28cece11c6cb794bd6a72de6392d91220af1cb88568d45359826c04e.webp",
-    "sha256": "c248ef1d28cece11c6cb794bd6a72de6392d91220af1cb88568d45359826c04e",
-    "size": 72164,
-    "etag": "c47324453ed66bffdcdbf658d5515627"
-  },
   "assets/images/characters/yuna_groggy.png": {
     "sourceHash": "a3043742454b3fa1379d0127685d005586f671eb97f7ade32fc5ada598e3423c",
     "key": "images/1b9a8278c552f1e36ebbcb1190176a44748fd70ff2cd833a08db394290e1eff6.png",

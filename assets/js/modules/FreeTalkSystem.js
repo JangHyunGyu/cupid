@@ -991,6 +991,7 @@ class FreeTalkSystem {
                 isEn,
                 lang,
                 sceneName: charKey,
+                outfitPortrait: this._getScenePortraitPath(this._getEffectiveOutfitScene(scene, this.uiManager && this.uiManager.charSlots && this.uiManager.charSlots.center)),
                 displayName: scene.name,
                 locationName,
                 context: (charKey === 'Haeun' ? (scene.haeunRomance === true ? '[Current route state: the player explicitly chose Haeun. Mutual dating has NOT been agreed yet.] ' : '[Current route state: Haeun has NOT been chosen for romance.] ') + ((this._getHaeunStageGuidance(scene, sceneId, lang) || '') ? this._getHaeunStageGuidance(scene, sceneId, lang) + ' ' : '') : '') + resolvedSceneContext,

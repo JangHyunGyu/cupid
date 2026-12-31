@@ -3047,6 +3047,23 @@ GalleryData.parseOutfitAsset = function (rawPath) {
         expression: legacy[3].toLowerCase()
     };
 };
+// Use the same portrait aliases as expression selection. Keep outfit changes in live context.
+GalleryData.getOutfitPrompt = function (rawPath, character, lang) {
+    const outfit = this.parseOutfitAsset(rawPath);
+    const id = String(character || '').toLowerCase().replace(/^seoyeon$/, 'seyoun');
+    if (!outfit || outfit.charId !== id) return '';
+    const looks = {
+        dain_date: ['다인은 크림색 민소매에 회색 카디건을 걸치고 허리까지 올라오는 청반바지를 입었다. 암슬리브는 끼지 않았다.', 'Dain wears a cream tank top, open gray cardigan and high-waisted denim shorts, without an arm sleeve.'],
+        seyoun_date: ['서연은 흰 셔츠에 아이보리색 카디건과 긴 남색 치마를 입고 갈색 가방을 비스듬히 멨다.', 'Seoyeon wears a white shirt, ivory cardigan, long navy skirt and brown crossbody bag.'],
+        yuna_date: ['유나는 검은 반팔 원피스를 입고 작은 가방을 비스듬히 멨다. 양팔에 문신이 보인다.', 'Yuna wears a short-sleeved black dress and a small crossbody bag. Tattoos show on both arms.'],
+        nurse_home: ['주원은 분홍색 블라우스와 검은 치마 차림이다. 집에서는 가운과 청진기를 벗어 뒀다.', 'Juwon wears a pink blouse and black skirt at home, without her lab coat or stethoscope.']
+    };
+    const look = looks[outfit.charId + '_' + outfit.outfitKey];
+    if (!look) return '';
+    return lang === 'ko'
+        ? '\n[현재 차림] ' + look[0] + ' 이후 옷을 갈아입었다면 그 차림을 따른다.'
+        : '\n[Current outfit] ' + look[1] + ' Follow any subsequent changes in the scene.';
+};
 GalleryData.isCasualOutfitAsset = function (rawPath) {
     return Boolean(this.parseOutfitAsset(rawPath));
 };

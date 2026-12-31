@@ -19158,33 +19158,6 @@
       }
     },
     {
-      "id": "yuna/expressions/gallery_bikini_sexy_20260813/01",
-      "characterId": "yuna",
-      "role": "expression",
-      "expression": "gallery_bikini_sexy_20260813",
-      "variant": "01",
-      "files": {
-        "sprite.png": {
-          "source": "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.png",
-          "publicPaths": [
-            "assets/images/characters/yuna_gallery_bikini_sexy_20260813.png",
-            "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.png"
-          ],
-          "sha256": "f2ddf9f909cb0bd7c35f7e6f912e02b2db2fc74aac649427b4586e92f609457e",
-          "bytes": 593821
-        },
-        "sprite.webp": {
-          "source": "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.webp",
-          "publicPaths": [
-            "assets/images/characters/yuna_gallery_bikini_sexy_20260813.webp",
-            "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.webp"
-          ],
-          "sha256": "2776ac9a319fcedb11f846d7faa690d305cf53871ca4f8a8f88b92a53b783cce",
-          "bytes": 72201
-        }
-      }
-    },
-    {
       "id": "yuna/expressions/groggy/01",
       "characterId": "yuna",
       "role": "expression",

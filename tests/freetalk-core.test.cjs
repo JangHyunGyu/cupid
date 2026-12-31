@@ -3054,6 +3054,40 @@ test('gallery freetalk enables scene transitions while keeping affinity, hypnosi
     assert.doesNotMatch(read('assets/js/modules/FreeTalkSystem.js'), /galleryFreeScene:\s*true/);
 });
 
+test('outfit descriptions follow the speaker and live portrait without changing cached instructions', () => {
+    const sandbox = { window: {}, console, setTimeout, clearTimeout, URL, Blob, FormData, fetch: async () => {} };
+    sandbox.globalThis = sandbox;
+    vm.createContext(sandbox);
+    for (const rel of ['assets/js/freetalk-core.js', 'assets/js/example-dialogues-ko.js',
+        'assets/js/gallery-data.js', 'assets/js/prompts.js', 'assets/js/gallery-freetalk.js']) {
+        vm.runInContext(read(rel), sandbox, { filename: rel });
+    }
+    const w = sandbox.window;
+    const gallery = new w.GalleryFreeTalk('ko', { getPlayerName: () => 'Alex', getCurrentAffinity: () => 85 });
+    const date = 'assets/characters/dain/outfits/date/expressions/normal/01/sprite.webp';
+    const main = outfitPortrait => w.buildSystemPrompt({
+        lang: 'ko', sceneName: 'Dain', displayName: '다인', outfitPortrait,
+        locationName: 'Cafe', context: 'Meeting', affinity: 45, playerName: 'Alex',
+        promptData: w.getPromptData('ko', 'Alex'), knowsName: true
+    });
+    const chat = outfitPortrait => {
+        gallery._sessionOutfitPortrait = outfitPortrait;
+        return gallery._buildCachedSystemPrompt('dain');
+    };
+    for (const build of [main, chat]) {
+        const [stable, live] = build(date).split('===CACHE_BOUNDARY===');
+        const [school, current] = build('assets/images/characters/dain_normal.png').split('===CACHE_BOUNDARY===');
+        assert.equal(stable, school);
+        assert.match(live, /청반바지/);
+        assert.doesNotMatch(current, /청반바지/);
+    }
+    const data = w.GalleryData;
+    assert.equal(data.getOutfitPrompt(date, 'Yuna', 'ko'), '');
+    assert.match(data.getOutfitPrompt('assets/images/characters/seyoun_date_normal.webp', 'Seoyeon', 'en'), /navy skirt/);
+    assert.match(data.getOutfitPrompt('assets/images/characters/nurse_home_normal.png', 'nurse', 'en'), /without her lab coat/);
+    assert.match(data.getOutfitPrompt('assets/images/characters/yuna_date_normal.png', 'Yuna', 'en'), /black dress/);
+});
+
 test('casual outfit expression choices exclude missing school-only codes and logging records rendered fallback expression', () => {
     const runtimeWindow = {
         GAME_LANG: 'ko',

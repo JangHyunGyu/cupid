@@ -6953,20 +6953,6 @@
       "bytes": 168101,
       "backupKey": "objects/sources/078b6585ccbd53c9be44d3e341578b1dd929640e97bd50b89c8e65e53e44b9c8.webp"
     },
-    "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.png": {
-      "sha256": "f2ddf9f909cb0bd7c35f7e6f912e02b2db2fc74aac649427b4586e92f609457e",
-      "bytes": 593821,
-      "snapshotPart": "part-0011.zip",
-      "sourceCommit": "0c5a0696cdf7214f71b53c7de96661c70fc35b13",
-      "backupKey": "snapshots/20261030/cupid/part-0011.zip"
-    },
-    "assets/characters/yuna/expressions/gallery_bikini_sexy_20260813/01/sprite.webp": {
-      "sha256": "2776ac9a319fcedb11f846d7faa690d305cf53871ca4f8a8f88b92a53b783cce",
-      "bytes": 72201,
-      "snapshotPart": "part-0011.zip",
-      "sourceCommit": "0c5a0696cdf7214f71b53c7de96661c70fc35b13",
-      "backupKey": "snapshots/20261030/cupid/part-0011.zip"
-    },
     "assets/characters/yuna/expressions/groggy/01/sprite.png": {
       "sha256": "a3043742454b3fa1379d0127685d005586f671eb97f7ade32fc5ada598e3423c",
       "bytes": 1451586,

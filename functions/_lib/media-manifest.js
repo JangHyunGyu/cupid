@@ -14646,25 +14646,6 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
-  "characters/yuna_gallery_bikini_sexy_20260813": {
-    "version": "7cfb2d83e446e8a8da023f1c",
-    "files": [
-      {
-        "path": "assets/images/characters/yuna_gallery_bikini_sexy_20260813.png",
-        "key": "images/96c3fdf5ec160556a0980bd5548a6b0cd6605712a0782ac94c35bb64107762e4.png",
-        "sha256": "96c3fdf5ec160556a0980bd5548a6b0cd6605712a0782ac94c35bb64107762e4",
-        "etag": "f9bdc153c8851dad9a0df19f00be536d",
-        "size": 593784
-      },
-      {
-        "path": "assets/images/characters/yuna_gallery_bikini_sexy_20260813.webp",
-        "key": "images/c248ef1d28cece11c6cb794bd6a72de6392d91220af1cb88568d45359826c04e.webp",
-        "sha256": "c248ef1d28cece11c6cb794bd6a72de6392d91220af1cb88568d45359826c04e",
-        "etag": "c47324453ed66bffdcdbf658d5515627",
-        "size": 72164
-      }
-    ]
-  },
   "characters/yuna_groggy": {
     "version": "c03afe550e1961da18f1eacf",
     "files": [

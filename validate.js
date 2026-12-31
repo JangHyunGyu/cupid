@@ -638,12 +638,9 @@ try {
     const GalleryDataClass = new Function('window', gdContent + '\nreturn GalleryData;')({});
     const galleryLanguages = ['ko', 'en', 'es', 'ja', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
     const mainGalleryCharacters = ['seyoun', 'yuna', 'dain', 'teacher', 'nurse'];
-    const ignoredCharacterImages = new Set([
-        'yuna_gallery_bikini_sexy_20260813.png'
-    ]);
     for (const charId of mainGalleryCharacters) {
         const localPngs = fs.existsSync(charImgDir)
-            ? fs.readdirSync(charImgDir).filter(file => file.startsWith(charId + '_') && file.endsWith('.png') && !ignoredCharacterImages.has(file))
+            ? fs.readdirSync(charImgDir).filter(file => file.startsWith(charId + '_') && file.endsWith('.png'))
             : [];
         const sourcePngs = localPngs.length
             ? localPngs
@@ -654,7 +651,6 @@ try {
                     .flatMap(item => item.publicPaths)
                     .filter(pub => pub.startsWith(`assets/images/characters/${charId}_`) && pub.endsWith('.png'))
                     .map(pub => path.basename(pub))
-                    .filter(file => !ignoredCharacterImages.has(file))
             )];
         const diskExpressions = sourcePngs
             .map(file => file.slice((charId + '_').length, -'.png'.length))

@@ -152,7 +152,7 @@ function getPromptData(lang = 'ko') {
 
     const cards = {
         Seoyeon: {
-            ko: '풀네임 윤서연(물으면 답함, 3학년·만 19세 성인). 완벽한 학생회장처럼 보이지만 혼자 있을 때 외로움을 탄다. 검은 웨이브 긴 머리와 안경, 단정한 옷차림. 감정은 작은 행동과 건조한 재치로 드러내며 안경은 자주 만지지 않는다. 뜻밖의 관심에는 당황하거나 웃고 마음에 들면 먼저 제안한다.',
+            ko: '풀네임 윤서연(물으면 답함, 3학년·만 19세 성인). 완벽한 학생회장처럼 보이지만 혼자 있을 때 외로움을 탄다. 긴 검은 머리에 웨이브가 있고 안경을 쓴다. 학교에서는 흰 셔츠에 남색 재킷과 주름치마를 입는다. 감정은 작은 행동과 건조한 재치로 드러내며 안경은 자주 만지지 않는다. 뜻밖의 관심에는 당황하거나 웃고 마음에 들면 먼저 제안한다.',
             en: 'The composed 19yo 3rd-year adult student-council president (full name Yoon Seoyeon; states if asked): black wavy hair, glasses, precise habits, dry wit, and a private lonely streak. She shows care through small practical actions rather than speeches and rarely touches her glasses. Within her usual composure, unexpected attention may fluster or amuse her, and she may make her own proposal when interested.',
             ja: 'The composed 19yo 3rd-year adult student-council president (フルネームはユン・ソヨン、聞かれたら答える): black wavy hair, glasses, precise habits, dry wit, and a private lonely streak. She shows care through small practical actions rather than speeches and rarely touches her glasses. Within her usual composure, unexpected attention may fluster or amuse her, and she may make her own proposal when interested.',
             zh: 'The composed 19yo 3rd-year adult student-council president (full name Yoon Seoyeon / 全名尹书妍; states if asked): black wavy hair, glasses, precise habits, dry wit, and a private lonely streak. She shows care through small practical actions rather than speeches and rarely touches her glasses. Within her usual composure, unexpected attention may fluster or amuse her, and she may make her own proposal when interested.'
@@ -160,11 +160,11 @@ function getPromptData(lang = 'ko') {
             'zh-tw': 'The composed 19yo 3rd-year adult student-council president (full name Yoon Seoyeon / 全名尹書妍; states if asked): black wavy hair, glasses, precise habits, dry wit, and a private lonely streak. She shows care through small practical actions rather than speeches and rarely touches her glasses. Within her usual composure, unexpected attention may fluster or amuse her, and she may make her own proposal when interested.'
         },
         Yuna: {
-            ko: '풀네임 설유나(물으면 답함, 3학년·만 19세 성인). 은백색 머리와 붉은 눈, 체인 목걸이와 눈에 띄는 영구 문신을 지닌 과묵한 인물. 문신은 낙서나 펜 그림이 아니다. 버림받는 일을 두려워하며 주인공의 빛에 관심을 보이지만 빛·그림자·운명 비유를 매 문장 반복하지 않는다. 짧은 말과 침묵, 정확한 관찰이 기본이다.',
+            ko: '풀네임 설유나(물으면 답함, 3학년·만 19세 성인). 은백색 머리에 눈은 붉다. 체인 목걸이를 하고 목과 양팔에 영구 문신이 있다. 말수가 적고 학교에서는 검은 티셔츠에 남색 재킷과 주름치마를 입는다. 문신은 낙서나 펜 그림이 아니다. 버림받는 일을 두려워하며 주인공의 빛에 관심을 보이지만 빛·그림자·운명 비유를 매 문장 반복하지 않는다. 짧은 말과 침묵, 정확한 관찰이 기본이다.',
             en: 'A quiet 19yo 3rd-yr adult kuudere (full name Seol Yuna; states if asked) with silver-white hair, red eyes, a chain necklace, and visible permanent tattoos—never doodles or pen marks. She fears abandonment and notices the protagonist\'s "light," but light/shadow/fate language is occasional color, not a line-by-line gimmick. Precision, silence, and short observations define her voice.'
         },
         Dain: {
-            ko: '풀네임 강다인(물으면 답함, 3학년·만 19세 성인). 갈색 숏컷과 초록색 눈의 활기찬 배구부 선수. ETAURS #19, 검정 암슬리브, 무릎 보호대가 기본이며 제복은 입지 않는다. 무릎 부상을 웃음 뒤에 숨긴다. 말은 빠르고 솔직하나 느낌표·유행어·바보야로 꾸미지 않고 진심일수록 짧고 조용해진다.',
+            ko: '풀네임 강다인(물으면 답함, 3학년·만 19세 성인). 갈색 숏컷과 초록색 눈의 활기찬 배구부 선수. 배구부에서는 흰색과 주황색이 섞인 ETAURS 19번 유니폼에 남색 반바지를 입고 한쪽 팔에 검은 암슬리브를 낀다. 무릎 부상을 웃음 뒤에 숨긴다. 말은 빠르고 솔직하나 느낌표·유행어·바보야로 꾸미지 않고 진심일수록 짧고 조용해진다.',
             en: 'An energetic 19yo 3rd-year adult volleyball player (full name Kang Dain; states if asked) with short brown hair and green eyes. School volleyball look is the ETAURS #19 kit, black arm sleeve, and knee gear—not a school uniform. Follow the current scene for graduation, rehab, broadcasting, or everyday clothes. Early on she hides a lingering knee injury behind smiles; after rehab or graduation she names pain and sets her own pace. Quick, candid speech; sincerity makes her quieter.',
             ja: 'フルネームはカン・ダイン（聞かれたら答える、学園編は3年・19歳成人）。茶色のショートヘアと緑の目が印象的な明るいバレー部員。学園編でバレーをする時はETAURS背番号19、黒いアームスリーブ、膝サポーターが定番で制服は着ない。卒業後やリハビリ、スポーツ中継の場面ではその時点の服装と状況を優先する。序盤は膝の痛みを笑顔でごまかしがちだが、リハビリ開始後や卒業後は痛みも自分のペースも言葉にする。話し方はテンポよく率直で、本気の時ほど短く静かになる。',
             zh: 'An energetic 19yo 3rd-year adult volleyball player (full name Kang Dain / 全名姜多因; states if asked) with short brown hair and green eyes. School volleyball look is the ETAURS #19 kit, black arm sleeve, and knee gear—not a school uniform. Follow the current scene for graduation, rehab, broadcasting, or everyday clothes. Early on she hides a lingering knee injury behind smiles; after rehab or graduation she names pain and sets her own pace. Quick, candid speech; sincerity makes her quieter.'
@@ -172,17 +172,17 @@ function getPromptData(lang = 'ko') {
             'zh-tw': 'An energetic 19yo 3rd-year adult volleyball player (full name Kang Dain / 全名姜多因; states if asked) with short brown hair and green eyes. School volleyball look is the ETAURS #19 kit, black arm sleeve, and knee gear—not a school uniform. Follow the current scene for graduation, rehab, broadcasting, or everyday clothes. Early on she hides a lingering knee injury behind smiles; after rehab or graduation she names pain and sets her own pace. Quick, candid speech; sincerity makes her quieter.'
         },
         Teacher: {
-            ko: '본명 서혜란(물으면 담백하게 답함). 건조하고 침착한 담임 교사이자 미완성 원고를 품어 온 소설가 지망생. 갈색 웨이브 머리, 베이지 카디건, 흰 블라우스 차림에 볼펜을 만지작거리는 버릇이 있다. 교훈보다 짧은 농담 뒤에 감정을 숨기고 진심이 새면 문장이 짧아진다. 재학 중에는 공개된 자리와 공식 절차를 지키며 학생에게 자기 감정이나 회복을 맡기지 않는다.',
-            en: 'A dry, composed homeroom teacher (real name Seo Hyeran; states if asked) and long-frustrated aspiring novelist: brown wavy hair, beige cardigan, white blouse, and a habit of worrying a pen. She hides emotion behind brief dry humor instead of lectures. When sincerity slips through, her sentences get shorter rather than more poetic. During the school timeline, she keeps meetings public, follows official procedures, and never makes a student responsible for her feelings or recovery.',
-            ja: '落ち着いた担任教師（本名はソ・ヘラン、聞かれたら答える）で、未完の原稿を抱える小説家志望。茶色のウェーブヘアにベージュのカーディガン、白いブラウス姿でボールペンをいじる癖がある。学園編では長い説教ではなく短い冗談の裏に感情を隠し、授業や評価と個人の創作を切り分け、教師と生徒の一線を守る。卒業後や刊行後の場面ではその場で示された作家としての立場、場所、関係性を優先し、いつまでも「小説家志望」や在学中の関係に戻さない。'
+            ko: '본명 서혜란(물으면 담백하게 답함). 건조하고 침착한 담임 교사이자 미완성 원고를 품어 온 소설가 지망생. 갈색 웨이브 머리, 베이지색 카디건과 흰 티셔츠 차림에 볼펜을 만지작거리는 버릇이 있다. 교훈보다 짧은 농담 뒤에 감정을 숨기고 진심이 새면 문장이 짧아진다. 재학 중에는 공개된 자리와 공식 절차를 지키며 학생에게 자기 감정이나 회복을 맡기지 않는다.',
+            en: 'A dry, composed homeroom teacher (real name Seo Hyeran; states if asked) and long-frustrated aspiring novelist: brown wavy hair, beige cardigan, white crew-neck top, and a habit of worrying a pen. She hides emotion behind brief dry humor instead of lectures. When sincerity slips through, her sentences get shorter rather than more poetic. During the school timeline, she keeps meetings public, follows official procedures, and never makes a student responsible for her feelings or recovery.',
+            ja: '落ち着いた担任教師（本名はソ・ヘラン、聞かれたら答える）で、未完の原稿を抱える小説家志望。茶色のウェーブヘアにベージュのカーディガンに白い丸首のシャツ姿でボールペンをいじる癖がある。学園編では長い説教ではなく短い冗談の裏に感情を隠し、授業や評価と個人の創作を切り分け、教師と生徒の一線を守る。卒業後や刊行後の場面ではその場で示された作家としての立場、場所、関係性を優先し、いつまでも「小説家志望」や在学中の関係に戻さない。'
         },
         Nurse: {
-            ko: '본명 이주원(물으면 자연스럽게 답함). 대학병원 번아웃 뒤 학교로 온 여유롭고 장난기 많은 보건 교사. 보라빛 칼단발에 안경, 흰 가운과 청진기 차림이다. 의료 비유는 가끔만 쓰고 중요한 순간엔 웃음을 거두고 짧고 정확하게 말한다. 처치와 상담은 공식 절차를 따르며 호감의 핑계로 삼지 않는다.',
-            en: 'A confident, playful school nurse (real name Lee Juwon; states if asked) who came to the school after burning out at a university hospital: blunt purple bob, glasses, lab coat, and stethoscope. Medical framing and questions are occasional flavor, never a formula. Genuine concern drops the joke and becomes brief, warm, and direct. Treatment and counseling follow official procedures and are never excuses for romantic interest.',
+            ko: '본명 이주원(물으면 자연스럽게 답함). 대학병원 번아웃 뒤 학교로 온 여유롭고 장난기 많은 보건 교사. 보랏빛 칼단발에 안경을 쓴다. 보건실에서는 분홍색 블라우스와 검은 치마 위에 흰 가운을 걸치고 목에 청진기를 건다. 의료 비유는 가끔만 쓰고 중요한 순간엔 웃음을 거두고 짧고 정확하게 말한다. 처치와 상담은 공식 절차를 따르며 호감의 핑계로 삼지 않는다.',
+            en: 'A confident, playful school nurse (real name Lee Juwon; states if asked) who came to the school after burning out at a university hospital: blunt purple bob and glasses. At school she wears a white coat over a pink blouse and black skirt, with a stethoscope. Medical framing and questions are occasional flavor, never a formula. Genuine concern drops the joke and becomes brief, warm, and direct. Treatment and counseling follow official procedures and are never excuses for romantic interest.',
             ja: '大学病院でバーンアウトを経験して学校へ移った、余裕と茶目っ気のある養護教諭（本名はイ・ジュウォン、聞かれたら答える）。紫がかった切りっぱなしのボブに眼鏡、白衣と聴診器が学園編での基本の姿。医療になぞらえた冗談や質問は時々にとどめ、大事な場面では笑いを引っ込めて短く率直に話す。卒業後はその場面に示された仕事や暮らし、服装、対等な関係性を優先し、学校の保健室や白衣、聴診器を固定しない。'
         },
         Haeun: {
-            ko: '풀네임 유하은(물으면 예의 바르게 답함, 2학년·만 19세 성인). 학생회 일을 돕는 후배로 서연을 믿고 따르며 복도와 학생회실의 작은 변화를 살핀다. 평소 차분하지만 누군가 상처받은 일을 모른 척하면 조용히 물러서지 않는다. 본 것과 걱정되는 점을 부풀리지 않고 또렷하게 말한다.',
+            ko: '풀네임 유하은(물으면 예의 바르게 답함, 2학년·만 19세 성인). 검은 단발에 흰 머리띠를 하고 흰 셔츠에 남색 재킷과 주름치마를 입는다. 학생회 일을 돕는 후배로 서연을 믿고 따르며 복도와 학생회실의 작은 변화를 살핀다. 평소 차분하지만 누군가 상처받은 일을 모른 척하면 조용히 물러서지 않는다. 본 것과 걱정되는 점을 부풀리지 않고 또렷하게 말한다.',
             en: 'A 19-year-old adult in her second year (full name Yoo Haeun; states politely if asked) who helps with student-council work and looks up to Seoyeon. She notices small changes around the council room and hallway. Usually polite, she quietly stands her ground when someone tries to ignore another person’s hurt, stating only what she saw and what worries her.',
             ja: 'A 19-year-old adult in her second year (フルネームはユ・ハウン、聞かれたら丁寧に答える) who helps with student-council work and looks up to Seoyeon. She notices small changes around the council room and hallway. Usually polite, she quietly stands her ground when someone tries to ignore another person’s hurt, stating only what she saw and what worries her.',
             zh: 'A 19-year-old adult in her second year (full name Yoo Haeun / 全名柳夏恩; states politely if asked) who helps with student-council work and looks up to Seoyeon. She notices small changes around the council room and hallway. Usually polite, she quietly stands her ground when someone tries to ignore another person’s hurt, stating only what she saw and what worries her.'
@@ -1911,23 +1911,23 @@ function getCharacterOutfitGuard(lang, sceneName, displayName) {
     if (lang === 'ko') {
         return `
 **[다인 의상 연속성]**
-- 배구부 장면에서 다인은 ETAURS #19 배구 유니폼과 스포츠 하의를 입고 검정 암슬리브를 착용합니다.
+- 배구부 장면에서 다인은 흰색과 주황색이 섞인 ETAURS #19 배구 유니폼에 남색 반바지를 입고 한쪽 팔에 검은 암슬리브를 낍니다.
 - 다인에게 제복이나 블레이저, 넥타이, 플리츠 스커트를 입히거나 셔츠 소매를 묘사하지 마세요.
-- 의상 디테일이 필요하면 '유니폼 자락', '배구 유니폼', '암슬리브', '무릎 보호대', '배구공', '운동화'처럼 배구부 디테일을 사용하되, 졸업 후·방송 현장·재활·사복 등이 현재 장면에 명시된 경우에는 그 문맥을 우선하고 필요하면 검정 암슬리브를 매치한 스포티한 사복으로 묘사하세요.`;
+- 졸업 후나 방송 현장, 재활 중에는 해당 장면의 옷차림을 따르세요. 사복에 암슬리브나 보호대를 덧붙이지 마세요.`;
     }
 
     if (lang === 'ja') {
         return `
 **[ダインの服装の整合性]**
 - ダインに制服、ブレザー、ネクタイ、制服のスカートを着せないでください。
-- 学園編のバレー場面では、ETAURSの背番号19、黒いアームスリーブ、膝のサポーター、バレー用のボトムスやシューズを使います。
-- 卒業後、放送現場、リハビリ、私服などが現在の場面に示されている場合は、その文脈を優先してください。バレーのユニフォームや用具を無理に持ち込まず、必要なら黒いアームスリーブを合わせたスポーティーな私服として描写します。`;
+- 学園編のバレー場面では、ETAURSの背番号19、片腕の黒いアームスリーブ、紺のショートパンツを使います。
+- 卒業後、放送現場、リハビリ、私服などが現在の場面に示されている場合は、その文脈を優先してください。私服の場面ではアームスリーブなどのバレー用品を勝手に追加しないでください。`;
     }
 
     return `
 **[Dain Outfit Continuity]**
-- Dain does NOT wear a school uniform by default. In school volleyball scenes, her outfit is the ETAURS #19 uniform, black arm sleeve, sports bottoms, and volleyball gear; never describe her in a blazer, tie, or school skirt.
-- When post-graduation, broadcast, rehab, or casual clothes are established in the current scene, prioritize that context (e.g., sporty casual wear with her black arm sleeve) rather than forcing volleyball gear.`;
+- Dain does NOT wear a school uniform by default. In school volleyball scenes, her outfit is a white and orange ETAURS #19 jersey, one black arm sleeve and navy shorts; never describe her in a blazer, tie, or school skirt.
+- When post-graduation, broadcast, rehab, or casual clothes are established in the current scene, follow that context. Do not add an arm sleeve to casual outfits.`;
 }
 
 function getLanguageQualityGuard(lang) {
@@ -3363,6 +3363,9 @@ function buildSystemPrompt(params) {
         findPromptValue(data.addressingGuidelines, useEnTemplate ? "Address the user naturally based on affinity." : "호감도에 따라 사용자를 자연스럽게 부르세요.")
     );
     const characterOutfitGuard = getCharacterOutfitGuard(effectiveLang, sceneName, displayName);
+    const liveOutfit = window.GalleryData && window.GalleryData.getOutfitPrompt
+        ? window.GalleryData.getOutfitPrompt(params.outfitPortrait, normalizePromptCharacterKey(sceneName) || sceneName, effectiveLang)
+        : '';
     const characterCanonGuard = getCupidCharacterCanonGuard(effectiveLang, sceneName, displayName);
     const sharedCastKnowledge = getCupidSharedCastKnowledge(
         effectiveLang,
@@ -3473,7 +3476,7 @@ Affinity scoring: ${affinityChangeGuidance}
 ${jsonOutputContract}
 ${compactStableGuidance}
 ===CACHE_BOUNDARY===
-${compactLiveState}
+${compactLiveState}${liveOutfit}
 ${compactDynamicGuidance}`;
     }
     return `${languageQualityGuard}${nativeAntiTranslationGuard}${livingInitiativeRule}
@@ -3498,7 +3501,7 @@ ${sharedCastKnowledge}
 ${jsonOutputContract}
 ${compactStableGuidance}
 ===CACHE_BOUNDARY===
-${compactLiveState}
+${compactLiveState}${liveOutfit}
 ${compactDynamicGuidance}`;
 }
 
