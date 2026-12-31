@@ -436,8 +436,8 @@ for (const lang of languages) {
         `[${lang}] the five relationship profiles are not distinct`);
     assert(data.relationshipGuidelines.Haeun?.includes('the choice alone does not make them a couple'),
         `[${lang}/Haeun] affinity is not separated from romance and endings`);
-    assert(data.generalInstructions.Haeun?.includes('Keep school-timeline scenes nonsexual'),
-        `[${lang}/Haeun] non-romance student boundary is missing`);
+    assert(data.generalInstructions.Haeun?.includes('they are not dating until both agree') && !data.generalInstructions.Haeun.includes('school-timeline'),
+        `[${lang}/Haeun] relationship progression must depend on the scene, not enrollment`);
     assert(data.addressingGuidelines.Haeun?.includes("Treat the protagonist as Haeun's senior")
         && data.addressingGuidelines.Haeun?.includes('otherwise use the natural equivalent of "senior."'),
         `[${lang}/Haeun] senior addressing rule is missing`);

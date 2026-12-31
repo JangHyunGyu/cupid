@@ -62,7 +62,7 @@ export async function isRequestAdultVerified(request) {
   return Boolean(res.valid && res.adultVerified);
 }
 
-const CUPID_ADULT_EXPR_RE = /_(?:climax|ahegao|afterglow|messy_afterglow|oral_service|undressed_shy|begging_lust|entranced|enduring|secret_enduring|dominant_aroused|hungry_lust|submissive_lust|conflicted_pleasure|overwhelmed_pleasure|sensitive_shiver|breathless_kiss|forced_resist|forced_cry)(?:_\d+)?$/i;
+const CUPID_ADULT_EXPR_RE = /_(?:climax|ahegao|afterglow|messy_afterglow|oral_service|undressed_shy|begging_lust|entranced|enduring|secret_enduring|dominant_aroused|hungry_lust|submissive_lust|conflicted_pleasure|overwhelmed_pleasure|sensitive_shiver|breathless_kiss|forced_resist|forced_cry|distressed_refusal|forced_climax)(?:_\d+)?$/i;
 
 export function isCupidAdultAssetId(id) {
   const clean = String(id || '').trim().toLowerCase();

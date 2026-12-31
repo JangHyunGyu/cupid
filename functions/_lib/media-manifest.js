@@ -2005,6 +2005,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/dain_distressed_refusal": {
+    "version": "0ee239c46fb88c7d6fc15b0e",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_distressed_refusal.png",
+        "key": "images/b41d2a2f4b903f40f01dcd4461799850eb4ef5975d7b15fb826b6ae2ec73e9e2.png",
+        "sha256": "b41d2a2f4b903f40f01dcd4461799850eb4ef5975d7b15fb826b6ae2ec73e9e2",
+        "etag": "8b6596f47cc6c5c1401eee112c0bc383",
+        "size": 1266971
+      },
+      {
+        "path": "assets/images/characters/dain_distressed_refusal.webp",
+        "key": "images/795191373f9cee3dbac1d1d124ab64e9623a3307e722f0186c6675cfe75489d9.webp",
+        "sha256": "795191373f9cee3dbac1d1d124ab64e9623a3307e722f0186c6675cfe75489d9",
+        "etag": "6da6a364dc920b70e3fac2e1cc492075",
+        "size": 178828
+      }
+    ]
+  },
   "characters/dain_dominant_aroused": {
     "version": "fdbc30c171ccd5ba782f4ae4",
     "files": [
@@ -2211,6 +2230,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "608cdd7e96f294353ed56fba73d30b48d43471f781a7c7aecbcd6a21816083cc",
         "etag": "9f0edd1c0ad828b0492f3b5247fbd1b7",
         "size": 110414
+      }
+    ]
+  },
+  "characters/dain_forced_climax": {
+    "version": "942c97e97e088ce00bc1eae8",
+    "files": [
+      {
+        "path": "assets/images/characters/dain_forced_climax.png",
+        "key": "images/858ab149b37274377aa9667c4351eba8acb0f767738ad337e810fe17323140d0.png",
+        "sha256": "858ab149b37274377aa9667c4351eba8acb0f767738ad337e810fe17323140d0",
+        "etag": "10c1d8ad6e743f91e4741f2bbd7403ab",
+        "size": 1254877
+      },
+      {
+        "path": "assets/images/characters/dain_forced_climax.webp",
+        "key": "images/af1021661a04492185263179b723ed290b31dfe9c48019189552ab3e8a73d304.webp",
+        "sha256": "af1021661a04492185263179b723ed290b31dfe9c48019189552ab3e8a73d304",
+        "etag": "a7c4dfd48d332d87189288b914c8ac92",
+        "size": 178456
       }
     ]
   },
@@ -3620,6 +3658,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/haeun_distressed_refusal": {
+    "version": "adaa08ee137c02f375c79a28",
+    "files": [
+      {
+        "path": "assets/images/characters/haeun_distressed_refusal.png",
+        "key": "images/9a280acd4c9a41349c14b9ec8b6d87534d8b685d3a209ec13f0109b9e2fcd7c3.png",
+        "sha256": "9a280acd4c9a41349c14b9ec8b6d87534d8b685d3a209ec13f0109b9e2fcd7c3",
+        "etag": "e7744ae960e525d4da353e30468a471d",
+        "size": 1111916
+      },
+      {
+        "path": "assets/images/characters/haeun_distressed_refusal.webp",
+        "key": "images/5381736b5fc3df7fdbd8c4aee9656381d14638eed09557e5c87b4e7edd7ac41c.webp",
+        "sha256": "5381736b5fc3df7fdbd8c4aee9656381d14638eed09557e5c87b4e7edd7ac41c",
+        "etag": "4be6defc2c885e7c18d4727a3c61e460",
+        "size": 126716
+      }
+    ]
+  },
   "characters/haeun_dominant_aroused": {
     "version": "e678d7f1e18df06a78e242f8",
     "files": [
@@ -3845,6 +3902,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "056311fddd0c5ea7f8962d2691fa510beabad5aae7aa7af6f1e31a65d6c7ff56",
         "etag": "351030a46c1552947163d13643acebe8",
         "size": 189588
+      }
+    ]
+  },
+  "characters/haeun_forced_climax": {
+    "version": "10fe70dc56f1d4f8c5c1be48",
+    "files": [
+      {
+        "path": "assets/images/characters/haeun_forced_climax.png",
+        "key": "images/e78fd7923bcdf1f10e88f8ced2846f9cbc8fb7f2dfaa4140ea36f2ed959c1f41.png",
+        "sha256": "e78fd7923bcdf1f10e88f8ced2846f9cbc8fb7f2dfaa4140ea36f2ed959c1f41",
+        "etag": "21c962c104907c29c1ea4f8eeb1a2935",
+        "size": 1105789
+      },
+      {
+        "path": "assets/images/characters/haeun_forced_climax.webp",
+        "key": "images/0428d3ddc6883d7b563434848a84827d942a86e91268d7374f2dd39b28adf337.webp",
+        "sha256": "0428d3ddc6883d7b563434848a84827d942a86e91268d7374f2dd39b28adf337",
+        "etag": "0bd0179ac9ca3c1a12f2ec6e0e476d20",
+        "size": 128674
       }
     ]
   },
@@ -5183,6 +5259,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/minsu_distressed_refusal": {
+    "version": "53e5871a67ba1b577baf5ae5",
+    "files": [
+      {
+        "path": "assets/images/characters/minsu_distressed_refusal.png",
+        "key": "images/6f161a2bf47c0ab5968f6d5007115c3c0f166151299e321af0532d8f663530b1.png",
+        "sha256": "6f161a2bf47c0ab5968f6d5007115c3c0f166151299e321af0532d8f663530b1",
+        "etag": "97952342ecf76bb2b4b689245fef855e",
+        "size": 1508414
+      },
+      {
+        "path": "assets/images/characters/minsu_distressed_refusal.webp",
+        "key": "images/1b8aeabe76712bca479553bb7fecee9dd68db8bdeb151e1cd002226367d3131d.webp",
+        "sha256": "1b8aeabe76712bca479553bb7fecee9dd68db8bdeb151e1cd002226367d3131d",
+        "etag": "6b6e7941238c54c2a0963e4c006373c4",
+        "size": 195504
+      }
+    ]
+  },
   "characters/minsu_dominant_aroused": {
     "version": "fa101ee6e3d56316693cecd9",
     "files": [
@@ -5389,6 +5484,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "080c1009ab6603dfdd2a7210ccd577981f46c09cbcc7ac678631aaa728d45ddc",
         "etag": "4676c40a4644460d4c0f4e89aedb930d",
         "size": 98642
+      }
+    ]
+  },
+  "characters/minsu_forced_climax": {
+    "version": "200a8b647665167c3ad9091e",
+    "files": [
+      {
+        "path": "assets/images/characters/minsu_forced_climax.png",
+        "key": "images/a82f9bccfbe1423f0e4b91867457b7b907f90187a7efb282ae691e5cea343e34.png",
+        "sha256": "a82f9bccfbe1423f0e4b91867457b7b907f90187a7efb282ae691e5cea343e34",
+        "etag": "84d4473be760111b17ed51ac2b28257d",
+        "size": 1388652
+      },
+      {
+        "path": "assets/images/characters/minsu_forced_climax.webp",
+        "key": "images/e1436677c5d2af5b8a9d70abc97bdb1ec2dce4f705b8e76446155e176ec702b1.webp",
+        "sha256": "e1436677c5d2af5b8a9d70abc97bdb1ec2dce4f705b8e76446155e176ec702b1",
+        "etag": "080911353837d08fddb8ac9ba60a069f",
+        "size": 142010
       }
     ]
   },
@@ -6817,6 +6931,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/nurse_distressed_refusal": {
+    "version": "94cb0aadeb70ee004e8b5dd2",
+    "files": [
+      {
+        "path": "assets/images/characters/nurse_distressed_refusal.png",
+        "key": "images/048121922c4dd9868bf02abca43925d5f61e4e170d2a9e8fa25dc632f5277f18.png",
+        "sha256": "048121922c4dd9868bf02abca43925d5f61e4e170d2a9e8fa25dc632f5277f18",
+        "etag": "410bf3e2076c87d006e3853da4c2eb49",
+        "size": 1581816
+      },
+      {
+        "path": "assets/images/characters/nurse_distressed_refusal.webp",
+        "key": "images/e67903ea82a66e10f5dcf90840bf5476fe9c16bca0244adba2a431ca60af901f.webp",
+        "sha256": "e67903ea82a66e10f5dcf90840bf5476fe9c16bca0244adba2a431ca60af901f",
+        "etag": "17a919fff2613809d288b4f9d8418da5",
+        "size": 184182
+      }
+    ]
+  },
   "characters/nurse_dominant_aroused": {
     "version": "a860585ef66a599eabdd2c8a",
     "files": [
@@ -7042,6 +7175,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "c144d2bee2b5fd66536874e6458c5bd68412d304b1496806cf454b4a61dc3207",
         "etag": "ca6b584a6e0927ae6dc23a74d489484d",
         "size": 310294
+      }
+    ]
+  },
+  "characters/nurse_forced_climax": {
+    "version": "d645e7668a36be2b45e31624",
+    "files": [
+      {
+        "path": "assets/images/characters/nurse_forced_climax.png",
+        "key": "images/c1423d1f25e00084770a864aaf3a0d980d54952ee4d98497552e9aeecef6fd81.png",
+        "sha256": "c1423d1f25e00084770a864aaf3a0d980d54952ee4d98497552e9aeecef6fd81",
+        "etag": "3e596407ea78dead09c2f6332b79b032",
+        "size": 1412326
+      },
+      {
+        "path": "assets/images/characters/nurse_forced_climax.webp",
+        "key": "images/8a6469054cfac729f506c432208d310fd61ec1b7c4a500372b34c33e64c34ae6.webp",
+        "sha256": "8a6469054cfac729f506c432208d310fd61ec1b7c4a500372b34c33e64c34ae6",
+        "etag": "94ef3d9d153d8f8567aa7500f990e93b",
+        "size": 155960
       }
     ]
   },
@@ -10019,6 +10171,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/seyoun_distressed_refusal": {
+    "version": "ead9cdf5854a65f4675cc8e8",
+    "files": [
+      {
+        "path": "assets/images/characters/seyoun_distressed_refusal.png",
+        "key": "images/5d14b08e1d49f9f947028bb2c9035bc0318b0088cd5a1ffd68353e40dc0c48a6.png",
+        "sha256": "5d14b08e1d49f9f947028bb2c9035bc0318b0088cd5a1ffd68353e40dc0c48a6",
+        "etag": "adf107401ff86979aaa4c53687b80897",
+        "size": 1372693
+      },
+      {
+        "path": "assets/images/characters/seyoun_distressed_refusal.webp",
+        "key": "images/154f9944e33b25fb9bcbd7445069da62276d031c3277c8893d8ffdcb22d39439.webp",
+        "sha256": "154f9944e33b25fb9bcbd7445069da62276d031c3277c8893d8ffdcb22d39439",
+        "etag": "433b4bd4196b8ef027efaf200b0dada6",
+        "size": 159732
+      }
+    ]
+  },
   "characters/seyoun_dominant_aroused": {
     "version": "c1564222856f0675cf79dc49",
     "files": [
@@ -10282,6 +10453,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "f15eb2f667c3ece6a1ce670c1facaa3acd3c49e94b9bf0ac2155609cd5f17521",
         "etag": "4e21d57f93ef4fef3d10f9545c725343",
         "size": 110670
+      }
+    ]
+  },
+  "characters/seyoun_forced_climax": {
+    "version": "601ab7f2c0c4ed0911cc7edc",
+    "files": [
+      {
+        "path": "assets/images/characters/seyoun_forced_climax.png",
+        "key": "images/bd1c484472fed4c773a74f617ccfab86edb7660f197dabb97f475b95b93849c9.png",
+        "sha256": "bd1c484472fed4c773a74f617ccfab86edb7660f197dabb97f475b95b93849c9",
+        "etag": "c9b27fa4e54936234038a49bd0b1c607",
+        "size": 1584223
+      },
+      {
+        "path": "assets/images/characters/seyoun_forced_climax.webp",
+        "key": "images/b73f408d8ef8e84b1f7b65547fbd387c8a978fd2a2e6af7e9ff62d0df77c7855.webp",
+        "sha256": "b73f408d8ef8e84b1f7b65547fbd387c8a978fd2a2e6af7e9ff62d0df77c7855",
+        "etag": "9bad11dbbddf2b859aecaf3a53f909ed",
+        "size": 187538
       }
     ]
   },
@@ -11748,6 +11938,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/teacher_distressed_refusal": {
+    "version": "c883af19dc374cc73904a7c4",
+    "files": [
+      {
+        "path": "assets/images/characters/teacher_distressed_refusal.png",
+        "key": "images/eef2bf4af4f6460c98bd9fc3b6d11e82076b036ae6ca62cb7b43fcb79737e206.png",
+        "sha256": "eef2bf4af4f6460c98bd9fc3b6d11e82076b036ae6ca62cb7b43fcb79737e206",
+        "etag": "29d4ecc5fd7232657f8eae20e14c4f14",
+        "size": 1427918
+      },
+      {
+        "path": "assets/images/characters/teacher_distressed_refusal.webp",
+        "key": "images/560ca8cd90aafe2d69ec797454bc35902c15a7073ade4f5ff00fe908635aef91.webp",
+        "sha256": "560ca8cd90aafe2d69ec797454bc35902c15a7073ade4f5ff00fe908635aef91",
+        "etag": "a5fcbe8bef6e9c853f58b49a336bfa08",
+        "size": 169916
+      }
+    ]
+  },
   "characters/teacher_dominant_aroused": {
     "version": "09b2bf29a2f24d7e82d53d9a",
     "files": [
@@ -11916,6 +12125,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "560f13d2b2d221de3b08e490004e7dc7869905145f587bef86e283f886719ff8",
         "etag": "21f15695185167836f4fae665317fa37",
         "size": 272072
+      }
+    ]
+  },
+  "characters/teacher_forced_climax": {
+    "version": "a4ac93daeed790b6b21b9151",
+    "files": [
+      {
+        "path": "assets/images/characters/teacher_forced_climax.png",
+        "key": "images/d27af5f25b90476cc6fd34e538ea447cf5eed6ab0b7d74d8df04d06f9d5b9cf7.png",
+        "sha256": "d27af5f25b90476cc6fd34e538ea447cf5eed6ab0b7d74d8df04d06f9d5b9cf7",
+        "etag": "984b8ce077dce600b3b6121b3c7fd198",
+        "size": 1337629
+      },
+      {
+        "path": "assets/images/characters/teacher_forced_climax.webp",
+        "key": "images/c2582c0178972b9e17636382e24fdd9cb8fbc80293c4e4605e304053c5fce889.webp",
+        "sha256": "c2582c0178972b9e17636382e24fdd9cb8fbc80293c4e4605e304053c5fce889",
+        "etag": "39fb076725a586768156b29f6457eea6",
+        "size": 145744
       }
     ]
   },
@@ -14114,6 +14342,25 @@ export const MEDIA_MANIFEST = {
       }
     ]
   },
+  "characters/yuna_distressed_refusal": {
+    "version": "38df98d037bcebc14fded45e",
+    "files": [
+      {
+        "path": "assets/images/characters/yuna_distressed_refusal.png",
+        "key": "images/f00ae4dab45cd30bdce2ddc343f4c986b2183b72f2d308ab70296746845cee67.png",
+        "sha256": "f00ae4dab45cd30bdce2ddc343f4c986b2183b72f2d308ab70296746845cee67",
+        "etag": "e99b659d774612f9863af4d3acad61e6",
+        "size": 1449029
+      },
+      {
+        "path": "assets/images/characters/yuna_distressed_refusal.webp",
+        "key": "images/a8053ad8e3d2f4c5867181a6165da7153a47b7c15ec4bf97c93b027700225aa1.webp",
+        "sha256": "a8053ad8e3d2f4c5867181a6165da7153a47b7c15ec4bf97c93b027700225aa1",
+        "etag": "854e9b601e956f44e94ab8a59a2591d1",
+        "size": 183842
+      }
+    ]
+  },
   "characters/yuna_dominant_aroused": {
     "version": "fc100915545cd947c15ea338",
     "files": [
@@ -14320,6 +14567,25 @@ export const MEDIA_MANIFEST = {
         "sha256": "48ca2aba6fae132924fba4db794a49caa55107a88ea5c41a53dba82cf87e2c7e",
         "etag": "6d65be65104ea996e5554bc5262a26b0",
         "size": 303160
+      }
+    ]
+  },
+  "characters/yuna_forced_climax": {
+    "version": "c737efb8613177b1dfb08131",
+    "files": [
+      {
+        "path": "assets/images/characters/yuna_forced_climax.png",
+        "key": "images/ab0de04f064abb398b5dc201251ea024434320bca8198855d23b9d8aeb95db28.png",
+        "sha256": "ab0de04f064abb398b5dc201251ea024434320bca8198855d23b9d8aeb95db28",
+        "etag": "2846c3f9b43393991f582ddb39664a3a",
+        "size": 1408831
+      },
+      {
+        "path": "assets/images/characters/yuna_forced_climax.webp",
+        "key": "images/2f8f8f90cfbdd198230e418c6d6380332c9a73e8b94ec2bd0a288652314d96c7.webp",
+        "sha256": "2f8f8f90cfbdd198230e418c6d6380332c9a73e8b94ec2bd0a288652314d96c7",
+        "etag": "2061f2325559ca11a16df859e5b5d853",
+        "size": 172104
       }
     ]
   },

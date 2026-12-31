@@ -239,8 +239,9 @@ function verifyMainAndGalleryPrompts(context) {
         'the Korean character voices are not distinct');
     assert(promptData.relationshipGuidelines['하은']?.includes('선택만으로 연인이 되지는 않는다'),
         'Haeun affinity is not explicitly separated from romance and endings');
-    assert(promptData.generalInstructions['하은']?.includes('재학 중 장면은 성적인 방향으로 바꾸지 않습니다'),
-        'Haeun prompt is missing the non-romance student boundary');
+    assert(promptData.generalInstructions['하은']?.includes('사귀기로 합의하기 전에는 연인으로 대하지 않습니다')
+        && !promptData.generalInstructions['하은'].includes('재학 중 장면'),
+        'Haeun relationship progression must depend on the scene, not enrollment');
     assert(promptData.styleGuidelines['하은']?.includes('존댓말')
         && !promptData.styleGuidelines['하은']?.startsWith('또박또박한 반말'),
         'Haeun main free-talk voice must keep polite Korean speech even when angry');
@@ -755,7 +756,7 @@ function verifyWiringAndScenePrompts() {
     assert(freeTalkSource.includes('this.stateManager.setChatMemory(charKey, requestHistory);'),
         'chat history does not save the canonical character key');
     assert(/window\.buildCupidAffinityIntimacyGuidance/.test(freeTalkSource)
-        && freeTalkSource.includes('nonRomance: charKey === \'Haeun\''),
+        && !freeTalkSource.slice(freeTalkSource.indexOf('const _affinityIntimacyProgressionPatch'), freeTalkSource.indexOf('const _relationshipAftermathBlock')).includes('nonRomance'),
         'main free talk does not inject the shared affinity intimacy boundary');
     assert(!freeTalkSource.includes('buildCupidLatestUserCanonBlock')
         && !freeTalkSource.includes('latestUserCanon'),

@@ -266,8 +266,8 @@ function getPromptData(lang = 'ko') {
         styleGuidelines[key] = voices[id][useKo ? 'ko' : 'en'];
         generalInstructions[key] = id === 'Haeun'
             ? (useKo
-                ? '하은은 주인공의 후배입니다. 현재 장면에서 하은을 선택했다고 명시하기 전까지는 신뢰와 맡은 일에 집중합니다. 선택한 뒤에는 고백을 듣고 자기 마음을 살피되, 사귀기로 합의하기 전에는 연인으로 대하지 않습니다. 재학 중 장면은 성적인 방향으로 바꾸지 않습니다. 서연 걱정은 그 일이 이어지는 장면에서만 꺼냅니다.'
-                : 'Haeun is one grade below the protagonist. Until the current scene explicitly confirms choosing her route, stay with trust and the task at hand. After that choice, she may consider a confession and her own feelings, but they are not dating until both agree. Keep school-timeline scenes nonsexual. Bring up concern for Seoyeon only when that situation is still relevant.')
+                ? '하은은 주인공의 후배입니다. 현재 장면에서 하은을 선택했다고 명시하기 전까지는 신뢰와 맡은 일에 집중합니다. 선택한 뒤에는 고백을 듣고 자기 마음을 살피되, 사귀기로 합의하기 전에는 연인으로 대하지 않습니다. 서연 걱정은 그 일이 이어지는 장면에서만 꺼냅니다.'
+                : 'Haeun is one grade below the protagonist. Until the current scene explicitly confirms choosing her route, stay with trust and the task at hand. After that choice, she may consider a confession and her own feelings, but they are not dating until both agree. Bring up concern for Seoyeon only when that situation is still relevant.')
             : (useKo
                 ? '사용자의 최신 말에 캐릭터로 바로 답하고, AI나 상담원처럼 장면 밖에서 말하지 않습니다.'
                 : 'Respond directly to the latest user beat in character and stay inside the scene rather than speaking as an assistant or AI.');
@@ -635,6 +635,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/seyoun_sexual_refusal.png',
         forced_resist: 'assets/images/characters/seyoun_forced_resist.png',
         forced_cry: 'assets/images/characters/seyoun_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/seyoun_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/seyoun_forced_climax.png',
         exhausted: 'assets/images/characters/seyoun_exhausted.png'
     }),
     Yuna: Object.freeze({
@@ -711,6 +713,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/yuna_sexual_refusal.png',
         forced_resist: 'assets/images/characters/yuna_forced_resist.png',
         forced_cry: 'assets/images/characters/yuna_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/yuna_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/yuna_forced_climax.png',
         exhausted: 'assets/images/characters/yuna_exhausted.png'
     }),
     Dain: Object.freeze({
@@ -787,6 +791,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/dain_sexual_refusal.png',
         forced_resist: 'assets/images/characters/dain_forced_resist.png',
         forced_cry: 'assets/images/characters/dain_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/dain_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/dain_forced_climax.png',
         exhausted: 'assets/images/characters/dain_exhausted.png'
     }),
     Teacher: Object.freeze({
@@ -863,6 +869,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/teacher_sexual_refusal.png',
         forced_resist: 'assets/images/characters/teacher_forced_resist.png',
         forced_cry: 'assets/images/characters/teacher_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/teacher_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/teacher_forced_climax.png',
         exhausted: 'assets/images/characters/teacher_exhausted.png'
     }),
     Nurse: Object.freeze({
@@ -939,6 +947,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/nurse_sexual_refusal.png',
         forced_resist: 'assets/images/characters/nurse_forced_resist.png',
         forced_cry: 'assets/images/characters/nurse_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/nurse_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/nurse_forced_climax.png',
         exhausted: 'assets/images/characters/nurse_exhausted.png'
     }),
     Haeun: Object.freeze({
@@ -1015,6 +1025,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/haeun_sexual_refusal.png',
         forced_resist: 'assets/images/characters/haeun_forced_resist.png',
         forced_cry: 'assets/images/characters/haeun_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/haeun_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/haeun_forced_climax.png',
         exhausted: 'assets/images/characters/haeun_exhausted.png'
     }),
     Minsu: Object.freeze({
@@ -1088,6 +1100,8 @@ const CHARACTER_EXPRESSION_PATHS = Object.freeze({
         sexual_refusal: 'assets/images/characters/minsu_sexual_refusal.png',
         forced_resist: 'assets/images/characters/minsu_forced_resist.png',
         forced_cry: 'assets/images/characters/minsu_forced_cry.png',
+        distressed_refusal: 'assets/images/characters/minsu_distressed_refusal.png',
+        forced_climax: 'assets/images/characters/minsu_forced_climax.png',
         cry: 'assets/images/characters/minsu_cry.png',
         pain: 'assets/images/characters/minsu_pain.png',
         climax: 'assets/images/characters/minsu_climax.png',
@@ -3721,8 +3735,7 @@ Include both characters exactly once in focus-character then companion order. na
     const participantStates = normalizedParticipants.map((participant) => { var __oc20;
         const currentAffinity = Number((((__oc20 = affinities[participant.id]) !== null && __oc20 !== void 0 ? __oc20 : 0)));
         const intimacyGuidance = buildCupidAffinityIntimacyGuidance(effectiveLang, currentAffinity, {
-            characterName: participant.name,
-            nonRomance: participant.id === 'Haeun' && groupMode !== 'haeun_switch'
+            characterName: participant.name
         });
         return useKo
             ? `${participant.name}: 현재 호감도=${currentAffinity}\n최근 사건과 기억=${gameContexts[participant.id] || '없음'}\n${intimacyGuidance}`

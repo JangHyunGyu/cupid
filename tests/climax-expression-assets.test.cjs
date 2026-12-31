@@ -24,10 +24,10 @@ const restoredExpressions = [
     'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
     'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
     'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
-    'forced_resist', 'forced_cry'
+    'forced_resist', 'forced_cry', 'distressed_refusal', 'forced_climax'
 ];
 
-test('every romance character retains all 19 restored expressions in every gallery language', () => {
+test('every romance character retains all restored expressions in every gallery language', () => {
     const sandbox = { window: {} };
     vm.runInNewContext(read('assets/js/gallery-data.js').toString('utf8'), sandbox);
 

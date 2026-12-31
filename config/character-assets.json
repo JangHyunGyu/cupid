@@ -839,6 +839,33 @@
       }
     },
     {
+      "id": "dain/expressions/distressed_refusal/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/dain/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/dain_distressed_refusal.png",
+            "assets/characters/dain/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "6b99281b1cedd8c9a8612caf66fa70b34a6d267f8c0870b4a9ba73340a3c0975",
+          "bytes": 1267008
+        },
+        "sprite.webp": {
+          "source": "assets/characters/dain/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_distressed_refusal.webp",
+            "assets/characters/dain/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "a542d8c59bd21ff1fccce3590e32d446c64798865a9017eb9106ef7cc0ea91d8",
+          "bytes": 178865
+        }
+      }
+    },
+    {
       "id": "dain/expressions/dominant_aroused/01",
       "characterId": "dain",
       "role": "expression",
@@ -1132,6 +1159,33 @@
           ],
           "sha256": "c3554dec5dbff4ffbc707bfef2e432853b33f25b42d6ada94984ba39ffa6e545",
           "bytes": 110451
+        }
+      }
+    },
+    {
+      "id": "dain/expressions/forced_climax/01",
+      "characterId": "dain",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/dain/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/dain_forced_climax.png",
+            "assets/characters/dain/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "5d9591f9afa095d71e3c59e6a1b634c62f7e3e0ac016a34ea28e9e986927bffc",
+          "bytes": 1254914
+        },
+        "sprite.webp": {
+          "source": "assets/characters/dain/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/dain_forced_climax.webp",
+            "assets/characters/dain/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "6317b96b056c85e3ca3f07a805e18d90f2f33680dd644ecfa1eefb328320a47b",
+          "bytes": 178493
         }
       }
     },
@@ -4293,6 +4347,33 @@
       }
     },
     {
+      "id": "haeun/expressions/distressed_refusal/01",
+      "characterId": "haeun",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/haeun/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/haeun_distressed_refusal.png",
+            "assets/characters/haeun/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "2b2f4b5d16527afa9b806ec41ac51232a6021e3bc2d8bbd37ddb7747ac6088ab",
+          "bytes": 1111953
+        },
+        "sprite.webp": {
+          "source": "assets/characters/haeun/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/haeun_distressed_refusal.webp",
+            "assets/characters/haeun/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "934b383125c721684e3884133529b83fa0f24604067f73980ccfb831c357ad32",
+          "bytes": 126753
+        }
+      }
+    },
+    {
       "id": "haeun/expressions/dominant_aroused/01",
       "characterId": "haeun",
       "role": "expression",
@@ -4613,6 +4694,33 @@
           ],
           "sha256": "de2068ad8d309cc075b36b223d901b0bd3f0563e4c83375609ca303e4835e49b",
           "bytes": 189625
+        }
+      }
+    },
+    {
+      "id": "haeun/expressions/forced_climax/01",
+      "characterId": "haeun",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/haeun/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/haeun_forced_climax.png",
+            "assets/characters/haeun/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "b09c3bcde036e1a304d4c3d8efd3b1bb4adf730e8569d17d3507cd42bfc07d01",
+          "bytes": 1105826
+        },
+        "sprite.webp": {
+          "source": "assets/characters/haeun/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/haeun_forced_climax.webp",
+            "assets/characters/haeun/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "8e4f17de08729372e5fbab2efd99b8460aa5635e6c7d5d4acd4afea399968fd7",
+          "bytes": 128711
         }
       }
     },
@@ -6516,6 +6624,33 @@
       }
     },
     {
+      "id": "minsu/expressions/distressed_refusal/01",
+      "characterId": "minsu",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/minsu/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/minsu_distressed_refusal.png",
+            "assets/characters/minsu/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "e1cf8ac2159cf2d1b3ffa6592d7277a8f434d82264f6e0f4dfb93bbd0d92cfbd",
+          "bytes": 1508451
+        },
+        "sprite.webp": {
+          "source": "assets/characters/minsu/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/minsu_distressed_refusal.webp",
+            "assets/characters/minsu/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "6610692f747834116c4b7114cfac4a2660d34d6a17fe5ea4e5d50cb13d179cfa",
+          "bytes": 195541
+        }
+      }
+    },
+    {
       "id": "minsu/expressions/dominant_aroused/01",
       "characterId": "minsu",
       "role": "expression",
@@ -6809,6 +6944,33 @@
           ],
           "sha256": "5ef17a865986bdbe3f840812a975d9445abaef960744395948ef13b55a48b2e7",
           "bytes": 98679
+        }
+      }
+    },
+    {
+      "id": "minsu/expressions/forced_climax/01",
+      "characterId": "minsu",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/minsu/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/minsu_forced_climax.png",
+            "assets/characters/minsu/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "9cad65fdd00b76aa90fc2e10571a1083c55bacf7a6680c85b5e967bfd4ef1488",
+          "bytes": 1388689
+        },
+        "sprite.webp": {
+          "source": "assets/characters/minsu/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/minsu_forced_climax.webp",
+            "assets/characters/minsu/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "789b71748d2651e24ac4767fb543b122c3e680e4f56cd64e558024499b893fdf",
+          "bytes": 142047
         }
       }
     },
@@ -8838,6 +9000,33 @@
       }
     },
     {
+      "id": "nurse/expressions/distressed_refusal/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_distressed_refusal.png",
+            "assets/characters/nurse/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "51b42d58c9effdeb846f8f0e85d08115ccefe7d6c2d030f6ea112ded57d68719",
+          "bytes": 1581853
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_distressed_refusal.webp",
+            "assets/characters/nurse/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "12a00ad4fe15ef082b25310302b6ee82e0a350d4a448ce3540749c71533da26d",
+          "bytes": 184219
+        }
+      }
+    },
+    {
       "id": "nurse/expressions/dominant_aroused/01",
       "characterId": "nurse",
       "role": "expression",
@@ -9158,6 +9347,33 @@
           ],
           "sha256": "8b6e4ad46bbde45611e97480db1a1bce9801a138a2c467421e0771d25bb49245",
           "bytes": 310331
+        }
+      }
+    },
+    {
+      "id": "nurse/expressions/forced_climax/01",
+      "characterId": "nurse",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/nurse/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/nurse_forced_climax.png",
+            "assets/characters/nurse/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "75192b41f512051436248ee4e18ebe2daeece456b123f2cc8351d60874e22890",
+          "bytes": 1412363
+        },
+        "sprite.webp": {
+          "source": "assets/characters/nurse/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/nurse_forced_climax.webp",
+            "assets/characters/nurse/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "3abcfa163c42be1fa312cf0d6d484e7e9aa901ba167c01fb44ad24e2b6a22381",
+          "bytes": 155997
         }
       }
     },
@@ -12400,6 +12616,33 @@
       }
     },
     {
+      "id": "seoyeon/expressions/distressed_refusal/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/seoyeon/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/seyoun_distressed_refusal.png",
+            "assets/characters/seoyeon/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "3e8e01cda139e68ad760a86266ed5e6691922867873a297a4e9f153c72a4ce6b",
+          "bytes": 1372730
+        },
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_distressed_refusal.webp",
+            "assets/characters/seoyeon/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "846f89f98e9f6cbbbf629090b06e45dfa0044435ad083b56bea3e79820d6afad",
+          "bytes": 159769
+        }
+      }
+    },
+    {
       "id": "seoyeon/expressions/dominant_aroused/01",
       "characterId": "seoyeon",
       "role": "expression",
@@ -12774,6 +13017,33 @@
           ],
           "bytes": 110707,
           "sha256": "6841c165a7234f519ff50211e07ed2a87b5de71e3fbc0d33eae6ed98263c669c"
+        }
+      }
+    },
+    {
+      "id": "seoyeon/expressions/forced_climax/01",
+      "characterId": "seoyeon",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/seoyeon/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/seyoun_forced_climax.png",
+            "assets/characters/seoyeon/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "c36a62df62138d2bf3b3c7bc00ea6a9e5b7596db8b8615cdd76e2b40b81205bc",
+          "bytes": 1584260
+        },
+        "sprite.webp": {
+          "source": "assets/characters/seoyeon/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/seyoun_forced_climax.webp",
+            "assets/characters/seoyeon/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "0efb9de6998cad8ec841369c432c3be4c27128aa5b50fbb48c0d98d959e840bc",
+          "bytes": 187575
         }
       }
     },
@@ -16080,6 +16350,33 @@
       }
     },
     {
+      "id": "teacher/expressions/distressed_refusal/01",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_distressed_refusal.png",
+            "assets/characters/teacher/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "1f0808df18fe546721b8e1d2852a09a61c4f60c977a790e2d660f2072a207a7d",
+          "bytes": 1427955
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_distressed_refusal.webp",
+            "assets/characters/teacher/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "36ec46d8e57050ee657fb36ad0da79fe572da058abf8e59a629d9c4307bd23d3",
+          "bytes": 169953
+        }
+      }
+    },
+    {
       "id": "teacher/expressions/dominant_aroused/01",
       "characterId": "teacher",
       "role": "expression",
@@ -16319,6 +16616,33 @@
           ],
           "sha256": "10c656a92ecfc40f390035ab9d8addf5b141963c19c3af4105bc8fbd956c9f31",
           "bytes": 272109
+        }
+      }
+    },
+    {
+      "id": "teacher/expressions/forced_climax/01",
+      "characterId": "teacher",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/teacher/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/teacher_forced_climax.png",
+            "assets/characters/teacher/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "d93545397ea80edafb4a978d754b07aba75f630a849055f3c74b7b282ebb55b8",
+          "bytes": 1337666
+        },
+        "sprite.webp": {
+          "source": "assets/characters/teacher/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/teacher_forced_climax.webp",
+            "assets/characters/teacher/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "e9ce2b21a3525940d0e8268874518987d310d84c287b02214ede6d17d4e85416",
+          "bytes": 145781
         }
       }
     },
@@ -18402,6 +18726,33 @@
       }
     },
     {
+      "id": "yuna/expressions/distressed_refusal/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "distressed_refusal",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/yuna/expressions/distressed_refusal/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/yuna_distressed_refusal.png",
+            "assets/characters/yuna/expressions/distressed_refusal/01/sprite.png"
+          ],
+          "sha256": "997d7b14e4294b30b32445611e3ef90c379ca4dd4ae0e0c2fb608e17bc8c5173",
+          "bytes": 1449066
+        },
+        "sprite.webp": {
+          "source": "assets/characters/yuna/expressions/distressed_refusal/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_distressed_refusal.webp",
+            "assets/characters/yuna/expressions/distressed_refusal/01/sprite.webp"
+          ],
+          "sha256": "836b0b9733b178ffc8a09c779b368b56b291fe38a944812e829713a7d9766a8b",
+          "bytes": 183879
+        }
+      }
+    },
+    {
       "id": "yuna/expressions/dominant_aroused/01",
       "characterId": "yuna",
       "role": "expression",
@@ -18695,6 +19046,33 @@
           ],
           "sha256": "0225dd2b8aa6dd3f7d7013b0beb8a87e6b061cce805aee1771400d4afeaa3d3f",
           "bytes": 303197
+        }
+      }
+    },
+    {
+      "id": "yuna/expressions/forced_climax/01",
+      "characterId": "yuna",
+      "role": "expression",
+      "expression": "forced_climax",
+      "variant": "01",
+      "files": {
+        "sprite.png": {
+          "source": "assets/characters/yuna/expressions/forced_climax/01/sprite.png",
+          "publicPaths": [
+            "assets/images/characters/yuna_forced_climax.png",
+            "assets/characters/yuna/expressions/forced_climax/01/sprite.png"
+          ],
+          "sha256": "f003764ce31e713cccd9a96a8c69d3db514c3cad6976b07562733977427e9b75",
+          "bytes": 1408868
+        },
+        "sprite.webp": {
+          "source": "assets/characters/yuna/expressions/forced_climax/01/sprite.webp",
+          "publicPaths": [
+            "assets/images/characters/yuna_forced_climax.webp",
+            "assets/characters/yuna/expressions/forced_climax/01/sprite.webp"
+          ],
+          "sha256": "a12df38ecf46938eb4a6b0bab3c4529214886aee0ef36f4b41bd59df27f1275f",
+          "bytes": 172141
         }
       }
     },

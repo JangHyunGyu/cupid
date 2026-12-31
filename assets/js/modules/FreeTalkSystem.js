@@ -2105,8 +2105,7 @@ class FreeTalkSystem {
                 : '';
             const _affinityIntimacyProgressionPatch = _sceneDialogue.romanticInterlude ? '' : (((__oc107 = window.buildCupidAffinityIntimacyGuidance) === null || __oc107 === void 0 ? void 0 : __oc107.call(window, _lang, _currentAffinity, {
         characterName: scene.name || charKey,
-        establishedRelationship: _isDatingCurrentForBoundary,
-        nonRomance: charKey === 'Haeun' && scene.haeunRomance !== true
+        establishedRelationship: _isDatingCurrentForBoundary
     }))) || '';
             const _relationshipAftermathBlock = _sceneDialogue.romanticInterlude ? '' : CupidFreeTalkCore.buildRelationshipAftermathBlock({
                 lang: _lang,

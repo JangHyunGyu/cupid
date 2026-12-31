@@ -174,10 +174,10 @@ test('short or low-effort lines stay at 0 to +1 with the same clause and score o
     for (const lang of languages) assert.equal(sequences[lang], '+2 +3 +1 +1 +2', `${lang} score order matches Korean`);
 });
 
-test('the stricter anchor stays non-sexual and age-appropriate for a 19-year-old student', () => {
+test('the care anchor preserves the shared relationship rules without a separate content restriction', () => {
     const src = read('assets/js/modules/FreeTalkSystem.js');
     const anchorBlock = src.slice(src.indexOf('const ANCHOR'), src.indexOf('const GENERIC_OTHER'));
-    assert.doesNotMatch(anchorBlock, /섹시|야한|스킨십|몸매|sexy|sexual|body|kiss|키스|性感|セクシー/i);
+    assert.doesNotMatch(anchorBlock, /non.?sexual|비성적/i);
     assert.match(anchorBlock, /연애 접근은 기존 경계 규칙을 따른다/);
 });
 
