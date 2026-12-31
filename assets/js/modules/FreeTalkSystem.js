@@ -2344,7 +2344,7 @@ class FreeTalkSystem {
                 const commitTurn = () => { var __oc125, __oc126, __oc127, __oc128, __oc129, __oc130, __oc131, __oc132;
                 if (!displayFallback) {
                     this._lastExpressionSelection = null;
-                    this.applyExpression(parsed.expression, scene);
+                    this.applyExpression(parsed.expression, scene, parsed.expressionVariant);
                 }
                 affinityResult = displayFallback ? { change: 0, requestedChange: 0, value: this.stateManager.getAffinity(charKey) } : this.applyAffinity(parsed.affinity, scene, finalContent, {
                     reaction: parsed.intimacyReaction
@@ -2672,6 +2672,7 @@ window.saveCupidChatLog({
                 segments,
                 text: this._sanitizeVisibleArtifacts(this.segmentsToText(segments)),
                 expression: String(conversation.expression || '').toLowerCase(),
+                expressionVariant: conversation.expressionVariant || '',
                 affinity: CupidFreeTalkCore.decisionAffinityValue(conversation),
                 intimacyReaction: CupidFreeTalkCore.decisionIntimacyReaction(conversation)
             });
@@ -2685,7 +2686,7 @@ window.saveCupidChatLog({
         return ordered;
     }
 
-    _applyGroupExpression(expression, speakerId) { var __oc163, __oc164, __oc166, __oc167, __oc168, __oc169, __oc170, __oc171, __oc172;
+    _applyGroupExpression(expression, speakerId, expressionVariantId = '') { var __oc163, __oc164, __oc166, __oc167, __oc168, __oc169, __oc170, __oc171, __oc172;
         const expressions = (((__oc163 = window.CHARACTER_EXPRESSIONS) === null || __oc163 === void 0 ? void 0 : __oc163[speakerId]));
         const normalized = CupidFreeTalkCore.normalizeAvailableExpression(
             expression,
@@ -2703,7 +2704,7 @@ window.saveCupidChatLog({
             : baseSrc;
         const isCasualOutfit = this._isCasualOutfitPath(outfitSrc);
         const src = (!isCasualOutfit && outfitSrc && typeof window.pickCharacterExpressionVariant === 'function')
-            ? window.pickCharacterExpressionVariant(speakerId, normalized, outfitSrc, Math.random, { scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
+            ? window.pickCharacterExpressionVariant(speakerId, normalized, outfitSrc, Math.random, { expressionVariant: expressionVariantId, scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
             : outfitSrc;
         const renderedExpression = normalized
             ? ((isCasualOutfit && window.GalleryData && typeof window.GalleryData.extractExpressionFromPath === 'function')
@@ -2799,7 +2800,7 @@ window.saveCupidChatLog({
             this.uiManager.updateNameTag(conversation.speakerName);
             const selection = displayFallback
                 ? null
-                : this._applyGroupExpression(requestedExpression, conversation.speakerId);
+                : this._applyGroupExpression(requestedExpression, conversation.speakerId, conversation.expressionVariant);
             const avatarAsset = (((__oc179 = window.pickCupidSpeakerAvatarAsset) === null || __oc179 === void 0 ? void 0 : __oc179.call(window, conversation.speakerId, (__oc180 = window.getCupidChatAvatarAsset) === null || __oc180 === void 0 ? void 0 : __oc180.call(window, portrait), selection === null || selection === void 0 ? void 0 : selection.avatarAsset, shownPortrait.avatarAsset))) || '';
             const loggedExpression = displayFallback
                 ? (shownPortrait.expression || '')
@@ -3732,6 +3733,7 @@ window.saveCupidGroupChatLog({
                     text: this._sanitizePlayerPlaceholders(derivedText),
                     segments: this._sanitizeSegmentsPlaceholders(normalizedSegments),
                     expression: (parsed.expression || "").toLowerCase(),
+                    expressionVariant: parsed.expressionVariant || '',
                     affinity: CupidFreeTalkCore.decisionAffinityValue(parsed),
                     intimacyReaction: CupidFreeTalkCore.decisionIntimacyReaction(parsed),
                     forcedSexualViolation: CupidFreeTalkCore.normalizeForcedSexualViolation(parsed.forcedSexualViolation),
@@ -3745,6 +3747,7 @@ window.saveCupidGroupChatLog({
                     text: this._sanitizePlayerPlaceholders(parsed.text || ""),
                     segments: null,
                     expression: (parsed.expression || "").toLowerCase(),
+                    expressionVariant: parsed.expressionVariant || '',
                     affinity: CupidFreeTalkCore.decisionAffinityValue(parsed),
                     intimacyReaction: CupidFreeTalkCore.decisionIntimacyReaction(parsed),
                     forcedSexualViolation: CupidFreeTalkCore.normalizeForcedSexualViolation(parsed.forcedSexualViolation),
@@ -3889,7 +3892,7 @@ window.saveCupidGroupChatLog({
         return scene;
     }
 
-    applyExpression(exprName, scene) { var __oc247, __oc248, __oc249, __oc250, __oc251, __oc252, __oc253, __oc254, __oc255, __oc256, __oc257;
+    applyExpression(exprName, scene, expressionVariantId = '') { var __oc247, __oc248, __oc249, __oc250, __oc251, __oc252, __oc253, __oc254, __oc255, __oc256, __oc257;
         if (scene.romanticInterlude === true) {
             this._lastExpressionSelection = null;
             return;
@@ -3921,7 +3924,7 @@ window.saveCupidGroupChatLog({
         const basePath = (((__oc253 = (__oc252 = window.GalleryData) === null || __oc252 === void 0 ? void 0 : __oc252.resolveOutfitExpression) === null || __oc253 === void 0 ? void 0 : __oc253.call(__oc252, effectiveScene, resolvedExprSrc))) || resolvedExprSrc;
         const isCasualOutfit = this._isCasualOutfitPath(basePath);
         const rawPath = (!isCasualOutfit && basePath === resolvedExprSrc && typeof window.pickCharacterExpressionVariant === 'function')
-            ? window.pickCharacterExpressionVariant(expressionOwner || scene.name, name, basePath, Math.random, { scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
+            ? window.pickCharacterExpressionVariant(expressionOwner || scene.name, name, basePath, Math.random, { expressionVariant: expressionVariantId, scope: `story:${window.GAME_LANG || 'ko'}:${this.currentSceneId || ''}`, turn: this._activeChatTurnId || '', reuse: !this._activeChatTurnId })
             : basePath;
         const renderedExpression = (isCasualOutfit && window.GalleryData && typeof window.GalleryData.extractExpressionFromPath === 'function')
             ? (window.GalleryData.extractExpressionFromPath(rawPath) || name)

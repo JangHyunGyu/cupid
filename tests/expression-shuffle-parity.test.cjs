@@ -61,3 +61,11 @@ test('main, group and gallery rendering keep the selected image for one response
   assert.equal(pick('old'),paths[0]);assert.equal(pick('new'),paths[0]);
   assert.equal(JSON.parse(storage.get('expression-variants:v1:cupid'))[key].remaining,undefined);
  });
+
+test('an explicit response picture survives rerender without drawing again',()=>{
+ const api=runtime(),paths=api.CHARACTER_EXPRESSION_VARIANTS.Seoyeon.flushed;
+ const pick=ctx=>api.pickCharacterExpressionVariant('Seoyeon','flushed',paths[0],()=>assert.fail('random draw'),{scope:'story',turn:'1',...ctx});
+ assert.equal(pick({expressionVariant:'02'}),paths[1]);
+ assert.equal(pick({}),paths[1]);
+ assert.equal(api.CupidPortraitState.Seoyeon.id,'02');
+});

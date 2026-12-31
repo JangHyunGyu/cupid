@@ -1271,6 +1271,8 @@ function pickCharacterExpressionVariant(charKey, expression, fallbackPath = '', 
         || (((__oc1 = window.CHARACTER_EXPRESSION_VARIANTS) === null || __oc1 === void 0 ? void 0 : __oc1[charKey])) || null;
     const exprKey = String(expression || '').trim().toLowerCase();
     let variants = ((variantMap === null || variantMap === void 0 ? void 0 : variantMap[exprKey]));
+    const numbered = Array.isArray(variants) && typeof context.expressionVariant === 'string'
+        ? variants.find((path, index) => String(index + 1).padStart(2, '0') === context.expressionVariant) : '';
     if (Array.isArray(variants) && _hiddenAssetPaths.size > 0) {
         // 숨긴 변형은 고르지 않고 같은 표정의 다른 변형으로 건너뛴다.
         const visible = variants.filter(path => !isCupidAssetHidden(path));
@@ -1298,10 +1300,18 @@ function pickCharacterExpressionVariant(charKey, expression, fallbackPath = '', 
     if (!state || state.signature !== signature) state = { signature, last: ((state === null || state === void 0 ? void 0 : state.last)) || '' };
     let chosen = turn ? (_expressionVariantTurns.get(turnKey) || (state.turn === turn ? state.choice : ''))
         : context.reuse ? state.last : '';
-    if (!variants.includes(chosen)) {
-        const rng = typeof randomFn === 'function' ? randomFn : Math.random;
-        const index = Math.min(variants.length - 1, Math.max(0, Math.floor(rng() * variants.length)));
-        chosen = variants[index];
+    const decided = numbered && variants.includes(numbered);
+    if (decided) {
+        chosen = numbered;
+        if (!window.CupidPortraitState) window.CupidPortraitState = {};
+        window.CupidPortraitState[owner] = { expression: exprKey, id: context.expressionVariant };
+    }
+    if (decided || !variants.includes(chosen)) {
+        if (!decided) {
+            const rng = typeof randomFn === 'function' ? randomFn : Math.random;
+            const index = Math.min(variants.length - 1, Math.max(0, Math.floor(rng() * variants.length)));
+            chosen = variants[index];
+        }
         _expressionVariantSelections.set(selectionId, { signature, last: chosen, turn, choice: chosen });
         if (_expressionVariantSelections.size > 512) _expressionVariantSelections.delete(_expressionVariantSelections.keys().next().value);
         try { ((storage === null || storage === void 0 ? void 0 : storage.setItem(_expressionVariantStorageKey, JSON.stringify(Object.fromEntries(_expressionVariantSelections))))); } catch (_) { /* Keep the in-memory choice. */ }

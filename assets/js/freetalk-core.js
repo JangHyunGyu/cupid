@@ -2376,6 +2376,9 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
                     requestBody.affinityDecision = true;
                     requestBody.messages = projectDecisionWriterMessages(requestBody.messages);
                     requestBody.previousExpressions = { ...global.CupidExpressionState };
+                    requestBody.previousExpressionVariants = Object.fromEntries(Object.entries(global.CupidPortraitState || {})
+                        .filter(([id, last]) => last.expression === requestBody.previousExpressions[id])
+                        .map(([id, last]) => [id, last.id]));
                     if (wantsStream) requestBody.responseStreaming = 'segments-v1';
                     init.body = JSON.stringify(requestBody);
                     const presentation = { ...JSON.parse(init.body), appType: 'cupid' };

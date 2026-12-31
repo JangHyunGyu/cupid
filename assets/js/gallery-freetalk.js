@@ -1431,7 +1431,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             _streamingPreview = null;
             const assistantRenderReceipt = this._getChatRenderReceipt(displayText, displaySegments);
             this._assertRequestContext(requestContext, data);
-            const selection = displayFallback ? null : this._updateExpression(parsed.expression, requestCharId);
+            const selection = displayFallback ? null : this._updateExpression(parsed.expression, requestCharId, this._activeChatTurnId || '', parsed.expressionVariant);
             const currentPortrait = (((__oc51 = window.getCupidPortraitLogFields) === null || __oc51 === void 0 ? void 0 : __oc51.call(window, document.getElementById('gft-char-img'), requestCharId, selection === null || selection === void 0 ? void 0 : selection.avatarAsset))) || {};
             const avatarAsset = (((__oc52 = window.pickCupidSpeakerAvatarAsset) === null || __oc52 === void 0 ? void 0 : __oc52.call(window, requestCharId, (__oc53 = window.getCupidChatAvatarAsset) === null || __oc53 === void 0 ? void 0 : __oc53.call(window, document.getElementById('gft-char-img')), selection === null || selection === void 0 ? void 0 : selection.avatarAsset))) || currentPortrait.avatarAsset || '';
             const loggedExpression = displayFallback
@@ -1822,6 +1822,7 @@ window.saveCupidChatLog({
                     text: this._sanitizeVisibleArtifacts(this._sanitizePlayerPlaceholders(derivedText)),
                     segments: this._sanitizeSegmentsPlaceholders(normalizedSegments),
                     expression: (parsed.expression || '').toLowerCase(),
+                    expressionVariant: parsed.expressionVariant || '',
                     affinity: GalleryFreeTalkCore.decisionAffinityValue(parsed),
                     intimacyReaction: GalleryFreeTalkCore.decisionIntimacyReaction(parsed),
                     incident: GalleryFreeTalkCore.normalizeGalleryIncidentPayload(parsed.incident),
@@ -1835,6 +1836,7 @@ window.saveCupidChatLog({
                     text: this._sanitizeVisibleArtifacts(this._sanitizePlayerPlaceholders(parsed.text || '')),
                     segments: null,
                     expression: (parsed.expression || '').toLowerCase(),
+                    expressionVariant: parsed.expressionVariant || '',
                     affinity: GalleryFreeTalkCore.decisionAffinityValue(parsed),
                     intimacyReaction: GalleryFreeTalkCore.decisionIntimacyReaction(parsed),
                     incident: GalleryFreeTalkCore.normalizeGalleryIncidentPayload(parsed.incident),
@@ -2249,7 +2251,7 @@ window.saveCupidChatLog({
         return this.CHAR_EXPRESSIONS[charId] || [];
     }
 
-    _updateExpression(expression, charId = this.currentCharId, turn = this._activeChatTurnId || '') { var __oc82, __oc83, __oc84, __oc85, __oc86, __oc87, __oc88, __oc89, __oc90, __oc91, __oc92, __oc93;
+    _updateExpression(expression, charId = this.currentCharId, turn = this._activeChatTurnId || '', expressionVariantId = '') { var __oc82, __oc83, __oc84, __oc85, __oc86, __oc87, __oc88, __oc89, __oc90, __oc91, __oc92, __oc93;
         if (!charId) return;
         const validExprs = this._getAllowedExpressions(charId);
         const resolvedExpression = GalleryFreeTalkCore.normalizeAvailableExpression(
@@ -2271,7 +2273,7 @@ window.saveCupidChatLog({
         const path = isCasualOutfit
             ? resolvedOutfitPath
             : (typeof window.pickCharacterExpressionVariant === 'function'
-                ? window.pickCharacterExpressionVariant(charId, resolvedExpression, defaultPath, Math.random, { scope: `gallery:${this.lang}`, turn, reuse: !turn })
+                ? window.pickCharacterExpressionVariant(charId, resolvedExpression, defaultPath, Math.random, { expressionVariant: expressionVariantId, scope: `gallery:${this.lang}`, turn, reuse: !turn })
                 : defaultPath);
         const renderedExpression = (isCasualOutfit && window.GalleryData && typeof window.GalleryData.extractExpressionFromPath === 'function')
             ? (window.GalleryData.extractExpressionFromPath(path) || resolvedExpression)

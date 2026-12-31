@@ -346,6 +346,10 @@ def publish(args):
     if not getattr(args, 'no_cupid_sync', False) and sync_script.exists() and any(f.startswith(('assets/characters/', 'tests/fixtures/corrected-media/assets/images/characters/')) for f in file_list):
         import sys as _sys
         subprocess.run([_sys.executable, str(sync_script), '--prefer', 'cupid'], cwd=ROOT, check=True)
+    # All three apps use the same decision worker. Refresh after cross-app sync.
+    portrait_script = ROOT.parent / 'harem' / 'scripts' / 'portrait-catalog.py'
+    if (catalog_changed or any('/expressions/' in f for f in file_list)) and portrait_script.is_file():
+        subprocess.run(['python', str(portrait_script)], cwd=ROOT, check=True)
     print('Images backed up and uploaded; review manifests, run image/cache checks, then commit metadata')
 
 parser = argparse.ArgumentParser(description=__doc__)
