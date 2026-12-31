@@ -73,6 +73,9 @@ export function isCupidAdultAssetId(id) {
   if (!clean) return false;
   if (CUPID_ADULT_EXTRA_IDS.has(clean)) return true;
   if (/bikini/i.test(clean)) return true;
+  // The undressed_shy expression is distinct from the undressed outfit.
+  if (/^characters\/[a-z]+_(?:(?:date|home)_)?undressed_shy(?:_\d+)?$/i.test(clean)) return false;
   if (/_undressed(?:_|$)/i.test(clean)) return true;
+  if (clean.startsWith('characters/')) return false;
   return CUPID_ADULT_EXPR_RE.test(clean);
 }

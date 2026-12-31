@@ -659,11 +659,9 @@ try {
         const diskExpressions = sourcePngs
             .map(file => file.slice((charId + '_').length, -'.png'.length))
             .sort();
-        const excluded15PlusSet = new Set(GalleryDataClass.EXCLUDED_15PLUS_EXPRESSIONS || []);
-        const isExcluded15Plus = expr => excluded15PlusSet.has(String(expr || '').toLowerCase().replace(/^(?:date|home)_/, '').replace(/_[0-9]{2}$/, ''));
         for (const lang of galleryLanguages) {
             const galleryExpressions = GalleryDataClass.characters?.[lang]?.[charId]?.expressions || [];
-            const missingFromGallery = diskExpressions.filter(expr => !isExcluded15Plus(expr) && !galleryExpressions.includes(expr));
+            const missingFromGallery = diskExpressions.filter(expr => !galleryExpressions.includes(expr));
             if (missingFromGallery.length > 0) {
                 errors.push('[GALLERY_ASSET] gallery-data.js: ' + lang + '/' + charId
                     + ' missing expressions: ' + missingFromGallery.join(', '));

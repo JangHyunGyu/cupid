@@ -32,7 +32,7 @@ async function fixture() {
     load('functions/api/gallery/unlocks.js'), load('functions/_lib/media-manifest.js')
   ]);
   const rawKey = randomBytes(32), plain = Buffer.from('test-image-pixels');
-  const id = 'characters/dain_bikini', publicId = 'characters/dain_normal';
+  const id = 'characters/dain_entranced', publicId = 'characters/dain_normal';
   const original = [MEDIA_MANIFEST[id], MEDIA_MANIFEST[publicId]];
   const hash = createHash('sha256').update(plain).digest('hex');
   const etag = createHash('md5').update(plain).digest('hex');
@@ -99,7 +99,7 @@ test('every canonical sprite preserves its historical media identity and existin
   }
   const f = await fixture();
   try {
-    const source = registry.assets.flatMap(a => Object.values(a.files)).find(x => x.publicPaths[0].endsWith('/dain_bikini.webp')).source;
+    const source = registry.assets.flatMap(a => Object.values(a.files)).find(x => x.publicPaths[0].endsWith('/dain_entranced.webp')).source;
     assert.equal((await f.serve(f.request(source))).status, 403);
     assert.equal((await f.post([f.id])).status, 200);
     const response = await f.serve(f.request(source));
@@ -345,7 +345,7 @@ test('background/ending_perfect_* requires server verification and fails closed 
     assert.equal(f.grants.has(f.guestId + ':' + perfectSeo), true);
     assert.equal(f.grants.has(f.guestId + ':' + perfectYuna), false);
 
-    // 4. Mixed batch [dain_bikini, ending_perfect_dain] when ineligible -> 200 with only dain_bikini persisted
+    // 4. Mixed batch [dain_entranced, ending_perfect_dain] when ineligible -> 200 with only dain_entranced persisted
     f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: [] });
     const mixed = await postWithBody({ deviceId: 'cupid_dev1_abc123', assets: [f.id, perfectDain] }, authHeaders);
     assert.equal(mixed.status, 200);
@@ -522,4 +522,17 @@ test('cupid config.js attaches Authorization Bearer rt1 on search-memory, durabl
   for (const call of calls) {
     assert.equal(call.headers.Authorization, 'Bearer rt1.unit-test-token', `missing rt1 on ${call.url}`);
   }
+});
+
+test('ordinary expression grants beyond 500 assets still work and do not unlock special CG access', async () => {
+  const f = await fixture();
+  try {
+    for (let i = 0; i < 500; i++) f.grants.add(f.guestId + ':existing-' + i);
+    const special = 'characters/dain_bikini';
+    assert.equal((await f.post([f.id, special])).status, 200);
+    assert.equal((await f.serve()).status, 200);
+    const response = await f.serve(f.request(special));
+    assert.equal(response.status, 403);
+    assert.equal((await response.json()).error, 'adult_verification_required');
+  } finally { f.restore(); }
 });

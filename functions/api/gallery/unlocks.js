@@ -19,7 +19,7 @@ import { createMediaGrant } from '../../_lib/media-grant.js';
 import { warmGrantedMedia } from '../../_lib/media-storage.js';
 
 const BATCH_CAP = 100;
-const MAX_UNLOCKS_PER_GUEST = 500;
+const MAX_UNLOCKS_PER_GUEST = Math.max(500, Object.keys(MEDIA_MANIFEST).length);
 const UNLOCK_RATE_LIMIT = new Map();
 const PERFECT_CG_TO_CHAR = Object.freeze({
   'background/ending_perfect_seoyeon': 'Seoyeon',

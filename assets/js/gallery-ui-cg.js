@@ -44,7 +44,7 @@ class CGRenderer {
         if (!this._adultListenerBound) {
             this._adultListenerBound = true;
             window.addEventListener('archerlab:adult', async () => {
-                if (this._isAdultVerified() && window.archerlabAccount?.syncAdultMediaSession) {
+                if (this._isAdultVerified() && window.archerlabAccount && window.archerlabAccount.syncAdultMediaSession) {
                     try { await window.archerlabAccount.syncAdultMediaSession(); } catch (_) {}
                 }
                 if (this.gridEl) this.render();

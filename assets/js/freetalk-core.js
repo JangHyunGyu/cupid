@@ -561,23 +561,13 @@
 
     const NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS = Object.freeze(['bikini']);
     const NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET = new Set(NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS);
-    const CUPID_15PLUS_EXCLUDED_EXPRESSIONS = Object.freeze([
-        'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
-        'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
-        'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
-        'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
-        'forced_resist', 'forced_cry'
-    ]);
-    const CUPID_15PLUS_EXCLUDED_EXPRESSION_SET = new Set(CUPID_15PLUS_EXCLUDED_EXPRESSIONS);
 
-    function normalizeAvailableExpression(expression, validExpressions = [], options = {}) {
-        const allowExcluded15Plus = Boolean(options && options.allowExcluded15Plus === true);
+    function normalizeAvailableExpression(expression, validExpressions = []) {
         const valid = new Set(
             (Array.isArray(validExpressions) ? validExpressions : Object.keys(validExpressions || {}))
                 .map(value => String(value || '').toLowerCase())
                 .filter(value => value
-                    && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(value)
-                    && (allowExcluded15Plus || !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(value)))
+                    && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(value))
         );
         const requested = String(expression || '').toLowerCase();
         const canonical = requested === 'shy2'
@@ -585,7 +575,6 @@
             : (requested === 'neutral' && !valid.has('neutral') ? 'normal' : requested);
         return canonical
             && !NON_CUTOUT_GALLERY_ONLY_EXPRESSION_SET.has(canonical)
-            && (allowExcluded15Plus || !CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(canonical))
             && valid.has(canonical)
             ? canonical
             : '';
@@ -2818,8 +2807,6 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
         buildExpressionAffinityGuidance,
         buildExhaustionExpressionGuidance,
         NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS,
-        CUPID_15PLUS_EXCLUDED_EXPRESSIONS,
-        CUPID_15PLUS_EXCLUDED_EXPRESSION_SET,
         normalizeAvailableExpression,
         normalizePromptBlockForCache,
         shouldFailOverAiResponse,

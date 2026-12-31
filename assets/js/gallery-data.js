@@ -2999,45 +2999,6 @@ GalleryData.EXPRESSION_VARIANTS = Object.freeze({
         climax: ['02', '03', '04', '05', '06', '07']
     }
 });
-GalleryData.EXCLUDED_15PLUS_EXPRESSIONS = Object.freeze([
-    'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
-    'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
-    'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
-    'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
-    'forced_resist', 'forced_cry'
-]);
-(function filterCupid15PlusGalleryExpressions() {
-    const excludedSet = new Set(GalleryData.EXCLUDED_15PLUS_EXPRESSIONS);
-    const isExcludedExpr = code => {
-        const base = String(code || '').toLowerCase().replace(/^(?:date|home)_/, '').replace(/_[0-9]{2}$/, '');
-        return excludedSet.has(base);
-    };
-    for (const lang of Object.keys(GalleryData.characters || {})) {
-        for (const charObj of Object.values(GalleryData.characters[lang] || {})) {
-            if (Array.isArray(charObj.expressions)) {
-                charObj.expressions = charObj.expressions.filter(code => !isExcludedExpr(code));
-            }
-        }
-    }
-    const filteredOutfits = {};
-    for (const [charId, outfitMap] of Object.entries(GalleryData.OUTFIT_EXPRESSIONS || {})) {
-        filteredOutfits[charId] = {};
-        for (const [outfitKey, list] of Object.entries(outfitMap || {})) {
-            filteredOutfits[charId][outfitKey] = Array.isArray(list) ? list.filter(code => !isExcludedExpr(code)) : list;
-        }
-    }
-    GalleryData.OUTFIT_EXPRESSIONS = Object.freeze(filteredOutfits);
-    const filteredVariants = {};
-    for (const [charId, variantMap] of Object.entries(GalleryData.EXPRESSION_VARIANTS || {})) {
-        filteredVariants[charId] = {};
-        for (const [baseExpr, suffixes] of Object.entries(variantMap || {})) {
-            if (!excludedSet.has(String(baseExpr || '').toLowerCase())) {
-                filteredVariants[charId][baseExpr] = suffixes;
-            }
-        }
-    }
-    GalleryData.EXPRESSION_VARIANTS = Object.freeze(filteredVariants);
-})();
 GalleryData.getExpressionRequirement = function (charId, expression) { var __oc8, __oc9;
     const baseExpressions = ((((__oc8 = this.getCharacter('ko', charId)) === null || __oc8 === void 0 ? void 0 : __oc8.expressions)) || ['normal'])
         .filter(name => name !== 'exhausted' && !/^(date|home)_/.test(name) && !/_[0-9]{2}$/.test(name));

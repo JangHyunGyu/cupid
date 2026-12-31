@@ -157,7 +157,8 @@
       for (var i = 0; i < ids.length; i++) {
         if (list.indexOf(ids[i]) === -1) list.push(ids[i]);
       }
-      if (list.length > 500) list = list.slice(list.length - 500);
+      var limit = Math.max(500, Object.keys(MEDIA_VERSIONS).length);
+      if (list.length > limit) list = list.slice(-limit);
       global.sessionStorage.setItem(UNLOCK_MEMORY_KEY, JSON.stringify(list));
     } catch (_) {}
   }

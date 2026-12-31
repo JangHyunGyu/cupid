@@ -778,43 +778,11 @@ class GalleryProgress {
         return Math.round((expressionIndex / (totalExpressions - 1)) * 100);
     }
 
-    /**
-     * 특정 표정이 해금되었는지 확인
-     * 
-     * 일반 표정: 호감도 기준 균등 분배
-     * 특별 표정 (bikini): 호감도 100 + 프리토킹 100회 필요
-     * 
-     * @param {string} charId - 캐릭터 ID
-     * @param {number} expressionIndex - 표정 인덱스
-     * @param {number} totalExpressions - 전체 표정 개수
-     * @param {string} expressionName - 표정 코드명 (선택적, 'bikini' 체크용)
-     * @returns {boolean} 해금 여부
-     * 
-     * @example
-     * // 일반 표정 체크
-     * isExpressionUnlocked('seyoun', 2, 11); // 호감도 기준
-     * 
-     * // 비키니 표정 체크
-     * isExpressionUnlocked('seyoun', 10, 11, 'bikini'); // 특별 조건
-     */
+    // 표정은 호감도와 관계없이 볼 수 있다. 별도 CG에만 해금 조건을 적용한다.
     isExpressionUnlocked(charId, expressionIndex, totalExpressions, expressionName = null) {
-        if (this.isAdmin) return true;
-
-        // 특별 표정 체크 (bikini)
-        if (expressionName === 'bikini') {
-            const affinity = this.getAffinity(charId);
-            const freeTalkCount = this.getFreeTalkCount(charId);
-            const hiddenChars = ['teacher', 'nurse'];
-            const threshold = hiddenChars.includes(charId) ? 80 : 100;
-            return affinity >= threshold && freeTalkCount >= 30;
-        }
-
-        // 일반 표정: 호감도 기준
-        const requiredAffinity = expressionName && typeof GalleryData.getExpressionRequirement === 'function'
-            ? GalleryData.getExpressionRequirement(charId, expressionName)
-            : this.getExpressionRequirement(expressionIndex, totalExpressions);
-        const currentAffinity = this.getAffinity(charId);
-        return currentAffinity >= requiredAffinity;
+        if (this.isAdmin || expressionName !== 'bikini') return true;
+        const threshold = ['teacher', 'nurse'].includes(charId) ? 80 : 100;
+        return this.getAffinity(charId) >= threshold && this.getFreeTalkCount(charId) >= 30;
     }
 
     // =========================================================================

@@ -54,7 +54,7 @@ class CharacterRenderer {
         if (!this._adultListenerBound) {
             this._adultListenerBound = true;
             const refreshForAdult = async () => {
-                if (this._isAdultVerified() && window.archerlabAccount?.syncAdultMediaSession) {
+                if (this._isAdultVerified() && window.archerlabAccount && window.archerlabAccount.syncAdultMediaSession) {
                     try { await window.archerlabAccount.syncAdultMediaSession(); } catch (_) {}
                 }
                 if (this.gridEl) this.render();
@@ -71,7 +71,7 @@ class CharacterRenderer {
     }
 
     _visibleExpressions(char) {
-        const list = Array.isArray(char?.expressions) ? char.expressions : [];
+        const list = char && Array.isArray(char.expressions) ? char.expressions : [];
         if (this._isAdultVerified()) return list;
         return list.filter(expr => String(expr || '').toLowerCase() !== 'bikini');
     }

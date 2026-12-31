@@ -19,7 +19,7 @@ function readImage(relativePath) {
     return readPlainMedia(path.join(root, relativePath));
 }
 
-const excluded15Plus = [
+const restoredExpressions = [
     'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
     'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
     'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
@@ -27,15 +27,15 @@ const excluded15Plus = [
     'forced_resist', 'forced_cry'
 ];
 
-test('every romance character excludes the 19 explicit 19+ expressions in every gallery language', () => {
+test('every romance character retains all 19 restored expressions in every gallery language', () => {
     const sandbox = { window: {} };
     vm.runInNewContext(read('assets/js/gallery-data.js').toString('utf8'), sandbox);
 
     for (const language of languages) {
         for (const charId of characterIds) {
             const list = sandbox.window.GalleryData.getCharacter(language, charId).expressions;
-            for (const code of excluded15Plus) {
-                assert.equal(list.includes(code), false, `${language}/${charId} must exclude ${code}`);
+            for (const code of restoredExpressions) {
+                assert.equal(list.includes(code), true, `${language}/${charId} must include ${code}`);
             }
             assert.ok(list.includes('flushed'), `${language}/${charId} must keep flushed`);
             assert.ok(list.includes('shy'), `${language}/${charId} must keep shy`);
@@ -59,7 +59,7 @@ test('climax assets are valid transparent PNG and WebP files', () => {
     }
 });
 
-test('archived asset manifest preserves climax sprites while runtime FreeTalk excludes the 19 explicit codes', () => {
+test('FreeTalk accepts all registered expressions including Haeun without changing dialogue guidance', () => {
     const prompts = read('assets/js/prompts.js').toString('utf8');
     const sandbox = { window: {}, console };
     vm.runInNewContext(read('assets/js/freetalk-core.js').toString('utf8'), sandbox);
@@ -70,23 +70,21 @@ test('archived asset manifest preserves climax sprites while runtime FreeTalk ex
         assert.match(prompts, new RegExp(`climax: 'assets/images/characters/${charId}_climax\\.png'`));
     }
     const core = sandbox.window.CupidFreeTalkCore;
-    assert.deepEqual([...core.CUPID_15PLUS_EXCLUDED_EXPRESSIONS], excluded15Plus);
-    for (const code of excluded15Plus) {
-        assert.equal(core.normalizeAvailableExpression(code, ['normal', 'flushed', code]), '');
-        assert.equal(core.normalizeAvailableExpression(code, ['normal', 'flushed', code], { allowExcluded15Plus: true }), code);
+    for (const code of restoredExpressions) {
+        assert.equal(core.normalizeAvailableExpression(code, ['normal', 'flushed', code]), code);
+        assert.equal(core.normalizeAvailableExpression(code, ['normal']), '');
     }
     const gft = new sandbox.window.GalleryFreeTalk('ko', {});
     for (const charId of characterIds) {
-        for (const code of excluded15Plus) {
-            const expected = charId !== 'haeun';
-            assert.equal(gft.CHAR_EXPRESSIONS[charId].includes(code), expected, `GalleryFreeTalk ${charId} ${code} expected=${expected}`);
+        for (const code of restoredExpressions) {
+            assert.ok(gft._getAllowedExpressions(charId).includes(code), charId + '/' + code);
         }
     }
     assert.doesNotMatch(core.buildExpressionAffinityGuidance('ko'), /climax|ahegao|forced_resist|forced_cry/);
     assert.doesNotMatch(core.buildExpressionAffinityGuidance('en'), /climax|ahegao|forced_resist|forced_cry/);
 });
 
-test('active multi-variant expression sprites remain registered in GalleryData while excluded 19+ variants are filtered out', () => {
+test('active multi-variant expression sprites remain registered in GalleryData in all languages', () => {
     const sandbox = { window: {}, console };
     vm.runInNewContext(read('assets/js/gallery-data.js').toString('utf8'), sandbox);
     vm.runInNewContext(read('assets/js/freetalk-core.js').toString('utf8'), sandbox);
@@ -97,7 +95,6 @@ test('active multi-variant expression sprites remain registered in GalleryData w
         for (const [charId, variantGroups] of Object.entries(GalleryData.EXPRESSION_VARIANTS)) {
             const char = GalleryData.getCharacter(lang, charId);
             for (const [baseExpr, suffixes] of Object.entries(variantGroups)) {
-                assert.equal(excluded15Plus.includes(baseExpr), false, `EXPRESSION_VARIANTS must exclude ${baseExpr}`);
                 const baseReq = GalleryData.getExpressionRequirement(charId, baseExpr);
                 for (const suffix of suffixes) {
                     const variantCode = `${baseExpr}_${suffix}`;
@@ -109,7 +106,7 @@ test('active multi-variant expression sprites remain registered in GalleryData w
         }
     }
 
-    // Underlying CHARACTER_EXPRESSION_VARIANTS map remains intact for archived R2 asset parity.
+    // Underlying CHARACTER_EXPRESSION_VARIANTS map remains intact for R2 asset parity.
     for (const [charKey, exprMap] of Object.entries(sandbox.window.CHARACTER_EXPRESSION_VARIANTS)) {
         if (!['Seoyeon', 'Yuna', 'Dain', 'Teacher', 'Nurse', 'Haeun', 'Minsu'].includes(charKey)) continue;
         for (const [expr, expectedList] of Object.entries(exprMap)) {
@@ -123,4 +120,25 @@ test('active multi-variant expression sprites remain registered in GalleryData w
             assert.equal(seen.size, expectedList.length, `Random intervals must cover all ${expectedList.length} variants for ${charKey}/${expr}`);
         }
     }
+});
+
+test('every gallery expression is selectable even at negative affinity, with separate CG requirements intact', async () => {
+    const sandbox = { window: {}, console };
+    for (const file of ['gallery-data', 'gallery-progress']) {
+        vm.runInNewContext(read('assets/js/' + file + '.js').toString('utf8'), sandbox);
+    }
+    const { isCupidAdultAssetId } = await import('../functions/_lib/adult-session.js');
+    const progress = Object.create(sandbox.window.GalleryProgress.prototype);
+    progress.getAffinity = () => -10;
+    progress.getFreeTalkCount = () => 0;
+    for (const id of characterIds) {
+        const list = sandbox.window.GalleryData.getCharacter('ko', id).expressions;
+        list.forEach((code, i) => {
+            const asset = 'characters/' + id + '_' + code;
+            assert.equal(progress.isExpressionUnlocked(id, i, list.length, code), code !== 'bikini', asset);
+            assert.equal(isCupidAdultAssetId(asset), code === 'bikini', asset);
+        });
+    }
+    assert.equal(isCupidAdultAssetId('background/nurse_home_event1'), true);
+    assert.equal(isCupidAdultAssetId('characters/dain_undressed_normal'), true);
 });

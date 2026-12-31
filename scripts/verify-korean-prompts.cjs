@@ -299,8 +299,9 @@ function verifyMainAndGalleryPrompts(context) {
         'unverified gallery prompt must omit consensual adult roleplay block');
     assert(!unverifiedGalleryPrompt.includes('다른 인물로 바꿔도 그대로 통하는 뻔한 반응은 쓰지 않습니다'),
         'unverified gallery prompt must omit adult intimacy profile');
-    assert(!gallery._getAllowedExpressions('seyoun').includes('climax'),
-        'unverified gallery expressions must exclude adult expressions');
+    for (const id of ['seyoun', 'haeun']) {
+        assert(gallery._getAllowedExpressions(id).includes('climax'), id + ' must retain the full expression list');
+    }
     // 성인인증 통과 상태에서 기존 전체 갤러리 프롬프트 계약을 검증한다.
     context.window.archerlabAccount = { adultVerified: true };
     for (const character of CHARACTERS) {

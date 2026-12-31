@@ -46,7 +46,7 @@ for (const lang of ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh']) {
         expect(corrected.data.cg.ending_perfect_seoyeon).toBeUndefined();
         expect(corrected.data.endings.perfect_seoyeon).toBeUndefined();
         expect(corrected.seoyeonTalk).toBe(false);
-        expect(corrected.lastExpression).toBe(false);
+        expect(corrected.lastExpression).toBe(true);
         expect(corrected.dainTalk).toBe(true);
         const requalified = await page.evaluate(async () => {
             // Direct progress writes are ignored since d42fcee2, so the score climbs back to 100

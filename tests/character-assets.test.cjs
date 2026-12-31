@@ -72,12 +72,9 @@ test('GalleryFreeTalk and Minsu expose complete base expressions matching CHARAC
   Nurse: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
   Haeun: [...expectedBase, 'sexual_refusal', 'forced_resist', 'forced_cry'].sort(),
  };
- const excluded15Plus = runtime.window.CupidFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSION_SET;
  for (const [galleryId, promptKey] of [['seyoun', 'Seoyeon'], ['yuna', 'Yuna'], ['dain', 'Dain'], ['teacher', 'Teacher'], ['nurse', 'Nurse'], ['haeun', 'Haeun']]) {
   const actual = Array.from(gallery.CHAR_EXPRESSIONS[galleryId]).filter(expr => !excluded.has(expr)).sort();
-  const expectedGallery = galleryId === 'haeun'
-   ? expectedApprovedByChar[promptKey].filter(expr => !excluded15Plus.has(expr))
-   : expectedApprovedByChar[promptKey];
+  const expectedGallery = expectedApprovedByChar[promptKey];
   assert.deepEqual(actual, expectedGallery, `${galleryId} gallery expressions`);
   assert.deepEqual(Object.keys(promptExprs[promptKey]).filter(expr => !excluded.has(expr)).sort(), expectedApprovedByChar[promptKey], `${promptKey} prompt expressions`);
  }

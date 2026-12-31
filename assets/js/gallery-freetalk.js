@@ -165,21 +165,13 @@ class GalleryFreeTalk {
             nurse: { ko: '보건선생님', en: 'School Nurse', es: 'Enfermera escolar', ja: '保健室の先生', fr: 'Infirmière scolaire', de: 'Schulkrankenschwester', pt: 'Enfermeira escolar', zh: '保健老师' , 'zh-tw': '保健老師' }
         };
 
-        // 캐릭터별 표정 매핑 (15세 이용가 런타임 비활성화 필터 적용 — R2 원본 에셋 보존)
-        const _cupid15ExcludedExprSet = new Set([
-            'climax', 'ahegao', 'afterglow', 'messy_afterglow', 'oral_service',
-            'undressed_shy', 'begging_lust', 'entranced', 'enduring', 'secret_enduring',
-            'dominant_aroused', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure',
-            'overwhelmed_pleasure', 'sensitive_shiver', 'breathless_kiss',
-            'forced_resist', 'forced_cry'
-        ]);
         this.CHAR_EXPRESSIONS = {
             seyoun: ['normal', 'soft_smile', 'smile', 'dry_smile', 'bored', 'tired', 'firm', 'shy', 'very_shy', 'pout', 'angry', 'cry', 'pain', 'laugh', 'worried', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'sad', 'flushed', 'climax', 'ahegao', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry'],
             yuna: ['normal', 'soft_smile', 'smile', 'dry_smile', 'tired', 'firm', 'shy', 'very_shy', 'angry', 'sad', 'cry', 'pain', 'bored', 'flushed', 'climax', 'ahegao', 'worried', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'laugh', 'pout', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry'],
             dain: ['normal', 'soft_smile', 'smile', 'dry_smile', 'bored', 'tired', 'firm', 'shy', 'very_shy', 'angry', 'laugh', 'sad', 'cry', 'pain', 'pout', 'worried', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'flushed', 'climax', 'ahegao', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry'],
             teacher: ['normal', 'soft_smile', 'dry_smile', 'bored', 'tired', 'firm', 'angry', 'shy', 'very_shy', 'sad', 'cry', 'pain', 'smile', 'laugh', 'pout', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'flushed', 'climax', 'ahegao', 'worried', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry'],
             nurse: ['normal', 'soft_smile', 'dry_smile', 'bored', 'tired', 'firm', 'angry', 'shy', 'very_shy', 'flushed', 'climax', 'ahegao', 'worried', 'smile', 'laugh', 'pout', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'relieved', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'sad', 'cry', 'pain', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry'],
-            haeun: ['normal', 'soft_smile', 'dry_smile', 'bored', 'tired', 'worried', 'firm', 'relieved', 'shy', 'very_shy', 'smile', 'sad', 'angry', 'flushed', 'laugh', 'pout', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'cry', 'pain', 'climax', 'ahegao', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry'].filter(c => !_cupid15ExcludedExprSet.has(c))
+            haeun: ['normal', 'soft_smile', 'dry_smile', 'bored', 'tired', 'worried', 'firm', 'relieved', 'shy', 'very_shy', 'smile', 'sad', 'angry', 'flushed', 'laugh', 'pout', 'surprised', 'scared', 'aegyo', 'fainted', 'dazed', 'disgusted', 'smirk', 'furious', 'confused', 'sob', 'scream', 'choking', 'dead', 'humiliated', 'dumbfounded', 'pleading', 'entranced', 'seductive', 'active', 'sweat', 'jealous', 'cold', 'suspicious', 'lovestruck', 'kiss', 'afterglow', 'enduring', 'oral_service', 'undressed_shy', 'dominant_aroused', 'messy_afterglow', 'begging_lust', 'betrayed', 'combat_ready', 'groggy', 'scheming', 'touched', 'cry', 'pain', 'climax', 'ahegao', 'sleeping', 'awkward', 'thinking', 'proud', 'obsessed', 'tipsy', 'secret_enduring', 'sensitive_shiver', 'hungry_lust', 'submissive_lust', 'conflicted_pleasure', 'overwhelmed_pleasure', 'breathless_kiss', 'sexual_refusal', 'forced_resist', 'forced_cry']
         };
 
         // 캐릭터별 연인 모드 성격 프롬프트 (7개 언어)
@@ -1159,11 +1151,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             this._streamedExpressionKeys = new Set();
             const expressionChoices = (() => {
                 var __oc_gft0;
-                const adultAllowed = this._isAdultVerified() && requestCharId !== 'haeun';
-                const excluded = new Set([
-                    ...(GalleryFreeTalkCore.NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS || ['bikini']),
-                    ...(!adultAllowed ? (GalleryFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSIONS || []) : [])
-                ]);
+                const excluded = new Set(GalleryFreeTalkCore.NON_CUTOUT_GALLERY_ONLY_EXPRESSIONS || ['bikini']);
                 const visibleExprMap = typeof window.getCharacterExpressionSet === 'function'
                     ? window.getCharacterExpressionSet(requestCharKey || requestCharId, pendingCharName)
                     : null;
@@ -1426,7 +1414,7 @@ ${portugueseCharacterLines[charId] || '- Mantenha uma voz distinta para esta per
             if (parsed.expression === 'neutral') {
                 parsed.expression = shownPortrait.expression || (displayFallback ? '' : 'normal');
             }
-            const validatedPreviewExpr = GalleryFreeTalkCore.normalizeAvailableExpression(parsed.expression, expressionChoices, { allowExcluded15Plus: this._isAdultVerified() && requestCharId !== 'haeun' }) || (shownPortrait.expression || '');
+            const validatedPreviewExpr = GalleryFreeTalkCore.normalizeAvailableExpression(parsed.expression, expressionChoices) || (shownPortrait.expression || '');
             (((__oc49 = window.recordCupidVisibleChat) === null || __oc49 === void 0 ? void 0 : __oc49.call(window, { charId: requestCharKey, role: 'assistant', content: displayText,
         sessionId: 'gallery-freetalk', turnId: requestContext.turnMeta.turnId,
         playerName: this.progress.getPlayerName() || '', responseMetadata: data,
@@ -2258,13 +2246,7 @@ window.saveCupidChatLog({
     }
 
     _getAllowedExpressions(charId) {
-        const list = this.CHAR_EXPRESSIONS[charId] || [];
-        if (this._isAdultVerified() && charId !== 'haeun') return list;
-        const excluded = new Set(GalleryFreeTalkCore.CUPID_15PLUS_EXCLUDED_EXPRESSIONS || []);
-        return list.filter(expr => {
-            const code = String(expr || '').toLowerCase();
-            return !excluded.has(code) && !/^undressed(?:_|$)/i.test(code);
-        });
+        return this.CHAR_EXPRESSIONS[charId] || [];
     }
 
     _updateExpression(expression, charId = this.currentCharId, turn = this._activeChatTurnId || '') { var __oc82, __oc83, __oc84, __oc85, __oc86, __oc87, __oc88, __oc89, __oc90, __oc91, __oc92, __oc93;
@@ -2272,8 +2254,7 @@ window.saveCupidChatLog({
         const validExprs = this._getAllowedExpressions(charId);
         const resolvedExpression = GalleryFreeTalkCore.normalizeAvailableExpression(
             expression,
-            validExprs,
-            { allowExcluded15Plus: this._isAdultVerified() && charId !== 'haeun' }
+            validExprs
         );
         if (!validExprs.includes(resolvedExpression)) return;
 

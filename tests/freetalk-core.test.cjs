@@ -3115,8 +3115,8 @@ test('casual outfit expression choices exclude missing school-only codes and log
         assert.equal(seoDateChoices.includes(schoolOnly), false, `Seoyeon date outfit must exclude ${schoolOnly}`);
         assert.equal(nurseHomeChoices.includes(schoolOnly), false, `Nurse home outfit must exclude ${schoolOnly}`);
     }
-    assert.equal(seoDateChoices.includes('begging_lust'), false);
-    assert.equal(seoDateChoices.includes('climax'), false);
+    assert.equal(seoDateChoices.includes('begging_lust'), true);
+    assert.equal(seoDateChoices.includes('climax'), true);
     assert.equal(seoDateChoices.includes('flushed'), true);
     assert.equal(nurseHomeChoices.includes('kiss'), true);
 
@@ -3124,14 +3124,15 @@ test('casual outfit expression choices exclude missing school-only codes and log
     ft.charNameMap = sandbox.CHAR_NAME_MAP;
     ft.currentSceneId = 'day5_seo_ending_freetalk_perfect';
     ft._loadCupidProtectedImage = (el, path) => { el.dataset.cupidAvatarAsset = path; };
-    assert.equal(ft.applyExpression('submissive_lust', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' }), undefined);
+    const restored = ft.applyExpression('begging_lust', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' });
+    assert.equal(restored.path, 'assets/images/characters/seyoun_date_begging_lust.webp');
     const ftSel = ft.applyExpression('flushed', { name: '서연', character: 'assets/images/characters/seyoun_date_normal.webp' });
     assert.equal(ftSel.path, 'assets/images/characters/seyoun_date_flushed.webp');
     assert.equal(ftSel.expression, 'flushed');
     assert.equal(ft.applyExpression('not_a_real_expr', { name: '서연' }), undefined);
 
     const gft = Object.create(runtimeWindow.GalleryFreeTalk.prototype);
-    gft.CHAR_EXPRESSIONS = { nurse: Object.keys(runtimeWindow.CHARACTER_EXPRESSIONS.Nurse).filter(c => !core.CUPID_15PLUS_EXCLUDED_EXPRESSION_SET.has(c)) };
+    gft.CHAR_EXPRESSIONS = { nurse: Object.keys(runtimeWindow.CHARACTER_EXPRESSIONS.Nurse) };
     gft.lang = 'ko';
     gft._isCasualOutfitPath = (p) => /_(?:date|home)_/.test(String(p || ''));
     const gftSel = gft._updateExpression('kiss', 'nurse', 'turn-1');
