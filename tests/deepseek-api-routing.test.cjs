@@ -254,7 +254,29 @@ test('Cupid Pages proxy forwards the roleplay contract without browser cookies',
         assert.equal(invalidRes.status, 400);
         assert.equal(upstreamCall, null);
 
-        // 정상 인증 요청: 쿠키 제거 및 위조 필드 덮어쓰기, max_tokens 상한 확인
+        // Invalid signed bodies must be rejected before forwarding.
+        for (const fields of [
+            { appType: 'forged' }, { roleplaySurface: 'forged' },
+            { unexpectedField: 'drop-me' }, { max_tokens: 9999 },
+            { chatMode: 'group', max_tokens: 1801 }
+        ]) {
+            const rejected = await aiModule.onRequestPost({
+                env,
+                request: new Request('https://cupid.archerlab.dev/api/ai', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Cookie: sessionCookie,
+                        Origin: 'https://cupid.archerlab.dev'
+                    },
+                    body: JSON.stringify({ messages: [{ role: 'user', content: '안녕' }], ...fields })
+                })
+            });
+            assert.equal(rejected.status, 400);
+            assert.equal(upstreamCall, null);
+        }
+
+        // Valid requests retain the exact proof-bound payload, with trusted headers.
         const request = new Request('https://cupid.archerlab.dev/api/ai', {
             method: 'POST',
             headers: {
@@ -270,14 +292,15 @@ test('Cupid Pages proxy forwards the roleplay contract without browser cookies',
             body: JSON.stringify({
                 messages: [{ role: 'user', content: '안녕' }],
                 stream: true,
-                appType: 'forged',
-                roleplaySurface: 'forged',
-                unexpectedField: 'drop-me',
-                max_tokens: 9999
+                appType: 'cupid',
+                roleplaySurface: 'game',
+                max_tokens: 1200
             })
         });
 
+        const signedBody = await request.clone().text();
         const response = await aiModule.onRequestPost({ request, env });
+        assert.equal(upstreamCall.init.body, signedBody);
         assert.equal(response.status, 200);
         assert.equal(upstreamCall.url, 'https://openrouter-api.yama5993.workers.dev/');
         assert.equal(upstreamCall.init.headers.get('x-app-type'), 'cupid');
@@ -311,7 +334,7 @@ test('Cupid Pages proxy forwards the roleplay contract without browser cookies',
                 body: JSON.stringify({
                     messages: [{ role: 'user', content: '안녕' }],
                     chatMode: 'group',
-                    max_tokens: 9999
+                    max_tokens: 1800
                 })
             })
         });

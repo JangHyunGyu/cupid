@@ -4,7 +4,7 @@
 // the decision model how the character reacted and returns affinityEvaluation.reaction; it floors its own score at 0
 // when the reaction is "welcomed". The client carries that reaction so its low-affinity contact cap (-10/-12/-18) does
 // not add the penalty back, in 1:1, group and gallery FreeTalk. Positive scores are untouched; below the allowed tier a
-// welcomed act gains nothing. Haeun is an 18-year-old 2nd-year adult (main-story non-romance care route), so nothing is ever excused for her, before or after the declaration.
+// welcomed act gains nothing. Haeun is a 19-year-old 2nd-year adult (main-story non-romance care route), so nothing is ever excused for her, before or after the declaration.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
