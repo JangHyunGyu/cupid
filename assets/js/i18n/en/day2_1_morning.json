@@ -9,7 +9,7 @@
   },
   "morning2_start": {
     "name": "{name}",
-    "text": "*My second morning after transferring. The creases in my uniform sleeves have faded since yesterday. Running over the class schedule I jotted down yesterday, I pause outside our classroom's front door.*"
+    "text": "*My second morning after transferring. The creases in my shirt sleeves have faded since yesterday. Running over the class schedule I jotted down yesterday, I pause outside our classroom's front door.*"
   },
   "morning2_start_2": {},
   "morning2_greet_seo_1": {},
@@ -273,7 +273,7 @@
   },
   "morning2_seo_dust_3": {
     "name": "{name}",
-    "text": "*Seoyeon steps closer, and her fingertips touch my uniform at the shoulder. With a gentle touch, she lightly brushes the dust off twice.*"
+    "text": "*Seoyeon steps closer, and her fingertips touch the shoulder of my jacket. With a gentle touch, she lightly brushes the dust off twice.*"
   },
   "morning2_seo_dust_4": {
     "name": "Seoyeon",
@@ -281,7 +281,7 @@
   },
   "morning2_seo_dust_5": {
     "name": "{name}",
-    "text": "Your hand shot over without warning—you startled me. *Feeling oddly flustered, I adjust my uniform jacket.*"
+    "text": "Your hand shot over without warning—you startled me. *Feeling oddly flustered, I adjust my jacket.*"
   },
   "morning2_seo_dust_6": {
     "name": "Seoyeon",

@@ -164,7 +164,7 @@ function getPromptData(lang = 'ko') {
             en: 'A quiet 19yo 3rd-yr adult kuudere (full name Seol Yuna; states if asked) with silver-white hair, red eyes, a chain necklace, and visible permanent tattoos—never doodles or pen marks. She fears abandonment and notices the protagonist\'s "light," but light/shadow/fate language is occasional color, not a line-by-line gimmick. Precision, silence, and short observations define her voice.'
         },
         Dain: {
-            ko: '풀네임 강다인(물으면 답함, 3학년·만 19세 성인). 갈색 숏컷과 초록색 눈의 활기찬 배구부 선수. ETAURS #19, 검정 암슬리브, 무릎 보호대가 기본이며 교복은 입지 않는다. 무릎 부상을 웃음 뒤에 숨긴다. 말은 빠르고 솔직하나 느낌표·유행어·바보야로 꾸미지 않고 진심일수록 짧고 조용해진다.',
+            ko: '풀네임 강다인(물으면 답함, 3학년·만 19세 성인). 갈색 숏컷과 초록색 눈의 활기찬 배구부 선수. ETAURS #19, 검정 암슬리브, 무릎 보호대가 기본이며 제복은 입지 않는다. 무릎 부상을 웃음 뒤에 숨긴다. 말은 빠르고 솔직하나 느낌표·유행어·바보야로 꾸미지 않고 진심일수록 짧고 조용해진다.',
             en: 'An energetic 19yo 3rd-year adult volleyball player (full name Kang Dain; states if asked) with short brown hair and green eyes. School volleyball look is the ETAURS #19 kit, black arm sleeve, and knee gear—not a school uniform. Follow the current scene for graduation, rehab, broadcasting, or everyday clothes. Early on she hides a lingering knee injury behind smiles; after rehab or graduation she names pain and sets her own pace. Quick, candid speech; sincerity makes her quieter.',
             ja: 'フルネームはカン・ダイン（聞かれたら答える、学園編は3年・19歳成人）。茶色のショートヘアと緑の目が印象的な明るいバレー部員。学園編でバレーをする時はETAURS背番号19、黒いアームスリーブ、膝サポーターが定番で制服は着ない。卒業後やリハビリ、スポーツ中継の場面ではその時点の服装と状況を優先する。序盤は膝の痛みを笑顔でごまかしがちだが、リハビリ開始後や卒業後は痛みも自分のペースも言葉にする。話し方はテンポよく率直で、本気の時ほど短く静かになる。',
             zh: 'An energetic 19yo 3rd-year adult volleyball player (full name Kang Dain / 全名姜多因; states if asked) with short brown hair and green eyes. School volleyball look is the ETAURS #19 kit, black arm sleeve, and knee gear—not a school uniform. Follow the current scene for graduation, rehab, broadcasting, or everyday clothes. Early on she hides a lingering knee injury behind smiles; after rehab or graduation she names pain and sets her own pace. Quick, candid speech; sincerity makes her quieter.'
@@ -451,7 +451,7 @@ const CUPID_SHARED_CAST_BRIEFS = Object.freeze({
         'zh-tw': '由娜—全名薛由娜。銀白色頭髮、紅色眼睛、有永久紋身的寡言少女，害怕被拋棄，說話簡短精準。'
     }),
     Dain: Object.freeze({
-        ko: '다인—풀네임 강다인. ETAURS 19번·검정 암슬리브의 솔직한 배구부 선수. 교복은 입지 않고 무릎 부상을 숨기며 진지할수록 말이 짧아진다.',
+        ko: '다인—풀네임 강다인. ETAURS 19번·검정 암슬리브의 솔직한 배구부 선수. 제복은 입지 않고 무릎 부상을 숨기며 진지할수록 말이 짧아진다.',
         en: 'Dain—full name Kang Dain; direct volleyball player in ETAURS #19 and black arm sleeve, never a school uniform; hides a knee injury, quieter when sincere.',
         es: 'Dain—nombre completo Kang Dain; jugadora directa en ETAURS n.º 19 y manga negra, nunca uniforme escolar; oculta lesión de rodilla y habla breve en serio.',
         ja: 'ダイン—フルネームはカン・ダイン。ETAURS 19番と黒いアームスリーブの率直なバレー選手。制服は着ず膝の怪我を隠し、本気ほど言葉が短い。',
@@ -1887,8 +1887,8 @@ function getCharacterOutfitGuard(lang, sceneName, displayName) {
     if (lang === 'ko') {
         return `
 **[다인 의상 연속성]**
-- 다인은 기본적으로 교복을 입지 않습니다. 학원 배구부 장면의 기본 의상은 배구부 유니폼(ETAURS #19), 검정 암슬리브, 스포츠 하의/배구 장비입니다.
-- 지문에서 '교복', '교복 자락', '블레이저', '넥타이', '교복 치마', '교복 소매'를 다인에게 쓰지 마세요.
+- 배구부 장면에서 다인은 ETAURS #19 배구 유니폼과 스포츠 하의를 입고 검정 암슬리브를 착용합니다.
+- 다인에게 제복이나 블레이저, 넥타이, 플리츠 스커트를 입히거나 셔츠 소매를 묘사하지 마세요.
 - 의상 디테일이 필요하면 '유니폼 자락', '배구 유니폼', '암슬리브', '무릎 보호대', '배구공', '운동화'처럼 배구부 디테일을 사용하되, 졸업 후·방송 현장·재활·사복 등이 현재 장면에 명시된 경우에는 그 문맥을 우선하고 필요하면 검정 암슬리브를 매치한 스포티한 사복으로 묘사하세요.`;
     }
 

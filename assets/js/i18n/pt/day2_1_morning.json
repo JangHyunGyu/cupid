@@ -9,7 +9,7 @@
   },
   "morning2_start": {
     "name": "{name}",
-    "text": "*Minha segunda manhã após a transferência. Os vincos nas mangas do uniforme estão mais suaves do que ontem. Lembrando o horário que anotei ontem, paro diante da porta da frente da nossa sala de aula.*"
+    "text": "*Minha segunda manhã após a transferência. Os vincos nas mangas da camisa estão mais suaves do que ontem. Lembrando o horário que anotei ontem, paro diante da porta da frente da nossa sala de aula.*"
   },
   "morning2_start_2": {},
   "morning2_greet_seo_1": {},
@@ -273,7 +273,7 @@
   },
   "morning2_seo_dust_3": {
     "name": "{name}",
-    "text": "*Seoyeon se aproxima, e a ponta dos dedos dela toca meu uniforme no ombro. Com um toque gentil, ela remove a poeira levemente duas vezes.*"
+    "text": "*Seoyeon se aproxima, e a ponta dos dedos dela toca o ombro do meu blazer. Com um toque gentil, ela remove a poeira levemente duas vezes.*"
   },
   "morning2_seo_dust_4": {
     "name": "Seoyeon",
@@ -281,7 +281,7 @@
   },
   "morning2_seo_dust_5": {
     "name": "{name}",
-    "text": "Você chegou com a mão do nada sem avisar, tomei um susto. *Meio sem jeito, ajeito o blazer do uniforme.*"
+    "text": "Você chegou com a mão do nada sem avisar, tomei um susto. *Meio sem jeito, ajeito o blazer.*"
   },
   "morning2_seo_dust_6": {
     "name": "Seoyeon",

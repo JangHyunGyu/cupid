@@ -9,7 +9,7 @@
     },
     "morning2_start": {
         "name": "{name}",
-        "text": "*Mein zweiter Morgen nach dem Schulwechsel. Die Falten an den Ärmeln meiner Uniform sind blasser als gestern. Mit dem gestern notierten Stundenplan im Kopf bleibe ich vor der Vordertür unseres Klassenzimmers stehen.*"
+        "text": "*Mein zweiter Morgen nach dem Schulwechsel. Die Falten an den Ärmeln meines Hemds sind blasser als gestern. Mit dem gestern notierten Stundenplan im Kopf bleibe ich vor der Vordertür unseres Klassenzimmers stehen.*"
     },
     "morning2_start_2": {},
     "morning2_greet_seo_1": {},
@@ -273,7 +273,7 @@
     },
     "morning2_seo_dust_3": {
         "name": "{name}",
-        "text": "*Seoyeon tritt näher, und ihre Fingerspitzen berühren meinen Uniformstoff an der Schulter. Behutsam klopft sie zweimal den Staub ab.*"
+        "text": "*Seoyeon tritt näher, und ihre Fingerspitzen berühren den Stoff meiner Jacke an der Schulter. Behutsam klopft sie zweimal den Staub ab.*"
     },
     "morning2_seo_dust_4": {
         "name": "Seoyeon",
@@ -281,7 +281,7 @@
     },
     "morning2_seo_dust_5": {
         "name": "{name}",
-        "text": "Deine Hand kam ganz ohne Vorwarnung, da bin ich richtig erschrocken. *Etwas verlegen zupfe ich meine Uniformjacke zurecht.*"
+        "text": "Deine Hand kam ganz ohne Vorwarnung, da bin ich richtig erschrocken. *Etwas verlegen zupfe ich meine Jacke zurecht.*"
     },
     "morning2_seo_dust_6": {
         "name": "Seoyeon",

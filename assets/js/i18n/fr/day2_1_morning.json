@@ -9,7 +9,7 @@
   },
   "morning2_start": {
     "name": "{name}",
-    "text": "*Deuxième matin dans ma nouvelle école. Les plis sur les manches de mon uniforme se sont estompés depuis hier. En repensant à l'emploi du temps noté la veille, je m'arrête devant la porte de devant de ma salle de classe.*"
+    "text": "*Deuxième matin dans ma nouvelle école. Les plis sur les manches de ma chemise se sont estompés depuis hier. En repensant à l'emploi du temps noté la veille, je m'arrête devant la porte de devant de ma salle de classe.*"
   },
   "morning2_start_2": {},
   "morning2_greet_seo_1": {},
@@ -273,7 +273,7 @@
   },
   "morning2_seo_dust_3": {
     "name": "{name}",
-    "text": "*Seoyeon s'approche et le bout de ses doigts effleure l'épaule de mon uniforme. D'un geste doux, elle en chasse la poussière de deux tapes légères.*"
+    "text": "*Seoyeon s'approche et le bout de ses doigts effleure l'épaule de ma veste. D'un geste doux, elle en chasse la poussière de deux tapes légères.*"
   },
   "morning2_seo_dust_4": {
     "name": "Seoyeon",
@@ -281,7 +281,7 @@
   },
   "morning2_seo_dust_5": {
     "name": "{name}",
-    "text": "Ta main a surgi sans prévenir, tu m'as fait sursauter. *Pris d'une gêne soudaine, je rajuste ma veste d'uniforme.*"
+    "text": "Ta main a surgi sans prévenir, tu m'as fait sursauter. *Pris d'une gêne soudaine, je rajuste ma veste.*"
   },
   "morning2_seo_dust_6": {
     "name": "Seoyeon",

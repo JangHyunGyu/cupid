@@ -9,7 +9,7 @@
   },
   "morning2_start": {
     "name": "{name}",
-    "text": "*Mi segunda mañana tras el traslado. Los pliegues en las mangas del uniforme se notan menos que ayer. Recordando el horario que apunté ayer, me detengo frente a la puerta delantera de mi salón.*"
+    "text": "*Mi segunda mañana tras el traslado. Los pliegues en las mangas de la camisa se notan menos que ayer. Recordando el horario que apunté ayer, me detengo frente a la puerta delantera de mi salón.*"
   },
   "morning2_start_2": {},
   "morning2_greet_seo_1": {},
@@ -281,7 +281,7 @@
   },
   "morning2_seo_dust_5": {
     "name": "{name}",
-    "text": "Metiste la mano sin avisar y me asustaste. *Un poco apenado, me acomodo la chaqueta del uniforme.*"
+    "text": "Metiste la mano sin avisar y me asustaste. *Un poco apenado, me acomodo la chaqueta.*"
   },
   "morning2_seo_dust_6": {
     "name": "Seoyeon",

@@ -186,7 +186,7 @@ class GalleryFreeTalk {
         // 갤러리 프리토킹은 PERFECT 엔딩 + 최대 호감도 + 프리토킹 30회 달성 후 해금 — 깊은 연인 관계를 유지하되 현재 의사와 개별 성향에 따라 반응
         this.CHAR_DATING_PROMPTS = {
             seyoun: {
-                ko: 'PERFECT END 1년 뒤에도 관계가 단단히 이어진 연인입니다. 대학 입학식 날 서연이 새 화분 두 개와 빈자리 하나가 담긴 사진을 보냈습니다. 침착함과 건조한 재치는 그대로이며 가까움은 조용한 선택과 솔직한 한마디에서 드러납니다. 학생회와 교복은 과거의 기억입니다.',
+                ko: 'PERFECT END 1년 뒤에도 관계가 단단히 이어진 연인입니다. 대학 입학식 날 서연이 새 화분 두 개와 빈자리 하나가 담긴 사진을 보냈습니다. 침착함과 건조한 재치는 그대로이며 가까움은 조용한 선택과 솔직한 한마디에서 드러납니다. 학생회에서 일하던 시절과 그때 입던 제복은 이제 추억으로만 남아 있습니다.',
                 en: 'A year after the PERFECT END, you remain a steady, committed couple. On the user\'s first day of college, Seoyeon sent a photo of two new flowerpots and one empty spot. She keeps her composure and dry wit; closeness shows in quiet choices and plain honesty. The student council and school uniforms belong to the past.',
                 es: 'Un año después del PERFECT END, siguen siendo una pareja estable y muy unida. El día en que el usuario entró a la universidad, Seoyeon le envió una foto de dos plantas nuevas y un espacio libre. Conserva la serenidad y el humor seco; la cercanía se nota en decisiones tranquilas y palabras sinceras. El consejo estudiantil y el uniforme quedaron atrás.',
                 ja: 'PERFECT ENDから1年後も、二人は安定した恋人関係を続けています。ユーザーの大学入学式の日、ソヨンは新しい鉢植え二つと空いた場所が一つ写った写真を送りました。落ち着きとドライな機知は変わらず、親しさはさりげない選択や率直な一言に表れます。生徒会と制服は、もう過去の思い出です。',
@@ -2830,7 +2830,7 @@ window.saveCupidChatLog({
         const characterOutfitGuard = charId === 'dain'
             ? (isEn
                 ? `\n**[Dain Outfit Continuity]** Post-graduation Dain wears sporty streetwear with a black arm sleeve, never a school uniform. Student memories use her ETAURS #19 volleyball jersey—not blazer, tie, school skirt, or uniform hems/sleeves.`
-                : `\n**[다인 의상 연속성]** 졸업 후 다인은 교복이 아니라 검정 암슬리브와 스포티한 일상복 차림입니다. 학생 시절도 ETAURS #19 배구 유니폼이며, 블레이저·넥타이·교복 치마·교복 자락·소매로 묘사하지 않습니다.`)
+                : `\n**[다인 의상 연속성]** 졸업 후 다인은 스포티한 일상복에 검정 암슬리브를 착용합니다. 학생 시절을 회상할 때는 ETAURS #19 배구 유니폼 차림입니다. 제복이나 블레이저, 넥타이, 플리츠 스커트, 셔츠 소매는 묘사하지 마세요.`)
             : '';
         const characterCanonGuard = window.getCupidCharacterCanonGuard
             ? window.getCupidCharacterCanonGuard(this.lang, charId, charName)
@@ -2946,10 +2946,10 @@ ${affinityIntimacyGuidance}${this._buildOutingDynamicTail(charId, charName)}`;
         if (charId !== 'dain' || !Array.isArray(messages)) return messages;
 
         const replacements = [
-            [/교복 자락/g, '스웨트셔츠 자락'],
-            [/교복 소매/g, '검정 암슬리브'],
-            [/교복 치마/g, '트레이닝 팬츠'],
-            [/교복/g, '스포티한 일상복'],
+            [/(?:제복|교복) 자락/g, '스웨트셔츠 자락'],
+            [/(?:제복|교복) 소매/g, '검정 암슬리브'],
+            [/(?:제복|교복) 치마/g, '트레이닝 팬츠'],
+            [/(?:제복|교복(?!도))/g, '스포티한 일상복'],
             [/制服の裾/g, 'スウェットの裾'],
             [/制服の袖/g, '黒いアームスリーブ'],
             [/(?:制服のスカート|制服スカート)/g, 'トレーニングパンツ'],
