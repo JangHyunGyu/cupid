@@ -6,6 +6,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://cupid.archerlab.dev';
 const CANONICAL_ALIASES = require('../config/seo-canonicals.json');
+const GUIDES = require('../seo/_guides.json');
 const LASTMOD = '2026-10-01';
 const TRAFFIC_PAGE_LASTMOD = new Map([
   ['visual-novel-beginner-guide', '2026-08-30'],
@@ -203,6 +204,19 @@ for (const page of indexable) {
     }
     const graph = data['@graph'] || [data];
     const webPage = graph.find(node => types(node).includes('WebPage'));
+    const guide = GUIDES[slug];
+    if (guide) {
+      if (canonical !== page.url || webPage?.name !== guide.title || webPage?.description !== guide.meta) {
+        fail(`${page.file}: independent guide metadata does not match its source`);
+      }
+      const faq = graph.find(node => types(node).includes('FAQPage'));
+      const questions = (faq?.mainEntity || []).map(q => [q.name, q.acceptedAnswer?.text]);
+      if (JSON.stringify(questions) !== JSON.stringify(guide.faqs)) fail(`${page.file}: stale FAQ schema`);
+      for (const text of [guide.h1, guide.intro, ...guide.sections.flat(), ...guide.faqs.flat()]) {
+        const escaped = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        if (!html.includes('>' + escaped + '<')) fail(`${page.file}: missing guide content: ${text}`);
+      }
+    }
     const game = graph.find(node => types(node).includes('VideoGame'));
     if (!webPage || webPage.url !== page.url || webPage['@id'] !== `${page.url}#webpage`) {
       fail(`${page.file}: WebPage schema does not match its canonical URL`);
@@ -302,11 +316,14 @@ for (const block of sitemapBlocks) {
   const expectedAlternates = HOME.some(([, url]) => url === loc) ? 10 : PRIMARY_SEO_SLUGS.has(slug) ? 10 : KEYWORD_SLUGS.has(slug) ? 0 : ABOUT_SLUGS.has(slug) ? 3 : trafficAlternates(slug);
   if (!loc || sitemapUrls.has(loc)) fail(`sitemap.xml: missing or duplicate loc ${loc}`);
   sitemapUrls.add(loc);
-  const expectedLastmod = ABOUT_SLUGS.has(slug) || KEYWORD_SLUGS.has(slug) ? ABOUT_LASTMOD : TRAFFIC_PAGE_LASTMOD.get(slug) || LASTMOD;
+  const expectedLastmod = ABOUT_SLUGS.has(slug) || KEYWORD_SLUGS.has(slug) ? ABOUT_LASTMOD : GUIDES[slug]?.lastmod || TRAFFIC_PAGE_LASTMOD.get(slug) || LASTMOD;
   if (lastmod !== expectedLastmod) fail(`sitemap.xml: ${loc} has stale lastmod ${lastmod}`);
   if (alternates !== expectedAlternates) fail(`sitemap.xml: ${loc} has ${alternates} alternate links`);
 }
-const expectedUrls = new Set(indexable.filter(page => !CANONICAL_ALIASES[path.basename(page.file, '.html')]).map(page => page.url));
+const expectedUrls = new Set(indexable.map(page => page.url));
+for (const slug of Object.keys(GUIDES)) {
+  if (!expectedUrls.has(`${SITE}/seo/${slug}`)) fail(`Missing independent SEO guide: ${slug}`);
+}
 for (const url of expectedUrls) if (!sitemapUrls.has(url)) fail(`sitemap.xml: missing ${url}`);
 for (const url of sitemapUrls) if (!expectedUrls.has(url)) fail(`sitemap.xml: unexpected ${url}`);
 

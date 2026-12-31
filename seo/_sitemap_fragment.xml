@@ -8,6 +8,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -16,6 +17,18 @@
     <url>
         <loc>https://cupid.archerlab.dev/seo/web-misinsi</loc>
         <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/muryo-misinsi</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/misinsi-muryo</loc>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -29,6 +42,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -44,6 +58,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -59,8 +74,15 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/mu-seolchi-yeonae-game</loc>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -74,6 +96,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -89,8 +112,15 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/cupid-visual-novel</loc>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -104,6 +134,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -119,8 +150,15 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/play-dating-simulator-online</loc>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -134,6 +172,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -155,8 +194,21 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/renai-game-browser</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/browser-otome-muryo</loc>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -170,6 +222,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -185,14 +238,27 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://cupid.archerlab.dev/seo/web-otome</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://cupid.archerlab.dev/seo/renai-game-muryo-download-nashi</loc>
         <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/sumaho-otome-game-muryo</loc>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -206,6 +272,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -221,6 +288,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -236,6 +304,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -251,6 +320,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -266,6 +336,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -281,6 +352,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -296,6 +368,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -311,6 +384,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -326,6 +400,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -341,6 +416,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -356,6 +432,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -371,6 +448,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -386,6 +464,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -401,6 +480,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -416,6 +496,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -431,6 +512,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -446,6 +528,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -461,6 +544,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -476,6 +560,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -497,6 +582,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
         <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
@@ -504,6 +590,82 @@
     </url>
     <url>
         <loc>https://cupid.archerlab.dev/seo/shouji-lianai-youxi-mianfei</loc>
+        <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw</loc>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/muryo-misinsi-game"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://cupid.archerlab.dev/seo/gakuen-renai-game-muryo-browser"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://cupid.archerlab.dev/seo/simulador-citas-gratis"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://cupid.archerlab.dev/seo/simulation-amour-gratuit"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-sim-kostenlos"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/otome-navegador-gratis"/>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/mianfei-lianai-youxi-wuxu-xiazai-tw"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/free-dating-sim-no-download"/>
+        <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw</loc>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/browser-misinsi"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://cupid.archerlab.dev/seo/browser-otome-game-ja"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://cupid.archerlab.dev/seo/otome-navegador"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://cupid.archerlab.dev/seo/otome-navigateur"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/browser-otome"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/visual-novel-romance-gratis"/>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/wangyeban-yinv-youxi-tw"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/browser-otome-game"/>
+        <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw</loc>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/muryo-yeonae-sim"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://cupid.archerlab.dev/seo/muryo-renai-sim"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://cupid.archerlab.dev/seo/juego-citas-online"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://cupid.archerlab.dev/seo/jeu-drague-en-ligne"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/dating-spiel-online"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-namoro-online-gratis"/>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/zaixian-lianai-moni-youxi-tw"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-game-online"/>
+        <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/galgame-zaixian-wan-tw</loc>
+        <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw</loc>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/ai-yeonae-misinsi-muryo"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://cupid.archerlab.dev/seo/bishoujo-galgame-browser-muryo"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://cupid.archerlab.dev/seo/novela-visual-anime-romance-gratis"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://cupid.archerlab.dev/seo/visual-novel-romance-anime-gratuit"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://cupid.archerlab.dev/seo/anime-romance-visual-novel-kostenlos"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://cupid.archerlab.dev/seo/jogo-de-namoro-anime-navegador-gratis"/>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan"/>
+        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://cupid.archerlab.dev/seo/galgame-wangyeban-mianfei-wan-tw"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/anime-dating-sim-browser-no-download"/>
+        <lastmod>2026-10-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cupid.archerlab.dev/seo/shouji-lianai-youxi-mianfei-tw</loc>
         <lastmod>2026-10-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>

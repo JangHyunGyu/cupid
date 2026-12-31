@@ -4,6 +4,8 @@ const fs = require('fs');
 const path = require('path');
 
 const CANONICAL_ALIASES = require('../config/seo-canonicals.json');
+const GUIDES = require('./_guides.json');
+const guidesOnly = process.argv.includes('--guides-only');
 const SITE = 'https://cupid.archerlab.dev';
 const OUT = __dirname;
 const LASTMOD = '2026-10-01';
@@ -314,17 +316,11 @@ const PAGES = {
     },
     {
       slug: 'muryo-misinsi',
-      h1: '무료 미연시 — 다운로드 없이 브라우저에서',
-      title: '무료 미연시 | 다운로드 없는 웹 미연시 Cupid',
-      meta: '무료 미연시 Cupid는 다운로드 없이 웹에서 바로 시작합니다. 휴대폰에서도 한국어로 즐길 수 있으며, 선택에 따라 5일간의 학원 로맨스 엔딩이 달라집니다.',
-      intro: '"무료 미연시"를 찾을 때 설치 파일과 회원가입부터 요구하면 망설여집니다. Cupid는 링크만 열면 바로 이야기를 시작할 수 있습니다.'
+      ...GUIDES['muryo-misinsi']
     },
     {
       slug: 'misinsi-muryo',
-      h1: '미연시 무료 플레이 — Cupid',
-      title: '미연시 무료 플레이 | 무설치 웹 미연시',
-      meta: '미연시 무료 플레이를 원한다면 Cupid를 시작해 보세요. 결제와 설치 없이 브라우저에서 캐릭터별 이야기와 엔딩을 끝까지 볼 수 있습니다.',
-      intro: '"미연시 무료" 검색 결과에서 짧은 광고 게임만 보여 아쉬웠다면 Cupid를 열어 보세요. 5일 동안 메신저처럼 대화하며 선택에 따라 관계와 엔딩이 달라지는 학원 로맨스입니다.'
+      ...GUIDES['misinsi-muryo']
     },
     {
       slug: 'muryo-yeonae-sim',
@@ -368,10 +364,7 @@ const PAGES = {
     },
     {
       slug: 'mu-seolchi-yeonae-game',
-      h1: '무설치 연애게임 — 링크를 열면 바로 시작',
-      title: '무설치 연애게임 추천 | 다운로드 없이 즐기는 한글 로맨스 VN',
-      meta: '설치 없이 하는 한국어 연애 게임. 다운로드, 가입, 결제 없이 브라우저에서 바로 시작하는 5일 로맨스 비주얼 노벨입니다.',
-      intro: '"무설치 연애게임"을 찾았는데 광고만 많은 짧은 미니게임이라 아쉬웠다면 Cupid를 열어 보세요. 설치 없이도 5일짜리 학원 로맨스와 여러 엔딩을 끝까지 즐길 수 있습니다.'
+      ...GUIDES['mu-seolchi-yeonae-game']
     }
   ],
   en: [
@@ -401,10 +394,7 @@ const PAGES = {
     },
     {
       slug: 'cupid-visual-novel',
-      h1: 'Cupid Visual Novel — Free Romance VN in Your Browser',
-      title: 'Cupid Visual Novel | Free Browser Romance VN',
-      meta: 'Cupid is a free browser visual novel with romance routes, multiple endings, and no download. Play the full messenger-style VN on desktop or mobile.',
-      intro: 'Cupid is a browser-based visual novel built around short messenger scenes, character choices, and multiple endings. No installer, no app store, no payment wall.'
+      ...GUIDES['cupid-visual-novel']
     },
     {
       slug: 'browser-otome-game',
@@ -432,10 +422,7 @@ const PAGES = {
     },
     {
       slug: 'play-dating-simulator-online',
-      h1: 'Play a Dating Simulator Online — Free, In-Browser',
-      title: 'Play Dating Simulator Online Free | No Download 2026',
-      meta: 'Play a dating simulator online for free in your browser. Multi-ending romance VN with no download, no signup, and full story unlocked.',
-      intro: 'Most "play dating simulator online" results push you to sketchy download sites. Here\'s a real one: a 5-day romance VN that runs in your browser, free, with the full story unlocked from the first click.'
+      ...GUIDES['play-dating-simulator-online']
     }
   ],
   ja: [
@@ -464,17 +451,11 @@ const PAGES = {
     },
     {
       slug: 'renai-game-browser',
-      h1: 'ブラウザ恋愛ゲーム — ダウンロードなしですぐ遊べるCupid',
-      title: 'ブラウザで遊べる恋愛ゲーム | 無料のCupid',
-      meta: '恋愛ゲームをブラウザで無料プレイ。Cupidはダウンロードも会員登録も不要で、スマートフォンにも対応した学園恋愛ビジュアルノベルです。',
-      intro: 'ブラウザで遊べる恋愛ゲームを探しているなら、Cupidはすぐに始められます。インストールは不要。5日間の会話と選択肢によって、相手との関係や物語の結末が変わります。'
+      ...GUIDES['renai-game-browser']
     },
     {
       slug: 'browser-otome-muryo',
-      h1: 'ブラウザで遊べる無料恋愛ゲーム — インストール不要',
-      title: '無料のブラウザ恋愛ゲーム | インストール不要・スマホ対応',
-      meta: '無料で遊べるブラウザ恋愛ゲーム。Cupidは男性主人公として5人の女性と交流する、スマホ対応・マルチエンディングの学園恋愛VNです。',
-      intro: '「無料のブラウザ乙女ゲーム」を探している方にも遊びやすい、メッセンジャー形式の恋愛ビジュアルノベルです。ただし、Cupidは女性主人公の乙女ゲームではなく、男性主人公と5人の女性キャラクターの恋を描きます。インストール不要で、最後まで無料です。'
+      ...GUIDES['browser-otome-muryo']
     },
     {
       slug: 'muryo-renai-sim',
@@ -502,10 +483,7 @@ const PAGES = {
     },
     {
       slug: 'web-otome',
-      h1: 'Web乙女ゲームを探している方へ — リンクひとつで遊べる恋愛VN',
-      title: 'Web乙女ゲームを探している方へ | 無料のブラウザ恋愛VN',
-      meta: 'Webで遊べる恋愛ゲームを探している方へ。Cupidは男性主人公として5人の女性と交流する、インストール・登録・課金不要の学園恋愛VNです。',
-      intro: '「Web乙女ゲーム」で検索してきた方へ。Cupidは女性主人公の乙女ゲームではなく、男性主人公として5人の女性キャラクターとの恋を描く作品です。メッセンジャー形式の物語を、リンクひとつで最後まで楽しめます。'
+      ...GUIDES['web-otome']
     },
     {
       slug: 'renai-game-muryo-download-nashi',
@@ -516,10 +494,7 @@ const PAGES = {
     },
     {
       slug: 'sumaho-otome-game-muryo',
-      h1: 'スマホで遊べる無料恋愛ゲーム — アプリ不要・縦画面対応',
-      title: 'スマホ向け無料恋愛ゲーム | アプリ不要・片手操作対応',
-      meta: 'スマホで遊べる無料恋愛ゲーム。Cupidは男性主人公として5人の女性と交流する、アプリ不要・縦画面対応の学園恋愛VNです。',
-      intro: '「スマホで遊べる無料の乙女ゲーム」を探している方へ。Cupidは女性主人公の乙女ゲームではなく、男性主人公と5人の女性キャラクターの恋を描く作品です。縦画面・片手操作に最適化され、アプリを入れずに最後まで楽しめます。'
+      ...GUIDES['sumaho-otome-game-muryo']
     }
   ],
   es: [
@@ -751,51 +726,26 @@ const PAGES = {
     }
   ]
 };
-const CSS = `
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"Noto Sans KR","Noto Sans JP","Noto Sans",sans-serif;line-height:1.65;color:#2a2a3a;background:linear-gradient(180deg,#fff5f8 0%,#fff 40%);min-height:100vh}
-.wrap{max-width:760px;margin:0 auto;padding:32px 20px 80px}
-header{text-align:center;padding:24px 0 8px}
-h1{font-size:28px;line-height:1.3;margin-bottom:16px;color:#c2185b}
-h2{font-size:20px;margin:36px 0 12px;color:#880e4f;border-bottom:2px solid #fce4ec;padding-bottom:6px}
-p{margin-bottom:14px}
-ul{margin:12px 0 18px 0;padding-left:22px}
-li{margin-bottom:8px}
-.intro{font-size:17px;color:#444;background:#fff;border-left:4px solid #ec407a;padding:14px 18px;border-radius:6px;margin:18px 0 8px}
-.cta-box{text-align:center;margin:36px 0;padding:28px 20px;background:linear-gradient(135deg,#ec407a,#ad1457);border-radius:14px;box-shadow:0 8px 24px rgba(236,64,122,.25)}
-.cta{display:inline-block;background:#fff;color:#c2185b;font-weight:700;font-size:18px;padding:14px 32px;border-radius:50px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.12);transition:transform .15s}
-.cta:hover{transform:translateY(-2px)}
-.pick{background:#fff;border:1px solid #f8bbd0;border-radius:10px;padding:16px 18px;margin-bottom:14px}
-.pick h3{font-size:17px;color:#c2185b;margin-bottom:6px}
-.pick p{font-size:14px;color:#555;margin:0}
-.faq{margin-bottom:14px}
-.faq summary{cursor:pointer;font-weight:600;padding:10px 0;color:#444}
-.faq p{padding:6px 0 4px;color:#555;font-size:15px}
-footer{margin-top:48px;padding-top:20px;border-top:1px solid #fce4ec;text-align:center;font-size:13px;color:#888}
-.langs{margin-top:14px;font-size:13px}
-.langs a{color:#ad1457;margin:0 6px;text-decoration:none}
-.langs a:hover{text-decoration:underline}
-.related{margin:22px 0 6px;text-align:center;font-size:13px;color:#777}
-.related a{color:#ad1457;margin:0 7px;text-decoration:none}
-.related a:hover{text-decoration:underline}
-html[lang="zh-CN"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
-@media(max-width:520px){h1{font-size:23px}h2{font-size:18px}.intro{font-size:15px}.cta{font-size:16px;padding:12px 26px}}
-`;
+// Traditional Chinese pages have separate, hand-maintained copy.
+const locales = Object.keys(HOME);
+function localizedPages(lang) {
+  if (lang !== 'zh-tw') return PAGES[lang];
+  return PAGES.zh.map(({ slug, group }) => ({ slug: slug + '-tw', group }));
+}
 
 function escapeHTML(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
 function findPageByGroup(lang, group) {
-  return PAGES[lang].find(p => p.group === group);
+  return localizedPages(lang).find(p => p.group === group);
 }
 
 function getAlternateEntries(lang, page) {
   if (!page.group) {
     return [];
   }
-  return Object.keys(PAGES)
+  return locales
     .map(L => ({ lang: L, page: findPageByGroup(L, page.group) }))
     .filter(entry => entry.page);
 }
@@ -830,7 +780,7 @@ function renderPage(lang, page) {
   const homeUrl = HOME[lang];
   const socialImageAlt = SOCIAL_IMAGE_ALTS[lang] || SOCIAL_IMAGE_ALTS.en;
   const relatedNavLabel = RELATED_NAV_LABELS[lang] || RELATED_NAV_LABELS.en;
-  const faqs = [...c.faqs, ...(page.faqs || [])];
+  const faqs = page.sections ? page.faqs : [...c.faqs, ...(page.faqs || [])];
   const alternateEntries = getAlternateEntries(lang, page);
   const defaultAlternate = getDefaultAlternate(alternateEntries);
 
@@ -842,7 +792,7 @@ function renderPage(lang, page) {
 
   const languageTargets = alternateEntries.length > 1
     ? alternateEntries
-    : Object.keys(PAGES).map(L => ({ lang: L, page: PAGES[L][0] }));
+    : locales.map(L => ({ lang: L, page: localizedPages(L)[0] }));
 
   const otherLangs = languageTargets
     .filter(entry => entry.lang !== lang)
@@ -857,6 +807,7 @@ function renderPage(lang, page) {
   };
   const relatedLinks = PAGES[lang]
     .filter(p => p.slug !== page.slug)
+    .sort((a, b) => page.sections ? Number(!!b.sections) - Number(!!a.sections) : 0)
     .slice(0, 6)
     .map(p => `<a href="${seoPath(p.slug)}">${escapeHTML(p.title.split('|')[0].trim())}</a>`)
     .concat(KEYWORD_GUIDES[lang] ? [`<a href="${seoPath(KEYWORD_GUIDES[lang][0])}">${escapeHTML(KEYWORD_GUIDES[lang][1])}</a>`] : [])
@@ -893,7 +844,7 @@ function renderPage(lang, page) {
         "gamePlatform": ["Web Browser", "Mobile Browser"],
         "applicationCategory": "GameApplication",
         "operatingSystem": "Any",
-        "inLanguage": Object.keys(PAGES).map(langTag),
+        "inLanguage": locales.map(langTag),
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -967,14 +918,18 @@ ${altLinks ? `  ${altLinks}\n` : ''}  <meta name="robots" content="index, follow
   <meta name="twitter:image:alt" content="${socialImageAlt}">
   <link rel="icon" href="/favicon.ico">
   ${renderGoogleAnalytics()}
-  <style>${CSS}</style>
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+  <meta name="theme-color" content="#0d0a0c">
+  <link rel="stylesheet" href="/assets/vendor/pretendard/pretendard-home.css">
+  <link rel="stylesheet" href="/assets/css/seo-guide.css?v=20261223-brand-v1">
 </head>
 <body>
   <div class="wrap">
+    <div class="seo-topbar"><a class="brand" href="${homeUrl}">Cupid</a></div>
     <header>
       <h1>${escapeHTML(page.h1)}</h1>
     </header>
+    <figure class="seo-visual" aria-hidden="true"><img src="/assets/images/background/title_landscape.webp" alt="" loading="eager" decoding="async"></figure>
 
     <p class="intro">${escapeHTML(page.intro)}</p>
 ${page.intentSection ? `
@@ -986,7 +941,9 @@ ${page.intentSection ? `
       <a class="cta" href="${homeUrl}" data-seo-cta="top" onclick="try{localStorage.setItem('cupid:language','${lang}')}catch(e){};window.sendGAEvent('seo_cta_click',{seo_slug:'${page.slug}',cta_placement:'top',link_url:'${siteUrl(homeUrl)}',transport_type:'beacon'})">${escapeHTML(c.cta)}</a>
     </div>
 
-    <h2>${escapeHTML(c.why_title)}</h2>
+${page.sections ? page.sections.map(([heading, body]) =>
+      `    <h2>${escapeHTML(heading)}</h2>\n    <p>${escapeHTML(body)}</p>`
+    ).join('\n\n') : `    <h2>${escapeHTML(c.why_title)}</h2>
     <ul>
       ${c.why.map(w => `<li>${escapeHTML(w)}</li>`).join('\n      ')}
     </ul>
@@ -1004,7 +961,7 @@ ${page.intentSection ? `
     <h2>${escapeHTML(c.how_title)}</h2>
     <ul>
       ${c.how.map(h => `<li>${escapeHTML(h)}</li>`).join('\n      ')}
-    </ul>
+    </ul>`}
 
     <div class="cta-box">
       <a class="cta" href="${homeUrl}" data-seo-cta="bottom" onclick="try{localStorage.setItem('cupid:language','${lang}')}catch(e){};window.sendGAEvent('seo_cta_click',{seo_slug:'${page.slug}',cta_placement:'bottom',link_url:'${siteUrl(homeUrl)}',transport_type:'beacon'})">${escapeHTML(c.cta)}</a>
@@ -1024,18 +981,18 @@ ${page.intentSection ? `
 }
 
 let count = 0;
-const allUrls = [];
+
 for (const lang of Object.keys(PAGES)) {
   for (const page of PAGES[lang]) {
+    if (guidesOnly && !page.sections) continue;
     const html = renderPage(lang, page);
     fs.writeFileSync(path.join(OUT, `${page.slug}.html`), html, 'utf8');
-    allUrls.push({ url: seoUrl(page.slug), lang, slug: page.slug });
     count++;
   }
 }
 console.log(`✓ ${count} SEO pages generated in ${OUT}`);
 
-function renderSitemapUrl(url, altEntries, changefreq, priority) {
+function renderSitemapUrl(url, altEntries, changefreq, priority, lastmod) {
   const defaultEntry = getDefaultAlternate(altEntries);
   const altLinks = altEntries.length > 0
     ? altEntries.map(entry =>
@@ -1045,153 +1002,31 @@ function renderSitemapUrl(url, altEntries, changefreq, priority) {
 
   return `    <url>
         <loc>${url}</loc>
-${altLinks ? `${altLinks}\n` : ''}        <lastmod>${LASTMOD}</lastmod>
+${altLinks ? `${altLinks}\n` : ''}        <lastmod>${lastmod}</lastmod>
         <changefreq>${changefreq}</changefreq>
         <priority>${priority}</priority>
     </url>`;
 }
 
-function renderHomeSitemapUrl(lang, pathname) {
-  const altLinks = Object.keys(HOME).map(L =>
-    `        <xhtml:link rel="alternate" hreflang="${langTag(L)}" href="${siteUrl(HOME[L])}"/>`
-  ).join('\n') + `\n        <xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl('/')}"/>`;
-  const priority = lang === 'ko' ? '1.0' : '0.9';
+// Only replace the landing-page section. Other sections have their own sources and dates.
+const sitemapPath = path.join(OUT, '..', 'sitemap.xml');
+const previous = fs.readFileSync(sitemapPath, 'utf8').replace(/\r\n/g, '\n');
+const startMarker = '<!-- SEO landing pages -->\n';
+const endMarker = '<!-- traffic-pages:start -->';
+const start = previous.indexOf(startMarker);
+const end = previous.indexOf(endMarker);
+if (start < 0 || end < start) throw new Error('Missing sitemap section markers');
 
-  return `    <url>
-        <loc>${siteUrl(pathname)}</loc>
-${altLinks}
-        <lastmod>${LASTMOD}</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>${priority}</priority>
-    </url>`;
+const entries = [];
+for (const lang of locales) {
+  for (const page of localizedPages(lang)) {
+    if (CANONICAL_ALIASES[page.slug]) continue;
+    if (!fs.existsSync(path.join(OUT, page.slug + '.html'))) throw new Error('Missing SEO page ' + page.slug);
+    entries.push(renderSitemapUrl(seoUrl(page.slug), getAlternateEntries(lang, page),
+      'monthly', '0.7', page.lastmod || LASTMOD));
+  }
 }
-
-// sitemap 단편 출력 및 메인 sitemap.xml 갱신
-const sitemapFrag = allUrls.filter(u => !CANONICAL_ALIASES[u.slug]).map(u => {
-  const page = PAGES[u.lang].find(p => p.slug === u.slug);
-  const altEntries = getAlternateEntries(u.lang, page);
-  return renderSitemapUrl(u.url, altEntries, 'monthly', '0.7');
-}).join('\n');
-
-fs.writeFileSync(path.join(OUT, '_sitemap_fragment.xml'), sitemapFrag, 'utf8');
-console.log(`✓ sitemap fragment written to seo/_sitemap_fragment.xml`);
-
-const homeSitemap = Object.entries(HOME)
-  .map(([lang, pathname]) => renderHomeSitemapUrl(lang, pathname))
-  .join('\n');
-
-// Preserve the hand-maintained service-guide / keyword-page block (about-pages) from the existing sitemap.
-const prevSitemapPath = path.join(OUT, '..', 'sitemap.xml');
-const prevSitemap = fs.existsSync(prevSitemapPath) ? fs.readFileSync(prevSitemapPath, 'utf8') : '';
-const aboutBlockMatch = prevSitemap.match(/<!-- about-pages:start -->[\s\S]*?<!-- about-pages:end -->\n?/);
-const aboutBlock = aboutBlockMatch ? aboutBlockMatch[0].replace(/\n?$/, '\n') : '';
-
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${homeSitemap}
-    <!-- SEO landing pages -->
-${sitemapFrag}
-<!-- traffic-pages:start -->
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/visual-novel-beginner-guide</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/multiple-ending-romance-game</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-gameplay-save-guide</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-ending-guide</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-ending-guide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-endings-guide-en"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-jieju-gonglue"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-endings-guide-en"/>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-endings-guide-en</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-ending-guide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-endings-guide-en"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-jieju-gonglue"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-endings-guide-en"/>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-jieju-gonglue</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-ending-guide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-endings-guide-en"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-jieju-gonglue"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-endings-guide-en"/>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-ai-free-talk-guide</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-ai-free-talk-guide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-ziyou-duihua-zhinan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en"/>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-ai-free-talk-guide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-ziyou-duihua-zhinan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en"/>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-ziyou-duihua-zhinan</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-ai-free-talk-guide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-ziyou-duihua-zhinan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-ai-chat-guide-en"/>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-characters</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-characters"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-renwu-jieshao"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-characters"/>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cupid.archerlab.dev/seo/cupid-renwu-jieshao</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://cupid.archerlab.dev/seo/cupid-characters"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cupid.archerlab.dev/seo/cupid-renwu-jieshao"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cupid.archerlab.dev/seo/cupid-characters"/>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<!-- traffic-pages:end -->
-${aboutBlock}</urlset>
-`;
-
-fs.writeFileSync(path.join(OUT, '..', 'sitemap.xml'), sitemap, 'utf8');
-console.log(`✓ sitemap.xml updated`);
+const fragment = entries.join('\n');
+fs.writeFileSync(path.join(OUT, '_sitemap_fragment.xml'), fragment, 'utf8');
+fs.writeFileSync(sitemapPath, previous.slice(0, start + startMarker.length) + fragment + '\n' + previous.slice(end), 'utf8');
+console.log('Updated sitemap with ' + entries.length + ' landing pages');
