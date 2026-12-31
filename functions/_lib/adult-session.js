@@ -63,16 +63,10 @@ export async function isRequestAdultVerified(request) {
 }
 
 const CUPID_ADULT_EXPR_RE = /_(?:climax|ahegao|afterglow|messy_afterglow|oral_service|undressed_shy|begging_lust|entranced|enduring|secret_enduring|dominant_aroused|hungry_lust|submissive_lust|conflicted_pleasure|overwhelmed_pleasure|sensitive_shiver|breathless_kiss|forced_resist|forced_cry)(?:_\d+)?$/i;
-const CUPID_ADULT_EXTRA_IDS = new Set([
-  'background/nurse_home_event1',
-  'background/ending_perfect_nurse',
-]);
 
 export function isCupidAdultAssetId(id) {
   const clean = String(id || '').trim().toLowerCase();
   if (!clean) return false;
-  if (CUPID_ADULT_EXTRA_IDS.has(clean)) return true;
-  if (/bikini/i.test(clean)) return true;
   // The undressed_shy expression is distinct from the undressed outfit.
   if (/^characters\/[a-z]+_(?:(?:date|home)_)?undressed_shy(?:_\d+)?$/i.test(clean)) return false;
   if (/_undressed(?:_|$)/i.test(clean)) return true;

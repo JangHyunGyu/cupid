@@ -26,13 +26,13 @@ test('legacy protected static URLs are denied before CDN lookup while ordinary b
   assert.equal(staticReads, 1);
 });
 
-async function fixture() {
+async function fixture(id = 'characters/dain_entranced') {
   const [sessions, media, unlock, { MEDIA_MANIFEST }] = await Promise.all([
     load('functions/_lib/media-session.js'), load('functions/api/media.js'),
     load('functions/api/gallery/unlocks.js'), load('functions/_lib/media-manifest.js')
   ]);
   const rawKey = randomBytes(32), plain = Buffer.from('test-image-pixels');
-  const id = 'characters/dain_entranced', publicId = 'characters/dain_normal';
+  const publicId = 'characters/dain_normal';
   const original = [MEDIA_MANIFEST[id], MEDIA_MANIFEST[publicId]];
   const hash = createHash('sha256').update(plain).digest('hex');
   const etag = createHash('md5').update(plain).digest('hex');
@@ -524,15 +524,64 @@ test('cupid config.js attaches Authorization Bearer rt1 on search-memory, durabl
   }
 });
 
-test('ordinary expression grants beyond 500 assets still work and do not unlock special CG access', async () => {
+test('ordinary expression grants beyond 500 assets still work', async () => {
   const f = await fixture();
   try {
     for (let i = 0; i < 500; i++) f.grants.add(f.guestId + ':existing-' + i);
-    const special = 'characters/dain_bikini';
-    assert.equal((await f.post([f.id, special])).status, 200);
+    assert.equal((await f.post([f.id])).status, 200);
     assert.equal((await f.serve()).status, 200);
-    const response = await f.serve(f.request(special));
-    assert.equal(response.status, 403);
-    assert.equal((await response.json()).error, 'adult_verification_required');
   } finally { f.restore(); }
+});
+
+test('special CGs require a grant but no separate adult session, including the verified Nurse ending', async () => {
+  for (const id of ['characters/dain_bikini', 'characters/nurse_bikini', 'background/nurse_home_event1', 'background/ending_perfect_nurse']) {
+    const f = await fixture(id);
+    try {
+      assert.equal((await f.serve()).status, 403, id);
+      if (id === 'background/ending_perfect_nurse') {
+        assert.equal((await f.post([id])).status, 403);
+        const proof = { Authorization: 'Bearer rt1.test.proof', 'X-Cupid-Device': 'cupid_dev1_abc123' };
+        f.env.CUPID_UNLOCK_VERIFY_FETCH = async () => Response.json({ ok: true, eligible: ['Nurse'] });
+        assert.equal((await f.post([id], proof)).status, 200);
+      } else {
+        assert.equal((await f.post([id])).status, 200);
+      }
+      const image = await f.serve();
+      assert.equal(image.status, 200, id);
+      assert.deepEqual(Buffer.from(await image.arrayBuffer()), f.plain);
+    } finally { f.restore(); }
+  }
+});
+
+test('guest gallery shows special CGs and keeps progress requirements', () => {
+  const vm = require('node:vm');
+  const buttons = {};
+  const sandbox = { window: {}, document: { getElementById: () => buttons } };
+  for (const script of ['gallery-data', 'gallery-progress', 'gallery-ui-character', 'gallery-ui-cg']) {
+    vm.runInNewContext(require('node:fs').readFileSync(path.join(root, 'assets/js/' + script + '.js'), 'utf8'), sandbox);
+  }
+  const { GalleryProgress, GalleryData, CharacterRenderer, CGRenderer } = sandbox.window;
+  const progress = Object.create(GalleryProgress.prototype);
+  const ui = { lang: 'ko', progress };
+  const characters = new CharacterRenderer(ui);
+  for (const id of ['seyoun', 'yuna', 'dain', 'teacher', 'nurse']) {
+    const char = GalleryData.getCharacter('ko', id);
+    const threshold = ['teacher', 'nurse'].includes(id) ? 80 : 100;
+    for (const [score, talks, available] of [[threshold - 1, 30, false], [threshold, 29, false], [threshold, 30, true]]) {
+      progress.getAffinity = () => score;
+      progress.getFreeTalkCount = () => talks;
+      characters._renderExpressionButtons(char);
+      assert.equal(buttons.innerHTML.includes('data-expr="bikini"'), available, id);
+      assert.equal(buttons.innerHTML.includes('locked special'), !available, id);
+    }
+  }
+  const cg = new CGRenderer(ui);
+  cg.gridEl = {};
+  for (const unlocked of [false, true]) {
+    progress.isUnlocked = () => unlocked;
+    cg.render();
+    assert.ok(cg.gridEl.innerHTML.includes('data-cg-id="ending_perfect_nurse"'));
+    assert.equal(cg.gridEl.innerHTML.includes('data-cupid-asset="assets/images/background/ending_perfect_nurse.png"'), unlocked);
+    assert.equal(cg.gridEl.innerHTML.includes('data-cg-id="nurse_home_event1"'), false);
+  }
 });

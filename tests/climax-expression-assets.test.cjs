@@ -136,9 +136,10 @@ test('every gallery expression is selectable even at negative affinity, with sep
         list.forEach((code, i) => {
             const asset = 'characters/' + id + '_' + code;
             assert.equal(progress.isExpressionUnlocked(id, i, list.length, code), code !== 'bikini', asset);
-            assert.equal(isCupidAdultAssetId(asset), code === 'bikini', asset);
+            assert.equal(isCupidAdultAssetId(asset), false, asset);
         });
     }
-    assert.equal(isCupidAdultAssetId('background/nurse_home_event1'), true);
+    assert.equal(isCupidAdultAssetId('background/nurse_home_event1'), false);
+    assert.equal(isCupidAdultAssetId('background/ending_perfect_nurse'), false);
     assert.equal(isCupidAdultAssetId('characters/dain_undressed_normal'), true);
 });

@@ -71,9 +71,7 @@ class CharacterRenderer {
     }
 
     _visibleExpressions(char) {
-        const list = char && Array.isArray(char.expressions) ? char.expressions : [];
-        if (this._isAdultVerified()) return list;
-        return list.filter(expr => String(expr || '').toLowerCase() !== 'bikini');
+        return char && Array.isArray(char.expressions) ? char.expressions : [];
     }
 
     /**
