@@ -508,7 +508,7 @@ for (const lang of languages) {
         assert(!systemPrompt.includes('[Example Dialogue]'), `[${lang}/${char}] main prompt still injects voice examples`);
         assert(systemPrompt.includes('JSON only:')
             && systemPrompt.includes('"segments":[{"type":"dialogue"')
-            && systemPrompt.includes('Types: narration/dialogue.'),
+            && systemPrompt.includes('Types: narration/dialogue/scene.'),
             `[${lang}/${char}] main prompt changed the structural output contract`);
         assert(systemPrompt.includes('"forcedSexualViolation":"none"')
             && systemPrompt.includes('"rape"(nonconsensual penetration)')
@@ -720,7 +720,7 @@ for (const lang of languages) {
         assert(!systemPrompt.includes('undefined'), `[${lang}/${char}] gallery prompt contains undefined`);
         assert(systemPrompt.includes('JSON only:')
             && systemPrompt.includes('"segments":[{"type":"dialogue"')
-            && systemPrompt.includes('Types: narration/dialogue.'),
+            && systemPrompt.includes('Types: narration/dialogue/scene.'),
             `[${lang}/${char}] gallery prompt changed the structural output contract`);
         assert(!systemPrompt.includes('forcedSexualViolation'),
             `[${lang}/${char}] main-scenario violation routing leaked into gallery free talk`);

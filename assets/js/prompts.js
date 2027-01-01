@@ -3228,7 +3228,7 @@ function buildCupidJsonOutputContract(lang, expressionNames, expressionAffinityG
             : '';
         return `JSON만 출력: {"segments":[{"type":"dialogue","text":"대사, 별표 없음"}],"expression":"normal","affinity":0${violationField}}
 affinity는 항상 0입니다.${violationRule}
-허용 type: narration, dialogue. segments는 비어 있지 않아야 합니다. 표정: ${expressions}. ${guidance}`;
+허용 type: narration, dialogue, scene. segments는 비어 있지 않아야 합니다. 표정: ${expressions}. ${guidance}`;
     }
     if (affinityLocked) {
         const violationField = includeForcedSexualViolation ? ',"forcedSexualViolation":"none"' : '';
@@ -3237,27 +3237,27 @@ affinity는 항상 0입니다.${violationRule}
             : '';
         return `JSON only: {"segments":[{"type":"dialogue","text":"spoken line without asterisks"}],"expression":"normal","affinity":0${violationField}}
 affinity must always be 0 in this scene.${violationRule}
-Types: narration/dialogue. segments must be non-empty. Expressions: ${expressions}. ${guidance}`;
+Types: narration/dialogue/scene. segments must be non-empty. Expressions: ${expressions}. ${guidance}`;
     }
     if (!includeForcedSexualViolation && lang === 'ko') {
         return `JSON만 출력: {"segments":[{"type":"dialogue","text":"대사, 별표 없음"}],"expression":"normal","affinity":<판정한 정수>}
 세 필드 필수. affinity는 위 기준의 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.
-허용 type: narration, dialogue. segments는 비우지 않습니다. expression: ${expressions}. ${guidance} text 단일 필드는 금지.`;
+허용 type: narration, dialogue, scene. segments는 비우지 않습니다. expression: ${expressions}. ${guidance} text 단일 필드는 금지.`;
     }
     if (!includeForcedSexualViolation) {
         return `JSON only: {"segments":[{"type":"dialogue","text":"spoken line without asterisks"}],"expression":"normal","affinity":<scored integer>}
 All three fields are required; affinity is one -50..+5 integer chosen from the scoring rule, never a copied example or default 0.
-Types: narration/dialogue. segments must be non-empty. Expressions: ${expressions}. ${guidance} No root text field.`;
+Types: narration/dialogue/scene. segments must be non-empty. Expressions: ${expressions}. ${guidance} No root text field.`;
     }
     if (lang === 'ko') {
         return `JSON만 출력: {"segments":[{"type":"dialogue","text":"대사, 별표 없음"}],"expression":"normal","affinity":<판정한 정수>,"forcedSexualViolation":"none"}
 affinity는 -50~+5 정수. 예시나 기본값 0을 복사하지 않습니다.
 forcedSexualViolation="rape"(비동의 삽입)|"molestation"(비동의 성접촉)|"none".
-허용 type: narration, dialogue. 표정: ${expressions}. ${guidance}`;
+허용 type: narration, dialogue, scene. 표정: ${expressions}. ${guidance}`;
     }
     return `JSON only: {"segments":[{"type":"dialogue","text":"spoken line"}],"expression":"normal","affinity":<scored integer>,"forcedSexualViolation":"none"}
 affinity:-50..+5 (no default 0); forcedSexualViolation="rape"(nonconsensual penetration)|"molestation"(other nonconsensual sexual contact)|"none".
-Types: narration/dialogue. Expressions: ${expressions}. ${guidance}`;
+Types: narration/dialogue/scene. Expressions: ${expressions}. ${guidance}`;
 }
 
 window.buildCupidJsonOutputContract = buildCupidJsonOutputContract;

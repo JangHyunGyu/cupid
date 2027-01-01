@@ -105,9 +105,9 @@ test('collection fallback keeps every streamed narration and dialogue segment af
 
     assert.deepEqual(completedSegments, [
         'narration:The hallway lights dim.',
-        'narration:Rain taps against the glass.',
+        'scene:Rain taps against the glass.',
         'dialogue:Stay close.',
-        'narration:The door opens slowly.',
+        'scene:The door opens slowly.',
         'dialogue:We should move.'
     ]);
     assert.deepEqual(completedSegments, previewSegments);

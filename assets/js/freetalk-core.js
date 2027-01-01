@@ -1034,14 +1034,14 @@
                         const type = String(((segment === null || segment === void 0 ? void 0 : segment.type)) || '').trim().toLowerCase();
                         return {
                             ...segment,
-                            type: ['narration', 'scene', 'action'].includes(type) ? 'narration' : 'dialogue'
+                            type: type === 'scene' ? 'scene' : ['narration', 'action'].includes(type) ? 'narration' : 'dialogue'
                         };
                     });
                 }
                 const text = String(normalized.text || '').trim();
                 if (!text) return [];
                 const explicitType = String(normalized.type || '').trim().toLowerCase();
-                const type = ['narration', 'scene', 'action'].includes(explicitType)
+                const type = explicitType === 'scene' ? 'scene' : ['narration', 'action'].includes(explicitType)
                     ? 'narration'
                     : 'dialogue';
                 return [{ type, text }];
@@ -1059,7 +1059,7 @@
             ['sceneNarration', 'narration'],
             ['narration', 'narration'],
             ['action', 'narration'],
-            ['scene', 'narration'],
+            ['scene', 'scene'],
             ['dialogue', 'dialogue'],
             ['speech', 'dialogue'],
         ]) {
@@ -1086,7 +1086,7 @@
                         const type = String(((segment === null || segment === void 0 ? void 0 : segment.type)) || '').trim().toLowerCase();
                         return {
                             ...segment,
-                            type: ['narration', 'scene', 'action'].includes(type) ? 'narration' : 'dialogue'
+                            type: type === 'scene' ? 'scene' : ['narration', 'action'].includes(type) ? 'narration' : 'dialogue'
                         };
                     }));
                     continue;
@@ -1095,7 +1095,7 @@
                 if (!text) continue;
                 const explicitType = String(normalized.type || '').trim().toLowerCase();
                 collectionSegments.push({
-                    type: ['narration', 'scene', 'action'].includes(explicitType) ? 'narration' : 'dialogue',
+                    type: explicitType === 'scene' ? 'scene' : ['narration', 'action'].includes(explicitType) ? 'narration' : 'dialogue',
                     text
                 });
             }
@@ -1810,6 +1810,7 @@ Latest user: """${excerpt}"""
     }
 
     function inferStreamingSegmentType(source, keyStart, key, valueEnd) {
+        if (key === 'scene') return 'scene';
         if (key === 'narration' || key === 'sceneNarration') return 'narration';
         if (key === 'dialogue') return 'dialogue';
         const objectStart = Math.max(source.lastIndexOf('{', keyStart), source.lastIndexOf('[', keyStart));
@@ -1817,13 +1818,13 @@ Latest user: """${excerpt}"""
         const prefixType = /"type"\s*:\s*"([^"\\]*(?:\\.[^"\\]*)*)"/.exec(prefix);
         if (prefixType) {
             const type = decodePartialJsonString(prefixType[1], true).toLowerCase();
-            return ['narration', 'scene', 'action'].includes(type) ? 'narration' : 'dialogue';
+            return type === 'scene' ? 'scene' : ['narration', 'action'].includes(type) ? 'narration' : 'dialogue';
         }
         const suffix = source.slice(valueEnd, Math.min(source.length, valueEnd + 180));
         const suffixType = /"type"\s*:\s*"([^"\\]*(?:\\.[^"\\]*)*)"/.exec(suffix);
         if (suffixType) {
             const type = decodePartialJsonString(suffixType[1], true).toLowerCase();
-            return ['narration', 'scene', 'action'].includes(type) ? 'narration' : 'dialogue';
+            return type === 'scene' ? 'scene' : ['narration', 'action'].includes(type) ? 'narration' : 'dialogue';
         }
         return 'dialogue';
     }
@@ -1831,7 +1832,7 @@ Latest user: """${excerpt}"""
     function extractStreamingSegmentsPreview(rawText) {
         const source = String(rawText || '');
         if (!source) return { text: '', segments: [] };
-        const visibleKeys = new Set(['text', 'dialogue', 'narration', 'sceneNarration']);
+        const visibleKeys = new Set(['text', 'dialogue', 'narration', 'scene', 'sceneNarration']);
         const segments = [];
         const keyPattern = /"([^"\\]*(?:\\.[^"\\]*)*)"\s*:\s*"/g;
         let match;
@@ -2559,7 +2560,7 @@ function makeAiDisplayCompletion(raw, payload = {}, options = {}) {
             if (visible.length > 0) remaining = Math.max(0, remaining - 2);
             if (remaining <= 0) break;
             const text = characters.slice(0, remaining).join('');
-            if (text) visible.push({ type: ((segment === null || segment === void 0 ? void 0 : segment.type)) === 'narration' ? 'narration' : 'dialogue', text });
+            if (text) visible.push({ type: segment && ['scene', 'narration'].includes(segment.type) ? segment.type : 'dialogue', text });
             remaining -= characters.length;
             if (remaining <= 0) break;
         }

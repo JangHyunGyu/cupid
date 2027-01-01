@@ -6,8 +6,8 @@ const { test, expect } = require('@playwright/test');
 const { installAffinitySeeder } = require('./helpers/affinity-seed.cjs');
 
 const CASES = {
-    ko: { input: '오늘 수업 많이 힘들었지? 매점에서 네가 좋아하는 우유 사 왔어.', reply: '어? 고마워. 마침 목말랐는데, 이거 어떻게 알았어?' },
-    en: { input: 'Long morning, huh? I grabbed you the milk you like from the shop.', reply: 'Oh, thank you. I was thirsty, actually. How did you know?' }
+    ko: { impact: '민수의 손등에 우유가 튄다.', input: '오늘 수업 많이 힘들었지? 매점에서 네가 좋아하는 우유 사 왔어.', reply: '어? 고마워. 마침 목말랐는데, 이거 어떻게 알았어?' },
+    en: { impact: 'Milk splashes onto Sam’s hand.', input: 'Long morning, huh? I grabbed you the milk you like from the shop.', reply: 'Oh, thank you. I was thirsty, actually. How did you know?' }
 };
 
 for (const sample of [
@@ -71,7 +71,7 @@ for (const [lang, sample] of Object.entries(CASES)) {
             const pathname = new URL(request.url()).pathname;
             if (body.requestType === 'character') {
                 aiRequests.push(body);
-                const content = { segments: [{ type: 'dialogue', text: sample.reply }], expression: 'neutral', affinity: 2, affinityEvaluation: { status: 'evaluated' }, forcedSexualViolation: 'none' };
+                const content = { segments: [{ type: 'dialogue', text: sample.reply }, { type: 'scene', text: sample.impact }], expression: 'neutral', affinity: 2, affinityEvaluation: { status: 'evaluated' }, forcedSexualViolation: 'none' };
                 const payload = { ...(body.turnId && { turnId: body.turnId }), model: 'google/gemma-4-31b-it', provider: 'openrouter',
                     logIds: { user: `cupid-api:${body.turnId}:user`, assistant: `cupid-api:${body.turnId}:assistant:Seoyeon` },
                     choices: [{ message: { content: JSON.stringify(content) } }] };
@@ -120,6 +120,10 @@ for (const [lang, sample] of Object.entries(CASES)) {
         expect(after.turns).toBe(before.turns + 1);
         expect(after.input).toBe('');
         expect(after.lastAssistant).toContain(sample.reply);
+        expect(after.lastAssistant).toContain(sample.impact);
+        expect(after.shown.split(sample.impact)).toHaveLength(2);
+        expect(after.shown.split(sample.impact)[0].trimEnd()).toMatch(/[?]$/);
+        expect(after.shown.split(sample.impact)[0]).toMatch(/\n\s*$/);
         // The dialogue box paces sentences onto separate lines, so compare without whitespace.
         expect(after.shown.replace(/\s+/g, '')).toContain(sample.reply.replace(/\s+/g, ''));
         expect(after.affinity).toBe(before.affinity + 2);

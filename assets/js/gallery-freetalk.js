@@ -1869,7 +1869,7 @@ window.saveCupidChatLog({
 
     /**
      * AI가 반환한 segments 배열을 표준 포맷으로 정규화
-     * 허용 type: 'narration' | 'dialogue'
+     * 허용 type: 'narration' | 'dialogue' | 'scene'
      * @private
      */
     _normalizeSegments(raw) {
@@ -1882,12 +1882,12 @@ window.saveCupidChatLog({
             );
             if (!text) continue;
             let type = (typeof seg.type === 'string') ? seg.type.toLowerCase() : '';
-            if (type === 'action' || type === 'narrate' || type === 'narrator' || type === 'desc' || type === 'description' || type === 'scene') {
+            if (type === 'action' || type === 'narrate' || type === 'narrator' || type === 'desc' || type === 'description') {
                 type = 'narration';
             } else if (type === 'speech' || type === 'line' || type === 'text' || type === 'talk') {
                 type = 'dialogue';
             }
-            if (type !== 'narration' && type !== 'dialogue') {
+            if (type !== 'narration' && type !== 'dialogue' && type !== 'scene') {
                 const endsWithSpeech = /[.?!…][\s]*$/.test(text) && /[야어네지어!?~"']\s*$/.test(text);
                 type = endsWithSpeech ? 'dialogue' : 'narration';
             }
@@ -1926,7 +1926,7 @@ window.saveCupidChatLog({
         return segments.map(s => {
             if (!s || !s.text) return '';
             const text = this._sanitizeVisibleArtifacts(this._sanitizePlayerPlaceholders(s.text));
-            return s.type === 'narration' ? `*${text}*` : text;
+            return s.type === 'narration' || s.type === 'scene' ? `*${text}*` : text;
         }).filter(Boolean).join(' ');
     }
 
@@ -1953,7 +1953,7 @@ window.saveCupidChatLog({
         const html = Array.isArray(resolvedSegments) && resolvedSegments.length > 0
             ? resolvedSegments.map(seg => {
                 if (!seg || !seg.text) return '';
-                const type = seg.type === 'narration' ? 'action' : 'text';
+                const type = seg.type === 'narration' || seg.type === 'scene' ? 'action' : 'text';
                 const formatted = this._zetaFormatText(seg.text, type === 'action');
                 const escaped = String(formatted)
                     .replace(/&/g, '&amp;')
@@ -2012,12 +2012,13 @@ window.saveCupidChatLog({
         const html = Array.isArray(resolvedSegments) && resolvedSegments.length > 0
             ? resolvedSegments.map(segment => {
                 if (!((segment === null || segment === void 0 ? void 0 : segment.text))) return '';
-                const isAction = segment.type === 'narration';
+                const isAction = segment.type === 'narration' || segment.type === 'scene';
                 const formatted = this._zetaFormatText(segment.text, isAction);
                 const escaped = String(formatted)
                     .replace(/&/g, '&amp;')
                     .replace(/</g, '&lt;')
                     .replace(/>/g, '&gt;');
+                if (segment.type === 'scene') return '<div class="gft-action gft-scene">' + escaped + '</div>';
                 return `<span class="${isAction ? 'gft-action' : 'gft-text'}">${escaped}</span>`;
             }).filter(Boolean).join(' ')
             : this._formatAction(resolvedText);
@@ -2085,16 +2086,17 @@ window.saveCupidChatLog({
         // 제타식 줄바꿈 적용 (마침표 단위)
         const segments = Array.isArray(structuredSegments) && structuredSegments.length > 0
             ? structuredSegments.map(s => ({
-                type: s.type === 'narration' ? 'action' : 'text',
-                content: this._zetaFormatText(s.text || '', s.type === 'narration') + ' '
+                type: s.type === 'scene' ? 'scene' : s.type === 'narration' ? 'action' : 'text',
+                content: this._zetaFormatText(s.text || '', s.type === 'narration' || s.type === 'scene') + ' '
             })).filter(s => s.content.trim())
             : this._parseSegments(text).map(s => ({ ...s, content: this._zetaFormatText(s.content, s.type === 'action') + ' ' }));
         const speed = 50; // ms per character (게임과 동일)
 
         // 각 세그먼트별 DOM 요소를 미리 생성 (지문은 처음부터 포맷 적용)
         const elements = segments.map(seg => {
-            const el = document.createElement('span');
-            if (seg.type === 'action') el.className = 'gft-action';
+            const el = document.createElement(seg.type === 'scene' ? 'div' : 'span');
+            if (seg.type === 'scene') el.className = 'gft-action gft-scene';
+            else if (seg.type === 'action') el.className = 'gft-action';
             else el.className = 'gft-text';
             msgEl.appendChild(el);
             return el;

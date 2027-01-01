@@ -374,7 +374,7 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
     }
 
     /**
-     * 구조화된 narration/dialogue segments를 기존 대사창 렌더러가 이해하는 형태로 변환합니다.
+     * 구조화된 narration/dialogue/scene segments를 기존 대사창 렌더러가 이해하는 형태로 변환합니다.
      * @private
      */
     _segmentsToInlineText(segments, charName) {
@@ -382,9 +382,10 @@ String((((__oc2 = img.dataset) === null || __oc2 === void 0 ? void 0 : __oc2.raw
         return segments.map(seg => {
             if (!seg || !seg.text) return '';
             // 모델이 지문 안에 섞어 보낸 '*'가 바깥 *...* 표시와 엉키지 않게 걷어낸다.
-            const text = this._zetaFormatText(this.processPlaceholders(String(seg.text).replace(/\*/g, ''), charName), seg.type === 'narration');
+            const isProse = seg.type === 'narration' || seg.type === 'scene';
+            const text = this._zetaFormatText(this.processPlaceholders(String(seg.text).replace(/\*/g, ''), charName), isProse);
             if (!text) return '';
-            return seg.type === 'narration' ? `*${text}*` : text;
+            return isProse ? `*${text}*` : text;
         }).filter(Boolean).join('\n');
     }
 

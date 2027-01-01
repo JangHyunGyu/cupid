@@ -1911,7 +1911,7 @@ try {
     if (!galleryRuntimeContent.includes(ownershipKo)) {
         errors.push('[FREETALK_CANON] 갤러리 사용자 신체 소유 주체 규칙 누락');
     }
-    const structuralOutputKo = '허용 type: narration, dialogue.';
+    const structuralOutputKo = '허용 type: narration, dialogue, scene.';
     if (!promptsContent.includes(structuralOutputKo)
         || !promptsContent.includes('function buildCupidJsonOutputContract(')
         || !promptsContent.includes('const jsonOutputContract = buildCupidJsonOutputContract(')

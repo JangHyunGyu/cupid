@@ -3778,7 +3778,7 @@ window.saveCupidGroupChatLog({
 
     /**
      * AI가 반환한 segments 배열을 표준 포맷으로 정규화
-     * 허용 type: 'narration' | 'dialogue'
+     * 허용 type: 'narration' | 'dialogue' | 'scene'
      */
     normalizeSegments(raw) {
         if (!Array.isArray(raw)) return null;
@@ -3789,12 +3789,12 @@ window.saveCupidGroupChatLog({
             const text = this._sanitizePlayerPlaceholders(typeof seg.text === 'string' ? seg.text.replace(/\*/g, '').trim() : '');
             if (!text) continue;
             let type = (typeof seg.type === 'string') ? seg.type.toLowerCase() : '';
-            if (type === 'action' || type === 'narrate' || type === 'narrator' || type === 'desc' || type === 'description' || type === 'scene') {
+            if (type === 'action' || type === 'narrate' || type === 'narrator' || type === 'desc' || type === 'description') {
                 type = 'narration';
             } else if (type === 'speech' || type === 'line' || type === 'text' || type === 'talk') {
                 type = 'dialogue';
             }
-            if (type !== 'narration' && type !== 'dialogue') {
+            if (type !== 'narration' && type !== 'dialogue' && type !== 'scene') {
                 const endsWithSpeech = /[.?!…][\s]*$/.test(text) && /[야어네지어!?~"']\s*$/.test(text);
                 type = endsWithSpeech ? 'dialogue' : 'narration';
             }
@@ -3812,7 +3812,7 @@ window.saveCupidGroupChatLog({
         return segments.map(s => {
             if (!s || !s.text) return '';
             const text = this._sanitizePlayerPlaceholders(s.text);
-            return s.type === 'narration' ? `*${text}*` : text;
+            return s.type === 'narration' || s.type === 'scene' ? `*${text}*` : text;
         }).filter(Boolean).join(' ');
     }
 

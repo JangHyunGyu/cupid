@@ -165,7 +165,7 @@ function assertCommonKoreanPrompt(prompt, label) {
     }
     assert(!LEGACY_META_LABELS.test(prompt), `${label} still contains a legacy English meta label`);
     assert(prompt.includes('JSON만 출력:'), `${label} is missing the Korean JSON-only label`);
-    assert(prompt.includes('허용 type: narration, dialogue.'), `${label} changed the type contract`);
+    assert(prompt.includes('허용 type: narration, dialogue, scene.'), `${label} changed the type contract`);
     assert(prompt.includes('"segments"'), `${label} changed the segments schema`);
     assert(prompt.includes('"type":"dialogue"'), `${label} changed the dialogue enum`);
     assert(!prompt.includes('대사만으로 자연스러우면 dialogue 하나면 충분하며'),
