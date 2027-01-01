@@ -88,6 +88,22 @@ test('group streaming preview stays inside the first speaker object', () => {
     assert.doesNotMatch(preview.text, /두 번째/);
 });
 
+test('scene cues keep their position in silent and spoken replies during streaming and completion', () => {
+    const scene = { type: 'scene', text: 'The lights flicker.' };
+    const end = { type: 'scene', text: 'A door opens.' };
+    const action = { type: 'narration', text: 'She looks up.' };
+    const line = { type: 'dialogue', text: 'Wait.' };
+    for (const segments of [[scene, action, end], [line, scene, action, { type: 'dialogue', text: 'Come in.' }]]) {
+        for (const payload of [{ segments }, { conversations: [{ name: 'Dain', segments }] }]) {
+            const preview = core.extractStreamingSegmentsPreview(JSON.stringify(payload));
+            const final = core.normalizeCupidResponsePayload(payload);
+            for (const result of [preview, final.conversations?.[0] || final]) {
+                assert.deepEqual(Array.from(result.segments, ({ type, text }) => ({ type, text })), segments);
+            }
+        }
+    }
+});
+
 test('collection fallback keeps every streamed narration and dialogue segment after completion', () => {
     const payload = {
         sceneNarration: 'The hallway lights dim.',

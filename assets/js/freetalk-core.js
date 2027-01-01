@@ -1982,6 +1982,21 @@ async function readAiReplyPrefix(response) { var __oc8, __oc9, __oc10;
     }
     return { text, interrupted, error };
 }
+function isEnvironmentTurn(meta) {
+    const speaker = meta.roomScope && Array.isArray(meta.responseSpeakers)
+        && meta.responseSpeakers.length === 1 && meta.responseSpeakers[0];
+    return Boolean(speaker && (speaker.key === 'scene' || speaker.id === 'scene' || speaker.name === 'Environment'));
+}
+
+function hasCharacterResponse(reply, meta, valid) {
+    const hasReaction = item => item && Array.isArray(item.segments) && item.segments.some(segment =>
+        segment && typeof segment.text === 'string' && segment.text.trim() && valid(segment));
+    const group = reply && Array.isArray(reply.conversations) ? reply.conversations : [];
+    if (meta.appType === 'cupid' && meta.chatMode === 'group' && group.length) return group.every(hasReaction);
+    return hasReaction(reply) || group.some(hasReaction)
+        || (reply && Array.isArray(reply.sceneMessages) && reply.sceneMessages.some(hasReaction));
+}
+
 function buildAiDisplayFallback(raw, options = {}) { var __oc12, __oc13, __oc14, __oc15, __oc18, __oc19, __oc20, __oc21, __oc22;
     const source = String(raw || '').replace(/^\s*```(?:json)?\s*/i, '').replace(/\s*```\s*$/, '').trim().slice(0, 262144);
     const cut = new Set();
@@ -2095,7 +2110,7 @@ function buildAiDisplayFallback(raw, options = {}) { var __oc12, __oc13, __oc14,
         });
         for (const key of ['text', 'response', 'message', 'content', 'reply', 'dialogue', 'narration', 'speech']) {
             const text = displayText(item[key], [...path, key]);
-            if (text) return [{ type: key === 'narration' ? 'narration' : 'dialogue', text }];
+            if (text) return [{ type: item.type === 'scene' ? 'scene' : (key === 'narration' ? 'narration' : 'dialogue'), text }];
         }
         return [];
     };
@@ -2133,8 +2148,17 @@ String(((s === null || s === void 0 ? void 0 : s.key)) || ((s === null || s === 
         const text = displayText(source, [], true);
         if (text) result.segments = [{ type: 'dialogue', text }];
     }
-    const visible = ((((__oc19 = result.segments) === null || __oc19 === void 0 ? void 0 : __oc19.length)) || 0) + ((((__oc20 = result.sceneMessages) === null || __oc20 === void 0 ? void 0 : __oc20.length)) || 0) + ((((__oc21 = result.conversations) === null || __oc21 === void 0 ? void 0 : __oc21.length)) || 0) + (result.sceneNarration ? 1 : 0);
-    if (!visible) {
+    // A cut stream may contain only its opening cue. Do not let the
+    // group wrapper turn that cue into a character's narration.
+    const visible = (result.segments || []).length || (result.sceneMessages || []).length
+        || (result.conversations || []).length || result.sceneNarration;
+    const needsReaction = ['harem', 'cupid', 'chatbot'].includes(options.appType)
+        && !options.roomMemoryExtraction && !isEnvironmentTurn(options);
+    if (!visible || (needsReaction && !hasCharacterResponse(result, options, segment => segment.type !== 'scene'))) {
+        delete result.sceneNarration;
+        delete result.sceneMessages;
+        delete result.conversations;
+        result.displayFallback.partial = false;
         result.displayFallback.empty = true;
         result.segments = [{ type: 'dialogue', text: '...' }];
     }
