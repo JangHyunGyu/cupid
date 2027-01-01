@@ -36,6 +36,7 @@ const ALLOWED_BODY_KEYS = [
   'expressionDecision',
   'affinityDecision',
   'previousExpressions',
+  'previousExpressionVariants',
   'responseStreaming',
   'responsePresentation',
   'outputLanguage',

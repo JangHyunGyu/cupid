@@ -341,6 +341,41 @@ test('Cupid Pages proxy forwards the roleplay contract without browser cookies',
         assert.equal(groupRes.status, 200);
         assert.equal(JSON.parse(upstreamCall.init.body).max_tokens, 1800);
         assert.equal(await groupRes.text(), 'streamed response');
+
+        // Exercise the fields added by the shared client *after* the scene builds its request.
+        const window = {};
+        require('node:vm').runInNewContext(
+            fs.readFileSync(path.join(__dirname, '../assets/js/freetalk-core.js'), 'utf8'),
+            { window, AbortController, TextDecoder, setTimeout, clearTimeout }
+        );
+        const reply = JSON.stringify({ segments: [{ type: 'dialogue', text: 'Hello.' }] });
+        globalThis.fetch = async (_url, init) => {
+            upstreamCall = init;
+            return Response.json({ choices: [{ message: { content: reply } }] });
+        };
+        for (const chatMode of ['single', 'group']) {
+            if (chatMode === 'group') {
+                window.CupidExpressionState = { Dain: 'smile' };
+                window.CupidPortraitState = { Dain: { expression: 'smile', id: '02' } };
+            }
+            const result = await window.CupidFreeTalkCore.requestChatCompletion(
+                'https://cupid.archerlab.dev/api/ai',
+                stream => ({
+                    method: 'POST',
+                    headers: { Cookie: sessionCookie, Origin: 'https://cupid.archerlab.dev', 'x-cache-key': 'cupid:ctx:test' },
+                    body: JSON.stringify({ messages: [{ role: 'user', content: 'Hi' }], chatMode, stream, roleplaySurface: 'game' })
+                }),
+                { fetchImpl: async (url, init) => {
+                    const res = await aiModule.onRequestPost({ env, request: new Request(url, init) });
+                    assert.equal(res.status, 200);
+                    assert.equal(upstreamCall.body, init.body);
+                    assert.equal(upstreamCall.headers.get('x-cache-key'), 'cupid:ctx:test');
+                    assert.deepEqual(JSON.parse(init.body).previousExpressionVariants, chatMode === 'group' ? { Dain: '02' } : {});
+                    return res;
+                } }
+            );
+            assert.equal(result.choices[0].message.content, reply);
+        }
     } finally {
         globalThis.fetch = originalFetch;
     }
