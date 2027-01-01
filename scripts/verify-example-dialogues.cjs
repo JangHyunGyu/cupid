@@ -47,7 +47,16 @@ const runtime = new Function(
     'return { getFreeTalkVoiceExampleList };'
 )();
 
+const fallback = new Function(
+    'var window = {};\n' +
+    prompts + '\n' +
+    'return { getFreeTalkVoiceExampleList };'
+)();
+
 for (const id of expectedCharacters) {
+    if (JSON.stringify(fallback.getFreeTalkVoiceExampleList('ko', id, id)) !== JSON.stringify(dialogues[id])) {
+        fail('fallback ko examples differ for ' + id);
+    }
     const actual = runtime.getFreeTalkVoiceExampleList('ko', id, id);
     if (JSON.stringify(actual) !== JSON.stringify(dialogues[id])) {
         fail('runtime ko examples differ for ' + id);
