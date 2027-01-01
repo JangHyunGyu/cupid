@@ -125,16 +125,15 @@ const adultVocalizationSignals = {
 ,
     'zh-tw': '[戀愛場景中的聲音與呼吸]'
 };
-const detailedAdultNarrationSignals = {
-    en: 'Keep every scene strictly within a 15+ romance rating',
-    es: 'Mantén toda escena estrictamente en un nivel romántico 15+',
-    ja: 'すべての場面を15+ロマンスの範囲内に厳格に保ちます',
-    fr: 'Gardez chaque scène strictement dans un cadre romantique 15+',
-    de: 'Halte jede Szene strikt im 15+-Romanzerahmen',
-    pt: 'Mantenha toda cena estritamente no limite romântico 15+',
-    zh: '所有场景严格保持在15+恋爱尺度内'
-,
-    'zh-tw': '所有場景嚴格保持在15+戀愛尺度內'
+const cameraSignals = {
+    "en": "Use third person for all narration; second person belongs only in spoken dialogue.",
+    "es": "Usa tercera persona en narration y segunda persona solo en dialogue.",
+    "ja": "narration は三人称、二人称は実際の dialogue だけに置きます。",
+    "fr": "Employez la troisième personne en narration et la deuxième seulement en dialogue.",
+    "de": "narration steht in der dritten Person; zweite Person nur in dialogue.",
+    "zh": "narration一律用第三人称，第二人称只出现在实际的dialogue里。",
+    "zh-tw": "narration一律用第三人稱，第二人稱只出現在實際的dialogue裡。",
+    "pt": "Use terceira pessoa em narration e segunda só em dialogue."
 };
 const emotionalRangeSignals = {
     en: '[Emotional Range and Aftermath]',
@@ -518,8 +517,8 @@ for (const lang of languages) {
         assertNoEditorPressure(systemPrompt, `[${lang}/${char}] main prompt`);
         assert(systemPrompt.includes(adultVocalizationSignals[lang]),
             `[${lang}/${char}] main prompt is missing the conditional adult vocalization rule`);
-        assert(systemPrompt.includes(detailedAdultNarrationSignals[lang]),
-            `[${lang}/${char}] detailed adult narration is not scoped to an underway adult sex act`);
+        assert(systemPrompt.includes(cameraSignals[lang]) && !systemPrompt.includes('15+'),
+            `[${lang}/${char}] third-person camera missing or rating directive present`);
         if (lang === 'en') {
             assert(systemPrompt.includes('consent, and boundaries')
                 && systemPrompt.includes(mainAdultIntimacySignals[char]),
@@ -728,8 +727,8 @@ for (const lang of languages) {
         assertNoEditorPressure(systemPrompt, `[${lang}/${char}] gallery prompt`);
         assert(systemPrompt.includes(adultVocalizationSignals[lang]),
             `[${lang}/${char}] gallery prompt is missing the conditional adult vocalization rule`);
-        assert(systemPrompt.includes(detailedAdultNarrationSignals[lang]),
-            `[${lang}/${char}] gallery detailed adult narration is not scoped to an underway adult sex act`);
+        assert(systemPrompt.includes(cameraSignals[lang]) && !systemPrompt.includes('15+'),
+            `[${lang}/${char}] gallery third-person camera missing or rating directive present`);
         assert(systemPrompt.includes('kind, intensity, privacy, control, or risk')
             && systemPrompt.includes(galleryAdultIntimacySignals[char]),
             `[${lang}/${char}] gallery prompt is missing direct, character-owned adult intimacy guidance`);

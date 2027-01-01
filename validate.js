@@ -1969,11 +1969,11 @@ try {
     const activePromptSources = [promptsContent, ftCoreContent, ftSysContent, gftContent].join('\n');
     const promptVersion = (promptsContent.match(/const PROMPT_VERSION = '([^']+)'/) || [])[1];
     const galleryPromptVersion = (gftContent.match(/const GALLERY_FREETALK_PROMPT_VERSION = '([^']+)'/) || [])[1];
-    if (promptVersion !== '2.7.99') {
-        errors.push('[FREETALK_PROMPT] 메인 프롬프트 캐시 버전이 2.7.99가 아님: ' + promptVersion);
+    if (promptVersion !== '2.7.100') {
+        errors.push('[FREETALK_PROMPT] 메인 프롬프트 캐시 버전이 2.7.100가 아님: ' + promptVersion);
     }
-    if (galleryPromptVersion !== '2.7.87') {
-        errors.push('[FREETALK_PROMPT] 갤러리 프롬프트 캐시 버전이 2.7.87이 아님: ' + galleryPromptVersion);
+    if (galleryPromptVersion !== '2.7.88') {
+        errors.push('[FREETALK_PROMPT] 갤러리 프롬프트 캐시 버전이 2.7.88이 아님: ' + galleryPromptVersion);
     }
     const galleryProgressContent = fs.readFileSync(path.join(__dirname, 'assets/js/gallery-progress.js'), 'utf8');
     const galleryLoaderAffinityContent = fs.readFileSync(path.join(__dirname, 'assets/js/loaders/gallery-loader.js'), 'utf8');
@@ -2015,22 +2015,21 @@ try {
         || completedActionPromptSignals.some(signal => !promptsContent.includes(signal))) {
         errors.push('[FREETALK_PROMPT] 갤러리 완료형 성적 행동의 사실성과 캐릭터 동의가 분리되어 있지 않음');
     }
-    const thirdPersonAdultCameraSignals = [
-        'function buildCupidThirdPersonAdultCameraRule(',
-        'narration은 모두 3인칭으로 쓰고',
-        '모든 장면은 15세 이용가 로맨스 수위를 엄격히 지킵니다',
-        '노골적 성행위, 성기·체액·탈의·과도한 신체 노출 묘사는 일절 금지',
-        'Use third person for all narration',
-        'Keep every scene strictly within a 15+ romance rating',
-        'Never write explicit sex acts, genitals, bodily fluids, undressing, or graphic erotica',
-        'Mantén toda escena estrictamente en un nivel romántico 15+',
-        'すべての場面を15+ロマンスの範囲内に厳格に保ちます',
-        'Gardez chaque scène strictement dans un cadre romantique 15+',
-        'Halte jede Szene strikt im 15+-Romanzerahmen',
-        'Mantenha toda cena estritamente no limite romântico 15+'
-    ];
-    if (thirdPersonAdultCameraSignals.some(signal => !promptsContent.includes(signal))) {
-        errors.push('[FREETALK_PROMPT] 공용 7언어 3인칭 15세 로맨스 카메라 계약 누락');
+    const cameraSignals = [
+        "narration은 모두 3인칭으로 쓰고 2인칭은 실제 dialogue에만 둡니다.",
+        "Use third person for all narration; second person belongs only in spoken dialogue.",
+        "Usa tercera persona en narration y segunda persona solo en dialogue.",
+        "narration は三人称、二人称は実際の dialogue だけに置きます。",
+        "Employez la troisième personne en narration et la deuxième seulement en dialogue.",
+        "narration steht in der dritten Person; zweite Person nur in dialogue.",
+        "narration一律用第三人称，第二人称只出现在实际的dialogue里。",
+        "narration一律用第三人稱，第二人稱只出現在實際的dialogue裡。",
+        "Use terceira pessoa em narration e segunda só em dialogue."
+];
+    if (!promptsContent.includes('function buildCupidThirdPersonAdultCameraRule(')
+        || cameraSignals.some(signal => !promptsContent.includes(signal))
+        || /15세 이용가 로맨스|15\+ romance rating/.test(promptsContent)) {
+        errors.push('[FREETALK_PROMPT] 9개 언어의 3인칭 서술 지침과 로맨스 등급 문구를 확인하세요.');
     }
     if (!gftContent.includes('window.buildCupidThirdPersonAdultCameraRule(lang)')
         || !gftContent.includes('buildGalleryThirdPersonAdultCameraRule(this.lang)')) {

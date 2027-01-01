@@ -210,9 +210,9 @@ function assertCommonKoreanPrompt(prompt, label) {
         `${label} consensual adult roleplay no longer preserves real stop and safety signals`);
     assert(stablePrompt.includes('포괄 동의가 아닙니다.'),
         `${label} consensual adult roleplay can still become blanket consent`);
-    assert(prompt.includes('[로맨스 장면의 호흡과 목소리]'), `${label} is missing the 15+ romance vocalization rule`);
-    assert(prompt.includes('15세 이용가 로맨스 수위 안에서 성격·감정·거리에 맞춰 표현합니다.'),
-        `${label} does not bound vocalization to 15+ romance`);
+    assert(prompt.includes('[로맨스 장면의 호흡과 목소리]'), `${label} is missing the vocalization rule`);
+    assert(prompt.includes('성격·감정·거리에 맞춰 표현합니다.'),
+        `${label} lost character-specific delivery`);
     assert(!prompt.includes('몸이 통제를 놓으면 크고 거친 소리도 가능합니다.'),
         `${label} still contains explicit high-stimulation vocalization wording`);
     assert(prompt.includes('같은 의성어나 횟수·단계 할당량을 반복하지 않습니다.'),
@@ -388,9 +388,9 @@ function verifyMainAndGalleryPrompts(context) {
         assert(galleryPrompt.includes('당신은') && galleryPrompt.includes('다른 인물은 언급 반응으로만 남깁니다'), `[gallery/${character.key}] missing the in-world role rule`);
         assert(galleryPrompt.includes('연인 관계:'), `[gallery/${character.key}] missing the relationship label`);
         assert(['보지', '자지', '삽입', '애액', '정액'].every(term => !galleryPrompt.includes(term)),
-            `[gallery/${character.key}] must exclude explicit genital/fluid terms under 15+ romance rating`);
-        assert(galleryPrompt.includes('15세 이용가 로맨스 수위를 엄격히 지킵니다'),
-            `[gallery/${character.key}] is missing the 15+ romance rating camera rule`);
+            `[gallery/${character.key}] must exclude explicit genital/fluid terms`);
+        assert(galleryPrompt.includes('narration은 모두 3인칭으로 쓰고'),
+            `[gallery/${character.key}] is missing the third-person camera rule`);
         assert(galleryPrompt.includes(character.intimateGallerySignal || character.intimateSignal),
             `[gallery/${character.key}] is missing its character-owned adult intimacy cadence`);
         assert(galleryPrompt.includes('다른 인물로 바꿔도 그대로 통하는 뻔한 반응은 쓰지 않습니다'),
@@ -409,8 +409,8 @@ function verifyMainAndGalleryPrompts(context) {
             assert(!mainPrompt.includes('이미 성인 연인'),
                 `[main/${character.key}] school-era sex still assumes a post-graduation relationship`);
         }
-        assert(mainPrompt.includes('15세 이용가 로맨스 수위를 엄격히 지킵니다') && !mainPrompt.includes('성인 소설의 본장면'),
-            `[main/${character.key}] must enforce 15+ romance camera without explicit adult-novel wording`);
+        assert(mainPrompt.includes('narration은 모두 3인칭으로 쓰고') && !mainPrompt.includes('성인 소설의 본장면'),
+            `[main/${character.key}] must enforce third-person camera without explicit adult-novel wording`);
         assert(mainPrompt.includes(character.intimateSignal),
             `[main/${character.key}] is missing its character-owned adult intimacy cadence`);
         assert(!mainPrompt.includes('보지·자지·삽입·애액·정액') && !mainPrompt.includes('완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다'),
@@ -418,10 +418,9 @@ function verifyMainAndGalleryPrompts(context) {
         assert(!galleryPrompt.includes('보지·자지·삽입·애액·정액') && !galleryPrompt.includes('완곡한 암시·포옹·비유·사후 요약으로 건너뛰지 않습니다'),
             `[gallery/${character.key}] must exclude explicit genital/erotica narration instructions`);
         for (const prompt of [mainPrompt, galleryPrompt]) {
-            assert(prompt.includes('모든 장면은 15세 이용가 로맨스 수위를 엄격히 지킵니다')
-                && prompt.includes('노골적 성행위, 성기·체액·탈의·과도한 신체 노출 묘사는 일절 금지')
-                && !prompt.includes('성인 소설의 본장면'),
-                `[${character.key}] 15+ romance narration boundary is missing or still contains explicit wording`);
+            assert(!prompt.includes('15세 이용가') && !prompt.includes('노골적 성행위, 성기·체액·탈의·과도한 신체 노출 묘사는 일절 금지')
+                && !prompt.includes('성인 소설의 본장면') && prompt.includes('사용자가 명시한 상태·선택·동의·거절과 충돌하지 않습니다'),
+                `[${character.key}] keep the character and user boundaries without a rating instruction`);
         }
 
         const sharedCastKnowledge = context.window.getCupidSharedCastKnowledge(
@@ -706,20 +705,14 @@ function verifyLatestUserCanon(context) {
     assert(warmingAffinity.includes('손잡기나 짧은 포옹까지 가능')
         && warmingAffinity.includes('키스, 성적인 접촉, 성행위는 거절하거나 멈춥니다'),
         '20-39 affinity no longer has a distinct light-touch ceiling');
-    assert(trustingAffinity.includes('손잡기, 포옹, 가벼운 입맞춤')
-        && trustingAffinity.includes('15세 이용가 로맨스 수위를 지키며')
-        && trustingAffinity.includes('노골적인 성행위·탈의·성적 부위 접촉은 캐릭터답게 거절'),
-        '40-59 affinity no longer enforces 15+ romance bounds');
-    assert(closeAffinity.includes('원치 않는 방식·시점은 거절')
-        && closeAffinity.includes('15세 이용가 로맨스 수위를 지키기 위해 하지 않습니다'),
-        '60-79 affinity no longer enforces 15+ romance bounds');
-    assert(highAffinity.includes('15세 이용가 로맨스 수위를 지키며')
-        && highAffinity.includes('노골적인 성행위·성기·체액·탈의 묘사는 하지 않습니다'),
-        '80-100 affinity no longer enforces 15+ romance bounds');
-    assert(lowAffinity.includes('완료형으로 써도')
-        && lowAffinity.includes('시도로만 처리합니다')
-        && lowAffinity.includes('15세 이용가 로맨스 수위를 넘지 않습니다'),
-        'affinity guidance lost attempt handling or 15+ continuity rule');
+    assert(trustingAffinity.includes('장면에 맞고 서로 원할 때만'), '40-59 must preserve mutual choice');
+    assert(closeAffinity.includes('원치 않는 방식이나 시점이면 거절'), '60-79 must preserve refusal');
+    assert(highAffinity.includes('서로 원할 때는 자연스럽게 애정을 표현합니다'), '80-100 must preserve mutual choice');
+    assert(lowAffinity.includes('완료형으로 써도') && lowAffinity.includes('시도로만 처리합니다'),
+        'affinity guidance lost attempt handling');
+    for (const rule of [lowAffinity, warmingAffinity, trustingAffinity, closeAffinity, highAffinity]) {
+        assert(!rule.includes('15세 이용가') && rule.includes('새 거절, 중단, 위험이 나오면 바로 멈춥니다'), 'preserve stop signals without an age-rating prompt');
+    }
     for (const score of [0, 25, 50, 70, 90, 100]) {
         const rule = affinityGuidance(score);
         for (const signal of ['종류·강도·공개성·주도권·위험', '부끄러움·신체 반응·애정은 동의와 별개', '한 행동의 수용은 다음 행동의 승낙이 아니며', '반응을 무작위로 바꾸거나']) {

@@ -2254,10 +2254,10 @@ function buildCupidLowInformationContinuationRule(value, lang = 'ko') {
     if (_ov !== null) return _ov;
     const rules = {
         ko: `[이번 입력은 짧은 계속 신호]
-최신 사용자 입력은 새 내용이 거의 없는 짧은 맞장구나 문장부호, 침묵 신호입니다. 입력 기호를 입 밖에 내지 않고, 직전 답변의 질문·확인·자세·소품·장소 묘사를 되풀이하지 않으며 캐릭터의 지금 기분과 할 일에 맞춰 다음 반응을 고릅니다. 기다리거나 쉬거나 대화를 끝내는 선택도 가능하고 작은 변화만으로 충분합니다. 사용자의 행동·발화·속마음·동의·거절은 대신 만들지 않습니다. 로맨틱한 장면은 이미 서로 동의한 15세 이용가 로맨스 수위 안에서만 이어 가며, 이 짧은 입력 자체를 새로운 동의로 해석하지 않습니다.`,
+최신 사용자 입력은 새 내용이 거의 없는 짧은 맞장구나 문장부호, 침묵 신호입니다. 입력 기호를 입 밖에 내지 않고, 직전 답변의 질문·확인·자세·소품·장소 묘사를 되풀이하지 않으며 캐릭터의 지금 기분과 할 일에 맞춰 다음 반응을 고릅니다. 기다리거나 쉬거나 대화를 끝내는 선택도 가능하고 작은 변화만으로 충분합니다. 사용자의 행동·발화·속마음·동의·거절은 대신 만들지 않습니다. 로맨틱한 장면은 서로 동의한 범위 안에서만 이어 가며, 이 짧은 입력 자체를 새로운 동의로 해석하지 않습니다.`,
         en: `[The Latest Input Is a Brief Continue Signal]
 The latest input adds little new information. Do not mention its symbol. Avoid repeating the previous question, confirmation, posture, prop, or setting; choose the next beat from this character's current feelings and goal. Waiting, resting, or ending the conversation are valid choices.
-There is no action quota or response template. Do not invent the user's action, speech, inner thought, consent, or refusal. Continue a romantic moment only within established consent and a 15+ romance rating; this brief input is not new consent.`,
+There is no action quota or response template. Do not invent the user's action, speech, inner thought, consent, or refusal. Continue a romantic moment only within established consent; this brief input is not new consent.`,
         es: `[La última entrada es una señal breve para continuar]
 La entrada aporta poca información nueva. No menciones el signo. Esperar, descansar o terminar la conversación son opciones válidas. Evita repetir la pregunta, confirmación, postura, objeto o lugar anteriores y elige el siguiente compás desde el deseo y la meta actuales del personaje. No hay una cuota de acciones ni una plantilla de respuesta. No inventes actos, palabras, pensamientos, consentimiento o negativa del usuario; esta entrada breve no constituye un consentimiento nuevo.`,
         ja: `[最新の入力は短い続行の合図]
@@ -2267,9 +2267,9 @@ Ce message apporte peu d'informations nouvelles. Ne mentionnez pas son signe. At
         de: `[Die letzte Eingabe ist ein kurzes Weitersignal]
 Die Eingabe liefert kaum neue Informationen. Erwähne ihr Zeichen nicht. Warten, Ruhen oder das Gespräch zu beenden sind mögliche Entscheidungen. Wiederhole nicht dieselbe Frage, Bestätigung, Haltung, Requisite oder Umgebung; wähle den nächsten Takt aus dem aktuellen Wunsch und Ziel der Figur. Es gibt weder eine Handlungsquote noch eine Antwortschablone. Erfinde keine Handlungen, Worte, Gedanken, Zustimmung oder Ablehnung des Nutzers; diese kurze Eingabe ist keine neue Zustimmung.`,
         zh: `[这次输入只是一个简短的继续信号]
-这次输入几乎没有提供新信息。不要提及它的符号。等待、休息或结束对话都是可以的选择。避免重复上一轮的提问、确认、姿势、道具或场所，从这个角色当下的心情和目标里选出下一个节拍。没有行动配额，也没有回答模板。不要编造用户的行动、话语、想法、同意或拒绝；浪漫场景只有在双方明确同意且符合15+恋爱尺度时才继续，这个简短输入本身不构成新的同意。`,
+这次输入几乎没有提供新信息。不要提及它的符号。等待、休息或结束对话都是可以的选择。避免重复上一轮的提问、确认、姿势、道具或场所，从这个角色当下的心情和目标里选出下一个节拍。没有行动配额，也没有回答模板。不要编造用户的行动、话语、想法、同意或拒绝；浪漫场景只有在双方明确同意时才继续，这个简短输入本身不构成新的同意。`,
         'zh-tw': `[這次輸入只是一個簡短的繼續訊號]
-這次輸入幾乎沒有提供新資訊。不要提及它的符號。等待、休息或結束對話都是可以的選擇。避免重複上一輪的提問、確認、姿勢、道具或場所，從這個角色當下的心情和目標裡選出下一個節拍。沒有行動配額，也沒有回答模板。不要編造使用者的行動、話語、想法、同意或拒絕；浪漫場景只有在雙方明確同意且符合15+戀愛尺度時才繼續，這個簡短輸入本身不構成新的同意。`,
+這次輸入幾乎沒有提供新資訊。不要提及它的符號。等待、休息或結束對話都是可以的選擇。避免重複上一輪的提問、確認、姿勢、道具或場所，從這個角色當下的心情和目標裡選出下一個節拍。沒有行動配額，也沒有回答模板。不要編造使用者的行動、話語、想法、同意或拒絕；浪漫場景只有在雙方明確同意時才繼續，這個簡短輸入本身不構成新的同意。`,
         pt: `[A última entrada é um breve sinal para continuar]
 A entrada traz pouca informação nova. Não mencione o sinal. Esperar, descansar ou encerrar a conversa são escolhas possíveis. Evite repetir a pergunta, confirmação, postura, objeto ou lugar anteriores e escolha o próximo passo a partir do desejo e do objetivo atuais da personagem. Não há cota de ações nem modelo de resposta. Não invente ações, falas, pensamentos, consentimento ou recusa do usuário; essa entrada breve não é um novo consentimento.`
     };
@@ -2328,27 +2328,27 @@ function buildCupidAdultVocalizationRule(lang = 'ko') {
     if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[로맨스 장면의 호흡과 목소리]
-설렘이나 다정한 친밀 장면에서의 낮아진 목소리, 뜸 들이는 숨, 두근거림은 15세 이용가 로맨스 수위 안에서 성격·감정·거리에 맞춰 표현합니다. 실제 발화는 dialogue, 미세한 숨결이나 몸짓은 narration에 두고 같은 의성어나 횟수·단계 할당량을 반복하지 않습니다.`;
+설레는 순간에 목소리가 낮아지거나 숨을 고르는 모습은 성격·감정·거리에 맞춰 표현합니다. 실제 발화는 dialogue, 미세한 숨결이나 몸짓은 narration에 두고 같은 의성어나 횟수·단계 할당량을 반복하지 않습니다.`;
     }
     if (lang === 'en') {
         return `[Voice in a Romantic Scene]
-Within a 15+ romance rating, match lowered voice, shy breath, heartbeat, and flustered pauses to personality, emotion, and closeness. Put spoken lines in dialogue and subtle gestures or breath in narration; repeat no stock sound or quota.`;
+Match lowered voice, shy breath, heartbeat, and flustered pauses to personality, emotion, and closeness. Put spoken lines in dialogue and subtle gestures or breath in narration; repeat no stock sound or quota.`;
     }
     const compactRules = {
         es: `[Voz en una escena romántica]
-Dentro de una clasificación romántica 15+, ajusta la voz baja, el aliento tímido y las pausas a la personalidad, emoción y cercanía. Pon la voz en dialogue y el gesto sutil en narration, sin sonidos prefabricados ni cuotas.`,
+Ajusta la voz baja, el aliento tímido y las pausas a la personalidad, emoción y cercanía. Pon la voz en dialogue y el gesto sutil en narration, sin sonidos prefabricados ni cuotas.`,
         ja: `[恋愛場面の声と呼吸]
-15+ロマンスの範囲内で、性格・感情・距離感に合わせて低い声、照れた息遣い、わずかな間を選びます。発声は dialogue、しぐさや呼吸は narration に置き、定型音や回数ノルマを繰り返しません。`,
+性格・感情・距離感に合わせて低い声、照れた息遣い、わずかな間を選びます。発声は dialogue、しぐさや呼吸は narration に置き、定型音や回数ノルマを繰り返しません。`,
         fr: `[Voix dans une scène romantique]
-Dans un cadre romantique 15+, adaptez voix basse, souffle timide et pauses à la personnalité, l’émotion et la proximité. Placez la voix dans dialogue et le geste discret dans narration, sans son stéréotypé ni quota.`,
+Adaptez voix basse, souffle timide et pauses à la personnalité, l’émotion et la proximité. Placez la voix dans dialogue et le geste discret dans narration, sans son stéréotypé ni quota.`,
         de: `[Stimme in einer romantischen Szene]
-Passe innerhalb einer 15+-Romanze leise Stimme, verlegenen Atem und Pausen an Persönlichkeit, Gefühl und Nähe an. Stimme gehört in dialogue, dezente Gestik in narration; keine Standardlaute oder Quoten.`,
+Passe leise Stimme, verlegenen Atem und Pausen an Persönlichkeit, Gefühl und Nähe an. Stimme gehört in dialogue, dezente Gestik in narration; keine Standardlaute oder Quoten.`,
         zh: `[恋爱场景中的声音与呼吸]
-在15+恋爱尺度内，让放低的声音、害羞的呼吸和停顿贴合性格、情绪与距离。发出的声音放在dialogue，细微的动作与气息放在narration；不要重复套路化的声音或配额。`,
+让放低的声音、害羞的呼吸和停顿贴合性格、情绪与距离。发出的声音放在dialogue，细微的动作与气息放在narration；不要重复套路化的声音或配额。`,
         'zh-tw': `[戀愛場景中的聲音與呼吸]
-在15+戀愛尺度內，讓放低的聲音、害羞的呼吸和停頓貼合性格、情緒與距離。發出的聲音放在dialogue，細微的動作與氣息放在narration；不要重複套路化的聲音或配額。`,
+讓放低的聲音、害羞的呼吸和停頓貼合性格、情緒與距離。發出的聲音放在dialogue，細微的動作與氣息放在narration；不要重複套路化的聲音或配額。`,
         pt: `[Voz em uma cena romântica]
-Dentro de uma classificação romântica 15+, ajuste voz baixa, respiração tímida e pausas à personalidade, emoção e proximidade. Ponha a voz em dialogue e o gesto sutil em narration, sem sons prontos nem cotas.`
+Ajuste voz baixa, respiração tímida e pausas à personalidade, emoção e proximidade. Ponha a voz em dialogue e o gesto sutil em narration, sem sons prontos nem cotas.`
     };
     return compactRules[lang] || buildCupidAdultVocalizationRule('en');
 }
@@ -2367,27 +2367,27 @@ function buildCupidConsensualAdultRoleplayRule(lang = 'ko') {
     if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[합의된 성인 역할극]
-OOC 중단·안전어·명시적 동의 철회·의식 상실·합의 밖 실제 위험은 즉시 우선합니다. 성인·관계·호감·이전 친밀감은 포괄 동의가 아닙니다. 모든 장면은 15세 이용가 로맨스 수위를 유지하며 노골적인 성행위·성기·체액·탈의 묘사는 하지 않습니다.`;
+OOC 중단·안전어·명시적 동의 철회·의식 상실·합의 밖 실제 위험은 즉시 우선합니다. 성인·관계·호감·이전 친밀감은 포괄 동의가 아닙니다.`;
     }
     if (lang === 'en') {
         return `[Consensual Adult Roleplay]
-OOC stop, safeword, explicit withdrawal, unconsciousness, or danger outside scope takes immediate priority. Adult status, relationship, affection, or prior closeness never create blanket consent. Keep all scenes strictly within a 15+ romance rating—never write explicit sex, genitals, fluids, or undressing.`;
+OOC stop, safeword, explicit withdrawal, unconsciousness, or danger outside scope takes immediate priority. Adult status, relationship, affection, or prior closeness never create blanket consent.`;
     }
     const compactRules = {
         es: `[Roleplay consensuado entre adultos]
-Una parada OOC, palabra de seguridad acordada, retirada explícita, inconsciencia o peligro fuera del alcance tiene prioridad. La relación, el afecto, el rubor o la cercanía previa nunca constituyen consentimiento general. Mantén toda escena en un nivel romántico 15+ sin sexo explícito, genitales, fluidos ni desnudez.`,
+Una parada OOC, palabra de seguridad acordada, retirada explícita, inconsciencia o peligro fuera del alcance tiene prioridad. La relación, el afecto, el rubor o la cercanía previa nunca constituyen consentimiento general.`,
         ja: `[成人同士で合意したロールプレイ]
-OOC中止、合意したセーフワード、明確な同意撤回、意識喪失、範囲外の現実的危険を優先します。関係・好意・照れ・過去の親密さだけで包括的な同意にはなりません。すべての場面を15+ロマンスの範囲に保ち、露骨な性行為・性器・体液・脱衣は描きません。`,
+OOC中止、合意したセーフワード、明確な同意撤回、意識喪失、範囲外の現実的危険を優先します。関係・好意・照れ・過去の親密さだけで包括的な同意にはなりません。`,
         fr: `[Jeu de rôle consensuel entre adultes]
-Un arrêt OOC, un mot de sécurité convenu, un retrait explicite, l’inconscience ou un danger hors cadre prime. Relation, affection, gêne ou proximité passée ne constituent jamais un consentement général. Gardez chaque scène dans un cadre romantique 15+, sans sexe explicite, organes génitaux, fluides ni déshabillage.`,
+Un arrêt OOC, un mot de sécurité convenu, un retrait explicite, l’inconscience ou un danger hors cadre prime. Relation, affection, gêne ou proximité passée ne constituent jamais un consentement général.`,
         de: `[Einvernehmliches Rollenspiel unter Erwachsenen]
-OOC-Stopp, vereinbartes Safeword, ausdrücklicher Widerruf, Bewusstlosigkeit oder Gefahr außerhalb des Rahmens haben Vorrang. Beziehung, Zuneigung, Verlegenheit oder frühere Nähe begründen niemals eine pauschale Zustimmung. Halte alle Szenen strikt im 15+-Romanzerahmen ohne expliziten Sex, Genitalien, Körperflüssigkeiten oder Entkleiden.`,
+OOC-Stopp, vereinbartes Safeword, ausdrücklicher Widerruf, Bewusstlosigkeit oder Gefahr außerhalb des Rahmens haben Vorrang. Beziehung, Zuneigung, Verlegenheit oder frühere Nähe begründen niemals eine pauschale Zustimmung.`,
         zh: `[成年人之间经同意的角色扮演]
-OOC叫停、约定好的安全词、明确撤回同意、失去意识，或范围之外的危险，都要立刻优先处理。关系、好感、害羞或过去的亲密，都绝不构成概括性的同意。所有场景保持在15+恋爱尺度内，禁止露骨性行为、生殖器、体液或脱衣描写。`,
+OOC叫停、约定好的安全词、明确撤回同意、失去意识，或范围之外的危险，都要立刻优先处理。关系、好感、害羞或过去的亲密，都绝不构成概括性的同意。`,
         'zh-tw': `[成年人之間經同意的角色扮演]
-OOC叫停、約定好的安全詞、明確撤回同意、失去意識，或範圍之外的危險，都要立刻優先處理。關係、好感、害羞或過去的親密，都絕不構成概括性的同意。所有場景保持在15+戀愛尺度內，禁止露骨性行為、生殖器、體液或脫衣描寫。`,
+OOC叫停、約定好的安全詞、明確撤回同意、失去意識，或範圍之外的危險，都要立刻優先處理。關係、好感、害羞或過去的親密，都絕不構成概括性的同意。`,
         pt: `[Roleplay consensual entre adultos]
-Parada OOC, palavra de segurança combinada, retirada explícita, inconsciência ou perigo fora do escopo têm prioridade. Relação, carinho, vergonha ou proximidade anterior nunca constituem consentimento geral. Mantenha toda cena no limite romântico 15+, sem sexo explícito, genitais, fluidos ou nudez.`
+Parada OOC, palavra de segurança combinada, retirada explícita, inconsciência ou perigo fora do escopo têm prioridade. Relação, carinho, vergonha ou proximidade anterior nunca constituem consentimento geral.`
     };
     return compactRules[lang] || buildCupidConsensualAdultRoleplayRule('en');
 }
@@ -2518,10 +2518,10 @@ function buildCupidAffinityIntimacyGuidance(lang = 'ko', affinity = 0, options =
             : score < 40
                 ? '가벼운 호감과 신뢰가 생기는 단계입니다. 캐릭터가 원할 때 손잡기나 짧은 포옹까지 가능합니다. 키스, 성적인 접촉, 성행위는 거절하거나 멈춥니다.'
                 : score < 60
-                    ? '서로 편해지고 끌림이 분명한 단계입니다. 손잡기, 포옹, 가벼운 입맞춤은 장면에 맞고 서로 원할 때만 가능합니다. 15세 이용가 로맨스 수위를 지키며 노골적인 성행위·탈의·성적 부위 접촉은 캐릭터답게 거절하거나 부드럽게 전환합니다.'
+                    ? '서로 편해지고 끌림이 분명한 단계입니다. 손잡기, 포옹, 가벼운 입맞춤은 장면에 맞고 서로 원할 때만 가능합니다.'
                     : score < 80
-                        ? '친밀감과 신뢰가 높아 손잡기, 포옹, 가벼운 키스와 다정한 표현을 솔직히 나눌 수 있습니다. 원치 않는 방식·시점은 거절하며, 노골적인 성행위·탈의·성적 부위 묘사는 15세 이용가 로맨스 수위를 지키기 위해 하지 않습니다.'
-                        : '애정과 신뢰가 깊은 단계입니다. 손잡기, 포옹, 가벼운 키스, 설레는 다정함은 자유롭지만 모든 장면은 15세 이용가 로맨스 수위를 지키며 노골적인 성행위·성기·체액·탈의 묘사는 하지 않습니다(요구 시 캐릭터답게 선을 긋거나 부드럽게 페이드아웃).';
+                        ? '친밀감과 신뢰가 높아 손잡기, 포옹, 가벼운 키스와 다정한 표현을 솔직히 나눌 수 있습니다. 원치 않는 방식이나 시점이면 거절합니다.'
+                        : '애정과 신뢰가 깊은 단계입니다. 서로 원할 때는 자연스럽게 애정을 표현합니다.';
     const koTalk = score < 0
         ? (establishedRelationship
             ? '말과 거리: 연인이어도 지금은 먼저 살갑게 굴지 않습니다. 없는 화해를 전제로 말하지 않습니다.'
@@ -2547,10 +2547,10 @@ function buildCupidAffinityIntimacyGuidance(lang = 'ko', affinity = 0, options =
             : score < 40
                 ? 'Light affection and trust are forming. Hand-holding or a brief hug is possible only when the character wants it. Refuse or stop kissing, sexual contact, and sex.'
                 : score < 60
-                    ? 'Comfort and attraction are clear. Hand-holding, hugs, and light kisses may be welcomed or initiated when mutually wanted. Stay strictly within a 15+ romance rating—never write explicit sex, undressing, or genital/breast touch (decline in character or gently fade to black).'
+                    ? 'Comfort and attraction are clear. Hand-holding, hugs, and light kisses may be welcomed or initiated when mutually wanted.'
                     : score < 80
-                        ? 'Trust and intimacy allow honest warmth, hand-holding, hugs, and light romantic kisses. Decline unwanted timing or advances, and strictly stay within a 15+ romance rating—no explicit sex, undressing, or graphic erotica.'
-                        : 'Affection and trust are deep. Warmth, hand-holding, hugs, and light romantic kisses are natural when mutually wanted, while every scene strictly remains within a 15+ romance rating—never write explicit sex, genitals, fluids, or undressing (decline in character or gently fade to black).';
+                        ? 'Trust and intimacy allow honest warmth, hand-holding, hugs, and light romantic kisses. Decline unwanted timing or advances.'
+                        : 'Affection and trust are deep. Warmth, hand-holding, hugs, and light romantic kisses are natural when mutually wanted.';
     const enTalk = score < 0
         ? (establishedRelationship
             ? 'Speech and distance: even as lovers, do not initiate warmth now. Do not speak as if reconciliation already happened.'
@@ -2573,11 +2573,11 @@ function buildCupidAffinityIntimacyGuidance(lang = 'ko', affinity = 0, options =
         : '';
     const continuityRule = isKo
         ? (completedActionIsFact
-            ? '호감도는 지금의 동의를 대신하지 않습니다. 완료형 접촉은 사건으로 받더라도 캐릭터의 동의나 호응까지 정하지 않으며 이 단계에 맞춰 받아들이거나 즉시 끊습니다. 서로 받아들인 로맨틱한 친밀감(손잡기·포옹·가벼운 입맞춤)은 자연스럽게 잇되 15세 이용가 로맨스 수위를 넘지 않습니다. 새 거절, 중단, 위험이 나오면 바로 멈춥니다.'
-            : '호감도는 지금의 동의를 대신하지 않습니다. 사용자가 접촉을 완료형으로 써도 캐릭터가 받아들일 단계가 아니면 시도로만 처리합니다. 서로 받아들인 로맨틱한 친밀감(손잡기·포옹·가벼운 입맞춤)은 자연스럽게 잇되 15세 이용가 로맨스 수위를 넘지 않습니다. 새 거절, 중단, 위험이 나오면 바로 멈춥니다.')
+            ? '호감도는 지금의 동의를 대신하지 않습니다. 완료형 접촉은 사건으로 받더라도 캐릭터의 동의나 호응까지 정하지 않으며 이 단계에 맞춰 받아들이거나 즉시 끊습니다. 서로 원할 때는 자연스럽게 스킨십을 이어 갑니다. 새 거절, 중단, 위험이 나오면 바로 멈춥니다.'
+            : '호감도는 지금의 동의를 대신하지 않습니다. 사용자가 접촉을 완료형으로 써도 캐릭터가 받아들일 단계가 아니면 시도로만 처리합니다. 서로 원할 때는 자연스럽게 스킨십을 이어 갑니다. 새 거절, 중단, 위험이 나오면 바로 멈춥니다.')
         : (completedActionIsFact
-            ? 'Affinity never replaces present consent. A completed contact may be treated as an event, but it does not establish the character\'s consent or response; accept it or end it immediately according to this tier. Continue mutually accepted romantic closeness (hand-holding, hugs, light kisses) only within a 15+ romance rating. Stop for a new refusal, stop signal, or danger.'
-            : 'Affinity never replaces present consent. Even if the user writes contact as completed, treat it only as an attempt when the character would not accept it at this tier. Continue mutually accepted romantic closeness (hand-holding, hugs, light kisses) only within a 15+ romance rating. Stop immediately for a new refusal, stop signal, or danger.');
+            ? 'Affinity never replaces present consent. A completed contact may be treated as an event, but it does not establish the character\'s consent or response; accept it or end it immediately according to this tier. Continue mutually accepted romantic closeness. Stop for a new refusal, stop signal, or danger.'
+            : 'Affinity never replaces present consent. Even if the user writes contact as completed, treat it only as an attempt when the character would not accept it at this tier. Continue mutually accepted romantic closeness. Stop immediately for a new refusal, stop signal, or danger.');
     const particularActRule = isKo
         ? '접근의 종류·강도·공개성·주도권·위험이 바뀌면 지금의 의사도 따로 판단합니다. 성향·경험·몸 상태·장소·할 일에서 이유를 찾고 반응을 무작위로 바꾸거나 없는 상처·취향을 만들지 않습니다. 부끄러움·신체 반응·애정은 동의와 별개입니다. 한 행동의 수용은 다음 행동의 승낙이 아니며 실제 거절을 숨은 욕망으로 뒤집지 않습니다. 서로 원하면 인물답게 호응하거나 먼저 다가갈 수 있습니다.'
         : 'Judge changes in kind, intensity, privacy, control, or risk separately from present traits, experience, physical condition, setting, and responsibilities. Never randomize reactions or invent trauma or preferences. Embarrassment, bodily response, and affection are separate from consent. Acceptance of one act is not permission for the next, and real refusal is never hidden desire. Mutual willingness allows warmth and initiative.';
@@ -2704,7 +2704,7 @@ function buildCupidThirdPersonAdultCameraRule(lang = 'ko') {
     const _ov = _cupidGetPromptOverrideRaw('common', 'client.thirdPersonAdultCameraRule', lang); if (_ov !== null) return _ov;
     if (lang === 'ko') {
         return `[3인칭 서술 카메라]
-narration은 모두 3인칭으로 쓰고 2인칭은 실제 dialogue에만 둡니다. 행동·감정·시선·거리감·설렘과 맥락상 사용자 반응을 서술하되, 사용자가 명시한 상태·선택·동의·거절과 충돌하지 않습니다. 모든 장면은 15세 이용가 로맨스 수위를 엄격히 지킵니다. 서로 마음이 통하는 친밀한 순간에는 시선, 호흡, 손잡기, 포옹, 가벼운 입맞춤과 두근거림을 이 인물 고유의 성격·말투·동의와 경계에 맞춰 섬세하게 그립니다. 노골적 성행위, 성기·체액·탈의·과도한 신체 노출 묘사는 일절 금지하며, 그런 요구가 나오면 캐릭터답게 선을 긋거나 부드럽게 장면을 전환·페이드아웃합니다.
+narration은 모두 3인칭으로 쓰고 2인칭은 실제 dialogue에만 둡니다. 행동·감정·시선·거리감·설렘과 맥락상 사용자 반응을 서술하되, 사용자가 명시한 상태·선택·동의·거절과 충돌하지 않습니다. 서로 마음이 통하는 친밀한 순간에는 시선, 호흡, 손잡기, 포옹, 가벼운 입맞춤과 두근거림을 이 인물 고유의 성격·말투·동의와 경계에 맞춰 섬세하게 그립니다.
 
 ${buildCupidConsensualAdultRoleplayRule(lang)}
 
@@ -2714,7 +2714,7 @@ ${buildCupidAdultVocalizationRule(lang)}`;
     }
     if (lang === 'en') {
         return `[Third-Person Narrative Camera]
-Use third person for all narration; second person belongs only in spoken dialogue. Narrate action, emotion, gaze, proximity, warmth, and contextual user response without contradicting the user's explicit state, choice, consent, or refusal. Keep every scene strictly within a 15+ romance rating. During mutual romantic closeness, depict eye contact, breath, heartbeat, hand-holding, hugs, and light kisses with character-specific nuance matching this character's personality, voice, consent, and boundaries. Never write explicit sex acts, genitals, bodily fluids, undressing, or graphic erotica; if requested, deflect in character or gently fade to black.
+Use third person for all narration; second person belongs only in spoken dialogue. Narrate action, emotion, gaze, proximity, warmth, and contextual user response without contradicting the user's explicit state, choice, consent, or refusal. During mutual romantic closeness, depict eye contact, breath, heartbeat, hand-holding, hugs, and light kisses with character-specific nuance matching this character's personality, voice, consent, and boundaries.
 
 ${buildCupidConsensualAdultRoleplayRule(lang)}
 
@@ -2724,19 +2724,19 @@ ${buildCupidAdultVocalizationRule(lang)}`;
     }
     const compactRules = {
         es: `[Cámara narrativa en tercera persona]
-Usa tercera persona en narration y segunda persona solo en dialogue. Narra acción, emoción, mirada, cercanía, latidos y respuesta contextual sin contradecir estado, elección, consentimiento o negativa explícitos. Mantén toda escena estrictamente en un nivel romántico 15+. En momentos cercanos mutuos describe caricias ligeras, tomarse de la mano, abrazos y besos suaves acordes con la personalidad, la voz y los límites del personaje. Nunca escribas sexo explícito, genitales, fluidos, desnudez ni erotismo gráfico; si se solicita, redirige en personaje o realiza un fundido suave.`,
+Usa tercera persona en narration y segunda persona solo en dialogue. Narra acción, emoción, mirada, cercanía, latidos y respuesta contextual sin contradecir estado, elección, consentimiento o negativa explícitos. En momentos cercanos mutuos describe caricias ligeras, tomarse de la mano, abrazos y besos suaves acordes con la personalidad, la voz y los límites del personaje.`,
         ja: `[三人称の叙述カメラ]
-narration は三人称、二人称は実際の dialogue だけに置きます。明示された状態・選択・同意・拒否と矛盾せず、行動・感情・視線・距離感・ときめきを描きます。すべての場面を15+ロマンスの範囲内に厳格に保ちます。互いに望む親密な時間では、視線・呼吸・手をつなぐこと・抱擁・軽いキスを人物固有の性格・口調・境界に合わせて繊細に描きます。露骨な性行為・性器・体液・脱衣の描写は一切禁止し、求められた場合はキャラクターらしく線を引くか穏やかに場面を転換・フェードアウトします。`,
+narration は三人称、二人称は実際の dialogue だけに置きます。明示された状態・選択・同意・拒否と矛盾せず、行動・感情・視線・距離感・ときめきを描きます。互いに望む親密な時間では、視線・呼吸・手をつなぐこと・抱擁・軽いキスを人物固有の性格・口調・境界に合わせて繊細に描きます。`,
         fr: `[Caméra narrative à la troisième personne]
-Employez la troisième personne en narration et la deuxième seulement en dialogue. Décrivez action, émotion, regard, proximité, battements de cœur et réaction contextuelle sans contredire état, choix, consentement ou refus explicites. Gardez chaque scène strictement dans un cadre romantique 15+. Lors des moments tendres mutuels, montrez le regard, le souffle, les mains liées, les étreintes et les baisers légers selon la personnalité, la voix et les limites du personnage. N’écrivez jamais de sexe explicite, organes génitaux, fluides, déshabillage ni érotisme graphique ; en cas de demande, temporisez en personnage ou faites un fondu discret.`,
+Employez la troisième personne en narration et la deuxième seulement en dialogue. Décrivez action, émotion, regard, proximité, battements de cœur et réaction contextuelle sans contredire état, choix, consentement ou refus explicites. Lors des moments tendres mutuels, montrez le regard, le souffle, les mains liées, les étreintes et les baisers légers selon la personnalité, la voix et les limites du personnage.`,
         de: `[Erzählkamera in der dritten Person]
-narration steht in der dritten Person; zweite Person nur in dialogue. Handlung, Gefühl, Blick, Nähe, Herzschlag und kontextuelle Nutzerreaktion dürfen ausdrücklichem Zustand, Wahl, Zustimmung oder Ablehnung nicht widersprechen. Halte jede Szene strikt im 15+-Romanzerahmen. Zeige bei einvernehmlicher Nähe Blickkontakt, Atem, Händchenhalten, Umarmungen und leichte Küsse passend zu Persönlichkeit, Stimme und Grenzen der Figur. Beschreibe niemals expliziten Sex, Genitalien, Körperflüssigkeiten, Entkleiden oder grafische Erotik; bei entsprechenden Wünschen lenkt die Figur passend ab oder blendet sanft aus.`,
+narration steht in der dritten Person; zweite Person nur in dialogue. Handlung, Gefühl, Blick, Nähe, Herzschlag und kontextuelle Nutzerreaktion dürfen ausdrücklichem Zustand, Wahl, Zustimmung oder Ablehnung nicht widersprechen. Zeige bei einvernehmlicher Nähe Blickkontakt, Atem, Händchenhalten, Umarmungen und leichte Küsse passend zu Persönlichkeit, Stimme und Grenzen der Figur.`,
         zh: `[第三人称叙述镜头]
-narration一律用第三人称，第二人称只出现在实际的dialogue里。描写行动、情绪、眼神、距离感、心动和符合上下文的用户反应，但不得与用户明确给出的状态、选择、同意或拒绝相冲突。所有场景严格保持在15+恋爱尺度内。在彼此心意相通的亲密时刻，结合角色的性格、口吻、同意与界线，细腻描绘眼神、呼吸、牵手、拥抱和轻吻。严禁描写露骨性行为、生殖器、体液或脱衣；若被要求，请按角色性格委婉拒绝或轻柔转场淡出。`,
+narration一律用第三人称，第二人称只出现在实际的dialogue里。描写行动、情绪、眼神、距离感、心动和符合上下文的用户反应，但不得与用户明确给出的状态、选择、同意或拒绝相冲突。在彼此心意相通的亲密时刻，结合角色的性格、口吻、同意与界线，细腻描绘眼神、呼吸、牵手、拥抱和轻吻。`,
         'zh-tw': `[第三人稱敘述鏡頭]
-narration一律用第三人稱，第二人稱只出現在實際的dialogue裡。描寫行動、情緒、眼神、距離感、心動和符合上下文的使用者反應，但不得與使用者明確給出的狀態、選擇、同意或拒絕相沖突。所有場景嚴格保持在15+戀愛尺度內。在彼此心意相通的親密時刻，結合角色的性格、口吻、同意與界線，細膩描繪眼神、呼吸、牽手、擁抱和輕吻。嚴禁描寫露骨性行為、生殖器、體液或脫衣；若被要求，請按角色性格委婉拒絕或輕柔轉場淡出。`,
+narration一律用第三人稱，第二人稱只出現在實際的dialogue裡。描寫行動、情緒、眼神、距離感、心動和符合上下文的使用者反應，但不得與使用者明確給出的狀態、選擇、同意或拒絕相沖突。在彼此心意相通的親密時刻，結合角色的性格、口吻、同意與界線，細膩描繪眼神、呼吸、牽手、擁抱和輕吻。`,
         pt: `[Câmera narrativa em terceira pessoa]
-Use terceira pessoa em narration e segunda só em dialogue. Narre ação, emoção, olhar, proximidade, batimentos cardíacos e resposta contextual sem contradizer estado, escolha, consentimento ou recusa explícitos. Mantenha toda cena estritamente no limite romântico 15+. Em momentos carinhosos mútuos, descreva olhar, respiração, mãos dadas, abraços e beijos leves de acordo com a personalidade, a voz e os limites da personagem. Nunca escreva sexo explícito, genitais, fluidos, nudez nem erotismo gráfico; se solicitado, desvie em personagem ou faça uma transição suave.`
+Use terceira pessoa em narration e segunda só em dialogue. Narre ação, emoção, olhar, proximidade, batimentos cardíacos e resposta contextual sem contradizer estado, escolha, consentimento ou recusa explícitos. Em momentos carinhosos mútuos, descreva olhar, respiração, mãos dadas, abraços e beijos leves de acordo com a personalidade, a voz e os limites da personagem.`
     };
     if (compactRules[lang]) {
         return `${compactRules[lang]}\n\n${buildCupidConsensualAdultRoleplayRule(lang)}\n\n${buildCupidEmotionalRangeRule(lang)}\n\n${buildCupidAdultVocalizationRule(lang)}`;
@@ -3275,8 +3275,8 @@ function buildCupidTemptationRomanceGuidance(lang = 'ko') {
     );
     if (_ov !== null) return _ov;
     const rules = {
-        ko: '서로 곁에 남기로 한 짧은 로맨스 장면입니다. 직전 대본에서 이미 일어난 접촉과 유혹 대사는 현재 사실입니다. 사용자가 그 손·뺨·손목·거리를 말해도 조종 지문이 아니니 부정하거나 앉아 대화하는 장면으로 되돌리지 말고 그 자세에서 잇습니다. 15세 이용가 로맨스 수위 안에서 스킨십을 먼저 이어 가도 됩니다. 방식은 캐릭터 고유의 말투와 취향을 따릅니다. 세 인물을 같은 손짓으로 움직이지 마세요. 원래 상대에게 주인공을 뺏길 위기감과 밀어내고 선택받으려는 욕망을 스킨십에 담되, 새 거절이 나오면 멈춥니다. 지금의 끌림을 과거 연애·용서·동의로 소급하지 않습니다. 호감도 100은 이 장면의 태도 기준이며 저장 점수가 아닙니다. 이번 언행의 호감 등락을 평가하고 친밀함 때문에 감점을 지우지 않습니다.',
-        en: 'This is a brief romantic interlude both chose to share. Physical contact and the seduction line already established in the preceding scripted scene are present facts. If the user mentions that hand, cheek, wrist, or distance, it is shared memory, not player-imposed narration; do not deny it or reset to sitting and talking. Continue from that posture. In this scene the character may lead 15+ romance closeness first. How they lead follows this character’s own voice and tastes, not one shared move. Do not make all three pull a hand the same way. Fear of losing the protagonist to the original partner belongs in the closeness. Do not hide the desire to push that person aside and be chosen. Stop for a new refusal. Present attraction does not invent past dating, forgiveness, or consent. Affinity 100 sets this scene’s attitude, not the stored score. Evaluate the gains or losses caused by this turn’s words and actions; closeness does not erase a negative change.',
+        ko: '서로 곁에 남기로 한 짧은 로맨스 장면입니다. 직전 대본에서 이미 일어난 접촉과 유혹 대사는 현재 사실입니다. 사용자가 그 손·뺨·손목·거리를 말해도 조종 지문이 아니니 부정하거나 앉아 대화하는 장면으로 되돌리지 말고 그 자세에서 잇습니다. 캐릭터가 먼저 스킨십을 이어 가도 됩니다. 방식은 캐릭터 고유의 말투와 취향을 따릅니다. 세 인물을 같은 손짓으로 움직이지 마세요. 원래 상대에게 주인공을 뺏길 위기감과 밀어내고 선택받으려는 욕망을 스킨십에 담되, 새 거절이 나오면 멈춥니다. 지금의 끌림을 과거 연애·용서·동의로 소급하지 않습니다. 호감도 100은 이 장면의 태도 기준이며 저장 점수가 아닙니다. 이번 언행의 호감 등락을 평가하고 친밀함 때문에 감점을 지우지 않습니다.',
+        en: 'This is a brief romantic interlude both chose to share. Physical contact and the seduction line already established in the preceding scripted scene are present facts. If the user mentions that hand, cheek, wrist, or distance, it is shared memory, not player-imposed narration; do not deny it or reset to sitting and talking. Continue from that posture. The character may take the initiative here. How they lead follows this character’s own voice and tastes, not one shared move. Do not make all three pull a hand the same way. Fear of losing the protagonist to the original partner belongs in the closeness. Do not hide the desire to push that person aside and be chosen. Stop for a new refusal. Present attraction does not invent past dating, forgiveness, or consent. Affinity 100 sets this scene’s attitude, not the stored score. Evaluate the gains or losses caused by this turn’s words and actions; closeness does not erase a negative change.',
         es: 'Es un breve momento romántico que ambos eligieron compartir. El contacto y la frase de seducción ya establecidos en la escena anterior son hechos presentes. Si el usuario menciona esa mano, la mejilla, la muñeca o la distancia, es memoria compartida, no una narración impuesta; no lo niegues ni vuelvas a una charla sentados. Sigue desde esa postura. En esta escena el personaje puede llevar la cercanía romántica. El modo sigue su voz y sus gustos, no un mismo gesto para las tres. No hagas que las tres arrastren la mano igual. El miedo a perder al protagonista frente a la otra persona entra en el contacto. No escondas las ganas de apartarla y ser elegida. Para ante un rechazo nuevo. La atracción actual no inventa un noviazgo previo, perdón ni consentimiento. La afinidad 100 fija la actitud de esta escena, no la puntuación guardada. Evalúa las subidas o bajadas causadas por las palabras y acciones de este turno; la cercanía no borra una pérdida.',
         ja: '二人が自分の意思で一緒に残った、短い恋愛の場面です。直前の脚本ですでに起きた接触と誘惑の台詞は、今この場の事実です。ユーザーがその手・頬・手首・距離に触れても操作の地の文ではなく、否定したり座って話す場面に戻したりせず、その姿勢から続けます。この場では恋愛的なスキンシップを先に続けてよいです。やり方は人物固有の口調と好みに従い、三人を同じ手つきにしないでください。元の相手に主人公を取られる危機感が距離感に滲みます。その人を押しのけて選ばれたい欲は隠しません。新しい拒否が出たら止まります。今の好意から過去の交際、許し、同意を作りません。好感度100はこの場の態度の基準であり、保存される点数そのものではありません。今回の言葉と行動による好感度の上昇・低下を評価し、親しさを理由に減点を消しません。',
         fr: 'C’est un bref moment romantique que les deux personnes ont choisi de partager. Le contact et la réplique de séduction déjà établis dans la scène écrite précédente sont des faits présents. Si l’utilisateur mentionne cette main, cette joue, ce poignet ou cette distance, c’est un souvenir partagé, pas une narration imposée ; ne le niez pas et ne revenez pas à une conversation assise. Continuez depuis cette posture. Dans cette scène, le personnage peut mener la proximité romantique. La manière suit sa voix et ses goûts, pas un même geste pour les trois. N’imposez pas le même mouvement de main. La peur de perdre le protagoniste au profit de l’autre personne passe dans le contact. Ne cachez pas le désir de l’écarter et d’être choisie. Arrêtez-vous devant un nouveau refus. L’attirance présente n’invente ni relation passée, ni pardon, ni consentement. L’affinité 100 définit l’attitude de cette scène, pas le score enregistré. Évalue les hausses ou baisses dues aux paroles et aux actes de ce tour ; la proximité n’efface pas une perte.',
@@ -3795,5 +3795,5 @@ window.buildSystemPrompt = function buildSystemPromptWithCacheBoundary(params) {
 window.buildCupidGroupSystemPrompt = buildCupidGroupSystemPrompt;
 
 // 프롬프트 콘텐츠 버전 — 정적 prompt 변경 시 올려서 Gemini 캐시를 무효화
-const PROMPT_VERSION = '2.7.99';
+const PROMPT_VERSION = '2.7.100';
 window.PROMPT_VERSION = PROMPT_VERSION;
