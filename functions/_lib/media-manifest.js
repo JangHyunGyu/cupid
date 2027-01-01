@@ -15122,21 +15122,21 @@ export const MEDIA_MANIFEST = {
     ]
   },
   "characters/yuna_shy": {
-    "version": "15c8880974f3a1bd38927b5f",
+    "version": "292cc116512183f88908d33b",
     "files": [
       {
         "path": "assets/images/characters/yuna_shy.png",
-        "key": "images/65fbd63434b71f9b802e0700c58de39ee2d0ca6654fbca1859465bc1aa42be74.png",
-        "sha256": "65fbd63434b71f9b802e0700c58de39ee2d0ca6654fbca1859465bc1aa42be74",
-        "etag": "eb1cee96c88bcab35972f852f69e5319",
-        "size": 2037707
+        "key": "images/36170e97181329ffecdaa2d8ba69908ef7cb6bf9adcec33c059ab43a3295fa21.png",
+        "sha256": "36170e97181329ffecdaa2d8ba69908ef7cb6bf9adcec33c059ab43a3295fa21",
+        "etag": "da9952238c0ae2a60c308e6845145989",
+        "size": 2440666
       },
       {
         "path": "assets/images/characters/yuna_shy.webp",
-        "key": "images/6df2ee44c5608d5d12da2b27311ce262c6e88d21017d61e80454e0d9b85d1547.webp",
-        "sha256": "6df2ee44c5608d5d12da2b27311ce262c6e88d21017d61e80454e0d9b85d1547",
-        "etag": "0389a81a5050e75493f485aeddba0f45",
-        "size": 308884
+        "key": "images/2f37c3ebe54b1ceb87a4730e3f53d929645e240bf42701ce12fdda471b1e93a9.webp",
+        "sha256": "2f37c3ebe54b1ceb87a4730e3f53d929645e240bf42701ce12fdda471b1e93a9",
+        "etag": "940332b6879b1795d3673f3a9445fe50",
+        "size": 263842
       }
     ]
   },

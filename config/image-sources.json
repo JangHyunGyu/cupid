@@ -7204,14 +7204,14 @@
       "backupKey": "objects/sources/b38c8d09e9240bbff1faed43c8e165f7199dbd2e191477865b4649f6bbc8c121.webp"
     },
     "assets/characters/yuna/expressions/shy/01/sprite.png": {
-      "sha256": "edeeab4e19045d6930a91d22967bcb42b0dc6ea829310a5e861581c751dd78c4",
-      "bytes": 2037744,
-      "backupKey": "objects/sources/edeeab4e19045d6930a91d22967bcb42b0dc6ea829310a5e861581c751dd78c4.png"
+      "sha256": "f0df93cabba2adafb3688121682e004b5207ea21a2b469a5387494f1519e28ef",
+      "bytes": 2440703,
+      "backupKey": "objects/sources/f0df93cabba2adafb3688121682e004b5207ea21a2b469a5387494f1519e28ef.png"
     },
     "assets/characters/yuna/expressions/shy/01/sprite.webp": {
-      "sha256": "c8e5763153ed084e2211ef0fb8fb82a4560b2674086198d4b38798035e6c46a6",
-      "bytes": 308921,
-      "backupKey": "objects/sources/c8e5763153ed084e2211ef0fb8fb82a4560b2674086198d4b38798035e6c46a6.webp"
+      "sha256": "e63b1c89c1abeb01e7fd0123a206d95ddf5cb6baebc5472bc15537e2cf931861",
+      "bytes": 263879,
+      "backupKey": "objects/sources/e63b1c89c1abeb01e7fd0123a206d95ddf5cb6baebc5472bc15537e2cf931861.webp"
     },
     "assets/characters/yuna/expressions/sleeping/01/sprite.png": {
       "sha256": "864700f3cb87d706489ff221c6de8e8f437e8d0b6524e381e4e5257c5c567ceb",
@@ -17064,14 +17064,14 @@
       "backupKey": "objects/sources/873176c267c95e92ea9324f9cd737d81b8fdda9393cd7512bd7286112d8c10d3.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_shy.png": {
-      "sha256": "65fbd63434b71f9b802e0700c58de39ee2d0ca6654fbca1859465bc1aa42be74",
-      "bytes": 2037707,
-      "backupKey": "objects/sources/65fbd63434b71f9b802e0700c58de39ee2d0ca6654fbca1859465bc1aa42be74.png"
+      "sha256": "36170e97181329ffecdaa2d8ba69908ef7cb6bf9adcec33c059ab43a3295fa21",
+      "bytes": 2440666,
+      "backupKey": "objects/sources/36170e97181329ffecdaa2d8ba69908ef7cb6bf9adcec33c059ab43a3295fa21.png"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_shy.webp": {
-      "sha256": "6df2ee44c5608d5d12da2b27311ce262c6e88d21017d61e80454e0d9b85d1547",
-      "bytes": 308884,
-      "backupKey": "objects/sources/6df2ee44c5608d5d12da2b27311ce262c6e88d21017d61e80454e0d9b85d1547.webp"
+      "sha256": "2f37c3ebe54b1ceb87a4730e3f53d929645e240bf42701ce12fdda471b1e93a9",
+      "bytes": 263842,
+      "backupKey": "objects/sources/2f37c3ebe54b1ceb87a4730e3f53d929645e240bf42701ce12fdda471b1e93a9.webp"
     },
     "tests/fixtures/corrected-media/assets/images/characters/yuna_sleeping.png": {
       "sha256": "4347fa8f1e7ad65867362d351581d1b1b0955d9837f06b7822f9cbab951fb87e",
